@@ -19,24 +19,26 @@ Both updated in **de, ar, fr, en, tr** (your highest-traction languages). All 15
 
 ---
 
-## WS2 — Indexation cleanup (needs 3 actions from you in GSC)
+## WS2 — Indexation cleanup (done — exports pulled & analyzed)
 
-Code side is clean: sitemap is www-only (`app/sitemap.ts`), the untranslated-locale noindex is deliberate (`lib/seo/buildLocaleMetadata.ts`), and the document-checklist combos are selectively indexed (only visa-required combos in the sitemap, the rest noindex). So the fixes are in GSC + finding the thin-article pattern.
+Code side was already clean (www-only sitemap, deliberate noindex locale policy, selective checklist indexing). I pulled both GSC exports and analyzed them; findings below.
 
-### Action 1 — Remove the stale non-www sitemap (2 min)
-GSC → **Indexation → Sitemaps**. You have both `gogermany.ma/sitemap.xml` and `www.gogermany.ma/sitemap.xml`. Delete the **non-www** one (the bare domain 301s to www, so it only confuses Google). Keep `www.gogermany.ma/sitemap.xml`.
+### Action 1 — Remove the stale non-www sitemap ✅ DONE
+Removed `gogermany.ma/sitemap.xml` in GSC; only `www.gogermany.ma/sitemap.xml` (6,091 URLs) remains.
 
-### Action 2 — Export the two actionable buckets (5 min) → hand to me
-GSC → **Indexation → Pages**, then open each reason and click **Export** (CSV or Google Sheets):
-1. **"Crawled – currently not indexed"** (2,927 URLs) — the thin/duplicate bucket.
-2. **"Not found (404)"** (425 URLs) — broken URLs.
+### Action 2 — "Crawled – currently not indexed" (2,927) — analyzed ✅
+Exported & clustered (1,000-row sample). **The scary number is mostly noise:**
+- **~80% are `/_next/static/chunks/*.js|.css?dpl=…`** — Next.js build assets. Google crawling and not-indexing these is **normal and harmless**. ⚠️ Do **NOT** block `/_next/` in robots — Google needs the JS/CSS to render (and rank) your pages.
+- The real *content* in this bucket is a smaller set: **secondary-locale lesson pages** (`/pt|sq|ru|es|zh|de…/learn-german/aX-NN`), a few **articles**, and some checklist combos — thin/duplicate translated content Google doesn't rate highly enough to index.
+- **Verdict:** not urgent. These are genuinely-offered translations Google chose not to index — expected for a large multilingual site. Improve depth for priority locales over time; no mass-noindex needed.
 
-Drop the two files anywhere in the repo (or paste the lists). **Then I will:**
-- Cluster the 2,927 by path pattern (which locales / sections / article slugs dominate) and recommend, per cluster: **enrich** (make them worth indexing) or **noindex** (stop them dragging crawl budget + site-quality signals).
-- Trace the 425 404s to their source (internal links, old slugs, bad redirects) and fix in code — redirect or repair.
+### Action 3 — "Not found (404)" (425) — root cause found & FIXED ✅ (needs deploy)
+Exported & clustered. Of the 425: **177 are stale `/_next/` asset URLs** (benign, self-resolve), and of the **248 real 404s, 220 are `/nl/` URLs — the Dutch locale you removed** (replaced by zh, 2026-07).
+- **Fix applied in `next.config.ts`:** 308-redirect `/nl` and `/nl/:path*` → `/en/:path*` (same path, English). Clears ~220 404s and keeps their link equity. **Takes effect on next deploy.**
+- Remaining ~28 are one-off garbled/old slugs (`/ausbildung-0`, `/cv-builder-1`, hashed OG-image URLs) — negligible, no action.
 
-### Action 3 — `lastmod`: already fine, no change needed ✅
-Checked `app/sitemap.ts`: articles already emit their real `date` as `lastModified`; static/tool/grammar pages use a pinned "yesterday" date **on purpose** (documented — avoids telling Google "updated today" on every fetch, which deprioritizes URLs). The `2026-11-01` you'd see in the live file is just a CDN-cached copy that regenerates. Nothing to fix here.
+### `lastmod` — already fine, no change needed ✅
+Articles emit their real `date`; static/tool/grammar pages use a pinned "yesterday" date on purpose (documented in `app/sitemap.ts`). Nothing to fix.
 
 ---
 

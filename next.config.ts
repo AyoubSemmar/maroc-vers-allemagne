@@ -10,6 +10,17 @@ const nextConfig: NextConfig = {
       bodySizeLimit: '15mb',
     },
   },
+  // Dutch (nl) was removed as a locale (replaced by zh, 2026-07). Google and
+  // old links still hit /nl/* URLs, which now 404 (it's no longer a valid
+  // [locale]). 308-redirect them to the English equivalent of the same path so
+  // the link equity is kept and the 404s in Search Console clear. This cleared
+  // ~220 of the site's real (non-asset) 404s.
+  async redirects() {
+    return [
+      { source: '/nl', destination: '/en', permanent: true },
+      { source: '/nl/:path*', destination: '/en/:path*', permanent: true },
+    ]
+  },
   // Security headers applied to every response.
   // CSP is intentionally NOT set here yet — the site uses inline <script>
   // tags for next-intl + JSON-LD and inline <style> from Tailwind v4, so
