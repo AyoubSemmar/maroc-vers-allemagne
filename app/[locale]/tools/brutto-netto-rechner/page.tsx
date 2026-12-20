@@ -9,9 +9,9 @@ import BruttoNetto from './BruttoNetto'
 type Props = { params: Promise<{ locale: AppLocale }> }
 
 const META: L3<{ t: string; d: string }> = {
-  en: { t: 'Brutto Netto Calculator Germany 2026 — Net Salary Estimator | GoGermany', d: 'What is left of your German gross salary? Free brutto→netto calculator with tax classes, church tax and all social contributions.' },
-  fr: { t: 'Calculateur Brut Net Allemagne 2026 — Salaire net estimé | GoGermany', d: 'Que reste-t-il de votre salaire brut allemand ? Calculateur brut→net gratuit : classes d’impôt, impôt d’église et cotisations sociales.' },
-  ar: { t: 'حاسبة الراتب الصافي في ألمانيا 2026 | GoGermany', d: 'كم يتبقى من راتبك الإجمالي في ألمانيا؟ حاسبة مجانية: فئات الضريبة، ضريبة الكنيسة وجميع الاشتراكات الاجتماعية.' },
+  en: { t: 'Brutto Netto Calculator Germany 2027 — Net Salary Estimator | GoGermany', d: 'What is left of your German gross salary? Free brutto→netto calculator with tax classes, church tax and all social contributions.' },
+  fr: { t: 'Calculateur Brut Net Allemagne 2027 — Salaire net estimé | GoGermany', d: 'Que reste-t-il de votre salaire brut allemand ? Calculateur brut→net gratuit : classes d’impôt, impôt d’église et cotisations sociales.' },
+  ar: { t: 'حاسبة الراتب الصافي في ألمانيا 2027 | GoGermany', d: 'كم يتبقى من راتبك الإجمالي في ألمانيا؟ حاسبة مجانية: فئات الضريبة، ضريبة الكنيسة وجميع الاشتراكات الاجتماعية.' },
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

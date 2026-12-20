@@ -52,7 +52,7 @@ const S = {
   same: { en: 'Both cities cost about the same for this profile.', fr: 'Les deux villes coûtent à peu près pareil pour ce profil.', ar: 'تكلفة المدينتين متقاربة لهذا النمط.' } as L3,
   ctaLcc: { en: 'Full living-cost calculator →', fr: 'Calculateur complet du coût de la vie →', ar: 'الحاسبة الكاملة لتكلفة المعيشة ←' } as L3,
   ctaNet: { en: 'What salary do you need? Brutto→Netto →', fr: 'Quel salaire vous faut-il ? Brut→Net →', ar: 'ما الراتب الذي تحتاجه؟ إجمالي←صافي ←' } as L3,
-  disclaimer: { en: '2026 estimates for a single person (mid-range rents). Your numbers will vary by neighborhood and habits.', fr: 'Estimations 2026 pour une personne seule (loyers médians). Vos chiffres varieront selon le quartier et les habitudes.', ar: 'تقديرات 2026 لشخص واحد (كراء متوسط). قد تختلف أرقامك حسب الحي والعادات.' } as L3,
+  disclaimer: { en: '2027 estimates for a single person (mid-range rents). Your numbers will vary by neighborhood and habits.', fr: 'Estimations 2027 pour une personne seule (loyers médians). Vos chiffres varieront selon le quartier et les habitudes.', ar: 'تقديرات 2027 لشخص واحد (كراء متوسط). قد تختلف أرقامك حسب الحي والعادات.' } as L3,
 }
 
 export default function CityComparator({ locale }: { locale: AppLocale }) {

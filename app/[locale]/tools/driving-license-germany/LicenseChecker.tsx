@@ -13,7 +13,8 @@ import ToolHero from '@/components/tools/ToolHero'
 type Group = 'eu' | 'full' | 'partial' | 'exam'
 type Country = { name: L3; group: Group; note?: L3 }
 
-const EU = ['Austria','Belgium','Bulgaria','Croatia','Cyprus','Czechia','Denmark','Estonia','Finland','France','Greece','Hungary','Iceland','Ireland','Italy','Latvia','Liechtenstein','Lithuania','Luxembourg','Malta','Netherlands','Norway','Poland','Portugal','Romania','Slovakia','Slovenia','Spain','Sweden']
+// EU/EEA licences are handled as one grouped option (the '__eu__' sentinel),
+// not per member state, so no explicit country list is needed here.
 
 const COUNTRIES: Country[] = [
   { name: { en: 'Morocco', fr: 'Maroc', ar: 'المغرب' }, group: 'exam' },

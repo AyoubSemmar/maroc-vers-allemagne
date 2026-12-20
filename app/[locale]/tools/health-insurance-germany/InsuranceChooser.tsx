@@ -15,11 +15,11 @@ const PROVIDERS = {
 
 type Situation = 'student' | 'student30' | 'ausbildung' | 'employee' | 'visa' | 'freelancer'
 
-// 2026 GKV numbers: 14.6% general rate + ~2.5% avg Zusatzbeitrag (halved
+// 2027 GKV numbers: 14.6% general rate + ~2.9% avg Zusatzbeitrag (halved
 // with employer), PV 3.6% (+0.6 childless) also halved for employees.
 function employeeMonthly(gross: number, childless: boolean): number {
-  const capped = Math.min(gross, 5812) // KV/PV contribution ceiling 2026 (approx)
-  const kv = capped * (0.146 + 0.025) / 2
+  const capped = Math.min(gross, 6375) // KV/PV contribution ceiling 2027
+  const kv = capped * (0.146 + 0.029) / 2
   const pv = capped * (0.036 / 2 + (childless ? 0.006 : 0))
   return Math.round(kv + pv)
 }
@@ -39,7 +39,7 @@ const T = {
   recommended: { en: 'What you need', fr: 'Ce qu’il vous faut', ar: 'ما تحتاجه' } as L3,
   monthly: { en: 'your share / month', fr: 'votre part / mois', ar: 'حصتك شهرياً' } as L3,
   providers: { en: 'Where to get it', fr: 'Où la souscrire', ar: 'أين تحصل عليه' } as L3,
-  disclaimer: { en: '2026 rates, rounded. GKV contributions vary slightly by insurer (Zusatzbeitrag). Not insurance advice — confirm rates with the provider.', fr: 'Taux 2026, arrondis. Les cotisations GKV varient légèrement selon la caisse (Zusatzbeitrag). Pas un conseil en assurance — confirmez auprès du prestataire.', ar: 'أسعار 2026 مقرّبة. تختلف اشتراكات GKV قليلاً حسب الصندوق. ليست نصيحة تأمينية — تأكد من الأسعار لدى المزوّد.' } as L3,
+  disclaimer: { en: '2027 rates, rounded. GKV contributions vary slightly by insurer (Zusatzbeitrag). Not insurance advice — confirm rates with the provider.', fr: 'Taux 2027, arrondis. Les cotisations GKV varient légèrement selon la caisse (Zusatzbeitrag). Pas un conseil en assurance — confirmez auprès du prestataire.', ar: 'أسعار 2027 مقرّبة. تختلف اشتراكات GKV قليلاً حسب الصندوق. ليست نصيحة تأمينية — تأكد من الأسعار لدى المزوّد.' } as L3,
 }
 
 const REC: Record<Situation, { what: L3; cost: (gross: number, childless: boolean) => string; detail: L3; providers: (keyof typeof PROVIDERS)[] }> = {

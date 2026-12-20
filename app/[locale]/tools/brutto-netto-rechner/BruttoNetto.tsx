@@ -7,19 +7,21 @@ import ToolHero from '@/components/tools/ToolHero'
 import { pick3, type L3 } from '@/lib/toolStrings'
 
 // ── German payroll estimation engine ────────────────────────────────
-// Income tax: official §32a EStG progression formula (2025 parameters —
-// clearly labelled an estimate; 2026 differs by ~1-2% after the inflation
-// adjustment). Social contributions: 2025/26 rates and ceilings.
-const GFB = 12096 // Grundfreibetrag
+// Income tax: official §32a EStG progression formula (2026 FINAL parameters).
+// The 2027 reform is still a draft (new 47% bracket, GFB €12,564) with no
+// published progression coefficients, so we use the final 2026 tariff — for
+// salaries in the typical user range the gap is only ~€20/year. Social
+// contributions: 2027 rates and ceilings (Bundeskabinett, Oct 2026).
+const GFB = 12348 // Grundfreibetrag (2026)
 
-/** Annual income tax per §32a EStG (2025). */
+/** Annual income tax per §32a EStG (2026 final tariff). */
 function incomeTax(zvE: number): number {
   const x = Math.floor(zvE)
   if (x <= GFB) return 0
-  if (x <= 17443) { const y = (x - GFB) / 10000; return Math.floor((932.3 * y + 1400) * y) }
-  if (x <= 68480) { const z = (x - 17443) / 10000; return Math.floor((176.64 * z + 2397) * z + 1015.13) }
-  if (x <= 277825) return Math.floor(0.42 * x - 10911.92)
-  return Math.floor(0.45 * x - 19246.67)
+  if (x <= 17799) { const y = (x - GFB) / 10000; return Math.floor((914.51 * y + 1400) * y) }
+  if (x <= 69878) { const z = (x - 17799) / 10000; return Math.floor((173.10 * z + 2397) * z + 1034.87) }
+  if (x <= 277825) return Math.floor(0.42 * x - 11135.63)
+  return Math.floor(0.45 * x - 19470.38)
 }
 
 /** Wage tax by class. III = splitting; V/VI = §39b difference method. */
@@ -30,11 +32,11 @@ function wageTax(zvE: number, cls: 1 | 2 | 3 | 4 | 5): number {
   return incomeTax(zvE)
 }
 
-// Social insurance (employee shares, 2025/26): pension 9.3%, unemployment
-// 1.3%, health 7.3% + half the average Zusatzbeitrag (2.5%/2), long-term
+// Social insurance (employee shares, 2027): pension 9.3%, unemployment
+// 1.3%, health 7.3% + half the average Zusatzbeitrag (2.9%/2), long-term
 // care 1.8% base (+0.6% surcharge if childless and 23+).
-const BBG_RV_MONTH = 8050    // pension/unemployment ceiling €/month
-const BBG_KV_MONTH = 5512.5  // health/care ceiling €/month
+const BBG_RV_MONTH = 8850    // pension/unemployment ceiling €/month (2027)
+const BBG_KV_MONTH = 6375    // health/care ceiling €/month (2027)
 
 function socialContributions(grossMonth: number, childless: boolean) {
   const rvBase = Math.min(grossMonth, BBG_RV_MONTH)
@@ -42,7 +44,7 @@ function socialContributions(grossMonth: number, childless: boolean) {
   return {
     pension: rvBase * 0.093,
     unemployment: rvBase * 0.013,
-    health: kvBase * (0.073 + 0.0125),
+    health: kvBase * (0.073 + 0.0145),
     care: kvBase * (0.018 + (childless ? 0.006 : 0)),
   }
 }
@@ -78,9 +80,9 @@ const S = {
   lUnemp: { en: 'Unemployment (AV)', fr: 'Chômage (AV)', ar: 'البطالة (AV)' } as L3,
   effective: { en: 'Total deductions', fr: 'Prélèvements totaux', ar: 'إجمالي الاقتطاعات' } as L3,
   disclaimer: {
-    en: 'Estimate using the 2025 §32a tax formula and 2025/26 contribution rates — real payroll varies (Zusatzbeitrag of your Krankenkasse, allowances, Soli on very high incomes). Not tax advice.',
-    fr: 'Estimation basée sur la formule fiscale §32a 2025 et les taux 2025/26 — la paie réelle varie (Zusatzbeitrag de votre caisse, abattements, Soli sur très hauts revenus). Pas un conseil fiscal.',
-    ar: 'تقدير وفق معادلة الضريبة §32a لسنة 2025 ومعدلات 2025/26 — قد يختلف الراتب الفعلي. ليست استشارة ضريبية.',
+    en: 'Estimate using the 2026 §32a tax formula and 2027 contribution rates/ceilings — real payroll varies (Zusatzbeitrag of your Krankenkasse, allowances, Soli on very high incomes). Not tax advice.',
+    fr: 'Estimation basée sur la formule fiscale §32a 2026 et les taux/plafonds de cotisation 2027 — la paie réelle varie (Zusatzbeitrag de votre caisse, abattements, Soli sur très hauts revenus). Pas un conseil fiscal.',
+    ar: 'تقدير وفق معادلة الضريبة §32a لسنة 2026 ومعدلات/سقوف الاشتراكات لسنة 2027 — قد يختلف الراتب الفعلي. ليست استشارة ضريبية.',
   } as L3,
   ctaCompare: { en: 'Compare cities’ living costs →', fr: 'Comparez le coût de la vie des villes →', ar: 'قارن تكلفة المعيشة بين المدن ←' } as L3,
 }

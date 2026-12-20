@@ -1,5 +1,5 @@
 // Static lookup tables for the Living Cost Calculator.
-// Numbers are 2026 estimates derived from DAAD reports + Destatis 2025
+// Numbers are 2027 estimates derived from DAAD reports + Destatis 2025
 // + the goausbildung.com reference figures. Treat them as ranges for
 // "typical Ausbildung trainee" lifestyles.
 

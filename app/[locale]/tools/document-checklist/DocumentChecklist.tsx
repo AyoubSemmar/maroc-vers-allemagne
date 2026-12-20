@@ -56,13 +56,17 @@ export default function DocumentChecklist({
   const [hasGermanCert, setHasGermanCert] = useState(false)
   const [bringFamily, setBringFamily] = useState(false)
 
-  // Restore the saved country once on mount.
+  // Restore the saved country once on mount — but NOT on the SEO
+  // [country]/[visa-type] pages, which pin a country via initialCountry.
+  // Restoring there made the interactive widget silently switch to the
+  // visitor's previously-saved country, contradicting the page it sits on.
   useEffect(() => {
+    if (initialCountry) return
     try {
       const saved = localStorage.getItem(COUNTRY_KEY) as CountryKey | null
       if (saved && saved in COUNTRIES) setCountry(saved)
     } catch {}
-  }, [])
+  }, [initialCountry])
   function selectCountry(c: CountryKey) {
     setCountry(c)
     try { localStorage.setItem(COUNTRY_KEY, c) } catch {}

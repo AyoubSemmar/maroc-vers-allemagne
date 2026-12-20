@@ -6,7 +6,7 @@ import { dirFor, type AppLocale } from '@/i18n/routing'
 import { pick3, type L3 } from '@/lib/toolStrings'
 import ToolHero from '@/components/tools/ToolHero'
 
-// Gross monthly training pay (2026 tariff averages, rounded) per Lehrjahr +
+// Gross monthly training pay (2027 tariff averages, rounded) per Lehrjahr +
 // typical gross starting salary after graduation. Sources: BIBB tariff data
 // and public collective agreements — estimates, actual pay varies by
 // employer, region and tariff.
@@ -59,9 +59,9 @@ const T = {
   jobsCta: { en: 'See live offers for this profession', fr: 'Voir les offres en direct pour ce métier', ar: 'شاهد العروض الحية لهذه المهنة' } as L3,
   netCta: { en: 'Compute the exact net with our Brutto-Netto calculator', fr: 'Calculez le net exact avec notre calculateur brut-net', ar: 'احسب الصافي بدقة عبر حاسبة الراتب الصافي' } as L3,
   disclaimer: {
-    en: 'Tariff averages (2026), rounded. Actual pay varies by employer, region and collective agreement. The legal minimum training wage is ~€680/month in year 1.',
-    fr: 'Moyennes tarifaires (2026), arrondies. La rémunération réelle varie selon l’employeur, la région et la convention. Le minimum légal est d’environ 680 €/mois en 1ʳᵉ année.',
-    ar: 'متوسطات اتفاقيات 2026 مقرّبة. يختلف الأجر الفعلي حسب المشغّل والمنطقة والاتفاقية. الحد الأدنى القانوني نحو 680 € شهرياً في السنة الأولى.',
+    en: 'Tariff averages (2027), rounded. Actual pay varies by employer, region and collective agreement. The legal minimum training wage is €764/month in year 1 (2027).',
+    fr: 'Moyennes tarifaires (2027), arrondies. La rémunération réelle varie selon l’employeur, la région et la convention. Le minimum légal est de 764 €/mois en 1ʳᵉ année (2027).',
+    ar: 'متوسطات اتفاقيات 2027 مقرّبة. يختلف الأجر الفعلي حسب المشغّل والمنطقة والاتفاقية. الحد الأدنى القانوني 764 € شهرياً في السنة الأولى (2027).',
   } as L3,
 }
 

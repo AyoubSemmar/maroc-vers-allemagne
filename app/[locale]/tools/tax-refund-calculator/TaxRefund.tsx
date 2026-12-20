@@ -11,14 +11,14 @@ const APPS = [
   { name: 'Wundertax', url: process.env.NEXT_PUBLIC_AFF_WUNDERTAX_URL || 'https://wundertax.de/' },
 ]
 
-// §32a EStG income tax 2025 (zvE = taxable income, annual).
+// §32a EStG income tax 2026 final tariff (zvE = taxable income, annual).
 function incomeTax(zvE: number): number {
   const x = Math.floor(zvE)
-  if (x <= 12096) return 0
-  if (x <= 17443) { const y = (x - 12096) / 10000; return Math.floor((932.3 * y + 1400) * y) }
-  if (x <= 68480) { const z = (x - 17443) / 10000; return Math.floor((176.64 * z + 2397) * z + 1015.13) }
-  if (x <= 277825) return Math.floor(0.42 * x - 10911.92)
-  return Math.floor(0.45 * x - 19246.67)
+  if (x <= 12348) return 0
+  if (x <= 17799) { const y = (x - 12348) / 10000; return Math.floor((914.51 * y + 1400) * y) }
+  if (x <= 69878) { const z = (x - 17799) / 10000; return Math.floor((173.10 * z + 2397) * z + 1034.87) }
+  if (x <= 277825) return Math.floor(0.42 * x - 11135.63)
+  return Math.floor(0.45 * x - 19470.38)
 }
 
 function taxByClass(zvE: number, cls: '1' | '2' | '3' | '4'): number {
@@ -46,7 +46,7 @@ const T = {
   aboveFlat: { en: 'above the €1,230 flat allowance', fr: 'au-dessus du forfait de 1 230 €', ar: 'فوق المبلغ الجزافي 1230 €' } as L3,
   flatNote: { en: 'Your costs stay under the €1,230 flat allowance every employee gets automatically — a refund is still common through over-withheld wage tax, church tax or insurance items.', fr: 'Vos frais restent sous le forfait de 1 230 € accordé automatiquement — un remboursement reste fréquent via l’impôt retenu en trop, la taxe d’église ou les assurances.', ar: 'مصاريفك تبقى تحت المبلغ الجزافي 1230 € الممنوح تلقائياً — ومع ذلك يشيع الاسترجاع عبر الضريبة المقتطعة الزائدة أو ضريبة الكنيسة أو التأمينات.' } as L3,
   cta: { en: 'File in ~30 minutes with an English-friendly tax app', fr: 'Déclarez en ~30 minutes avec une appli fiscale', ar: 'قدّم تصريحك في نحو 30 دقيقة عبر تطبيق ضريبي' } as L3,
-  disclaimer: { en: 'Simplified estimate (2025 tax formula, employee deductions only) — not tax advice. The actual refund depends on your full situation; four years back can still be filed voluntarily.', fr: 'Estimation simplifiée (formule 2025, frais salariés uniquement) — pas un conseil fiscal. Le montant réel dépend de votre situation complète ; une déclaration volontaire reste possible 4 ans en arrière.', ar: 'تقدير مبسّط (معادلة 2025، خصومات الموظفين فقط) — ليس نصيحة ضريبية. يعتمد المبلغ الفعلي على وضعك الكامل؛ ويمكن التقديم طوعاً عن أربع سنوات سابقة.' } as L3,
+  disclaimer: { en: 'Simplified estimate (2026 tax formula, employee deductions only) — not tax advice. The actual refund depends on your full situation; four years back can still be filed voluntarily.', fr: 'Estimation simplifiée (formule 2026, frais salariés uniquement) — pas un conseil fiscal. Le montant réel dépend de votre situation complète ; une déclaration volontaire reste possible 4 ans en arrière.', ar: 'تقدير مبسّط (معادلة 2026، خصومات الموظفين فقط) — ليس نصيحة ضريبية. يعتمد المبلغ الفعلي على وضعك الكامل؛ ويمكن التقديم طوعاً عن أربع سنوات سابقة.' } as L3,
 }
 
 export default function TaxRefund({ locale }: { locale: AppLocale }) {

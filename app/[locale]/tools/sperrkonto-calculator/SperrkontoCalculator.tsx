@@ -6,18 +6,18 @@ import { dirFor, type AppLocale } from '@/i18n/routing'
 import ToolHero from '@/components/tools/ToolHero'
 import { pick3, SPERRKONTO_PROVIDERS, type L3 } from '@/lib/toolStrings'
 
-// 2026 monthly requirement (BAFin/BAMF): students 992 €/mo; Chancenkarte /
-// job seekers ~1,027 €/mo. Kept as named constants so the yearly bump is a
-// one-line change.
-const MONTHLY = { student: 992, chancenkarte: 1027, language: 992 } as const
+// 2027 monthly requirement (BAnz/BAMF): students 992 €/mo (confirmed unchanged
+// for 2027, Federal Gazette Aug 2026); Chancenkarte / job seekers ~1,091 €/mo.
+// Kept as named constants so the yearly bump is a one-line change.
+const MONTHLY = { student: 992, chancenkarte: 1091, language: 992 } as const
 
 const S = {
   eyebrow: { en: 'Blocked account', fr: 'Compte bloqué', ar: 'الحساب المجمّد' } as L3,
   title: { en: 'Sperrkonto (Blocked Account) Calculator', fr: 'Calculateur de compte bloqué (Sperrkonto)', ar: 'حاسبة الحساب المجمّد (Sperrkonto)' } as L3,
   sub: {
-    en: 'How much money do you really need for your German visa? Blocked account + one-time costs, computed for 2026.',
-    fr: 'De combien avez-vous réellement besoin pour votre visa allemand ? Compte bloqué + frais uniques, calculés pour 2026.',
-    ar: 'كم تحتاج فعلاً من المال لتأشيرتك الألمانية؟ الحساب المجمّد + التكاليف لمرة واحدة، محسوبة لسنة 2026.',
+    en: 'How much money do you really need for your German visa? Blocked account + one-time costs, computed for 2027.',
+    fr: 'De combien avez-vous réellement besoin pour votre visa allemand ? Compte bloqué + frais uniques, calculés pour 2027.',
+    ar: 'كم تحتاج فعلاً من المال لتأشيرتك الألمانية؟ الحساب المجمّد + التكاليف لمرة واحدة، محسوبة لسنة 2027.',
   } as L3,
   purpose: { en: 'Visa type', fr: 'Type de visa', ar: 'نوع التأشيرة' } as L3,
   student: { en: '🎓 Student / Studienkolleg', fr: '🎓 Étudiant / Studienkolleg', ar: '🎓 طالب / Studienkolleg' } as L3,
@@ -39,9 +39,9 @@ const S = {
   providersTitle: { en: 'Open your blocked account (embassy-recognised)', fr: 'Ouvrez votre compte bloqué (reconnu par les ambassades)', ar: 'افتح حسابك المجمّد (معترف به لدى السفارات)' } as L3,
   open: { en: 'Open account →', fr: 'Ouvrir un compte →', ar: 'فتح حساب ←' } as L3,
   disclaimer: {
-    en: 'Amounts per BAMF/embassy guidance for 2026 (992 €/month for students). Requirements vary by embassy — always confirm with your local German mission.',
-    fr: 'Montants selon les directives BAMF/ambassades pour 2026 (992 €/mois pour étudiants). Les exigences varient — confirmez toujours auprès de votre ambassade.',
-    ar: 'المبالغ وفق توجيهات BAMF/السفارات لسنة 2026 (992 €/شهر للطلبة). قد تختلف المتطلبات — تحقق دائماً لدى سفارتك.',
+    en: 'Amounts per BAMF/embassy guidance for 2027 (992 €/month for students). Requirements vary by embassy — always confirm with your local German mission.',
+    fr: 'Montants selon les directives BAMF/ambassades pour 2027 (992 €/mois pour étudiants). Les exigences varient — confirmez toujours auprès de votre ambassade.',
+    ar: 'المبالغ وفق توجيهات BAMF/السفارات لسنة 2027 (992 €/شهر للطلبة). قد تختلف المتطلبات — تحقق دائماً لدى سفارتك.',
   } as L3,
   ctaChecklist: { en: 'Full document checklist →', fr: 'Checklist complète des documents →', ar: 'قائمة الوثائق الكاملة ←' } as L3,
 }

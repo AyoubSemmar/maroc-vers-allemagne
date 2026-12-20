@@ -44,17 +44,17 @@ const S = {
   tipRec: { en: 'Start partial recognition of your qualification → +4 points. See our Anerkennung wizard.', fr: 'Lancez la reconnaissance partielle de votre diplôme → +4 points. Voir notre assistant Anerkennung.', ar: 'ابدأ الاعتراف الجزئي بشهادتك → +4 نقاط. جرّب مساعد الاعتراف لدينا.' } as L3,
   tipEng: { en: 'Certify English C1 (IELTS 7+) → +1 point.', fr: 'Certifiez l’anglais C1 (IELTS 7+) → +1 point.', ar: 'أثبت مستوى C1 في الإنجليزية (IELTS 7+) → +1 نقطة.' } as L3,
   money: {
-    en: 'Money requirement: you must prove ~1,027 €/month — usually a blocked account of ≈ 12,324 € for 12 months, OR a part-time job offer (up to 20 h/week) in Germany.',
-    fr: 'Condition financière : prouver ~1 027 €/mois — en général un compte bloqué d’≈ 12 324 € pour 12 mois, OU une promesse de job à temps partiel (max 20 h/semaine).',
-    ar: 'الشرط المالي: إثبات نحو 1,027 €/شهر — عادةً حساب مجمّد بقيمة ≈ 12,324 € لمدة 12 شهراً، أو عرض عمل بدوام جزئي (حتى 20 ساعة أسبوعياً).',
+    en: 'Money requirement: you must prove ~1,091 €/month — usually a blocked account of ≈ 13,092 € for 12 months, OR a part-time job offer (up to 20 h/week) in Germany.',
+    fr: 'Condition financière : prouver ~1 091 €/mois — en général un compte bloqué d’≈ 13 092 € pour 12 mois, OU une promesse de job à temps partiel (max 20 h/semaine).',
+    ar: 'الشرط المالي: إثبات نحو 1,091 €/شهر — عادةً حساب مجمّد بقيمة ≈ 13,092 € لمدة 12 شهراً، أو عرض عمل بدوام جزئي (حتى 20 ساعة أسبوعياً).',
   } as L3,
   ctaSperr: { en: 'Calculate your blocked account →', fr: 'Calculez votre compte bloqué →', ar: 'احسب حسابك المجمّد ←' } as L3,
   ctaLearn: { en: 'Learn German free (A1–C1) →', fr: 'Apprendre l’allemand gratuitement (A1–C1) →', ar: 'تعلّم الألمانية مجاناً (A1–C1) ←' } as L3,
   ctaAnerkennung: { en: 'Anerkennung wizard →', fr: 'Assistant Anerkennung →', ar: 'مساعد الاعتراف بالشهادات ←' } as L3,
   disclaimer: {
-    en: 'Estimate based on §20a AufenthG (2026 rules). The embassy decides individual cases — always verify with official sources.',
-    fr: 'Estimation selon le §20a AufenthG (règles 2026). L’ambassade décide au cas par cas — vérifiez toujours les sources officielles.',
-    ar: 'تقدير وفق §20a من قانون الإقامة (قواعد 2026). القرار النهائي للسفارة — تحقق دائماً من المصادر الرسمية.',
+    en: 'Estimate based on §20a AufenthG (2027 rules). The embassy decides individual cases — always verify with official sources.',
+    fr: 'Estimation selon le §20a AufenthG (règles 2027). L’ambassade décide au cas par cas — vérifiez toujours les sources officielles.',
+    ar: 'تقدير وفق §20a من قانون الإقامة (قواعد 2027). القرار النهائي للسفارة — تحقق دائماً من المصادر الرسمية.',
   } as L3,
   pt: { en: 'pt', fr: 'pt', ar: 'نقطة' } as L3,
 }
