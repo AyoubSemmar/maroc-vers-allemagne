@@ -16,6 +16,7 @@ import { routing, dirFor, type AppLocale } from "@/i18n/routing";
 import JsonLd from "@/components/seo/JsonLd";
 import AnalyticsBeacon from "@/components/analytics/AnalyticsBeacon";
 import MetaPixel from "@/components/analytics/MetaPixel";
+import MicrosoftClarity from "@/components/analytics/MicrosoftClarity";
 import { omitNamespaces, HEAVY_NAMESPACES } from "@/lib/i18n-heavy";
 
 // Public AdSense publisher id (permanent, safe to commit — it's in the page
@@ -169,7 +170,7 @@ export default async function LocaleLayout({
                   'https://www.instagram.com/gogermany.ma',
                   'https://www.tiktok.com/@gogermany.ma',
                 ],
-                inLanguage: ['ar', 'fr', 'en', 'de'],
+                inLanguage: [...routing.locales],
                 areaServed: 'Worldwide',
                 description:
                   'GoGermany helps people from anywhere move to Germany — Ausbildung apprenticeships, university Studium, work and visa, all in one place.',
@@ -214,6 +215,12 @@ export default async function LocaleLayout({
               and outside production. */}
           {process.env.NODE_ENV === "production" && (
             <NonTrackerHost deferred><MetaPixel /></NonTrackerHost>
+          )}
+          {/* Microsoft Clarity — heatmaps + session recordings for bug/anomaly
+              spotting. Consent-gated (loads only after cookie accept), off on
+              the tracker host, production only. */}
+          {process.env.NODE_ENV === "production" && (
+            <NonTrackerHost deferred><MicrosoftClarity /></NonTrackerHost>
           )}
           {/* Google Analytics — off on the tracker host (not part of the
               marketing funnel) and outside production. */}

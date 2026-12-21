@@ -175,6 +175,44 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
   }
   const related = localizeRows(relatedPick, locale)
 
+  // Cross-cluster topical links: connect the same subject across clusters
+  // (e.g. nurse salary ↔ nurse recognition ↔ nurse visa) by matching other-
+  // category articles that share a distinctive keyword in the English slug
+  // (slug is English + stable across locales). Wrapped in try/catch so a query
+  // issue can never break the page — it just yields no cross-links.
+  let crossTopic: any[] = []
+  try {
+    const SLUG_STOP = new Set(['working', 'about', 'after', 'best', 'germany', 'german', 'guide', 'salary', 'visa', 'demand', 'jobs', 'work', 'what', 'when', 'where', 'which', 'your', 'step', 'steps', 'cost', 'costs', 'much', 'need', 'needs', 'getting', 'complete', 'ultimate', 'explained', 'everything', 'without', 'should', 'versus', 'from', 'with', 'this', 'that', 'into', 'over', 'between'])
+    const rawSlug: string = ((rawArticle as any)?.translations?._meta?.slug || '').replace(/^g-/, '')
+    const kws = Array.from(
+      new Set(rawSlug.split('-').filter((w: string) => w.length >= 4 && !SLUG_STOP.has(w))),
+    ).slice(0, 3)
+    if (kws.length) {
+      const orExpr = kws.map((k) => `translations->_meta->>slug.ilike.*${k}*`).join(',')
+      const { data: rawCross } = await applyLocaleAvailability(
+        supabase
+          .from('articles')
+          .select(articleListFields(locale))
+          .or(orExpr)
+          .neq('id', id)
+          .neq('category', article.category)
+          .limit(8),
+        locale,
+      )
+      const crossRows = rehydrateTranslationsList((rawCross || []) as any, locale) as any[]
+      crossTopic = localizeRows(crossRows, locale)
+    }
+  } catch {
+    crossTopic = []
+  }
+  // Merge up to a few cross-topic links into the related set (dedup by id) so
+  // every article also reaches its siblings in other clusters, not just the
+  // same category. Each card still shows its own category badge.
+  const relatedAll = [
+    ...related,
+    ...crossTopic.filter((c: any) => !related.some((r: any) => r.id === c.id)),
+  ].slice(0, 10)
+
   function catLabel(cat: string): string {
     return catLabelFrom(t as any, cat)
   }
@@ -221,12 +259,14 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
     dateModified: article.date,
     image: article.image_url ? [article.image_url] : undefined,
     inLanguage: locale,
-    // Editorial-team authorship for E-E-A-T, linked to the about page that
-    // describes who writes/reviews the content.
+    // Named-person authorship for E-E-A-T: a real author with an external
+    // profile (sameAs → LinkedIn) is a stronger expertise/trust signal than a
+    // generic editorial team. url points to the on-site about page.
     author: {
-      '@type': 'Organization',
-      name: 'GoGermany Editorial Team',
+      '@type': 'Person',
+      name: 'Ayoub Semmar',
       url: `${SITE}/${locale}/about`,
+      sameAs: ['https://www.linkedin.com/in/ayoub-semmar-02304b320/'],
     },
     publisher: {
       '@type': 'Organization',
@@ -306,11 +346,11 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
 
         <ArticleComments articleId={article.id} />
 
-        {related && related.length > 0 && (
+        {relatedAll && relatedAll.length > 0 && (
           <div className="mt-12 border-t border-gray-200 pt-8">
             <h2 className="text-xl font-bold text-gray-900 mb-6">{t('related')}</h2>
             <div className="flex flex-col gap-4">
-              {related.map((r: any) => (
+              {relatedAll.map((r: any) => (
                 <Link
                   key={r.id}
                   href={`/articles/${r.id}`}
