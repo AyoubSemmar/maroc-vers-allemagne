@@ -52,6 +52,13 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 - #127 Deutschlandticket title still says €58 → €63 (2026) / €66.80 from Jan 2027 — fix in its U-batch.
 - Rundfunkbeitrag: KEF recommended €18.64 from 2027, not yet adopted — recheck.
 
+## Batch 5 = U2 (started 2026-12-22)
+- Queue items 21–40 (u-queue.json): 211, 94, 368, 134, 82, 174, 97, 81, 90, 124, 58, 387, 86, 199, 37, 141, 208, 29, 46, 48 (all Arabic-base; 134/387/86 = ar/fr/en/de; 368/97/46 = 15 loc; rest 12 loc). Sources dumped to scripts/out/map/src/.
+- link-targets.tsv regenerated (356 live, adds 403–416, drops merged 7/32/143/196): `node scripts/content/build-link-targets.cjs`. UPGRADE-BRIEF known facts + new pillar ids updated.
+- [ ] EN upgrades (5 Opus writers, scratch u2-a…u2-e: A 94/86/90/199, B 368/37/141/46, C 82/81/174/29, D 211/58/124/97, E 134/387/208/48) → scripts/out/map/u2/<id>/en.json
+- [ ] Translations (Sonnet) → u2/<id>/<loc>.json for every locale in _meta.locales
+- [ ] verify-upgrade-dir → build-upgrade-from-dir → apply-upgrade --dry → apply → render check → commit
+
 ## Batch 4 = N1 pillars + Morocco (started 2026-12-22)
 - Topics: `scripts/out/map/b4/topics.json` (14: CIT-01, HOU-01, JOB-01, APP-01, LNG-01, CTY-01, AUS-01 → 15 loc; VIS-04, VIS-05, ADM-09, ADM-14, DRV-03, DRV-05, MON-16 → ar/fr/en/de)
 - [x] EN sources — all 14 written (6 Opus writers). Translations: 23 Sonnet agents (scratch b4t-*)
