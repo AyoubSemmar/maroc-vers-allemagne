@@ -22,7 +22,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 11 | U5 | done 2026-12-22 | 20 upgrades (132 locale versions) |
 | 12 | N5 Professions B | done 2026-12-22 | ids 462–478 |
 | 13 | U6 | done 2026-12-22 | 20 upgrades (178 locale versions) |
-| 14 | N6 Ausbildung | in progress | 21 new, see section below |
+| 14 | N6 Ausbildung | done 2026-12-22 | ids 479–499 |
 | 15 | N7 Jobs + applications | todo | |
 | 16 | N8 Applications + study | todo | |
 | 17 | N9 Money | todo | |
@@ -201,6 +201,16 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 - topics.json: 21 topics AUS-02…22, category ausbildung, audience global. Locales: AUS-02 all 15; AUS-03 en/de/hi/ur; others Core (+hi AUS-12, +sq AUS-20, +hi/id AUS-22) → 116 translations. Slug check: 0 collisions (max id 478).
 - AUS-22 refocused on the new federal Pflegefachassistenz training (2027) because #469 already covers the Pflegehelfer job; profession-Ausbildung pages focus on training and link the salary pages (#303, #322, #342, #460, #469, #325, #455).
 - WRITER-TASK.md / TRANSLATOR-TASK.md written.
-- [ ] EN 21 — Opus writers launched: W1 AUS-02..05, W2 AUS-06..08, W3 AUS-09..11, W4 AUS-12/13/21/22, W5 AUS-14/15/16/18, W6 AUS-17/19/20
-- [ ] translations 116 (Sonnet, label b14t-N)
-- [ ] number-check · extra-sources.txt + HTTP/browser check · translation-plan · gen20-validate · check-links · slug check · gen20-insert · render · commit · build-link-targets + commit
+- [x] EN 21 done (all 6 writers). Writer notes: €992 kept as 2026 figure (30th BAföG amendment Drs. 21/8405 would raise housing €380→€440 from SS 2027, not yet passed); AUS-22 Pflegefachassistenz is <2 years so not "qualified" training (§2(12a)) — no §17 search visa, work route §19c+§22a BeschV; MFA trainee pay 2027 €1,050/1,150/1,250; no English-taught Ausbildung found anywhere (Saxony only an intention). Writers: W1 AUS-02..05, W2 AUS-06..08, W3 AUS-09..11, W4 AUS-12/13/21/22, W5 AUS-14/15/16/18, W6 AUS-17/19/20
+- EN W6 done (AUS-17 Hotelfachmann, AUS-19 Friseur, AUS-20 Maurer): DEHOGA NRW/Berlin-Brandenburg training pay, Friseur NRW AVE €785/910/1,065, Bau €1,122/1,351/1,610 (to 31 Mar 2027); §17 search visa (under 35, B1, HZB, funds +10%, 9 months); §20 job search after Ausbildung = 18 months. €992 benchmark 2027 not yet published.
+- EN W3 done (AUS-09 Einzelhandel, AUS-10 Büromanagement, AUS-11 Industriekaufmann): new Ausbildungsverordnungen cited; Entgeltatlas medians via BA API (KldB 62102/71402/71302). FOLLOW-UP: #455 says job search after Ausbildung = 12 months → should be 18 (§20(1) Nr. 3, §20(2)); grep other articles for "12 months" job search. BAföG housing part may rise €380→€440 from summer semester 2027 (cabinet Aug 2026, not confirmed passed) → €992 benchmark may change.
+- [x] translations 116/116 (43 Sonnet translators b14t-1..43)
+- [x] number-check clean (only written-out numbers: ar "24 months", "4th half-year", "15 months", "30/40", "2.5 years"; ur "3.5"); Eastern digits 0 · extra-sources.txt 62 URLs all HTTP 200 · translation-plan 0 missing · gen20-validate 21/21 (137 files) · check-links 0 problems · slugs 0 collisions · gen20-insert ids 479–499 all with images · render 137/137
+
+**Batch 14 DONE 2026-12-22.** Next: Batch 15 per CONTENT-MAP-600.md.
+
+Batch 14 follow-ups:
+- #455 (and grep others) says job search after Ausbildung = 12 months → now 18 (§20(1) Nr. 3, §20(2) AufenthG).
+- €992 funds benchmark: 30th BAföG amendment (Drs. 21/8405, housing €380→€440 from SS 2027) not yet passed as of Nov 2026 — recheck in 2027 and update #479–499 + visa articles.
+- Metal/electrical 2026/27 pay round result; Bau training pay after 31 Mar 2027; Berlin SHK new rates (from 1 Sep 2026, not yet in Tarifregister).
+- Add b14/extra-sources.txt URLs to official-sources.json.
