@@ -163,3 +163,11 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 - [x] render: 132/132 OK on localhost
 - **Batch 11 DONE 2026-12-22.** Next: Batch 12 = N5 Professions B.
 - [ ] numcheck → verify-upgrade-dir → URL check → build-upgrade-from-dir (outName .json) → apply --dry → apply → render → commit
+
+## Batch 12 = N5 Professions B (started 2026-12-22)
+
+- Dir: scripts/out/map/b12 (topics.json, WRITER-TASK.md incl. "Batch 12 specifics", TRANSLATOR-TASK.md). 17 topics PRO-19…35, slugs checked: 0 collisions (max id 461).
+- Locales: Core (ar fr en de es tr) for all; + hi for PRO-19/23/24/25/26/30/31; + id for PRO-26; + zh for PRO-31 → 94 translations.
+- [ ] EN 17 — writers launched: W1 PRO-19/20/21, W2 22/23/24, W3 25/26/27, W4 28/29/35, W5 30/31/32, W6 33/34
+- [ ] translations 94 (Sonnet, label b12t-N)
+- [ ] number-check · extra-sources.txt + HTTP/browser check · translation-plan · gen20-validate · check-links · slug check · gen20-insert · render · commit · build-link-targets + commit
