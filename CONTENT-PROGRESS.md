@@ -17,7 +17,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 6 | N2 Turkey + India + core visa | done 2026-12-22 | ids 417–429 |
 | 7 | U3 | done 2026-12-22 | 20 upgrades |
 | 8 | N3 Visa + citizenship | done 2026-12-22 | ids 430–443 |
-| 9 | U4 | in progress | 20 upgrades, see section below |
+| 9 | U4 | done 2026-12-22 | 20 upgrades |
 | 10 | N4 Professions A | todo | |
 | 11 | U5 | todo | |
 | 12 | N5 Professions B | todo | |
@@ -137,6 +137,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 - Queue items 62–81 (61 = #170 done in U3): 240, 177, 13, 96, 201, 57, 359, 125, 38, 335, 188, 22, 219, 180, 383, 184, 122, 382, 73, 39. Sources dumped to scripts/out/map/src/. 175 translations (219/383 = 15 loc; 13/96/22 = ar/fr/de; 359 = fr/ar/de; 335 = de; 382 = es/de; rest 12 loc).
 - UPGRADE-BRIEF.md now lists pillars 430–443. Translator task: u4/TRANSLATOR-TASK.md.
 - Writers (Opus): W1 240/96/219/383, W2 359/335/382/13, W3 177/180/188/125, W4 38/39/22/57, W5 201/184/122/73.
-- [ ] EN → u4/<id>/en.json
-- [ ] Translations (Sonnet)
-- [ ] numcheck → verify-upgrade-dir → URL check → build-upgrade-from-dir → apply --dry → apply → render → commit
+- [x] EN 20/20 — W1 240/96/219/383 (§30 A1 exemptions incl. §18a/b spouses; Regelbedarf 563/506; GKV Zusatzbeitrag 2027 2.9%; taxable pension share §22 EStG), W2 359/335/382/13 (points table checked vs §20b annex; embassy specifics Tunis/Nairobi/Lima; Lima checklist says €1,092). FOLLOW-UP: #411 says legalisation rarely needs a translation, but Rabat embassy note (used in #96) says a translation is usually needed — align #411. Earlier: 38, 39, 22, 57 (W4), 177, 180, 188, 125 (W3; many legal corrections e.g. §18a = any qualified job, Blue Card change reporting = first 12 months), 201, 184, 122, 73 (W5; §9d BÄO Kenntnisprüfung default; DAAD sites offline after 17 Dec cyberattack — not cited, recheck DAAD entries in official-sources.json). W4 notes: reporting threshold for payments abroad now €50,000 per AWV §67; all bank rates/provider fees removed, examples labelled illustrative)
+- [x] Translations 175/175 (Sonnet u4t-1…40), all number-checked vs EN. Fixes: removed padding clause from 201/ar (ratio 0.848, faithful); Persian-script digits normalised in 122/219/383 fa; 22/ar grammar; 180 zh title ≤32. Detail: launched u4t-1…6 (38/39/57 all 11 loc, 22 ar/fr/de), u4t-7…17 (177/180/188/125 all 11 loc; zh done+numchecked, 180 zh title shortened to 32). All translator groups launched: u4t-18…40 (201/184 & 122/73 all pairs + zh u4t-20…30; 240 u4t-31…33; 219/383 u4t-34…40; 96+13 u4t-18; 359/335/382 u4t-19). Number-checked & clean so far: 38/39/57 all 11 loc, 22 ar/fr/de (ar grammar slip fixed), 177/180/188/125 all 11 loc (180 zh title shortened). numcheck false positives: zh 万 notation (38), ar word السابع (22).
+- [x] verify-upgrade-dir 20/20 OK → URL check (52 new URLs; 15 non-200 = bot blocks on diplo.de/bafin/bzst/kas/deutschlandstipendium/ADS/bsg, sample verified in browser) → build (0 warnings; NB output file needs .json extension) → dry ok=20 → apply ok=20 → render 195/195 OK
+- **Batch 9 DONE 2026-12-22.** Next: Batch 10 = N4 Professions A.
