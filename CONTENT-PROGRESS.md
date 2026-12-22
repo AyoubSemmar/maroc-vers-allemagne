@@ -35,11 +35,30 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 25–29 | R3–R7 remaining upgrades | todo | |
 
 ## Batch 1 steps
-- [ ] Official-source whitelist, HTTP-verified → `scripts/content/official-sources.json`
-- [ ] Hardened apply script (base-English articles) → `scripts/content/apply-upgrade.cjs`
-- [ ] 14 duplicate merges (FAQs folded into winner; loser hidden via `_meta.locales=[]` + `_meta.merged_into`; backups in `scripts/out/map/b1/backups/`)
-- [ ] Redirect map `lib/merged-articles.json` wired into `next.config.ts`
-- [ ] STU-01 student-visa hub written + inserted; 35 dead student-visa pages hidden + redirected
+- [x] Official-source whitelist → `scripts/content/official-sources.json` (65 HTTP-200 + 7 browser-verified; 10 "verify-at-use": TLScontact, iDATA, VFS, consulat.ma, APS India, some diplo hosts). Embassy hosts: rabat.diplo.de, kairo.diplo.de, india/pakistan.diplo.de.
+- [x] Hardened apply script → `scripts/content/apply-upgrade.cjs` (dry-tested #185 en-base, #265 ar-base)
+- [x] 10 merge groups applied (14 losers hidden, backups in `scripts/out/map/b1/backups/`), commit 5fbd740. **Deferred to U1** (winner shorter than loser — rewrite winner absorbing loser body first, then merge): 207←7, 197←196, 215←32, 198←143. Note #224 lost uk/sq/id from #381 → add those locales in U1.
+- [x] Redirect map `lib/merged-articles.json` wired into `next.config.ts` (verified on dev: /en/articles/30 → 308 /en/articles/177). Needs deploy.
+- [ ] STU-01 student-visa hub (`scripts/out/map/b1`, topics.json ready): EN writer launched → then 14 translations → validate → check-links → insert → hide 36 student-visa pages NOT in the keep list (keep: 263,258,247,279,233,227,274,272,293,260,259,205,218,228,237,221,216,217) via a merge group into the hub id + redirects
+
+- [x] **Hub inserted as #388** (15 loc, Pexels). 36 country pages hidden → 388 via `scripts/out/map/b1/sv-hub-group.json` (merge-articles.cjs `noFaqs`); #159 and #235 deliberately NOT hidden (they matched the slug filter but are general guides). lib/merged-articles.json = 50 redirects. 14 live articles relinked to winners (`scripts/content/relink-merged.cjs`, backups in scripts/out/map/relink-backups/).
+- [x] **APS fix applied** to #178 (rewritten), #218, #216 (all locales; also €11,904, 140/280 work days).
+- [ ] **Remonstration fix** (abolished worldwide 1 July 2025 — Auswärtiges Amt): #160 (632 impr, 12 loc) full EN rewrite → then 11 translations (Sonnet) → apply; 19 other articles sentence fixes → `scripts/out/map/b1/remon-fix/upgrades/remon19.json` → apply. Also still open from the APS fixer: #218 names service2.diplo.de (maybe outdated), #216 mentions an Alexandria consulate + "(2025)" headings → U-batch.
+- [x] Hub EN written (57-char title, 54 country rows, 7 FAQs, check-links clean). [ ] 14 translations (5 agents launched).
+- [ ] **APS correctness fix** (found by hub writer, verified by web search: APS = China, India, Vietnam, Mongolia ONLY): #178 "APS Pakistan" (328 impr) rewritten to answer "not needed — what to do instead"; APS claims removed from kept pages #218 Pakistan & #216 Egypt. Output `scripts/out/map/b1/aps-fix/upgrades/aps.json` → apply with `node scripts/content/apply-upgrade.cjs scripts/out/map/b1/aps-fix`. (Bangladesh/Indonesia/Ghana/Thailand/Taiwan pages with the same false claim get hidden by the hub merge.) Also: APS India (#152) should mention the 70% Class XII rule from WS 2026/27 — do in U-batch.
+
+## Batch 2 (started early, in parallel — Ramadan deadline)
+- Topics: `scripts/out/map/b2/topics.json` (14), facts: `scripts/out/map/b2/FACTS.md` (dates, 12-city fasting table, 2027 holidays, law)
+- [x] EN sources — all 14 written 2026-12-22 (check-links clean; antidiskriminierungsstelle.de is bot-blocked 403 but real → in b2/extra-sources.txt)
+- [ ] Translations wave 1 launched: COM-01..04 → ar/tr/de/ur/id; rest → ar, tr, de, fr. **Wave 2 still to launch**: es (cities, emergency, holidays, finance, headscarf), ur (same 5), id (cities, emergency, holidays, headscarf), pt/fa/ru/hi/zh/uk/sq (cities, emergency, holidays). Use translation-plan.mjs to see exactly what is missing. Give every agent its own scratch subfolder (parallel agents overwrote shared scratch files).
+- [ ] Translations (~89 files) — see `GEN_DIR=scripts/out/map/b2 node scripts/content/translation-plan.mjs`
+- [ ] validate (`scripts/gen20-validate.mjs`) → links (`scripts/content/check-links.mjs --fix`) → insert (`scripts/gen20-insert.mjs`)
+
+## Shared tooling (all batches)
+- `scripts/content/WRITER-BRIEF.md` — GEO v2 standard + JSON format for every subagent
+- `scripts/content/check-links.mjs` — pre-insert link audit (internal ids visible/merged, external whitelisted or live)
+- `scripts/content/translation-plan.mjs` — missing locale files per batch
+- `scripts/pexels-image.mjs` now honours `topic.imageQuery`
 
 ## Deploy log
 | Date | Commit | What went live |

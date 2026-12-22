@@ -95,6 +95,7 @@ function titleQuery(title) {
 function queriesFor(topic) {
   const out = []
   const cat = (topic.category || '').toLowerCase()
+  if (topic.imageQuery) out.push(topic.imageQuery) // explicit scene, set per topic in topics.json
   const t = titleQuery(topic.title)
   if (t) out.push(t)
   if (CATEGORY_QUERY[cat]) out.push(CATEGORY_QUERY[cat])

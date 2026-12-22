@@ -47,7 +47,8 @@ const load = async id => { const { data, error } = await sb.from('articles').sel
       if (lose.translations?._meta?.merged_into) { console.log(`  #${lid} already merged into #${lose.translations._meta.merged_into}`); continue; }
       console.log(`  MERGE #${lid} [${base(lose)}] ${locs(lose).length} loc, ${words(loc(lose, 'en').content || lose.content)}w — ${String((lose.translations?.en?.title) || lose.title).slice(0, 70)}`);
       let moved = 0;
-      for (const l of locs(keep)) {
+      // g.noFaqs: hide + redirect only (e.g. 36 country pages into one hub — no FAQ carry-over)
+      if (!g.noFaqs) for (const l of locs(keep)) {
         if (!locs(lose).includes(l)) continue;
         const src = loc(lose, l).faqs || [];
         const tgt = l === kb ? patch.faqs || [] : (patch.translations[l] = patch.translations[l] || {}).faqs || [];
@@ -68,7 +69,7 @@ const load = async id => { const { data, error } = await sb.from('articles').sel
         console.log(`    ✓ hidden, redirect #${lid} → #${keep.id}`);
       }
     }
-    if (APPLY) {
+    if (APPLY && !g.noFaqs) {
       fs.writeFileSync(path.join(BACKUP, `${keep.id}.keep.json`), JSON.stringify(keep));
       const { error } = await sb.from('articles').update(patch).eq('id', keep.id);
       console.log(error ? `  ✗ winner update failed: ${error.message}` : `  ✓ winner #${keep.id} updated`);
