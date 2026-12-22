@@ -48,15 +48,15 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 - [x] Hub EN written (57-char title, 54 country rows, 7 FAQs, check-links clean). [ ] 14 translations (5 agents launched).
 - [ ] **APS correctness fix** (found by hub writer, verified by web search: APS = China, India, Vietnam, Mongolia ONLY): #178 "APS Pakistan" (328 impr) rewritten to answer "not needed — what to do instead"; APS claims removed from kept pages #218 Pakistan & #216 Egypt. Output `scripts/out/map/b1/aps-fix/upgrades/aps.json` → apply with `node scripts/content/apply-upgrade.cjs scripts/out/map/b1/aps-fix`. (Bangladesh/Indonesia/Ghana/Thailand/Taiwan pages with the same false claim get hidden by the hub merge.) Also: APS India (#152) should mention the 70% Class XII rule from WS 2026/27 — do in U-batch.
 
-## Batch 3 = U1 (started 2026-12-22)
+## Batch 3 = U1 — DONE 2026-12-22 (20 upgrades, 33 apostille fixes, 4 merges, #224 +3 loc)
 - Upgrade queue (live, not yet GEO v2, by impressions): `scripts/out/map/u-queue.json` (244). U1 = first 20: 131, 50, 49, 43, 84, 27, 111, 47, 200, 105, 34, 92, 189, 19, 148, 78, 101, 88, 103, 93 (all Arabic-base; 18×12 loc, #101/#88 ×4 loc).
 - Brief: `scripts/out/map/UPGRADE-BRIEF.md`; sources dumped by `scripts/content/dump-article.cjs` → scripts/out/map/src/; link targets `scripts/out/map/link-targets.tsv` (346 live).
 - [x] EN upgrades → `scripts/out/map/u1/<id>/en.json` — all 20 done 2026-12-22 (#148 Blue Card 2027 €53,100/€48,108.60 hedged as "expected", not yet in Bundesanzeiger)
 - [x] Translations (Sonnet) — all 20 articles × all locales, verified and APPLIED 2026-12-22 (u1/applied/u1-ab.json, u1-cd.json); dev render checked
 - [x] **Apostille correction — APPLIED 2026-12-22: 33 articles** (#158 rewritten; #326 China reversed: apostille works since 7 Nov 2023, APS only hedged for Chancenkarte; 31 passage-level fixes; files in fix-apostille/applied/). Not covered by the table, left as is: #363 Senegal, #371 Ethiopia. Original note: Germany objected to Morocco/Tunisia/Algeria/India/Pakistan/… apostilles (HCCH verified) → `scripts/content/apostille-germany.md`, rule 11 in WRITER-BRIEF. 57 live articles mention apostille: #158 full rewrite (Opus) → `scripts/out/map/fix-apostille/158/`; 3 Sonnet fixers → `scripts/out/map/fix-apostille/upgrades/apost-g1/g2/g3.json` (dry-run only). Then review → apply-upgrade.cjs scripts/out/map/fix-apostille → move to applied/.
 - [x] Built + applied (see above)
-- [ ] Merges in progress (2026-12-22): Opus writers → `scripts/out/map/u1m/<winner>/en.json` for 207←7, 197←196, 215←32, 198←143; then Sonnet translations (12 loc) → apply → `merge-articles.cjs` hide+redirect with noFaqs:true → relink-merged.cjs. #224 uk/sq/id → `u1m/224/` (Sonnet running).
-- [ ] Also in U1 (from Batch 1 notes): 4 deferred merges 207←7, 197←196, 215←32, 198←143 (rewrite winner absorbing loser first); #224 add uk/sq/id.
+- [x] Merges DONE 2026-12-22: 207←7, 197←196, 215←32, 198←143 — winners rewritten (Opus) + 12 loc (Sonnet), applied; losers hidden + redirects in lib/merged-articles.json (54, need deploy); relink-merged applied (11 articles). #224 +uk/sq/id applied (apply-upgrade.cjs now supports addLocales).
+- [x] (Batch 1 leftovers handled above)
 
 ## Batch 1 — DONE 2026-12-22 (merges, hub #388, APS + remonstration corrections). Author name normalised to Latin "Ayoub Semmar" in all files + DB rows 388–402.
 
