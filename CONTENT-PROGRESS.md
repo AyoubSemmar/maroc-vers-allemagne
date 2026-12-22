@@ -27,7 +27,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 16 | N8 Applications + study | done 2026-12-22 | ids 516–531 |
 | 17 | N9 Money | done 2026-12-23 | ids 532–547 |
 | 18 | N10 Insurance, health, family | done 2026-12-23 | ids 548–563 |
-| 19 | N11 Housing + phone | todo | |
+| 19 | N11 Housing + phone | in progress | 14 new, see section below |
 | 20 | N12 Admin + driving | todo | |
 | 21 | N13 Language | todo | |
 | 22 | N14 Cities + tax | todo | |
@@ -283,3 +283,10 @@ Batch 14 follow-ups:
 - Ids: 548 PKV cost by age · 549 Chancenkarte insurance · 550 student insurance · 551 Pflegeversicherung · 552 car insurance · 553 BU · 554 116117 · 555 pharmacies · 556 ar/tr/fr-speaking doctors · 557 Kinderarzt · 558 hospital stay · 559 baby paperwork · 560 Elterngeld · 561 Kinderzuschlag · 562 school enrolment · 563 divorce
 - Follow-ups: #98/#102 outdated Kindergeld/KiZ figures (U-batch); Pflege childless surcharge 0.9 confirm on BMG page; emergency-care reform start date + €15 emergency charge; U10 start; Kindergeld 2027 rise (if passed retroactively → update 98, 559, 561); Basistarif 2027 cap.
 - **Batch 18 DONE 2026-12-23.**
+
+## Batch 19 (N11 Housing + phone): started 2026-12-23
+- [x] topics.json (14: HOU-02…14, TEL-01; 80 translations; HOU-11 rent table in all 15 locales). HOU-01 = existing #404 pillar. **TEL-02 dropped**: duplicate of #72 (temporary SIM on arrival).
+- [x] WRITER-TASK.md + TRANSLATOR-TASK.md
+- [ ] EN writers (Opus): W1 HOU-02/03/12 · W2 HOU-04/06/10 · W3 HOU-05/09 + TEL-01 · W4 HOU-07/08/13 · W5 HOU-11/14 — running
+- [ ] translations 80 (Sonnet, label b19t-N)
+- [ ] number check · extra-sources.txt HTTP check · translation-plan · gen20-validate · check-links · slug check · insert · render · commit · link-targets
