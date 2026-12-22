@@ -26,7 +26,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 15 | N7 Jobs + applications | done 2026-12-22 | ids 500–515 |
 | 16 | N8 Applications + study | done 2026-12-22 | ids 516–531 |
 | 17 | N9 Money | done 2026-12-23 | ids 532–547 |
-| 18 | N10 Insurance, health, family | todo | |
+| 18 | N10 Insurance, health, family | in progress | 16 new, see section below |
 | 19 | N11 Housing + phone | todo | |
 | 20 | N12 Admin + driving | todo | |
 | 21 | N13 Language | todo | |
@@ -268,3 +268,10 @@ Batch 14 follow-ups:
 - **Batch 17 DONE 2026-12-23.**
 
 - 2026-12-22: owner upgraded Supabase compute Nano → Micro after a Disk IO budget warning email. DB healthy after restart (light count query 316 ms). Open proposal (owner not yet answered): lighten admin article list select(*) and article-page full-translations reads.
+
+## Batch 18 (N10 Insurance, health, family): started 2026-12-23
+- [x] topics.json (16: INS-01/02/03/05/06/07, HEA-02…06, FAM-01…05; 85 translations). **INS-04 dropped**: duplicate of #255 (travel/incoming insurance for the visa).
+- [x] WRITER-TASK.md + TRANSLATOR-TASK.md
+- [ ] EN writers (Opus): W1 INS-01/05/07 · W2 INS-02/03/06 · W3 HEA-02/03/06 · W4 HEA-04/05 · W5 FAM-01/02/03 · W6 FAM-04/05 — running
+- [ ] translations 85 (Sonnet, label b18t-N)
+- [ ] number check · extra-sources.txt HTTP check · translation-plan · gen20-validate · check-links · slug check · insert · render · commit · link-targets
