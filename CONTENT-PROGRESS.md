@@ -23,7 +23,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 12 | N5 Professions B | done 2026-12-22 | ids 462–478 |
 | 13 | U6 | done 2026-12-22 | 20 upgrades (178 locale versions) |
 | 14 | N6 Ausbildung | done 2026-12-22 | ids 479–499 |
-| 15 | N7 Jobs + applications | todo | |
+| 15 | N7 Jobs + applications | in progress | 16 new, see section below |
 | 16 | N8 Applications + study | todo | |
 | 17 | N9 Money | todo | |
 | 18 | N10 Insurance, health, family | todo | |
@@ -214,3 +214,12 @@ Batch 14 follow-ups:
 - €992 funds benchmark: 30th BAföG amendment (Drs. 21/8405, housing €380→€440 from SS 2027) not yet passed as of Nov 2026 — recheck in 2027 and update #479–499 + visa articles.
 - Metal/electrical 2026/27 pay round result; Bau training pay after 31 Mar 2027; Berlin SHK new rates (from 1 Sep 2026, not yet in Tarifregister).
 - Add b14/extra-sources.txt URLs to official-sources.json.
+
+## Batch 15 = N7 Jobs + applications (started 2026-12-22)
+
+- topics.json: 16 topics (JOB-02…05, 07, 08, 10…14, APP-02…06), audience global; locales per CONTENT-MAP-600 → 120 translations. Slug check: 0 collisions (max id 499).
+- Overlaps handled in WRITER-TASK: link #19/#27/#406 (CV, Anschreiben, Bewerbung), #28/#62 (Minijob, student jobs), #242 (lost job permit side), #105/#106/#99 (trainee leave), #420 (job offer/§81a).
+- UPGRADE-BRIEF updated: Batch 14 ids 479–499, §20 job search 18 months, BAföG reform pending.
+- [ ] EN 16 — Opus writers: W1 JOB-02/03/04, W2 JOB-05/07/12, W3 JOB-08/10/11, W4 JOB-13/14, W5 APP-02/03/04, W6 APP-05/06
+- [ ] translations 120 (Sonnet, label b15t-N)
+- [ ] number-check · extra-sources.txt + HTTP check · translation-plan · gen20-validate · check-links · slug check · gen20-insert · render · commit · build-link-targets + commit
