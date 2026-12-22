@@ -25,7 +25,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 14 | N6 Ausbildung | done 2026-12-22 | ids 479–499 |
 | 15 | N7 Jobs + applications | done 2026-12-22 | ids 500–515 |
 | 16 | N8 Applications + study | done 2026-12-22 | ids 516–531 |
-| 17 | N9 Money | in progress | 16 new, see section below |
+| 17 | N9 Money | done 2026-12-23 | ids 532–547 |
 | 18 | N10 Insurance, health, family | todo | |
 | 19 | N11 Housing + phone | todo | |
 | 20 | N12 Admin + driving | todo | |
@@ -254,6 +254,17 @@ Batch 14 follow-ups:
 ## Batch 17 (N9 Money): started 2026-12-22
 - [x] topics.json: 16 topics (MON-01…14, MON-17/18), audience global, 64 translations; slug check 0 collisions
 - [x] WRITER-TASK.md (money/banking/pension overlap list; GeldTransFair, Bundesbank AWV, ZKG, SGB VI §210) + TRANSLATOR-TASK.md
-- [ ] EN writers (Opus): W1 MON-01/02/03 · W2 MON-04/05/06 · W3 MON-07/08 · W4 MON-09/10/11 · W5 MON-12/17/18 · W6 MON-13/14
-- [ ] translations 64 (Sonnet, label b17t-N)
-- [ ] number check · extra-sources.txt HTTP check · translation-plan · gen20-validate · check-links · insert · render · commit · link-targets
+- [x] EN writers (Opus): W3 MON-07/08 DONE · W2 MON-04/05/06 DONE · W4 MON-09/10/11 DONE · W6 MON-13/14 DONE · W1 MON-01/02/03 DONE · W5 MON-12/17/18 DONE (all 16 EN done)
+  - MON-12: Auswärtiges Amt dropped its provider list in 2022 (article says so). MON-18: brief’s “2023 ruling” did not exist → uses BGH 30.06.2020 XI ZR 119/19. MON-17: comdirect terms + bunq German IBAN only partly verified (hedged).
+  - MON-01/03 cite remittanceprices.worldbank.org corridor pages (403 to curl, load in a browser) → expect HTTP-check 403, acceptable. Nigeria "from 1 May 2026" circular date from press only.
+  - MON-14 (verified on DRV/§210): brief was wrong — Turkey/Morocco/Tunisia nationals are NOT excluded from Beitragserstattung; India/USA/Canada/Philippines/Albania only with <60 months. Rentenwert €42.52 from 1 Jul 2026. Recheck the article 416/426 refund wording if needed (writer says consistent).
+  - MON-10 Ria: ria sites 403 to fetches → no Ria links, Ria facts hedged from search; recheck when possible. Algeria rates/customs from press (bank-of-algeria.dz TLS error).
+  - BRIEF FIX 2026-12-22: AWV reporting threshold is €50,000 since 1 Jan 2025 (was €12,500), verified on bundesbank.de; writers W1/W2/W4 told. geldtransfair.de offline, do not cite; outage sentences removed from MON-07/08.
+  - FOLLOW-UP: check older articles 22, 162, 187 for the old €12,500 AWV figure.
+- [x] translations 64 (Sonnet, b17t-1..27) DONE, all number-checked (MON-18 ur: word-form 8 → digit)
+- [x] number check · extra-sources (60 URLs; non-200 accepted: worldbank corridor DE/TR + DE/NG 403, auswaertiges-amt sperrkonto 400 (Enodia check; loaded in browser by writer), revolut news 403, bsp.gov.ph 403, bi.go.id timeout) · translation-plan 0 missing · validate 16/16, 80 files · check-links 0 · slugs 0 collisions · insert ids 532–547 · render ok 80 · commit · link-targets
+- Ids: 532 Turkey · 533 Egypt · 534 Nigeria · 535 Tunisia · 536 Algeria · 537 Philippines · 538 Bangladesh · 539 Indonesia · 540 Western Union · 541 Ria · 542 Remitly · 543 blocked-account providers · 544 pension explained · 545 pension refund · 546 online banks · 547 Basiskonto
+- Follow-ups: Nigeria CBN circular effective date (press only); comdirect conditions + bunq German IBAN; India TCS rate; P-Konto allowance (not stated); re-check articles 22/162/187 for old €12,500 AWV figure.
+- **Batch 17 DONE 2026-12-23.**
+
+- 2026-12-22: owner upgraded Supabase compute Nano → Micro after a Disk IO budget warning email. DB healthy after restart (light count query 316 ms). Open proposal (owner not yet answered): lighten admin article list select(*) and article-page full-translations reads.
