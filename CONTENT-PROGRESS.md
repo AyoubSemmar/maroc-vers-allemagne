@@ -48,6 +48,18 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 - [x] Hub EN written (57-char title, 54 country rows, 7 FAQs, check-links clean). [ ] 14 translations (5 agents launched).
 - [ ] **APS correctness fix** (found by hub writer, verified by web search: APS = China, India, Vietnam, Mongolia ONLY): #178 "APS Pakistan" (328 impr) rewritten to answer "not needed — what to do instead"; APS claims removed from kept pages #218 Pakistan & #216 Egypt. Output `scripts/out/map/b1/aps-fix/upgrades/aps.json` → apply with `node scripts/content/apply-upgrade.cjs scripts/out/map/b1/aps-fix`. (Bangladesh/Indonesia/Ghana/Thailand/Taiwan pages with the same false claim get hidden by the hub merge.) Also: APS India (#152) should mention the 70% Class XII rule from WS 2026/27 — do in U-batch.
 
+## Later-batch notes
+- #127 Deutschlandticket title still says €58 → €63 (2026) / €66.80 from Jan 2027 — fix in its U-batch.
+- Rundfunkbeitrag: KEF recommended €18.64 from 2027, not yet adopted — recheck.
+
+## Batch 4 = N1 pillars + Morocco (started 2026-12-22)
+- Topics: `scripts/out/map/b4/topics.json` (14: CIT-01, HOU-01, JOB-01, APP-01, LNG-01, CTY-01, AUS-01 → 15 loc; VIS-04, VIS-05, ADM-09, ADM-14, DRV-03, DRV-05, MON-16 → ar/fr/en/de)
+- [x] EN sources — all 14 written (6 Opus writers). Translations: 23 Sonnet agents (scratch b4t-*)
+- [x] Translations (Sonnet) — 133 files; numbers cross-checked vs EN for every file
+- [x] validate 14/14 → check-links 0 problems → inserted ids 403–416 with Pexels images → renders 200 (15 spot checks) → committed
+- Fix applied pre-insert: #412 "honorary consuls e.g. Munich" → Tutzing (Bavaria), per AA list (browser-checked).
+- **Batch 4 DONE 2026-12-22.** Next: Batch 5 per CONTENT-MAP-600.md / U2 upgrades.
+
 ## Batch 3 = U1 — DONE 2026-12-22 (20 upgrades, 33 apostille fixes, 4 merges, #224 +3 loc)
 - Upgrade queue (live, not yet GEO v2, by impressions): `scripts/out/map/u-queue.json` (244). U1 = first 20: 131, 50, 49, 43, 84, 27, 111, 47, 200, 105, 34, 92, 189, 19, 148, 78, 101, 88, 103, 93 (all Arabic-base; 18×12 loc, #101/#88 ×4 loc).
 - Brief: `scripts/out/map/UPGRADE-BRIEF.md`; sources dumped by `scripts/content/dump-article.cjs` → scripts/out/map/src/; link targets `scripts/out/map/link-targets.tsv` (346 live).
