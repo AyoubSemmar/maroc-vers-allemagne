@@ -11,10 +11,10 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 |---|---|---|---|
 | 1 | Setup + merges | in progress | |
 | 2 | N-Diaspora (Ramadan deadline: live by mid-Jan 2027) | todo | |
-| 3 | U1 striking-distance 1–20 | todo | |
-| 4 | N1 Pillars + Morocco | todo | |
-| 5 | U2 | todo | |
-| 6 | N2 Turkey + India + core visa | todo | |
+| 3 | U1 striking-distance 1–20 | done 2026-12-22 | |
+| 4 | N1 Pillars + Morocco | done 2026-12-22 | ids 403–416 |
+| 5 | U2 | done 2026-12-22 | 20 upgrades, commit 25f67c8 |
+| 6 | N2 Turkey + India + core visa | done 2026-12-22 | ids 417–429 |
 | 7 | U3 | todo | |
 | 8 | N3 Visa + citizenship | todo | |
 | 9 | U4 | todo | |
@@ -53,7 +53,17 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 - #199 Brutto/Netto: 2027 tax allowance (€12,564 plan) awaited Bundestag/Bundesrat on 18 Dec 2026 — refresh #199 once decided.
 - Rundfunkbeitrag: KEF recommended €18.64 from 2027, not yet adopted — recheck.
 
-## Batch 5 = U2 (started 2026-12-22)
+## Batch 6 = N2 Turkey + India + core visa (started 2026-12-22)
+- Topics: `scripts/out/map/b6/topics.json` (13): VIS-01, VIS-02, JOB-06 → ar,fr,en,de,es,tr,hi,ur (global); VIS-03 → ar,fr,en,de,es,tr,ur (global); VIS-06, VIS-12, ADM-10, CIT-09, DRV-04, MON-15 → tr,en,de (audience turkey, EN base); VIS-08, LNG-02 → hi,en,de (india); VIS-09 → ur,en,de (pakistan). 58 files total.
+- Common writer task: `scripts/out/map/b6/WRITER-TASK.md`. Writers (Opus): W1 VIS-01/02, W2 VIS-03/JOB-06, W3 VIS-06/12/ADM-10, W4 CIT-09/DRV-04/MON-15, W5 VIS-08/09/LNG-02.
+- [x] EN sources → b6/articles/<slug>/en.json — 13/13 done. New official URLs checked (browser / check-links live) → b6/extra-sources.txt (32 URLs; Goethe India, tuerkei.diplo.de iDATA €39.92, EEAS cascade, FeV Anlage 11 — Turkey NOT listed).
+- [x] Translations (Sonnet) — 45 files, 16 agents; numbers cross-checked vs EN for every file (only formatting/ordinal false positives)
+- [x] translation-plan 0 missing → validate 13/13 (58 files) → check-links 0 problems → inserted **ids 417–429** with Pexels images → renders OK (13 locale spot checks + en for 3) → link-targets.tsv rebuilt (369 live) → committed
+- New ids: 417 visa fees, 418 D-visa checklist, 419 Schengen visit visa, 420 job offer/invitation myth, 421 iDATA, 422 Turkish citizens visa/green passport, 423 Turkish consulates, 424 Turks & citizenship/Mavi Kart, 425 Turkish licence, 426 German pension in Turkey, 427 work visa India, 428 work visa Pakistan, 429 Goethe India.
+- Follow-ups: konsolosluk.gov.tr deep links (#423) show the consulate selected in the visitor's session; recheck #423 military-service amount after 1 Jan 2027.
+- **Batch 6 DONE 2026-12-22.** Next: Batch 7 = U3 (striking-distance queue items 41–60).
+
+## Batch 5 = U2 (started 2026-12-22) — DONE
 - Queue items 21–40 (u-queue.json): 211, 94, 368, 134, 82, 174, 97, 81, 90, 124, 58, 387, 86, 199, 37, 141, 208, 29, 46, 48 (all Arabic-base; 134/387/86 = ar/fr/en/de; 368/97/46 = 15 loc; rest 12 loc). Sources dumped to scripts/out/map/src/.
 - link-targets.tsv regenerated (356 live, adds 403–416, drops merged 7/32/143/196): `node scripts/content/build-link-targets.cjs`. UPGRADE-BRIEF known facts + new pillar ids updated.
 - [x] EN upgrades — all 20 done (A 94/86/90/199, B 368/37/141/46, C 82/81/174/29, D 211/58/124/97, E 134/387/208/48) → scripts/out/map/u2/<id>/en.json. #387 keeps one commercial link to madeingermany.ma (as before) — owner may remove.
