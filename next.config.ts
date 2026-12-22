@@ -1,7 +1,18 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from 'next-intl/plugin';
+import mergedArticles from './lib/merged-articles.json';
 
 const withNextIntl = createNextIntlPlugin('./i18n/request.ts');
+
+// Duplicate/thin articles merged into a stronger twin (CONTENT-MAP-600.md,
+// scripts/content/merge-articles.cjs): 301 every locale of the old id to the
+// same locale of the winner. Losers are also hidden in the DB (_meta.locales=[]).
+const LOCALE_RE = 'ar|fr|en|de|es|tr|fa|pt|ru|hi|ur|zh|uk|sq|id';
+const mergedRedirects = Object.entries(mergedArticles as Record<string, number>).map(([from, to]) => ({
+  source: `/:locale(${LOCALE_RE})/articles/${from}`,
+  destination: `/:locale/articles/${to}`,
+  permanent: true,
+}));
 
 const nextConfig: NextConfig = {
   experimental: {
@@ -19,6 +30,7 @@ const nextConfig: NextConfig = {
     return [
       { source: '/nl', destination: '/en', permanent: true },
       { source: '/nl/:path*', destination: '/en/:path*', permanent: true },
+      ...mergedRedirects,
     ]
   },
   // Security headers applied to every response.
