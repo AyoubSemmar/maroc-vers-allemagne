@@ -87,8 +87,13 @@ function mergeLocale(cur, up) {
     if (base === 'en' && tr.en && tr.en.content) { console.log(`  #${id} AMBIGUOUS (non-Arabic base AND translations.en) — skipped`); fail++; continue; }
     const patch = { translations: { ...tr } };
     const touched = [];
+    const added = [];
     for (const [loc, upLoc] of Object.entries(up.locales || {})) {
-      if (!metaLocs.includes(loc)) continue;
+      if (!metaLocs.includes(loc)) {
+        // New locale: only with "addLocales": true in the upgrade entry, and only a complete translation.
+        if (!up.addLocales || loc === base || !(upLoc.title && upLoc.summary && upLoc.content && Array.isArray(upLoc.faqsReplace))) continue;
+        added.push(loc);
+      }
       if (loc === base) {
         const m = mergeLocale({ title: row.title, summary: row.summary, content: row.content, faqs: row.faqs }, upLoc);
         Object.assign(patch, { title: m.title, summary: m.summary, content: m.content, faqs: m.faqs });
@@ -98,6 +103,10 @@ function mergeLocale(cur, up) {
         patch.translations[loc] = mergeLocale({ title: cur.title, summary: cur.summary, content: cur.content, faqs: cur.faqs }, upLoc);
         touched.push(loc);
       }
+    }
+    if (added.length) {
+      patch.translations._meta = { ...(tr._meta || {}), locales: [...metaLocs, ...added] };
+      touched.push('+' + added.join('+'));
     }
     if (up.date) patch.date = up.date;
     if (DRY) { console.log(`  #${id} [dry] base=${base} would touch [${touched.join(',')}]`); ok++; continue; }
