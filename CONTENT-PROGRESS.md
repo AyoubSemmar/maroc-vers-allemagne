@@ -19,8 +19,8 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 8 | N3 Visa + citizenship | done 2026-12-22 | ids 430–443 |
 | 9 | U4 | done 2026-12-22 | 20 upgrades |
 | 10 | N4 Professions A | done 2026-12-22 | ids 444–461 |
-| 11 | U5 | in progress | 20 upgrades, see section below |
-| 12 | N5 Professions B | todo | |
+| 11 | U5 | done 2026-12-22 | 20 upgrades (132 locale versions) |
+| 12 | N5 Professions B | in progress | 17 new, see section below |
 | 13 | U6 | todo | |
 | 14 | N6 Ausbildung | todo | |
 | 15 | N7 Jobs + applications | todo | |
@@ -154,6 +154,12 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 - Next 20 not-yet-upgraded ids from u-queue (items ~81–101): 167, 10, 60, 328, 31, 165, 258, 235, 371, 247, 331, 152, 41, 56, 314, 306, 279, 132, 375, 156. Sources dumped to scripts/out/map/src/. 112 translations (60/31/165/41 = 11 loc; 235/56/156 = 14 loc; 10/258/132 = ar,fr,de; 167/152 = hi,de; 328 fa,de; 331 ru,de; 314 tr,de; 279 es,de; 375 ar,de; 371/247/306 = de).
 - UPGRADE-BRIEF now lists professions 444–461. Translator task: u5/TRANSLATOR-TASK.md.
 - Writers (Opus): W1 167/152/10/60, W2 235/258/247/279 (247 Italy = EU, fix honestly), W3 328/371/331/314, W4 306/375/165/156, W5 31/41/56/132.
-- [ ] EN 20/20
-- [ ] Translations (Sonnet)
+- [x] EN 20/20 — 31/41/56/132 (W5; 31: 2027 contribution values verified, childless care surcharge 0.6→0.9 pts passed Bundesrat 18 Dec 2026 per TK → FOLLOW-UP update #118 accordingly; BMF: employers use 2026 wage-tax formulas in Jan 2027; 41: Rundfunkbeitrag collected quarterly €55.08, payee check since 9 Oct 2025; 56: digital TestDaF structure, €29 combined certificate; 132: invented mosques/addresses removed, only site-verified mosques kept, IZH Hamburg banned July 2024). Earlier: 167/152/10/60 (W1; big corrections: APS does NOT exist for Morocco (old #10 said it did), APS fee ₹18,000 not €100, APS since 1 Nov 2022, anabin has no "H" class, ZAB €208, TUM non-EU fees, DAAD doctoral ~€1,300). #60 DAAD interim link removed (durable wording). FOLLOW-UP Jan 2027: remove DAAD outage notes from #60 once daad.de is back; recheck DAAD entries in official-sources.json. Done: 235/258/247/279 (W2; Rome embassy handles all Italy visas, Milan CG none; Tunis: all docs need German translation, Germany-only blocked accounts; Lima: in-person, Peruvian apostilles accepted; 235: student applicant visa §17, Consular Services Portal). Done: 306/375/165/156 (W4; Chancenkarte points table corrected vs §20b annex, Manila/Beirut specifics; 165 B1 not A1–A2, fee €109 §44a AufenthV; 156 skilled-worker NE after 3 years not 4, fees per §§44/45 AufenthV). Done: 328/371/331/314 (W3; all share the official §20b Anlage points table; Iran: embassy in restricted mode, TLS waiting lists, EU sanctions reimposed Sept 2025; Russia: St Petersburg CG closed 18 Sept 2026, Russian bank accounts no longer accepted, Goethe stopped in Russia 13 Sept 2026; Ethiopia: documents cannot be legalised, verification ≥6 months; Turkey: invented points table replaced, iDATA only provider). Add gesetze-im-internet.de/aufenthg_2004/anlage.html to official-sources.json.
+- [ ] Translations (Sonnet) — launched u5t-1…5 (167/152 hi,de; 10 ar,fr,de + 60 ar; 60 fr,de,es / tr,fa,pt / ru,hi,ur,zh); u5t-6…18 (306 de; 375 ar,de; 247 de; 258 fr,ar,de; 279 es,de; 165 ×11; 156 ×14; 235 ×14); u5t-19/20 (328 fa,de; 331 ru,de; 314 tr,de; 371 de); u5t-21…31 (31 ×11, 41 ×11, 56 ×14, 132 ar,fr,de).
+- [x] 112 translations, all number-checked (41 ar/fa "15th" written as a word = false positive)
+- [x] verify-upgrade-dir 20/20 OK
+- [x] URLs: 35 extra (u5/extra-urls.txt); 18 non-diplo HTTP 200; 17 diplo.de verified in built-in browser (correct page titles)
+- [x] build u5-batch11.json → apply --dry → apply: ok=20 fail=0; build file in u5/applied
+- [x] render: 132/132 OK on localhost
+- **Batch 11 DONE 2026-12-22.** Next: Batch 12 = N5 Professions B.
 - [ ] numcheck → verify-upgrade-dir → URL check → build-upgrade-from-dir (outName .json) → apply --dry → apply → render → commit
