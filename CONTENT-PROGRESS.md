@@ -28,7 +28,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 17 | N9 Money | done 2026-12-23 | ids 532–547 |
 | 18 | N10 Insurance, health, family | done 2026-12-23 | ids 548–563 |
 | 19 | N11 Housing + phone | done 2026-12-23 | ids 564–577 |
-| 20 | N12 Admin + driving | todo | |
+| 20 | N12 Admin + driving | in progress | 14 new, see section below |
 | 21 | N13 Language | todo | |
 | 22 | N14 Cities + tax | todo | |
 | 23–24 | R1–R2 Chancenkarte-from-X | todo | |
@@ -299,3 +299,10 @@ Batch 14 follow-ups:
 - Ids: 564 WG-Gesucht/ImmoScout24 · 565 rental scams · 566 Kaution · 567 Nebenkosten · 568 Mietvertrag · 569 WBS · 570 Wohngeld · 571 electricity/gas · 572 moving out · 573 rent prices by city (15 loc) · 574 Anmeldung without apartment · 575 Mietschuldenfreiheitsbescheinigung · 576 tenant rights/Mieterverein · 577 phone contract without Schufa
 - Follow-ups: CO2 price 2027 (BEHG Bundesrat stage) for 567; tenancy reform of 17.12.2026 in-force date (568/576); Berlin Kappungsgrenze 15% to 10.05.2028; HOU-11 chart-read BBSR values → replace with exact BBSR table if published; Wohngeld 2027 details (only buergergeld.org source) → confirm on BMWSB.
 - **Batch 19 DONE 2026-12-23.**
+
+## Batch 20 (N12 Admin + driving): started 2026-12-23
+- [x] topics.json (14: ADM-01/02/03/04/05/07/08/11/12/13, DRV-01/02/06/07; 80 translations; DRV-01 in all 15 locales, DRV-02 in ar/tr/ru/uk/fa/de). ADM-06/09/10 and DRV-03/04/05 already exist (#402, 412, 423, 414, 425, 415).
+- [x] WRITER-TASK.md + TRANSLATOR-TASK.md (+ Batch 19 lessons: no "Term (*Term*)", no German self-gloss in de, word-numbers → digits)
+- [ ] EN writers (Opus): W1 ADM-01/02/05 · W2 ADM-03/04/11 · W3 ADM-07/08/13 · W4 ADM-12 + DRV-06/07 · W5 DRV-01/02 — running
+- [ ] translations 80 (Sonnet, label b20t-N)
+- [ ] number check · extra-sources.txt HTTP check · translation-plan · gen20-validate · check-links · slug check · insert · render · commit · link-targets
