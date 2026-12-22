@@ -25,7 +25,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 14 | N6 Ausbildung | done 2026-12-22 | ids 479–499 |
 | 15 | N7 Jobs + applications | done 2026-12-22 | ids 500–515 |
 | 16 | N8 Applications + study | done 2026-12-22 | ids 516–531 |
-| 17 | N9 Money | todo | |
+| 17 | N9 Money | in progress | 16 new, see section below |
 | 18 | N10 Insurance, health, family | todo | |
 | 19 | N11 Housing + phone | todo | |
 | 20 | N12 Admin + driving | todo | |
@@ -250,3 +250,10 @@ Batch 14 follow-ups:
 - FOLLOW-UPS: recheck DAAD rates/deadlines when daad.de is back (#528, #530); TMSnat dates (#524); semester ticket €40.08 from WS 2027/28 (#522/#523); APS India fee (#522); #152 APS date fix.
 
 **Batch 16 DONE 2026-12-22.**
+
+## Batch 17 (N9 Money): started 2026-12-22
+- [x] topics.json: 16 topics (MON-01…14, MON-17/18), audience global, 64 translations; slug check 0 collisions
+- [x] WRITER-TASK.md (money/banking/pension overlap list; GeldTransFair, Bundesbank AWV, ZKG, SGB VI §210) + TRANSLATOR-TASK.md
+- [ ] EN writers (Opus): W1 MON-01/02/03 · W2 MON-04/05/06 · W3 MON-07/08 · W4 MON-09/10/11 · W5 MON-12/17/18 · W6 MON-13/14
+- [ ] translations 64 (Sonnet, label b17t-N)
+- [ ] number check · extra-sources.txt HTTP check · translation-plan · gen20-validate · check-links · insert · render · commit · link-targets
