@@ -26,7 +26,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 15 | N7 Jobs + applications | done 2026-12-22 | ids 500–515 |
 | 16 | N8 Applications + study | done 2026-12-22 | ids 516–531 |
 | 17 | N9 Money | done 2026-12-23 | ids 532–547 |
-| 18 | N10 Insurance, health, family | in progress | 16 new, see section below |
+| 18 | N10 Insurance, health, family | done 2026-12-23 | ids 548–563 |
 | 19 | N11 Housing + phone | todo | |
 | 20 | N12 Admin + driving | todo | |
 | 21 | N13 Language | todo | |
@@ -264,7 +264,7 @@ Batch 14 follow-ups:
 - [x] translations 64 (Sonnet, b17t-1..27) DONE, all number-checked (MON-18 ur: word-form 8 → digit)
 - [x] number check · extra-sources (60 URLs; non-200 accepted: worldbank corridor DE/TR + DE/NG 403, auswaertiges-amt sperrkonto 400 (Enodia check; loaded in browser by writer), revolut news 403, bsp.gov.ph 403, bi.go.id timeout) · translation-plan 0 missing · validate 16/16, 80 files · check-links 0 · slugs 0 collisions · insert ids 532–547 · render ok 80 · commit · link-targets
 - Ids: 532 Turkey · 533 Egypt · 534 Nigeria · 535 Tunisia · 536 Algeria · 537 Philippines · 538 Bangladesh · 539 Indonesia · 540 Western Union · 541 Ria · 542 Remitly · 543 blocked-account providers · 544 pension explained · 545 pension refund · 546 online banks · 547 Basiskonto
-- Follow-ups: Nigeria CBN circular effective date (press only); comdirect conditions + bunq German IBAN; India TCS rate; P-Konto allowance (not stated); re-check articles 22/162/187 for old €12,500 AWV figure.
+- Follow-ups: Nigeria CBN circular effective date (press only); comdirect conditions + bunq German IBAN; India TCS rate; P-Konto allowance (not stated); ~~re-check articles 22/162/187 for old €12,500 AWV figure~~ checked 2026-12-23 (all locales): no €12,500 anywhere, nothing to fix.
 - **Batch 17 DONE 2026-12-23.**
 
 - 2026-12-22: owner upgraded Supabase compute Nano → Micro after a Disk IO budget warning email. DB healthy after restart (light count query 316 ms). Open proposal (owner not yet answered): lighten admin article list select(*) and article-page full-translations reads.
@@ -272,6 +272,14 @@ Batch 14 follow-ups:
 ## Batch 18 (N10 Insurance, health, family): started 2026-12-23
 - [x] topics.json (16: INS-01/02/03/05/06/07, HEA-02…06, FAM-01…05; 85 translations). **INS-04 dropped**: duplicate of #255 (travel/incoming insurance for the visa).
 - [x] WRITER-TASK.md + TRANSLATOR-TASK.md
-- [ ] EN writers (Opus): W1 INS-01/05/07 · W2 INS-02/03/06 · W3 HEA-02/03/06 · W4 HEA-04/05 · W5 FAM-01/02/03 · W6 FAM-04/05 — running
-- [ ] translations 85 (Sonnet, label b18t-N)
-- [ ] number check · extra-sources.txt HTTP check · translation-plan · gen20-validate · check-links · slug check · insert · render · commit · link-targets
+- [x] EN writers (Opus): W1 INS-01/05/07 · W2 INS-02/03/06 · W3 HEA-02/03/06 · W4 HEA-04/05 · W1 INS-01/05/07 DONE · W3 HEA-02/03/06 DONE · W4 HEA-04/05 DONE · W5 FAM-01/02/03 DONE · W6 FAM-04/05 DONE · W2 INS-02/03/06 DONE
+  - INS-03: 14-semester limit abolished 2020 (now: end of semester you turn 30); 2027 student GKV €142.96 / €150.66. INS-06: SF ½ start only with an EEA-equivalent licence; no official newcomer price table (sourced data points only).
+  - INS-05: Pflegegeld abroad (non-EU) 8 weeks/yr (§34 SGB XI), not 6; childless surcharge 0.9 pts from 2027 per press + reform passed 18.12.2026. INS-01: PKV age table = illustrative bands anchored on Finanztest 3/2025; JAEG 2027 €84,150.
+  - FAM-05: hedged Moroccan/Turkish recognition of German divorces and Hague-convention status (lawyer to confirm). FAM-04: Berlin waiting figure from press via parliamentary question.
+  - FAM-01: child permit deadline is 6 months (§81(2) AufenthG), not 3 as in my brief. Kindergeld stays €259 in 2027 (rise to €267 not passed, Bundesregierung 18.12.2026); KiZ max €304 from 1.1.2027. HEA-05: new U10 (G-BA 20.08.2026, expected ~mid-2027); Kinderkrankengeld back to 10 days in 2027.
+  - FOLLOW-UP (U-batch): #98 (Kindergeld €255) and #102 (KiZ €292, one-week registration duty put on parents) have outdated figures.
+- [x] translations 85 (Sonnet, b18t-1..35) DONE, all number-checked. Fixes: FAM-04 de title, FAM-01 uk title + ar thousands dots→commas, FAM-05 ar / INS-05 es / INS-07 de,tr word-numbers→digits. Accepted wording: HEA-02 "24/7" as "around the clock", INS-05 ar "السبعينيات".
+- [x] number check · extra-sources (68 URLs; only 116117-termine.de 403 bot-block, accepted) · translation-plan 0 missing · validate 16/16, 101 files · check-links 0 · slugs 0 · insert ids 548–563 · render ok 101 · commit · link-targets
+- Ids: 548 PKV cost by age · 549 Chancenkarte insurance · 550 student insurance · 551 Pflegeversicherung · 552 car insurance · 553 BU · 554 116117 · 555 pharmacies · 556 ar/tr/fr-speaking doctors · 557 Kinderarzt · 558 hospital stay · 559 baby paperwork · 560 Elterngeld · 561 Kinderzuschlag · 562 school enrolment · 563 divorce
+- Follow-ups: #98/#102 outdated Kindergeld/KiZ figures (U-batch); Pflege childless surcharge 0.9 confirm on BMG page; emergency-care reform start date + €15 emergency charge; U10 start; Kindergeld 2027 rise (if passed retroactively → update 98, 559, 561); Basistarif 2027 cap.
+- **Batch 18 DONE 2026-12-23.**
