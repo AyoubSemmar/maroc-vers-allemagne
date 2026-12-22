@@ -22,7 +22,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 11 | U5 | done 2026-12-22 | 20 upgrades (132 locale versions) |
 | 12 | N5 Professions B | done 2026-12-22 | ids 462–478 |
 | 13 | U6 | done 2026-12-22 | 20 upgrades (178 locale versions) |
-| 14 | N6 Ausbildung | todo | |
+| 14 | N6 Ausbildung | in progress | 21 new, see section below |
 | 15 | N7 Jobs + applications | todo | |
 | 16 | N8 Applications + study | todo | |
 | 17 | N9 Money | todo | |
@@ -195,3 +195,12 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 - FOLLOW-UPS from U6: #257 nearly duplicates #63 (post-graduation job-seeker permit) — consider merge; #145 title is outdated (six-month job-seeker visa abolished → Chancenkarte); Brazil Blue Card page lists €47,790 for 2027 new graduates (odd) — recheck when BMI publishes.
 - [x] verify-upgrade-dir 20/20 · build u6-batch13.json (0 warnings) · apply --dry ok=20 · apply ok=20 · render 178/178 OK
 - **Batch 13 DONE 2026-12-22.** Next: Batch 14 (N6 Ausbildung, AUS-02…22, 21 new).
+
+## Batch 14 = N6 Ausbildung (started 2026-12-22)
+
+- topics.json: 21 topics AUS-02…22, category ausbildung, audience global. Locales: AUS-02 all 15; AUS-03 en/de/hi/ur; others Core (+hi AUS-12, +sq AUS-20, +hi/id AUS-22) → 116 translations. Slug check: 0 collisions (max id 478).
+- AUS-22 refocused on the new federal Pflegefachassistenz training (2027) because #469 already covers the Pflegehelfer job; profession-Ausbildung pages focus on training and link the salary pages (#303, #322, #342, #460, #469, #325, #455).
+- WRITER-TASK.md / TRANSLATOR-TASK.md written.
+- [ ] EN 21 — Opus writers launched: W1 AUS-02..05, W2 AUS-06..08, W3 AUS-09..11, W4 AUS-12/13/21/22, W5 AUS-14/15/16/18, W6 AUS-17/19/20
+- [ ] translations 116 (Sonnet, label b14t-N)
+- [ ] number-check · extra-sources.txt + HTTP/browser check · translation-plan · gen20-validate · check-links · slug check · gen20-insert · render · commit · build-link-targets + commit
