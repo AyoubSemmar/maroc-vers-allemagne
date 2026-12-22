@@ -14,7 +14,7 @@ GoGermany (www.gogermany.ma) helps people from Morocco, the Arab world, Turkey, 
 7. Define German terms on first use: *Ausländerbehörde (foreigners' office)*.
 8. **A worked example with real numbers** where the topic allows (costs, times, salaries).
 9. A short "Common mistakes" or "Tips" section where useful.
-10. Last line of the body: `*Reviewed December 2026 by Ayoub Semmar, GoGermany.*` (add one short clause on what to double-check if rules may change).
+10. Last line of the body: `*Reviewed December 2026 by Ayoub Semmar, GoGermany.*` (add one short clause on what to double-check if rules may change). **Translators: translate the sentence but keep the name exactly "Ayoub Semmar" in Latin letters in every language** (never أيوب سمّار / Аюб Семмар / अयूब सेमार) — it must match the author entity (LinkedIn, schema).
 
 Length: 1,400–2,200 words unless the task says otherwise. Tone: clear, warm, practical, respectful of every faith and culture; no hype, no filler, no "In conclusion". Markdown only.
 
