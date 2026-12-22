@@ -23,7 +23,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 12 | N5 Professions B | done 2026-12-22 | ids 462–478 |
 | 13 | U6 | done 2026-12-22 | 20 upgrades (178 locale versions) |
 | 14 | N6 Ausbildung | done 2026-12-22 | ids 479–499 |
-| 15 | N7 Jobs + applications | in progress | 16 new, see section below |
+| 15 | N7 Jobs + applications | done 2026-12-22 | ids 500–515 |
 | 16 | N8 Applications + study | todo | |
 | 17 | N9 Money | todo | |
 | 18 | N10 Insurance, health, family | todo | |
@@ -221,5 +221,16 @@ Batch 14 follow-ups:
 - Overlaps handled in WRITER-TASK: link #19/#27/#406 (CV, Anschreiben, Bewerbung), #28/#62 (Minijob, student jobs), #242 (lost job permit side), #105/#106/#99 (trainee leave), #420 (job offer/§81a).
 - UPGRADE-BRIEF updated: Batch 14 ids 479–499, §20 job search 18 months, BAföG reform pending.
 - [ ] EN 16 — Opus writers: W1 JOB-02/03/04, W2 JOB-05/07/12, W3 JOB-08/10/11, W4 JOB-13/14, W5 APP-02/03/04, W6 APP-05/06
-- [ ] translations 120 (Sonnet, label b15t-N)
+- EN W2 done (JOB-05 part-time — Midijob band €633.01–2,000 for 2027 (F-factor not yet published), §16b student work now a 140-day account with half-day/2.5-day lecture-week rules; JOB-07 EzB form version 02/2024 sections A–L; JOB-12 ArbZG — time-recording reform draft not passed). Brief wording "140 full / 280 half days" is slightly outdated → update UPGRADE-BRIEF.
+- EN W1 done (JOB-02 without German, JOB-03 visa sponsorship — §81a fee €411 confirmed in §47 AufenthV, JOB-04 without a degree — §6 BeschV experience route). 2027 Blue Card/§6 thresholds kept as "expected".
+- EN W4 done (JOB-13 ALG I vs Grundsicherungsgeld — Bürgergeld renamed by the Neue Grundsicherung reform, 2027 rate freeze €563 reported passed Bundesrat 18 Dec 2026 but not confirmed in BGBl; JOB-14 leave rights — Elterngeld reform and child-sick-days 10/20 vs 15/30 still open). FOLLOW-UP: recheck these in Jan 2027.
+- EN W5 done (APP-02 Lebenslauf examples nurse/engineer/Azubi/IT, APP-03 Anschreiben Ausbildung, APP-04 Anschreiben nursing incl. §16d(3) recognition partnership; all example people/employers invented and labelled).
+- EN W6 done (APP-05 applying in English, APP-06 Motivationsschreiben; uni-assist €75 first + €30 each further programme).
+- [x] translations 120/120 (Sonnet b15t-1..50), all number-checked (flags = written-out numbers/dates only). Fixed es/fr JOB-14 summaries ("up to" €1,800 / 3 years).
+- [x] translation-plan 0 missing · gen20-validate 16/16 topics, 136 files · check-links 0 problems
+- [x] DB outage 2026-12-22 ~15:05–16:20 UTC: project went UNHEALTHY after my slug-check query selected full `translations` for all rows on Nano compute. Owner approved restart; restarted via dashboard, back ~16:20 UTC, live pages OK. LESSON: never select full translations for many rows; use `.in("translations->_meta->>slug", slugs)`. Consider upgrading compute from Nano.
+- [x] slug check 0 collisions · gen20-insert ids 500–515 (16 created, all with images) · render 136/136 OK
+**Batch 15 DONE 2026-12-22.** Follow-ups: brutto-netto tool childless surcharge 0.6 vs 0.9 (task chip); recheck JOB-13 Grundsicherung €563 freeze, JOB-14 Elterngeld/child sick days, 2027 Blue Card + §6 BeschV thresholds, TV-Ärzte table in Jan 2027; update UPGRADE-BRIEF student-work wording (140-day account); add b15 extra-sources URLs to official-sources.json.
+- [x] EN W3 done (JOB-08 highest-paying — Entgeltatlas API medians as of 31 Dec 2025, TV-Ärzte/VKA June 2026 table from Haufe (unlinked); JOB-10 average salary — Destatis €4,851/month 2025, BA median €4,217; JOB-11 fake job offers — §296 SGB III €2,000 cap, §38 BeschV). NOTE: site brutto-netto tool still uses 0.6-pt childless surcharge; brief says 0.9 for 2027 → follow-up.
+- [x] extra-sources.txt: 33 URLs, all HTTP 200
 - [ ] number-check · extra-sources.txt + HTTP check · translation-plan · gen20-validate · check-links · slug check · gen20-insert · render · commit · build-link-targets + commit
