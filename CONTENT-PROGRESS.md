@@ -20,7 +20,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 9 | U4 | done 2026-12-22 | 20 upgrades |
 | 10 | N4 Professions A | done 2026-12-22 | ids 444–461 |
 | 11 | U5 | done 2026-12-22 | 20 upgrades (132 locale versions) |
-| 12 | N5 Professions B | in progress | 17 new, see section below |
+| 12 | N5 Professions B | done 2026-12-22 | ids 462–478 |
 | 13 | U6 | todo | |
 | 14 | N6 Ausbildung | todo | |
 | 15 | N7 Jobs + applications | todo | |
@@ -168,6 +168,13 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 
 - Dir: scripts/out/map/b12 (topics.json, WRITER-TASK.md incl. "Batch 12 specifics", TRANSLATOR-TASK.md). 17 topics PRO-19…35, slugs checked: 0 collisions (max id 461).
 - Locales: Core (ar fr en de es tr) for all; + hi for PRO-19/23/24/25/26/30/31; + id for PRO-26; + zh for PRO-31 → 94 translations.
-- [ ] EN 17 — writers launched: W1 PRO-19/20/21, W2 22/23/24, W3 25/26/27, W4 28/29/35, W5 30/31/32, W6 33/34
-- [ ] translations 94 (Sonnet, label b12t-N)
-- [ ] number-check · extra-sources.txt + HTTP/browser check · translation-plan · gen20-validate · check-links · slug check · gen20-insert · render · commit · build-link-targets + commit
+- [x] EN 17 — ALL DONE (W3 last: OTA/ATA — ATA-OTA-G, TVöD-P; Pflegehelfer — PflegeArbbV 7 minimums €16.95/18.26/21.58 from 1 Jul 2027, new federal Pflegefachassistenz training from 1 Jan 2027; OT — Ergotherapeutengesetz (path bearbthg), Engpass 2.7). Writers: W1 PRO-19/20/21, W2 22/23/24, W3 25/26/27, W4 28/29/35, W5 30/31/32, W6 33/34. DONE: W5 (chemist, postdoc — TV-L E13 €4,854.56–6,899.98 from 1 Mar 2027 per NRW table, WissZeitVG reform passed Bundestag 12 Nov 2026; pilot — Entgeltatlas codes 52313/52314), W6 (flight attendant — ver.di–BDLS aviation-security deal €18.01–25.90/h 2027; waiter — NRW DEHOGA-NGG 2027 rates, official Ausbildung name "Fachmann/Fachfrau für Restaurants und Veranstaltungsgastronomie"). FOLLOW-UP: Westbalkan quota — cabinet decided 25,000 from 2027 (BR-Drs. 636/26) but Bundesrat reportedly took it off the agenda → recheck in Jan 2027 and update #433.
+- W4 DONE (speech therapist — LogopG, Hamburg B2; psychologist — PsychThG §11 non-EU = Kenntnisprüfung only, Psychologe vs Psychotherapeut table; translator — JVEG §9 €93/h, §11 per-line rates, GDolmG, old Land oaths valid in court until 31 Dec 2027).
+- W2 DONE (PTA — own law PTAG 2020, not MTBG; ADA-ADEXA 2026 rates, 2027 table not yet published → FOLLOW-UP recheck; MTL/MTR — MTBG, TVöD VKA table valid to 31 Mar 2027; Engpass scores PTA 1.83, MTL 1.33, MTR 2.17).
+- W1 DONE (CNC — IG Metall Nov 2026 deal +2.0% from 1 May 2027, machining no longer a shortage occupation (score 1.8); solar — NAV §13 installer register, electrical trade minimum €15.49 in 2027; dental technician — HwO Anlage A no. 37, Engpass 2.2, §18 age-45 rule).
+- Translators launched: b12t-29/30 OTA-ATA, b12t-31/32 Pflegehelfer, b12t-33/34 OT; b12t-23/24 CNC, b12t-25/26 solar, b12t-27/28 dental tech; b12t-17/18 PTA, b12t-19/20 MTL, b12t-21/22 MTR; b12t-11/12 speech, b12t-13/14 psychologist, b12t-15/16 translator; b12t-1/2 chemist, b12t-3/4 postdoc, b12t-5/6 pilot, b12t-7/8 flight attendant, b12t-9/10 waiter
+- [x] translations 94 (Sonnet, label b12t-N). Number-checked clean (94/94): pilot, flight attendant, waiter, chemist, postdoc, speech, psychologist, translator, PTA, MTL, MTR, CNC, solar, dental tech — all locales (false positives: dental fr "middle 50%", PTA ar "2.5 years" in words). Fixes: chemist fr title (Carte bleue → Blue Card), translator fr summary 157→148. OTA-ATA, Pflegehelfer, OT also clean. de titles of OT and Pflegehelfer: added "Deutschland".
+- [x] extra-sources.txt: 56 URLs, all HTTP 200
+- [x] translation-plan 0 missing · gen20-validate 17/17 (111 files) · check-links 0 problems · slugs 0 collisions · gen20-insert: Created 17, ids 462–478, all with Pexels images · render 111/111 OK
+- **Batch 12 DONE 2026-12-22.** Next: Batch 13 per CONTENT-MAP-600.md.
+- FOLLOW-UPS from B12: ADA-ADEXA 2027 PTA table (Jan 2027); TVöD after 31 Mar 2027 (MTL/MTR/OT/OTA articles); WissZeitVG reform entry into force (postdoc #474); solar subsidy reform Bundesrat/EU approval (#463).
