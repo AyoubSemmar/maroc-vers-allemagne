@@ -15,7 +15,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 4 | N1 Pillars + Morocco | done 2026-12-22 | ids 403–416 |
 | 5 | U2 | done 2026-12-22 | 20 upgrades, commit 25f67c8 |
 | 6 | N2 Turkey + India + core visa | done 2026-12-22 | ids 417–429 |
-| 7 | U3 | todo | |
+| 7 | U3 | done 2026-12-22 | 20 upgrades |
 | 8 | N3 Visa + citizenship | todo | |
 | 9 | U4 | todo | |
 | 10 | N4 Professions A | todo | |
@@ -53,7 +53,21 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 - #199 Brutto/Netto: 2027 tax allowance (€12,564 plan) awaited Bundestag/Bundesrat on 18 Dec 2026 — refresh #199 once decided.
 - Rundfunkbeitrag: KEF recommended €18.64 from 2027, not yet adopted — recheck.
 
-## Batch 6 = N2 Turkey + India + core visa (started 2026-12-22)
+## Batch 7 = U3 (started 2026-12-22) — DONE
+- Queue items 41–60 with #197 swapped for #170 (197 already rewritten in the Batch 3 merge): 15, 135, 175, 129, 385, 128, 312, 179, 107, 263, 191, 187, 110, 118, 115, 161, 149, 367, 102, 170. Locales: 135/385 = 15 loc; 15/312 = ar/fr/en/de; 263/367 = fr/en/de (EN base); 191/187 = ur/en/de (EN base); 170 = hi/en/de (EN base); rest 12 loc. 165 translations. Sources in scripts/out/map/src/.
+- UPGRADE-BRIEF updated with pillar ids 417–429.
+- [x] EN upgrades (Opus: A 15/175/179/107, B 135/385/129/128, C 312/367/263/170, D 191/187/161/149, E 110/118/115/102) → scripts/out/map/u3/<id>/en.json — 20/20 done
+  - B notes: #135 removed invented "BAG 2 AZR 499/12" ruling; antidiskriminierungsstelle.gov.de/EN/... returns 403 to curl → whitelist it; #129 fines checked vs BKatV annex; #385 2027 Blue Card values hedged "expected". TzBfG §15(6) continuation rule verified (current numbering).
+  - A done (15/175/179/107; §18(4) "+6 months" checked against the law text). C done (312/367/263/170). D done (191/187/161/149). E done (110/118/115/102; Kindergeld 2027 €267 + childless care surcharge 0.9% hedged as "planned" — recheck after Bundesrat 18 Dec). B running.
+- [x] Translations (Sonnet, u3/TRANSLATOR-TASK.md, private scratch subfolders) → u3/<id>/<loc>.json — launched: A group (u3t-a1…a7), C group (u3t-c1…c3), D group (u3t-d1…d5), E group (u3t-e1…e8), B group (u3t-b1…b9). Numbers cross-checked per file as they land (only word/lakh-format false positives so far).
+- Writer notes: many new official URLs (gesetze-im-internet §§ TzBfG/AGG/ArbSchG/BetrVG/§36/anlage, zab.kmk.org, jaunde.diplo.de, rabat.diplo.de, pakistan.diplo.de, goethe.de/ins/pk, sbp.org.pk RDA, bundesbank, indianembassyberlin, AA consular-services-portal) → collect into u3/extra-sources.txt after check-links. #161 has 7 internal links (incl. 160 remonstration) — acceptable.
+- [x] Link check of all 82 external URLs in u3 en.json: diplo.de / auswaertiges-amt (400 to curl, whitelisted/browser-verified), sbp.org.pk + goethe.de/ins/pk (403 bot block, writer-loaded) OK. **arbeitsagentur.de/en/welcome was a real 404** → replaced by https://www.arbeitsagentur.de/en/home everywhere: new script `scripts/content/replace-url.cjs` applied to DB (#19, 27, 34, 111, 207, 420; backups scripts/out/map/url-backups/), official-sources.json and 71 local JSON copies.
+- [x] Translations 165/165 (185 files incl. en) — numbers cross-checked for every file (false positives only: time formats "20 h 00", lakh grouping 1,18,000 / 2,46,000, Arabic "السبعين"); no non-Western digits.
+- [x] verify-upgrade-dir 20/20 OK → build (u3/applied/u3-batch7.json, warnings 0) → dry ok=20 → APPLIED 20/20 2026-12-22 → dev render 20/20 OK (+ en for 263/107/170) → committed
+- Follow-ups: #102 Kindergeld 2027 (€259→€267) and #118 childless care surcharge (0.6→0.9%) hedged as "planned" — update once Bundesrat 18 Dec 2026 result is published. #385 2027 Blue Card thresholds hedged "expected" — update when BMI publishes.
+- **Batch 7 DONE 2026-12-22.** Next: Batch 8 = N3 Visa + citizenship (VIS-07/10/11/13/14/15, CIT-02…08, CIT-10).
+
+## Batch 6 = N2 Turkey + India + core visa (started 2026-12-22) — DONE
 - Topics: `scripts/out/map/b6/topics.json` (13): VIS-01, VIS-02, JOB-06 → ar,fr,en,de,es,tr,hi,ur (global); VIS-03 → ar,fr,en,de,es,tr,ur (global); VIS-06, VIS-12, ADM-10, CIT-09, DRV-04, MON-15 → tr,en,de (audience turkey, EN base); VIS-08, LNG-02 → hi,en,de (india); VIS-09 → ur,en,de (pakistan). 58 files total.
 - Common writer task: `scripts/out/map/b6/WRITER-TASK.md`. Writers (Opus): W1 VIS-01/02, W2 VIS-03/JOB-06, W3 VIS-06/12/ADM-10, W4 CIT-09/DRV-04/MON-15, W5 VIS-08/09/LNG-02.
 - [x] EN sources → b6/articles/<slug>/en.json — 13/13 done. New official URLs checked (browser / check-links live) → b6/extra-sources.txt (32 URLs; Goethe India, tuerkei.diplo.de iDATA €39.92, EEAS cascade, FeV Anlage 11 — Turkey NOT listed).
