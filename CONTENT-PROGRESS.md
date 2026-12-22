@@ -9,14 +9,14 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 
 | # | Batch | Status | Notes |
 |---|---|---|---|
-| 1 | Setup + merges | in progress | |
-| 2 | N-Diaspora (Ramadan deadline: live by mid-Jan 2027) | todo | |
+| 1 | Setup + merges | done 2026-12-22 | |
+| 2 | N-Diaspora (Ramadan deadline: live by mid-Jan 2027) | done 2026-12-22 | ids 389–402 (needs deploy before mid-Jan) |
 | 3 | U1 striking-distance 1–20 | done 2026-12-22 | |
 | 4 | N1 Pillars + Morocco | done 2026-12-22 | ids 403–416 |
 | 5 | U2 | done 2026-12-22 | 20 upgrades, commit 25f67c8 |
 | 6 | N2 Turkey + India + core visa | done 2026-12-22 | ids 417–429 |
 | 7 | U3 | done 2026-12-22 | 20 upgrades |
-| 8 | N3 Visa + citizenship | todo | |
+| 8 | N3 Visa + citizenship | done 2026-12-22 | ids 430–443 |
 | 9 | U4 | todo | |
 | 10 | N4 Professions A | todo | |
 | 11 | U5 | todo | |
@@ -52,6 +52,16 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 - #127 Deutschlandticket title still says €58 → €63 (2026) / €66.80 from Jan 2027 — fix in its U-batch.
 - #199 Brutto/Netto: 2027 tax allowance (€12,564 plan) awaited Bundestag/Bundesrat on 18 Dec 2026 — refresh #199 once decided.
 - Rundfunkbeitrag: KEF recommended €18.64 from 2027, not yet adopted — recheck.
+
+## Batch 8 = N3 Visa + citizenship (started 2026-12-22)
+- Topics: `scripts/out/map/b8/topics.json` (14, 86 files): VIS-07 eg- (ar,en,de; audience egypt), VIS-13 al- (sq,en,de; audience albania), CIT-05 (en,es,pt,de), VIS-10/VIS-11/CIT-04/CIT-08 Core+hi,ur, CIT-03 Core+fa,ur, VIS-14/VIS-15/CIT-02/CIT-06/CIT-07/CIT-10 Core.
+- Overlap check: links instead of duplicates — #160 (after refusal), #403 citizenship pillar, #424 Turks, #170 OCI, #93/#150/#156 permanent residence, #216/#310 Egypt, #102 baby.
+- Writer task `b8/WRITER-TASK.md`. Writers (Opus): W1 VIS-07/13, W2 VIS-10/11, W3 VIS-14/15, W4 CIT-02/03/06, W5 CIT-04/05/07, W6 CIT-08/10.
+- [x] EN sources 14/14 (W2 VIS-10/11, W4 CIT-02/03/06, W5 CIT-04/05/07 also done). 49 new official URLs → b8/extra-sources.txt (all 200, or bot-blocked diplo.de/auswaertiges-amt/bva/destatis pages verified in browser by writers or me). Earlier notes — done: VIS-14, VIS-15 (AufenthV §45 €93/96/98/100 and §47 €13 checked vs law text), CIT-08, CIT-10, VIS-07 (Cairo: TLScontact/Auslandsportal/embassy channels), VIS-13 (BeschV §26 quota 50,000 checked vs law; cut to 25,000 proposed in Bundesrat Drs. 636/26 but not adopted as of 22 Dec — **recheck in Jan 2027**)
+- [x] Translations 72/72 (Sonnet, b8t-1…18), every file number-checked vs EN (missing: none). Removed 2 padded sentences the ar translator added to CIT-06 to hit the length ratio.
+- [x] translation-plan (0 missing) → gen20-validate 14/14 → check-links 86 files, 0 problems → gen20-insert ids 430–443 (Pexels) → render 86/86 OK on localhost
+- Follow-ups: recheck BeschV §26 Westbalkan quota (50,000 → 25,000 proposal) Jan 2027; CIT-05 BVA processing time hedged; CIT-04 home-country rules hedged "confirm with your consulate"; CIT-06 Stuttgart figure is press (labelled).
+- **Batch 8 DONE 2026-12-22.** Next: Batch 9 = U4 (u-queue items 61–80, skip ids already upgraded).
 
 ## Batch 7 = U3 (started 2026-12-22) — DONE
 - Queue items 41–60 with #197 swapped for #170 (197 already rewritten in the Batch 3 merge): 15, 135, 175, 129, 385, 128, 312, 179, 107, 263, 191, 187, 110, 118, 115, 161, 149, 367, 102, 170. Locales: 135/385 = 15 loc; 15/312 = ar/fr/en/de; 263/367 = fr/en/de (EN base); 191/187 = ur/en/de (EN base); 170 = hi/en/de (EN base); rest 12 loc. 165 translations. Sources in scripts/out/map/src/.
