@@ -24,7 +24,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 13 | U6 | done 2026-12-22 | 20 upgrades (178 locale versions) |
 | 14 | N6 Ausbildung | done 2026-12-22 | ids 479–499 |
 | 15 | N7 Jobs + applications | done 2026-12-22 | ids 500–515 |
-| 16 | N8 Applications + study | in progress | 16 new, see section below |
+| 16 | N8 Applications + study | done 2026-12-22 | ids 516–531 |
 | 17 | N9 Money | todo | |
 | 18 | N10 Insurance, health, family | todo | |
 | 19 | N11 Housing + phone | todo | |
@@ -240,6 +240,13 @@ Batch 14 follow-ups:
 
 - [x] topics.json: 16 topics (APP-07…12, STU-02…11), audience global, 96 translations; slug check 0 collisions
 - [x] WRITER-TASK.md (study/application overlap list; global versions of #12/#13/#73) + TRANSLATOR-TASK.md
-- [ ] EN writers (Opus): W1 APP-07/08/09 · W2 APP-10/11/12 · W3 STU-02/03 · W4 STU-04/05/06 · W5 STU-07/08/09 · W6 STU-10/11
-- [ ] translations 96 (Sonnet, label b16t-N)
-- [ ] number check · extra-sources.txt HTTP check · translation-plan · gen20-validate · check-links · insert · render · commit · link-targets
+- [x] EN writers (Opus): all 6 done (16 EN articles). STU-08 DAAD rates (€992 graduates / €1,400 doctoral) only from a search snippet since daad.de offline → hedged; recheck Jan 2027. STU-04: TMS replaced by TMSnat (dates 8–9 May / 6–7 Nov 2027, €100). STU-07: APS India 70% Class XII rule from WS 2026/27.
+  - NOTE 2026-12-22: daad.de offline (redirects to daad-interim.de after a cyberattack). Keep daad.de/en/ citations (it is in official-sources), but expect its HTTP check to show the redirect; recheck DAAD figures in Jan 2027.
+  - FOLLOW-UP: #152 says APS India became mandatory "since November 2024" → should be 1 Nov 2022; it also lists skilled workers/Chancenkarte as needing APS (doubtful). Fix in a later upgrade.
+  - APP-11 §6 BeschV: 2026 = €45,630 (45% of €101,400), 2027 expected €47,790.
+- [x] translations 96 (Sonnet, b16t-1..38), all number-checked (false positives only; APP-12 ar and STU-07 ar numbers-as-words switched to digits)
+- [x] extra-sources.txt 32 URLs all HTTP 200 · translation-plan 0 missing · gen20-validate 16/16 · check-links 0 problems · slug check 0 collisions · gen20-insert ids 516–531 · render 112/112 OK
+- Ids: 516 Bewerbungsfoto · 517 email/portals · 518 video interview · 519 Absage · 520 references vs Arbeitszeugnis · 521 Europass vs German CV · 522 cost of studying · 523 study for free (15) · 524 medicine · 525 Master’s · 526 without IELTS · 527 Bachelor after 12th/Bac · 528 DAAD scholarships · 529 uni-assist · 530 English-taught · 531 APS
+- FOLLOW-UPS: recheck DAAD rates/deadlines when daad.de is back (#528, #530); TMSnat dates (#524); semester ticket €40.08 from WS 2027/28 (#522/#523); APS India fee (#522); #152 APS date fix.
+
+**Batch 16 DONE 2026-12-22.**
