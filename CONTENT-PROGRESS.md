@@ -21,7 +21,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 10 | N4 Professions A | done 2026-12-22 | ids 444–461 |
 | 11 | U5 | done 2026-12-22 | 20 upgrades (132 locale versions) |
 | 12 | N5 Professions B | done 2026-12-22 | ids 462–478 |
-| 13 | U6 | todo | |
+| 13 | U6 | in progress | 20 upgrades, see section below |
 | 14 | N6 Ausbildung | todo | |
 | 15 | N7 Jobs + applications | todo | |
 | 16 | N8 Applications + study | todo | |
@@ -178,3 +178,12 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 - [x] translation-plan 0 missing · gen20-validate 17/17 (111 files) · check-links 0 problems · slugs 0 collisions · gen20-insert: Created 17, ids 462–478, all with Pexels images · render 111/111 OK
 - **Batch 12 DONE 2026-12-22.** Next: Batch 13 per CONTENT-MAP-600.md.
 - FOLLOW-UPS from B12: ADA-ADEXA 2027 PTA table (Jan 2027); TVöD after 31 Mar 2027 (MTL/MTR/OT/OTA articles); WissZeitVG reform entry into force (postdoc #474); solar subsidy reform Bundesrat/EU approval (#463).
+
+## Batch 13 = U6 (started 2026-12-22)
+
+- ids (next 20 in u-queue.json): 89, 87, 123, 2, 53, 233, 227, 257, 121, 72, 361, 274, 369, 139, 192, 272, 206, 67, 293, 98. Dumped to scripts/out/map/src.
+- Translations (158): 12-loc ar-base ids 89/87/123/53/257/121/72/139/192/206/67/98 → ar fr de es tr fa pt ru hi ur zh; #2 → same 11 + uk sq id; 233/227/369 → de; 361 → fr ar de; 274/272 → ar de; 293 → ru de.
+- u6/TRANSLATOR-TASK.md (copied from u5). UPGRADE-BRIEF.md updated: Batch 12 ids 462–478 + verified 2027 social-insurance values + Westbalkan quota caveat.
+- [ ] EN 20 — writers launched (Opus): W1 89/87/121/257, W2 2/53/72/139, W3 233/227/274/272/293, W4 361/369/206/192, W5 123/67/98
+- [ ] translations 158 (Sonnet, label u6t-N)
+- [ ] number-check · verify-upgrade-dir · URL check (browser for diplo.de) · build u6-batch13.json · apply --dry · apply · render · commit
