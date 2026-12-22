@@ -18,7 +18,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 7 | U3 | done 2026-12-22 | 20 upgrades |
 | 8 | N3 Visa + citizenship | done 2026-12-22 | ids 430–443 |
 | 9 | U4 | done 2026-12-22 | 20 upgrades |
-| 10 | N4 Professions A | todo | |
+| 10 | N4 Professions A | in progress | 18 new, see section below |
 | 11 | U5 | todo | |
 | 12 | N5 Professions B | todo | |
 | 13 | U6 | todo | |
@@ -141,3 +141,10 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 - [x] Translations 175/175 (Sonnet u4t-1…40), all number-checked vs EN. Fixes: removed padding clause from 201/ar (ratio 0.848, faithful); Persian-script digits normalised in 122/219/383 fa; 22/ar grammar; 180 zh title ≤32. Detail: launched u4t-1…6 (38/39/57 all 11 loc, 22 ar/fr/de), u4t-7…17 (177/180/188/125 all 11 loc; zh done+numchecked, 180 zh title shortened to 32). All translator groups launched: u4t-18…40 (201/184 & 122/73 all pairs + zh u4t-20…30; 240 u4t-31…33; 219/383 u4t-34…40; 96+13 u4t-18; 359/335/382 u4t-19). Number-checked & clean so far: 38/39/57 all 11 loc, 22 ar/fr/de (ar grammar slip fixed), 177/180/188/125 all 11 loc (180 zh title shortened). numcheck false positives: zh 万 notation (38), ar word السابع (22).
 - [x] verify-upgrade-dir 20/20 OK → URL check (52 new URLs; 15 non-200 = bot blocks on diplo.de/bafin/bzst/kas/deutschlandstipendium/ADS/bsg, sample verified in browser) → build (0 warnings; NB output file needs .json extension) → dry ok=20 → apply ok=20 → render 195/195 OK
 - **Batch 9 DONE 2026-12-22.** Next: Batch 10 = N4 Professions A.
+
+## Batch 10 = N4 Professions A (started 2026-12-22)
+- Topics: `scripts/out/map/b10/topics.json` (PRO-01…18, 120 files = 102 translations). Slugs follow the live series `g-working-as-a-<x>-in-germany-salary-visa-and-demand`, category jobs, audience global. Locales: Core (01, 09, 10, 12), Core+hi (02–08), ar/fr/en/de/tr (11), Core+ur (13, 14), Core+ur+hi (15), ar/fr/en/de/sq/uk (16), Core+sq (17, 18).
+- Writer task `b10/WRITER-TASK.md` (pay from Entgeltatlas/Tarif, honest visa routes for low-skilled jobs). Writers (Opus): W1 02/04/05, W2 06/07/08, W3 01/03/09, W4 10/11/12, W5 13/14/15, W6 16/17/18.
+- [ ] EN → b10/articles/<slug>/en.json
+- [ ] Translations (Sonnet, b10/TRANSLATOR-TASK.md)
+- [ ] numcheck → extra-sources.txt → translation-plan → gen20-validate → check-links → gen20-insert (Pexels) → render → commit → link-targets
