@@ -27,7 +27,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 16 | N8 Applications + study | done 2026-12-22 | ids 516–531 |
 | 17 | N9 Money | done 2026-12-23 | ids 532–547 |
 | 18 | N10 Insurance, health, family | done 2026-12-23 | ids 548–563 |
-| 19 | N11 Housing + phone | in progress | 14 new, see section below |
+| 19 | N11 Housing + phone | done 2026-12-23 | ids 564–577 |
 | 20 | N12 Admin + driving | todo | |
 | 21 | N13 Language | todo | |
 | 22 | N14 Cities + tax | todo | |
@@ -287,6 +287,15 @@ Batch 14 follow-ups:
 ## Batch 19 (N11 Housing + phone): started 2026-12-23
 - [x] topics.json (14: HOU-02…14, TEL-01; 80 translations; HOU-11 rent table in all 15 locales). HOU-01 = existing #404 pillar. **TEL-02 dropped**: duplicate of #72 (temporary SIM on arrival).
 - [x] WRITER-TASK.md + TRANSLATOR-TASK.md
-- [ ] EN writers (Opus): W1 HOU-02/03/12 · W2 HOU-04/06/10 · W3 HOU-05/09 + TEL-01 · W4 HOU-07/08/13 · W5 HOU-11/14 — running
-- [ ] translations 80 (Sonnet, label b19t-N)
-- [ ] number check · extra-sources.txt HTTP check · translation-plan · gen20-validate · check-links · slug check · insert · render · commit · link-targets
+- [x] EN writers (Opus): W1 HOU-02/03/12 DONE · W2 HOU-04/06/10 DONE · W3 HOU-05/09 + TEL-01 DONE · W4 HOU-07/08/13 DONE · W5 HOU-11/14 DONE
+- [x] translations 80 (Sonnet, b19t-1..31) DONE, all number-checked. Fixes: de "Term (*Term*)" glosses removed (HOU-02/03/04/06/07/08), German self-"Übersetzung" paragraphs removed (HOU-02/13 de), HOU-08 fr + TEL-01 ur word-numbers → digits, TEL-01 es + HOU-11 es summaries trimmed ≤155. Accepted: HOU-11 ar table headers "غرفة واحدة/غرفتان" (sizes carry the numbers); HOU-11 zh ratio 0.51 (dense script, nothing cut).
+  - Check-stage TODO: re-run de-gloss dedupe ("Term (*Term*)" → "Term") on all de.json — fixed so far in HOU-04 (5), HOU-06 (7), HOU-03 (1). Also strip German self-"Übersetzung" paragraphs under German templates in de.json (done HOU-13, HOU-02). HOU-08 fr word-numbers → digits done.
+  - Done so far: HOU-02/03/04/06/07/08/10/12/13 all locales (45 files).
+  - HOU-11: main table = BBSR asking rents 2025 (pub. 09.06.2026), 14 cities; only Munich/Frankfurt/Stuttgart numeric in BBSR text, other 11 read from BBSR chart (marked ~, ±€0.20); room columns = €/m² × 35/55/75 m² (labelled own calc); 6 extra cities in a separate non-comparable table; Bonn omitted. HOU-14: Berliner Mieterverein €132/yr; 17.12.2026 Bundestag tenancy reform hedged. Follow-ups: tenancy reform in-force date; Berlin Kappungsgrenze 15% to 10.05.2028.
+  - HOU-09: Stromsteuer 2.05→0.1 ct/kWh for 2027 (Bundesrat 18.12.2026); Verivox prices as text only (no link). HOU-05: Betriebskostenspiegel 2024 = €2.67/m² avg. Follow-up: confirm CO2 price 2027 (BEHG amendment, Bundesrat stage).
+  - HOU-08: NO Wohngeld increase in 2027 (regular adjustment suspended; Bundesrat 18.12.2026; next rise 2029). Wohngeld is a public fund; §3(5) WoGG excludes §16e/§17(1)/§20/§20a holders. Example figure (~€597) is a self-computed estimate.
+  - HOU-06: Mietpreisbremse extended to 31.12.2029 (§556d BGB, in force 23.07.2025).
+- [x] number check · extra-sources 58 URLs, all 200 · translation-plan 0 missing · validate 14/14, 94 files · check-links 0 · slugs 0 · insert ids 564–577 · render ok 94 · commit · link-targets
+- Ids: 564 WG-Gesucht/ImmoScout24 · 565 rental scams · 566 Kaution · 567 Nebenkosten · 568 Mietvertrag · 569 WBS · 570 Wohngeld · 571 electricity/gas · 572 moving out · 573 rent prices by city (15 loc) · 574 Anmeldung without apartment · 575 Mietschuldenfreiheitsbescheinigung · 576 tenant rights/Mieterverein · 577 phone contract without Schufa
+- Follow-ups: CO2 price 2027 (BEHG Bundesrat stage) for 567; tenancy reform of 17.12.2026 in-force date (568/576); Berlin Kappungsgrenze 15% to 10.05.2028; HOU-11 chart-read BBSR values → replace with exact BBSR table if published; Wohngeld 2027 details (only buergergeld.org source) → confirm on BMWSB.
+- **Batch 19 DONE 2026-12-23.**
