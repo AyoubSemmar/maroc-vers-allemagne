@@ -21,7 +21,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 10 | N4 Professions A | done 2026-12-22 | ids 444–461 |
 | 11 | U5 | done 2026-12-22 | 20 upgrades (132 locale versions) |
 | 12 | N5 Professions B | done 2026-12-22 | ids 462–478 |
-| 13 | U6 | in progress | 20 upgrades, see section below |
+| 13 | U6 | done 2026-12-22 | 20 upgrades (178 locale versions) |
 | 14 | N6 Ausbildung | todo | |
 | 15 | N7 Jobs + applications | todo | |
 | 16 | N8 Applications + study | todo | |
@@ -184,6 +184,14 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 - ids (next 20 in u-queue.json): 89, 87, 123, 2, 53, 233, 227, 257, 121, 72, 361, 274, 369, 139, 192, 272, 206, 67, 293, 98. Dumped to scripts/out/map/src.
 - Translations (158): 12-loc ar-base ids 89/87/123/53/257/121/72/139/192/206/67/98 → ar fr de es tr fa pt ru hi ur zh; #2 → same 11 + uk sq id; 233/227/369 → de; 361 → fr ar de; 274/272 → ar de; 293 → ru de.
 - u6/TRANSLATOR-TASK.md (copied from u5). UPGRADE-BRIEF.md updated: Batch 12 ids 462–478 + verified 2027 social-insurance values + Westbalkan quota caveat.
-- [ ] EN 20 — writers launched (Opus): W1 89/87/121/257, W2 2/53/72/139, W3 233/227/274/272/293, W4 361/369/206/192, W5 123/67/98
-- [ ] translations 158 (Sonnet, label u6t-N)
-- [ ] number-check · verify-upgrade-dir · URL check (browser for diplo.de) · build u6-batch13.json · apply --dry · apply · render · commit
+- [x] EN 20 — all 5 Opus writers done (W1 89/87/121/257, W2 2/53/72/139, W3 233/227/274/272/293, W4 361/369/206/192, W5 123/67/98)
+- EN W2: ID check is §172 TKG (not §111), before activation; Riester reform PASSED (Altersvorsorgereformgesetz, new products 1 Jan 2027, no new Riester contracts from 2027); prices only ALDI TALK/congstar examples dated 22 Dec 2026.
+- EN W5: Aufstiegs-BAföG §8 AFBG residence rules; EQ €276 (§54a), excluded from MiLoG (§22); Kindergeld €259 (2027 rise to €267 still pending, reportedly postponed); agreement rates Turkey/ex-YU €5.11/12.78/30.68/35.79 (BT-Drs 21/6786); Morocco/Tunisia rates only from NWB copy of H 31 EStH (hedged).
+- [x] extra-urls.txt: 65 new URLs; 43 non-diplo all HTTP 200; all 22 diplo.de pages loaded in browser with matching titles
+- EN W3 done (233 Kenya, 227 Nepal, 274 Saudi, 272 Lebanon, 293 Uzbekistan): 13 new diplo.de mission URLs loaded in browser by writer (to recheck). Unverified/hedged: BW tuition €1,500, TLS fees, Nepal apostille status, Lebanon refugee fee €94 vs €110 (used newer page).
+- EN W4 done (361 Algeria, 369 Ghana, 206 Brazil, 192 Personalvermittlung). W4 corrected my brief: §296 SGB III does NOT make placement always free — fee allowed only after a job contract, written contract, no advance, cap €2,000 incl. VAT; free for Minijob/Ausbildung (§296a). Ghana is on §38 BeschV list (health/care recruitment only via BA). 17 new URLs (algier/accra/brasil diplo, BeschV, AufenthV §41, SGB III §296/297/299, AufenthG §40, faire-anwerbung).
+- EN W1 done (89 Führungszeugnis, 87 Ausbildung permit renewal, 121 NE after Ausbildung/study, 257 18-month post-study). 12 new URLs (BfJ ×3, BZRG §30a/§32, AufenthG §81/§2/§20/§4a/§18c, AufenthV §44/§45). Digital Führungszeugnis since 1 Oct 2026 (BfJ page).
+- [x] translations 158 (Sonnet, u6t-1…50) — all number-checked clean (false positive: 98 ar/fa/hi/ur "7th child" as ordinal word); 0 eastern digits.
+- FOLLOW-UPS from U6: #257 nearly duplicates #63 (post-graduation job-seeker permit) — consider merge; #145 title is outdated (six-month job-seeker visa abolished → Chancenkarte); Brazil Blue Card page lists €47,790 for 2027 new graduates (odd) — recheck when BMI publishes.
+- [x] verify-upgrade-dir 20/20 · build u6-batch13.json (0 warnings) · apply --dry ok=20 · apply ok=20 · render 178/178 OK
+- **Batch 13 DONE 2026-12-22.** Next: Batch 14 (N6 Ausbildung, AUS-02…22, 21 new).

@@ -1,4 +1,4 @@
-# U5 translator task (common part)
+# U6 translator task (common part)
 
 Repo root: `C:\Users\ayoub\OneDrive\Bureau\maroc-vers-allemagne`. Read the "Translations" section of `scripts/content/WRITER-BRIEF.md`.
 
