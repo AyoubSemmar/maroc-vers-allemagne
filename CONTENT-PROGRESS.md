@@ -24,7 +24,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 13 | U6 | done 2026-12-22 | 20 upgrades (178 locale versions) |
 | 14 | N6 Ausbildung | done 2026-12-22 | ids 479–499 |
 | 15 | N7 Jobs + applications | done 2026-12-22 | ids 500–515 |
-| 16 | N8 Applications + study | todo | |
+| 16 | N8 Applications + study | in progress | 16 new, see section below |
 | 17 | N9 Money | todo | |
 | 18 | N10 Insurance, health, family | todo | |
 | 19 | N11 Housing + phone | todo | |
@@ -234,3 +234,12 @@ Batch 14 follow-ups:
 - [x] EN W3 done (JOB-08 highest-paying — Entgeltatlas API medians as of 31 Dec 2025, TV-Ärzte/VKA June 2026 table from Haufe (unlinked); JOB-10 average salary — Destatis €4,851/month 2025, BA median €4,217; JOB-11 fake job offers — §296 SGB III €2,000 cap, §38 BeschV). NOTE: site brutto-netto tool still uses 0.6-pt childless surcharge; brief says 0.9 for 2027 → follow-up.
 - [x] extra-sources.txt: 33 URLs, all HTTP 200
 - [ ] number-check · extra-sources.txt + HTTP check · translation-plan · gen20-validate · check-links · slug check · gen20-insert · render · commit · build-link-targets + commit
+
+
+## Batch 16 (N8 Applications + study): started 2026-12-22
+
+- [x] topics.json: 16 topics (APP-07…12, STU-02…11), audience global, 96 translations; slug check 0 collisions
+- [x] WRITER-TASK.md (study/application overlap list; global versions of #12/#13/#73) + TRANSLATOR-TASK.md
+- [ ] EN writers (Opus): W1 APP-07/08/09 · W2 APP-10/11/12 · W3 STU-02/03 · W4 STU-04/05/06 · W5 STU-07/08/09 · W6 STU-10/11
+- [ ] translations 96 (Sonnet, label b16t-N)
+- [ ] number check · extra-sources.txt HTTP check · translation-plan · gen20-validate · check-links · insert · render · commit · link-targets
