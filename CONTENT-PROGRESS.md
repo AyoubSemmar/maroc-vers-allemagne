@@ -17,7 +17,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 6 | N2 Turkey + India + core visa | done 2026-12-22 | ids 417–429 |
 | 7 | U3 | done 2026-12-22 | 20 upgrades |
 | 8 | N3 Visa + citizenship | done 2026-12-22 | ids 430–443 |
-| 9 | U4 | todo | |
+| 9 | U4 | in progress | 20 upgrades, see section below |
 | 10 | N4 Professions A | todo | |
 | 11 | U5 | todo | |
 | 12 | N5 Professions B | todo | |
@@ -132,3 +132,11 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 ## Deploy log
 | Date | Commit | What went live |
 |---|---|---|
+
+## Batch 9 = U4 (started 2026-12-22)
+- Queue items 62–81 (61 = #170 done in U3): 240, 177, 13, 96, 201, 57, 359, 125, 38, 335, 188, 22, 219, 180, 383, 184, 122, 382, 73, 39. Sources dumped to scripts/out/map/src/. 175 translations (219/383 = 15 loc; 13/96/22 = ar/fr/de; 359 = fr/ar/de; 335 = de; 382 = es/de; rest 12 loc).
+- UPGRADE-BRIEF.md now lists pillars 430–443. Translator task: u4/TRANSLATOR-TASK.md.
+- Writers (Opus): W1 240/96/219/383, W2 359/335/382/13, W3 177/180/188/125, W4 38/39/22/57, W5 201/184/122/73.
+- [ ] EN → u4/<id>/en.json
+- [ ] Translations (Sonnet)
+- [ ] numcheck → verify-upgrade-dir → URL check → build-upgrade-from-dir → apply --dry → apply → render → commit
