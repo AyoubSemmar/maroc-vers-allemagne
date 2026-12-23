@@ -554,3 +554,6 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - Batch 32: 80 (X2) and 127 (X3) approved. Translators r10t-1..3 = 80+127.
 - LIVE: 80 127 (r10a, 12 languages). 130 133 (X3/X2) and 166 (X3) approved; translators r10t-4..6 running (166 only hi + de). Writers still on 51 52 54 (X1), 173 (X2), 210 (X3).
 - January sweep, additions: 133 (AGG deadline two months, when the reform is law). Turkish: trainee = "çırak", never "stajyer".
+- Page check 80 127: 24/24.
+- 51 52 54 approved (X1). Translators r10t-7..9 running (51 only ar, fr, de). Prices are Christmas/January offers: 51 (Lyca), 54 (O2 until 6 Jan, congstar until 12 Jan) → re-read the prices in the January sweep.
+- FIXED LIVE: 49, moving abroad does give a right to leave a home internet contract early (12 languages, map/r10fix).
