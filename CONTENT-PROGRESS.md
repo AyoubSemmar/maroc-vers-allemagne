@@ -561,3 +561,6 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - LIVE: 130 133 (12 languages), 166 173 (en, hi, de) = r10b. Open in Batch 32: 51 52 54 (translators r10t-7..9) and 210 (writer X3).
 - LIVE: 51 (ar, fr, en, de), 52 54 (12 languages) = r10c. Page check 130 133 166 173: 30/30.
 - 210 approved (X3 done). Translators r10t-11..13 = 210 only; last open article of Batch 32. FOLLOW-UP 210: new tenancy law (Bundestag 17 Dec 2026, Bundesrat early 2027). 588 589: driving school reform expected 1 July 2027 (ADAC) → January sweep.
+- LIVE: 210 (12 languages) = r10d. Page check 51 52 54: 28/28.
+- **BATCH 32 COMPLETE** (51 52 54 80 127 130 133 166 173 210; 158 and 395 already met the standard).
+- Next: Batches 33 + 34 = 40 salary pages, folder scripts/out/map/r11. One shared table of official pay data (Entgeltatlas 2025) for all writers.
