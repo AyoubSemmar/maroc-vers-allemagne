@@ -1,0 +1,16 @@
+// finds ** and * marks that the site would show as text, and moves them so that they work; words never change
+import fs from 'fs';import{fromMarkdown}from'mdast-util-from-markdown';import{gfm}from'micromark-extension-gfm';import{gfmFromMarkdown}from'mdast-util-gfm';
+const D='scripts/out/map/boldfix/src/';
+const stray=s=>{let n=0;const w=x=>{if(x.type==='text'&&/\*/.test(x.value))n+=(x.value.match(/\*+/g)||[]).length;(x.children||[]).forEach(w)};w(fromMarkdown(s,{extensions:[gfm()],mdastExtensions:[gfmFromMarkdown()]}));return n};
+const isP=c=>/[\p{P}\p{S}]/u.test(c),isW=c=>!c||/\s/.test(c),isL=c=>!isW(c)&&!isP(c);const last=x=>[...x].at(-1)||'',first=x=>[...x][0]||'';
+// marks are paired in order; only a pair that cannot open or close is changed
+const repair=(l,mk)=>{const parts=mk==='**'?l.split('**'):l.split(/(?<!\*)\*(?!\*)/);if(parts.length<3||parts.length%2===0)return l;let out=parts[0];for(let i=1;i<parts.length;i+=2){let inn=parts[i],nx=parts[i+1];if(!inn.trim())return l;const lead=inn.match(/^\s*/)[0],trail=inn.match(/\s*$/)[0];inn=inn.trim();let mv='';const core=inn.replace(/\*+$/,'');
+if(isL(first(nx))||(first(nx)==='*'&&0)){const m=inn.match(/[:：。，、；;,!！?？]$/);if(m){mv=m[0];inn=inn.slice(0,-1).trimEnd()}else if(isP(last(core))||/\*$/.test(inn))nx=' '+nx}
+if(isL(last(out))&&(isP(first(inn))))out+=' ';out+=mk+inn+mk+mv+(trail&&!isW(first(nx))&&!mv&&!isP(first(nx))?' ':'')+nx}return out};
+const steps=[l=>repair(l,'**'),l=>repair(l,'*')];
+const bare=s=>s.replace(/[*\s\u3000]/g,'');const out={};let tot=0,fixed=0,left=[];const stat={};
+for(const f of fs.readdirSync(D)){const r=JSON.parse(fs.readFileSync(D+f));const T={zh:r.zh};if(r.ar)T.ar=r.ar;else if(/[\u0600-\u06ff]{3}/.test(r.content.slice(0,400)))T.base=r.content;for(const l in T){if(!T[l]||!stray(T[l]))continue;const L=T[l].split('\n');let ch=0;L.forEach((x,i)=>{if(!x.includes('*'))return;const hand=[['5. **在签证到期前前往*Ausländerbehörde（外国人管理局）***办理','5. **在签证到期前前往 *Ausländerbehörde*（外国人管理局）** 办理'],['**教育:***Erzieher*(','**教育**:*Erzieher*(']].find(h=>x.includes(h[0]));if(hand){L[i]=x.replace(hand[0],hand[1]);ch++;tot++;fixed++;return}const table=/^\s*\|/.test(x);const lone=table?x.replace(/^\s*\|/,'').replace(/\|\s*$/,'').split('|').map(c=>c.trim()).join('\n\n'):x;let n=stray(lone);if(!n)return;tot++;let y=x,best=n;for(const s of steps){const z=s(y);if(z===y)continue;const zl=table?z.replace(/^\s*\|/,'').replace(/\|\s*$/,'').split('|').map(c=>c.trim()).join('\n\n'):z;const k=stray(zl);if(k<best){y=z;best=k}}
+if(best===0&&bare(y)===bare(x)){L[i]=y;ch++;fixed++}else left.push([r.id,l,'c'+i,n+'>'+best,x])});const N=L.join('\n');if(ch)(out[r.id]??={})[l]=N;stat[l]=(stat[l]||0)+1;}}
+fs.writeFileSync('scripts/out/map/boldfix/new.json',JSON.stringify(out));fs.writeFileSync('scripts/out/map/boldfix/left.json',JSON.stringify(left,null,1));
+console.log('articles with stray marks',stat,'lines',tot,'fixed',fixed,'left',left.length);left.slice(0,40).forEach(x=>console.log(x.slice(0,4).join(' '),x[4].slice(0,260)));
+if(process.argv[2]){let n=0;for(const id in out)for(const l in out[id]){const o=JSON.parse(fs.readFileSync(D+id+'.json'));const a=(l==='base'?o.content:o[l]).split('\n'),b=out[id][l].split('\n');a.forEach((x,i)=>{if(x!==b[i]&&n++%+process.argv[2]===0)console.log(id,l,'\n  -',x.slice(0,170),'\n  +',b[i].slice(0,170))})}}

@@ -1,0 +1,5 @@
+// one row at a time: Arabic and Chinese content of every live article
+const fs=require('fs');const env=Object.fromEntries(fs.readFileSync('.env.local','utf8').split(/\r?\n/).filter(l=>l.includes('=')).map(l=>{const i=l.indexOf('=');return[l.slice(0,i).trim(),l.slice(i+1).trim().replace(/^["']|["']$/g,'')]}));
+const sb=require('@supabase/supabase-js').createClient(env.NEXT_PUBLIC_SUPABASE_URL,env.SUPABASE_SERVICE_ROLE_KEY,{auth:{persistSession:false}});
+const ids=fs.readFileSync('scripts/out/map/link-targets.tsv','utf8').split(/\r?\n/).slice(1).filter(Boolean).map(l=>l.split('\t')[0]);
+(async()=>{let n=0,err=0;for(const id of ids){const f=`scripts/out/map/boldfix/src/${id}.json`;if(fs.existsSync(f))continue;const{data,error}=await sb.from('articles').select('id,title,content,ar:translations->ar->>content,zh:translations->zh->>content').eq('id',id).single();if(error){err++;console.log(id,error.message)}else{fs.writeFileSync(f,JSON.stringify(data));n++}await new Promise(r=>setTimeout(r,120))}console.log('pulled',n,'errors',err)})();

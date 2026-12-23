@@ -601,3 +601,6 @@ Writers started: S6 303 305 309 340 · S7 308 311 313 345 · S8 315 320 322 323 
 - **ALL 34 BATCHES AND THE JANUARY SWEEP ARE DONE.** Unticked boxes in the older batch sections are leftovers; the batch headings and DONE lines count. Hourly auto-resume job removed.
 - goethefix LIVE (601, 602, 7 languages): single Goethe module in Germany is €82 (B1) / €92 (B2), with course discount €65.60 / €73.60. Read on goethe.de fee page (de + en) and the Hamburg, Bremen, Düsseldorf booking pages on 23 Dec 2026. The €104/€114 came from search-result summaries. 407 and 592 were right.
 - Checked and already fixed: EHIC wording, 96, 121, 152, 184, 388, 427, 522, 523, 146.
+- January sweep render check: 549 pages, all 200; the edited text is live everywhere (flags on FAQ answers were false alarms: closed answers are not in the HTML, only in the FAQPage data). 
+- boldfix LIVE: stray ** and * marks in 56 older articles (zh, some ar), 417 lines; only marks moved, words unchanged; 57/57 pages OK. The 26 lines left are footnote stars. Rule for zh translators: put 。：， after the closing **, and a space after a closing bracket + mark.
+- IDEA (code, not approved): FAQAccordion renders an answer only when it is open; render all answers and hide them with CSS so that search engines read them in the page.
