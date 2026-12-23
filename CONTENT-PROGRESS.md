@@ -573,3 +573,7 @@ FOLLOW-UP: building and TVöD agreements end 31 March 2027 (290); IG Metall +2% 
 - S1 done: 261 264 271 273 approved (§ 9d + transition rule BÄO and § 2 NotSanG checked in the law). Translators r11t-7..9 = 261 264, r11t-10..12 = 271 273.
 FOLLOW-UP: TV-Ärzte/VKA table can be ended from 31 December 2026, TdL doctors rise 1 September 2027 (261); TVöD-P until 31 March 2027 (264 271 273).
 - PAUSED at the usage limit (23 Dec 2026). r11t-1 and r11t-3 finished (286 288: ar fr de es hi ur zh), not yet checked or published. r11t-7..12 (261 264 271 273) were stopped right after the start: run them again. For r11t-2, 4, 5, 6 and writers S2, S3, S5: look at which files exist in scripts/out/map/r11/ before starting anything again.
+- RESUMED after the limit. r11a (286 288 290 292) LIVE in 12 languages.
+- S2, S3, S5 done: 265 267 269 275 277 280 282 284 294 297 299 301 approved (all 20 English texts of Batch 33 are ready).
+- Translators: r11t-7..12 (261 264 271 273) restarted; r11t-13..15 = 265 280, r11t-16..18 = 267 277, r11t-19..21 = 269 275; then r11t-22..24 = 282 284, r11t-25..27 = 294 297, r11t-28..30 = 299 301.
+FOLLOW-UP: 267 new ADA-ADEXA pay table 2027 and Nordrhein; 277 framework agreement 2027; 275 care minimum wage 1 July 2027; 284 BaT standards; 301 TV-L 1 March 2027, civil servants BW.
