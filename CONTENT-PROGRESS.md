@@ -30,7 +30,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 19 | N11 Housing + phone | done 2026-12-23 | ids 564–577 |
 | 20 | N12 Admin + driving | done 2026-12-23 | ids 578–591 |
 | 21 | N13 Language | done 2026-12-23 | ids 592–605 |
-| 22 | N14 Cities + tax | todo | |
+| 22 | N14 Cities + tax | in progress | 20 new, see section below |
 | 23–24 | R1–R2 Chancenkarte-from-X | todo | |
 | 25–29 | R3–R7 remaining upgrades | todo | |
 
@@ -332,3 +332,10 @@ Batch 14 follow-ups:
 - Follow-ups (U-batch): #407 module fees €104/€114 · #184 FSP levels · #96 spouse A1 exemptions · Bürgergeld→Grundsicherungsgeld site-wide · A1 Sprechen new card design 1.4.2027 (599) · direct Kenntnisprüfung start date (596) · Integrationskurs 2027 budget (595)
 
 **Batch 21 DONE 2026-12-23.**
+
+## Batch 22 (N14 Cities & taxes): started 2026-12-23
+- [x] topics.json (20: CTY-02…16, TAX-01…05; audience global; 122 translations; CTY-03/05 all 15 locales; CTY-10 Düsseldorf ar/fr/en/de/tr). Overlap guards: CTY-03 vs #587/#214, CTY-02 vs #59, TAX-01 vs #113, TAX-03 vs #215/#115.
+- [x] WRITER-TASK.md (city writers read #408/#573/#506 sources for consistent numbers; common city skeleton; tax facts to verify) + TRANSLATOR-TASK.md (+ Batch 21 lessons: keep search keywords in shortened titles, city/authority/tax terms, never re-calculate numbers)
+- [ ] EN writers (Opus): W1 CTY-05/06/07 · W2 CTY-08/09/10 · W3 CTY-11/12/13 · W4 CTY-14/15/16 · W5 CTY-02/03/04 · W6 TAX-01/02 · W7 TAX-03/04/05
+- [ ] translations 122 (Sonnet, label b22t-N)
+- [ ] number check · extra-sources.txt HTTP check · translation-plan · gen20-validate · check-links · slug check · insert · render · commit · link-targets
