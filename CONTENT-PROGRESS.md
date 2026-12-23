@@ -570,3 +570,5 @@ Pay data: scripts/out/map/r11/PAY-DATA.md. Writers: S1 261 264 271 273 · S2 265
 Batch 34 = 303 305 308 309 311 313 315 320 322 323 325 327 330 332 334 336 338 340 342 345 (323 and up from 325: 15 languages).
 - S4 done: 286 288 290 292 approved. Translators r11t-1..3 = 286 288, r11t-4..6 = 290 292.
 FOLLOW-UP: building and TVöD agreements end 31 March 2027 (290); IG Metall +2% May 2027 (286); TV-V table (288).
+- S1 done: 261 264 271 273 approved (§ 9d + transition rule BÄO and § 2 NotSanG checked in the law). Translators r11t-7..9 = 261 264, r11t-10..12 = 271 273.
+FOLLOW-UP: TV-Ärzte/VKA table can be ended from 31 December 2026, TdL doctors rise 1 September 2027 (261); TVöD-P until 31 March 2027 (264 271 273).
