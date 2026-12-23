@@ -540,3 +540,6 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - 17 28 181 approved (W1). Translators r9t-10..12 = 17+28+181. Law checked: § 18 (4) contract + six months, § 18 (5) six months after job loss. 242 and 155 already right; 156 and 34 to correct.
 - LIVE: 108 109 (r9a, 12 languages). Corrections LIVE (r8fix3): 34 + 156 (six months, § 18 (4)/(5) AufenthG), 560 (only month one lost), 82 (Elterngeld example €595), 81 (net €867).
 - LIVE: 171 172 (r9b, 12 languages). EURES count corrected to 2.57 million before publishing (read on the site, 23 Dec 2026).
+
+## Batch 32 (R10, daily life)
+- 10 articles: 51 52 54 80 127 130 133 166 173 210 (158 and 395 already meet the standard). Instructions: scripts/out/map/r10/WRITER-TASK.md. Writers X1 = 51 52 54, X2 = 80 133 173, X3 = 127 130 166 210. Languages: 51 = ar fr en de; 166 173 = hi en de; others 12.
