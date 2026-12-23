@@ -551,4 +551,4 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - LIVE: 17 28 181 (r9d, 12 languages). Page checks 171 172: 24/24; 35 99 106: passed. Only 18 26 33 still open in Batch 31.
 - LIVE: 18 (now 12 languages, audience global), 26, 33 (15 languages) = r9e. Page check 17 28 181: 36/36. **BATCH 31: all 13 articles live** (page check of 18 26 33 running).
 - Page check 18 26 33: 42/42. **BATCH 31 COMPLETE.**
-- Batch 32: 80 (X2) and 127 (X3) approved. Translators r10t-1..3 = 80+127. FOLLOW-UP 127: after 31 December drop the paragraph about reactivating the DB subscription.
+- Batch 32: 80 (X2) and 127 (X3) approved. Translators r10t-1..3 = 80+127.
