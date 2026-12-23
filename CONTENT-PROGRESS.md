@@ -564,3 +564,9 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - LIVE: 210 (12 languages) = r10d. Page check 51 52 54: 28/28.
 - **BATCH 32 COMPLETE** (51 52 54 80 127 130 133 166 173 210; 158 and 395 already met the standard).
 - Next: Batches 33 + 34 = 40 salary pages, folder scripts/out/map/r11. One shared table of official pay data (Entgeltatlas 2025) for all writers.
+
+## Batch 33 = R11 part 1 (20 salary pages) — in progress
+Pay data: scripts/out/map/r11/PAY-DATA.md. Writers: S1 261 264 271 273 · S2 265 280 267 277 · S3 269 275 282 284 · S4 286 288 290 292 · S5 294 297 299 301.
+Batch 34 = 303 305 308 309 311 313 315 320 322 323 325 327 330 332 334 336 338 340 342 345 (323 and up from 325: 15 languages).
+- S4 done: 286 288 290 292 approved. Translators r11t-1..3 = 286 288, r11t-4..6 = 290 292.
+FOLLOW-UP: building and TVöD agreements end 31 March 2027 (290); IG Metall +2% May 2027 (286); TV-V table (288).
