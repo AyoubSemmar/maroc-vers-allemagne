@@ -463,3 +463,7 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - **F2 applied live** (486-497, all languages, 449 edits; merge with `scripts/content/merge-edits.cjs`; `r5fund/applied/funds-f2.json`). Still to render-check with the batch. 168 and 193 translated and checked → 15 of 17 ready.
 - **F1 applied live** (87 207 479-485 498 499 502 512, all languages, 459 edits; `r5fund/applied/funds-f1.json`). Trainee funds correction complete on 25 pages; render check with the batch. #87 minimum pay paragraph says only "net pay" → small follow-up.
 - service.berlin.de link (#151) opened in a browser: loads and confirms the re-entry rule.
+- **15 articles applied live** (63 142 146 147 150 151 157 159 164 168 185 193 203 242 251; `r5/applied/r5a.json`). Render check running (`scratchpad/render5.cjs`).
+- V6 DONE: 253, 255, `r5fix/edits-en.json` (388: 45 edits; Brazil visa-free entry confirmed in § 41(2) AufenthV). Translators: 253 r5t-56..58, 255 r5t-59..61; 388 edits r5t-62 ar fr de, 63 es tr fa, 64 pt ru uk, 65 hi ur zh, 66 sq id → `r5fix/edits/388.<loc>.json`. Next label r5t-67.
+- Then: check, URL check (253, 255, 388), merge 388 with merge-edits.cjs, apply, render, mark Batch 27 done.
+- Follow-ups from V6: #388 Chile/Peru rows not settled, EU rows not checked, India line in the worked example still says VFS service charge.
