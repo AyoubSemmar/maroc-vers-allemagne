@@ -505,3 +505,12 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - r7fix LIVE (r7fix/applied/r7fix.json): 215 course example replaced, German courses marked as normally private; 115 mobility premium added. 12 languages each. Render check to do.
 - W1 done: 360 364 377 read and approved. Translators: r7t-4..7 = 360+364 (r7t-7 uk,sq,id also 377), r7t-8..10 = 377+138 in the other languages.
 - To check: live articles saying the EHIC works in "EU/EEA + Switzerland" for everyone. Non-EU passports: not in DK, IS, LI, NO, CH (few exceptions).
+- W2, W3, W6 done; 370 379 44 23 113 117 20 21 42 read and approved. Only W5 (119 176 162) open.
+- Translators running: r7t-11..14 = 370+379, r7t-15..17 = 23+113, r7t-18..20 = 44+42. To start: 117+20 (12 loc), 21+119 (ar fr de), 162+176 (hi de). Done: 114 116 (12 loc).
+- r7fix render 24/24 OK (115, 215).
+- W5 done; 119 162 176 approved. ALL 18 English articles approved. Translators r7t-21..23 = 117+20, r7t-24 = 21+119 (ar fr de), r7t-25 = 162+176 (hi de).
+- 622: India's Form 10F → Form 41, LIVE in 8 languages (r7fix/applied/r7fix-622.json).
+
+## Batch 30 = R8 — vocational training (18) — task files ready (r8/WRITER-TASK.md, TRANSLATOR-TASK.md), sources dumped
+- Writers to start: W1 5 6 9 · W2 8 64 65 · W3 66 68 69 · W4 70 71 120 · W5 74 75 229 · W6 91 104 112.
+- Locales: 15 for 5 69 71 112 · 12 for 6 8 64 65 66 68 70 74 75 229 91 104 120 (6 64 66 74 75 are new in 8 languages) · ar fr en de for 9.
