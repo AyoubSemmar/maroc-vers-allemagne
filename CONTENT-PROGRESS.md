@@ -415,3 +415,11 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - [x] translations 139 files (Sonnet) · numcheck/scan OK · links: all reachable pages load (4 make-it-in-germany.com links not checkable: CAPTCHA) · r3.json 0 warnings → apply ok=17 (backups r3/backups) → render 45/45 OK
 
 **Batch 25 DONE 2026-12-23.** Next: Batch 26 = R4.
+
+## Batch 26 = R4 — visa and law group, GEO v2 (started 2026-12-23, writers on Opus 5.6)
+- Ids (17): 137, 153, 155, 163, 182, 186, 194, 205, 216, 217, 218, 221, 228, 237, 302, 145, 209. Dumped to src/. Existing locales only (~79 translations).
+- Follow-up fixes in the same batch (live pages, passage level → r4fix/): #427 (portal before VFS), #388 (Senegal translations), #522/#523 (Bavaria fees), #164 (€934, €620).
+- Remaining for R5–R7 (52): 17 18 20 23 26 28 33 35 42 44 51 52 54 63 66 76 79 80 85 91 99 104 106 108 109 112 113 114 116 117 119 120 127 130 133 138 158 162 166 173 176 181 210 222 238 349 353 357 360 370 372 379
+- [x] r4/WRITER-TASK.md + r4/TRANSLATOR-TASK.md
+- [ ] EN writers: X1 137/163/194 · X2 145/209/155 · X3 153/205/186 · X4 182/218/302 · X5 216/217/221 · X6 228/237 + follow-up fixes
+- [ ] translations (Sonnet) · checks · URL check · build · apply · render · commit
