@@ -404,7 +404,9 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - Remaining for R4–R7 (69): 17 18 20 23 26 28 33 35 42 44 51 52 54 63 66 76 79 80 85 91 99 104 106 108 109 112 113 114 116 117 119 120 127 130 133 137 138 145 153 155 158 162 163 166 173 176 181 182 186 194 205 209 210 216 217 218 221 222 228 237 238 302 349 353 357 360 370 372 379
 - Translations: existing locales only.
 - [x] r3/WRITER-TASK.md + r3/TRANSLATOR-TASK.md
-- [ ] EN writers (Opus 5.6): W1 169/183/260 · W2 259/12/11 · W3 59/14/61 · W4 55/62/100 · W5 24/214/248 · W6 16/144 DONE
+- [ ] EN writers (Opus 5.6): W1 169/183/260 · W2 259/12/11 DONE · W3 59/14/61 · W4 55/62/100 · W5 24/214/248 · W6 16/144 DONE
   - W6: **law changes to check in other live pages:** July 2026 § 18(4) fixed-term permits run contract + 6 months (was 3); § 18(5) at least 6 months left after a reported job loss (9 if exploited) → check #142, #146, #194, #242; § 45c since Jan 2026 (employer must inform about free advice). § 104c Chancen-Aufenthaltsrecht expired. Old #16/#144: wrong points table, €45,300, €1,027, 4-year settlement, 3-year citizenship, banned links. make-it-in-germany.com now shows a CAPTCHA → link only, no facts from it.
+  - W2: **FOLLOW-UP live #522/#523:** Bavaria is outdated ("mostly none"): Hochschule München charges non-EU €500 BA / €700 MA per semester since WS 2026/27, FAU starts summer 2027 (+ €100 per application); semester fee range should start at €97 (LMU), not €150. Algeria: Algiers wants German translations (also of French docs), MFA pre-certification of diplomas, ~3 months + up to 2 months for the appointment; Goethe Algiers no courses until spring 2027. Moroccan/Algerian Bac = no direct access (uni-assist) → check #10/#13/#221/#527. DAAD site offline since 17.12.2026 (daad-interim.de) → no new DAAD links; re-check existing DAAD links later.
+  - Translations: r3t-7..10 (259 ×3, 12 ×3, 11 ×11) running.
   - Translations: r3t-1..3 (16 ×11, 144 zh), r3t-4..6 (144 ×13) running.
 - [ ] translations (Sonnet) · checks · URL check · build · apply · render · commit
