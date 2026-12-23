@@ -421,11 +421,13 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - Follow-up fixes in the same batch (live pages, passage level → r4fix/): #427 (portal before VFS), #388 (Senegal translations), #522/#523 (Bavaria fees), #164 (€934, €620).
 - Remaining for R5–R7 (52): 17 18 20 23 26 28 33 35 42 44 51 52 54 63 66 76 79 80 85 91 99 104 106 108 109 112 113 114 116 117 119 120 127 130 133 138 158 162 166 173 176 181 210 222 238 349 353 357 360 370 372 379
 - [x] r4/WRITER-TASK.md + r4/TRANSLATOR-TASK.md
-- [ ] EN writers: X1 137/163/194 DONE · X2 145/209/155 DONE · X3 153/205/186 · X4 182/218/302 · X5 216/217/221 · X6 228/237 + follow-up fixes
+- [ ] EN writers: X1 137/163/194 DONE · X2 145/209/155 DONE · X3 153/205/186 · X4 182/218/302 · X5 216/217/221 DONE · X6 228/237 + follow-up fixes
   - X2: **2027 Blue Card figures official** (digital.diplo.de/blaue-karte: €53,100 / €48,108.60; § 19c(2) €47,790; 45+ €58,410; checked by me) → UPGRADE-BRIEF updated; sweep live pages that say "expected". § 20: 18 months also after Ausbildung. **Live #142 still shows 2025 salaries (€48,300 / €43,759.80)** → fix in r4fix. #257 describes the 6-month job-seeker permit as current; #317 points table (local copy) to check; #63 (R5) €934.
   - X1: 194 switched to the confirmed 2027 salaries. r3/248 checked on service.berlin.de: "foreign health insurance is not sufficient" = correct as written; €41,000 is for the first permit (€46,000 for extensions, not in the article).
   - `scripts/content/cache-live-en.cjs` copies the English of all live articles to scripts/out/map/live-en (one row at a time) for the old-figures scan.
-  - Translations: r4t-1..5 (145 ×11, 209 ×8) DONE; running r4t-6..15 (209 hi,ur,zh; 155 hi,de; 137, 163, 194 ×11 each).
+  - X5: Egypt = TLScontact + legalisation (€31), Turkey = portal only, Morocco: Office des Changes rule (15,000 MAD/month, 12 months in advance) covers the blocked account; #388 rows for Egypt/Turkey/Morocco wrong → sent to X6.
+  - #248 Arabic title changed (was near-identical to #163) → r4fix/upgrades/title-248.json, apply with the batch.
+  - Translations DONE: 145, 194 (missing tr,fa,pt,ru), 209 ×8, 137 ×4, 163 ×4. Running: r4t-6,7,9,10,12,14 and r4t-16 (216 ar,de; 217 tr,de), r4t-17 (221 ar,fr,de).
 - [ ] translations (Sonnet) · checks · URL check · build · apply · render · commit
 
 ## SCOPE CORRECTION 2026-12-23 (scan of all 565 live articles: `scripts/content/scan-old-figures.cjs` on live-en/)
