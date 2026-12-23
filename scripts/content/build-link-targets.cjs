@@ -5,9 +5,9 @@ const env = Object.fromEntries(fs.readFileSync('.env.local', 'utf8').split(/\r?\
 const H = { apikey: env.SUPABASE_SERVICE_ROLE_KEY, Authorization: 'Bearer ' + env.SUPABASE_SERVICE_ROLE_KEY };
 (async () => {
   const rows = [];
-  for (let from = 0; ; from += 200) {
-    const r = await fetch(`${env.NEXT_PUBLIC_SUPABASE_URL}/rest/v1/articles?select=id,title,category,meta:translations->_meta,entitle:translations->en->>title&order=id&offset=${from}&limit=200`, { headers: H });
-    const b = await r.json(); if (!Array.isArray(b)) throw new Error(JSON.stringify(b)); rows.push(...b); if (b.length < 200) break;
+  for (let from = 0; ; from += 20) {
+    const r = await fetch(`${env.NEXT_PUBLIC_SUPABASE_URL}/rest/v1/articles?select=id,title,category,meta:translations->_meta,entitle:translations->en->>title&order=id&offset=${from}&limit=20`, { headers: H });
+    const b = await r.json(); if (!Array.isArray(b)) throw new Error(JSON.stringify(b)); rows.push(...b); if (b.length < 20) break; await new Promise(s => setTimeout(s, 300));
   }
   const isAr = s => /[\u0600-\u06FF]/.test(s || '');
   const out = [];
