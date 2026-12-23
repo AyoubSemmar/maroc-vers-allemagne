@@ -467,3 +467,5 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - V6 DONE: 253, 255, `r5fix/edits-en.json` (388: 45 edits; Brazil visa-free entry confirmed in § 41(2) AufenthV). Translators: 253 r5t-56..58, 255 r5t-59..61; 388 edits r5t-62 ar fr de, 63 es tr fa, 64 pt ru uk, 65 hi ur zh, 66 sq id → `r5fix/edits/388.<loc>.json`. Next label r5t-67.
 - Then: check, URL check (253, 255, 388), merge 388 with merge-edits.cjs, apply, render, mark Batch 27 done.
 - Follow-ups from V6: #388 Chile/Peru rows not settled, EU rows not checked, India line in the worked example still says VFS service charge.
+- **253, 255 applied live** (`r5/applied/r5b.json`); **388 corrections applied live** in 15 languages (675 edits, one portal name per page, worked-example comma, ru/uk thousands with spaces; `r5fix/applied/r5-388.json`); bold fixes for #87 zh and #502 ar (`r5fix/applied/bold.json`). All 17 articles of Batch 27 are live. Only the render check is still open.
+- 253/255 links: 9 diplo/auswaertiges-amt pages refuse automated checks (V6 opened them in a browser), 2 others load.
