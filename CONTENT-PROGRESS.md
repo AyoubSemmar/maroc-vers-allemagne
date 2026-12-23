@@ -521,3 +521,7 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - r8fix LIVE (r8fix/applied/r8fix.json): 111 six-month search time § 16a (4); 124 AFBG three years instead of 15 months; 410 training visa = embassy waiting list; 411 only the honorary consul in Tangier legalises. Render check 32 of 32 ok.
 - Translators: r8t-1..4 = 5+71 (+112 uk sq id in t4), r8t-5..7 = 91+112, r8t-8..10 = 70+120, r8t-11..13 = 66+104, r8t-14 = 6+9 ar fr de. r8t-15..17 = 68+69, r8t-18 = 6 es tr fa pt ru, r8t-19 = 6 hi ur zh + 69 uk sq id, r8t-20..22 = 74+75. 229 waits for a partner from W2 (229+8, 64+65).
 - Live 479 481 482 484 492–495 512 already have €1,048/€822: writers saw old dumps, nothing to fix. Later salary batch: 308 332 340 have old unsourced pay figures; page 106 English title still says "Every Moroccan Trainee".
+- LIVE 2026-12-23: 9 (r8a) · 5 66 70 71 91 104 112 120 (r8b) · 6 68 69 (r8c) · 6 66 74 75 (r8d, widened to 12 languages, audience morocco → global).
+- 8 64 65 approved. Translators r8t-23..25 = 8+229, r8t-26..28 = 64+65. When publishing 64: set "addLocales": true and "audience": "global" in the upgrade file (new in 8 languages).
+- apply-upgrade.cjs: now supports "audience" and prints SKIPPED when complete translations are not in _meta.locales. Only 6 and 66 had been affected, fixed the same day.
+- 207: nursing pay corrected to the May 2026 municipal rate (€1,490 / 1,550 / 1,650, net about €1,165), LIVE (r8fix2). 299: Blue Card figures old (€48,300 / €43,760 → €53,100 / €48,108.60), fix with the salary batch.

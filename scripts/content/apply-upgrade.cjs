@@ -19,7 +19,10 @@
  *   Writing translations.en on an English-base row would hide its body (that broke #185 once).
  *
  * Safety: every touched row is backed up to <dir>/backups/<id>.json before the update.
- * A locale not listed in translations._meta.locales is never added.
+ * A locale not listed in translations._meta.locales is never added, unless the entry has "addLocales": true.
+ * "audience": "global" in the entry updates _meta.audience (needed when a morocco article is widened,
+ * otherwise enforce-article-locales.mjs would delete the new locales again).
+ * Complete translations that are skipped because of a missing flag are reported as SKIPPED.
  */
 const fs = require('fs');
 const path = require('path');
@@ -88,10 +91,11 @@ function mergeLocale(cur, up) {
     const patch = { translations: { ...tr } };
     const touched = [];
     const added = [];
+    const skipped = [];
     for (const [loc, upLoc] of Object.entries(up.locales || {})) {
       if (!metaLocs.includes(loc)) {
         // New locale: only with "addLocales": true in the upgrade entry, and only a complete translation.
-        if (!up.addLocales || loc === base || !(upLoc.title && upLoc.summary && upLoc.content && Array.isArray(upLoc.faqsReplace))) continue;
+        if (!up.addLocales || loc === base || !(upLoc.title && upLoc.summary && upLoc.content && Array.isArray(upLoc.faqsReplace))) { skipped.push(loc); continue; }
         added.push(loc);
       }
       if (loc === base) {
@@ -108,6 +112,11 @@ function mergeLocale(cur, up) {
       patch.translations._meta = { ...(tr._meta || {}), locales: [...metaLocs, ...added] };
       touched.push('+' + added.join('+'));
     }
+    if (up.audience && up.audience !== (tr._meta || {}).audience) {
+      patch.translations._meta = { ...(patch.translations._meta || {}), audience: up.audience };
+      touched.push('audience=' + up.audience);
+    }
+    if (skipped.length) console.log(`  #${id} SKIPPED locales not in _meta: ${skipped.join(',')} (addLocales missing?)`);
     if (up.date) patch.date = up.date;
     if (DRY) { console.log(`  #${id} [dry] base=${base} would touch [${touched.join(',')}]`); ok++; continue; }
     fs.writeFileSync(path.join(bdir, `${id}.json`), JSON.stringify(row));
