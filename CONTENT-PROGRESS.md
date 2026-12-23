@@ -525,3 +525,10 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - 8 64 65 approved. Translators r8t-23..25 = 8+229, r8t-26..28 = 64+65. When publishing 64: set "addLocales": true and "audience": "global" in the upgrade file (new in 8 languages).
 - apply-upgrade.cjs: now supports "audience" and prints SKIPPED when complete translations are not in _meta.locales. Only 6 and 66 had been affected, fixed the same day.
 - 207: nursing pay corrected to the May 2026 municipal rate (€1,490 / 1,550 / 1,650, net about €1,165), LIVE (r8fix2). 299: Blue Card figures old (€48,300 / €43,760 → €53,100 / €48,108.60), fix with the salary batch.
+
+## Batch 31 = R9 — 13 work-life pages (started 2026-12-23)
+- Instructions: scripts/out/map/r9/WRITER-TASK.md + TRANSLATOR-TASK.md. Check script r9check.sh in the session scratchpad.
+- Writers: W1 = 17 181 28 · W2 = 18 26 33 · W3 = 35 99 106 · W4 = 108 109 · W5 = 171 172.
+- Locales: 15 for 26 33 · 12 for the others (18 is new in 8 languages: "addLocales": true, "audience": "global").
+- Direct link fixes to do: 19 27 406 (/cv-builder, /anschreiben-generator).
+- Batch 32 = R10 (daily life): 51 52 54 80 127 130 133 166 173 210 + check 158 and 395. Batches 33 + 34 = salary pages.
