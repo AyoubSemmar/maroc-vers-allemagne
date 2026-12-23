@@ -535,3 +535,4 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - Batch 30: 8 64 65 229 LIVE (r8e) → all 18 articles live. Page check 208/208 and 48/48. BATCH 30 COMPLETE.
 - 108 109 approved (W4). Translators r9t-1..3 = 108+109.
 - FOLLOW-UP AGG reform: Bundestag 17 Dec 2026, deadline § 15 (4) from 2 to 4 months, Bundesrat early 2027. When § 15 on gesetze-im-internet.de changes, update 69 104 107 109 135 400 517 519 576 (check 177 404 516).
+- 171 172 approved (W5). Translators r9t-4..6 = 171+172. Job counts in 172 carry their date (23 December 2026).
