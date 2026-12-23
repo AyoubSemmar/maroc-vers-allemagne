@@ -9,7 +9,7 @@ Rules:
 - Keep unchanged: markdown structure (same number of `##` H2 and table lines), every link URL (same list, same order), numbers and € amounts (local decimal/thousand formatting is fine; values identical), brand names, and German terms (keep the German term, translate the explanation).
 - Translate the labels `**Quick answer:**` and `**Key facts (2027):**` naturally.
 - Last line: translate it, but keep the name exactly `Ayoub Semmar` in Latin letters.
-- Arabic = Modern Standard Arabic; Urdu = standard Urdu; Persian = standard Persian; Hindi = standard Hindi; all with Western digits 0-9. Chinese = Simplified. German = formal "Sie". Others standard and natural. Portuguese = Brazilian.
+- Arabic = Modern Standard Arabic; Urdu = standard Urdu; Persian = standard Persian; Hindi = standard Hindi; all with Western digits 0-9. Chinese = Simplified. German = formal "Sie". French = "vous". Spanish = formal "usted" (not "tú"). Russian amounts use a space for thousands (€1 031), never a dot. Others standard and natural. Portuguese = Brazilian.
 - title ≤ 65 characters (Chinese ≤ 32); summary ≤ 155 characters (Chinese ≤ 80).
 - Write each file with a Node script (`JSON.stringify`), never by hand; re-read it to confirm it parses.
 - **Scratch files: use ONLY your own private subfolder `<session scratchpad>/<your task label>/` with unique file names** — other translators run in parallel and share the scratchpad root. Never run a script you did not just write.
