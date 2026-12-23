@@ -32,6 +32,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 21 | N13 Language | done 2026-12-23 | ids 592–605 |
 | 22 | N14 Cities + tax | DONE | 20 new (#606–625), 142 locale versions |
 | 23 | R1 Chancenkarte-from-X (1/2) | DONE | 16 upgrades (41 locale versions) |
+| 24 | R2 Chancenkarte-from-X (2/2) + #154/#190 | in progress | 17 upgrades, see section below |
 | 23–24 | R1–R2 Chancenkarte-from-X | todo | |
 | 25–29 | R3–R7 remaining upgrades | todo | |
 
@@ -374,3 +375,10 @@ Batch 14 follow-ups:
 - [x] build r1-batch23.json (0 warnings) → apply --dry ok=16 → apply ok=16 (backups in r1/backups) → render 41/41 OK on localhost
 
 **Batch 23 DONE 2026-12-23.** Next: Batch 24 = R2 (339, 341, 343, 346, 348, 352, 354, 356, 358, 365, 373, 376, 378, 380, 386) + fix "English C1 or native speaker" in live #27/#180/#312/#367 (+ check other upgraded country pages and #154/#190/#198).
+
+
+## Batch 24 = R2 — Chancenkarte-from-X part 2 (+ #154 Indians, #190 Pakistanis)
+Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to src/ (incl. 154/190/198).
+- [ ] EN writers (Opus): W1 339/341/343 · W2 358/356/346 · W3 348/352/365 · W4 373/376/378 · W5 354/380/386 · W6 154/190
+- [ ] translations (Sonnet) · checks · URL check · build · apply · render · commit
+- [ ] then: fix "English C1 or native speaker" live in #27/#180/#312/#367; check 306/314/328/331/335/359/361/369/371/375/382 and #198
