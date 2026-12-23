@@ -29,7 +29,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 18 | N10 Insurance, health, family | done 2026-12-23 | ids 548–563 |
 | 19 | N11 Housing + phone | done 2026-12-23 | ids 564–577 |
 | 20 | N12 Admin + driving | done 2026-12-23 | ids 578–591 |
-| 21 | N13 Language | todo | |
+| 21 | N13 Language | in progress | 14 new, see section below |
 | 22 | N14 Cities + tax | todo | |
 | 23–24 | R1–R2 Chancenkarte-from-X | todo | |
 | 25–29 | R3–R7 remaining upgrades | todo | |
@@ -315,3 +315,10 @@ Batch 14 follow-ups:
 - ids: 578 ADM-01 SV-Nummer · 579 ADM-02 Rundfunkbeitrag · 580 ADM-03 Wohnungsgeberbestätigung · 581 ADM-04 Bürgeramt appointment · 582 ADM-05 leaving/Abmeldung · 583 ADM-07 recycling/Pfand · 584 ADM-08 post/Packstation · 585 ADM-11 lost passport/eAT · 586 ADM-12 sworn translation · 587 ADM-13 first week · 588 DRV-01 licence from scratch (15 loc) · 589 DRV-02 theory test languages (7 loc) · 590 DRV-06 owning a car · 591 DRV-07 international permit
 - follow-ups: Bürgergeld → Grundsicherungsgeld site-wide (verify first) · #208 Ukraine exchange list · postage final decision spring 2027 (584) · Rundfunkbeitrag €18.64 BVerfG (579, 587) · driving-school reform start (588) · Ukrainian/Kurmanji theory test start 1.4.2027 (589)
 - **Batch 20 DONE 2026-12-23.**
+
+## Batch 21 (N13 Language & exams): started 2026-12-23
+- [x] topics.json (14: LNG-03…16, category integration, audience global; 106 translations; LNG-04/09/14 in all 15 locales; LNG-15 ar/fr/en/tr). Existing: 407 Goethe pillar, 429 Goethe India, 56 TestDaF/DSH, 441 citizenship language.
+- [x] WRITER-TASK.md (adds /learn-german course links as allowed internal paths) + TRANSLATOR-TASK.md (+ Batch 20 lessons: Arabic dual forms, no home-country institution swaps, no abbreviations, German exam names/sample answers stay German)
+- [ ] EN writers (Opus): W1 LNG-03/05/16 · W2 LNG-04/09 · W3 LNG-06/14/15 · W4 LNG-07/08 · W5 LNG-10/11 · W6 LNG-12/13: all running
+- [ ] translations 106 (Sonnet, label b21t-N)
+- [ ] number check · extra-sources.txt HTTP check · translation-plan · gen20-validate · check-links · slug check · insert · render · commit · link-targets
