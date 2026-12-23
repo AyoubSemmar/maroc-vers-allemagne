@@ -28,7 +28,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 17 | N9 Money | done 2026-12-23 | ids 532–547 |
 | 18 | N10 Insurance, health, family | done 2026-12-23 | ids 548–563 |
 | 19 | N11 Housing + phone | done 2026-12-23 | ids 564–577 |
-| 20 | N12 Admin + driving | in progress | 14 new, see section below |
+| 20 | N12 Admin + driving | done 2026-12-23 | ids 578–591 |
 | 21 | N13 Language | todo | |
 | 22 | N14 Cities + tax | todo | |
 | 23–24 | R1–R2 Chancenkarte-from-X | todo | |
@@ -303,6 +303,15 @@ Batch 14 follow-ups:
 ## Batch 20 (N12 Admin + driving): started 2026-12-23
 - [x] topics.json (14: ADM-01/02/03/04/05/07/08/11/12/13, DRV-01/02/06/07; 80 translations; DRV-01 in all 15 locales, DRV-02 in ar/tr/ru/uk/fa/de). ADM-06/09/10 and DRV-03/04/05 already exist (#402, 412, 423, 414, 425, 415).
 - [x] WRITER-TASK.md + TRANSLATOR-TASK.md (+ Batch 19 lessons: no "Term (*Term*)", no German self-gloss in de, word-numbers → digits)
-- [ ] EN writers (Opus): W1 ADM-01/02/05 · W2 ADM-03/04/11 · W3 ADM-07/08/13 · W4 ADM-12 + DRV-06/07 · W5 DRV-01/02 — running
-- [ ] translations 80 (Sonnet, label b20t-N)
-- [ ] number check · extra-sources.txt HTTP check · translation-plan · gen20-validate · check-links · slug check · insert · render · commit · link-targets
+- [x] EN writers (Opus): W1 ADM-01/02/05 DONE · W2 ADM-03/04/11 DONE · W3 ADM-07/08/13 DONE · W4 ADM-12 + DRV-06/07 DONE · W5 DRV-01/02 DONE
+  - DRV-02: theory test languages (FeV Anl. 7): EN FR EL IT PL PT RO RU HR ES TR + Hocharabisch; Ukrainian + Kurmanji added (BR-Drs. 318/26, start reported 1.4.2027); Persian NOT offered; interpreter only sign-language. Ukraine on FeV Anl. 11 since 18.08.2026 (exchange without tests). DRV-01: ADAC Dec 2026 total €2,500–4,500; reform: Bundesrat 18.12.2026, start date open.
+  - ADM-08: postage from 1.1.2027 Standardbrief €1.15 (was €0.95), provisional BNetzA approval 18.12.2026, final decision maybe spring 2027 → recheck. ADM-13 uses Rundfunkbeitrag €18.36 from UPGRADE-BRIEF → align with ADM-02 finding.
+  - ADM-02: Rundfunkbeitrag still €18.36 (KEF €18.64 pending BVerfG). **SITE-WIDE FOLLOW-UP: Bürgergeld renamed "Grundsicherungsgeld" since 1.7.2026 (per rundfunkbeitrag.de) → verify on official source, then update articles mentioning Bürgergeld (509, 570, 547, 566… grep).** Abmeldung: §51 AufenthG lapse rules (6 months; Blue Card 12; NE after 15 yrs).
+  - ADM-12: JVEG §11 €1.95/2.15/2.30 per 55 chars. DRV-06: transport ministry domain now bmv.de; HU+AU ~€163 (2026). DRV-07: FeV §29 translation exemptions; Anlage 11 includes Ukraine + Albania.
+  - ADM-11: eAT replacement €67 (§45c AufenthV), ~4–8 weeks; block card via 116 116. ADM-04: non-EU (eAT) arrivals cannot use online registration (verified Berlin).
+  - Follow-up for #208: add Ukraine on exchange list.
+- [x] translations 80 (Sonnet, b20t-1..31) DONE. Fixes: tr Duldung gloss (DRV-01); es summary 159→153 (ADM-01); fr "carte vitale allemande" → "carte d'assurance maladie (Gesundheitskarte)" (ADM-01); fr "rdv" spelled out (ADM-04); ar "سنة واحدة (1)" ×6 cleaned (DRV-07); ar "2 أسبوع/2 نسخة" → dual forms (ADM-13 ×3, ADM-08 ×1, ADM-12 ×3). German sweep: 0 "Term (*Term*)"; ADM-12 de "Übersetzung:" hit is normal prose. Accepted: de "rund um die Uhr" for 24 h (ADM-08), ar duals in ADM-07/13 numcheck.
+- [x] steps: extra-sources 59 URLs, all 200 · plan 0 missing · validate 14/14, 94 files · check-links 0 · slugs 0 · insert 578–591 · render ok 94
+- ids: 578 ADM-01 SV-Nummer · 579 ADM-02 Rundfunkbeitrag · 580 ADM-03 Wohnungsgeberbestätigung · 581 ADM-04 Bürgeramt appointment · 582 ADM-05 leaving/Abmeldung · 583 ADM-07 recycling/Pfand · 584 ADM-08 post/Packstation · 585 ADM-11 lost passport/eAT · 586 ADM-12 sworn translation · 587 ADM-13 first week · 588 DRV-01 licence from scratch (15 loc) · 589 DRV-02 theory test languages (7 loc) · 590 DRV-06 owning a car · 591 DRV-07 international permit
+- follow-ups: Bürgergeld → Grundsicherungsgeld site-wide (verify first) · #208 Ukraine exchange list · postage final decision spring 2027 (584) · Rundfunkbeitrag €18.64 BVerfG (579, 587) · driving-school reform start (588) · Ukrainian/Kurmanji theory test start 1.4.2027 (589)
+- **Batch 20 DONE 2026-12-23.**
