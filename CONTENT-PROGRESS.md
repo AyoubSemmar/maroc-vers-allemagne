@@ -32,7 +32,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 21 | N13 Language | done 2026-12-23 | ids 592–605 |
 | 22 | N14 Cities + tax | DONE | 20 new (#606–625), 142 locale versions |
 | 23 | R1 Chancenkarte-from-X (1/2) | DONE | 16 upgrades (41 locale versions) |
-| 24 | R2 Chancenkarte-from-X (2/2) + #154/#190 | in progress | 17 upgrades, see section below |
+| 24 | R2 Chancenkarte-from-X (2/2) + #154/#190 | DONE | 17 upgrades (43 locale versions) + native-speaker fix #312/#367 |
 | 23–24 | R1–R2 Chancenkarte-from-X | todo | |
 | 25–29 | R3–R7 remaining upgrades | todo | |
 
@@ -379,6 +379,22 @@ Batch 14 follow-ups:
 
 ## Batch 24 = R2 — Chancenkarte-from-X part 2 (+ #154 Indians, #190 Pakistanis)
 Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to src/ (incl. 154/190/198).
-- [ ] EN writers (Opus): W1 339/341/343 · W2 358/356/346 · W3 348/352/365 · W4 373/376/378 · W5 354/380/386 · W6 154/190
+- [x] EN writers (Opus): W1 339/341/343 DONE · W2 358/356/346 DONE · W3 348/352/365 · W4 373/376/378 DONE · W5 354/380/386 DONE · W6 154/190 DONE
+  - W6: #154 rebuilt as eligibility explainer (route 1 = recognised degree, no points/no language; India missions exclude PTE/Duolingo/TOEFL online; one-year ITI fails 2-year gate), procedure left to #317. #190: Islamabad (ICT/Punjab/KP/GB/AJK) vs Karachi (Sindh/Balochistan), portal, €75 in PKR cash, HEC attestation + anabin printouts, no sworn translators in PK, verification PKR 79,000 from 1.9.2026. Old #190: invented points table, DAAD/BIBB instead of ZAB, Lahore→Karachi wrong. Old #154: recognised workers "need language", "Chancenkarte II" extension — wrong.
+  - Follow-up: Karachi mission page still says €1,027 + €500 ticket; #317 says "IELTS or TOEFL" but India missions page names neither IELTS nor online TOEFL → recheck #317 wording in a later fix pass.
+  - W2: Australia — only CG Sydney issues visas (portal pre-check, >6 months residence, ~2 weeks, €75 card/AUD cash); § 41 route: apply within 90 days, no work before approval, Berlin refuses local Chancenkarte applications unless prior work/study/training visa. Ireland — Dublin embassy directly (not VisaMetric), IRP card, ZAB on points route, Irish not in Schengen/Blue Card. France — only Paris takes visa applications (not the 4 consulates), portal + booking link; Maghreb/Senegal docs = legalisation. Old: Canberra/"other consulates", native-speaker point, ages 35–39, banned tool links.
+  - W1: § 41(1) AufenthV covers AU/IL/JP/CA/KR/NZ/UK/US incl. Chancenkarte, BUT Berlin LEA: "No Opportunity card … after visa-free entry", London embassy warns; Munich says switching needs work/training permit → articles present the home-country visa as the safe route. USA: 9 missions by state, portal, €75 in USD. UK: since 01.10.2026 online only, TLScontact London + Edinburgh (Scotland), weekly capacity/waiting list, 2–3 weeks. Canada: only CG Toronto issues visas, €75 = CAD 118, ~4 weeks. Old: Manchester/Ottawa/Montreal/Vancouver as visa offices, invented "studied in Germany" point.
+  - W5: Argentina/Colombia not § 41(1) (only short visa-free stays) and § 20a(4) s.2 blocks switching from a tourist stay; Thailand needs a visa for short stays. Buenos Aires portal-only, ~6 weeks, ARS cash; Bogotá portal + ZAB required, apostille + translation, 24-h cancellation = 4-week block; Bangkok portal or paper (not VFS), ~3 weeks, Thai certificates need no legalisation; Thailand joins Apostille Convention 28-02-2027 (hedged).
+  - Follow-up: add UK (party, accepted) + Canada (party since 2024 — check German objection) + Thailand (from 28-02-2027) to apostille-germany.md; § 41 Berlin warning also for any Japan/Korea/Israel pages.
+  - Follow-up: Dublin mission page still says €1,027 (2024).
+  - W4: Amman — portal → pre-check → e-mail booking (~4 weeks wait, ~3 weeks processing), €75 JOD cash, legalisation via VFS after MoFA (€32/doc), private-university docs cannot be legalised, Amman checklist says **€1,092/month = €13,104** (June 2026). Saudi — all national visas at embassy Riyadh (Jeddah no general consular appointments since 1.8.2025), domain now saudiarabien.diplo.de, iqama, ~4 weeks; **embassy: Saudi apostilles not yet accepted without restriction → legalisation** (apostille-germany.md updated). UAE — only CG Dubai (Abu Dhabi embassy no consular work), Emirates ID ≥6 months, portal, up to 12 weeks, MoFA attestation + legalisation €36. Old: Jeddah region split, A2 gate (UAE), native-speaker point, banned links.
+  - My fixes: W4 had assumed US$1.15–1.20/€ → replaced with ECB 22-12-2026 US$1.069 (JOD 9,900 / SAR 52,500 / AED 51,400 for 12 months); #343 CAD 20,090 vs 20,100 aligned; #154 de title reworded.
+  - Follow-up: check other live articles claiming Saudi apostilles work; Amman €1,092 vs €1,091 → check whether the 2027 figure changed.
+- [x] translations (Sonnet r2t-1…13) all DONE. My edits: #154 de title, #341 de "Personen mit Wohnsitz", #376 de labels → Kurzantwort/Wichtige Fakten (2027), #386 de self-gloss removed, #365 fr title, #352 leu → ECB 5.349 (≈70,000 lei)
+- [x] verify-upgrade-dir 17/17 OK · numcheck clean · scan clean (43 files)
+- [x] URLs: r2/extra-urls.txt 63 new; 6 curl 200 (gesetze, ZAB, Berlin); 57 diplo/germany.info/goethe pages + Pakistan PDF loaded in built-in browser with matching titles — all OK
+- [x] build r2-batch24.json (0 warnings) → apply --dry ok=17 → apply ok=17 (backups r2/backups) → render 43/43 OK on localhost
+- [x] native-speaker fix: scanned #27/#180/#198/#306/#312/#314/#328/#331/#335/#359/#361/#367/#369/#371/#375/#382 — only **#312 (ar/en/de/fr) and #367 (en/de/fr)** had "English C1 or native speaker" (27/180/369 = false alarms: proofreading advice / already "certificate"). Fixed via r2fix/ (apply ok=2, re-read from DB: 0 left).
+
+**Batch 24 DONE 2026-12-23.** All 44 Chancenkarte-from-X pages now deepened (13 U + 16 R1 + 15 R2) + #154/#190. Next: Batch 25 = R3 (remaining kept articles, lighter GEO v2).
 - [ ] translations (Sonnet) · checks · URL check · build · apply · render · commit
-- [ ] then: fix "English C1 or native speaker" live in #27/#180/#312/#367; check 306/314/328/331/335/359/361/369/371/375/382 and #198

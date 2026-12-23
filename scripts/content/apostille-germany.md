@@ -20,10 +20,11 @@ Source: HCCH Apostille Convention status table https://www.hcch.net/en/instrumen
 | Mongolia | Germany objected 2009, not withdrawn |
 | Dominican Republic, Liberia | Germany objected, not withdrawn |
 | Thailand | party, but only in force from **28 Feb 2027** |
-| Egypt, Nigeria, Ghana, Kenya, Jordan, Iran (and other non-parties) | not parties to the Convention |
+| Egypt, Nigeria, Ghana, Kenya, Jordan, UAE, Iran (and other non-parties) | not parties to the Convention (UAE: Dubai CG legalises after MoFA attestation, R2 Dec 2026) |
+| Saudi Arabia (in practice) | party, but German embassy Riyadh says Saudi apostilles are **not yet accepted without restriction** by German authorities and still legalises (MoFA stamp → translation → embassy legalisation) — follow the embassy (R2 writer, Dec 2026) |
 
 ## Apostille WORKS with Germany
-USA, Mexico, Argentina, Colombia, Chile, Brazil (table; notification page unreadable), Peru (objection withdrawn 2014), Turkey, Russia, Ukraine (withdrawn 2010), Georgia (withdrawn 2010), Albania (withdrawn 2016), Serbia, Moldova (withdrawn 17-07-2026), Azerbaijan (withdrawn 16-03-2026), Kyrgyzstan (withdrawn 2024), Paraguay (withdrawn 2022), Kazakhstan, China (since 7-11-2023), Indonesia, Saudi Arabia, South Africa, and all EU/EEA states.
+USA, Mexico, Argentina, Colombia, Chile, Brazil (table; notification page unreadable), Peru (objection withdrawn 2014), Turkey, Russia, Ukraine (withdrawn 2010), Georgia (withdrawn 2010), Albania (withdrawn 2016), Serbia, Moldova (withdrawn 17-07-2026), Azerbaijan (withdrawn 16-03-2026), Kyrgyzstan (withdrawn 2024), Paraguay (withdrawn 2022), Kazakhstan, China (since 7-11-2023), Indonesia, South Africa, United Kingdom, Australia, and all EU/EEA states. (Canada: party since 11-01-2024 — German objection status not yet checked; don't claim acceptance.)
 
 ## Wording to use
 - Legalisation countries: "Germany does not accept apostilles from <country>. Your documents must be legalised (or verified by the German embassy) — check the German mission's website for the current procedure."
