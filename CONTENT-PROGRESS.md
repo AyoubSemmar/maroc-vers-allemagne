@@ -446,3 +446,7 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - Follow-ups: #388 lines "book as soon as admission arrives" (general tip + Nigeria/Ghana) vs portal pre-check, and its unchecked country rows; #164 full upgrade (translations have an older structure; "job seeker visa", VFS for India); #152 #543 #158 #178 #428 (see above).
 - TOOLS: calculators earn 43 clicks per page vs 12 for articles (GSC, 3 months to mid-Dec). Proposed to the owner: improve grade / Chancenkarte / brutto-netto (tr pt id hi ur, next step, save result), then a B1 test, a school-certificate checker. NOT approved yet. Accuracy fix waiting: lib/toolStrings.ts says Fintiba is "officially recognised by German embassies" (the Foreign Office recommends no provider).
 - NEXT: Batch 27 (142 146 147 150 151 157 159 164 168 185 193 203 242 251 253 255 63).
+
+## Batch 27 (R5) — started 2026-12-23 (dir scripts/out/map/r5, tasks WRITER-TASK.md / TRANSLATOR-TASK.md)
+- Writers: V1 142/150/159 · V2 146/157/164 · V3 147/203/251 · V4 151/242/63 · V5 168/193/185 · V6 253/255 + #388 leftovers (r5fix/edits-388.json).
+- Translations needed: 63 142 150 151 157 159 164 168 193 203 251 253 255 ×11; 146 147 242 ×14 (+uk sq id); 185 ur,de. Label r5t-N, Sonnet, ~4 files each.
