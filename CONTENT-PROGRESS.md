@@ -533,3 +533,5 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - 19 27 406: /cv-builder and /anschreiben-generator links stay. The tools work but redirect visitors to the login page (proxy.ts), and both are in the sitemap. Other pages should not link to them.
 - Batch 32 = R10 (daily life): 51 52 54 80 127 130 133 166 173 210 + check 158 and 395. Batches 33 + 34 = salary pages.
 - Batch 30: 8 64 65 229 LIVE (r8e) → all 18 articles live. Page check 208/208 and 48/48. BATCH 30 COMPLETE.
+- 108 109 approved (W4). Translators r9t-1..3 = 108+109.
+- FOLLOW-UP AGG reform: Bundestag 17 Dec 2026, deadline § 15 (4) from 2 to 4 months, Bundesrat early 2027. When § 15 on gesetze-im-internet.de changes, update 69 104 107 109 135 400 517 519 576 (check 177 404 516).
