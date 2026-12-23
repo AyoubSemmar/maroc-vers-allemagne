@@ -587,3 +587,9 @@ Writers started: S6 303 305 309 340 · S7 308 311 313 345 · S8 315 320 322 323 
 - Follow-ups from Batch 34: 334 craft bakery trainee agreement can end Feb 2027, industry agreement Apr 2027; 345 painters' minimum wage ends 30 June 2027; 325 NRW transport agreement Feb 2027; 330 DB/GDL table Aug 2027; 322 garage agreement 31 May 2027; 313 construction 31 March 2027; 311 NRW SHK +2.55% 1 March 2027; 303 305 TVöD SuE 31 March 2027; 342 Rhineland-Palatinate July 2027.
 - Batch 34: ALL 20 pages LIVE 2026-12-23 (r11g 332 334 336 338 · r11h 303 305 · r11i 340 345 · r11j 309 315 320 · r11k 308 311 313 325 · r11l 322 323 327 330 342). Render: r11g 60/60, r11h 24/24, r11i 30/30; r11j–r11l running. Fixes before publishing: 308 bullet "Comparing gross with gross" → "Looking only at the gross salary" (12 languages); id euro sign in front for 327 330 342.
 - NEXT: January sweep. Step 1 = refresh live-en cache + scan-old-figures.cjs; step 2 = Blue Card "expected" → confirmed 2027 figures in all locales; then the follow-up list.
+- **Batch 34 COMPLETE** (render r11j 36/36, r11k 51/51, r11l 72/72; batch total 273/273). ALL 34 BATCHES DONE.
+
+## January sweep (started 2026-12-23)
+- live-en cache refreshed (565). Scan: only two topics need edits: 2027 salary limits still called "expected" and ZAB fee "around €200" (official: €208, zab.kmk.org/de/zeugnisbewertung/gebuehren, checked 23 Dec). All other hits (old blocked-account amounts, 33 months, €48,300 …) are texts that explain the figure is outdated → fine.
+- Method: find/replace per passage. scripts/out/map/jan/TASK-EN.md, check.cjs, en/in-1..3.json (87 articles, 285 passages). Line structure is identical in all locales, so keys (c<line>, q/a<index>) are the same everywhere; nl is retired → ignored. Row copies + segs.json in the session scratchpad (sweep/).
+- EN agents running → en/out-1..3.json; then locale agents → loc/; then apply one row at a time.
