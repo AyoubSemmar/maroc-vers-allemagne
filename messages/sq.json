@@ -2134,7 +2134,7 @@
           "tag": "Vizë",
           "bullets": [
             "Dokumentet: Ausbildungsvertrag i nënshkruar + certifikatë gjuhe B1 + strehim.",
-            "Nuk kërkohet Sperrkonto nëse paga e trajnimit është e mjaftueshme (~€934/muaj).",
+            "Nuk kërkohet Sperrkonto nëse paga e trajnimit është të paktën €1,048 bruto në muaj.",
             "Tarifa: €75.",
             "Lëshohet për një vit dhe rinovohet deri në fund të trajnimit."
           ]
@@ -4399,7 +4399,12 @@
       "sperrkonto": {
         "name": "Sperrkonto (llogari e bllokuar prej €11,904)",
         "where": "Online: Fintiba, Expatrio ose Coracle",
-        "notes": "E detyrueshme për Studium; edhe kursantët e Ausbildung me pagë < €934/muaj e kanë të nevojshme. ~€89 tarifë vendosjeje + depozita prej €11,904 (të kthehet me këste mujore pas mbërritjes)."
+        "notes": "E detyrueshme për Studium. ~€89 tarifë vendosjeje + depozita prej €11,904 (të kthehet me këste mujore pas mbërritjes)."
+      },
+      "sperrkonto_ausbildung": {
+        "name": "Llogari e bllokuar për Ausbildung (vetëm nëse paga është e ulët)",
+        "where": "Online: Fintiba, Expatrio ose Coracle",
+        "notes": "Nuk duhet nëse paga jote e Ausbildung është të paktën €1,048 bruto (€822 neto) në muaj. Nëse është më e ulët, mbulon vetëm diferencën. Trajnimi në shkollë: €959 në muaj. Shumat janë të dhjetorit 2026; pyet përfaqësinë gjermane si e llogarit."
       },
       "verpflichtungserklaerung": {
         "name": "Verpflichtungserklärung (deklaratë sponsori)",
@@ -4571,7 +4576,7 @@
         },
         {
           "q": "A më duhet një Sperrkonto për vizën Ausbildung nga {country}?",
-          "a": "Varet nga paga jote e trajnimit. Nëse paga jote bruto mujore është nën afërsisht €934, ka të ngjarë të të nevojitet një Sperrkonto (llogari e bllokuar) me €11,904. Kursantët me paga më të larta ose ata punëdhënësi gjerman i të cilëve ofron një Verpflichtungserklärung (garanci financiare) mund të përjashtohen. Konfirmo me misionin gjerman në {country} pasi kërkesat ndryshojnë."
+          "a": "Varet nga paga jote e trajnimit. Për trajnimin në kompani nuk të duhet Sperrkonto (llogari e bllokuar) nëse fiton të paktën €1,048 bruto (€822 neto) në muaj. Nëse fiton më pak, duhet të mbulosh vetëm diferencën, për shembull me një llogari të vogël të bllokuar ose me një Verpflichtungserklärung (deklaratë sponsori). Trajnimi në shkollë kërkon €959 në muaj. Konfirmo me përfaqësinë gjermane në {country}, sepse shumat mund të ndryshojnë."
         }
       ],
       "studium": [

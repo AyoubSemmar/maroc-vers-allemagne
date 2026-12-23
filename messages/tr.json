@@ -2134,7 +2134,7 @@
           "tag": "Viza",
           "bullets": [
             "Belgeler: imzalı Ausbildungsvertrag + B1 dil sertifikası + konut.",
-            "Eğitim maaşı yeterli ise (~€934/ay) Sperrkonto gerekli değildir.",
+            "Eğitim maaşı ayda en az €1.048 brüt ise Sperrkonto gerekli değildir.",
             "Ücret: €75.",
             "Bir yıl için verilir ve eğitimin sonuna kadar yenilenebilir."
           ]
@@ -4399,7 +4399,12 @@
       "sperrkonto": {
         "name": "Sperrkonto (€11.904 kilitli hesap)",
         "where": "Çevrimiçi: Fintiba, Expatrio veya Coracle",
-        "notes": "Studium için zorunludur; maaşı < €934/ay olan Ausbildung stajyerleri de buna ihtiyaç duyar. ~€89 kurulum ücreti + €11.904 depozito (varıştan sonra aylık taksitler halinde size geri ödenir)."
+        "notes": "Studium için zorunludur. ~€89 kurulum ücreti + €11.904 depozito (varıştan sonra aylık taksitler halinde size geri ödenir)."
+      },
+      "sperrkonto_ausbildung": {
+        "name": "Çıraklar için blokeli hesap (yalnızca maaş düşükse)",
+        "where": "Çevrimiçi: Fintiba, Expatrio veya Coracle",
+        "notes": "Ausbildung maaşınız ayda en az €1.048 brüt (€822 net) ise gerekmez. Daha düşükse yalnızca eksik tutarı karşılarsınız. Okulda verilen eğitim: ayda €959. Tutarlar Aralık 2026 itibarıyladır; nasıl hesapladığını Alman temsilciliğine sorun."
       },
       "verpflichtungserklaerung": {
         "name": "Verpflichtungserklärung (sponsor beyanı)",
@@ -4581,7 +4586,7 @@
         },
         {
           "q": "{country} adresinden Ausbildung vizesi için Sperrkonto'ya ihtiyacım var mı?",
-          "a": "Bu, eğitim maaşınıza bağlıdır. Brüt aylık maaşınız yaklaşık €934'ün altındaysa, muhtemelen €11.904 tutarında Sperrkonto (bloke hesap) gerekecektir. Daha yüksek maaşlı çıraklar veya Alman işvereni Verpflichtungserklärung (finansal garanti) sağlayanlar muaf tutulabilir. {country} adresindeki Alman temsilciliğine danışın çünkü gereksinimler değişiklik gösterir."
+          "a": "Bu, eğitim maaşınıza bağlıdır. İşletmede verilen eğitimde ayda en az €1.048 brüt (€822 net) kazanıyorsanız Sperrkonto (blokeli hesap) gerekmez. Daha az kazanıyorsanız yalnızca eksik tutarı karşılamanız gerekir; örneğin küçük bir blokeli hesapla veya Verpflichtungserklärung (sponsor beyanı) ile. Okulda verilen eğitim için ayda €959 gerekir. Tutarlar değişebileceği için başvurduğunuz Alman temsilciliğine ({country}) danışın."
         }
       ],
       "studium": [

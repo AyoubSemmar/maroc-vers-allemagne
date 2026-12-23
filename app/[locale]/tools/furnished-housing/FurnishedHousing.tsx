@@ -131,7 +131,7 @@ export default function FurnishedHousing({ locale }: { locale: AppLocale }) {
                 key={p.key}
                 href={href}
                 target="_blank"
-                rel="noopener sponsored"
+                rel="noopener"
                 className="group block bg-white rounded-2xl border border-gray-200 shadow-sm hover:shadow-md hover:border-gray-300 transition-all p-5"
               >
                 <div className="flex items-start gap-4">

@@ -8,8 +8,10 @@ import { pick3, SPERRKONTO_PROVIDERS, type L3 } from '@/lib/toolStrings'
 
 // 2027 monthly requirement (BAnz/BAMF): students 992 €/mo (confirmed unchanged
 // for 2027, Federal Gazette Aug 2026); Chancenkarte / job seekers ~1,091 €/mo.
+// Trainees (digital.diplo.de/aus-und-weiterbildung, Dec 2026): company-based
+// 1,048 €/mo gross (822 € net), covered by their pay; school-based 959 €/mo.
 // Kept as named constants so the yearly bump is a one-line change.
-const MONTHLY = { student: 992, chancenkarte: 1091, language: 992 } as const
+const MONTHLY = { student: 992, chancenkarte: 1091, language: 992, ausbildung: 1048, school: 959 } as const
 
 const S = {
   eyebrow: { en: 'Blocked account', fr: 'Compte bloqué', ar: 'الحساب المجمّد' } as L3,
@@ -23,6 +25,20 @@ const S = {
   student: { en: '🎓 Student / Studienkolleg', fr: '🎓 Étudiant / Studienkolleg', ar: '🎓 طالب / Studienkolleg' } as L3,
   ck: { en: '🃏 Chancenkarte (job seeker)', fr: '🃏 Chancenkarte (recherche d’emploi)', ar: '🃏 بطاقة الفرص (باحث عن عمل)' } as L3,
   language: { en: '🗣️ Language course', fr: '🗣️ Cours de langue', ar: '🗣️ دورة لغة' } as L3,
+  ausbildung: { en: '🛠️ Company-based Ausbildung', fr: '🛠️ Ausbildung en entreprise', ar: '🛠️ أوسبيلدونغ في شركة' } as L3,
+  school: { en: '🏫 School-based Ausbildung', fr: '🏫 Ausbildung en école', ar: '🏫 أوسبيلدونغ مدرسي' } as L3,
+  gross: { en: 'gross', fr: 'brut', ar: 'إجمالي' } as L3,
+  pay: { en: 'Your training pay per month (gross)', fr: 'Votre rémunération mensuelle (brut)', ar: 'راتب التدريب الشهري (إجمالي)' } as L3,
+  payHint: {
+    en: 'Your pay counts as proof of funds. You only cover the gap up to €1,048 gross a month. Your German mission may calculate the gap differently, so ask before you transfer money.',
+    fr: 'Votre rémunération compte comme preuve de financement. Vous couvrez seulement la différence jusqu’à 1 048 € brut par mois. La représentation allemande peut calculer autrement : demandez avant de virer de l’argent.',
+    ar: 'يُحتسب راتبك كإثبات للتمويل، وتغطي فقط الفرق حتى 1,048 € إجمالي شهرياً. قد تحسب البعثة الألمانية الفرق بطريقة مختلفة، فاسأل قبل تحويل أي مبلغ.',
+  } as L3,
+  notNeeded: {
+    en: '✅ No blocked account needed: your training pay reaches €1,048 gross a month.',
+    fr: '✅ Pas besoin de compte bloqué : votre rémunération atteint 1 048 € brut par mois.',
+    ar: '✅ لا تحتاج إلى حساب مجمّد: راتب تدريبك يبلغ 1,048 € إجمالي شهرياً أو أكثر.',
+  } as L3,
   months: { en: 'Months to cover', fr: 'Mois à couvrir', ar: 'عدد الأشهر' } as L3,
   extras: { en: 'One-time costs (before departure)', fr: 'Frais uniques (avant le départ)', ar: 'تكاليف لمرة واحدة (قبل السفر)' } as L3,
   visaFee: { en: 'Visa fee (national D-visa)', fr: 'Frais de visa (visa national D)', ar: 'رسوم التأشيرة (فئة D)' } as L3,
@@ -39,9 +55,9 @@ const S = {
   providersTitle: { en: 'Open your blocked account (embassy-recognised)', fr: 'Ouvrez votre compte bloqué (reconnu par les ambassades)', ar: 'افتح حسابك المجمّد (معترف به لدى السفارات)' } as L3,
   open: { en: 'Open account →', fr: 'Ouvrir un compte →', ar: 'فتح حساب ←' } as L3,
   disclaimer: {
-    en: 'Amounts per BAMF/embassy guidance for 2027 (992 €/month for students). Requirements vary by embassy — always confirm with your local German mission.',
-    fr: 'Montants selon les directives BAMF/ambassades pour 2027 (992 €/mois pour étudiants). Les exigences varient — confirmez toujours auprès de votre ambassade.',
-    ar: 'المبالغ وفق توجيهات BAMF/السفارات لسنة 2027 (992 €/شهر للطلبة). قد تختلف المتطلبات — تحقق دائماً لدى سفارتك.',
+    en: 'Amounts per BAMF/embassy guidance for 2027 (992 €/month for students; trainees 1,048 € gross or 959 € for school-based training, as of December 2026). Requirements vary by embassy — always confirm with your local German mission.',
+    fr: 'Montants selon les directives BAMF/ambassades pour 2027 (992 €/mois pour étudiants ; apprentis 1 048 € brut, ou 959 € pour une formation en école, état décembre 2026). Les exigences varient — confirmez toujours auprès de votre ambassade.',
+    ar: 'المبالغ وفق توجيهات BAMF/السفارات لسنة 2027 (992 €/شهر للطلبة؛ وللمتدربين 1,048 € إجمالي أو 959 € للتدريب المدرسي، حسب ديسمبر 2026). قد تختلف المتطلبات — تحقق دائماً لدى سفارتك.',
   } as L3,
   ctaChecklist: { en: 'Full document checklist →', fr: 'Checklist complète des documents →', ar: 'قائمة الوثائق الكاملة ←' } as L3,
 }
@@ -55,10 +71,12 @@ export default function SperrkontoCalculator({ locale }: { locale: AppLocale }) 
 
   const [purpose, setPurpose] = useState<Purpose>('student')
   const [months, setMonths] = useState(12)
+  const [pay, setPay] = useState(900)
   const [flight, setFlight] = useState(450)
   const [extras, setExtras] = useState({ visa: true, insurance: true, translations: true, uniAssist: true, firstMonth: true })
 
-  const monthly = MONTHLY[purpose]
+  // Company trainees: only the gap between their gross pay and the reference amount.
+  const monthly = purpose === 'ausbildung' ? Math.max(0, MONTHLY.ausbildung - pay) : MONTHLY[purpose]
   const blocked = monthly * months
   const ONE_TIME: { key: keyof typeof extras; label: L3; amount: number }[] = [
     { key: 'visa', label: S.visaFee, amount: 75 },
@@ -78,14 +96,26 @@ export default function SperrkontoCalculator({ locale }: { locale: AppLocale }) 
         {/* Purpose */}
         <h2 className="text-sm font-bold text-gray-500 uppercase tracking-wide mt-8 mb-3">{t(S.purpose)}</h2>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
-          {([['student', S.student], ['chancenkarte', S.ck], ['language', S.language]] as [Purpose, L3][]).map(([key, label]) => (
+          {([['student', S.student], ['chancenkarte', S.ck], ['language', S.language], ['ausbildung', S.ausbildung], ['school', S.school]] as [Purpose, L3][]).map(([key, label]) => (
             <button key={key} onClick={() => setPurpose(key)}
               className={`rounded-xl border-2 px-4 py-3 text-sm font-medium transition-colors text-start ${purpose === key ? 'border-green-500 bg-green-50 text-green-800' : 'border-gray-200 bg-white text-gray-700 hover:border-green-300'}`}>
               {t(label)}
-              <span className="block text-xs text-gray-400 mt-0.5">{MONTHLY[key]} €/mo</span>
+              <span className="block text-xs text-gray-400 mt-0.5">{MONTHLY[key]} €/mo{key === 'ausbildung' ? ` ${t(S.gross)}` : ''}</span>
             </button>
           ))}
         </div>
+
+        {/* Training pay */}
+        {purpose === 'ausbildung' && (
+          <div className="mt-4">
+            <label className="flex items-center gap-3 rounded-xl border-2 border-green-400 bg-white px-4 py-2.5 text-sm">
+              <span className="flex-1 text-gray-800">{t(S.pay)}</span>
+              <input type="number" min={0} max={3000} value={pay} onChange={(e) => setPay(Math.max(0, Number(e.target.value) || 0))}
+                className="w-24 border border-gray-200 rounded-lg px-2 py-1 text-end" /> €
+            </label>
+            <p className="text-xs text-gray-500 mt-2">{t(S.payHint)}</p>
+          </div>
+        )}
 
         {/* Months */}
         <h2 className="text-sm font-bold text-gray-500 uppercase tracking-wide mt-8 mb-3">{t(S.months)}: <span className="text-green-700">{months}</span></h2>
@@ -110,6 +140,7 @@ export default function SperrkontoCalculator({ locale }: { locale: AppLocale }) 
 
         {/* Result */}
         <div className="mt-8 rounded-2xl border-2 border-green-300 bg-white p-6">
+          {monthly === 0 && <p className="text-sm font-semibold text-green-800 mb-2">{t(S.notNeeded)}</p>}
           <div className="flex items-center justify-between text-sm py-2 border-b border-gray-100">
             <span className="text-gray-600">🔒 {t(S.blocked)} <span className="text-gray-400">({monthly} {t(S.monthlyRate)}{months})</span></span>
             <strong className="text-gray-900">{fmt.format(blocked)} €</strong>
@@ -122,10 +153,11 @@ export default function SperrkontoCalculator({ locale }: { locale: AppLocale }) 
             <span className="font-bold text-gray-900">{t(S.total)}</span>
             <span className="text-3xl font-black text-green-700">{fmt.format(total)} €</span>
           </div>
-          <p className="text-xs text-gray-500">{t(S.monthlyBack)} <strong>{fmt.format(monthly)} €</strong>/mo</p>
+          {monthly > 0 && <p className="text-xs text-gray-500">{t(S.monthlyBack)} <strong>{fmt.format(monthly)} €</strong>/mo</p>}
         </div>
 
         {/* Providers */}
+        {monthly > 0 && <>
         <h2 className="text-sm font-bold text-gray-500 uppercase tracking-wide mt-10 mb-3">{t(S.providersTitle)}</h2>
         <div className="grid sm:grid-cols-2 gap-3">
           {SPERRKONTO_PROVIDERS.map((p) => (
@@ -137,6 +169,7 @@ export default function SperrkontoCalculator({ locale }: { locale: AppLocale }) 
             </a>
           ))}
         </div>
+        </>}
 
         <div className="flex gap-2 flex-wrap mt-6">
           <Link href="/tools/document-checklist" className="rounded-lg border border-green-600 text-green-700 hover:bg-green-50 text-xs font-semibold px-4 py-2 bg-white">{t(S.ctaChecklist)}</Link>

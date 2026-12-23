@@ -2401,7 +2401,7 @@
           "tag": "Visa",
           "bullets": [
             "Documents : Ausbildungsvertrag signé + certificat de langue B1 + logement.",
-            "Pas besoin de Sperrkonto si le salaire de la formation suffit (~934 €/mois).",
+            "Pas besoin de Sperrkonto si la rémunération atteint au moins 1 048 € brut par mois.",
             "Frais : 75 €.",
             "Délivré pour un an puis renouvelable jusqu'à la fin de la formation."
           ]
@@ -4399,7 +4399,12 @@
       "sperrkonto": {
         "name": "Sperrkonto (compte bloqué de 11 904 €)",
         "where": "En ligne : Fintiba, Expatrio ou Coracle",
-        "notes": "Obligatoire pour le Studium ; les apprentis Ausbildung avec salaire < 934 €/mois aussi. ~89 € de frais + le dépôt de 11 904 € (restitué en mensualités après l'arrivée)."
+        "notes": "Obligatoire pour le Studium. ~89 € de frais + le dépôt de 11 904 € (restitué en mensualités après l'arrivée)."
+      },
+      "sperrkonto_ausbildung": {
+        "name": "Compte bloqué pour apprentis (seulement si le salaire est trop bas)",
+        "where": "En ligne : Fintiba, Expatrio ou Coracle",
+        "notes": "Inutile si votre rémunération d’Ausbildung atteint au moins 1 048 € brut (822 € net) par mois. Si elle est plus basse, vous couvrez seulement la différence. Formation en école : 959 € par mois. Montants de décembre 2026 ; demandez à la représentation allemande son mode de calcul."
       },
       "verpflichtungserklaerung": {
         "name": "Verpflichtungserklärung (déclaration de prise en charge)",
@@ -4581,7 +4586,7 @@
         },
         {
           "q": "Ai-je besoin d'un Sperrkonto pour le visa Ausbildung depuis {country} ?",
-          "a": "Cela dépend de votre salaire de formation. Si votre salaire mensuel brut est inférieur à environ €934, vous aurez probablement besoin d'un Sperrkonto (compte bloqué) contenant €11 904. Les apprentis ayant des salaires plus élevés ou ceux dont l'employeur allemand fournit une Verpflichtungserklärung (garantie financière) peuvent être exemptés. Confirmez auprès de la mission allemande à {country} car les exigences varient."
+          "a": "Cela dépend de votre rémunération. Pour une formation en entreprise, aucun Sperrkonto (compte bloqué) n’est nécessaire si vous gagnez au moins 1 048 € brut (822 € net) par mois. Si vous gagnez moins, vous devez seulement couvrir la différence, par exemple avec un petit compte bloqué ou une Verpflichtungserklärung (déclaration de prise en charge). Une formation en école exige 959 € par mois. Confirmez auprès de la représentation allemande compétente ({country}), car les montants peuvent changer."
         }
       ],
       "studium": [

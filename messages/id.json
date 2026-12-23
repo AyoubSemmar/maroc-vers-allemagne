@@ -2134,7 +2134,7 @@
           "tag": "Visa",
           "bullets": [
             "Dokumen: Ausbildungsvertrag yang ditandatangani + sertifikat bahasa B1 + tempat tinggal.",
-            "Tidak perlu Sperrkonto jika gaji pelatihan cukup (~€934/bulan).",
+            "Tidak perlu Sperrkonto jika gaji pelatihan minimal €1.048 bruto per bulan.",
             "Biaya: €75.",
             "Diterbitkan untuk satu tahun dan dapat diperpanjang hingga akhir pelatihan."
           ]
@@ -4399,7 +4399,12 @@
       "sperrkonto": {
         "name": "Sperrkonto (rekening terblokir €11.904)",
         "where": "Online: Fintiba, Expatrio atau Coracle",
-        "notes": "Wajib untuk Studium; peserta pelatihan Ausbildung dengan gaji < €934/bln juga membutuhkannya. Biaya penyiapan ~€89 + setoran €11.904 (dikembalikan kepada Anda dalam cicilan bulanan setelah tiba)."
+        "notes": "Wajib untuk Studium. Biaya penyiapan ~€89 + setoran €11.904 (dikembalikan kepada Anda dalam cicilan bulanan setelah tiba)."
+      },
+      "sperrkonto_ausbildung": {
+        "name": "Rekening terblokir untuk peserta Ausbildung (hanya jika gaji rendah)",
+        "where": "Online: Fintiba, Expatrio atau Coracle",
+        "notes": "Tidak diperlukan jika gaji Ausbildung Anda minimal €1.048 bruto (€822 neto) per bulan. Jika lebih rendah, Anda hanya menutup kekurangannya. Pelatihan berbasis sekolah: €959 per bulan. Jumlah per Desember 2026; tanyakan cara hitungnya kepada perwakilan Jerman."
       },
       "verpflichtungserklaerung": {
         "name": "Verpflichtungserklärung (deklarasi sponsor)",
@@ -4571,7 +4576,7 @@
         },
         {
           "q": "Apakah saya membutuhkan Sperrkonto untuk visa Ausbildung dari {country}?",
-          "a": "Itu tergantung pada gaji pelatihan Anda. Jika gaji kotor bulanan Anda di bawah sekitar €934, Anda kemungkinan akan membutuhkan Sperrkonto (rekening terblokir) berisi €11.904. Peserta pelatihan dengan gaji lebih tinggi atau yang pemberi kerja Jermannya menyediakan Verpflichtungserklärung (jaminan keuangan) mungkin dibebaskan. Konfirmasi dengan misi diplomatik Jerman di {country} karena persyaratan bervariasi."
+          "a": "Itu tergantung pada gaji pelatihan Anda. Untuk pelatihan di perusahaan, Anda tidak memerlukan Sperrkonto (rekening terblokir) jika gaji Anda minimal €1.048 bruto (€822 neto) per bulan. Jika lebih rendah, Anda hanya perlu menutup kekurangannya, misalnya dengan rekening terblokir kecil atau Verpflichtungserklärung (deklarasi sponsor). Pelatihan berbasis sekolah memerlukan €959 per bulan. Konfirmasikan dengan perwakilan Jerman di {country} karena jumlahnya dapat berubah."
         }
       ],
       "studium": [

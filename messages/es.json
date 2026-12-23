@@ -2134,7 +2134,7 @@
           "tag": "Visado",
           "bullets": [
             "Documentos: Ausbildungsvertrag firmado + certificado de idioma B1 + vivienda.",
-            "No se requiere Sperrkonto si el salario de formación es suficiente (~934 €/mes).",
+            "No se requiere Sperrkonto si el salario de formación es de al menos 1.048 € brutos al mes.",
             "Tarifa: 75 €.",
             "Emitido por un año y renovable hasta el final de la formación."
           ]
@@ -4399,7 +4399,12 @@
       "sperrkonto": {
         "name": "Sperrkonto (cuenta bloqueada de €11.904)",
         "where": "En línea: Fintiba, Expatrio o Coracle",
-        "notes": "Obligatorio para Studium; aprendices de Ausbildung con salario < €934/mes también lo necesitan. ~€89 de tarifa de configuración + el depósito de €11.904 (devuelto a ti en cuotas mensuales después de la llegada)."
+        "notes": "Obligatorio para Studium. ~€89 de tarifa de configuración + el depósito de €11.904 (devuelto a ti en cuotas mensuales después de la llegada)."
+      },
+      "sperrkonto_ausbildung": {
+        "name": "Cuenta bloqueada para aprendices (solo si el salario es bajo)",
+        "where": "En línea: Fintiba, Expatrio o Coracle",
+        "notes": "No hace falta si tu salario de Ausbildung es de al menos 1.048 € brutos (822 € netos) al mes. Si es menor, solo cubres la diferencia. Formación en escuela: 959 € al mes. Importes de diciembre de 2026; pregunta a la representación alemana cómo lo calcula."
       },
       "verpflichtungserklaerung": {
         "name": "Verpflichtungserklärung (declaración de patrocinador)",
@@ -4581,7 +4586,7 @@
         },
         {
           "q": "¿Necesito un Sperrkonto para la visa Ausbildung desde {country}?",
-          "a": "Depende de su salario de capacitación. Si su salario bruto mensual es inferior a aproximadamente €934, probablemente necesitará un Sperrkonto (cuenta bloqueada) con €11.904. Los aprendices con salarios más altos o aquellos cuyo empleador alemán proporciona una Verpflichtungserklärung (garantía financiera) pueden estar exentos. Confirme con la misión alemana en {country} ya que los requisitos varían."
+          "a": "Depende de su salario de formación. En una formación en empresa no necesita un Sperrkonto (cuenta bloqueada) si gana al menos 1.048 € brutos (822 € netos) al mes. Si gana menos, solo debe cubrir la diferencia, por ejemplo con una cuenta bloqueada pequeña o una Verpflichtungserklärung (declaración de patrocinio). La formación en escuela exige 959 € al mes. Confírmelo con la representación alemana en {country}, porque los importes pueden cambiar."
         }
       ],
       "studium": [

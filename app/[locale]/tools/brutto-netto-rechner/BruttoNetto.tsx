@@ -34,7 +34,7 @@ function wageTax(zvE: number, cls: 1 | 2 | 3 | 4 | 5): number {
 
 // Social insurance (employee shares, 2027): pension 9.3%, unemployment
 // 1.3%, health 7.3% + half the average Zusatzbeitrag (2.9%/2), long-term
-// care 1.8% base (+0.6% surcharge if childless and 23+).
+// care 1.8% base (+0.9% surcharge if childless and 23+, from 1 Jan 2027).
 const BBG_RV_MONTH = 8850    // pension/unemployment ceiling €/month (2027)
 const BBG_KV_MONTH = 6375    // health/care ceiling €/month (2027)
 
@@ -45,7 +45,7 @@ function socialContributions(grossMonth: number, childless: boolean) {
     pension: rvBase * 0.093,
     unemployment: rvBase * 0.013,
     health: kvBase * (0.073 + 0.0145),
-    care: kvBase * (0.018 + (childless ? 0.006 : 0)),
+    care: kvBase * (0.018 + (childless ? 0.009 : 0)),
   }
 }
 

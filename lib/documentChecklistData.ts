@@ -497,7 +497,9 @@ export const DOCUMENTS: Doc[] = [
   { id: 'university_admission', category: 'university', costEur: [0, 0],    timelineDays: [28, 84], needsAuth: false, needsSwornTranslation: false, mandatory: true,  applies: isStud },
 
   // ── FINANCIAL ────────────────────────────────────────────────────────────
-  { id: 'sperrkonto',           category: 'financial', costEur: [89, 150],  timelineDays: [7, 14],  needsAuth: false, needsSwornTranslation: false, mandatory: true,  applies: isAuSt },
+  { id: 'sperrkonto',           category: 'financial', costEur: [89, 150],  timelineDays: [7, 14],  needsAuth: false, needsSwornTranslation: false, mandatory: true,  applies: isStud },
+  // Trainees need it only if their pay is below €1,048 gross / €822 net a month.
+  { id: 'sperrkonto_ausbildung', category: 'financial', costEur: [0, 150],  timelineDays: [7, 14],  needsAuth: false, needsSwornTranslation: false, mandatory: false, applies: isAusb },
   { id: 'verpflichtungserklaerung', category: 'financial', costEur: [29, 29], timelineDays: [7, 14], needsAuth: false, needsSwornTranslation: false, mandatory: false, alternativeTo: 'sperrkonto', applies: isAuSt },
   { id: 'bank_statements',      category: 'financial', costEur: [5, 15],    timelineDays: [1, 3],   needsAuth: false, needsSwornTranslation: false, mandatory: false, applies: isAuSt },
 

@@ -34,16 +34,16 @@ export default function FAQAccordion({ faqs }: { faqs: FAQ[] }) {
           <div key={i} className="border border-gray-200 rounded-xl overflow-hidden">
             <button
               onClick={() => setOpen(open === i ? null : i)}
+              aria-expanded={open === i}
               className="w-full flex items-center justify-between px-5 py-4 text-right bg-white hover:bg-gray-50 transition-colors"
             >
               <span className="font-medium text-gray-900">{faq.q}</span>
               <span className="text-green-700 text-lg mr-3">{open === i ? '−' : '+'}</span>
             </button>
-            {open === i && (
-              <div className="px-5 py-4 bg-gray-50 text-gray-600 text-sm leading-relaxed border-t border-gray-200">
+            {/* Closed answers stay in the HTML so search engines can read them. */}
+              <div hidden={open !== i} className="px-5 py-4 bg-gray-50 text-gray-600 text-sm leading-relaxed border-t border-gray-200">
                 {faq.a}
               </div>
-            )}
           </div>
         ))}
       </div>

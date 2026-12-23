@@ -2134,7 +2134,7 @@
           "tag": "Visum",
           "bullets": [
             "Unterlagen: unterschriebener Ausbildungsvertrag + B1-Sprachzertifikat + Wohnung.",
-            "Kein Sperrkonto nötig, wenn die Ausbildungsvergütung ausreicht (~934 €/Monat).",
+            "Kein Sperrkonto nötig, wenn die Ausbildungsvergütung mindestens 1.048 € brutto im Monat beträgt.",
             "Gebühr: 75 €.",
             "Wird für ein Jahr ausgestellt und bis zum Ende der Ausbildung verlängert."
           ]
@@ -4399,7 +4399,12 @@
       "sperrkonto": {
         "name": "Sperrkonto (11.904 € Sperrbetrag)",
         "where": "Online: Fintiba, Expatrio oder Coracle",
-        "notes": "Pflicht fürs Studium; Azubis mit Gehalt < 934 €/Monat auch. ~89 € Einrichtungsgebühr + die 11.904 € Kaution (nach Ankunft monatlich zurückgezahlt)."
+        "notes": "Pflicht fürs Studium. ~89 € Einrichtungsgebühr + die 11.904 € Kaution (nach Ankunft monatlich zurückgezahlt)."
+      },
+      "sperrkonto_ausbildung": {
+        "name": "Sperrkonto für Azubis (nur bei zu niedriger Vergütung)",
+        "where": "Online: Fintiba, Expatrio oder Coracle",
+        "notes": "Nicht nötig, wenn Ihre Ausbildungsvergütung mindestens 1.048 € brutto (822 € netto) im Monat beträgt. Liegt sie darunter, decken Sie nur den fehlenden Betrag ab. Schulische Ausbildung: 959 € im Monat. Stand Dezember 2026; fragen Sie die deutsche Vertretung, wie sie rechnet."
       },
       "verpflichtungserklaerung": {
         "name": "Verpflichtungserklärung",
@@ -4581,7 +4586,7 @@
         },
         {
           "q": "Benötige ich ein Sperrkonto für das Ausbildungsvisum aus {country}?",
-          "a": "Das hängt von Ihrem Ausbildungsgehalt ab. Wenn Ihr brutto monatliches Gehalt unter etwa €934 liegt, benötigen Sie wahrscheinlich ein Sperrkonto mit €11.904. Auszubildende mit höheren Gehältern oder diejenigen, deren deutscher Arbeitgeber eine Verpflichtungserklärung bereitstellt, können befreit sein. Bestätigen Sie dies bei der deutschen Vertretung in {country}, da die Anforderungen variieren."
+          "a": "Das hängt von Ihrer Ausbildungsvergütung ab. Bei einer betrieblichen Ausbildung brauchen Sie kein Sperrkonto, wenn Sie mindestens 1.048 € brutto (822 € netto) im Monat verdienen. Verdienen Sie weniger, müssen Sie nur den fehlenden Betrag abdecken, zum Beispiel mit einem kleinen Sperrkonto oder einer Verpflichtungserklärung. Für eine schulische Ausbildung sind 959 € im Monat nötig. Fragen Sie bei der zuständigen deutschen Vertretung ({country}) nach, denn die Beträge können sich ändern."
         }
       ],
       "studium": [

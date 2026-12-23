@@ -2134,7 +2134,7 @@
           "tag": "Visa",
           "bullets": [
             "Documents: signed Ausbildungsvertrag + B1 language certificate + housing.",
-            "No Sperrkonto required if the training salary is enough (~€934/month).",
+            "No Sperrkonto required if the training pay is at least €1,048 gross a month.",
             "Fee: €75.",
             "Issued for one year and renewable until the end of the training."
           ]
@@ -4399,7 +4399,12 @@
       "sperrkonto": {
         "name": "Sperrkonto (€11,904 blocked account)",
         "where": "Online: Fintiba, Expatrio or Coracle",
-        "notes": "Mandatory for Studium; Ausbildung trainees with salary < €934/mo also need it. ~€89 setup fee + the €11,904 deposit (paid back to you in monthly instalments after arrival)."
+        "notes": "Mandatory for Studium. ~€89 setup fee + the €11,904 deposit (paid back to you in monthly instalments after arrival)."
+      },
+      "sperrkonto_ausbildung": {
+        "name": "Blocked account for trainees (only if your pay is too low)",
+        "where": "Online: Fintiba, Expatrio or Coracle",
+        "notes": "Not needed if your training pay is at least €1,048 gross (€822 net) a month. If it is lower, you only cover the missing amount. School-based training: €959 a month. Amounts as of December 2026; ask your German mission how it counts."
       },
       "verpflichtungserklaerung": {
         "name": "Verpflichtungserklärung (sponsor declaration)",
@@ -4571,7 +4576,7 @@
         },
         {
           "q": "Do I need a Sperrkonto for the Ausbildung visa from {country}?",
-          "a": "It depends on your training salary. If your gross monthly salary is below approximately €934, you will likely need a Sperrkonto (blocked account) holding €11,904. Trainees with higher salaries or those whose German employer provides a Verpflichtungserklärung (financial guarantee) may be exempt. Confirm with the German mission in {country} as requirements vary."
+          "a": "It depends on your training pay. For company-based training you need no Sperrkonto (blocked account) if you earn at least €1,048 gross (€822 net) a month. If you earn less, you only have to cover the missing amount, for example with a small blocked account or a Verpflichtungserklärung (sponsor declaration). School-based training needs €959 a month. Confirm with the German mission in {country}, because amounts can change."
         }
       ],
       "studium": [
