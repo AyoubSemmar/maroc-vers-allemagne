@@ -27,3 +27,8 @@ Extra rules (learned in Batches 19–22):
 - German city and state names: in Persian, Hindi, Urdu, Arabic, Russian and Chinese write them in the local script; institution/brand names may stay in Latin letters.
 - In Chinese, put a space before/after a bold span if the bold would not render next to a Chinese punctuation mark.
 - In every language: bold text that starts with a symbol (€, §, bracket, quotation mark) and directly follows a letter does not render. Put a space before `**`, or start the bold with the letter.
+
+Batch 28 additions
+- Ukrainian amounts use a space for thousands, like Russian (€1 031). Never use a comma or dot for thousands in ru/uk.
+- Insurance terms: keep the German term where the English has it (Krankenkasse, Zusatzbeitrag, Haftpflicht, Hausrat …), with the explanation in your language. "Public health insurance" = the state system (GKV), "private" = PKV: use one fixed pair of words per language.
+- Worked examples: keep the persons' names; write them in the local script in ar, fa, ur, hi, ru, uk, zh where natural.
