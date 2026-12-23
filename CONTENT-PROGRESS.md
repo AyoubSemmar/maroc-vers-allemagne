@@ -448,7 +448,8 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - NEXT: Batch 27 (142 146 147 150 151 157 159 164 168 185 193 203 242 251 253 255 63).
 
 ## Batch 27 (R5) — started 2026-12-23 (dir scripts/out/map/r5, tasks WRITER-TASK.md / TRANSLATOR-TASK.md)
-- Writers: V1 142/150/159 DONE · V2 146/157/164 · V3 147/203/251 · V4 151/242/63 DONE · V5 168/193/185 · V6 253/255 + #388 leftovers (r5fix/edits-388.json).
+- Writers: V1 142/150/159 DONE · V2 146/157/164 · V3 147/203/251 DONE · V4 151/242/63 DONE · V5 168/193/185 · V6 253/255 + #388 leftovers (r5fix/edits-388.json).
 - Translations needed: 63 142 150 151 157 159 164 168 193 203 251 253 255 ×11; 146 147 242 ×14 (+uk sq id); 185 ur,de. Label r5t-N, Sonnet, ~4 files each.
-- Translations running: r5t-1..3 (142), r5t-4..6 (150), r5t-7..9 (159), each ar,fr,de,es / tr,fa,pt,ru / hi,ur,zh. r5t-10..12 (151), r5t-13..16 (242, 16 = uk,sq,id), r5t-17..19 (63). Next label r5t-20.
+- Translations running: r5t-1..3 (142), r5t-4..6 (150), r5t-7..9 (159), each ar,fr,de,es / tr,fa,pt,ru / hi,ur,zh. r5t-10..12 (151), r5t-13..16 (242, 16 = uk,sq,id), r5t-17..19 (63). r5t-20..23 (147, 23 = uk,sq,id), r5t-24..26 (203), r5t-27..29 (251). Next label r5t-30.
 - Follow-ups from V1: live #121 asks for 60 pension months under § 18c (24 with German degree/training, 36 otherwise); #442 absence limit and "Leben in Deutschland" exemption need the nuance in r5/150.
+- Follow-ups from V3/V4: live #83 (Familienversicherung) still €505 (now €590), /cv-builder, €16 consultation, no 2028 surcharge → do it early (Batch 28). #257 calls the confirmed 2027 thresholds "expected".
