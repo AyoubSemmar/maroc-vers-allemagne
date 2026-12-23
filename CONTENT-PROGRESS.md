@@ -552,3 +552,5 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - LIVE: 18 (now 12 languages, audience global), 26, 33 (15 languages) = r9e. Page check 17 28 181: 36/36. **BATCH 31: all 13 articles live** (page check of 18 26 33 running).
 - Page check 18 26 33: 42/42. **BATCH 31 COMPLETE.**
 - Batch 32: 80 (X2) and 127 (X3) approved. Translators r10t-1..3 = 80+127.
+- LIVE: 80 127 (r10a, 12 languages). 130 133 (X3/X2) and 166 (X3) approved; translators r10t-4..6 running (166 only hi + de). Writers still on 51 52 54 (X1), 173 (X2), 210 (X3).
+- January sweep, additions: 133 (AGG deadline two months, when the reform is law). Turkish: trainee = "çırak", never "stajyer".
