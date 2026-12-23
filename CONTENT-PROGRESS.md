@@ -545,3 +545,7 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - 10 articles: 51 52 54 80 127 130 133 166 173 210 (158 and 395 already meet the standard). Instructions: scripts/out/map/r10/WRITER-TASK.md. Writers X1 = 51 52 54, X2 = 80 133 173, X3 = 127 130 166 210. Languages: 51 = ar fr en de; 166 173 = hi en de; others 12.
 - Batch 31: 35 99 106 LIVE (r9c, 12 languages). Page check 108 109 + corrections: 81/81. Still open: 17 28 181 (translation), 18 26 33 (writer W2).
 - Batch 32: writers X1, X2, X3 started.
+- 18 26 33 approved (W2). Translators r9t-13..15 = 18+26+33, r9t-16 = 26+33 uk,sq,id. 18 is new in 8 languages: addLocales + audience global.
+- CHECKED: childless care surcharge 0.9 points from 1 Jan 2027 is law (PNOG, Bundesrat 18 Dec 2026). Net salary calculator still uses 0.6 (BruttoNetto.tsx): needs the user's yes.
+- FOLLOW-UP after 15 January 2027: 33 (VDI-Xpand round, two places, 15 languages). Also 146 (old Blue Card values in the body), 405 (IT and mechanical engineers no longer shortage jobs), 420 and 177 (2027 Blue Card values).
+- LIVE: 17 28 181 (r9d, 12 languages). Page checks 171 172: 24/24; 35 99 106: passed. Only 18 26 33 still open in Batch 31.
