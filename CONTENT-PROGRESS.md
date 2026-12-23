@@ -537,3 +537,4 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - FOLLOW-UP AGG reform: Bundestag 17 Dec 2026, deadline § 15 (4) from 2 to 4 months, Bundesrat early 2027. When § 15 on gesetze-im-internet.de changes, update 69 104 107 109 135 400 517 519 576 (check 177 404 516).
 - 171 172 approved (W5). Translators r9t-4..6 = 171+172. Job counts in 172 carry their date (23 December 2026).
 - 35 99 106 approved (W3). Translators r9t-7..9 = 35+99+106. Live fixes to make: 560 (only month one is lost), 82 (Elterngeld example), 81 (net of 1,100 gross).
+- 17 28 181 approved (W1). Translators r9t-10..12 = 17+28+181. Law checked: § 18 (4) contract + six months, § 18 (5) six months after job loss. 242 and 155 already right; 156 and 34 to correct.
