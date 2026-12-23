@@ -14,6 +14,7 @@ Source: HCCH Apostille Convention status table https://www.hcch.net/en/instrumen
 | Vietnam | Germany objected 20-05-2026, not withdrawn |
 | Morocco | Germany objected 14-06-2016, not withdrawn |
 | Tunisia | Germany objected 01-12-2017, not withdrawn |
+| Senegal | Party since 23-03-2023; Germany objected 18-01-2023, not withdrawn (HCCH notifications, checked by R1 writer Dec 2026) |
 | Algeria | Germany objected 06-03-2026, not withdrawn |
 | Uzbekistan | Germany objected 2012, not withdrawn |
 | Mongolia | Germany objected 2009, not withdrawn |
