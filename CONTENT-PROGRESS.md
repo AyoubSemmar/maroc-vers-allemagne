@@ -30,7 +30,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 19 | N11 Housing + phone | done 2026-12-23 | ids 564–577 |
 | 20 | N12 Admin + driving | done 2026-12-23 | ids 578–591 |
 | 21 | N13 Language | done 2026-12-23 | ids 592–605 |
-| 22 | N14 Cities + tax | in progress | 20 new, see section below |
+| 22 | N14 Cities + tax | DONE | 20 new (#606–625), 142 locale versions |
 | 23–24 | R1–R2 Chancenkarte-from-X | todo | |
 | 25–29 | R3–R7 remaining upgrades | todo | |
 
@@ -336,6 +336,18 @@ Batch 14 follow-ups:
 ## Batch 22 (N14 Cities & taxes): started 2026-12-23
 - [x] topics.json (20: CTY-02…16, TAX-01…05; audience global; 122 translations; CTY-03/05 all 15 locales; CTY-10 Düsseldorf ar/fr/en/de/tr). Overlap guards: CTY-03 vs #587/#214, CTY-02 vs #59, TAX-01 vs #113, TAX-03 vs #215/#115.
 - [x] WRITER-TASK.md (city writers read #408/#573/#506 sources for consistent numbers; common city skeleton; tax facts to verify) + TRANSLATOR-TASK.md (+ Batch 21 lessons: keep search keywords in shortened titles, city/authority/tax terms, never re-calculate numbers)
-- [ ] EN writers (Opus): W1 CTY-05/06/07 · W2 CTY-08/09/10 · W3 CTY-11/12/13 · W4 CTY-14/15/16 · W5 CTY-02/03/04 · W6 TAX-01/02 · W7 TAX-03/04/05
-- [ ] translations 122 (Sonnet, label b22t-N)
-- [ ] number check · extra-sources.txt HTTP check · translation-plan · gen20-validate · check-links · slug check · insert · render · commit · link-targets
+- [x] EN writers (Opus): W1 CTY-05/06/07 DONE · W2 CTY-08/09/10 DONE · W3 CTY-11/12/13 DONE · W4 CTY-14/15/16 DONE · W5 CTY-02/03/04 DONE · W6 TAX-01/02 DONE · W7 TAX-03/04/05 DONE
+  - W5: blocked account kept €992 (AA/diplo blocked fetches; may rise with 30th BAföG amendment); Kindergeld 2027 (€259→€267?) not confirmed, left out. Census-2022 state rents via state offices.
+  - W3: Stuttgart Mietspiegel 2027/28 €11.83/m² (27.11.2026) — **FOLLOW-UP #573**: add it; Saxony rent brake (Leipzig/Dresden) ends 30.6.2027 (#573 says 2029 = federal max); **#506** add Saxony median €3,588. dresden.de returned 503 → Dresden Mietspiegel €7.33 hedged, no link. Re-check Saxony rent brake extension mid-2027.
+  - W1: Berlin Mietspiegel 2026 (28.5.2026, median €7.71); Hamburg Mietenspiegel 2025 €9.94; Munich Mietspiegel 2025 €15.38, MVV zone M €74.80 (2027); Berlin Zweitwohnungsteuer 20%. **BA Engpassanalyse 2025 (2.9.2026) no longer lists software development as shortage** → check IT/Blue Card pages saying developers are a shortage job.
+  - W2: Hessian rent brake void Dec 2025–Nov 2026, new ordinance 19.11.2026 (71 towns) → **#573 follow-up**; Frankfurt Kita free from age 1; Düsseldorf Kita free ≤35 h from 1.8.2027 → #408 family table follow-up; Deutschlandticket €66.80 2027; no reliable count of Moroccans in Düsseldorf (hedged).
+  - W4: Hannover Mietspiegel 2025 €8.73, Nuremberg Mietenspiegel 2026 €10.33 → #573/#408 can cite; #506 add all 16 state medians from BA report (NI €4,029, NRW €4,231, BY €4,363, SN €3,588); #408 spells "Hanover".
+  - W6: **3/5 abolition (2030) was dropped from Steuerfortentwicklungsgesetz in Dec 2024**; re-proposed Nov 2026 (press only) — re-check. DTA dates verified on treaty texts.
+  - W7: **FOLLOW-UP (Jan/Feb 2027): Einkommensteuerreformgesetz 2027 (BT-Drs. 21/8235) NOT passed yet** — proposes Grundfreibetrag €12,564 (2027) / €12,900 (2028), Arbeitnehmer-Pauschbetrag €1,430, Minijob flat tax 2%→5%; articles use 2026 law values (€12,348 / €1,230) and call the rest "proposed". Re-check after the Bundestag vote. Übungsleiter €3,300 / Ehrenamt €960 (§3 EStG, brief was outdated). 2026 return deadline 2 Aug 2027 (31 Jul is Saturday), with adviser 29 Feb 2028. Add gesetze-im-internet tax deep links to official-sources.json.
+- [x] translations 122 (Sonnet, label b22t-N): b22t-1..6 TAX-03 ×6, TAX-04 ×5, TAX-05 ×5 · b22t-7..22 CTY-02 ×7, CTY-03 ×14, CTY-04 ×5, CTY-11/12/13 ×5 each · b22t-23..33 CTY-14/15/16 ×5, TAX-01 ×5, TAX-02 ×7 · b22t-34..48 CTY-05 ×14, CTY-06..09 ×5 each, CTY-10 ×4: all 122 DONE
+  - Fixes: none needed (combined scan clean; translators shortened over-long summaries themselves). Accepted: zh content ratio ~0.45 (CTY-03/05, Chinese is denser); es/fr/de TAX-02 titles drop "Germany" to fit 65 (kept in summary).
+- [x] number check (only false positives: "2025 157"/"2026 259" year+number runs, Leipzig "6,000th" ordinal, decades/centuries as words, ar "4 treaties" in words) · extra-sources.txt 82 URLs, all 200 (opendata.duesseldorf.de slow, 200 after 20 s) · plan 0 missing · validate 20/20, 142 files · check-links 0 · slugs 0 · insert 606–625 · render ok 142
+- ids: 606 CTY-02 student budget · 607 CTY-03 first 30 days (15 loc) · 608 CTY-04 16 states · 609 CTY-05 Berlin (15 loc) · 610 CTY-06 Munich · 611 CTY-07 Hamburg · 612 CTY-08 Frankfurt · 613 CTY-09 Cologne · 614 CTY-10 Düsseldorf Moroccan community · 615 CTY-11 Stuttgart · 616 CTY-12 Leipzig · 617 CTY-13 Dresden · 618 CTY-14 Hannover · 619 CTY-15 Nuremberg · 620 CTY-16 Ruhr · 621 TAX-01 tax classes 3/5 vs 4/4 · 622 TAX-02 double taxation MA/TR/IN/PK · 623 TAX-03 tax return in English · 624 TAX-04 freelance side income · 625 TAX-05 deadlines/penalties
+- Follow-ups (U-batch): Einkommensteuerreformgesetz 2027 vote (621–625: Grundfreibetrag/Pauschbetrag/Minijob) · 3/5 abolition re-proposal (621) · #573 rents (Stuttgart €11.83, Saxony brake ends 30.6.2027, Hesse new ordinance 19.11.2026, Hannover €8.73, Nuremberg €10.33, Berlin €7.71, Hamburg €9.94) · #506 state medians · #408 Kita free Frankfurt/Düsseldorf · software dev no longer BA shortage (IT/Blue Card pages) · Kindergeld 2027 €267? (609–625 say €259 for 2026) · blocked account €992 · Deutschlandticket €66.80 · gesetze-im-internet tax links → official-sources.json
+
+**Batch 22 DONE 2026-12-23.**
