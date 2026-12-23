@@ -4,6 +4,7 @@ import { getTranslations } from 'next-intl/server'
 import type { AppLocale } from '@/i18n/routing'
 import { buildLocaleMetadata } from '@/lib/seo/buildLocaleMetadata'
 import RelatedTools from '@/components/seo/RelatedTools'
+import ProvideNamespaces from '@/components/i18n/ProvideNamespaces'
 import DocumentChecklist from '../../DocumentChecklist'
 import SeoContent from './SeoContent'
 import {
@@ -186,11 +187,15 @@ export default async function CountryVisaPage({ params }: Props) {
         <section className="cvp-interactive">
           <h2 className="cvp-section-title">{t('seoPageInteractiveTitle')}</h2>
           <p className="cvp-interactive-sub">{t('seoPageInteractiveSub')}</p>
-          <DocumentChecklist
-            locale={locale}
-            initialCountry={countryKey}
-            initialPath={pathKey}
-          />
+          {/* documentChecklist is stripped from the global client bundle
+              (lib/i18n-heavy). Without this the tool renders raw keys. */}
+          <ProvideNamespaces only={['documentChecklist']}>
+            <DocumentChecklist
+              locale={locale}
+              initialCountry={countryKey}
+              initialPath={pathKey}
+            />
+          </ProvideNamespaces>
         </section>
 
         {/* ── SEO ARTICLE + FAQs ────────────────────────────────────── */}

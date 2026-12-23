@@ -90,6 +90,11 @@ const TOOLS3_PATHS = [
 ]
 const TOOLS3_LOCALES = routing.locales.filter((l) => ['en', 'fr', 'ar'].includes(l))
 
+// Metadata routes are cached at build time by default, so articles added
+// straight to the database stayed out of the sitemap until the next deploy.
+// Regenerate once a day instead.
+export const revalidate = 86400
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Static pages don't have a natural lastModified, so use the deploy
   // time. We pin it to midnight UTC of *yesterday* so it doesn't drift
@@ -123,11 +128,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const ALL_LOCALES = [...routing.locales]
   let articleEntries: MetadataRoute.Sitemap = []
   try {
-    const { data: articles } = await supabase
+    const { data: articles, error } = await supabase
       .from('articles')
       .select('id, date, locales:translations->_meta->locales')
       .order('date', { ascending: false })
       .limit(2000)
+    if (error) throw error
     if (articles) {
       articleEntries = articles.flatMap((a: any) => {
         const metaLocs: string[] = Array.isArray(a.locales) ? a.locales : ALL_LOCALES
@@ -141,8 +147,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         }))
       })
     }
-  } catch {
-    // If Supabase is unreachable at build time, just emit the static entries.
+  } catch (e) {
+    // At build time, fall back to the static entries. On a daily refresh, throw
+    // so Next keeps serving the last good sitemap instead of one without articles.
+    if (process.env.NEXT_PHASE !== 'phase-production-build') throw e
   }
 
   // Checklist entries: only indexable combos (visa actually required, not the
