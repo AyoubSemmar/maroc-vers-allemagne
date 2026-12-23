@@ -581,4 +581,4 @@ FOLLOW-UP: 267 new ADA-ADEXA pay table 2027 and Nordrhein; 277 framework agreeme
 
 ## Batch 34 = R11 part 2 (20 salary pages) — in progress
 Writers started: S6 303 305 309 340 · S7 308 311 313 345 · S8 315 320 322 323 · S9 325 327 330 342 · S10 332 334 336 338. Same task files as Batch 33. Languages: 12; 323 325 327 330 332 334 336 338 340 342 345 have 15 (also uk sq id).
-- BATCH 33 COMPLETE: r11e (282 284 294 297) and r11f (299 301) LIVE. Render checks: r11a 48/48, r11b 24/24, r11c 24/24, r11d 72/72; r11e and r11f running.
+- BATCH 33 COMPLETE: r11e (282 284 294 297) and r11f (299 301) LIVE. Render checks: r11a 48/48, r11b 24/24, r11c 24/24, r11d 72/72, r11e 48/48, r11f 24/24 (240 of 240).
