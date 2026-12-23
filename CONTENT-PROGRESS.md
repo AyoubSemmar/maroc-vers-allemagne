@@ -469,3 +469,11 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - Follow-ups from V6: #388 Chile/Peru rows not settled, EU rows not checked, India line in the worked example still says VFS service charge.
 - **253, 255 applied live** (`r5/applied/r5b.json`); **388 corrections applied live** in 15 languages (675 edits, one portal name per page, worked-example comma, ru/uk thousands with spaces; `r5fix/applied/r5-388.json`); bold fixes for #87 zh and #502 ar (`r5fix/applied/bold.json`). All 17 articles of Batch 27 are live. Only the render check is still open.
 - 253/255 links: 9 diplo/auswaertiges-amt pages refuse automated checks (V6 opened them in a browser), 2 others load.
+- Render check: 350 of 352 language pages fine at first, #87 zh and #502 ar fixed; second run 41 of 41 (253 255 388 87zh 502ar). **BATCH 27 DONE (17 articles + 25 funds pages + #388).**
+- REMAINING after Batch 27: 122 articles = Batches 28–34 (about 17–18 each). List: 71 of the "86" (without 142–255 done) + 51 of the old R5–R7 list (without 63).
+
+## Batch 28 (R6, insurance) — started 2026-12-23 (dir scripts/out/map/r6, tasks WRITER-TASK.md / TRANSLATOR-TASK.md)
+- Ids (17): 83 224 76 · 222 85 372 · 351 238 349 · 347 366 · 79 374 357 · 353 355 362 = writers W1..W6 (running).
+- Locales: 15 for 224 347 351 366 374 349 372 85 353 355 362 357; 12 for 83 222 238 76 79. Translator labels r6t-1…, Sonnet, groups ar,fr,de,es / tr,fa,pt,ru / hi,ur,zh / uk,sq,id.
+- 2027 figures from BMAS (health ceiling €6,375, threshold €84,150, Bezugsgröße €4,130), average Zusatzbeitrag 2.9%.
+- Next batches by topic: 29 = insurance rest 360 364 370 377 379 + tax/money 23 42 44 113 114 116 117 119 138 162 176 21 20; 30 = Ausbildung pages 5 6 8 9 64 65 66 68 69 70 71 74 75 229 91 104 112 120; then work/life pages; then the 36 salary pages in two batches.
