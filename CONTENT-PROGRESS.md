@@ -558,3 +558,4 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - 51 52 54 approved (X1). Translators r10t-7..9 running (51 only ar, fr, de). Prices are Christmas/January offers: 51 (Lyca), 54 (O2 until 6 Jan, congstar until 12 Jan) → re-read the prices in the January sweep.
 - FIXED LIVE: 49, moving abroad does give a right to leave a home internet contract early (12 languages, map/r10fix).
 - 173 approved (X2 done). Translator r10t-10 = 173 hi + de. Only 210 (X3) still being written.
+- LIVE: 130 133 (12 languages), 166 173 (en, hi, de) = r10b. Open in Batch 32: 51 52 54 (translators r10t-7..9) and 210 (writer X3).
