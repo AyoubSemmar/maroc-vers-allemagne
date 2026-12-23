@@ -491,10 +491,17 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - [x] r6fix co-payment corrections LIVE (78 84 118 207 401 551 555 558, all languages, 432 edits; r6fix/applied/copay.json). 84: ambulance row children = €15.
 - [x] 11 of 17 LIVE: 347 353 355 362 366 222 85 349 351 372 374 (r6/applied/r6a.json).
 - [x] Remaining 6 LIVE: 224 83 238 76 79 357 (r6/applied/r6b.json). All 17 live.
-- [ ] Render check of all 17 + the 8 corrected pages (render5.cjs on r6fix/applied/copay.json, r6/applied/r6a.json, r6b.json).
+- [x] Render check OK: r6a 162/162, r6b 78/78, corrected pages 81/81. BATCH 28 DONE.
 
 ## Batch 29 = R7 — insurance rest, tax, money (18) — in progress (started 2026-12-23)
 - Ids: 360 364 370 377 379 23 42 44 113 114 116 117 119 138 162 176 21 20. Task files r7/WRITER-TASK.md, r7/TRANSLATOR-TASK.md. Sources dumped.
 - Writers running: W1 360 364 377 · W2 370 379 44 · W3 23 113 117 · W4 114 116 138 · W5 119 176 162 · W6 20 21 42. If interrupted: check which r7/<id>/en.json exist, restart only the missing ones.
 - Locales: 15 for 360 364 370 377 379 · 12 (no uk sq id) for 20 23 42 44 113 114 116 117 138 · ar fr en de for 21 119 · en hi de for 162 176 (base en).
 - Translators: two related articles per agent (cheaper), labels from r7t-1.
+- W4 done: 114 116 138 read and approved (wage tax start €1,425 recomputed). Translators r7t-1..3 running for 114+116; 138 to be paired with 42.
+- 2027 TAX FIGURES NOT FINAL (23 Dec 2026): bill would raise allowance to €12,564 and lump sum to €1,430, not passed; use 2026 values (€12,348, €1,230) and say so.
+- **Correction set r7fix to make:** 215 (B2 German course €500 as deductible: handbook H 9.2 says normally private), 115 (refund only if tax withheld: add mobility premium § 101 EStG). In Batch 30 anyway: 112 (€30–50 tax at €1,200, €967 limit: tax is €0), 91 (2024 figures).
+- Batch 28 render: all OK.
+- r7fix LIVE (r7fix/applied/r7fix.json): 215 course example replaced, German courses marked as normally private; 115 mobility premium added. 12 languages each. Render check to do.
+- W1 done: 360 364 377 read and approved. Translators: r7t-4..7 = 360+364 (r7t-7 uk,sq,id also 377), r7t-8..10 = 377+138 in the other languages.
+- To check: live articles saying the EHIC works in "EU/EEA + Switzerland" for everyone. Non-EU passports: not in DK, IS, LI, NO, CH (few exceptions).
