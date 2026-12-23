@@ -29,7 +29,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 18 | N10 Insurance, health, family | done 2026-12-23 | ids 548–563 |
 | 19 | N11 Housing + phone | done 2026-12-23 | ids 564–577 |
 | 20 | N12 Admin + driving | done 2026-12-23 | ids 578–591 |
-| 21 | N13 Language | in progress | 14 new, see section below |
+| 21 | N13 Language | done 2026-12-23 | ids 592–605 |
 | 22 | N14 Cities + tax | todo | |
 | 23–24 | R1–R2 Chancenkarte-from-X | todo | |
 | 25–29 | R3–R7 remaining upgrades | todo | |
@@ -319,6 +319,16 @@ Batch 14 follow-ups:
 ## Batch 21 (N13 Language & exams): started 2026-12-23
 - [x] topics.json (14: LNG-03…16, category integration, audience global; 106 translations; LNG-04/09/14 in all 15 locales; LNG-15 ar/fr/en/tr). Existing: 407 Goethe pillar, 429 Goethe India, 56 TestDaF/DSH, 441 citizenship language.
 - [x] WRITER-TASK.md (adds /learn-german course links as allowed internal paths) + TRANSLATOR-TASK.md (+ Batch 20 lessons: Arabic dual forms, no home-country institution swaps, no abbreviations, German exam names/sample answers stay German)
-- [ ] EN writers (Opus): W1 LNG-03/05/16 · W2 LNG-04/09 · W3 LNG-06/14/15 · W4 LNG-07/08 · W5 LNG-10/11 · W6 LNG-12/13: all running
-- [ ] translations 106 (Sonnet, label b21t-N)
-- [ ] number check · extra-sources.txt HTTP check · translation-plan · gen20-validate · check-links · slug check · insert · render · commit · link-targets
+- [x] EN writers (Opus): W1 LNG-03/05/16 DONE · W2 LNG-04/09 DONE · W3 LNG-06/14/15 DONE · W4 LNG-07/08 DONE · W5 LNG-10/11 DONE · W6 LNG-12/13 DONE
+  - W2: LNG-04 21-route table verified on gesetze-im-internet.de (§2 level terms, §16a(3), §17, §18c Blue Card 21/27 months, §20a/b points annex, §30 exemptions, §9). Goethe hour ranges from search excerpts (goethe.de 403s fetches); "~55% reach B1" as reported (Mediendienst).
+  - W6: Goethe module rules per Prüfungsordnung 1.9.2025 — modules can be re-sat unlimited; the 1-year rule only applies to the optional overall certificate. **FOLLOW-UP #407 pillar: single-module fee in Germany 2026 is €104 (B1) / €114 (B2), not €82/€92** (full exam €259/€289 unchanged).
+  - W4: LNG-07 fees from chamber pages (Nordrhein/Westfalen-Lippe €430, Bayern €550, RLP €560 from 2027); new direct-Kenntnisprüfung law start "1 November" (year hedged). **FOLLOW-UP #184: says general German C1 — chambers require B2 general + C1-level medical (FSP).** LNG-08: most Länder now B2 for nurses (BY, HE, BE, NRW checked); telc fee example Uni Mannheim €190.
+  - W5: LNG-10/11 formats from Goethe Durchführungsbestimmungen PDFs (1.9.2025); A1 new Sprechen card design from 1.4.2027; Pune fees from Goethe Pune 2026 brochure. **FOLLOW-UP #96: spouse A1 exemptions wrong — §30(1) S.3 Nr.5 exempts spouses of Blue Card/§18a/§18b/§18d/§21 holders outright (not only hardship); no "recognised degree replaces A1".**
+  - W3: **Bürgergeld → Grundsicherungsgeld CONFIRMED** (arbeitsagentur.de/grundsicherung-loest-buergergeld-ab: replaced from 1.7.2026) → site-wide follow-up is now verified, do it in a U-batch. LNG-06: 600+100 UE, €2.29/UE (€1,603), 50% refund within 2 yrs, BAMF §44(4) halt 9.2.2026 → reopened 1.8.2026; 2027 budget hedged. LNG-15: Goethe prices for MA/EG/TR read 23.12.2026 in built-in browser (goethe.de blocks fetch).
+- [x] translations 106 (Sonnet, label b21t-N): b21t-1..5 LNG-04 ×14 · b21t-6..10 LNG-09 ×14 · b21t-11..14 LNG-12/13 ×5 each · b21t-15..19 LNG-07 ×5, LNG-08 ×6 · b21t-20..24 LNG-10 ×7, LNG-11 ×5 · b21t-25..33 LNG-06 ×7, LNG-14 ×14, LNG-15 ×3 · b21t-34..40 LNG-03 ×7, LNG-05 ×5, LNG-16 ×5: all 106 DONE
+  - Fixes: LNG-07 de title "für Ärzte im Ausland" (misleading) → "Medizinisches Deutsch für Ärzte"; LNG-14 tr title restored "Ücretsiz"; LNG-14 en+fr/de/ar 480-hours sentence reworded (480 h is more than the 450 h class time but less than class + homework; translators had read it both ways); LNG-16 es summary 157→144.
+- [x] number check (only false positives: hi/ur "11 lakh" = 1.1 million; ar "A2 من 200" parsed as 2200) · extra-sources.txt 45 URLs, all 200 except 7 goethe.de 403 (bot block, pages real) · plan 0 missing · validate 14/14, 120 files · check-links 0 · slugs 0 · insert 592–605 · render ok 120
+- ids: 592 LNG-03 Goethe/telc/ÖSD · 593 LNG-04 level per visa · 594 LNG-05 DTZ · 595 LNG-06 Integrationskurs · 596 LNG-07 FSP doctors · 597 LNG-08 telc Pflege · 598 LNG-09 how long B1/B2 · 599 LNG-10 Goethe A1 · 600 LNG-11 Goethe A2 · 601 LNG-12 Goethe B1 · 602 LNG-13 Goethe B2 · 603 LNG-14 apps/free resources · 604 LNG-15 MA/EG/TR schools · 605 LNG-16 results/resits
+- Follow-ups (U-batch): #407 module fees €104/€114 · #184 FSP levels · #96 spouse A1 exemptions · Bürgergeld→Grundsicherungsgeld site-wide · A1 Sprechen new card design 1.4.2027 (599) · direct Kenntnisprüfung start date (596) · Integrationskurs 2027 budget (595)
+
+**Batch 21 DONE 2026-12-23.**
