@@ -461,3 +461,5 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - F1 DONE (60 edits, 209 needed none; 480's English is the base row). Edit translators: r5t-52 ar fr, r5t-53 de es, r5t-54 tr (+fa pt ru for 87 207 479), r5t-55 hi ur zh uk sq id. 185 translated and checked.
 - Follow-ups from F1: document checklist tool marks the blocked account as mandatory for every trainee (`lib/documentChecklistData.ts` sperrkonto, isAuSt) → optional from €1,048 gross; #207 nursing year 1 €1,340 vs €1,490.69 in #481/#498; #498 side job wording.
 - **F2 applied live** (486-497, all languages, 449 edits; merge with `scripts/content/merge-edits.cjs`; `r5fund/applied/funds-f2.json`). Still to render-check with the batch. 168 and 193 translated and checked → 15 of 17 ready.
+- **F1 applied live** (87 207 479-485 498 499 502 512, all languages, 459 edits; `r5fund/applied/funds-f1.json`). Trainee funds correction complete on 25 pages; render check with the batch. #87 minimum pay paragraph says only "net pay" → small follow-up.
+- service.berlin.de link (#151) opened in a browser: loads and confirms the re-entry rule.
