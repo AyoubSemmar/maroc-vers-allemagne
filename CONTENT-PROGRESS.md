@@ -427,7 +427,9 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
   - `scripts/content/cache-live-en.cjs` copies the English of all live articles to scripts/out/map/live-en (one row at a time) for the old-figures scan.
   - X5: Egypt = TLScontact + legalisation (€31), Turkey = portal only, Morocco: Office des Changes rule (15,000 MAD/month, 12 months in advance) covers the blocked account; #388 rows for Egypt/Turkey/Morocco wrong → sent to X6.
   - #248 Arabic title changed (was near-identical to #163) → r4fix/upgrades/title-248.json, apply with the batch.
-  - Translations DONE + checks OK: 145, 194, 209, 137, 163. 155, 205, 216, 217, 221 and r4fix/427 also DONE + OK. Running: r4t-18 (153 hi,de; 186 hi,de).
+  - Translations DONE + checks OK: 145, 194, 209, 137, 163. 155, 205, 216, 217, 221 and r4fix/427 also DONE + OK. 153, 186, 228, 237 also DONE + OK. All writers finished (X4, X6). Running: r4t-21 (218 ur,de; 302 ur,de), r4t-23 (182 ur,de), r4t-24..26 (live fixes from r4fix/edits-en.json: 388, 522, 523, 164).
+  - #182: HEC's own page unreachable from here (times out); details known only from an archived copy were removed or softened, only facts confirmed live kept. #302: Foreign Office page confirmed live.
+  - Follow-ups: #164 needs a full upgrade (already in the 86); #388 rows for Tunisia, Pakistan, Nigeria, Ghana, Kenya, Jordan, Lebanon unchecked (portal?); #178 and #428 still show MOFA as a standard step.
   - X3 DONE: 153/186/205 + r4fix/427/en.json (portal first, 2027 Blue Card figures confirmed). New conflicts in live articles: #152 (visa "filed through VFS"; dMAT before APS documents), #543 (VFS appointment without portal), #158 (applicants cannot start a document verification themselves).
 - [ ] translations (Sonnet) · checks · URL check · build · apply · render · commit
 
