@@ -31,6 +31,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 20 | N12 Admin + driving | done 2026-12-23 | ids 578–591 |
 | 21 | N13 Language | done 2026-12-23 | ids 592–605 |
 | 22 | N14 Cities + tax | DONE | 20 new (#606–625), 142 locale versions |
+| 23 | R1 Chancenkarte-from-X (1/2) | in progress | 16 upgrades, see section below |
 | 23–24 | R1–R2 Chancenkarte-from-X | todo | |
 | 25–29 | R3–R7 remaining upgrades | todo | |
 
@@ -351,3 +352,11 @@ Batch 14 follow-ups:
 - Follow-ups (U-batch): Einkommensteuerreformgesetz 2027 vote (621–625: Grundfreibetrag/Pauschbetrag/Minijob) · 3/5 abolition re-proposal (621) · #573 rents (Stuttgart €11.83, Saxony brake ends 30.6.2027, Hesse new ordinance 19.11.2026, Hannover €8.73, Nuremberg €10.33, Berlin €7.71, Hamburg €9.94) · #506 state medians · #408 Kita free Frankfurt/Düsseldorf · software dev no longer BA shortage (IT/Blue Card pages) · Kindergeld 2027 €267? (609–625 say €259 for 2026) · blocked account €992 · Deutschlandticket €66.80 · gesetze-im-internet tax links → official-sources.json
 
 **Batch 22 DONE 2026-12-23.**
+
+## Batch 23 = R1 Chancenkarte-from-X, part 1 (started 2026-12-23)
+- Scope: 44 country articles #304–386; 13 already upgraded in U batches (306, 312, 314, 328, 331, 335, 359, 361, 367, 369, 371, 375, 382). Remaining 31 split: R1 = 16 (9 with GSC impressions + 7 big source countries), R2 = 15 (339, 341, 343, 346, 348, 352, 354, 356, 358, 365, 373, 376, 378, 380, 386).
+- R1 ids: 310 Egypt, 344 Spain (EU), 337 South Africa, 318 Nepal, 333 Mexico, 350 Poland (EU), 384 Chile, 363 Senegal, 326 China, 317 India, 316 Bangladesh, 304 Nigeria, 307 Brazil, 324 Vietnam, 321 Indonesia, 329 Ukraine. Dumped to scripts/out/map/src.
+- Translations: 25 (existing locales only — apply script never adds locales): 310 ar,de · 344/333/384 es,de · 363 fr,de · 326 zh,de · 317 hi,de · 307 pt,de · 329 uk,de · 337/318/350/316/304/324/321 de.
+- [x] r1/WRITER-TASK.md (model = u3/312 Morocco; country-fact checklist; EU-citizen honesty for Spain/Poland; Ukraine §24; APS check) + r1/TRANSLATOR-TASK.md
+- [ ] EN writers (Opus): W1 310/363/304 · W2 317/316/318 · W3 326/324/321 · W4 333/384/307 · W5 344/350 · W6 329/337
+- [ ] translations 25 · numcheck · verify-upgrade-dir · URL check · build-upgrade-from-dir · apply --dry · apply · render · commit
