@@ -577,3 +577,7 @@ FOLLOW-UP: TV-Ärzte/VKA table can be ended from 31 December 2026, TdL doctors r
 - S2, S3, S5 done: 265 267 269 275 277 280 282 284 294 297 299 301 approved (all 20 English texts of Batch 33 are ready).
 - Translators: r11t-7..12 (261 264 271 273) restarted; r11t-13..15 = 265 280, r11t-16..18 = 267 277, r11t-19..21 = 269 275; then r11t-22..24 = 282 284, r11t-25..27 = 294 297, r11t-28..30 = 299 301.
 FOLLOW-UP: 267 new ADA-ADEXA pay table 2027 and Nordrhein; 277 framework agreement 2027; 275 care minimum wage 1 July 2027; 284 BaT standards; 301 TV-L 1 March 2027, civil servants BW.
+- r11b (261 264), r11c (271 273), r11d (265 267 269 275 277 280) LIVE. 14 of 20 pages of Batch 33 are live. Open: 282 284 (r11t-22..24), 294 297 (r11t-25..27), 299 301 (r11t-28..30).
+
+## Batch 34 = R11 part 2 (20 salary pages) — in progress
+Writers started: S6 303 305 309 340 · S7 308 311 313 345 · S8 315 320 322 323 · S9 325 327 330 342 · S10 332 334 336 338. Same task files as Batch 33. Languages: 12; 323 325 327 330 332 334 336 338 340 342 345 have 15 (also uk sq id).
