@@ -511,6 +511,8 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - W5 done; 119 162 176 approved. ALL 18 English articles approved. Translators r7t-21..23 = 117+20, r7t-24 = 21+119 (ar fr de), r7t-25 = 162+176 (hi de).
 - 622: India's Form 10F → Form 41, LIVE in 8 languages (r7fix/applied/r7fix-622.json).
 
+- r7a LIVE: 114 116 138 360 364 377. External links of all 18 checked (tax.gov.ma blocks scripts, fine in a browser). Render check r7a to do.
+
 ## Batch 30 = R8 — vocational training (18) — task files ready (r8/WRITER-TASK.md, TRANSLATOR-TASK.md), sources dumped
-- Writers to start: W1 5 6 9 · W2 8 64 65 · W3 66 68 69 · W4 70 71 120 · W5 74 75 229 · W6 91 104 112.
+- Writers RUNNING: W1 5 6 9 · W2 8 64 65 · W3 66 68 69 · W4 70 71 120 · W5 74 75 229 · W6 91 104 112.
 - Locales: 15 for 5 69 71 112 · 12 for 6 8 64 65 66 68 70 74 75 229 91 104 120 (6 64 66 74 75 are new in 8 languages) · ar fr en de for 9.
