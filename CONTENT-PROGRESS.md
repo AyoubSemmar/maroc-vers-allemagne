@@ -33,8 +33,7 @@ Pipeline: `scripts/content/` (topics → subagent-written JSON per locale in `sc
 | 22 | N14 Cities + tax | DONE | 20 new (#606–625), 142 locale versions |
 | 23 | R1 Chancenkarte-from-X (1/2) | DONE | 16 upgrades (41 locale versions) |
 | 24 | R2 Chancenkarte-from-X (2/2) + #154/#190 | DONE | 17 upgrades (43 locale versions) + native-speaker fix #312/#367 |
-| 23–24 | R1–R2 Chancenkarte-from-X | todo | |
-| 25–29 | R3–R7 remaining upgrades | todo | |
+| 25–34 | R3–R11 remaining upgrades + 40 salary pages | DONE 2026-12-23 | all live |
 
 ## Batch 1 steps
 - [x] Official-source whitelist → `scripts/content/official-sources.json` (65 HTTP-200 + 7 browser-verified; 10 "verify-at-use": TLScontact, iDATA, VFS, consulat.ma, APS India, some diplo hosts). Embassy hosts: rabat.diplo.de, kairo.diplo.de, india/pakistan.diplo.de.
@@ -323,7 +322,7 @@ Batch 14 follow-ups:
 - [x] WRITER-TASK.md (adds /learn-german course links as allowed internal paths) + TRANSLATOR-TASK.md (+ Batch 20 lessons: Arabic dual forms, no home-country institution swaps, no abbreviations, German exam names/sample answers stay German)
 - [x] EN writers (Opus): W1 LNG-03/05/16 DONE · W2 LNG-04/09 DONE · W3 LNG-06/14/15 DONE · W4 LNG-07/08 DONE · W5 LNG-10/11 DONE · W6 LNG-12/13 DONE
   - W2: LNG-04 21-route table verified on gesetze-im-internet.de (§2 level terms, §16a(3), §17, §18c Blue Card 21/27 months, §20a/b points annex, §30 exemptions, §9). Goethe hour ranges from search excerpts (goethe.de 403s fetches); "~55% reach B1" as reported (Mediendienst).
-  - W6: Goethe module rules per Prüfungsordnung 1.9.2025 — modules can be re-sat unlimited; the 1-year rule only applies to the optional overall certificate. **FOLLOW-UP #407 pillar: single-module fee in Germany 2026 is €104 (B1) / €114 (B2), not €82/€92** (full exam €259/€289 unchanged).
+  - W6: Goethe module rules per Prüfungsordnung 1.9.2025 — modules can be re-sat unlimited; the 1-year rule only applies to the optional overall certificate. ~~#407 module fee €104/€114~~ WRONG, €82/€92 is right (see goethefix, 23 Dec) (full exam €259/€289 unchanged).
   - W4: LNG-07 fees from chamber pages (Nordrhein/Westfalen-Lippe €430, Bayern €550, RLP €560 from 2027); new direct-Kenntnisprüfung law start "1 November" (year hedged). **FOLLOW-UP #184: says general German C1 — chambers require B2 general + C1-level medical (FSP).** LNG-08: most Länder now B2 for nurses (BY, HE, BE, NRW checked); telc fee example Uni Mannheim €190.
   - W5: LNG-10/11 formats from Goethe Durchführungsbestimmungen PDFs (1.9.2025); A1 new Sprechen card design from 1.4.2027; Pune fees from Goethe Pune 2026 brochure. **FOLLOW-UP #96: spouse A1 exemptions wrong — §30(1) S.3 Nr.5 exempts spouses of Blue Card/§18a/§18b/§18d/§21 holders outright (not only hardship); no "recognised degree replaces A1".**
   - W3: **Bürgergeld → Grundsicherungsgeld CONFIRMED** (arbeitsagentur.de/grundsicherung-loest-buergergeld-ab: replaced from 1.7.2026) → site-wide follow-up is now verified, do it in a U-batch. LNG-06: 600+100 UE, €2.29/UE (€1,603), 50% refund within 2 yrs, BAMF §44(4) halt 9.2.2026 → reopened 1.8.2026; 2027 budget hedged. LNG-15: Goethe prices for MA/EG/TR read 23.12.2026 in built-in browser (goethe.de blocks fetch).
@@ -331,7 +330,7 @@ Batch 14 follow-ups:
   - Fixes: LNG-07 de title "für Ärzte im Ausland" (misleading) → "Medizinisches Deutsch für Ärzte"; LNG-14 tr title restored "Ücretsiz"; LNG-14 en+fr/de/ar 480-hours sentence reworded (480 h is more than the 450 h class time but less than class + homework; translators had read it both ways); LNG-16 es summary 157→144.
 - [x] number check (only false positives: hi/ur "11 lakh" = 1.1 million; ar "A2 من 200" parsed as 2200) · extra-sources.txt 45 URLs, all 200 except 7 goethe.de 403 (bot block, pages real) · plan 0 missing · validate 14/14, 120 files · check-links 0 · slugs 0 · insert 592–605 · render ok 120
 - ids: 592 LNG-03 Goethe/telc/ÖSD · 593 LNG-04 level per visa · 594 LNG-05 DTZ · 595 LNG-06 Integrationskurs · 596 LNG-07 FSP doctors · 597 LNG-08 telc Pflege · 598 LNG-09 how long B1/B2 · 599 LNG-10 Goethe A1 · 600 LNG-11 Goethe A2 · 601 LNG-12 Goethe B1 · 602 LNG-13 Goethe B2 · 603 LNG-14 apps/free resources · 604 LNG-15 MA/EG/TR schools · 605 LNG-16 results/resits
-- Follow-ups (U-batch): #407 module fees €104/€114 · #184 FSP levels · #96 spouse A1 exemptions · Bürgergeld→Grundsicherungsgeld site-wide · A1 Sprechen new card design 1.4.2027 (599) · direct Kenntnisprüfung start date (596) · Integrationskurs 2027 budget (595)
+- Follow-ups (U-batch): ~~#407 module fees~~ (407 was right) · #184 FSP levels · #96 spouse A1 exemptions · Bürgergeld→Grundsicherungsgeld site-wide · A1 Sprechen new card design 1.4.2027 (599) · direct Kenntnisprüfung start date (596) · Integrationskurs 2027 budget (595)
 
 **Batch 21 DONE 2026-12-23.**
 
@@ -493,7 +492,7 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - [x] Remaining 6 LIVE: 224 83 238 76 79 357 (r6/applied/r6b.json). All 17 live.
 - [x] Render check OK: r6a 162/162, r6b 78/78, corrected pages 81/81. BATCH 28 DONE.
 
-## Batch 29 = R7 — insurance rest, tax, money (18) — in progress (started 2026-12-23)
+## Batch 29 = R7 — insurance rest, tax, money (18) — COMPLETE (started 2026-12-23)
 - Ids: 360 364 370 377 379 23 42 44 113 114 116 117 119 138 162 176 21 20. Task files r7/WRITER-TASK.md, r7/TRANSLATOR-TASK.md. Sources dumped.
 - Writers running: W1 360 364 377 · W2 370 379 44 · W3 23 113 117 · W4 114 116 138 · W5 119 176 162 · W6 20 21 42. If interrupted: check which r7/<id>/en.json exist, restart only the missing ones.
 - Locales: 15 for 360 364 370 377 379 · 12 (no uk sq id) for 20 23 42 44 113 114 116 117 138 · ar fr en de for 21 119 · en hi de for 162 176 (base en).
@@ -579,7 +578,7 @@ FOLLOW-UP: TV-Ärzte/VKA table can be ended from 31 December 2026, TdL doctors r
 FOLLOW-UP: 267 new ADA-ADEXA pay table 2027 and Nordrhein; 277 framework agreement 2027; 275 care minimum wage 1 July 2027; 284 BaT standards; 301 TV-L 1 March 2027, civil servants BW.
 - r11b (261 264), r11c (271 273), r11d (265 267 269 275 277 280) LIVE. 14 of 20 pages of Batch 33 are live. Open: 282 284 (r11t-22..24), 294 297 (r11t-25..27), 299 301 (r11t-28..30).
 
-## Batch 34 = R11 part 2 (20 salary pages) — in progress
+## Batch 34 = R11 part 2 (20 salary pages) — COMPLETE
 Writers started: S6 303 305 309 340 · S7 308 311 313 345 · S8 315 320 322 323 · S9 325 327 330 342 · S10 332 334 336 338. Same task files as Batch 33. Languages: 12; 323 325 327 330 332 334 336 338 340 342 345 have 15 (also uk sq id).
 - BATCH 33 COMPLETE: r11e (282 284 294 297) and r11f (299 301) LIVE. Render checks: r11a 48/48, r11b 24/24, r11c 24/24, r11d 72/72, r11e 48/48, r11f 24/24 (240 of 240).
 - Batch 34: ALL 20 English texts written, read, checked and approved (23+23+26+24+27 external links all 200). Edits: 334 night rate marked as assumption; 340 38-hour week added; 345 Malerkasse extracts only up to 2011; 327 example renamed Tariq; 342 net at the minimum wage about €1,780.
@@ -599,3 +598,6 @@ Writers started: S6 303 305 309 340 · S7 308 311 313 345 · S8 315 320 322 323 
 - NEXT in the sweep: 142/150 wording check, 146 other languages (old 2024 values?), 184 + 596 against § 9d BÄO, 118 care surcharge (law), 445 income-tax tariff 2027 status, then link-targets.tsv refresh; items that depend on dates in January/February stay on the follow-up list.
 - Checked, nothing to change: 146 (all languages), 118 (0.9% is already in), 184 and 596 (exam-first rule is already in), Kindergeld and tax-free allowance (rise still not passed; all pages say so). link-targets.tsv rebuilt (565 live). Categories fixed: 141 → simcards, 178 → universities.
 - **Dated follow-ups (nothing to do before these dates):** Dec/Jan: income-tax reform 2027 + Kindergeld €267 vote (23 29 31 91 97 98 102 199 203 219 42 532–539 559–561 611 614 615 621 622 + salary pages) · Jan: 54 prices (O2 6 Jan, congstar 12 Jan), 51 Lyca, 33 after 15 Jan, DAAD links once the site is back (13 178 197 211 388 474 480 515 525 526 528 530 58 60), Bundesrat 29 Jan: AGG (17 69 104 107 109 133 135 400 517 519 576) and tenancy law (210) · Mar 2027: TVöD/TV-L/construction/TVAöD agreements · May–July 2027: ERA, painters, care, driving school reform.
+- **ALL 34 BATCHES AND THE JANUARY SWEEP ARE DONE.** Unticked boxes in the older batch sections are leftovers; the batch headings and DONE lines count. Hourly auto-resume job removed.
+- goethefix LIVE (601, 602, 7 languages): single Goethe module in Germany is €82 (B1) / €92 (B2), with course discount €65.60 / €73.60. Read on goethe.de fee page (de + en) and the Hamburg, Bremen, Düsseldorf booking pages on 23 Dec 2026. The €104/€114 came from search-result summaries. 407 and 592 were right.
+- Checked and already fixed: EHIC wording, 96, 121, 152, 184, 388, 427, 522, 523, 146.
