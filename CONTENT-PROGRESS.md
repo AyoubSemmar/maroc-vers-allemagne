@@ -517,6 +517,7 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 ## Batch 30 = R8 — vocational training (18) — task files ready (r8/WRITER-TASK.md, TRANSLATOR-TASK.md), sources dumped
 - Writers RUNNING: W1 5 6 9 · W2 8 64 65 · W3 66 68 69 · W4 70 71 120 · W5 74 75 229 · W6 91 104 112.
 - Locales: 15 for 5 69 71 112 · 12 for 6 8 64 65 66 68 70 74 75 229 91 104 120 (6 64 66 74 75 are new in 8 languages) · ar fr en de for 9.
-- English approved: 5 6 9 66 70 71 91 104 112 120 (links checked). 68 69 approved too (69: below 80% of the agreed pay the trainee can claim the FULL agreed pay, BAG 9 AZR 784/11). Waiting for writers: 8 64 65 (W2), 74 75 229 (W5).
+- English approved: 5 6 9 66 70 71 91 104 112 120 (links checked). 68 69 approved too (69: below 80% of the agreed pay the trainee can claim the FULL agreed pay, BAG 9 AZR 784/11). 74 75 229 approved. Waiting for writer W2: 8 64 65.
 - r8fix LIVE (r8fix/applied/r8fix.json): 111 six-month search time § 16a (4); 124 AFBG three years instead of 15 months; 410 training visa = embassy waiting list; 411 only the honorary consul in Tangier legalises. Render check 32 of 32 ok.
-- Translators: r8t-1..4 = 5+71 (+112 uk sq id in t4), r8t-5..7 = 91+112, r8t-8..10 = 70+120, r8t-11..13 = 66+104, r8t-14 = 6+9 ar fr de. r8t-15..17 = 68+69, r8t-18 = 6 es tr fa pt ru, r8t-19 = 6 hi ur zh + 69 uk sq id.
+- Translators: r8t-1..4 = 5+71 (+112 uk sq id in t4), r8t-5..7 = 91+112, r8t-8..10 = 70+120, r8t-11..13 = 66+104, r8t-14 = 6+9 ar fr de. r8t-15..17 = 68+69, r8t-18 = 6 es tr fa pt ru, r8t-19 = 6 hi ur zh + 69 uk sq id, r8t-20..22 = 74+75. 229 waits for a partner from W2 (229+8, 64+65).
+- Live 479 481 482 484 492–495 512 already have €1,048/€822: writers saw old dumps, nothing to fix. Later salary batch: 308 332 340 have old unsourced pay figures; page 106 English title still says "Every Moroccan Trainee".
