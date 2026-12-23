@@ -543,3 +543,5 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 
 ## Batch 32 (R10, daily life)
 - 10 articles: 51 52 54 80 127 130 133 166 173 210 (158 and 395 already meet the standard). Instructions: scripts/out/map/r10/WRITER-TASK.md. Writers X1 = 51 52 54, X2 = 80 133 173, X3 = 127 130 166 210. Languages: 51 = ar fr en de; 166 173 = hi en de; others 12.
+- Batch 31: 35 99 106 LIVE (r9c, 12 languages). Page check 108 109 + corrections: 81/81. Still open: 17 28 181 (translation), 18 26 33 (writer W2).
+- Batch 32: writers X1, X2, X3 started.
