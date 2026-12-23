@@ -491,3 +491,9 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - [x] r6fix co-payment corrections LIVE (78 84 118 207 401 551 555 558, all languages, 432 edits; r6fix/applied/copay.json). 84: ambulance row children = €15.
 - [x] 11 of 17 LIVE: 347 353 355 362 366 222 85 349 351 372 374 (r6/applied/r6a.json).
 - [ ] Remaining 6: 224 83 238 76 79 357 (r6t-33..42 running) → r6b.json, then render check of all 17 + the 8 corrected pages.
+
+## Batch 29 = R7 — insurance rest, tax, money (18) — in progress (started 2026-12-23)
+- Ids: 360 364 370 377 379 23 42 44 113 114 116 117 119 138 162 176 21 20. Task files r7/WRITER-TASK.md, r7/TRANSLATOR-TASK.md. Sources dumped.
+- Writers running: W1 360 364 377 · W2 370 379 44 · W3 23 113 117 · W4 114 116 138 · W5 119 176 162 · W6 20 21 42. If interrupted: check which r7/<id>/en.json exist, restart only the missing ones.
+- Locales: 15 for 360 364 370 377 379 · 12 (no uk sq id) for 20 23 42 44 113 114 116 117 138 · ar fr en de for 21 119 · en hi de for 162 176 (base en).
+- Translators: two related articles per agent (cheaper), labels from r7t-1.
