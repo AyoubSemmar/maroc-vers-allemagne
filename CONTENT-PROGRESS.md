@@ -490,7 +490,8 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - **Correction set r6fix** (new co-payments): 48 English edits in r6fix/edits-en.json (78 84 118 207 401 551 555 558), translators r6x-1..3 → r6fix/edits/<id>.<loc>.json, then merge-edits.cjs r6fix edits-en.json copay.json <date>, dry run, apply. NEW FACT: emergency ambulance = fixed €15 per emergency (§ 30(6), § 61 SGB V, emergency care reform 14 Dec 2026), no exception for children. 490 and 280 have no old dental grant; 280 is due in the salary batches (trainee pay €900–1,180 is old).
 - [x] r6fix co-payment corrections LIVE (78 84 118 207 401 551 555 558, all languages, 432 edits; r6fix/applied/copay.json). 84: ambulance row children = €15.
 - [x] 11 of 17 LIVE: 347 353 355 362 366 222 85 349 351 372 374 (r6/applied/r6a.json).
-- [ ] Remaining 6: 224 83 238 76 79 357 (r6t-33..42 running) → r6b.json, then render check of all 17 + the 8 corrected pages.
+- [x] Remaining 6 LIVE: 224 83 238 76 79 357 (r6/applied/r6b.json). All 17 live.
+- [ ] Render check of all 17 + the 8 corrected pages (render5.cjs on r6fix/applied/copay.json, r6/applied/r6a.json, r6b.json).
 
 ## Batch 29 = R7 — insurance rest, tax, money (18) — in progress (started 2026-12-23)
 - Ids: 360 364 370 377 379 23 42 44 113 114 116 117 119 138 162 176 21 20. Task files r7/WRITER-TASK.md, r7/TRANSLATOR-TASK.md. Sources dumped.
