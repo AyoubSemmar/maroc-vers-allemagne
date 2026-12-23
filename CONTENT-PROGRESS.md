@@ -595,3 +595,5 @@ Writers started: S6 303 305 309 340 · S7 308 311 313 345 · S8 315 320 322 323 
 - EN agents running → en/out-1..3.json; then locale agents → loc/; then apply one row at a time.
 - EN edits approved (313 + 1 edits, 85 articles; budget totals recalculated because of €208). Locale edits done and checked: ar fr es pt tr fa ru hi ur zh uk sq id. **de being redone** (shared scratchpad mixed Arabic into loc/out-de.json). Checks: jan/check.cjs loc + jan/hedge.cjs.
 - NEXT: when de is OK → node scripts/content/apply-edits.cjs (dry) → --live (one row at a time, backups in jan/backups, not committed) → sample render check.
+- **LIVE 2026-12-23: 2,056 edits in 85 articles, 14 active languages + en (2027 salary limits official, ZAB €208, budget totals).** de redone and checked. Render check of all edited pages running (jan/render.cjs).
+- NEXT in the sweep: 142/150 wording check, 146 other languages (old 2024 values?), 184 + 596 against § 9d BÄO, 118 care surcharge (law), 445 income-tax tariff 2027 status, then link-targets.tsv refresh; items that depend on dates in January/February stay on the follow-up list.
