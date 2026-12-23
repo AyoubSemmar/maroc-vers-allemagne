@@ -549,3 +549,4 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - CHECKED: childless care surcharge 0.9 points from 1 Jan 2027 is law (PNOG, Bundesrat 18 Dec 2026). Net salary calculator still uses 0.6 (BruttoNetto.tsx): needs the user's yes.
 - FOLLOW-UP after 15 January 2027: 33 (VDI-Xpand round, two places, 15 languages). Also 146 (old Blue Card values in the body), 405 (IT and mechanical engineers no longer shortage jobs), 420 and 177 (2027 Blue Card values).
 - LIVE: 17 28 181 (r9d, 12 languages). Page checks 171 172: 24/24; 35 99 106: passed. Only 18 26 33 still open in Batch 31.
+- LIVE: 18 (now 12 languages, audience global), 26, 33 (15 languages) = r9e. Page check 17 28 181: 36/36. **BATCH 31: all 13 articles live** (page check of 18 26 33 running).
