@@ -512,7 +512,7 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - 622: India's Form 10F → Form 41, LIVE in 8 languages (r7fix/applied/r7fix-622.json).
 
 - r7a LIVE: 114 116 138 360 364 377. External links of all 18 checked (tax.gov.ma blocks scripts, fine in a browser). 
-- r7b LIVE: 42 44 162 176 370 379 · r7c LIVE: 23 113 · r7d LIVE: 21 119. r7e LIVE: 20 117 → ALL 18 LIVE. Render checks: r7a 81 of 81 ok, page 622 8 of 8 ok; r7b–d running, r7e to do.
+- r7b LIVE: 42 44 162 176 370 379 · r7c LIVE: 23 113 · r7d LIVE: 21 119. r7e LIVE: 20 117 → ALL 18 LIVE. Render checks: r7a 81 of 81 ok, page 622 8 of 8 ok; r7b–d 92 of 92 ok, r7e 24 of 24 ok. BATCH 29 DONE.
 
 ## Batch 30 = R8 — vocational training (18) — task files ready (r8/WRITER-TASK.md, TRANSLATOR-TASK.md), sources dumped
 - Writers RUNNING: W1 5 6 9 · W2 8 64 65 · W3 66 68 69 · W4 70 71 120 · W5 74 75 229 · W6 91 104 112.
