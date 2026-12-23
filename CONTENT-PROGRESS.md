@@ -532,4 +532,4 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - Locales: 15 for 26 33 · 12 for the others (18 is new in 8 languages: "addLocales": true, "audience": "global").
 - 19 27 406: /cv-builder and /anschreiben-generator links stay. The tools work but redirect visitors to the login page (proxy.ts), and both are in the sitemap. Other pages should not link to them.
 - Batch 32 = R10 (daily life): 51 52 54 80 127 130 133 166 173 210 + check 158 and 395. Batches 33 + 34 = salary pages.
-- Batch 30: 8 64 65 229 LIVE (r8e) → all 18 articles live. Page check still to finish.
+- Batch 30: 8 64 65 229 LIVE (r8e) → all 18 articles live. Page check 208/208 and 48/48. BATCH 30 COMPLETE.
