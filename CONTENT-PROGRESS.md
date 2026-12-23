@@ -397,4 +397,12 @@ Tasks: scripts/out/map/r2/WRITER-TASK.md, TRANSLATOR-TASK.md. Sources dumped to 
 - [x] native-speaker fix: scanned #27/#180/#198/#306/#312/#314/#328/#331/#335/#359/#361/#367/#369/#371/#375/#382 — only **#312 (ar/en/de/fr) and #367 (en/de/fr)** had "English C1 or native speaker" (27/180/369 = false alarms: proofreading advice / already "certificate"). Fixed via r2fix/ (apply ok=2, re-read from DB: 0 left).
 
 **Batch 24 DONE 2026-12-23.** All 44 Chancenkarte-from-X pages now deepened (13 U + 16 R1 + 15 R2) + #154/#190. Next: Batch 25 = R3 (remaining kept articles, lighter GEO v2).
+
+## Batch 25 = R3 — older kept articles, GEO v2 (started 2026-12-23, writers on Opus 5.6)
+- Scope re-counted: of the 169 live articles (<388) without a U/R upgrade, 83 were already rewritten in the December cluster work (titles with 2027). **86 old ones remain** → R3–R7 = about 17 each instead of 33. R7 also gets a quick fact check of the 83.
+- R3 ids (the 15 with impressions + #12/#14 from the same student group): 169, 59, 55, 183, 100, 24, 260, 259, 61, 11, 214, 62, 16, 248, 144, 12, 14. Dumped to src/.
+- Remaining for R4–R7 (69): 17 18 20 23 26 28 33 35 42 44 51 52 54 63 66 76 79 80 85 91 99 104 106 108 109 112 113 114 116 117 119 120 127 130 133 137 138 145 153 155 158 162 163 166 173 176 181 182 186 194 205 209 210 216 217 218 221 222 228 237 238 302 349 353 357 360 370 372 379
+- Translations: existing locales only.
+- [x] r3/WRITER-TASK.md + r3/TRANSLATOR-TASK.md
+- [ ] EN writers (Opus 5.6): W1 169/183/260 · W2 259/12/11 · W3 59/14/61 · W4 55/62/100 · W5 24/214/248 · W6 16/144
 - [ ] translations (Sonnet) · checks · URL check · build · apply · render · commit
