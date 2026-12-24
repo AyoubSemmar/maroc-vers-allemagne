@@ -104,7 +104,7 @@ export async function POST(req: NextRequest) {
     // syntax that isn't perfectly stable across versions, so we fall
     // back to listing every locale explicitly. Belt and braces: also
     // call the bare paths in case future Next versions match them.
-    revalidatePath('/console-x7k9/content')
+    revalidatePath('/admin-access/content')
     revalidateLocalized(`/articles/${data.id}`)
     revalidateArticleLists()
 

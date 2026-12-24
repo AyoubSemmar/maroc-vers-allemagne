@@ -38,6 +38,7 @@ const NOINDEX_PATHS = [
   '/reset-password',
   '/profile',
   '/dashboard',
+  '/admin-access',
 ]
 
 function stripLocale(pathname: string): { locale: string | null; rest: string } {
@@ -110,17 +111,17 @@ export async function proxy(request: NextRequest) {
   }
 
   // ── Admin gate ──────────────────────────────────────────────────
-  // Stop unauthenticated requests at the edge so /console-x7k9/* sub-pages
+  // Stop unauthenticated requests at the edge so /admin-access/* sub-pages
   // never run their server-side data fetching. Without this guard,
-  // hitting /console-x7k9/settings (or /console-x7k9/users) would still trigger
+  // hitting /admin-access/settings (or /admin-access/users) would still trigger
   // every Supabase query in the page component before the layout
   // chose to render the login screen — leaking timing + query
   // counts and giving the URL itself a fingerprint.
   //
-  // /console-x7k9 (the login screen) stays public; everything below it
-  // bounces back to /console-x7k9 until the admin_auth cookie is present.
+  // /admin-access (the login screen) stays public; everything below it
+  // bounces back to /admin-access until the admin_auth cookie is present.
   const { locale: pathLocale, rest } = stripLocale(pathname)
-  if (rest.startsWith('/console-x7k9')) {
+  if (rest.startsWith('/admin-access')) {
     // The cookie is a signed HMAC token now (see lib/admin-gate.ts).
     // We don't verify the signature at the proxy edge — that happens
     // inside every admin server action and API route. The proxy only
@@ -134,9 +135,9 @@ export async function proxy(request: NextRequest) {
     const hasSupabaseSession = request.cookies
       .getAll()
       .some((c) => c.name.startsWith('sb-') && c.name.includes('auth-token'))
-    if (!cookie && !hasSupabaseSession && rest !== '/console-x7k9' && rest !== '/console-x7k9/') {
+    if (!cookie && !hasSupabaseSession && rest !== '/admin-access' && rest !== '/admin-access/') {
       const effLocale = pathLocale ?? routing.defaultLocale
-      return NextResponse.redirect(new URL(`/${effLocale}/console-x7k9`, request.url))
+      return NextResponse.redirect(new URL(`/${effLocale}/admin-access`, request.url))
     }
   }
 

@@ -7,7 +7,7 @@ import { useLocale } from 'next-intl'
 // Fire-and-forget first-party pageview tracking. usePathname() from
 // @/i18n/navigation is already locale-stripped, so paths aggregate across
 // languages; the locale is sent separately. No cookies, no IDs, no IP.
-const SKIP = /^\/(console-x7k9|dashboard|studybuddy|auth)/
+const SKIP = /^\/(admin-access|dashboard|studybuddy|auth)/
 
 export default function AnalyticsBeacon() {
   const pathname = usePathname()

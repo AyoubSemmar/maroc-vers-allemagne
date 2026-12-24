@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { Link, usePathname } from '@/i18n/navigation'
-import { logout } from '@/app/[locale]/console-x7k9/actions.js'
+import { logout } from '@/app/[locale]/admin-access/actions.js'
 import './admin.css'
 
 type Section = {
@@ -28,19 +28,19 @@ const I = {
 }
 
 const SECTIONS: Section[] = [
-  { href: '/console-x7k9', label: 'Overview', icon: I.overview },
-  { href: '/console-x7k9/analytics', label: 'Analytics', icon: I.analytics },
-  { href: '/console-x7k9/revenue', label: 'Revenue', icon: I.revenue },
-  { href: '/console-x7k9/users', label: 'Users', icon: I.users },
-  { href: '/console-x7k9/classes', label: 'Live Classes', icon: I.classes },
-  { href: '/console-x7k9/assignments', label: 'Devoirs & Notes', icon: I.classes },
-  { href: '/console-x7k9/articles', label: 'Articles', icon: I.content },
-  { href: '/console-x7k9/listings', label: 'Listings', icon: I.listings },
-  { href: '/console-x7k9/comments', label: 'Comments', icon: I.comments },
-  { href: '/console-x7k9/jobs', label: 'Ausbildung Jobs', icon: I.jobs },
-  { href: '/console-x7k9/unis', label: 'Universities', icon: I.unis },
-  { href: '/console-x7k9/ai-ops', label: 'AI Ops & Costs', icon: I.ai },
-  { href: '/console-x7k9/settings', label: 'Settings', icon: I.settings },
+  { href: '/admin-access', label: 'Overview', icon: I.overview },
+  { href: '/admin-access/analytics', label: 'Analytics', icon: I.analytics },
+  { href: '/admin-access/revenue', label: 'Revenue', icon: I.revenue },
+  { href: '/admin-access/users', label: 'Users', icon: I.users },
+  { href: '/admin-access/classes', label: 'Live Classes', icon: I.classes },
+  { href: '/admin-access/assignments', label: 'Devoirs & Notes', icon: I.classes },
+  { href: '/admin-access/articles', label: 'Articles', icon: I.content },
+  { href: '/admin-access/listings', label: 'Listings', icon: I.listings },
+  { href: '/admin-access/comments', label: 'Comments', icon: I.comments },
+  { href: '/admin-access/jobs', label: 'Ausbildung Jobs', icon: I.jobs },
+  { href: '/admin-access/unis', label: 'Universities', icon: I.unis },
+  { href: '/admin-access/ai-ops', label: 'AI Ops & Costs', icon: I.ai },
+  { href: '/admin-access/settings', label: 'Settings', icon: I.settings },
 ]
 
 export default function AdminShell({ children }: { children: React.ReactNode }) {
@@ -48,7 +48,7 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
   const [mobileOpen, setMobileOpen] = useState(false)
 
   function isActive(href: string) {
-    if (href === '/console-x7k9') return pathname === '/console-x7k9'
+    if (href === '/admin-access') return pathname === '/admin-access'
     return pathname === href || pathname.startsWith(href + '/')
   }
 

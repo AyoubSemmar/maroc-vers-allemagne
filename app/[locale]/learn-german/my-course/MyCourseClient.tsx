@@ -359,7 +359,7 @@ export default function MyCourseClient({
       </div>
 
       {isTeacher && (
-        <Link href="/console-x7k9/classes" className="block text-xs text-green-700 hover:underline mt-8 text-center">
+        <Link href="/admin-access/classes" className="block text-xs text-green-700 hover:underline mt-8 text-center">
           {t('teacherLink')}
         </Link>
       )}

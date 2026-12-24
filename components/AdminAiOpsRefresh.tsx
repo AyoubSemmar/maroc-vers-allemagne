@@ -1,7 +1,7 @@
 'use client'
 
 /**
- * Live-refresh helper for /console-x7k9/ai-ops.
+ * Live-refresh helper for /admin-access/ai-ops.
  *
  * The page is a server component with `dynamic = 'force-dynamic'`, so
  * each navigation re-queries Supabase. But the admin watching the

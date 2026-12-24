@@ -2,7 +2,7 @@
  * Strong admin gate — call from every admin API route and server action.
  *
  * The previous gate was a literal cookie comparison: `admin_auth === 'true'`.
- * That was forgeable: anyone who learned the obscure /console-x7k9 URL
+ * That was forgeable: anyone who learned the obscure /admin-access URL
  * and the cookie name could set `document.cookie = 'admin_auth=true'`
  * on their own browser and walk into every admin endpoint.
  *
@@ -12,12 +12,15 @@
  * still can't produce a valid value without the secret.
  *
  * Existing sessions with `admin_auth=true` are invalidated by this
- * change — the admin must log in once via /console-x7k9 to get a fresh
+ * change — the admin must log in once via /admin-access to get a fresh
  * signed cookie. That's a deliberate one-time forced re-login.
  */
 import { NextResponse } from 'next/server'
 import { cookies } from 'next/headers'
 import crypto from 'crypto'
+import { cache } from 'react'
+import { createClient } from '@/lib/supabase-server'
+import { isAdmin } from '@/lib/entitlements'
 
 const COOKIE_NAME = 'admin_auth'
 
@@ -25,7 +28,7 @@ function getSecret(): string | null {
   // Accept any non-empty secret. An 8-char minimum was too strict and
   // silently broke login for any deployment with a shorter admin
   // password (the HMAC returned null → cookie never set → infinite
-  // redirect to /console-x7k9). HMAC strength comes from the key
+  // redirect to /admin-access). HMAC strength comes from the key
   // itself; a short password is the operator's choice, and at least
   // the cookie value can't be forged without it.
   const s = process.env.ADMIN_TOKEN_SECRET || process.env.ADMIN_PASSWORD
@@ -76,6 +79,25 @@ export async function requireAdmin(): Promise<AdminGateResult> {
   }
   return { ok: true }
 }
+
+/**
+ * May this visitor SEE the admin pages? True for a valid signed cookie
+ * (password login) or a logged-in account with profiles.is_admin.
+ *
+ * Call it in the layout AND in every admin page: a layout check alone does
+ * not protect the pages under it, because Next.js can render a page segment
+ * without its layout. Write actions keep their own stricter gates.
+ */
+export const hasAdminAccess = cache(async (): Promise<boolean> => {
+  if ((await requireAdmin()).ok) return true
+  try {
+    const sb = await createClient()
+    const { data: { user } } = await sb.auth.getUser()
+    return !!user && (await isAdmin(user.id))
+  } catch {
+    return false
+  }
+})
 
 /** Variant for server actions that redirect on failure (vs returning a
  *  response). Throws via Next's redirect() so the action aborts cleanly. */

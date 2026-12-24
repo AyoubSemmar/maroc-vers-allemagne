@@ -75,7 +75,7 @@ export async function POST(req: NextRequest) {
             <tr><td style="padding:4px 12px 4px 0;color:#6b7280">Groupe</td><td style="padding:4px 0">${groupLabel}</td></tr>
           </table>
           <p style="margin:18px 0 0">
-            <a href="https://www.gogermany.ma/fr/console-x7k9/classes" style="display:inline-block;background:#16a34a;color:#fff;text-decoration:none;font-weight:700;border-radius:8px;padding:10px 18px">Ouvrir la console →</a>
+            <a href="https://www.gogermany.ma/fr/admin-access/classes" style="display:inline-block;background:#16a34a;color:#fff;text-decoration:none;font-weight:700;border-radius:8px;padding:10px 18px">Ouvrir la console →</a>
           </p>
           <p style="color:#6b7280;font-size:13px;margin-top:16px">Confirme la demande dans la console pour créer le compte de l'élève et lui donner accès.</p>
         </div>`,

@@ -6,7 +6,7 @@ import { usePathname } from 'next/navigation'
 // The dashboard provides its own shell (sidebar + topbar) and hides the
 // global site chrome (announcement banner, RihlaNav, RihlaFooter).
 // /studybuddy is an internal team-only page with its own design; it
-// shouldn't carry the public site chrome either. /console-x7k9 (admin) has
+// shouldn't carry the public site chrome either. /admin-access (admin) has
 // its own AdminShell, so the public nav/footer must not wrap it.
 // /learn-german/classroom is a full-bleed h-[100dvh] split view with its own
 // slim header — the site navbar on top of it pushed the video call's controls
@@ -14,7 +14,7 @@ import { usePathname } from 'next/navigation'
 // `usePathname` from next/navigation includes the locale prefix.
 const IS_DASHBOARD  = /^\/[^/]+\/dashboard(\/|$)/
 const IS_STUDYBUDDY = /^\/[^/]+\/studybuddy(\/|$)/
-const IS_CONSOLE    = /^\/[^/]+\/console-x7k9(\/|$)/
+const IS_CONSOLE    = /^\/[^/]+\/admin-access(\/|$)/
 const IS_CLASSROOM  = /^\/[^/]+\/learn-german\/classroom(\/|$)/
 const IS_LEARN_GERMAN = /^\/[^/]+\/learn-german(\/|$)/
 
