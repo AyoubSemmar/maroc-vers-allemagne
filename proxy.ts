@@ -113,7 +113,7 @@ export async function proxy(request: NextRequest) {
   // ── Admin gate ──────────────────────────────────────────────────
   // Stop unauthenticated requests at the edge so /admin-access/* sub-pages
   // never run their server-side data fetching. Without this guard,
-  // hitting /admin-access/settings (or /admin-access/users) would still trigger
+  // hitting /admin-access/settings (or /admin-access/students) would still trigger
   // every Supabase query in the page component before the layout
   // chose to render the login screen — leaking timing + query
   // counts and giving the URL itself a fingerprint.

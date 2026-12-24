@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import Replicate from 'replicate'
+import { logImageCall } from '@/lib/ai-usage'
 import { createClient as createServerSupabase } from '@/lib/supabase-server'
 import { checkAndConsume, refund, getStatus } from '@/lib/entitlements'
 
@@ -206,6 +207,9 @@ export async function POST(req: NextRequest) {
     // (no version hash needed).
     const finalPrompt = buildPrompt(hijab, profession)
 
+    const startedAt = Date.now()
+    const logPhoto = (ok: boolean, error?: unknown) =>
+      logImageCall({ feature: 'photo', userId: user.id, model: 'google/nano-banana', ok, error, startedAt })
     let prediction = await replicate.predictions.create({
       model: 'google/nano-banana',
       input: {
@@ -213,13 +217,13 @@ export async function POST(req: NextRequest) {
         prompt: finalPrompt,
         output_format: 'jpg',
       },
-    })
+    }).catch((e) => { logPhoto(false, e); throw e })
 
     // Poll until terminal state (succeeded, failed, canceled)
     const terminal = new Set(['succeeded', 'failed', 'canceled'])
-    const startedAt = Date.now()
     while (!terminal.has(prediction.status)) {
       if (Date.now() - startedAt > 240_000) {
+        logPhoto(false, 'timeout')
         await refund(user.id, 'photo', source)
         return NextResponse.json({ error: 'Timeout waiting for Replicate.' }, { status: 504 })
       }
@@ -228,6 +232,7 @@ export async function POST(req: NextRequest) {
     }
 
     if (prediction.status !== 'succeeded') {
+      logPhoto(false, prediction.error || prediction.status)
       console.error('Replicate prediction failed:', prediction.status, prediction.error, prediction.logs)
       await refund(user.id, 'photo', source)
       return NextResponse.json(
@@ -236,6 +241,7 @@ export async function POST(req: NextRequest) {
       )
     }
 
+    logPhoto(true)
     const output = prediction.output
 
     // The Replicate SDK returns a ReadableStream-like File for image models.

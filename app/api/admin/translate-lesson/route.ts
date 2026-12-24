@@ -9,6 +9,7 @@
  */
 import { NextRequest, NextResponse } from 'next/server'
 import Anthropic from '@anthropic-ai/sdk'
+import { trackedMessage } from '@/lib/ai-usage'
 import { requireAdmin } from '@/lib/admin-gate'
 
 export const runtime = 'nodejs'
@@ -79,12 +80,12 @@ export async function POST(req: NextRequest) {
     }
 
     const client = new Anthropic({ apiKey })
-    const resp = await client.messages.create({
+    const resp = await trackedMessage(client, {
       model: 'claude-haiku-4-5',
       max_tokens: 8000,
       temperature: 0.3,
       messages: [{ role: 'user', content: buildPrompt(lesson) }],
-    })
+    }, { feature: 'admin_translate' })
 
     const text = resp.content.map(c => (c.type === 'text' ? c.text : '')).join('')
     let parsed: any

@@ -10,6 +10,10 @@ import { addArticle, deleteArticle } from '../actions.js'
 import ImageUploader from '@/components/ImageUploader'
 import FAQEditor from '@/components/FAQEditor'
 import AdminAiArticleGenerator from '@/components/AdminAiArticleGenerator'
+import ConfirmButton from '@/components/admin/ConfirmButton'
+import { ARTICLE_CATEGORIES, categoryName } from '@/lib/admin/article-categories'
+
+const PER_PAGE = 50
 
 export const dynamic = 'force-dynamic'
 
@@ -18,35 +22,39 @@ const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
 )
 
-const categories = [
-  'البنوك', 'شرائح الاتصال', 'السكن',
-  'الجامعات', 'العمل', 'Ausbildung', 'التأشيرة والأوراق',
-]
 
 export default async function AdminArticlesPage({
   params,
   searchParams,
 }: {
   params: Promise<{ locale: AppLocale }>
-  searchParams: Promise<{ err?: string; ok?: string }>
+  searchParams: Promise<{ err?: string; ok?: string; q?: string; category?: string; page?: string }>
 }) {
   if (!(await hasAdminAccess())) return <AdminSignedOut />
   const { locale } = await params
-  const { err, ok } = await searchParams
+  const { err, ok, q = '', category = '', page: rawPage } = await searchParams
+  const page = Math.max(1, Math.floor(Number(rawPage)) || 1)
+  const search = q.trim().slice(0, 100)
   const t = await getTranslations({ locale, namespace: 'admin' })
-  const tCat = await getTranslations({ locale, namespace: 'articles.cat' })
 
-  const { data: articles } = await supabase
-    .from('articles').select('*').order('date', { ascending: false })
-
-  const catLabel = (c: string) => { try { return tCat(c as any) } catch { return c } }
+  // Light columns and one page at a time. Loading every article with its
+  // translations took the database down on 2026-12-22.
+  let query = supabase.from('articles').select('id,title,category,date,image_url', { count: 'exact' })
+  if (/^\d+$/.test(search)) query = query.eq('id', Number(search))
+  else if (search) query = query.ilike('title', `%${search.replace(/[%_\\]/g, '\\$&')}%`)
+  if (category) query = query.eq('category', category)
+  const { data: articles, count, error } = await query
+    .order('date', { ascending: false }).order('id', { ascending: false })
+    .range((page - 1) * PER_PAGE, page * PER_PAGE - 1)
+  const total = count ?? 0
+  const pageHref = (p: number) => ({ pathname: '/admin-access/articles', query: { ...(search && { q: search }), ...(category && { category }), page: String(p) } })
 
   return (
     <>
       <header className="adm-page-head">
         <div>
           <h1 className="adm-page-title">Articles</h1>
-          <p className="adm-page-sub">Generate SEO articles with the AI generator, or add one manually. Publish, edit and delete blog content.</p>
+          <p className="adm-page-sub">Find, edit and delete articles. To write a new one, use the generator (paid AI) or the form below the list.</p>
         </div>
       </header>
 
@@ -63,6 +71,51 @@ export default async function AdminArticlesPage({
         </div>
       )}
 
+      <section className="adm-card adm-card--flush" style={{ marginBottom: 16 }}>
+        <form className="adm-filters">
+          <input type="search" name="q" className="adm-input" defaultValue={search} placeholder="Search by number or Arabic title" aria-label="Search articles" dir="auto" />
+          <select name="category" className="adm-select" defaultValue={category} aria-label="Category">
+            <option value="">All categories</option>
+            {ARTICLE_CATEGORIES.map(c => <option key={c} value={c}>{categoryName(c)}</option>)}
+          </select>
+          <button type="submit" className="adm-btn adm-btn--small">Search</button>
+        </form>
+        {error && <p className="adm-empty" style={{ padding: 20 }}>Articles could not be loaded: {error.message}</p>}
+        {!error && articles?.length === 0 && <p className="adm-empty" style={{ padding: 20 }}>No article matches.</p>}
+        <div className="adm-scroll">
+          <table className="adm-table">
+            <thead><tr><th>No.</th><th>Title</th><th>Category</th><th>Date</th><th /></tr></thead>
+            <tbody>
+              {articles?.map((a) => (
+                <tr key={a.id}>
+                  <td className="num">{a.id}</td>
+                  <td dir="auto">{a.title}</td>
+                  <td>{categoryName(a.category || '–')}</td>
+                  <td style={{ whiteSpace: 'nowrap' }}>{a.date}</td>
+                  <td className="num">
+                    <div style={{ display: 'flex', gap: 12, justifyContent: 'flex-end' }}>
+                      <a href={`/en/articles/${a.id}`} target="_blank" rel="noreferrer" className="adm-link">View</a>
+                      <Link href={`/admin-access/edit/${a.id}`} prefetch={false} className="adm-link">Edit</Link>
+                      <form action={deleteArticle}>
+                        <input type="hidden" name="id" value={a.id} />
+                        <ConfirmButton message={`Delete article ${a.id} in all languages? This cannot be undone.`}>Delete</ConfirmButton>
+                      </form>
+                    </div>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <div className="adm-pager">
+          <span>{total} {total === 1 ? 'article' : 'articles'}{total > PER_PAGE && `, page ${page} of ${Math.ceil(total / PER_PAGE)}`}</span>
+          <div>
+            {page > 1 && <Link href={pageHref(page - 1)} className="adm-btn adm-btn--ghost adm-btn--small">Previous</Link>}
+            {page * PER_PAGE < total && <Link href={pageHref(page + 1)} className="adm-btn adm-btn--ghost adm-btn--small">Next</Link>}
+          </div>
+        </div>
+      </section>
+
       <AdminAiArticleGenerator />
 
       <div className="adm-grid-2">
@@ -78,7 +131,7 @@ export default async function AdminArticlesPage({
             <div className="adm-row">
               <select name="category" className="adm-select" required>
                 <option value="">{t('selectCategory') ?? 'Category…'}</option>
-                {categories.map(c => <option key={c} value={c}>{catLabel(c)}</option>)}
+                {ARTICLE_CATEGORIES.map(c => <option key={c} value={c}>{categoryName(c)}</option>)}
               </select>
               <input name="date" type="date" className="adm-input" required />
             </div>
@@ -98,35 +151,6 @@ export default async function AdminArticlesPage({
           </div>
         </section>
 
-        {/* Articles list */}
-        <section className="adm-card">
-          <div className="adm-card-head">
-            <h3 className="adm-card-title">{t('articlesHeading', { n: articles?.length || 0 }) ?? `Articles (${articles?.length || 0})`}</h3>
-          </div>
-          <div className="adm-row-list">
-            {articles?.length === 0 && <p style={{ color: 'var(--adm-ink-mute)', fontSize: 13 }}>No articles yet.</p>}
-            {articles?.map((a) => (
-              <div key={a.id} className="adm-row-item">
-                <div className="adm-row-item-left">
-                  {a.image_url ? <img src={a.image_url} alt={a.title || 'Article thumbnail'} /> : <div className="adm-thumb">📰</div>}
-                  <div className="adm-row-item-text">
-                    <strong>{a.title}</strong>
-                    <small>{catLabel(a.category)} · {a.date}</small>
-                  </div>
-                </div>
-                <div className="adm-row-item-actions">
-                  <Link href={`/admin-access/edit/${a.id}` as any} className="adm-link">{t('edit') ?? 'Edit'}</Link>
-                  <form action={deleteArticle}>
-                    <input type="hidden" name="id" value={a.id} />
-                    <button type="submit" className="adm-link adm-link--danger" style={{ background: 'none', border: 0, cursor: 'pointer' }}>
-                      {t('del') ?? 'Delete'}
-                    </button>
-                  </form>
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
       </div>
     </>
   )

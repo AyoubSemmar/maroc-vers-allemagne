@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import Anthropic from '@anthropic-ai/sdk'
+import { trackedMessage } from '@/lib/ai-usage'
 import { createClient as createServerSupabase } from '@/lib/supabase-server'
 import { checkAndConsume, refund, getStatus } from '@/lib/entitlements'
 
@@ -140,13 +141,13 @@ export async function POST(req: NextRequest) {
     })
 
     const client = new Anthropic({ apiKey })
-    const response = await client.messages.create({
+    const response = await trackedMessage(client, {
       model: 'claude-sonnet-5',
       max_tokens: 8000,
       thinking: { type: 'disabled' },
       system: SYSTEM,
       messages: [{ role: 'user', content: contentBlocks as unknown as Anthropic.MessageParam['content'] }],
-    })
+    }, { feature: 'cv', userId: user.id })
 
     const text = response.content
       .filter((b) => b.type === 'text')

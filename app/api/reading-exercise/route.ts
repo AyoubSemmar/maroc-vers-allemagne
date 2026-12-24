@@ -1,4 +1,5 @@
 import Anthropic from '@anthropic-ai/sdk'
+import { trackedMessage } from '@/lib/ai-usage'
 import { NextRequest, NextResponse } from 'next/server'
 import { READING_SPECS, type ReadingLevel } from '@/lib/readingExerciseData'
 import { createClient as createServerSupabase } from '@/lib/supabase-server'
@@ -117,14 +118,14 @@ export async function POST(req: NextRequest) {
     const topic = pickRandom(spec.topics, seed)
 
     const client = new Anthropic({ apiKey })
-    const resp = await client.messages.create({
+    const resp = await trackedMessage(client, {
       model: 'claude-haiku-4-5',
       max_tokens: 2200,
       // Slightly higher temperature so the same topic doesn't always produce
       // the same text across users.
       temperature: 0.7,
       messages: [{ role: 'user', content: buildPrompt(body.level, uiLocale, topic) }],
-    })
+    }, { feature: 'reading', userId: user.id })
 
     const content = resp.content
       .map(c => (c.type === 'text' ? c.text : ''))

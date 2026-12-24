@@ -14,6 +14,7 @@
  */
 import { NextRequest, NextResponse } from 'next/server'
 import Anthropic from '@anthropic-ai/sdk'
+import { trackedMessage } from '@/lib/ai-usage'
 import { createClient } from '@supabase/supabase-js'
 import { requireAdmin } from '@/lib/admin-gate'
 import { localesFor } from '@/lib/article-audience'
@@ -163,12 +164,12 @@ export async function POST(req: NextRequest) {
     // quality dip is fine. Sonnet fits in benchmarks but kept timing
     // out in production once tokens started being generated slowly.
     const client = new Anthropic({ apiKey })
-    const resp = await client.messages.create({
+    const resp = await trackedMessage(client, {
       model: 'claude-haiku-4-5',
       max_tokens: 4000,
       temperature: 0.8,
       messages: [{ role: 'user', content: buildPrompt(category, categoryEn, existingTitles, givenTitle) }],
-    })
+    }, { feature: 'admin_article' })
 
     const text = resp.content.map(c => (c.type === 'text' ? c.text : '')).join('')
     let parsed: any

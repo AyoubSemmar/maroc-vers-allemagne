@@ -1,4 +1,5 @@
 import Anthropic from '@anthropic-ai/sdk'
+import { trackedMessage } from '@/lib/ai-usage'
 import { NextRequest, NextResponse } from 'next/server'
 import { LEVEL_SPECS, type WritingLevel } from '@/lib/writingExerciseData'
 import { createClient as createServerSupabase } from '@/lib/supabase-server'
@@ -153,13 +154,13 @@ export async function POST(req: NextRequest) {
     const client = new Anthropic({ apiKey })
     const prompt = buildPrompt({ ...body, text, themeInstruction, uiLocale })
 
-    const resp = await client.messages.create({
+    const resp = await trackedMessage(client, {
       // Haiku is fast + cheap and more than capable at GER A1–C1 correction.
       model: 'claude-haiku-4-5',
       max_tokens: 2000,
       temperature: 0.2,
       messages: [{ role: 'user', content: prompt }],
-    })
+    }, { feature: 'writing', userId: user.id })
 
     const content = resp.content
       .map(c => (c.type === 'text' ? c.text : ''))

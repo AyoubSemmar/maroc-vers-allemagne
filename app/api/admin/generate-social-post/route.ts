@@ -9,6 +9,7 @@
  */
 import { NextRequest, NextResponse } from 'next/server'
 import Anthropic from '@anthropic-ai/sdk'
+import { trackedMessage } from '@/lib/ai-usage'
 import { requireAdmin } from '@/lib/admin-gate'
 
 export const runtime = 'nodejs'
@@ -289,13 +290,13 @@ export async function POST(req: NextRequest) {
     const topic = customTopic || TOPIC_IDEAS[Math.floor(Math.random() * TOPIC_IDEAS.length)]
 
     const client = new Anthropic({ apiKey })
-    const resp = await client.messages.create({
+    const resp = await trackedMessage(client, {
       model: 'claude-sonnet-4-5',
       // Carousels need ~5x the tokens (cover + 4 step slides, FR + AR each).
       max_tokens: templateType === 'carousel' ? 4000 : 1500,
       temperature: 0.85,
       messages: [{ role: 'user', content: buildPrompt(topic, templateType) }],
-    })
+    }, { feature: 'admin_social' })
 
     const text = resp.content.map(c => (c.type === 'text' ? c.text : '')).join('')
     let fields: any

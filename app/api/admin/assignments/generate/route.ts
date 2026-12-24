@@ -1,4 +1,5 @@
 import Anthropic from '@anthropic-ai/sdk'
+import { trackedMessage } from '@/lib/ai-usage'
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient as createServerSupabase } from '@/lib/supabase-server'
 import { isAdmin } from '@/lib/entitlements'
@@ -45,12 +46,12 @@ export async function POST(req: NextRequest) {
 
   try {
     const client = new Anthropic({ apiKey })
-    const resp = await client.messages.create({
+    const resp = await trackedMessage(client, {
       model: 'claude-haiku-4-5',
       max_tokens: 2600,
       temperature: 0.7,
       messages: [{ role: 'user', content: buildGenerationPrompt(skill, level, locale, topic) }],
-    })
+    }, { feature: 'admin_exercise', userId: user.id })
     const raw = resp.content.map(c => (c.type === 'text' ? c.text : '')).join('')
 
     let mcq

@@ -3,7 +3,6 @@
 // app/[locale]/admin/actions.js → login(). Children render inside the
 // shell content area only when the cookie is present; otherwise the
 // login screen is shown directly (without the shell).
-import { dirFor, type AppLocale } from '@/i18n/routing'
 import { Link } from '@/i18n/navigation'
 import AdminShell from '@/components/admin/AdminShell'
 import LoginNotice from '@/components/admin/LoginNotice'
@@ -16,15 +15,16 @@ type Props = {
   params: Promise<{ locale: string }>
 }
 
-export default async function AdminLayout({ children, params }: Props) {
-  const { locale } = await params
+// The panel is written in English, so it always reads left to right, also
+// under /ar (where the bare /admin-access address lands).
+export default async function AdminLayout({ children }: Props) {
   // Signed cookie or is_admin account; see lib/admin-gate.ts. Every page below
   // repeats this check, so the layout only decides what to show.
   const isAuthenticated = await hasAdminAccess()
 
   if (!isAuthenticated) {
     return (
-      <div className="adm-login-wrap" dir={dirFor(locale as AppLocale)}>
+      <div className="adm-login-wrap" dir="ltr" lang="en">
         <div className="adm-login-card">
           <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 22 }}>
             <div style={{
@@ -37,7 +37,7 @@ export default async function AdminLayout({ children, params }: Props) {
             }}>G</div>
             <div>
               <strong style={{ fontSize: 17, fontWeight: 800 }}>GoGermany</strong>
-              <div style={{ fontSize: 12, color: '#7d8398', letterSpacing: '0.04em' }}>Admin Console</div>
+              <div style={{ fontSize: 12, color: '#7d8398', letterSpacing: '0.04em' }}>Admin</div>
             </div>
           </div>
           <h1>Welcome back</h1>
@@ -63,7 +63,7 @@ export default async function AdminLayout({ children, params }: Props) {
   }
 
   return (
-    <div dir={dirFor(locale as AppLocale)}>
+    <div dir="ltr" lang="en">
       <AdminShell>{children}</AdminShell>
     </div>
   )

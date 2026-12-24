@@ -1,4 +1,5 @@
 import Anthropic from '@anthropic-ai/sdk'
+import { trackedMessage } from '@/lib/ai-usage'
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
 import { createClient as createServerSupabase } from '@/lib/supabase-server'
@@ -95,12 +96,12 @@ export async function POST(req: NextRequest) {
       const uiLocale = feedbackLocale(body.locale)
       const localeNameStr = localeName(uiLocale)
       const client = new Anthropic({ apiKey })
-      const resp = await client.messages.create({
+      const resp = await trackedMessage(client, {
         model: 'claude-haiku-4-5',
         max_tokens: 2000,
         temperature: 0.2,
         messages: [{ role: 'user', content: buildSchreibenPrompt(a.level_id, localeNameStr, uiLocale, a.instructions || '', text) }],
-      })
+      }, { feature: 'homework', userId: user?.id })
       const rawText = resp.content.map(c => (c.type === 'text' ? c.text : '')).join('')
       let parsed: any
       try { parsed = parseJsonLoose(rawText) } catch {

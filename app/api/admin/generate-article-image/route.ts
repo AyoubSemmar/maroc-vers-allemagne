@@ -12,6 +12,7 @@
  */
 import { NextRequest, NextResponse } from 'next/server'
 import Replicate from 'replicate'
+import { logImageCall } from '@/lib/ai-usage'
 import { createClient } from '@supabase/supabase-js'
 import { requireAdmin } from '@/lib/admin-gate'
 
@@ -39,6 +40,9 @@ export async function POST(req: NextRequest) {
 
     // Use predictions.create + manual polling so we can bail before the
     // function's own 60s deadline and still surface a clean error.
+    const startedAt = Date.now()
+    const logImage = (ok: boolean, error?: unknown) =>
+      logImageCall({ feature: 'admin_image', model: 'black-forest-labs/flux-schnell', ok, error, startedAt })
     let prediction = await replicate.predictions.create({
       model: 'black-forest-labs/flux-schnell',
       input: {
@@ -48,13 +52,13 @@ export async function POST(req: NextRequest) {
         output_quality: 85,
         num_outputs: 1,
       },
-    })
+    }).catch((e) => { logImage(false, e); throw e })
 
     const terminal = new Set(['succeeded', 'failed', 'canceled'])
-    const startedAt = Date.now()
     const deadlineMs = 45_000 // leave 15s for fetch + upload + response
     while (!terminal.has(prediction.status)) {
       if (Date.now() - startedAt > deadlineMs) {
+        logImage(false, 'timeout')
         return NextResponse.json(
           { error: 'Image generation exceeded its time budget. Try again.' },
           { status: 504 },
@@ -71,12 +75,14 @@ export async function POST(req: NextRequest) {
       }
     }
     if (prediction.status !== 'succeeded') {
+      logImage(false, prediction.error || prediction.status)
       return NextResponse.json(
         { error: `Replicate ${prediction.status}: ${prediction.error || 'no detail'}` },
         { status: 502 },
       )
     }
 
+    logImage(true)
     const out: any = prediction.output
     const first = Array.isArray(out) ? out[0] : out
     if (!first) {

@@ -9,6 +9,7 @@
  */
 import { NextRequest, NextResponse } from 'next/server'
 import Anthropic from '@anthropic-ai/sdk'
+import { trackedMessage } from '@/lib/ai-usage'
 import { requireAdmin } from '@/lib/admin-gate'
 import { LANG_NAME } from '@/lib/article-audience'
 
@@ -60,12 +61,12 @@ export async function POST(req: NextRequest) {
     const results = await Promise.all(
       targets.map(async (loc) => {
         try {
-          const resp = await client.messages.create({
+          const resp = await trackedMessage(client, {
             model: 'claude-haiku-4-5',
             max_tokens: loc === 'fa' || loc === 'hi' || loc === 'ur' ? 6000 : 5000,
             temperature: 0.4,
             messages: [{ role: 'user', content: buildPrompt(LANG_NAME[loc], title, summary, content, faqs) }],
-          })
+          }, { feature: 'admin_translate' })
           const text = resp.content.map((c) => (c.type === 'text' ? c.text : '')).join('')
           const t = parseJsonLoose(text)
           if (!t?.title || !t?.content) throw new Error('omitted fields')

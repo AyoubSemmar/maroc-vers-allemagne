@@ -1,6 +1,7 @@
 // Universities — admin CRUD on top of the seeded directory.
 import { hasAdminAccess } from '@/lib/admin-gate'
 import AdminSignedOut from '@/components/admin/AdminSignedOut'
+import ConfirmButton from '@/components/admin/ConfirmButton'
 import { createClient } from '@supabase/supabase-js'
 import { Link } from '@/i18n/navigation'
 import type { AppLocale } from '@/i18n/routing'
@@ -171,9 +172,9 @@ export default async function AdminUnisPage({
                 <Link href={`/admin-access/unis/edit/${u.id}` as any} className="adm-link">Edit</Link>
                 <form action={deleteUniversity}>
                   <input type="hidden" name="id" value={u.id} />
-                  <button type="submit" className="adm-link adm-link--danger" style={{ background: 'none', border: 0, cursor: 'pointer' }}>
+                  <ConfirmButton message={`Delete "${u.name_en || u.name_de}"? This cannot be undone.`}>
                     Delete
-                  </button>
+                  </ConfirmButton>
                 </form>
               </div>
             </div>

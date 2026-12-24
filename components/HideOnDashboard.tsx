@@ -14,7 +14,8 @@ import { usePathname } from 'next/navigation'
 // `usePathname` from next/navigation includes the locale prefix.
 const IS_DASHBOARD  = /^\/[^/]+\/dashboard(\/|$)/
 const IS_STUDYBUDDY = /^\/[^/]+\/studybuddy(\/|$)/
-const IS_CONSOLE    = /^\/[^/]+\/admin-access(\/|$)/
+// Locale optional: admin actions redirect to the bare /admin-access path.
+const IS_CONSOLE    = /^(\/[^/]+)?\/admin-access(\/|$)/
 const IS_CLASSROOM  = /^\/[^/]+\/learn-german\/classroom(\/|$)/
 const IS_LEARN_GERMAN = /^\/[^/]+\/learn-german(\/|$)/
 

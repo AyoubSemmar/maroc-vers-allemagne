@@ -138,7 +138,7 @@ export async function addArticle(formData) {
     throw new Error(`فشل إنشاء المقال: ${insertErr.message}`)
   }
   revalidateArticleLists()
-  redirect('/admin-access')
+  redirect('/admin-access/articles')
 }
 
 export async function updateArticle(formData) {
@@ -167,7 +167,7 @@ export async function updateArticle(formData) {
   revalidateLocalized(`/articles/${id}`)
   revalidateArticleLists()
   revalidatePath('/admin-access')
-  redirect('/admin-access')
+  redirect('/admin-access/articles')
 }
 
 export async function deleteArticle(formData) {
@@ -180,7 +180,7 @@ export async function deleteArticle(formData) {
   }
   revalidateLocalized(`/articles/${id}`)
   revalidateArticleLists()
-  redirect('/admin-access')
+  redirect('/admin-access/articles')
 }
 
 export async function deleteListing(formData) {
@@ -194,8 +194,8 @@ export async function deleteListing(formData) {
     throw new Error(`فشل حذف الإعلان: ${error.message}`)
   }
   revalidatePath('/admin-access')
-  revalidatePath('/admin-access/content')
-  redirect('/admin-access/content')
+  revalidatePath('/admin-access/listings')
+  redirect('/admin-access/listings')
 }
 
 /**
@@ -242,7 +242,7 @@ export async function addListing(formData) {
         : null
 
     if (!title || !description || !city || !whatsappRaw) {
-      redirect('/admin-access/content?err=missing')
+      redirect('/admin-access/listings?err=missing')
     }
 
     // Normalise WhatsApp: strip everything except digits + leading +.
@@ -287,12 +287,12 @@ export async function addListing(formData) {
       // page) and hides the actual reason. Redirect with the message
       // in a query param so the form page can render it as a banner.
       const msg = `${error.message}${error.details ? ' — ' + error.details : ''}${error.hint ? ' (hint: ' + error.hint + ')' : ''}`
-      redirect('/admin-access/content?err=' + encodeURIComponent(msg))
+      redirect('/admin-access/listings?err=' + encodeURIComponent(msg))
     }
 
-    revalidatePath('/admin-access/content')
+    revalidatePath('/admin-access/listings')
     revalidatePath('/listings')
-    redirect('/admin-access/content?ok=listing')
+    redirect('/admin-access/listings?ok=listing')
   } catch (e) {
     // Next.js redirect() throws a special error with digest starting
     // with NEXT_REDIRECT — those are control flow, not failures, so we
@@ -300,7 +300,7 @@ export async function addListing(formData) {
     if (e?.digest?.startsWith?.('NEXT_REDIRECT')) throw e
     console.error('[admin/addListing] uncaught:', e)
     const msg = e?.message || (typeof e === 'string' ? e : JSON.stringify(e))
-    redirect('/admin-access/content?err=' + encodeURIComponent(msg))
+    redirect('/admin-access/listings?err=' + encodeURIComponent(msg))
   }
 }
 

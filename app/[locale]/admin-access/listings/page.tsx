@@ -1,6 +1,7 @@
 // Admin: community apartment listings — post a new one and moderate existing.
 import { hasAdminAccess } from '@/lib/admin-gate'
 import AdminSignedOut from '@/components/admin/AdminSignedOut'
+import ConfirmButton from '@/components/admin/ConfirmButton'
 import { getTranslations } from 'next-intl/server'
 import { createClient } from '@supabase/supabase-js'
 import { Link } from '@/i18n/navigation'
@@ -137,9 +138,9 @@ export default async function AdminListingsPage({
                 <Link href={`/listings/${l.id}` as any} className="adm-link">{t('view') ?? 'View'}</Link>
                 <form action={deleteListing}>
                   <input type="hidden" name="id" value={l.id} />
-                  <button type="submit" className="adm-link adm-link--danger" style={{ background: 'none', border: 0, cursor: 'pointer' }}>
+                  <ConfirmButton message={`Delete "${l.title}"? This cannot be undone.`}>
                     {t('del') ?? 'Delete'}
-                  </button>
+                  </ConfirmButton>
                 </form>
               </div>
             </div>

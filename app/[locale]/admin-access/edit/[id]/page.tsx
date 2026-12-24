@@ -8,22 +8,18 @@ import type { AppLocale } from '@/i18n/routing'
 import { updateArticle } from '../../actions'
 import ImageUploader from '@/components/ImageUploader'
 import FAQEditor from '@/components/FAQEditor'
+import { ARTICLE_CATEGORIES, categoryName } from '@/lib/admin/article-categories'
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL!,
   process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
 )
 
-const categories = [
-  "البنوك", "شرائح الاتصال", "السكن",
-  "الجامعات", "العمل", "Ausbildung", "التأشيرة والأوراق"
-]
 
 export default async function EditArticlePage({ params }: { params: Promise<{ id: string; locale: AppLocale }> }) {
   if (!(await hasAdminAccess())) return <AdminSignedOut />
   const { id, locale } = await params
   const t = await getTranslations({ locale, namespace: 'admin' })
-  const tCat = await getTranslations({ locale, namespace: 'articles.cat' })
 
   const { data: article } = await supabase
     .from('articles')
@@ -31,11 +27,10 @@ export default async function EditArticlePage({ params }: { params: Promise<{ id
     .eq('id', id)
     .single()
 
-  if (!article) redirect(`/${locale}/admin-access`)
+  if (!article) redirect(`/${locale}/admin-access/articles`)
 
-  function catLabel(cat: string): string {
-    try { return tCat(cat as any) } catch { return cat }
-  }
+  // Keep an unknown category selectable, so saving never changes it silently.
+  const categories = [...new Set([...ARTICLE_CATEGORIES, article.category].filter(Boolean))] as string[]
 
   return (
     <>
@@ -43,7 +38,7 @@ export default async function EditArticlePage({ params }: { params: Promise<{ id
         <div>
           <h1 className="adm-page-title">{t('editArticleTitle') ?? 'Edit article'}</h1>
         </div>
-        <Link href="/admin-access/content" className="adm-btn adm-btn--ghost">← {t('backToDashboard') ?? 'Back to articles'}</Link>
+        <Link href="/admin-access/articles" className="adm-btn adm-btn--ghost">← {t('backToDashboard') ?? 'Back to articles'}</Link>
       </header>
 
       <div style={{ maxWidth: 720 }}>
@@ -53,35 +48,38 @@ export default async function EditArticlePage({ params }: { params: Promise<{ id
 
             <input
               name="title"
+              dir="auto"
               defaultValue={article.title}
               placeholder={t('titlePh')}
               required
-              className="border border-gray-300 rounded-lg px-4 py-2 text-right"
+              className="border border-gray-300 rounded-lg px-4 py-2 text-start"
             />
             <input
               name="summary"
+              dir="auto"
               defaultValue={article.summary}
               placeholder={t('summaryPh')}
               required
-              className="border border-gray-300 rounded-lg px-4 py-2 text-right"
+              className="border border-gray-300 rounded-lg px-4 py-2 text-start"
             />
             <textarea
               name="content"
+              dir="auto"
               defaultValue={article.content}
               placeholder={t('contentPh')}
               required
               rows={8}
-              className="border border-gray-300 rounded-lg px-4 py-2 text-right"
+              className="border border-gray-300 rounded-lg px-4 py-2 text-start"
             />
             <select
               name="category"
               required
               defaultValue={article.category}
-              className="border border-gray-300 rounded-lg px-4 py-2 text-right"
+              className="border border-gray-300 rounded-lg px-4 py-2 text-start"
             >
               <option value="">{t('selectCategory')}</option>
               {categories.map(cat => (
-                <option key={cat} value={cat}>{catLabel(cat)}</option>
+                <option key={cat} value={cat}>{categoryName(cat)}</option>
               ))}
             </select>
             <input

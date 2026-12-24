@@ -3,6 +3,7 @@
 // table with edit/delete.
 import { hasAdminAccess } from '@/lib/admin-gate'
 import AdminSignedOut from '@/components/admin/AdminSignedOut'
+import ConfirmButton from '@/components/admin/ConfirmButton'
 import { createClient } from '@supabase/supabase-js'
 import { Link } from '@/i18n/navigation'
 import type { AppLocale } from '@/i18n/routing'
@@ -154,9 +155,9 @@ export default async function AdminJobsPage({
                   <Link href={`/admin-access/jobs/edit/${j.id}` as any} className="adm-link">Edit</Link>
                   <form action={deleteJob}>
                     <input type="hidden" name="id" value={j.id} />
-                    <button type="submit" className="adm-link adm-link--danger" style={{ background: 'none', border: 0, cursor: 'pointer' }}>
+                    <ConfirmButton message={`Delete "${j.title}"? This cannot be undone.`}>
                       Delete
-                    </button>
+                    </ConfirmButton>
                   </form>
                 </div>
               </div>
