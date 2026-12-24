@@ -29,7 +29,6 @@ function todayUTC(): string {
 
 // ── Daily caps for premium users ───────────────────────────────
 export const PREMIUM_DAILY_LIMITS = {
-  photo: 5,
   cv: 2,
   motivation: 2,
   ausbildung_reveal: Infinity,
@@ -37,16 +36,13 @@ export const PREMIUM_DAILY_LIMITS = {
 
 // ── Daily cap for free (signed-in) users ───────────────────────
 // After these limits, the user must buy credits or upgrade to premium.
-// Bumped cv + motivation from 1/day to 2/day to match photo (consistent
-// "2 free tries per day" across the three paid AI features).
 export const FREE_DAILY_LIMITS = {
-  photo: 2,
   cv: 2,
   motivation: 2,
   ausbildung_reveal: 10,
 } as const
 
-export type PaidFeature = 'photo' | 'cv' | 'motivation' | 'ausbildung_reveal'
+export type PaidFeature = 'cv' | 'motivation' | 'ausbildung_reveal'
 export type UnlockFeature = `template:${string}` | `german:${string}`
 export type Feature = PaidFeature | UnlockFeature
 
@@ -56,14 +52,12 @@ export type CheckResult =
 
 // ── Usage table routing per paid feature ───────────────────────
 const USAGE_TABLE: Record<PaidFeature, string> = {
-  photo: 'photo_enhance_usage',
   cv: 'cv_enhance_usage',
   motivation: 'motivation_usage',
   ausbildung_reveal: 'ausbildung_reveals_usage',
 }
 
 const CREDIT_COLUMN: Record<Exclude<PaidFeature, 'ausbildung_reveal'>, string> = {
-  photo: 'photo_credits',
   cv: 'cv_enhance_credits',
   motivation: 'motivation_credits',
 }
@@ -163,7 +157,7 @@ export async function checkAndConsume(userId: string, feature: Feature): Promise
       : { allowed: false, reason: 'not_unlocked' }
   }
 
-  // Paid features: photo, cv, motivation, ausbildung_reveal
+  // Paid features: cv, motivation, ausbildung_reveal
   const paid = feature as PaidFeature
   const profile = await getProfile(userId)
 
@@ -184,7 +178,7 @@ export async function checkAndConsume(userId: string, feature: Feature): Promise
   }
 
   // 2. Free daily quota — every signed-in user gets a small daily allowance
-  //    on photo/cv/motivation/ausbildung_reveal. After the limit, they must
+  //    on cv/motivation/ausbildung_reveal. After the limit, they must
   //    buy credits or upgrade to premium.
   if (paid in FREE_DAILY_LIMITS) {
     const limit = FREE_DAILY_LIMITS[paid as keyof typeof FREE_DAILY_LIMITS]
@@ -194,13 +188,13 @@ export async function checkAndConsume(userId: string, feature: Feature): Promise
       return { allowed: true, source: 'free_daily', remaining: Math.max(0, limit - next) }
     }
     // Daily allowance exhausted. For ausbildung_reveal there are no paid
-    // credits, so reject. For photo/cv/motivation, fall through to credits.
+    // credits, so reject. For cv/motivation, fall through to credits.
     if (paid === 'ausbildung_reveal') {
       return { allowed: false, reason: 'free_daily_limit', remaining: 0 }
     }
   }
 
-  // 3. Pay-per-use credits (photo/cv/motivation only)
+  // 3. Pay-per-use credits (cv/motivation only)
   const column = CREDIT_COLUMN[paid as Exclude<PaidFeature, 'ausbildung_reveal'>]
   const ok = await decrementCredit(userId, column)
   if (!ok) return { allowed: false, reason: 'no_credits' }
@@ -272,7 +266,7 @@ export async function getStatus(userId: string, feature: PaidFeature) {
     return { tier: 'free' as const, limit, used, remaining: Math.max(0, limit - used) }
   }
 
-  // photo / cv / motivation — free daily allowance + (optional) paid credits
+  // cv / motivation — free daily allowance + (optional) paid credits
   const dailyLimit = FREE_DAILY_LIMITS[feature as keyof typeof FREE_DAILY_LIMITS] ?? 0
   const dailyRemaining = Math.max(0, dailyLimit - used)
   const column = CREDIT_COLUMN[feature as Exclude<PaidFeature, 'ausbildung_reveal'>]
@@ -299,7 +293,7 @@ export async function setPremium(userId: string, isPremium: boolean, until: stri
   await admin().from('profiles').update({ is_premium: isPremium, premium_until: until }).eq('user_id', userId)
 }
 
-export async function addCredits(userId: string, feature: 'photo' | 'cv' | 'motivation', amount: number) {
+export async function addCredits(userId: string, feature: 'cv' | 'motivation', amount: number) {
   const column = CREDIT_COLUMN[feature]
   const { data } = await admin()
     .from('user_credits')
@@ -360,7 +354,7 @@ export async function findUserByEmail(email: string) {
   const profile = await getProfile(user.id)
   const { data: credits } = await admin()
     .from('user_credits')
-    .select('photo_credits, cv_enhance_credits, motivation_credits')
+    .select('cv_enhance_credits, motivation_credits')
     .eq('user_id', user.id)
     .maybeSingle()
   const { data: unlocks } = await admin()
@@ -376,7 +370,6 @@ export async function findUserByEmail(email: string) {
     premium_until: profile?.premium_until ?? null,
     motivation_free_used: !!(profile as any)?.motivation_free_used,
     credits: {
-      photo: credits?.photo_credits ?? 0,
       cv: credits?.cv_enhance_credits ?? 0,
       motivation: credits?.motivation_credits ?? 0,
     },
@@ -420,7 +413,7 @@ export async function listAllUsers(limit = 200) {
   // Batch-fetch credits
   const { data: credits } = await admin()
     .from('user_credits')
-    .select('user_id, photo_credits, cv_enhance_credits, motivation_credits')
+    .select('user_id, cv_enhance_credits, motivation_credits')
     .in('user_id', ids)
   const creditsById: Record<string, any> = {}
   for (const c of credits ?? []) creditsById[c.user_id] = c
@@ -451,7 +444,6 @@ export async function listAllUsers(limit = 200) {
       motivation_free_used: !!p.motivation_free_used,
       status: p.status ?? null,
       credits: {
-        photo: c.photo_credits ?? 0,
         cv: c.cv_enhance_credits ?? 0,
         motivation: c.motivation_credits ?? 0,
       },

@@ -125,7 +125,7 @@ export default async function AiUsagePage({ searchParams }: { searchParams: Prom
           <div className="adm-scroll">
             <table className="adm-table">
               <thead><tr><th>Tool</th><th>Free account</th><th>Premium</th></tr></thead>
-              <tbody>{([['cv', 'CV builder'], ['motivation', 'Motivation letter'], ['photo', 'Photo enhancer']] as const).map(([k, name]) => <tr key={k}><td>{name}</td><td>{limit(FREE_DAILY_LIMITS[k])}</td><td>{limit(PREMIUM_DAILY_LIMITS[k])}</td></tr>)}</tbody>
+              <tbody>{([['cv', 'CV builder'], ['motivation', 'Motivation letter']] as const).map(([k, name]) => <tr key={k}><td>{name}</td><td>{limit(FREE_DAILY_LIMITS[k])}</td><td>{limit(PREMIUM_DAILY_LIMITS[k])}</td></tr>)}</tbody>
             </table>
           </div>
           <p className="adm-card-note" style={{ marginTop: 12 }}>

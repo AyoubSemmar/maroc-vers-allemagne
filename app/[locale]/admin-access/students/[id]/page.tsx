@@ -41,7 +41,7 @@ export default async function StudentPage({ params }: { params: Promise<{ id: st
     loadLearning(), loadAi(), viewerHasAdminAccount(),
     db.from('profiles').select('whatsapp,status,premium_until').eq('user_id', id).maybeSingle(),
     db.from('user_documents').select('id,doc_type,created_at').eq('user_id', id).order('created_at', { ascending: false }).limit(50),
-    db.from('user_credits').select('photo_credits,cv_enhance_credits,motivation_credits').eq('user_id', id).maybeSingle(),
+    db.from('user_credits').select('cv_enhance_credits,motivation_credits').eq('user_id', id).maybeSingle(),
     db.from('user_unlocks').select('kind,key').eq('user_id', id),
     db.from('assignment_submissions').select('id,assignment_id,submitted_at,ai_score,answers,ai_feedback')
       .eq('user_id', id).not('ai_score', 'is', null).order('submitted_at', { ascending: false }).limit(20),
@@ -169,7 +169,7 @@ export default async function StudentPage({ params }: { params: Promise<{ id: st
           <ManageStudent
             email={s.email} canManage={canManage} admin={s.admin} banned={s.banned} premium={s.premium}
             premiumUntil={(profile.data?.premium_until as string | null) ?? null}
-            credits={{ photo: credits.data?.photo_credits ?? 0, cv: credits.data?.cv_enhance_credits ?? 0, motivation: credits.data?.motivation_credits ?? 0 }}
+            credits={{ cv: credits.data?.cv_enhance_credits ?? 0, motivation: credits.data?.motivation_credits ?? 0 }}
             templates={(unlocks.data ?? []).filter((u) => u.kind === 'template').map((u) => u.key as string)}
           />
         </Card>

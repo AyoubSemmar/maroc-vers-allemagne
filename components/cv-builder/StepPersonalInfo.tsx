@@ -4,7 +4,6 @@ import { CVData } from './types'
 import { fileToBase64 } from './utils'
 import { useRef } from 'react'
 import { useTranslations } from 'next-intl'
-import PhotoEnhancer from './PhotoEnhancer'
 
 type Props = {
   data: CVData
@@ -53,12 +52,6 @@ export default function StepPersonalInfo({ data, update }: Props) {
           <p className="rihla-cvb-hint-small">{t('photoHint')}</p>
         </div>
       </div>
-
-      <PhotoEnhancer
-        currentImage={p.profileImage}
-        onAccept={(newImage) => set('profileImage', newImage)}
-      />
-
 
       <div className="rihla-cvb-grid-2">
         <Field label={t('firstName')} de="Vorname">

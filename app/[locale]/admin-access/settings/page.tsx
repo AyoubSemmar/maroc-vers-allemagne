@@ -8,7 +8,7 @@ export const dynamic = 'force-dynamic'
 
 const KEYS = [
   ['ANTHROPIC_API_KEY', 'Claude', 'CV, letters, reading and writing correction'],
-  ['REPLICATE_API_TOKEN', 'Replicate', 'Photo enhancer'],
+  ['REPLICATE_API_TOKEN', 'Replicate', 'Images for the admin article generator'],
   ['PEXELS_API_KEY', 'Pexels', 'Free article photos'],
   ['SUPABASE_SERVICE_ROLE_KEY', 'Supabase server key', 'Saving and reading data'],
 ] as const

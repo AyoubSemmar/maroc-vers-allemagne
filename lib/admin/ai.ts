@@ -3,11 +3,12 @@ import { cache } from 'react'
 import { readAll } from './db'
 import { dayKey } from './dates'
 
-/** Fixed order: it also fixes each feature's chart colour. */
+/** Fixed order: it also fixes each feature's chart colour. The photo enhancer
+ *  left the site on 2026-12-24 and stays here so past usage and cost still add up. */
 export const AI_FEATURES = [
   { id: 'cv',       name: 'CV builder',          model: 'Claude Sonnet 5',  estimate: 0.028 },
   { id: 'letter',   name: 'Motivation letter',   model: 'Claude Sonnet 5',  estimate: 0.010 },
-  { id: 'photo',    name: 'Photo enhancer',      model: 'Nano Banana',      estimate: 0.039 },
+  { id: 'photo',    name: 'Photo enhancer (removed)', model: 'Nano Banana',      estimate: 0.039 },
   { id: 'reading',  name: 'Reading exercise',    model: 'Claude Haiku 4.5', estimate: 0.007 },
   { id: 'writing',  name: 'Writing correction',  model: 'Claude Haiku 4.5', estimate: 0.005 },
   { id: 'homework', name: 'Lesson writing task', model: 'Claude Haiku 4.5', estimate: 0.005 },

@@ -19,12 +19,11 @@ const TOKEN_PRICES: Record<string, { in: number; out: number; read: number; writ
 /** USD per image. Replicate shows no price on the public model page, so these
  *  come from price comparison sites: treat them as close estimates. */
 export const IMAGE_PRICES: Record<string, number> = {
-  'google/nano-banana': 0.039,
   'black-forest-labs/flux-schnell': 0.003,
 }
 
 export type AiFeature =
-  | 'cv' | 'letter' | 'photo' | 'reading' | 'writing' | 'homework'
+  | 'cv' | 'letter' | 'reading' | 'writing' | 'homework'
   | 'admin_article' | 'admin_image' | 'admin_lesson' | 'admin_social' | 'admin_translate' | 'admin_exercise'
 
 type Who = { feature: AiFeature; userId?: string | null }

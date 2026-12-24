@@ -5,7 +5,7 @@ import { Link, useRouter } from '@/i18n/navigation'
 import { DAY_MS, dayKey, longDay } from '@/lib/admin/dates'
 
 const TEMPLATES = ['classic', 'elegant-pro', 'modern-pro', 'minimal-pro']
-const CREDITS = [['photo', 'Photo'], ['cv', 'CV'], ['motivation', 'Letter']] as const
+const CREDITS = [['cv', 'CV'], ['motivation', 'Letter']] as const
 
 function Btn({ children, danger, busy, onClick }: { children: React.ReactNode; danger?: boolean; busy: boolean; onClick: () => void }) {
   return <button type="button" className={`adm-btn adm-btn--small ${danger ? 'adm-btn--danger' : 'adm-btn--ghost'}`} disabled={busy} onClick={onClick}>{children}</button>
@@ -13,7 +13,7 @@ function Btn({ children, danger, busy, onClick }: { children: React.ReactNode; d
 
 export default function ManageStudent({ email, canManage, admin, banned, premium, premiumUntil, credits, templates }: {
   email: string; canManage: boolean; admin: boolean; banned: boolean; premium: boolean; premiumUntil: string | null
-  credits: { photo: number; cv: number; motivation: number }; templates: string[]
+  credits: { cv: number; motivation: number }; templates: string[]
 }) {
   const router = useRouter()
   const [busy, setBusy] = useState(false)

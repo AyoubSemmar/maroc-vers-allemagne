@@ -38,7 +38,7 @@ const sbAdmin = createClient(
  * Actions:
  *   - lookup                           → returns user snapshot
  *   - setPremium      { isPremium, until? }
- *   - addCredits      { feature: 'photo'|'cv'|'motivation', amount }
+ *   - addCredits      { feature: 'cv'|'motivation', amount }
  *   - grantUnlock     { kind: 'template'|'german_level', key }
  *   - revokeUnlock    { kind, key }
  */
@@ -70,7 +70,6 @@ export async function POST(req: NextRequest) {
 
     const today = new Date().toISOString().slice(0, 10)
     const tables = [
-      ['photo', 'photo_enhance_usage'],
       ['cv', 'cv_enhance_usage'],
       ['motivation', 'motivation_usage'],
       ['reading', 'reading_exercise_usage'],
@@ -111,7 +110,7 @@ export async function POST(req: NextRequest) {
       case 'addCredits': {
         const feature = body.feature
         const amount = Number(body.amount)
-        if (!['photo', 'cv', 'motivation'].includes(feature)) {
+        if (!['cv', 'motivation'].includes(feature)) {
           return NextResponse.json({ error: 'Invalid feature' }, { status: 400 })
         }
         if (!Number.isFinite(amount) || amount === 0) {
