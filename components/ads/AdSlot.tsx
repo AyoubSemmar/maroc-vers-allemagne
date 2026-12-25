@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { usePathname } from 'next/navigation'
 import { useLocale } from 'next-intl'
-import { AD_LABEL, ADSENSE_CLIENT, ADSENSE_SLOT, adsAllowed, type AdPlacement } from './config'
+import { AD_LABEL, ADSENSE_CLIENT, ADSENSE_SLOT, adsAllowed, footerAdAllowed, type AdPlacement } from './config'
 
 type AdsWindow = Window & { adsbygoogle?: { loaded?: boolean; push: (o: object) => unknown } }
 
@@ -36,10 +36,11 @@ function loadAdCode() {
  * requested only when the reader gets near it, and the space closes again if
  * no ad arrives (none available, or an ad blocker).
  */
-export default function AdSlot({ placement, className = '' }: { placement: AdPlacement; className?: string }) {
+export default function AdSlot({ placement, footer = false, className = '' }: { placement: AdPlacement; footer?: boolean; className?: string }) {
   const pathname = usePathname()
   const locale = useLocale()
   if (!adsAllowed(pathname, locale)) return null
+  if (footer && !footerAdAllowed(pathname, locale)) return null
 
   const slot = ADSENSE_SLOT[placement]
   if (!slot) {

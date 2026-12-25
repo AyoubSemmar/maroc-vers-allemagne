@@ -1,9 +1,9 @@
-// Central ad configuration. The rule for the whole site: two ads per page,
-// plus one on each side when the screen is wide enough.
+// Central ad configuration. Two ads per page (three in long articles), plus one
+// on each side when the screen is wide enough.
 //   'mid'  — inside the content, placed by each page template
-//   'end'  — above the footer, placed once in app/[locale]/layout.tsx
+//   'end'  — above the footer, placed once in app/[locale]/layout.tsx; articles
+//            place it themselves, right after the text (see footerAdAllowed)
 //   'side' — left and right of the content (SideAds), also in the layout
-// Never add a second 'mid' to a template: it breaks the limit.
 //
 // AdSense ids are public (they are in the page source), so they live here.
 export type AdPlacement = 'mid' | 'end' | 'side'
@@ -59,4 +59,9 @@ export const AD_LABEL: Record<string, string> = {
   es: 'Anuncios', pt: 'Anúncios', tr: 'Reklamlar', ru: 'Реклама',
   uk: 'Реклама', sq: 'Reklama', id: 'Iklan', hi: 'विज्ञापन',
   ur: 'اشتہارات', fa: 'تبلیغات', zh: '广告',
+}
+
+/** Articles show the 'end' ad after their text, so not again above the footer. */
+export function footerAdAllowed(pathname: string | null, locale: string): boolean {
+  return !!pathname && !/^\/articles\/[^/]+$/.test(withoutLocale(pathname, locale))
 }

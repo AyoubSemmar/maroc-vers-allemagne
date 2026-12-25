@@ -161,36 +161,36 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
     return catLabelFrom(t as any, cat)
   }
 
-  // One in-content ad, at the section break nearest 40% of the text. The
-  // second ad of the page is in the layout, above the footer.
-  // The matching tool comes after the first full section, where readers still are.
+  // Three ads in a long article, two in a short one: after the opening answer,
+  // near the middle, and after the text. The layout leaves out its ad above the
+  // footer here: it sat 16 phone screens down, after the comments.
+  // The matching tool comes after a full section, never directly next to an ad.
   function renderBody(md: string) {
     const tool = <RelevantToolCta locale={locale} id={article.id} category={article.category} title={article.title} />
     const sections = (md ?? '').split(/(?=\n## )/g) // keep each "## …" with its section
-    if (sections.length < 2) {
-      return <><ArticleContent content={md} />{tool}<AdSlot placement="mid" /></>
+    if (sections.length < 3) {
+      return <><ArticleContent content={md} />{tool}<AdSlot placement="end" /></>
     }
-    const target = md.length * 0.4
-    let breakAt = 1
-    let best = Infinity
-    let length = 0
-    for (let i = 1; i < sections.length; i++) {
-      length += sections[i - 1].length
-      const distance = Math.abs(length - target)
-      if (distance < best) {
-        best = distance
-        breakAt = i
-      }
+    const part = (from: number, to?: number) => <ArticleContent content={sections.slice(from, to).join('')} />
+    // The section break nearest 55% of the text, at least one section after the tool.
+    let middle = 0
+    if (sections.length >= 5 && md.length > 6000) {
+      let length = 0
+      let best = Infinity
+      sections.forEach((section, i) => {
+        const distance = Math.abs(length - md.length * 0.55)
+        if (i >= 3 && distance < best) { best = distance; middle = i }
+        length += section.length
+      })
     }
-    // Never directly above the ad if there is another place.
-    const toolAt = Math.max(1, Math.min(2, breakAt - 1))
     return (
       <>
-        <ArticleContent content={sections.slice(0, toolAt).join('')} />
-        {tool}
-        {toolAt < breakAt && <ArticleContent content={sections.slice(toolAt, breakAt).join('')} />}
+        {part(0, 1)}
         <AdSlot placement="mid" />
-        <ArticleContent content={sections.slice(breakAt).join('')} />
+        {part(1, 2)}
+        {tool}
+        {middle ? <>{part(2, middle)}<AdSlot placement="mid" />{part(middle)}</> : part(2)}
+        <AdSlot placement="end" />
       </>
     )
   }

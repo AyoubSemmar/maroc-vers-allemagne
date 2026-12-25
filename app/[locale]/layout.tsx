@@ -196,7 +196,7 @@ export default async function LocaleLayout({
               skip login, admin, dashboard, search and 404. */}
           <NonTrackerHost deferred><SideAds /></NonTrackerHost>
           <main className="flex-1">{children}</main>
-          <NonTrackerHost deferred><AdSlot placement="end" className="ad-slot--end" /></NonTrackerHost>
+          <NonTrackerHost deferred><AdSlot placement="end" footer className="ad-slot--end" /></NonTrackerHost>
           <NonTrackerHost>
             <HideOnDashboard><RihlaFooter /></HideOnDashboard>
           </NonTrackerHost>
