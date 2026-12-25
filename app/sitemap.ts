@@ -5,6 +5,7 @@ import { supabase } from '@/lib/supabase'
 import { COUNTRIES, COUNTRY_ORDER, type CountryKey } from '@/lib/documentChecklistData'
 import { levels } from '@/lib/german-data'
 import { grammarTopics } from '@/lib/german-data/grammar-topics'
+import { STATES } from '@/lib/citizenship/test'
 
 const VISA_SLUGS = ['ausbildung', 'studium', 'tourist', 'family-reunification'] as const
 
@@ -89,6 +90,10 @@ const TOOLS3_PATHS = [
   '/tools/residence-date-calculator',
   '/tools/visa-interview-practice',
   '/tools/german-letters',
+  '/tools/citizenship-test',
+  '/tools/citizenship-test/questions',
+  ...Object.keys(STATES).map((slug) => `/tools/citizenship-test/${slug}`),
+  '/tools/visa-waiting-times',
   '/tools/tax-refund-calculator',
   '/tools/furnished-housing',
 ]
@@ -175,7 +180,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   )
 
   const tools3Entries: MetadataRoute.Sitemap = TOOLS3_PATHS.flatMap((path) => {
-    const locales = toolLocales(path.replace('/tools/', ''))
+    const locales = toolLocales(path.split('/')[2])
     return locales.map((loc) => ({
       url: `${SITE}/${loc}${path}`,
       lastModified: yesterday,

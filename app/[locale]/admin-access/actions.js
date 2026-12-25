@@ -508,3 +508,14 @@ export async function deleteJob(formData) {
   revalidatePath('/dashboard/browse')
   redirect('/admin-access/jobs')
 }
+
+// Takes a reported waiting time out of /tools/visa-waiting-times, or puts it back.
+export async function setVisaWaitHidden(formData) {
+  await requireAdmin()
+  const id = Number(formData.get('id'))
+  if (!Number.isInteger(id)) return
+  const { error } = await adminClient().from('visa_wait_reports').update({ hidden: formData.get('hidden') === '1' }).eq('id', id)
+  if (error) throw new Error(`Could not change the report: ${error.message}`)
+  revalidatePath('/admin-access/visa-waits')
+  revalidateLocalized('/tools/visa-waiting-times')
+}

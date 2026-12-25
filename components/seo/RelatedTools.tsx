@@ -33,6 +33,8 @@ type ToolKey =
   | 'blueCard'
   | 'residenceDates'
   | 'visaInterview'
+  | 'citizenshipTest'
+  | 'visaWaits'
   | 'germanLetters'
 
 const HREF: Record<ToolKey, string> = {
@@ -54,6 +56,8 @@ const HREF: Record<ToolKey, string> = {
   blueCard: '/tools/blue-card-salary-check',
   residenceDates: '/tools/residence-date-calculator',
   visaInterview: '/tools/visa-interview-practice',
+  citizenshipTest: '/tools/citizenship-test',
+  visaWaits: '/tools/visa-waiting-times',
   germanLetters: '/tools/german-letters',
 }
 
@@ -76,6 +80,8 @@ const ICON: Record<ToolKey, string> = {
   blueCard: '💼',
   residenceDates: '🗓️',
   visaInterview: '🎙️',
+  citizenshipTest: '📝',
+  visaWaits: '⏳',
   germanLetters: '✉️',
 }
 
@@ -84,7 +90,7 @@ const RELATIONS: Record<ToolKey, [ToolKey, ToolKey, ToolKey]> = {
   cv:                 ['anschreiben', 'eligibilityChecker', 'bruttoNetto'],
   anschreiben:        ['cv', 'eligibilityChecker', 'documentChecklist'],
   eligibilityChecker: ['chancenkarte', 'documentChecklist', 'livingCost'],
-  documentChecklist:  ['sperrkonto', 'visaInterview', 'eligibilityChecker'],
+  documentChecklist:  ['visaWaits', 'visaInterview', 'sperrkonto'],
   livingCost:         ['furnishedHousing', 'bruttoNetto', 'sperrkonto'],
   chancenkarte:       ['sperrkonto', 'anerkennung', 'bruttoNetto'],
   sperrkonto:         ['healthInsurance', 'documentChecklist', 'chancenkarte'],
@@ -97,8 +103,10 @@ const RELATIONS: Record<ToolKey, [ToolKey, ToolKey, ToolKey]> = {
   taxRefund:          ['bruttoNetto', 'healthInsurance', 'ausbSalary'],
   furnishedHousing:   ['livingCost', 'germanLetters', 'sperrkonto'],
   blueCard:           ['bruttoNetto', 'residenceDates', 'anerkennung'],
-  residenceDates:     ['blueCard', 'germanLetters', 'bruttoNetto'],
-  visaInterview:      ['documentChecklist', 'sperrkonto', 'eligibilityChecker'],
+  residenceDates:     ['citizenshipTest', 'blueCard', 'germanLetters'],
+  visaInterview:      ['visaWaits', 'documentChecklist', 'sperrkonto'],
+  citizenshipTest:    ['residenceDates', 'germanLetters', 'taxRefund'],
+  visaWaits:          ['documentChecklist', 'visaInterview', 'sperrkonto'],
   germanLetters:      ['residenceDates', 'furnishedHousing', 'anschreiben'],
 }
 

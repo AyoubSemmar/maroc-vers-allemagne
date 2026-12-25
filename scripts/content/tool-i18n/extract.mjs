@@ -39,7 +39,7 @@ function scan(tool, file) {
 }
 for (const d of readdirSync(TOOLS, { withFileTypes: true })) {
   if (!d.isDirectory()) continue
-  const files = readdirSync(join(TOOLS, d.name)).filter((f) => /\.tsx?$/.test(f)).map((f) => join(TOOLS, d.name, f))
+  const files = readdirSync(join(TOOLS, d.name), { recursive: true }).filter((f) => /\.tsx?$/.test(f)).map((f) => join(TOOLS, d.name, f))
   if (!files.some((f) => readFileSync(f, 'utf8').includes('pick3'))) continue
   out[d.name] = []
   files.forEach((f) => scan(d.name, f))

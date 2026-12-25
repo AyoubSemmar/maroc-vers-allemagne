@@ -27,7 +27,7 @@ const PAGES = [
   ['/en/ausbildung-jobs'], ['/ar/ausbildung-jobs'],
   ['/en/tools/eligibility-checker'], ['/en/tools/document-checklist/ma/ausbildung'],
   ['/ar/tools/sperrkonto-calculator'], ['/en/tools/brutto-netto-rechner'], ['/en/tools/living-cost-calculator'],
-  ['/en/tools/chancenkarte-calculator'], ['/en/tools/blue-card-salary-check'], ['/ar/tools/residence-date-calculator'], ['/en/tools/visa-interview-practice'], ['/en/tools/german-letters'], ['/en/search'], ['/en/tools/german-grade-calculator'],
+  ['/en/tools/chancenkarte-calculator'], ['/en/tools/blue-card-salary-check'], ['/ar/tools/residence-date-calculator'], ['/en/tools/visa-interview-practice'], ['/en/tools/german-letters'], ['/en/tools/citizenship-test'], ['/tr/tools/citizenship-test/questions'], ['/de/tools/citizenship-test/berlin'], ['/ar/tools/visa-waiting-times'], ['/en/search'], ['/en/tools/german-grade-calculator'],
   ['/en/articles/325'], ['/ar/articles/325'],
   ...['/en/jobs', '/ar/visa', '/tr/banking', '/fr/simcards', '/en/housing'].map((p) => [p, articles(5)]),
   ['/en/articles?photos', photos], ['/en/visa?photos', photos],

@@ -1,6 +1,7 @@
 // Server only: all translations of the tools. Client components get just their
 // own block through components/tools/ToolTexts.tsx.
 import ar from './tool-i18n/ar.json'
+import de from './tool-i18n/de.json'
 import es from './tool-i18n/es.json'
 import fa from './tool-i18n/fa.json'
 import fr from './tool-i18n/fr.json'
@@ -10,7 +11,7 @@ import { addToolTexts } from './toolStrings'
 import type { AppLocale } from '@/i18n/routing'
 
 type Book = Record<string, Record<string, string>>
-const BOOKS: Partial<Record<AppLocale, Book>> = { fr, ar, tr, fa, ru, es }
+const BOOKS: Partial<Record<AppLocale, Book>> = { fr, ar, tr, fa, ru, es, de }
 
 for (const [locale, book] of Object.entries(BOOKS)) {
   for (const texts of Object.values(book)) addToolTexts(locale, texts)

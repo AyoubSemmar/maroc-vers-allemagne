@@ -8,6 +8,8 @@ export const TOOLS: { key: string; href: string; icon: string; gated?: boolean }
   { key: 'bruttoNetto', href: '/tools/brutto-netto-rechner', icon: '🧮' },
   { key: 'blueCard', href: '/tools/blue-card-salary-check', icon: '💼' },
   { key: 'residenceDates', href: '/tools/residence-date-calculator', icon: '🗓️' },
+  { key: 'citizenshipTest', href: '/tools/citizenship-test', icon: '📝' },
+  { key: 'visaWaits', href: '/tools/visa-waiting-times', icon: '⏳' },
   { key: 'visaInterview', href: '/tools/visa-interview-practice', icon: '🎙️' },
   { key: 'gradeConverter', href: '/tools/german-grade-calculator', icon: '🎓' },
   { key: 'anerkennung', href: '/tools/anerkennung-wizard', icon: '📜' },

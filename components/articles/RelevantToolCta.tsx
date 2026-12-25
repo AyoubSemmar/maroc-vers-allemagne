@@ -12,6 +12,7 @@ const TOOLS = {
   ausbSalary: ['/tools/ausbildung-salary', '💶'],
   blueCard: ['/tools/blue-card-salary-check', '💼'],
   bruttoNetto: ['/tools/brutto-netto-rechner', '🧮'],
+  citizenshipTest: ['/tools/citizenship-test', '📝'],
   chancenkarte: ['/tools/chancenkarte-calculator', '🃏'],
   cv: ['/cv-builder', '📄'],
   documentChecklist: ['/tools/document-checklist', '📋'],
@@ -27,6 +28,7 @@ const TOOLS = {
   residenceDates: ['/tools/residence-date-calculator', '🗓️'],
   sperrkonto: ['/tools/sperrkonto-calculator', '🔒'],
   taxRefund: ['/tools/tax-refund-calculator', '💰'],
+  visaWaits: ['/tools/visa-waiting-times', '⏳'],
   visaInterview: ['/tools/visa-interview-practice', '🎙️'],
 } as const
 type Tool = keyof typeof TOOLS

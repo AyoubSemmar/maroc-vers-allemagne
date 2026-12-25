@@ -44,6 +44,7 @@ const GROUPS: { label?: string; items: Section[] }[] = [
     { href: '/admin-access/unis', label: 'Universities', icon: I.uni },
     { href: '/admin-access/listings', label: 'Listings', icon: I.listings },
     { href: '/admin-access/comments', label: 'Comments', icon: I.comments },
+    { href: '/admin-access/visa-waits', label: 'Visa waiting times', icon: I.listings },
   ] },
   { label: 'System', items: [{ href: '/admin-access/settings', label: 'Settings', icon: I.settings }] },
 ]
