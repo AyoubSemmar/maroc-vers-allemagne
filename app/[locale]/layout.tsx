@@ -19,6 +19,7 @@ import MetaPixel from "@/components/analytics/MetaPixel";
 import MicrosoftClarity from "@/components/analytics/MicrosoftClarity";
 import { omitNamespaces, HEAVY_NAMESPACES } from "@/lib/i18n-heavy";
 import AdSlot from "@/components/ads/AdSlot";
+import SideAds from "@/components/ads/SideAds";
 import { ADSENSE_CLIENT } from "@/components/ads/config";
 
 
@@ -200,9 +201,11 @@ export default async function LocaleLayout({
             <HideOnDashboard><AnnouncementBanner /></HideOnDashboard>
             <HideOnDashboard><RihlaNav /></HideOnDashboard>
           </NonTrackerHost>
+          {/* Ads: one on each side (wide screens), one in the content (page
+              templates) and one above the footer. The components themselves
+              skip login, admin, dashboard, search and 404. */}
+          <NonTrackerHost deferred><SideAds /></NonTrackerHost>
           <main className="flex-1">{children}</main>
-          {/* Second of the two ads per page; the first sits in the content.
-              AdSlot itself skips login, admin, dashboard, search and 404. */}
           <NonTrackerHost deferred><AdSlot placement="end" className="ad-slot--end" /></NonTrackerHost>
           <NonTrackerHost>
             <HideOnDashboard><RihlaFooter /></HideOnDashboard>

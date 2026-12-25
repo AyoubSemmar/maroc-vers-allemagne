@@ -5392,7 +5392,7 @@ body { line-height: 1.65; }
 @media (max-width: 580px) { .related-tools-grid { grid-template-columns: 1fr; } }
 
 /* ── Ads (components/ads) ─────────────────────────────────────
-   Two per page. Generous margins keep them away from buttons and links, which
+   Two per page, plus one each side on wide screens. Generous margins keep them away from buttons and links, which
    AdSense requires, and the reserved height stops the text from jumping. */
 .ad-slot {
   width: 100%;
@@ -5418,3 +5418,15 @@ body { line-height: 1.65; }
   font-size: 12px;
 }
 .ad-slot--end { padding-inline: 16px; margin-block: 64px; }
+/* Zero-height anchor above <main>: the side ads lie beside the content, take no
+   space from it and scroll away with the page (never sticky, see SideAds). */
+.ad-sides { position: relative; height: 0; z-index: 1; }
+.ad-side {
+  position: absolute;
+  top: 24px;
+  width: 160px;
+  min-height: 620px;
+  margin: 0;
+}
+.ad-side--left { left: 16px; }
+.ad-side--right { right: 16px; }

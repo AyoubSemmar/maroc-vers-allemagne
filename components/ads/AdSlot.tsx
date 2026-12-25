@@ -48,9 +48,9 @@ function LiveAd({ slot, placement, label, className }: { slot: string; placement
   const requested = useRef(false)
   const [state, setState] = useState<'waiting' | 'requested' | 'closed'>('waiting')
 
-  // Wait until the reader is close, then mount the <ins>. The end ad also
-  // waits a moment: while the page text is still arriving, the footer sits at
-  // the top of the screen and would load its ad much too early.
+  // Wait until the reader is close, then mount the <ins>. The others
+  // also wait a moment: while the page text is still arriving, the footer sits
+  // at the top of the screen and would load its ad much too early.
   useEffect(() => {
     const el = box.current
     if (!el) return
@@ -63,7 +63,7 @@ function LiveAd({ slot, placement, label, className }: { slot: string; placement
       },
       { rootMargin: '600px 0px' },
     )
-    const start = window.setTimeout(() => observer.observe(el), placement === 'end' ? 1500 : 0)
+    const start = window.setTimeout(() => observer.observe(el), placement === 'mid' ? 0 : 1500)
     return () => {
       window.clearTimeout(start)
       observer.disconnect()
@@ -107,11 +107,10 @@ function LiveAd({ slot, placement, label, className }: { slot: string; placement
         <ins
           ref={ins}
           className="adsbygoogle"
-          style={{ display: 'block' }}
+          style={placement === 'side' ? { display: 'inline-block', width: 160, height: 600 } : { display: 'block' }}
           data-ad-client={ADSENSE_CLIENT}
           data-ad-slot={slot}
-          data-ad-format="auto"
-          data-full-width-responsive="true"
+          {...(placement === 'side' ? {} : { 'data-ad-format': 'auto', 'data-full-width-responsive': 'true' })}
         />
       )}
     </div>
