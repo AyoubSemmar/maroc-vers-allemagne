@@ -8,6 +8,7 @@ import { localizeRow, localizeRows } from '@/lib/i18n-content'
 import { articleListFields, applyLocaleAvailability, rehydrateTranslationsList } from '@/lib/article-list-select'
 import { catLabelFrom } from '@/lib/article-cat'
 import Breadcrumbs from '@/components/seo/Breadcrumbs'
+import relatedArticles from '@/lib/relatedArticles.json'
 import RelevantToolCta from '@/components/articles/RelevantToolCta'
 import AdSlot from '@/components/ads/AdSlot'
 import ArticleContent from '@/components/ArticleContent'
@@ -142,75 +143,21 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
     )
   }
 
-  // Internal linking is a key SEO lever on a low-authority site: more relevant
-  // cross-links = more crawl paths + equity spread + engagement, and fewer
-  // orphaned older articles. Pull a wider related set (up to 8), and mix newest
-  // with a deterministic-by-id spread so older articles in a big category also
-  // get linked, not just the most recent few.
-  const { data: rawRelated } = await applyLocaleAvailability(
-    supabase
-      .from('articles')
-      .select(articleListFields(locale))
-      .eq('category', article.category)
-      .neq('id', id)
-      .order('date', { ascending: false })
-      .limit(60),
-    locale,
-  )
-  const relatedRows = rehydrateTranslationsList(rawRelated as any, locale) as any[]
-  // Rotate the pick by this article's id so different articles surface
-  // different neighbours (spreading internal links across the whole category),
-  // while staying stable per-article for ISR caching.
+  // Related articles: lib/relatedArticles.json holds the nearest ones by
+  // likeness (scripts/content/related.py). Its order makes sure that every
+  // article is linked from at least two others, nearly always three, in every language. An article
+  // that is newer than the file gets the latest of its category.
   const RELATED_COUNT = 8
-  let relatedPick = relatedRows
-  if (relatedRows.length > RELATED_COUNT) {
-    const seed = Number(id) || 0
-    const start = seed % relatedRows.length
-    const rotated = [...relatedRows.slice(start), ...relatedRows.slice(0, start)]
-    // Keep the 3 newest (most relevant/fresh) + a spread of others.
-    const newest = relatedRows.slice(0, 3)
-    const rest = rotated.filter((r) => !newest.some((n) => n.id === r.id))
-    relatedPick = [...newest, ...rest].slice(0, RELATED_COUNT)
-  }
-  const related = localizeRows(relatedPick, locale)
-
-  // Cross-cluster topical links: connect the same subject across clusters
-  // (e.g. nurse salary ↔ nurse recognition ↔ nurse visa) by matching other-
-  // category articles that share a distinctive keyword in the English slug
-  // (slug is English + stable across locales). Wrapped in try/catch so a query
-  // issue can never break the page — it just yields no cross-links.
-  let crossTopic: any[] = []
-  try {
-    const SLUG_STOP = new Set(['working', 'about', 'after', 'best', 'germany', 'german', 'guide', 'salary', 'visa', 'demand', 'jobs', 'work', 'what', 'when', 'where', 'which', 'your', 'step', 'steps', 'cost', 'costs', 'much', 'need', 'needs', 'getting', 'complete', 'ultimate', 'explained', 'everything', 'without', 'should', 'versus', 'from', 'with', 'this', 'that', 'into', 'over', 'between'])
-    const rawSlug: string = ((rawArticle as any)?.translations?._meta?.slug || '').replace(/^g-/, '')
-    const kws = Array.from(
-      new Set(rawSlug.split('-').filter((w: string) => w.length >= 4 && !SLUG_STOP.has(w))),
-    ).slice(0, 3)
-    if (kws.length) {
-      const orExpr = kws.map((k) => `translations->_meta->>slug.ilike.*${k}*`).join(',')
-      const { data: rawCross } = await applyLocaleAvailability(
-        supabase
-          .from('articles')
-          .select(articleListFields(locale))
-          .or(orExpr)
-          .neq('id', id)
-          .neq('category', article.category)
-          .limit(8),
-        locale,
-      )
-      const crossRows = rehydrateTranslationsList((rawCross || []) as any, locale) as any[]
-      crossTopic = localizeRows(crossRows, locale)
-    }
-  } catch {
-    crossTopic = []
-  }
-  // Merge up to a few cross-topic links into the related set (dedup by id) so
-  // every article also reaches its siblings in other clusters, not just the
-  // same category. Each card still shows its own category badge.
-  const relatedAll = [
-    ...related,
-    ...crossTopic.filter((c: any) => !related.some((r: any) => r.id === c.id)),
-  ].slice(0, 10)
+  const nearest = (relatedArticles as Record<string, number[]>)[id]
+  const list = () => supabase.from('articles').select(articleListFields(locale))
+  const newest = () =>
+    list().eq('category', article.category).neq('id', id).order('date', { ascending: false }).limit(RELATED_COUNT)
+  let { data: rawRelated } = await applyLocaleAvailability(nearest ? list().in('id', nearest) : newest(), locale)
+  // A page that is not translated yet may have no translated neighbours.
+  if (nearest && !rawRelated?.length) ({ data: rawRelated } = await applyLocaleAvailability(newest(), locale))
+  const relatedRows = rehydrateTranslationsList(rawRelated as any, locale) as any[]
+  if (nearest) relatedRows.sort((a, b) => nearest.indexOf(a.id) - nearest.indexOf(b.id))
+  const relatedAll = localizeRows(relatedRows.slice(0, RELATED_COUNT), locale) as any[]
 
   function catLabel(cat: string): string {
     return catLabelFrom(t as any, cat)
