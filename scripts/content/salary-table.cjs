@@ -27,8 +27,9 @@ const sb = require('@supabase/supabase-js').createClient(env.NEXT_PUBLIC_SUPABAS
   const tr = { ...r.translations }, up = {}
   for (const l of tr._meta.locales) {
     const src = tr[l]?.content || r.content, parts = src.split(/\n(?=## )/)
-    if (parts.length !== 9) throw new Error(`${l}: ${parts.length} parts, expected 9 (already added?)`)
-    parts.splice(4, 0, section(l))
+    // The first run adds the table as the fifth part, later runs replace it.
+    if (parts.length !== 9 && !(parts.length === 10 && parts[4].split('\n')[0] === section(l).split('\n')[0])) throw new Error(`${l}: ${parts.length} parts, table not found`)
+    parts.splice(4, parts.length - 9, section(l))
     const content = parts.join('\n')
     if (tr[l]?.content) tr[l] = { ...tr[l], content }; else up.content = content
     console.log(l, (section(l).match(/\]\(\/articles/g) || []).length, 'jobs')
