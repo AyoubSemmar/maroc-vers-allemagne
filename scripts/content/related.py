@@ -9,7 +9,7 @@ A={int(os.path.basename(f)[:-5]):json.load(open(f,encoding='utf-8')) for f in gl
 langs=collections.defaultdict(set)
 for l,i in re.findall(r'/([a-z]{2})/articles/(\d+)',open(sys.argv[2],encoding='utf-8').read()): langs[int(i)].add(l)
 cat={r['id']:r['category'] for r in json.load(open(sys.argv[3],encoding='utf-8'))}
-ids=sorted(i for i in A if langs[i]); N=len(ids); pos={i:n for n,i in enumerate(ids)}
+gone=json.load(open('lib/merged-articles.json')); ids=sorted(i for i in A if langs[i] and str(i) not in gone); N=len(ids); pos={i:n for n,i in enumerate(ids)}
 stop=set('the a an of to in for and or is are you your with on from by at as it be can if not that this how what when germany german 2027 2026 guide after than more do does will have has must may one per which their they we our about into also only'.split())
 words=lambda s:[w for w in re.findall(r"[a-zäöüß]{3,}",(s or '').lower()) if w not in stop]
 docs=[]

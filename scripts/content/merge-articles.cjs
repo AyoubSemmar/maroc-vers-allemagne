@@ -2,6 +2,7 @@
  *
  * Usage (repo root):  node scripts/content/merge-articles.cjs <groups.json> [--apply]
  *   groups.json: [{ "keep": 177, "merge": [30, 213] }, ...]
+ *   Optional per group: "pick": { "72": [1, 2, 5] } chooses which questions move.
  *   Without --apply it only reports (locales, word counts, FAQs that would move).
  *
  * For each loser:
@@ -50,7 +51,10 @@ const load = async id => { const { data, error } = await sb.from('articles').sel
       // g.noFaqs: hide + redirect only (e.g. 36 country pages into one hub — no FAQ carry-over)
       if (!g.noFaqs) for (const l of locs(keep)) {
         if (!locs(lose).includes(l)) continue;
-        const src = loc(lose, l).faqs || [];
+        // g.pick: { "72": [1, 2, 5] } = only these questions, by position (same order in every language)
+        const all = loc(lose, l).faqs || [];
+        const src = g.pick && g.pick[lid] ? g.pick[lid].map(n => all[n]) : all;
+        if (src.some(f => !f)) console.log(`    ! #${lid} ${l}: fewer questions than expected`);
         const tgt = l === kb ? patch.faqs || [] : (patch.translations[l] = patch.translations[l] || {}).faqs || [];
         const have = new Set(tgt.map(f => String(f.q || '').trim().toLowerCase()));
         const add = src.filter(f => f && f.q && f.a && !have.has(String(f.q).trim().toLowerCase()));

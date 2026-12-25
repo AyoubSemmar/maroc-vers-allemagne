@@ -4,6 +4,7 @@ import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import { useLocale } from 'next-intl'
 import { routing } from '@/i18n/routing'
+import mergedArticles from '@/lib/merged-articles.json'
 
 export default function ArticleContent({ content }: { content: string }) {
   const locale = useLocale()
@@ -13,6 +14,8 @@ export default function ArticleContent({ content }: { content: string }) {
   // click stays in their language instead of bouncing through a redirect.
   function localizeHref(href?: string): string | undefined {
     if (!href || !href.startsWith('/')) return href
+    // Merged articles: link straight to the one that is left, without a redirect.
+    href = href.replace(/(\/articles\/)(\d+)(?=$|[#?])/, (_, path, id) => path + ((mergedArticles as Record<string, number>)[id] ?? id))
     const first = href.split('/')[1]
     if ((routing.locales as readonly string[]).includes(first)) return href
     return `/${locale}${href}`

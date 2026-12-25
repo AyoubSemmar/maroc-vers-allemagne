@@ -46,7 +46,7 @@ Status: ✅ live · 🟡 done, not live · ⬜ open · 👤 needs the owner
 | 26 | Right tool in every article, salary first | 🟡 |
 | 27 | Correct 16 errors | ✅ |
 | 28 | Link to 99 orphan articles | 🟡 |
-| 29 | Merge 8 overlapping, shorten 44 Chancenkarte pages | ⬜ |
+| 29 | Merge 7 overlapping pages (done when published: run merge-articles.cjs and unlink-merged.cjs with merge-groups-2.json --apply / --live). Chancenkarte pages measured: only the points table repeats and each is read 28 to 170 times in 60 days, so they stay as they are | 🟡 |
 | 30 | Fill a few gaps, then stop general articles | ⬜ |
 
 ## E. German course
