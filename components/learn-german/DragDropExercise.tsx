@@ -2,16 +2,17 @@
 
 import { useState, useEffect } from 'react'
 import { useTranslations } from 'next-intl'
+import { isRight } from '@/lib/learn-german/checkAnswer'
 
 interface Props {
   words: string[]
-  answer: string
+  question: { id: string; answer: string }
   onCorrect: () => void
   submitted: boolean
   onAnswer: (a: string) => void
 }
 
-export default function DragDropExercise({ words, answer, onCorrect, submitted, onAnswer }: Props) {
+export default function DragDropExercise({ words, question, onCorrect, submitted, onAnswer }: Props) {
   const t = useTranslations('learnGerman.dragDrop')
   const [bank, setBank] = useState<string[]>([])
   const [placed, setPlaced] = useState<string[]>([])
@@ -40,7 +41,7 @@ export default function DragDropExercise({ words, answer, onCorrect, submitted, 
     onAnswer(newPlaced.join(' '))
   }
 
-  const isCorrect = submitted && placed.join(' ').trim().toLowerCase() === answer.trim().toLowerCase()
+  const isCorrect = submitted && isRight(placed.join(' '), question)
   const isWrong = submitted && !isCorrect
 
   return (
@@ -87,7 +88,7 @@ export default function DragDropExercise({ words, answer, onCorrect, submitted, 
 
       {submitted && isWrong && (
         <p className="text-sm text-green-700 mt-1">
-          {t('correctAnswer')}<strong dir="ltr">{answer}</strong>
+          {t('correctAnswer')}<strong dir="ltr">{question.answer}</strong>
         </p>
       )}
       {submitted && isCorrect && (

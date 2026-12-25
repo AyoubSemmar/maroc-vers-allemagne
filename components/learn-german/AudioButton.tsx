@@ -2,15 +2,18 @@
 
 import { useEffect, useRef, useState } from 'react'
 import { useTranslations } from 'next-intl'
+import { speechParts } from '@/lib/learn-german/speechParts'
 
 interface AudioButtonProps {
   text: string
   lang?: string
   size?: 'sm' | 'md'
   className?: string
+  /** Read all of it: listening texts and dialogues. Otherwise only the German half of "German — translation". */
+  whole?: boolean
 }
 
-export default function AudioButton({ text, lang = 'de-DE', size = 'md', className = '' }: AudioButtonProps) {
+export default function AudioButton({ text, lang = 'de-DE', size = 'md', className = '', whole = false }: AudioButtonProps) {
   const t = useTranslations('learnGerman.audio')
   const [playing, setPlaying] = useState(false)
 
@@ -72,14 +75,22 @@ export default function AudioButton({ text, lang = 'de-DE', size = 'md', classNa
   function speak() {
     if (!('speechSynthesis' in window)) return
     window.speechSynthesis.cancel()
-    const utterance = new SpeechSynthesisUtterance(germanOnly(text))
-    utterance.lang = lang
-    utterance.rate = 0.82
-    utterance.pitch = 1
-    utterance.onstart = () => setPlaying(true)
-    utterance.onend = () => setPlaying(false)
-    utterance.onerror = () => setPlaying(false)
-    window.speechSynthesis.speak(utterance)
+    if (playing) {
+      setPlaying(false)
+      return
+    }
+    // Sentence by sentence: Chrome goes silent after about 15 seconds of one long text.
+    const parts = speechParts(whole ? text : germanOnly(text), whole).map((p) => ({ ...p, text: stripMarkdown(p.text) }))
+    parts.forEach((part, i) => {
+      const utterance = new SpeechSynthesisUtterance(part.text)
+      utterance.lang = lang
+      utterance.rate = 0.82
+      utterance.pitch = part.speaker === 1 ? 1.35 : 1
+      if (i === 0) utterance.onstart = () => setPlaying(true)
+      if (i === parts.length - 1) utterance.onend = () => setPlaying(false)
+      utterance.onerror = () => setPlaying(false)
+      window.speechSynthesis.speak(utterance)
+    })
   }
 
   const sizeClass = size === 'sm'
@@ -90,6 +101,7 @@ export default function AudioButton({ text, lang = 'de-DE', size = 'md', classNa
     <button
       onClick={(e) => { e.stopPropagation(); speak() }}
       title={t('listen')}
+      aria-label={t('listen')}
       className={`${sizeClass} rounded-full flex items-center justify-center transition-all shrink-0
         ${playing
           ? 'bg-green-600 text-white scale-110 shadow-lg shadow-green-200'

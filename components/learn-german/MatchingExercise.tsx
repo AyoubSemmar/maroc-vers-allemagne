@@ -28,7 +28,7 @@ export default function MatchingExercise({ pairs, submitted, onAnswer }: Props) 
     if (Object.keys(matched).length === pairs.length) {
       // Check all correct
       const allCorrect = Object.entries(matched).every(([li, ri]) => {
-        return pairs[Number(li)].right === shuffledRight[Number(ri)].right
+        return pairs.some((p) => p.left === pairs[Number(li)].left && p.right === shuffledRight[Number(ri)].right)
       })
       onAnswer(allCorrect)
     }
@@ -53,7 +53,8 @@ export default function MatchingExercise({ pairs, submitted, onAnswer }: Props) 
     const alreadyUsed = Object.values(matched).includes(ri)
     if (alreadyUsed) return
 
-    const isCorrect = pairs[selectedLeft].right === shuffledRight[ri].right
+    // Two cards may carry the same text: any of their partners is right.
+    const isCorrect = pairs.some((p) => p.left === pairs[selectedLeft].left && p.right === shuffledRight[ri].right)
 
     if (!isCorrect) {
       setWrongFlash(ri)

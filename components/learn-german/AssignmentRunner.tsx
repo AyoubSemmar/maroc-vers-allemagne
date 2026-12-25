@@ -138,7 +138,7 @@ export default function AssignmentRunner({
           {/* Hören: play the script, never show it */}
           {assignment.skill === 'hoeren' && assignment.content?.text && (
             <div className="bg-indigo-50 border border-indigo-100 rounded-xl p-4 flex items-center gap-3">
-              <AudioButton text={assignment.content.text} size="md" />
+              <AudioButton text={assignment.content.text} size="md" whole />
               <span className="text-sm text-indigo-900">{t('listenHint')}</span>
             </div>
           )}
@@ -148,9 +148,9 @@ export default function AssignmentRunner({
             <div className="bg-white border border-gray-200 rounded-xl p-4">
               <div className="flex items-center justify-between mb-2">
                 <span className="text-xs font-semibold text-gray-500">{t('textLabel')}</span>
-                <AudioButton text={assignment.content.text} size="sm" />
+                <AudioButton text={assignment.content.text} size="sm" whole />
               </div>
-              <p className="text-sm leading-relaxed text-gray-800 whitespace-pre-line" dir="ltr">{assignment.content.text}</p>
+              <p className="text-sm leading-relaxed text-gray-800 whitespace-pre-line" dir="ltr">{assignment.content.text.replace(/\\n/g, '\n')}</p>
             </div>
           )}
 

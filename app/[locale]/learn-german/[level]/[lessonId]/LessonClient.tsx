@@ -7,6 +7,7 @@ import { dirFor, type AppLocale } from '@/i18n/routing'
 import type { Lesson, Level, GrammarTable, VocabItem, Gender } from '@/lib/german-data/types'
 import { useProgress } from '@/lib/useProgress'
 import AudioButton from '@/components/learn-german/AudioButton'
+import { isRight } from '@/lib/learn-german/checkAnswer'
 import DragDropExercise from '@/components/learn-german/DragDropExercise'
 import MatchingExercise from '@/components/learn-german/MatchingExercise'
 import SpeakingExercise from '@/components/learn-german/SpeakingExercise'
@@ -308,9 +309,7 @@ export default function LessonClient({
       } else if (q.type === 'speaking') {
         correct++
       } else {
-        const ans = (answers[q.id] ?? '').trim().toLowerCase()
-        const expected = q.answer.trim().toLowerCase()
-        if (ans === expected) correct++
+        if (isRight(answers[q.id] ?? '', q)) correct++
       }
     }
     return Math.round((correct / questions.length) * 100)
@@ -584,7 +583,7 @@ export default function LessonClient({
             {questions.map((q, i) => {
               const selected = answers[q.id] ?? ''
               const isCorrect = submitted && q.type !== 'matching' && q.type !== 'speaking' &&
-                selected.trim().toLowerCase() === q.answer.trim().toLowerCase()
+                isRight(selected, q)
               const isWrong = submitted && q.type !== 'matching' && q.type !== 'speaking' && !isCorrect
 
               return (
@@ -614,7 +613,7 @@ export default function LessonClient({
                             'bg-pink-50 text-pink-600'}`}>
                           {questionTypeLabel(q.type)}
                         </span>
-                        {q.audioPrompt && <AudioButton text={q.audioPrompt} size="sm" />}
+                        {q.audioPrompt && <AudioButton text={q.audioPrompt} size="sm" whole />}
                       </div>
                       <p className="font-semibold text-gray-900 mt-1.5 text-sm leading-relaxed">
                         <BidiText text={q.question} />
@@ -678,7 +677,7 @@ export default function LessonClient({
                     <div className="mr-10">
                       <DragDropExercise
                         words={q.words}
-                        answer={q.answer}
+                        question={q}
                         submitted={submitted}
                         onCorrect={() => {}}
                         onAnswer={val => handleAnswer(q.id, val)}
