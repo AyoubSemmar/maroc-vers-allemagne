@@ -8,6 +8,14 @@ const count = (html, re) => new Set(html.match(re) || []).size
 const articles = (n) => (h) => count(h, /\/articles\/\d+/g) >= n || `only ${count(h, /\/articles\/\d+/g)} article links`
 const lessons = (h) => count(h, /\/learn-german\/a1\/a1-\d+/g) >= 10 || 'lesson links missing'
 
+/** Every phone-size photo on the page must exist (they are separate files, made when an article is added). */
+const photos = async (h) => {
+  const urls = [...new Set(h.match(/https:\/\/[^" ,]+\/article-images\/w\/[^" ,]+-480\.webp/g) || [])].slice(0, 40)
+  if (!urls.length) return 'no photos'
+  const bad = (await Promise.all(urls.map(async (u) => (await fetch(u, { method: 'HEAD', signal: AbortSignal.timeout(15000) })).ok))).filter((ok) => !ok).length
+  return !bad || `${bad} of ${urls.length} photos missing`
+}
+
 /** [path, extra check]. A check returns true or the problem in words. */
 const PAGES = [
   ...LOCALES.map((l) => [`/${l}`]),
@@ -22,6 +30,7 @@ const PAGES = [
   ['/en/tools/chancenkarte-calculator'], ['/en/tools/blue-card-salary-check'], ['/ar/tools/residence-date-calculator'], ['/en/tools/visa-interview-practice'], ['/en/tools/german-letters'], ['/en/search'], ['/en/tools/german-grade-calculator'],
   ['/en/articles/325'], ['/ar/articles/325'],
   ...['/en/jobs', '/ar/visa', '/tr/banking', '/fr/simcards', '/en/housing'].map((p) => [p, articles(5)]),
+  ['/en/articles?photos', photos], ['/en/visa?photos', photos],
   ['/en/universities'], ['/en/visa/ausbildung'], ['/en/login'],
 ]
 const FILES = [
@@ -46,7 +55,7 @@ async function check([path, extra], isPage) {
         if (!/<title>[^<]{5,}/.test(body)) problem = 'no title'
         else if (key) problem = `text key shown: ${key[0]}`
       }
-      if (!problem && extra) { const r = extra(body); if (r !== true) problem = r }
+      if (!problem && extra) { const r = await extra(body); if (r !== true) problem = r }
     } catch (e) { problem = e.name === 'TimeoutError' ? 'no answer in 20 s' : e.message }
     if (!problem) return null
     if (attempt === 2) return `${path}: ${problem}`
