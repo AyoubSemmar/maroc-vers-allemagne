@@ -6,7 +6,7 @@
       "order": 1,
       "grammar": {
         "title": "Nominalstil vs. Verbalstil",
-        "content": "The nominal style (Nominalstil) restructures a German sentence so that a verb which would otherwise sit in a subordinate clause becomes a noun derived from it, letting the whole subordinate clause collapse into a single noun phrase introduced by a preposition. Instead of Wenn man die Regeln nicht beachtet, gibt es Probleme (\"If the rules aren't observed, there are problems\"), you can say Bei Nichtbeachtung der Regeln gibt es Probleme — the subordinate clause disappears and is replaced by one noun, Nichtbeachtung.\n\nThis style is the backbone of formal, journalistic, scientific, and legal German. It gives a sentence brevity and objectivity by removing the impersonal subject man and shifting focus onto the action itself, treated as an abstract event rather than something someone does. Many languages already turn actions into things this way, using a verbal noun instead of a conjugated verb, so the underlying idea should feel familiar — what's new is the precise set of morphological rules German applies to build that noun.\n\nThe conversion follows three main patterns. First, the bare infinitive becomes a neuter noun simply by capitalizing it and adding the article das, with no change to the verb form: lesen becomes das Lesen (\"reading\"). Second, a feminine noun can be derived by adding the suffix **-ung** to the verb stem — the single most productive suffix in German — so prüfen becomes die Prüfung. Third, an agent noun is formed with **-er** for a male doer (der Lehrer) or **-erin** for a female doer. A handful of less regular suffixes also exist, such as -nis (Verständnis), -tum, and -heit, which simply have to be learned case by case.\n\nOnce formed, the noun is linked back into the main clause with a preposition signaling the temporal or causal relationship: bei, nach, vor, durch, and wegen are the most common, and each governs a specific case — usually dative with bei/nach/vor, genitive or dative with wegen/durch.\n\nThe most common mistake is keeping the full subordinate-clause structure — conjunction plus conjugated verb — and simply tacking a noun onto it, instead of deleting the conjugated verb entirely and replacing the whole clause with one noun doing the same job, which produces a doubled, unnatural sentence. A second frequent error is forgetting the gender of the derived noun, since a noun formed with -ung does not necessarily share the gender of a das + infinitive noun.",
+        "content": "The nominal style (Nominalstil) restructures a German sentence so that a verb which would otherwise sit in a subordinate clause becomes a noun derived from it, letting the whole subordinate clause collapse into a single noun phrase introduced by a preposition. Instead of Wenn man die Regeln nicht beachtet, gibt es Probleme (\"If the rules aren't observed, there are problems\"), you can say Bei Nichtbeachtung der Regeln gibt es Probleme — the subordinate clause disappears and is replaced by one noun, Nichtbeachtung.\n\nThis style is the backbone of formal, journalistic, scientific, and legal German. It gives a sentence brevity and objectivity by removing the impersonal subject man and shifting focus onto the action itself, treated as an abstract event rather than something someone does. Many languages already turn actions into things this way, using a verbal noun instead of a conjugated verb, so the underlying idea should feel familiar — what's new is the precise set of morphological rules German applies to build that noun.\n\nThe conversion follows three main patterns. First, the bare infinitive becomes a neuter noun simply by capitalizing it and adding the article das, with no change to the verb form: lesen becomes das Lesen (\"reading\"). Second, a feminine noun can be derived by adding the suffix **-ung** to the verb stem — the single most productive suffix in German — so prüfen becomes die Prüfung. Third, an agent noun is formed with **-er** for a male doer (der Lehrer) or **-erin** for a female doer. A handful of less regular suffixes also exist, such as -nis (Verständnis), -tum, and -heit, which simply have to be learned case by case.\n\nOnce formed, the noun is linked back into the main clause with a preposition signaling the temporal or causal relationship: bei, nach, vor, durch, and wegen are the most common, and each governs a specific case — dative with bei, nach and vor in expressions like these, accusative with durch, and genitive with wegen (dative in everyday speech).\n\nThe most common mistake is keeping the full subordinate-clause structure — conjunction plus conjugated verb — and simply tacking a noun onto it, instead of deleting the conjugated verb entirely and replacing the whole clause with one noun doing the same job, which produces a doubled, unnatural sentence. A second frequent error is forgetting the gender of the derived noun, since a noun formed with -ung is always feminine, while a das + infinitive noun is always neuter.",
         "tables": [
           {
             "title": "Turning Verbs into Nouns",
@@ -118,7 +118,7 @@
         ],
         "rules": [
           {
-            "rule": "das + Infinitiv = neutral noun",
+            "rule": "das + Infinitiv = neuter noun",
             "example": "Das Lesen macht Spaß.",
             "translation": "Reading is fun."
           },
@@ -404,7 +404,7 @@
           {
             "id": "b2-01-q3",
             "type": "fill-blank",
-            "question": "Bei ___ Regen bleiben wir zu Hause. (case)",
+            "question": "___ Regen bleiben wir zu Hause. (in case of)",
             "answer": "Bei"
           },
           {
@@ -474,7 +474,7 @@
               "der Verstehen",
               "das Verständnis",
               "die Versteht",
-              "das Verstehen"
+              "die Verstehung"
             ],
             "answer": "das Verständnis"
           },
@@ -511,7 +511,7 @@
             "options": [
               "die Untersuchung",
               "der Untersuch",
-              "das Untersuchen",
+              "das Untersuch",
               "die Untersuche"
             ],
             "answer": "die Untersuchung"
@@ -519,7 +519,7 @@
           {
             "id": "b2-01-q13",
             "type": "fill-blank",
-            "question": "Fill in: \"Die ___ der Preise ist hoch.\" (the rise)",
+            "question": "Fill in: \"Die ___ der Preise überrascht viele Kunden.\" (the rise)",
             "answer": "Erhöhung",
             "hint": "erhöhen → die Erhöhung"
           },
@@ -628,7 +628,7 @@
       "order": 2,
       "grammar": {
         "title": "der lesende Mann / das gelesene Buch",
-        "content": "In German, an entire relative clause such as \"the man who is reading\" can be compressed into a single adjective placed directly before the noun, using one of two verb-derived forms: **Partizip I** and **Partizip II**. This corresponds functionally to the active and passive participle: Partizip I behaves like an active participle (the reading man, the sleeping child, the crying woman), while Partizip II behaves like a passive one (the read book, the opened door, the cooked meal). The basic idea — a verb form doing an adjective's job — is familiar from many languages; what has to be learned from scratch is the specific German morphology and the exact conditions each form requires.\n\nPartizip I is formed by adding the suffix **-end** to the infinitive stem, with no other change: lesen becomes lesend, schlafen becomes schlafend. It always describes an ongoing, active process — the noun it modifies is the one actually performing the action at that moment: der lesende Mann is the man who is reading right now, not a man who read or will read.\n\nPartizip II is the same past-participle form used in the Perfekt tense (gelesen, geöffnet, gekocht). Used as an adjective, it usually signals a completed action, and with most transitive verbs it carries a passive sense: das gelesene Buch is the book that was read (that has been read), not the book that reads. With intransitive verbs of motion or change of state that form their Perfekt with sein — fallen, ankommen, aufwachen — Partizip II carries no passive meaning at all, only an active, completed one: der gefallene Baum is the tree that has fallen, not a tree that someone felled.\n\nGrammatically, both forms behave exactly like any ordinary attributive adjective: they take the standard adjective-ending pattern according to the noun's gender, number, and case, and according to whether a definite article, indefinite article, or no article precedes them — following the same rules as klein or groß.\n\nThe most common mistake is assuming Partizip II always signals a passive meaning, leading learners to misread der gefallene Mann as \"the man who was made to fall\" instead of \"the man who fell,\" forgetting that intransitive verbs have no passive at all. A second frequent error is forgetting the adjective ending after the participle, producing mit dem lesend Mann instead of the correct mit dem lesenden Mann.",
+        "content": "In German, an entire relative clause such as \"the man who is reading\" can be compressed into a single adjective placed directly before the noun, using one of two verb-derived forms: **Partizip I** and **Partizip II**. This corresponds functionally to the active and passive participle: Partizip I behaves like an active participle (the reading man, the sleeping child, the crying woman), while Partizip II behaves like a passive one (the read book, the opened door, the cooked meal). The basic idea — a verb form doing an adjective's job — is familiar from many languages; what has to be learned from scratch is the specific German morphology and the exact conditions each form requires.\n\nPartizip I is formed by adding **-d** to the infinitive, with no other change: lesen becomes lesend, schlafen becomes schlafend, lächeln becomes lächelnd. It always describes an ongoing, active process — the noun it modifies is the one performing the action at the same time as the main verb, whatever its tense: in Der lesende Mann bemerkte mich nicht (\"The reading man did not notice me\"), the man was reading at that very moment.\n\nPartizip II is the same past-participle form used in the Perfekt tense (gelesen, geöffnet, gekocht). Used as an adjective, it usually signals a completed action, and with most transitive verbs it carries a passive sense: das gelesene Buch is the book that was read (that has been read), not the book that reads. With intransitive verbs of motion or change of state that form their Perfekt with sein — fallen, ankommen, aufwachen — Partizip II carries no passive meaning at all, only an active, completed one: der gefallene Baum is the tree that has fallen, not a tree that someone felled.\n\nGrammatically, both forms behave exactly like any ordinary attributive adjective: they take the standard adjective-ending pattern according to the noun's gender, number, and case, and according to whether a definite article, indefinite article, or no article precedes them — following the same rules as klein or groß.\n\nThe most common mistake is assuming Partizip II always signals a passive meaning, leading learners to misread der gefallene Mann as \"the man who was made to fall\" instead of \"the man who fell,\" forgetting that verbs like fallen, which form their Perfekt with sein, have no passive meaning here. A second frequent error is forgetting the adjective ending after the participle, producing mit dem lesend Mann instead of the correct mit dem lesenden Mann.",
         "tables": [
           {
             "title": "Partizip I vs Partizip II",
@@ -643,7 +643,7 @@
               {
                 "cells": [
                   "Partizip I",
-                  "verb + end",
+                  "infinitive + d",
                   "ongoing action (active)",
                   "der singende Mann"
                 ],
@@ -754,7 +754,7 @@
         },
         {
           "german": "wachen",
-          "arabic": "to wake / to guard",
+          "arabic": "to be awake / to keep watch",
           "type": "verb"
         },
         {
@@ -868,7 +868,7 @@
         },
         {
           "german": "aufgeweckt",
-          "arabic": "awake / bright",
+          "arabic": "bright, alert",
           "type": "adjective"
         },
         {
@@ -1109,7 +1109,7 @@
             "id": "b2-02-q17",
             "type": "speaking",
             "question": "Say: \"You shouldn't wake the sleeping child\"",
-            "answer": "Das schlafende Kind soll man nicht wecken"
+            "answer": "Das schlafende Kind sollte man nicht wecken"
           },
           {
             "id": "b2-02-q18",
@@ -1154,7 +1154,7 @@
       "order": 3,
       "grammar": {
         "title": "Expressing Purpose",
-        "content": "To express the purpose or goal behind an action — answering \"why\" in the sense of \"in order to achieve what,\" rather than \"because of what\" — German uses two structures that are grammatically distinct, and the choice between them is not stylistic but strictly rule-governed: it depends on whether the subject of the main clause is the same person who will achieve the goal, or whether the goal concerns someone else.\n\nWhen the subject is the same in both parts of the sentence, German uses **um ... zu** + infinitive, a construction with no subject and no conjugated verb in its second part — it simply ends in the infinitive preceded by zu: Ich lerne Deutsch, um in Deutschland zu arbeiten (\"I'm learning German in order to work in Germany\") — the same person is learning and will be working.\n\nWhen the subject differs, a full subordinate clause introduced by **damit** is required, complete with its own subject and a conjugated verb pushed to the end, as in every German subordinate clause: Ich spreche langsam, damit du mich verstehst (\"I speak slowly so that you understand me\") — I am the one speaking, but the understanding happens to you.\n\nThis strict split based on subject identity has no equivalent in many languages, where a single connector (\"so that,\" \"in order to\") covers both cases regardless of who the subjects are. German instead forces a complete change of sentence structure depending on the subject, which is exactly why this distinction trips learners up so often.\n\nIt also helps to separate the goal of an action from its cause: weil and denn answer \"why did this happen,\" the reason that triggered it, while um...zu and damit answer \"what is this aimed at,\" the desired future outcome. Ich lerne, weil ich muss means \"I'm learning because I have to\" (cause), while Ich lerne, um zu bestehen means \"I'm learning in order to pass\" (goal).\n\nThe most common mistake is using um...zu despite the subjects being different, producing an ungrammatical sentence like Ich lerne, um meine Eltern stolz zu sein — wrong, because the pride belongs to the parents, not the learner; the correct form is damit meine Eltern stolz sind. A second frequent error is forgetting zu before the infinitive at the end of an um-clause, or misplacing the verb inside a damit-clause instead of pushing it to the end.",
+        "content": "To express the purpose or goal behind an action — answering \"why\" in the sense of \"in order to achieve what,\" rather than \"because of what\" — German uses two structures that are grammatically distinct, and the choice between them depends mainly on the subject: is the subject of the main clause the same person who will achieve the goal, or does the goal concern someone else?\n\nWhen the subject is the same in both parts of the sentence, German normally uses **um ... zu** + infinitive, a construction with no subject and no conjugated verb in its second part — it simply ends in the infinitive preceded by zu: Ich lerne Deutsch, um in Deutschland zu arbeiten (\"I'm learning German in order to work in Germany\") — the same person is learning and will be working. A damit clause is also correct with the same subject (Ich lerne viel, damit ich die Prüfung bestehe), but um ... zu is shorter and more usual.\n\nWhen the subject differs, a full subordinate clause introduced by **damit** is required, complete with its own subject and a conjugated verb pushed to the end, as in every German subordinate clause: Ich spreche langsam, damit du mich verstehst (\"I speak slowly so that you understand me\") — I am the one speaking, but the understanding happens to you.\n\nIn many languages a single connector covers both cases regardless of who the subjects are. In German, um ... zu is only possible when the subject stays the same; as soon as the subject changes, you need a full damit clause, which is exactly why this distinction trips learners up so often.\n\nIt also helps to separate the goal of an action from its cause: weil and denn answer \"why did this happen,\" the reason that triggered it, while um...zu and damit answer \"what is this aimed at,\" the desired future outcome. Ich lerne, weil ich muss means \"I'm learning because I have to\" (cause), while Ich lerne, um zu bestehen means \"I'm learning in order to pass\" (goal).\n\nThe most common mistake is using um...zu despite the subjects being different, producing an ungrammatical sentence like Ich lerne, um meine Eltern stolz zu sein — wrong, because the pride belongs to the parents, not the learner; the correct form is damit meine Eltern stolz sind. A second frequent error is forgetting zu before the infinitive at the end of an um-clause, or misplacing the verb inside a damit-clause instead of pushing it to the end.",
         "tables": [
           {
             "title": "um...zu vs damit",
@@ -1168,7 +1168,7 @@
               {
                 "cells": [
                   "um ... zu",
-                  "Same subject",
+                  "Same subject only",
                   "Infinitiv at the end"
                 ],
                 "highlight": true
@@ -1176,7 +1176,7 @@
               {
                 "cells": [
                   "damit",
-                  "Different subject",
+                  "Different subject (possible with the same subject too)",
                   "Conjugated at the end"
                 ]
               }
@@ -1215,7 +1215,7 @@
             "translation": "I go to the doctor to get healthy."
           },
           {
-            "rule": "damit + Nebensatz (different subject)",
+            "rule": "damit + Nebensatz (necessary with a different subject)",
             "example": "Ich lerne, damit meine Eltern stolz sind.",
             "translation": "I study so that my parents are proud."
           },
@@ -1459,12 +1459,12 @@
             "type": "multiple-choice",
             "question": "I speak slowly so that you understand me:",
             "options": [
-              "Ich spreche langsam, um du verstehst",
-              "Ich spreche langsam, damit du verstehst",
-              "Ich spreche langsam weil du verstehst",
+              "Ich spreche langsam, um du mich verstehst",
+              "Ich spreche langsam, damit du mich verstehst",
+              "Ich spreche langsam, weil du mich verstehst",
               "Ich spreche langsam, um zu verstehen"
             ],
-            "answer": "Ich spreche langsam, damit du verstehst"
+            "answer": "Ich spreche langsam, damit du mich verstehst"
           },
           {
             "id": "b2-03-q3",
@@ -1574,7 +1574,7 @@
           {
             "id": "b2-03-q12",
             "type": "multiple-choice",
-            "question": "When to use damit instead of um zu?",
+            "question": "When do you have to use damit and not um ... zu?",
             "options": [
               "always same subject",
               "different subject",
@@ -1612,8 +1612,8 @@
                 "right": "der Plan"
               },
               {
-                "left": "erfolgen",
-                "right": "der Erfolg"
+                "left": "beabsichtigen",
+                "right": "die Absicht"
               },
               {
                 "left": "sich bemühen",
@@ -1624,8 +1624,8 @@
                 "right": "die Investition"
               },
               {
-                "left": "ziehen",
-                "right": "das Ziel (verwandt)"
+                "left": "zielen",
+                "right": "das Ziel"
               }
             ],
             "answer": "matched"
@@ -1913,10 +1913,10 @@
           "gender": "die"
         },
         {
-          "german": "der Verdacht",
-          "arabic": "the suspicion",
+          "german": "die Gewissheit",
+          "arabic": "the certainty",
           "type": "noun",
-          "gender": "der"
+          "gender": "die"
         },
         {
           "german": "die Tatsache",
@@ -2225,7 +2225,7 @@
       "order": 5,
       "grammar": {
         "title": "Passiv + können/müssen/sollen",
-        "content": "You already know how the passive voice (Passiv) is built with the auxiliary werden, and how modal verbs work on their own. At this level you learn how these two structures combine into a single construction expressing obligation, possibility, or permission in a sentence with no personal subject — the dominant style of formal German. Laws, instructions, forms, and official announcements are almost all written this way, because it removes the impersonal subject man from the sentence and puts the entire focus on the thing that needs to be done.\n\nGrammatically, the modal verb remains the one that is conjugated for subject and tense and that occupies the second position in the main clause, exactly as usual. But instead of being followed directly by the main verb's infinitive, as in the active voice, it is followed by a two-part construction pushed to the very end of the sentence: the Partizip II of the main verb, followed by werden in its infinitive form (not conjugated). The active sentence Man muss das Formular ausfüllen becomes Das Formular muss ausgefüllt werden, where the object das Formular becomes the grammatical subject, while ausgefüllt and werden move together to the end of the clause.\n\nIn other tenses, only the modal verb's conjugation changes — for example, in the Präteritum, Das Formular musste ausgefüllt werden — while the final ausgefüllt werden stays fixed across almost every tense, since tense is carried entirely by the modal verb.\n\nThere are also three shorter alternatives that convey the same meaning without an explicit Passiv, all very common in official texts: **sein + zu + infinitive**, where Das Formular ist auszufüllen means exactly the same as muss ausgefüllt werden; **sich lassen + infinitive**, which expresses possibility, so Das lässt sich machen means kann gemacht werden; and adjectives derived with the suffix **-bar**, which convey capability, such as lesbar, \"readable,\" meaning \"can be read.\"\n\nThe most common mistake is using sein instead of werden in this construction, confusing it with the Zustandspassiv, which describes a resulting state rather than an action. Another frequent error is forgetting to push the Partizip II and werden together to the end of the sentence, leaving them instead in the position where the main verb would go in an active sentence.",
+        "content": "You already know how the passive voice (Passiv) is built with the auxiliary werden, and how modal verbs work on their own. At this level you learn how these two structures combine into a single construction expressing obligation, possibility, or permission in a sentence with no personal subject — the dominant style of formal German. Laws, instructions, forms, and official announcements are almost all written this way, because it removes the impersonal subject man from the sentence and puts the entire focus on the thing that needs to be done.\n\nGrammatically, the modal verb remains the one that is conjugated for subject and tense and that occupies the second position in the main clause, exactly as usual. But instead of being followed directly by the main verb's infinitive, as in the active voice, it is followed by a two-part construction pushed to the very end of the sentence: the Partizip II of the main verb, followed by werden in its infinitive form (not conjugated). The active sentence Man muss das Formular ausfüllen becomes Das Formular muss ausgefüllt werden, where the object das Formular becomes the grammatical subject, while ausgefüllt and werden move together to the end of the clause.\n\nIn other tenses, only the modal verb's conjugation changes — for example, in the Präteritum, Das Formular musste ausgefüllt werden — while the final ausgefüllt werden stays fixed across almost every tense, since tense is carried entirely by the modal verb.\n\nThere are also three shorter alternatives that convey the same meaning without an explicit Passiv, all very common in official texts: **sein + zu + infinitive**, where Das Formular ist auszufüllen means muss ausgefüllt werden, while in other contexts the same form means kann (Das ist leicht zu lesen, \"That is easy to read\"); **sich lassen + infinitive**, which expresses possibility, so Das lässt sich machen means kann gemacht werden; and adjectives derived with the suffix **-bar**, which convey capability, such as lesbar, \"readable,\" meaning \"can be read.\"\n\nThe most common mistake is using sein instead of werden in this construction, confusing it with the Zustandspassiv, which describes a resulting state rather than an action. Another frequent error is forgetting to push the Partizip II and werden together to the end of the sentence, leaving them instead in the position where the main verb would go in an active sentence.",
         "tables": [
           {
             "title": "Passiv mit Modalverben",
@@ -2261,7 +2261,7 @@
               {
                 "cells": [
                   "dürfen",
-                  "Man darf es nicht",
+                  "Man darf es nicht machen",
                   "Es darf nicht gemacht werden"
                 ]
               }
@@ -2327,7 +2327,7 @@
           "Dieses Wort ist leicht lesbar. — This word is easy to read.",
           "Der Text musste bis morgen geschrieben werden. — The text had to be written by tomorrow."
         ],
-        "tip": "In German laws and instructions, Passiv + Modalverben is the most common pattern — master it to understand official documents."
+        "tip": "In German instructions, house rules and official letters, Passiv + Modalverben is very common — master it to understand official documents."
       },
       "vocabulary": [
         {
@@ -2671,7 +2671,7 @@
             "type": "multiple-choice",
             "question": "Meaning of \"Das ist machbar\":",
             "options": [
-              "mussbar",
+              "muss gemacht werden",
               "kann gemacht werden",
               "wird gemacht",
               "gemacht"
@@ -2733,7 +2733,7 @@
           {
             "id": "b2-05-q19",
             "type": "multiple-choice",
-            "question": "In formal laws, most used form:",
+            "question": "Which form is typical of official instructions that do not name a person?",
             "options": [
               "Aktiv",
               "Passiv + Modalverb",
@@ -2763,7 +2763,7 @@
       "order": 6,
       "grammar": {
         "title": "warten auf, denken an, sprechen über",
-        "content": "A large number of German verbs cannot stand with a direct object alone; they require a specific preposition that attaches to them permanently, forming a single lexical unit where the verb and preposition cannot be separated or swapped for a near-synonym. This pattern is called **Verben mit Präpositionen** (verbs with fixed prepositions), and the element they introduce is known grammatically as a **Präpositionalobjekt** — a prepositional object that completes the verb's meaning.\n\nThe key point is that the choice of preposition is not logical or predictable from the verb's general meaning; it is an arbitrary property of each verb that must be memorized along with the verb itself. warten (to wait) takes auf, while denken (to think) takes an, even though the two verbs are conceptually close. Matters get more complex because the preposition also fixes a specific case, such as warten auf plus accusative or teilnehmen an plus dative. This case assignment has nothing to do with the usual two-way (Wechselpräpositionen) logic of static location versus movement; it is simply locked to the verb regardless of context.\n\nWhen the prepositional object is a person, ordinary pronouns follow the preposition, as in warten auf ihn. When it is a thing, an idea, or an entire clause, German avoids saying auf es and instead uses a **da-compound**: darauf, daran, darüber, and so on. The same logic applies to questions about non-human objects, using **wo-compounds** such as Woran denkst du?\n\nLearners often assume that translating the verb literally from their own language is enough to guess the right preposition, since many languages also pair certain verbs with fixed prepositions. This overlap is coincidental rather than systematic, and relying on it produces recurring errors such as denken über instead of denken an. The single most common mistake is forgetting to use da-/wo- with things and simply using the pronoun es after the preposition instead — a construction standard German does not accept.",
+        "content": "A large number of German verbs cannot stand with a direct object alone; they require a specific preposition that attaches to them permanently, forming a single lexical unit where the verb and preposition cannot be separated or swapped for a near-synonym. This pattern is called **Verben mit Präpositionen** (verbs with fixed prepositions), and the element they introduce is known grammatically as a **Präpositionalobjekt** — a prepositional object that completes the verb's meaning.\n\nThe key point is that the choice of preposition is not logical or predictable from the verb's general meaning; it is an arbitrary property of each verb that must be memorized along with the verb itself. warten (to wait) takes auf, while denken (to think) takes an, and nothing in the meaning of the two verbs explains why. Matters get more complex because the preposition also fixes a specific case, such as warten auf plus accusative or teilnehmen an plus dative. This case assignment has nothing to do with the usual two-way (Wechselpräpositionen) logic of static location versus movement; it is simply locked to the verb regardless of context.\n\nWhen the prepositional object is a person, ordinary pronouns follow the preposition, as in warten auf ihn. When it is a thing, an idea, or an entire clause, German avoids saying auf es and instead uses a **da-compound**: darauf, daran, darüber, and so on. The same logic applies to questions about non-human objects, using **wo-compounds** such as Woran denkst du?\n\nLearners often assume that translating the verb literally from their own language is enough to guess the right preposition, since many languages also pair certain verbs with fixed prepositions. This overlap is coincidental rather than systematic, and relying on it produces recurring errors such as warten für instead of warten auf. The single most common mistake is forgetting to use da-/wo- with things and simply using the pronoun es after the preposition instead — a construction standard German does not accept.",
         "tables": [
           {
             "title": "Most Important Verbs with Prepositions",
@@ -3088,8 +3088,8 @@
           "type": "verb"
         },
         {
-          "german": "sich gewöhnen an",
-          "arabic": "to get used to",
+          "german": "abhängen von",
+          "arabic": "to depend on",
           "type": "verb"
         },
         {
@@ -3236,7 +3236,7 @@
             "options": [
               "unter + Dat",
               "auf + Akk",
-              "an + Dat",
+              "mit + Dat",
               "für + Akk"
             ],
             "answer": "unter + Dat"
@@ -3352,7 +3352,7 @@
       "order": 7,
       "grammar": {
         "title": "stolz auf, verliebt in, zufrieden mit",
-        "content": "Just like verbs, a large group of German adjectives carry a fixed preposition that is structurally bound to them and does not change; it cannot be chosen by logic or direct translation, but must be memorized together with the adjective as a single unit. This pattern is called **Adjektive mit Präpositionen**, and it appears most often in constructions of the type sein + adjective + preposition, where the adjective describes an emotional state or attitude toward a specific person or thing named afterward through the preposition.\n\nFor example, stolz auf (proud of) requires auf with the accusative, zufrieden mit (satisfied with) requires mit with the dative, and verliebt in (in love with) requires in with the accusative. There is no phonetic or semantic rule explaining why the language settled on one preposition rather than another for a given adjective; the assignment is as arbitrary as prepositional choices often are, where near-synonymous expressions can take different prepositions without a strict underlying logic.\n\nIn practice, these adjectives most often follow the verb sein, with the preposition placed directly after the adjective and the noun or pronoun following in the case the preposition requires: Ich bin stolz auf dich. When what follows the preposition is an entire clause rather than a noun, the same da-/wo- compounds used with verbs come into play: Ich bin stolz darauf, dass ich es geschafft habe (I am proud that I managed it), rather than placing a full clause directly after the preposition.\n\nCertain semantic groupings help with memorization: auf and über often pair with emotions such as pride, anger, sadness, and joy; mit and von tend to mark relationships of dependence and satisfaction; an and für relate to interest and capability. These groupings are memory aids, not strict rules.\n\nThe most common mistake among learners is carrying over a preposition from their native language or from English, producing errors like stolz von instead of stolz auf, or forgetting to adjust the noun's case to match what the preposition demands, using accusative where dative is required or vice versa. The only reliable solution is to memorize each adjective together with its preposition and case as one inseparable unit, exactly as one memorizes vocabulary.",
+        "content": "Just like verbs, a large group of German adjectives carry a fixed preposition that is structurally bound to them and does not change; it cannot be chosen by logic or direct translation, but must be memorized together with the adjective as a single unit. This pattern is called **Adjektive mit Präpositionen**, and it appears most often in constructions of the type sein + adjective + preposition, where the adjective describes an emotional state or attitude toward a specific person or thing named afterward through the preposition.\n\nFor example, stolz auf (proud of) requires auf with the accusative, zufrieden mit (satisfied with) requires mit with the dative, and verliebt in (in love with) requires in with the accusative. There is no phonetic or semantic rule explaining why the language settled on one preposition rather than another for a given adjective; the assignment is as arbitrary as prepositional choices often are, where near-synonymous expressions can take different prepositions without a strict underlying logic.\n\nIn practice, these adjectives most often follow the verb sein, with the preposition placed directly after the adjective and the noun or pronoun following in the case the preposition requires: Ich bin stolz auf dich. When what follows the preposition is an entire clause rather than a noun, the same da-/wo- compounds used with verbs come into play: Ich bin stolz darauf, dass ich es geschafft habe (I am proud that I managed it), rather than placing a full clause directly after the preposition.\n\nCertain semantic groupings help with memorization: auf and über often pair with emotions such as pride, anger, sadness, and joy; mit and von tend to mark relationships of dependence and satisfaction; an often goes with interest (interessiert an) and für with responsibility (verantwortlich für). These groupings are memory aids, not strict rules.\n\nThe most common mistake among learners is carrying over a preposition from their native language or from English, producing errors like stolz von instead of stolz auf, or forgetting to adjust the noun's case to match what the preposition demands, using accusative where dative is required or vice versa. The only reliable solution is to memorize each adjective together with its preposition and case as one inseparable unit, exactly as one memorizes vocabulary.",
         "tables": [
           {
             "title": "Most Important Adjectives with Prepositions",
@@ -3784,7 +3784,7 @@
           {
             "id": "b2-07-q12",
             "type": "multiple-choice",
-            "question": "\"Ich bin abhängig ___ Internet.\"",
+            "question": "\"Ich bin abhängig ___ meinem Handy.\"",
             "options": [
               "für",
               "mit",
@@ -3874,7 +3874,7 @@
             "type": "multiple-choice",
             "question": "\"bereit\" takes:",
             "options": [
-              "für + Akk",
+              "an + Dat",
               "zu + Dat",
               "mit + Dat",
               "auf + Akk"
@@ -3905,7 +3905,7 @@
       "order": 8,
       "grammar": {
         "title": "Advanced Connectors",
-        "content": "Once the basic connectors like weil, aber, and dass are second nature, B2 introduces a set of more precise connectors that express complex logical relationships — proportional result, substitution, and hypothetical comparison — relationships that simple connectors cannot capture, and that mark a genuinely sophisticated style in formal writing and speech.\n\nsodass, and its expanded form so...dass, expresses a direct result flowing from a cause stated in the first clause. The difference between them is that sodass links two full clauses as a single subordinating connector that pushes the verb to the end of the clause, while so...dass splits across an adjective or adverb in the first clause and dass in the second, giving stronger emphasis to the intensity of the cause itself, as in Es ist so kalt, dass ich friere (It's so cold that I'm freezing).\n\nThe pairing **je...desto** (or je...umso) is unique in describing direct proportionality between two variables — a change in one brings a matching change in the other. Grammatically, both je and desto must be followed immediately by the comparative form of the adjective or adverb. The verb goes to the end of the first clause after je, since it behaves as a subordinating connector, while it comes directly after desto in the second clause, which behaves like a main clause: Je mehr du lernst, desto besser wirst du (The more you learn, the better you get).\n\nanstatt...zu and statt...zu express a rejected alternative in favor of the action actually chosen, used with a zu-infinitive when both clauses share the same subject, while ohne...zu expresses the absence of an expected accompanying action. als ob and als wenn introduce an unreal, hypothetical comparison, and for that reason always require **Konjunktiv II** afterward, as in Er tut, als ob er krank wäre (He acts as if he were sick) — even though he is not. This obligatory subjunctive is what sets als ob apart from the other connectors in this lesson.\n\nThe most common mistake is treating je and desto identically for verb placement, pushing the verb to the end of both clauses, when the rule actually requires two different treatments: subordinate word order after je, main-clause word order after desto.",
+        "content": "Once the basic connectors like weil, aber, and dass are second nature, B2 introduces a set of more precise connectors that express complex logical relationships — proportional result, substitution, and hypothetical comparison — relationships that simple connectors cannot capture, and that mark a genuinely sophisticated style in formal writing and speech.\n\nsodass, and its expanded form so...dass, expresses a direct result flowing from a cause stated in the first clause. The difference between them is that sodass links two full clauses as a single subordinating connector that pushes the verb to the end of the clause, while so...dass splits across an adjective or adverb in the first clause and dass in the second, giving stronger emphasis to the intensity of the cause itself, as in Es ist so kalt, dass ich friere (It's so cold that I'm freezing).\n\nThe pairing **je...desto** (or je...umso) is unique in describing direct proportionality between two variables — a change in one brings a matching change in the other. Grammatically, both je and desto must be followed immediately by the comparative form of the adjective or adverb. The verb goes to the end of the first clause after je, since it behaves as a subordinating connector, while in the second clause, which behaves like a main clause, it comes directly after desto + comparative: Je mehr du lernst, desto besser wirst du (The more you learn, the better you get).\n\nanstatt...zu and statt...zu express a rejected alternative in favor of the action actually chosen, used with a zu-infinitive when both clauses share the same subject, while ohne...zu expresses the absence of an expected accompanying action. als ob and als wenn introduce an unreal, hypothetical comparison, and for that reason normally take **Konjunktiv II**, as in Er tut, als ob er krank wäre (He acts as if he were sick) — even though he is not. Konjunktiv I (als ob er krank sei) is also correct in formal writing, and the indicative is common in everyday speech. This use of the subjunctive is what sets als ob apart from the other connectors in this lesson.\n\nThe most common mistake is treating je and desto identically for verb placement, pushing the verb to the end of both clauses, when the rule actually requires two different treatments: subordinate word order after je, main-clause word order after desto.",
         "tables": [
           {
             "title": "Konnektoren B2",
@@ -4138,7 +4138,7 @@
           "type": "conjunction"
         },
         {
-          "german": "sobald wie möglich",
+          "german": "so bald wie möglich",
           "arabic": "as soon as possible",
           "type": "phrase"
         },
@@ -4226,17 +4226,17 @@
           {
             "id": "b2-08-q6",
             "type": "drag-drop",
-            "question": "Arrange: [zu / sagen / Er / Wort / ein / ohne / ging]",
+            "question": "Arrange: [zu / sagen / Er / Wort / ein / ohne / ging,]",
             "words": [
               "Er",
-              "ging",
+              "ging,",
               "ohne",
               "ein",
               "Wort",
               "zu",
               "sagen"
             ],
-            "answer": "Er ging ohne ein Wort zu sagen"
+            "answer": "Er ging, ohne ein Wort zu sagen"
           },
           {
             "id": "b2-08-q7",
@@ -4267,10 +4267,10 @@
             "type": "multiple-choice",
             "question": "Ich lerne, ___ ich lese.",
             "options": [
-              "damit",
+              "ohne",
               "um",
               "indem",
-              "weil"
+              "statt"
             ],
             "answer": "indem"
           },
@@ -4303,10 +4303,10 @@
           {
             "id": "b2-08-q12",
             "type": "multiple-choice",
-            "question": "After \"als ob\" which mood?",
+            "question": "Which mood normally follows \"als ob\"?",
             "options": [
               "Indikativ",
-              "Konjunktiv I",
+              "Infinitiv",
               "Konjunktiv II",
               "Imperativ"
             ],
@@ -4426,7 +4426,7 @@
       "order": 9,
       "grammar": {
         "title": "Advanced Professional Language",
-        "content": "This lesson does not introduce a single grammar rule so much as open the door to an entirely new register: the formal language of the German professional world. Even with solid B1 German, you will discover that the workplace — meetings, reports, salary negotiations, official emails — is not run on the same sentences you use at the market or with friends. German draws an unusually sharp line between Alltagssprache (everyday language) and Berufssprache (professional language); the divide is often sharper than the boundary between casual and formal registers you may be used to, because formal German relies on genuinely different grammatical structures, not merely more elevated vocabulary.\n\nWhy does this matter specifically at B2? Because this is the level at which you are expected to function professionally in Germany, and the Goethe B2 exam directly tests your ability to write a formal email and follow a workplace meeting discussion. Formal register rests on three pillars: first, **Nominalstil** — turning verbs into nouns to make a sentence denser and more official (instead of \"wir arbeiten zusammen,\" you say \"die Zusammenarbeit\"); second, the **Passiv**, used in reports to remove the personal agent and focus on the event itself (\"das Projekt wird geleitet\" rather than naming who leads it); and third, **Konjunktiv II** for softening requests and suggestions (\"Ich würde vorschlagen...\" instead of a blunt command).\n\nOne technical point worth memorizing carefully: many workplace verbs and adjectives are bound to a fixed preposition and case that cannot be guessed from meaning alone — they must be learned as a single unit, such as **verantwortlich für** (not von), **sich bewerben um** (not an), or **leiten**, which takes a direct accusative object with no preposition at all.\n\nA common mistake is carrying over a lower degree of directness from everyday speech, producing \"Ich will\" (a blunt \"I want\") where the context calls for \"Ich möchte\" or \"Ich würde gerne,\" or dropping the fixed preposition attached to a verb and saying \"verantwortlich von die Kunden\" instead of \"verantwortlich für die Kunden\" — a small slip that immediately signals to a German listener that the verb was never learned as a complete unit with its preposition.",
+        "content": "This lesson does not introduce a single grammar rule so much as open the door to an entirely new register: the formal language of the German professional world. Even with solid B1 German, you will discover that the workplace — meetings, reports, salary negotiations, official emails — is not run on the same sentences you use at the market or with friends. German draws an unusually sharp line between Alltagssprache (everyday language) and Berufssprache (professional language); the divide is often sharper than the boundary between casual and formal registers you may be used to, because formal German relies on genuinely different grammatical structures, not merely more elevated vocabulary.\n\nWhy does this matter specifically at B2? Because this is the level at which you are expected to function professionally in Germany, and the Goethe B2 exam directly tests your ability to write a formal email and follow a workplace meeting discussion. Formal register rests on three pillars: first, **Nominalstil** — turning verbs into nouns to make a sentence denser and more official (instead of \"wir arbeiten zusammen,\" you say \"die Zusammenarbeit\"); second, the **Passiv**, used in reports to remove the personal agent and focus on the event itself (\"das Projekt wird geleitet\" rather than naming who leads it); and third, **Konjunktiv II** for softening requests and suggestions (\"Ich würde vorschlagen...\" instead of a blunt command).\n\nOne technical point worth memorizing carefully: many workplace verbs and adjectives are bound to a fixed preposition and case that cannot be guessed from meaning alone — they must be learned as a single unit, such as **verantwortlich für** (not von), **sich bewerben um** (not an), or **leiten**, which takes a direct accusative object with no preposition at all.\n\nA common mistake is carrying over too much directness from everyday speech, producing \"Ich will\" (a blunt \"I want\") where the context calls for \"Ich möchte\" or \"Ich würde gerne,\" or dropping the fixed preposition attached to a verb and saying \"verantwortlich von die Kunden\" instead of \"verantwortlich für die Kunden\" — a small slip that immediately signals to a German listener that the verb was never learned as a complete unit with its preposition.",
         "tables": [
           {
             "title": "Management and Work Vocabulary",
@@ -4574,14 +4574,14 @@
         },
         {
           "german": "die Kündigung",
-          "arabic": "Resignation",
+          "arabic": "Notice, termination (by either side)",
           "plural": "die Kündigungen",
           "type": "noun",
           "gender": "die"
         },
         {
           "german": "die Einstellung",
-          "arabic": "Employment",
+          "arabic": "Hiring, recruitment",
           "plural": "die Einstellungen",
           "type": "noun",
           "gender": "die"
@@ -4816,7 +4816,7 @@
               },
               {
                 "left": "Kündigung",
-                "right": "Resignation"
+                "right": "Notice (ending the contract)"
               },
               {
                 "left": "Kompromiss",
@@ -4888,11 +4888,11 @@
             "question": "Difference between \"kündigen\" and \"entlassen\":",
             "options": [
               "same",
-              "kündigen = employee resigns, entlassen = employer fires",
+              "kündigen = either side ends the contract, entlassen = the employer dismisses someone",
               "reversed",
               "none"
             ],
-            "answer": "kündigen = employee resigns, entlassen = employer fires"
+            "answer": "kündigen = either side ends the contract, entlassen = the employer dismisses someone"
           },
           {
             "id": "b2-09-q15",
@@ -4909,7 +4909,7 @@
               },
               {
                 "left": "die Kündigung",
-                "right": "the resignation"
+                "right": "the notice (ending the contract)"
               },
               {
                 "left": "der Vorgesetzte",
@@ -5053,9 +5053,9 @@
           "Sie ist durchgefallen. — She failed.",
           "Nach dem Bachelor mache ich einen Master. — After my bachelor's, I'll do a master's.",
           "Die Zulassung zum Studium ist schwierig. — Admission to studies is difficult.",
-          "Ich bewerbe mich für ein Stipendium. — I'm applying for a scholarship."
+          "Ich bewerbe mich um ein Stipendium. — I'm applying for a scholarship."
         ],
-        "tip": "As an international student, look into the **DAAD-Stipendium** — a famous German scholarship program."
+        "tip": "As an international student, look into the scholarships of the **DAAD** (Deutscher Akademischer Austauschdienst, German Academic Exchange Service), an organisation that funds students and researchers from all over the world."
       },
       "vocabulary": [
         {
@@ -5321,7 +5321,7 @@
           {
             "id": "b2-10-q4",
             "type": "fill-blank",
-            "question": "Ich bewerbe mich für ein ___. (scholarship)",
+            "question": "Ich bewerbe mich um ein ___. (scholarship)",
             "answer": "Stipendium"
           },
           {
@@ -5430,8 +5430,8 @@
             "id": "b2-10-q13",
             "type": "fill-blank",
             "question": "\"Ich bewerbe mich ___ ein Stipendium.\" (for)",
-            "answer": "für",
-            "hint": "sich bewerben für"
+            "answer": "um",
+            "hint": "sich bewerben um + Akk"
           },
           {
             "id": "b2-10-q14",
@@ -5503,11 +5503,11 @@
             "question": "What is DAAD?",
             "options": [
               "a type of exam",
-              "a German scholarship",
+              "an organisation that awards scholarships",
               "a PhD program",
               "a faculty"
             ],
-            "answer": "a German scholarship"
+            "answer": "an organisation that awards scholarships"
           },
           {
             "id": "b2-10-q20",
@@ -5533,7 +5533,7 @@
       "order": 11,
       "grammar": {
         "title": "Building a Complete Argument",
-        "content": "Argumentative writing at B2 is not simply expressing an opinion; it is building a position supported by clear logic that a German reader can follow step by step without ambiguity. This is exactly what the Goethe-Zertifikat B2 measures in the Schreiben section when it asks for a roughly 150-word Kommentar: having an opinion is not enough — you must organize it into the strict structure a German reader expects.\n\nThe standard structure has five steps: an introduction (**Einleitung**) presenting the topic neutrally, a thesis (**These**) stating your main position clearly, arguments (**Argumente**) supporting that position with concrete examples rather than bare assertions, a counter-argument (**Gegenargument**) that acknowledges an opposing view before refuting it, and finally a conclusion (**Schluss**) that summarizes and opens toward a wider thought. This linear order reflects a preference, strong in German academic and professional writing, for clarity and a direct line from idea to conclusion; rhetorical habits that favor restating an idea in varied phrasing or building persuasion through digression can, in German, read as disorganized even when the underlying content is sound.\n\nThe most important linguistic tool here is **Konnektoren**, connectors that signal in advance what role each sentence plays: Erstens/zweitens for sequencing, Außerdem/Darüber hinaus to add an argument, Allerdings/Dennoch to introduce a reservation or counter-argument, Daher/Folglich for a logical consequence, Zusammenfassend for the conclusion. Each connector tells the reader in advance what kind of logical relationship is coming, making the sentence predictable and easy to follow.\n\nThe most frequent mistake at B2 is confusing \"Meiner Meinung nach,\" which introduces a general personal opinion, with \"Ich bin der Meinung, dass,\" which requires a full subordinate clause with the verb pushed to the end (**Verbendstellung**). Many learners write \"Ich bin der Meinung, dass ist es wichtig,\" carrying over main-clause word order, when the correct form pushes ist to the end of the subordinate clause: dass es wichtig ist.",
+        "content": "Argumentative writing at B2 is not simply expressing an opinion; it is building a position supported by clear logic that a German reader can follow step by step without ambiguity. This is exactly what the Goethe-Zertifikat B2 measures in the Schreiben section when it asks for a forum post (Forumsbeitrag) of about 150 words: having an opinion is not enough — you must organize it into the strict structure a German reader expects.\n\nThe standard structure has five steps: an introduction (**Einleitung**) presenting the topic neutrally, a thesis (**These**) stating your main position clearly, arguments (**Argumente**) supporting that position with concrete examples rather than bare assertions, a counter-argument (**Gegenargument**) that acknowledges an opposing view before refuting it, and finally a conclusion (**Schluss**) that summarizes and opens toward a wider thought. This linear order reflects a preference, strong in German academic and professional writing, for clarity and a direct line from idea to conclusion; rhetorical habits that favor restating an idea in varied phrasing or building persuasion through digression can, in German, read as disorganized even when the underlying content is sound.\n\nThe most important linguistic tool here is **Konnektoren**, connectors that signal in advance what role each sentence plays: Erstens/zweitens for sequencing, Außerdem/Darüber hinaus to add an argument, Allerdings/Dennoch to introduce a reservation or counter-argument, Daher/Folglich for a logical consequence, Zusammenfassend for the conclusion. Each connector tells the reader in advance what kind of logical relationship is coming, making the sentence predictable and easy to follow.\n\nThe most frequent mistake at B2 is confusing \"Meiner Meinung nach,\" which introduces a general personal opinion, with \"Ich bin der Meinung, dass,\" which requires a full subordinate clause with the verb pushed to the end (**Verbendstellung**). Many learners write \"Ich bin der Meinung, dass ist es wichtig,\" carrying over main-clause word order, when the correct form pushes ist to the end of the subordinate clause: dass es wichtig ist.",
         "tables": [
           {
             "title": "Argumentation Phrases",
@@ -5585,7 +5585,7 @@
         ],
         "rules": [
           {
-            "rule": "Ich bin der Meinung, dass + end of sentence",
+            "rule": "Ich bin der Meinung, dass + verb at the end",
             "example": "Ich bin der Meinung, dass das wichtig ist.",
             "translation": "I believe that this is important."
           },
@@ -5867,7 +5867,7 @@
           {
             "id": "b2-11-q5",
             "type": "drag-drop",
-            "question": "Arrange: [ist / Meiner / Bildung / wichtig / Meinung / nach / am]",
+            "question": "Arrange: [ist / Meiner / Bildung / wichtigsten / Meinung / nach / am]",
             "words": [
               "Meiner",
               "Meinung",
@@ -5875,9 +5875,9 @@
               "ist",
               "Bildung",
               "am",
-              "wichtig"
+              "wichtigsten"
             ],
-            "answer": "Meiner Meinung nach ist Bildung am wichtig"
+            "answer": "Meiner Meinung nach ist Bildung am wichtigsten"
           },
           {
             "id": "b2-11-q6",
@@ -6053,7 +6053,7 @@
           {
             "id": "b2-11-q19",
             "type": "multiple-choice",
-            "question": "In Goethe B2 writing, comment length:",
+            "question": "In Goethe B2 writing, how long should the forum post be (approximately)?",
             "options": [
               "50 words",
               "150 words",
@@ -6085,7 +6085,7 @@
       "order": 12,
       "grammar": {
         "title": "B2 Summary and Preparation for Goethe-Zertifikat B2",
-        "content": "This lesson differs from the rest of B2: it is not a new rule but a comprehensive checkpoint before the Goethe-Zertifikat B2 exam. The goal is to see everything accumulated at this level as one connected system rather than isolated rules, because the actual exam never tests a rule in isolation — it requires you to deploy several rules together in one coherent text.\n\nNotice how the structures you have studied reinforce one another in service of advanced formal writing: **Nominalstil** compresses a sentence (das Lernen instead of lernen); **Partizipialattribute** condense an entire relative clause into a single adjective placed before the noun (der lesende Mann instead of der Mann, der liest); the **Passiv** combined with modal verbs conveys formal instructions without naming an agent (das muss gemacht werden); and connectors like je...desto or als ob add logical or hypothetical precision that a simple sentence cannot carry. All of these tools serve one purpose: making written German more formal, more compact, and less dependent on short, sequential sentences typical of everyday speech.\n\nThe structure of the B2 exam itself deserves strategic understanding: **Lesen** (65 minutes, five texts of varying difficulty requiring reading speed and overall comprehension rather than word-by-word understanding), **Hören** (40 minutes, including dialogues and news broadcasts that mirror real listening conditions), **Schreiben** (75 minutes to write a forum post and a formal email — precisely where the Nominalstil, Passiv, and Konnektoren reviewed here get put to use), and finally **Sprechen** (15 minutes including a short presentation followed by an interactive discussion).\n\nThe single most useful piece of advice at this stage is not a grammar rule but a daily habit: continuous exposure to authentic native material, whether ten minutes of a newspaper like Die Zeit or a news broadcast like Tagesschau, since this trains your ear and eye for the rhythm of formal German sentences in a way no classroom exercise can replace. Keep in mind that B2 is the practical minimum for working and studying at university in Germany, while C1 remains necessary for academic, medical, and other professions requiring a higher degree of linguistic precision.",
+        "content": "This lesson differs from the rest of B2: it is not a new rule but a comprehensive checkpoint before the Goethe-Zertifikat B2 exam. The goal is to see everything accumulated at this level as one connected system rather than isolated rules, because the actual exam never tests a rule in isolation — it requires you to deploy several rules together in one coherent text.\n\nNotice how the structures you have studied reinforce one another in service of advanced formal writing: **Nominalstil** compresses a sentence (das Lernen instead of lernen); **Partizipialattribute** condense an entire relative clause into a single adjective placed before the noun (der lesende Mann instead of der Mann, der liest); the **Passiv** combined with modal verbs conveys formal instructions without naming an agent (das muss gemacht werden); and connectors like je...desto or als ob add logical or hypothetical precision that a simple sentence cannot carry. All of these tools serve one purpose: making written German more formal, more compact, and less dependent on short, sequential sentences typical of everyday speech.\n\nThe structure of the B2 exam itself deserves strategic understanding: **Lesen** (65 minutes, five texts of varying difficulty requiring reading speed and overall comprehension rather than word-by-word understanding), **Hören** (40 minutes, including dialogues and news broadcasts that mirror real listening conditions), **Schreiben** (75 minutes to write a forum post and a formal email — precisely where the Nominalstil, Passiv, and Konnektoren reviewed here get put to use), and finally **Sprechen** (15 minutes including a short presentation followed by an interactive discussion).\n\nThe single most useful piece of advice at this stage is not a grammar rule but a daily habit: continuous exposure to authentic native material, whether ten minutes of a newspaper like Die Zeit or a news broadcast like Tagesschau, since this trains your ear and eye for the rhythm of formal German sentences in a way no classroom exercise can replace. Keep in mind that B2 is enough for many jobs in Germany and is the level usually asked for in nursing, while a degree taught in German normally requires C1 (for example DSH-2 or TestDaF 4); with B2, universities usually offer conditional admission at most. Doctors need general German at B2 plus a medical language exam at C1 level.",
         "tables": [
           {
             "title": "Summary of Key Grammar Rules",
@@ -6162,7 +6162,7 @@
           "Sie ist stolz auf ihre Leistung. — She is proud of her achievement.",
           "Meiner Meinung nach ist Bildung der Schlüssel. — In my opinion, education is the key."
         ],
-        "tip": "After B2, you can work and study at university in Germany. C1 is the level required for academic and medical professions."
+        "tip": "B2 opens the door to many jobs in Germany and is the level usually asked for in nursing. For a degree taught in German, universities normally ask for C1 (for example DSH-2 or TestDaF 4). Doctors need B2 plus a medical language exam at C1 level. Always check the rules of your university or authority."
       },
       "vocabulary": [
         {
@@ -6245,7 +6245,7 @@
           "type": "verb"
         },
         {
-          "german": "aneignen",
+          "german": "sich etwas aneignen",
           "arabic": "to acquire",
           "type": "verb"
         },
@@ -6464,7 +6464,7 @@
           {
             "id": "b2-12-q8",
             "type": "multiple-choice",
-            "question": "\"Er tut, ___ ob er schläft.\" (als)",
+            "question": "\"Er tut, ___ ob er schlafen würde.\" (als)",
             "options": [
               "als",
               "wie",
@@ -6595,11 +6595,11 @@
             "question": "B2 level is enough for:",
             "options": [
               "short visit only",
-              "university studies and work",
+              "many jobs, for example in nursing",
               "simultaneous translation",
               "complex academic lectures"
             ],
-            "answer": "university studies and work"
+            "answer": "many jobs, for example in nursing"
           },
           {
             "id": "b2-12-q20",
@@ -6623,7 +6623,7 @@
       "order": 13,
       "grammar": {
         "title": "Konjunktiv I to neutrally report what others said + when to fall back to Konjunktiv II",
-        "content": "**Konjunktiv I** is a special verb form with no direct equivalent in many languages; its core function is to report someone else's words without the speaker taking responsibility for their truth. An ordinary reporting clause like \"the minister said he has no time\" does not always distinguish between neutrally relaying someone's words and personally endorsing them. Formal German — especially journalism, reports, and news — resolves this ambiguity through a distinct verb form separate from the indicative: Er sagt, er habe keine Zeit instead of er hat. The reader immediately understands this is reported speech, quoted rather than confirmed or denied. This neutrality is exactly what distinguishes the German journalistic style, and it is why Konjunktiv I is nearly absent from everyday speech yet dominant in every news bulletin and official report.\n\nMechanically, Konjunktiv I is built from the verb stem plus endings that stay largely constant across almost every verb: -e for ich and er/sie/es, -est for du, -en for wir and sie/Sie, -et for ihr — a regularity that even exceeds the verb sein itself, which instead has its own special forms: ich sei, du seist, er sei, all simply memorized. In other tenses, the present follows the pattern above, the past is built with the auxiliary habe or sei plus the past participle (sie habe das gesagt), and the future with werde plus the infinitive (er werde kommen) — exactly as in the indicative, but with the auxiliary itself in Konjunktiv I.\n\nHere lies the finest point of the lesson: whenever the Konjunktiv I form happens to coincide with the ordinary indicative — as frequently happens with ich, wir, and sie/Sie (sie sagen remains sie sagen in both) — the form becomes useless because it no longer marks any distinction, so speakers switch to **Konjunktiv II** instead, either in its simple form where one exists (sagten) or via würde + infinitive (sie würden sagen). This substitution is mandatory whenever the forms coincide, which is exactly why ich- and wir-forms so often surface as Konjunktiv II (hätte instead of habe) rather than Konjunktiv I in actual use.\n\nThe most frequent mistake is combining dass with Konjunktiv I at once, producing Er sagt, dass er habe keine Zeit, when the standard rule requires dropping dass entirely when Konjunktiv I is used, keeping normal main-clause word order (verb in second position): Er sagt, er habe keine Zeit. To keep dass, the sentence must revert to subordinate-clause order with the verb pushed to the end: Er sagt, dass er keine Zeit habe.",
+        "content": "**Konjunktiv I** is a special verb form with no direct equivalent in many languages; its core function is to report someone else's words without the speaker taking responsibility for their truth. An ordinary reporting clause like \"the minister said he has no time\" does not always distinguish between neutrally relaying someone's words and personally endorsing them. Formal German — especially journalism, reports, and news — resolves this ambiguity through a distinct verb form separate from the indicative: Er sagt, er habe keine Zeit instead of er hat. The reader immediately understands this is reported speech, quoted rather than confirmed or denied. This neutrality is exactly what distinguishes the German journalistic style, and it is why Konjunktiv I is nearly absent from everyday speech yet dominant in every news bulletin and official report.\n\nMechanically, Konjunktiv I is built from the verb stem plus endings that stay largely constant across almost every verb: -e for ich and er/sie/es, -est for du, -en for wir and sie/Sie, -et for ihr — a regularity that even exceeds the verb sein itself, which instead has its own special forms: ich sei, du seist, er sei, all simply memorized. In other tenses, the present follows the pattern above, the past is built with the auxiliary habe or sei plus the past participle (sie habe das gesagt), and the future with werde plus the infinitive (er werde kommen) — exactly as in the indicative, but with the auxiliary itself in Konjunktiv I.\n\nHere lies the finest point of the lesson: whenever the Konjunktiv I form happens to coincide with the ordinary indicative — as frequently happens with ich, wir, and sie/Sie (sie sagen remains sie sagen in both) — the form becomes useless because it no longer marks any distinction, so speakers switch to **Konjunktiv II** instead, either in its simple form where one exists (sagten) or via würde + infinitive (sie würden sagen). This substitution is mandatory whenever the forms coincide, which is exactly why ich- and wir-forms so often surface as Konjunktiv II (hätte instead of habe) rather than Konjunktiv I in actual use.\n\nThe most frequent mistake is mixing up two word orders, producing Er sagt, dass er habe keine Zeit. Konjunktiv I is correct with and without dass, but the verb changes its place. Without dass, the clause keeps main-clause word order (verb in second position): Er sagt, er habe keine Zeit. With dass, the verb goes to the end: Er sagt, dass er keine Zeit habe.",
         "tables": [
           {
             "title": "Konjunktiv I — conjugation of common verbs",
@@ -6692,7 +6692,7 @@
               }
             ],
             "theme": "conjugation",
-            "note": "sein is the only fully regular verb in Konj. I. The rest add -e- to the stem."
+            "note": "sein is the only irregular verb in Konj. I (ich sei, er sei, without -e). All other verbs add the endings -e, -est, -e, -en, -et, -en to the stem."
           },
           {
             "title": "When to fall back to Konjunktiv II",
@@ -6763,8 +6763,8 @@
         ],
         "rules": [
           {
-            "rule": "In formal reported speech, use Konj. I without \"dass\"; word order stays like a normal sentence.",
-            "example": "Er sagt, er habe Zeit. (not Er sagt, dass er habe Zeit.)",
+            "rule": "In formal reported speech, Konj. I is often used without \"dass\"; the word order then stays like a normal sentence. With \"dass\", the verb goes to the end.",
+            "example": "Er sagt, er habe Zeit. / Er sagt, dass er Zeit habe. (not Er sagt, dass er habe Zeit.)",
             "translation": "He says he has time."
           },
           {
@@ -6778,7 +6778,7 @@
             "translation": "On the news: the president said he didn't know."
           },
           {
-            "rule": "The form sei/seien in Konj. I is also used in instructions and recipes: \"Man nehme...\"",
+            "rule": "Konj. I is also used in instructions and recipes: \"Man nehme...\"",
             "example": "Man nehme drei Eier.",
             "translation": "Take three eggs. (recipe)"
           }
@@ -6786,13 +6786,13 @@
         "examples": [
           "Der Politiker sagt, er sei unschuldig. — The politician says he's innocent.",
           "Sie behauptet, sie habe nichts davon gewusst. — She claims she didn't know.",
-          "Laut der Studie nehme die Inflation zu. — According to the study, inflation is rising.",
+          "Die Forscher berichten, die Inflation nehme zu. — The researchers report that inflation is rising.",
           "Der Arzt erklärt, der Patient brauche mehr Ruhe. — The doctor explains the patient needs more rest.",
           "Er fragt, ob sie kommen werde. — He asks whether she will come.",
           "Die Zeitung berichtet, der Minister habe das Land verlassen. — The newspaper reports the minister left the country.",
-          "Man sage, das Wetter werde besser. — They say the weather will get better."
+          "Man sagt, das Wetter werde besser. — They say the weather will get better."
         ],
-        "tip": "B2 exams especially test reporting news in Konj. I. Practice 10 sentences daily from German newspapers: convert \"ich sage\" to \"er sagt, er sage\". Within two weeks you'll master the structure."
+        "tip": "At B2 you mainly need to recognise Konj. I in news and reports. To practise, take a direct quote from a German newspaper and report it: \"Ich habe keine Zeit.\" becomes Er sagt, er habe keine Zeit."
       },
       "vocabulary": [
         {
@@ -7049,11 +7049,11 @@
           "gender": "der"
         },
         {
-          "german": "die Aussage",
-          "arabic": "the statement",
-          "plural": "die Aussagen",
-          "example": "Eine wichtige Aussage.",
-          "exampleArabic": "An important statement.",
+          "german": "die Äußerung",
+          "arabic": "the remark, comment",
+          "plural": "die Äußerungen",
+          "example": "Seine Äußerung ist umstritten.",
+          "exampleArabic": "His remark is controversial.",
           "type": "noun",
           "gender": "die"
         },
@@ -7174,8 +7174,8 @@
           {
             "type": "fill-blank",
             "id": "b2-13-q9",
-            "question": "Listen: \"Laut der Studie ___ die Inflation zu.\" (Konj. I of zunehmen)",
-            "audioPrompt": "Laut der Studie nehme die Inflation zu.",
+            "question": "Listen: \"Die Forscher berichten, die Inflation ___ zu.\" (Konj. I of zunehmen)",
+            "audioPrompt": "Die Forscher berichten, die Inflation nehme zu.",
             "answer": "nehme",
             "hint": "zunehmen → nehme...zu"
           },
@@ -7284,21 +7284,21 @@
           {
             "type": "fill-blank",
             "id": "b2-13-q19",
-            "question": "\"Laut der Studie ___ die Inflation zu.\" (zunehmen Konj. I)",
+            "question": "\"Der Minister erklärt, die Arbeitslosigkeit ___ zu.\" (zunehmen Konj. I)",
             "answer": "nehme",
             "hint": "zunehmen → nehme...zu"
           },
           {
             "type": "multiple-choice",
             "id": "b2-13-q20",
-            "question": "The form sei in jussive (recipe):",
+            "question": "What does Konj. I express in the recipe \"Man nehme drei Eier\"?",
             "options": [
-              "suggestion",
-              "description",
-              "\"one takes...\"",
-              "question"
+              "reported speech",
+              "a past event",
+              "an instruction (\"take three eggs\")",
+              "a question"
             ],
-            "answer": "\"one takes...\""
+            "answer": "an instruction (\"take three eggs\")"
           }
         ]
       }
@@ -7309,7 +7309,7 @@
       "order": 14,
       "grammar": {
         "title": "doch, halt, eben, ja, mal, denn, wohl — how to make your German sound truly natural",
-        "content": "German has an entire layer of speech that textbooks rarely address head-on: short, uninflected words that carry no fixed dictionary meaning you could translate with a single equivalent, yet carry a great deal of emotional and interpersonal meaning. These words are called **Modalpartikeln** (or Abtönungspartikeln) — doch, halt, eben, ja, mal, denn, wohl among them. Their job is not to add information but to color a sentence with the speaker's stance toward it: surprise, resigned acceptance, gentle persuasion, curiosity, certainty, or mere guesswork.\n\nThis is exactly what separates a learner who produces grammatically correct but stiff, visibly translated sentences from a speaker who sounds natural. Komm her is grammatically fine but reads as a blunt, almost curt command; Komm mal her is the same request delivered with a friendly, informal tone, because mal softens the imperative into something closer to a casual suggestion.\n\nMechanically, these particles sit right after the conjugated verb (or after the subject pronoun, if there is one), are never stressed, and usually cannot be translated word for word — their effect is instead carried by intonation or by a helper phrase such as \"I wonder,\" \"honestly,\" or \"anyway.\" denn in Was machst du denn hier? adds no new information; it turns a cold interrogation into a warm, curious question. doch in Das ist doch klar signals a reminder of something the listener is assumed to already know — close to saying \"surely you know this is obvious.\"\n\nNo language has a structural category that maps neatly onto Modalpartikeln; most rely on scattered particles, filler expressions, or intonation alone to do this work. Learners therefore tend toward one of two extremes: dropping these words entirely, which makes their German sound formal and flat, or overusing doch everywhere because it is the most familiar one, even though each particle owns a distinct context that does not tolerate substitution. The most common mistake is stacking more than one Modalpartikel into a single short sentence, believing it sounds more natural — the result instead feels overloaded and artificial. Early on, it is far better to master one particle in one context with precision before moving to the next.",
+        "content": "German has an entire layer of speech that textbooks rarely address head-on: short, uninflected words that carry no fixed dictionary meaning you could translate with a single equivalent, yet carry a great deal of emotional and interpersonal meaning. These words are called **Modalpartikeln** (or Abtönungspartikeln) — doch, halt, eben, ja, mal, denn, wohl among them. Their job is not to add information but to color a sentence with the speaker's stance toward it: surprise, resigned acceptance, gentle persuasion, curiosity, certainty, or mere guesswork.\n\nThis is exactly what separates a learner who produces grammatically correct but stiff, visibly translated sentences from a speaker who sounds natural. Komm her is grammatically fine but reads as a blunt, almost curt command; Komm mal her is the same request delivered with a friendly, informal tone, because mal softens the imperative into something closer to a casual suggestion.\n\nMechanically, these particles sit right after the conjugated verb (or after the subject pronoun, if there is one), are never stressed, and usually cannot be translated word for word — their effect is instead carried by intonation or by a helper phrase such as \"I wonder,\" \"honestly,\" or \"anyway.\" denn in Was machst du denn hier? adds no new information; it turns a cold interrogation into a warm, curious question. doch in Das ist doch klar signals a reminder of something the listener is assumed to already know — close to saying \"surely you know this is obvious.\"\n\nNo language has a structural category that maps neatly onto Modalpartikeln; most rely on scattered particles, filler expressions, or intonation alone to do this work. Learners therefore tend toward one of two extremes: dropping these words entirely, which makes their German sound formal and flat, or overusing doch everywhere because it is the most familiar one, even though each particle owns a distinct context that does not tolerate substitution. Some pairs are fixed and sound natural, such as doch mal (Komm doch mal!) or denn eigentlich, but stacking other Modalpartikeln at random in a short sentence feels overloaded and artificial. Early on, it is far better to master one particle in one context with precision before moving to the next.",
         "tables": [
           {
             "title": "Basic Modalpartikeln + their use",
@@ -7323,7 +7323,7 @@
               {
                 "cells": [
                   "doch",
-                  "surprise / insistence",
+                  "reminder / contradiction / insistence",
                   "Das ist doch klar!",
                   "But that's obvious!"
                 ]
@@ -7339,7 +7339,7 @@
               {
                 "cells": [
                   "eben",
-                  "obvious assertion",
+                  "obvious assertion / resignation",
                   "Das ist eben das Problem.",
                   "That's exactly the problem."
                 ]
@@ -7347,7 +7347,7 @@
               {
                 "cells": [
                   "ja",
-                  "shared / known fact",
+                  "shared / known fact; surprise (Das ist ja toll!)",
                   "Du weißt ja, dass...",
                   "You know..."
                 ]
@@ -7431,17 +7431,17 @@
         ],
         "rules": [
           {
-            "rule": "Memorize each Modalpartikel with one situation at first. doch = surprise, mal = softening, denn = curiosity.",
+            "rule": "Memorize each Modalpartikel with one situation at first. doch = insistence, mal = softening, denn = curiosity.",
             "example": "Komm mal! / Das geht doch nicht!",
             "translation": "Come on! / But that doesn't work!"
           },
           {
             "rule": "In a question, use denn — it makes it less interrogative, more curious.",
-            "example": "Wie heißt du denn? (not Wie heißt du?)",
+            "example": "Wie heißt du denn? (Wie heißt du? is also correct, but more neutral)",
             "translation": "What's your name, then?"
           },
           {
-            "rule": "mal softens commands — always use it for requests.",
+            "rule": "mal softens commands — use it for friendly, informal requests.",
             "example": "Schau mal! / Hör mal zu!",
             "translation": "Look! / Listen!"
           },
@@ -7462,7 +7462,7 @@
           "Hör mal, ich muss dir was sagen. — Listen, I need to tell you something.",
           "Was hast du nur getan? — What on earth have you done?"
         ],
-        "tip": "Don't try to use them all at once. Pick 3 (e.g. mal/denn/doch) and use them all week in every sentence. Then add 3 more. In a month you'll sound like a native."
+        "tip": "Don't try to use them all at once. Pick 3 (e.g. mal/denn/doch), listen for them this week and use each one where it fits. Then add 3 more. Step by step your German will sound more natural."
       },
       "vocabulary": [
         {
@@ -7559,7 +7559,7 @@
         {
           "german": "ehrlich gesagt",
           "arabic": "honestly",
-          "example": "Ehrlich gesagt, weiß ich nicht.",
+          "example": "Ehrlich gesagt, ich weiß es nicht.",
           "exampleArabic": "Honestly, I don't know.",
           "type": "phrase"
         },
@@ -7752,9 +7752,9 @@
           {
             "type": "fill-blank",
             "id": "b2-14-q3",
-            "question": "Surprise: \"Das ist ___ unmöglich!\"",
+            "question": "You contradict someone: \"Das ist ___ unmöglich!\"",
             "answer": "doch",
-            "hint": "doch = surprise / insistence"
+            "hint": "doch = contradiction / insistence"
           },
           {
             "type": "multiple-choice",
@@ -7790,7 +7790,7 @@
               },
               {
                 "left": "doch",
-                "right": "surprise"
+                "right": "insistence / contradiction"
               },
               {
                 "left": "wohl",
@@ -7910,10 +7910,10 @@
           {
             "type": "fill-blank",
             "id": "b2-14-q16",
-            "question": "Listen: \"Das ist ___ unmöglich!\" (but — surprise)",
+            "question": "Listen: \"Das ist ___ unmöglich!\" (but — insistence)",
             "audioPrompt": "Das ist doch unmöglich!",
             "answer": "doch",
-            "hint": "doch = surprise"
+            "hint": "doch = insistence"
           },
           {
             "type": "multiple-choice",
@@ -7961,7 +7961,7 @@
       "order": 15,
       "grammar": {
         "title": "Compound nouns (Komposita) + suffixes -keit/-heit/-ung + prefixes ver-/ent-/be-/zer-",
-        "content": "German is famous for generating new words almost without limit, rarely borrowing from other languages, through two main mechanisms: **composition** (Komposition), which fuses two or more independent words into one new word, and **derivation** (Derivation), which adds suffixes or prefixes to an existing root. Mastering these two mechanisms unlocks thousands of compound or derived words without memorizing each one individually, because their meaning can be built up logically from their parts.\n\nIn composition, the decisive rule is that the last word in the chain determines both the grammatical gender and the core meaning of the whole compound, while everything before it functions like a modifier. der Schlüssel (key) attached to die Tür (door) does not give \"door of the key\" but der Türschlüssel — a key specifically for the door — taking the masculine gender of Schlüssel because it is the final element. This means the best strategy for decoding an unfamiliar long German word is to read it from right to left: identify the core word at the end first, then layer on the modifying meanings of the words preceding it. Even an intimidating word like Lebensversicherungsgesellschaft breaks down easily into Gesellschaft (company), specified by Versicherung (insurance), specified in turn by Leben (life) — a life insurance company.\n\nDerivation works differently: suffixes such as -ung, -heit, -keit, -schaft, and -tion turn verbs or adjectives into nouns, and virtually all nouns produced this way are feminine — a rule reliable enough to trust without memorizing gender case by case. Prefixes such as ver-, ent-, be-, zer-, and er- attach to verbs and can shift meaning radically: kaufen (\"to buy\") becomes verkaufen (\"to sell\"); brechen (\"to break\") becomes zerbrechen (\"to shatter completely\"). Importantly, unlike separable prefixes such as auf- or mit-, these prefixes never detach from the verb and never take ge- in the Partizip II: verkauft, not geverkauft — a distinction many learners blur between separable and inseparable prefixes.\n\nThe other common mistake is trying to memorize every compound as an isolated unit rather than training the eye to decompose it into familiar parts — a skill that saves hours of vocabulary drilling and turns long words into a source of confidence rather than dread.",
+        "content": "German borrows many words from other languages, but it is also famous for generating new words almost without limit through two main mechanisms: **composition** (Komposition), which fuses two or more independent words into one new word, and **derivation** (Derivation), which adds suffixes or prefixes to an existing root. Mastering these two mechanisms unlocks thousands of compound or derived words without memorizing each one individually, because their meaning can be built up logically from their parts.\n\nIn composition, the decisive rule is that the last word in the chain determines both the grammatical gender and the core meaning of the whole compound, while everything before it functions like a modifier. der Schlüssel (key) attached to die Tür (door) does not give \"door of the key\" but der Türschlüssel — a key specifically for the door — taking the masculine gender of Schlüssel because it is the final element. This means the best strategy for decoding an unfamiliar long German word is to read it from right to left: identify the core word at the end first, then layer on the modifying meanings of the words preceding it. Even an intimidating word like Lebensversicherungsgesellschaft breaks down easily into Gesellschaft (company), specified by Versicherung (insurance), specified in turn by Leben (life) — a life insurance company.\n\nDerivation works differently: suffixes such as -ung, -heit, -keit, -schaft, and -tion turn verbs or adjectives into nouns, and virtually all nouns produced this way are feminine — a rule reliable enough to trust without memorizing gender case by case. Prefixes such as ver-, ent-, be-, zer-, and er- attach to verbs and can shift meaning radically: kaufen (\"to buy\") becomes verkaufen (\"to sell\"); brechen (\"to break\") becomes zerbrechen (\"to shatter completely\"). Importantly, unlike separable prefixes such as auf- or mit-, these prefixes never detach from the verb and never take ge- in the Partizip II: verkauft, not geverkauft — a distinction many learners blur between separable and inseparable prefixes.\n\nThe other common mistake is trying to memorize every compound as an isolated unit rather than training the eye to decompose it into familiar parts — a skill that saves hours of vocabulary drilling and turns long words into a source of confidence rather than dread.",
         "tables": [
           {
             "title": "Noun-forming suffixes",
@@ -7976,7 +7976,7 @@
                 "cells": [
                   "-ung",
                   "verb",
-                  "lernen → die Lernung (learning)",
+                  "lösen → die Lösung (solution)",
                   "verb as noun"
                 ]
               },
@@ -8124,7 +8124,7 @@
               },
               {
                 "cells": [
-                  "der Geburts + der Tag = der Geburtstag",
+                  "die Geburt + s + der Tag = der Geburtstag",
                   "der",
                   "birthday"
                 ]
@@ -8153,14 +8153,14 @@
             "translation": "sold."
           },
           {
-            "rule": "In Komposita, linking elements (-s-/-n-/-en-) sometimes appear: Tageszeitung, Schweinefleisch.",
+            "rule": "In Komposita, linking elements (-s-/-es-/-n-/-en-/-e-/-er-) sometimes appear: Tageszeitung, Schweinefleisch.",
             "example": "der Tag + die Zeitung → die Tageszeitung",
             "translation": "daily newspaper."
           },
           {
             "rule": "Don't be afraid of long words — split them right to left: Lebensversicherungsgesellschaft = Gesellschaft (company) ← Versicherung (insurance) ← Leben (life).",
             "example": "der Donaudampfschifffahrtskapitän",
-            "translation": "the Danube steamship company captain."
+            "translation": "the Danube steamship captain."
           }
         ],
         "examples": [
@@ -8425,8 +8425,8 @@
         {
           "german": "die Sprachschule",
           "arabic": "language school",
-          "example": "Goethe ist eine Sprachschule.",
-          "exampleArabic": "Goethe is a language school.",
+          "example": "Das Goethe-Institut ist eine Sprachschule.",
+          "exampleArabic": "The Goethe-Institut is a language school.",
           "type": "noun",
           "gender": "die",
           "plural": "die Sprachschulen"
@@ -8449,10 +8449,10 @@
           "gender": "die"
         },
         {
-          "german": "die Endsilbe",
+          "german": "die Nachsilbe",
           "arabic": "the suffix",
-          "plural": "die Endsilben",
-          "example": "-ung ist eine Endsilbe.",
+          "plural": "die Nachsilben",
+          "example": "-ung ist eine Nachsilbe.",
           "exampleArabic": "-ung is a suffix.",
           "type": "noun",
           "gender": "die"
@@ -8472,7 +8472,7 @@
           {
             "type": "fill-blank",
             "id": "b2-15-q1",
-            "question": "The suffix -ung always makes the word ___ (gender).",
+            "question": "Nouns with the suffix -ung always have the article ___ (der / die / das).",
             "answer": "die",
             "hint": "All -ung nouns are feminine"
           },
@@ -8574,7 +8574,7 @@
             "id": "b2-15-q10",
             "question": "Which verbs don't take \"ge-\" in Partizip II?",
             "options": [
-              "ver/ent/be",
+              "the separable verbs auf/mit/an",
               "kaufen/lernen",
               "the inseparable verbs ver/ent/be",
               "all verbs"
@@ -8698,7 +8698,7 @@
       "order": 16,
       "grammar": {
         "title": "wenn (conditional) + real vs unreal condition + Konjunktiv II for wishes",
-        "content": "A conditional sentence links a hypothetical event (the condition) to its consequence — a structure every language has, but German enforces a strict three-way distinction in degree of reality that many languages express only loosely, through context or a single word choice. Grasping this three-way split is the core of this lesson.\n\nThe first degree is the **real condition** (reale Bedingung): something genuinely possible in the present or future, phrased with ordinary Indikativ in both clauses, as in Wenn es regnet, bleibe ich zu Hause — rain is a real possibility here. The second degree is the **unreal condition in the present**: an assumption that contradicts current reality, or a wish unlikely to come true, requiring Konjunktiv II in the conditional clause and usually würde plus infinitive in the result clause, as in Wenn ich reich wäre, würde ich helfen — \"if I were rich,\" not a genuinely open possibility. The third degree is the **unreal condition in the past**: regret, or imagining what could have happened but did not, built with hätte or wäre plus Partizip II in both halves, as in Wenn ich Zeit gehabt hätte, wäre ich gekommen — an assumption about an event that is over and can no longer be changed.\n\nStructurally, when a sentence opens with wenn, the verb in that subordinate clause moves to the very end, followed by a comma and then the main clause, whose conjugated verb comes immediately, with no subject stated first — the wenn-clause itself occupies the subject slot as a single grammatical unit. wenn can also be dropped entirely, replaced by inverting the verb and subject in the conditional clause itself, as in Wäre ich du, würde ich es tun — a more literary style common in elevated writing and journalism.\n\nThe most frequent mistake is confusing the second and third degrees: using würde plus infinitive to talk about a past event that is already over, when hätte or wäre plus Partizip II is required instead. A second common mistake is forgetting that sein and haben in unreal conditions strongly prefer their original Konjunktiv II forms, wäre and hätte, over würde sein or würde haben, which sound clumsy and unnatural even though würde is standard with most other verbs.",
+        "content": "A conditional sentence links a hypothetical event (the condition) to its consequence — a structure every language has, but German enforces a strict three-way distinction in degree of reality that many languages express only loosely, through context or a single word choice. Grasping this three-way split is the core of this lesson.\n\nThe first degree is the **real condition** (reale Bedingung): something genuinely possible in the present or future, phrased with ordinary Indikativ in both clauses, as in Wenn es regnet, bleibe ich zu Hause — rain is a real possibility here. The second degree is the **unreal condition in the present**: an assumption that contradicts current reality, or a wish unlikely to come true, requiring Konjunktiv II in the conditional clause and usually würde plus infinitive in the result clause, as in Wenn ich reich wäre, würde ich helfen — \"if I were rich,\" not a genuinely open possibility. The third degree is the **unreal condition in the past**: regret, or imagining what could have happened but did not, built with hätte or wäre plus Partizip II in both halves, as in Wenn ich Zeit gehabt hätte, wäre ich gekommen — an assumption about an event that is over and can no longer be changed.\n\nStructurally, when a sentence opens with wenn, the verb in that subordinate clause moves to the very end, followed by a comma and then the main clause, whose conjugated verb comes immediately, with no subject stated first — the wenn-clause as a whole fills the first position of the sentence. wenn can also be dropped entirely, replaced by inverting the verb and subject in the conditional clause itself, as in Wäre ich du, würde ich es tun — a more literary style common in elevated writing and journalism.\n\nThe most frequent mistake is confusing the second and third degrees: using würde plus infinitive to talk about a past event that is already over, when hätte or wäre plus Partizip II is required instead. A second common mistake is forgetting that sein and haben in unreal conditions strongly prefer their original Konjunktiv II forms, wäre and hätte, over würde sein or würde haben, which sound clumsy and unnatural even though würde is standard with most other verbs.",
         "tables": [
           {
             "title": "The three types of conditional sentences",
@@ -8829,12 +8829,12 @@
               }
             ],
             "theme": "conjugation",
-            "note": "Regular verbs in Konj. II = Präteritum + ä/ö/ü. Otherwise: würde + Inf."
+            "note": "Irregular verbs in Konj. II = Präteritum + -e, with a, o, u becoming ä, ö, ü (kam → käme). For most other verbs: würde + Inf."
           }
         ],
         "rules": [
           {
-            "rule": "In real conditionals, the verb in wenn-clause is in 2nd position; in the main clause it's first (after the wenn-clause).",
+            "rule": "In real conditionals, the verb in the wenn-clause goes to the end; the main clause then begins with its verb.",
             "example": "Wenn es regnet, bleibe ich zu Hause.",
             "translation": "If it rains, I stay at home."
           },
@@ -9336,7 +9336,7 @@
             "options": [
               "falls",
               "sofern",
-              "unter der Bedingung dass",
+              "unter der Bedingung, dass",
               "all of the above"
             ],
             "answer": "all of the above"
@@ -9375,7 +9375,7 @@
       "order": 17,
       "grammar": {
         "title": "indem, ohne dass, anstatt zu, dadurch, sodass — how to link ideas precisely",
-        "content": "At the B2 level, connecting sentences with simple tools like und, aber, or weil is no longer enough, because polished writing and speech require expressing precisely what kind of logical relationship links two ideas: means, contrast, a resulting consequence, or a rejected alternative. Each relationship has its own dedicated **connector** (Konnektor), and each carries a strict rule for verb placement, since getting it wrong produces a sentence that is understandable but clumsy or imprecise.\n\nAmong the most important means-connectors is indem, roughly \"by doing X,\" which introduces a subordinate clause with the verb pushed to the end, as in Sie verbessert ihr Deutsch, indem sie täglich liest (\"she improves her German by reading daily\"). Close to it is dadurch, dass, expressing cause or means with slightly heavier phrasing. ohne zu and anstatt zu are used when both clauses share the same subject, followed directly by an infinitive with no repeated subject, as in Er ging, ohne zu sprechen; but when the subjects differ, the full forms ohne dass or anstatt dass are required, introducing a complete subordinate clause with its own subject and a verb at the end, as in Er ging, ohne dass ich es wusste. This distinction — infinitive-with-zu when the subject is shared, full clause-with-dass when it is not — is one of the finer points of German grammar at this level.\n\nFor consequence, sodass expresses a logically resulting outcome, with the verb at the end of the clause that follows the comma, as in Er ist krank, sodass er nicht kommen kann. A related structure, so + adjective + dass, intensifies a quality and links it to its consequence, as in Es ist so kalt, dass wir frieren. For paired comparison, je...desto corresponds to \"the more... the more,\" with a fixed structure: each half starts with a comparative form right after je or desto. The verb goes to the end of the first half but returns to second position right after desto in the second — an exception worth noting since it breaks the pattern of other connectors, as in Je mehr du übst, desto besser wirst du.\n\nThe most common mistake is confusing ohne zu/anstatt zu with ohne dass/anstatt dass — using the infinitive despite two different subjects, which produces a vague or ungrammatical sentence. Before reaching for zu plus infinitive, always confirm first that both clauses share a single subject.",
+        "content": "At the B2 level, connecting sentences with simple tools like und, aber, or weil is no longer enough, because polished writing and speech require expressing precisely what kind of logical relationship links two ideas: means, contrast, a resulting consequence, or a rejected alternative. Each relationship has its own dedicated **connector** (Konnektor), and each carries a strict rule for verb placement, since getting it wrong produces a sentence that is understandable but clumsy or imprecise.\n\nAmong the most important means-connectors is indem, roughly \"by doing X,\" which introduces a subordinate clause with the verb pushed to the end, as in Sie verbessert ihr Deutsch, indem sie täglich liest (\"she improves her German by reading daily\"). Close to it is dadurch, dass, expressing cause or means with slightly heavier phrasing. ohne zu and anstatt zu are used when both clauses share the same subject, followed directly by an infinitive with no repeated subject, as in Er ging, ohne zu sprechen; but when the subjects differ, the full forms ohne dass or anstatt dass are required, introducing a complete subordinate clause with its own subject and a verb at the end, as in Er ging, ohne dass ich es wusste. This distinction — infinitive-with-zu when the subject is shared, full clause-with-dass when it is not — is one of the finer points of German grammar at this level.\n\nFor consequence, sodass expresses a logically resulting outcome, with the verb at the end of the clause that follows the comma, as in Er ist krank, sodass er nicht kommen kann. A related structure, so + adjective + dass, intensifies a quality and links it to its consequence, as in Es ist so kalt, dass wir frieren. For paired comparison, je...desto corresponds to \"the more... the more,\" with a fixed structure: each half starts with a comparative form right after je or desto. The verb goes to the end of the first half but comes right after desto + comparative in the second — an exception worth noting since it breaks the pattern of other connectors, as in Je mehr du übst, desto besser wirst du.\n\nThe most common mistake is confusing ohne zu/anstatt zu with ohne dass/anstatt dass — using the infinitive despite two different subjects, which produces a vague or ungrammatical sentence. Before reaching for zu plus infinitive, always confirm first that both clauses share a single subject.",
         "tables": [
           {
             "title": "Connectors of manner and means",
@@ -9424,7 +9424,7 @@
                 "cells": [
                   "anstatt dass",
                   "instead of (different subject)",
-                  "Anstatt dass er kam, blieb er zu Hause."
+                  "Anstatt dass er mir hilft, muss ich alles allein machen."
                 ]
               }
             ],
@@ -9503,14 +9503,14 @@
             "translation": "He's sick, so he can't come."
           },
           {
-            "rule": "je...desto starts each clause with a comma, using comparatives.",
+            "rule": "je + comparative opens the first clause (verb at the end); desto + comparative opens the second clause (verb directly after the comparative). A comma separates the two.",
             "example": "Je mehr du übst, desto besser wirst du.",
             "translation": "The more you practice, the better you get."
           }
         ],
         "examples": [
           "Ich lerne Deutsch, indem ich Filme schaue. — I learn German by watching films.",
-          "Sie verbessert sich, dadurch dass sie täglich übt. — She improves by practicing daily.",
+          "Sie verbessert sich dadurch, dass sie täglich übt. — She improves by practicing daily.",
           "Er ging, ohne zu fragen. — He left without asking.",
           "Anstatt zu lernen, schaut er fern. — Instead of studying, he watches TV.",
           "Es ist so kalt, dass wir frieren. — It's so cold we're freezing.",
@@ -9529,10 +9529,10 @@
           "type": "conjunction"
         },
         {
-          "german": "dadurch dass",
+          "german": "dadurch, dass",
           "arabic": "by the fact that",
-          "example": "Dadurch dass er hilft, lerne ich schneller.",
-          "exampleArabic": "By his help, I learn faster.",
+          "example": "Dadurch, dass er hilft, lerne ich schneller.",
+          "exampleArabic": "Because he helps, I learn faster.",
           "type": "conjunction"
         },
         {
@@ -9559,8 +9559,8 @@
         {
           "german": "anstatt dass",
           "arabic": "instead of (different subject)",
-          "example": "Anstatt dass er hilft, lacht er.",
-          "exampleArabic": "Instead of helping, he laughs.",
+          "example": "Anstatt dass er mir hilft, muss ich alles allein machen.",
+          "exampleArabic": "Instead of him helping me, I have to do everything alone.",
           "type": "conjunction"
         },
         {
@@ -10031,7 +10031,7 @@
       "title": "Comparative Clauses with Unrealistic Conditions: als ob / als wenn — Vergleichssätze: als ob / als wenn",
       "grammar": {
         "title": "Comparative Clauses with Unrealistic Conditions — als ob / als wenn + Konjunktiv II",
-        "content": "Many languages have an expression like \"as if\" or \"as though\" for describing a fictitious comparison — something appears, or someone behaves, as if a certain thing were true, even though it is, in fact, not true at all. This is exactly what als ob and als wenn express in German — two fully synonymous connectors, with als ob somewhat more common in writing and formal speech. The key idea to grasp first is that these clauses always describe an outward impression or appearance, while the underlying reality is different or the exact opposite; Er tut, als ob er krank wäre means he is pretending to be sick while in reality he is not sick at all.\n\nThe grammar behind this structure rests on two linked rules. First, since als ob and als wenn introduce a subordinate clause, the conjugated verb is pushed to the end of that clause, exactly as with weil or dass. Second, and more importantly, the verb must be in **Konjunktiv II**, never the ordinary indicative, because this mood is what signals the assumption is unreal — without it, the sentence loses its essential meaning of distinguishing appearance from reality. When the impression concerns the present, Konjunktiv II Präsens is used (wäre, hätte, or other modal forms); when the impression concerns something that appears to have already happened, Konjunktiv II Perfekt is used — hätte or wäre plus Partizip II — as in Sie spricht, als ob sie ihn nie gekannt hätte.\n\nThere is also a very common shortened form: ob or wenn can be dropped, keeping only als, but this omission forces a change in word order — the conjugated verb returns immediately after als, in second position, as in an ordinary main clause: Er tut, als wäre er krank instead of Er tut, als ob er krank wäre. The meaning is identical; the difference is purely stylistic, between a longer, more formal version and a shorter, more conversational one.\n\nThe most frequent learner mistake is using the ordinary indicative after als ob, mistaking it for a plain descriptive comparison — this strips the sentence of its intended meaning entirely, since without Konjunktiv II nothing distinguishes it from a real comparison. A second common mistake is forgetting to invert the verb when using the shortened als alone, producing Er tut, als er krank wäre instead of the correct Er tut, als wäre er krank.",
+        "content": "Many languages have an expression like \"as if\" or \"as though\" for describing a fictitious comparison — something appears, or someone behaves, as if a certain thing were true, even though it may not be true at all. This is exactly what als ob and als wenn express in German — two fully synonymous connectors, with als ob somewhat more common in writing and formal speech. The key idea to grasp first is that these clauses describe an outward impression or appearance, and the speaker either knows that it is not true or leaves it open; Er tut, als ob er krank wäre means he is pretending to be sick while in reality he is not sick at all.\n\nThe grammar behind this structure rests on two linked rules. First, since als ob and als wenn introduce a subordinate clause, the conjugated verb is pushed to the end of that clause, exactly as with weil or dass. Second, and more importantly, the verb normally stands in **Konjunktiv II**, because this mood signals that the comparison is unreal or uncertain. Konjunktiv I (als ob er krank sei) is also correct in formal writing, and the indicative is common in everyday speech, but in an exam Konjunktiv II is the safe choice. When the impression concerns the present, the present form of Konjunktiv II is used (wäre, hätte, wüsste, or würde + infinitive); when the impression concerns something that appears to have already happened, the past form (Konjunktiv II der Vergangenheit) is used — hätte or wäre plus Partizip II — as in Sie spricht, als ob sie ihn nie gekannt hätte.\n\nThere is also a very common shortened form: ob or wenn can be dropped, keeping only als, but this omission forces a change in word order — the conjugated verb returns immediately after als, in second position, as in an ordinary main clause: Er tut, als wäre er krank instead of Er tut, als ob er krank wäre. The meaning is identical, and both versions are correct in speech and in writing.\n\nThe most frequent learner mistake is writing the ordinary indicative after als ob (als ob er krank ist). You will hear it in everyday speech, but in exams and formal writing Konjunktiv II is expected, because it marks the comparison as unreal. A second common mistake is forgetting to invert the verb when using the shortened als alone, producing Er tut, als er krank wäre instead of the correct Er tut, als wäre er krank.",
         "tables": [
           {
             "title": "Sentence Structure with als ob / als wenn",
@@ -10082,7 +10082,7 @@
               {
                 "cells": [
                   "Sie benimmt sich,",
-                  "als when",
+                  "als wenn",
                   "sie",
                   "die Chefin",
                   "wäre"
@@ -10140,7 +10140,7 @@
         ],
         "rules": [
           {
-            "rule": "After als ob / als wenn, the verb comes at the end of the subordinate clause and is always in Konjunktiv II form.",
+            "rule": "After als ob / als wenn, the verb comes at the end of the subordinate clause and normally stands in Konjunktiv II.",
             "example": "Er tut, als ob er müde wäre.",
             "translation": "He acts as if he were tired."
           },
@@ -10150,12 +10150,12 @@
             "translation": "He acts as if he were tired. (same meaning in shortened form)"
           },
           {
-            "rule": "To express an unreal comparison in the past, use Konjunktiv II Perfekt: hätte/wäre + Partizip II.",
+            "rule": "To express an unreal comparison in the past, use the past form of Konjunktiv II: hätte/wäre + Partizip II.",
             "example": "Sie spricht, als ob sie ihn nie gekannt hätte.",
             "translation": "She speaks as if she had never known him."
           },
           {
-            "rule": "A sentence with als ob / als wenn always describes an unreal impression or appearance — the reality is the opposite of what the sentence says.",
+            "rule": "A sentence with als ob / als wenn describes an impression that is unreal or uncertain. After tun it is not true (he only pretends); after aussehen or klingen it can turn out to be true.",
             "example": "Er gibt Geld aus, als ob er reich wäre. (aber er ist nicht reich)",
             "translation": "He spends money as if he were rich. (but he is not rich)"
           }
@@ -10170,7 +10170,7 @@
           "Es klingt, als wenn jemand an die Tür klopfte. — It sounds as if someone were knocking on the door.",
           "Sie redet, als hätte sie ihn nie getroffen. — She talks as if she had never met him."
         ],
-        "tip": "💡 Remember the golden rule: **als ob / als wenn = end of clause** (Verbendstellung), while **als alone = verb in second position** (Inversion). In both cases, the verb is in **Konjunktiv II** because the matter is not real!"
+        "tip": "💡 Remember the golden rule: **als ob / als wenn = end of clause** (Verbendstellung), while **als alone = verb in second position** (Inversion). In both cases, use **Konjunktiv II** in exams and formal writing!"
       },
       "vocabulary": [
         {
@@ -10211,8 +10211,8 @@
         {
           "german": "vorgeben",
           "arabic": "to claim / to pretend",
-          "example": "Er gibt vor, als ob er die Antwort wüsste.",
-          "exampleArabic": "He claims as if he knew the answer.",
+          "example": "Er gibt vor, die Antwort zu wissen.",
+          "exampleArabic": "He pretends to know the answer.",
           "type": "verb"
         },
         {
@@ -10265,8 +10265,8 @@
         {
           "german": "tatsächlich",
           "arabic": "actually / in fact",
-          "example": "Er tut, als ob er arbeitet, aber tatsächlich schläft er.",
-          "exampleArabic": "He acts as if he is working, but actually he is sleeping.",
+          "example": "Er tut, als ob er arbeiten würde, aber tatsächlich schläft er.",
+          "exampleArabic": "He acts as if he were working, but actually he is sleeping.",
           "type": "adverb"
         },
         {
@@ -10299,14 +10299,14 @@
               "Er tut, als ob er krank war.",
               "Er tut, als ob er krank sein wird."
             ],
-            "hint": "بعد als ob تُستخدم صيغة Konjunktiv II دائماً للتعبير عن الغير حقيقي."
+            "hint": "After als ob, use Konjunktiv II for something that is not real."
           },
           {
             "type": "fill-blank",
             "id": "b2-18-q2",
             "question": "Complete the sentence using the appropriate verb in Konjunktiv II form: Sie sieht aus, als ob sie die ganze Nacht nicht geschlafen ___. (haben)",
             "answer": "hätte",
-            "hint": "للتعبير عن الماضي غير الحقيقي، استخدم Konjunktiv II Perfekt: hätte/wäre + Partizip II."
+            "hint": "For something unreal in the past, use hätte/wäre + Partizip II."
           },
           {
             "type": "drag-drop",
@@ -10318,32 +10318,32 @@
               "er",
               "Er",
               "ob",
-              "wäre,",
+              "wäre.",
               "spricht,",
               "Experte",
               "ein"
             ],
-            "hint": "بعد als ob يأتي الفاعل ثم المكملات ثم الفعل في النهاية."
+            "hint": "After als ob comes the subject, then the other elements, and the verb at the end."
           },
           {
             "type": "multiple-choice",
             "id": "b2-18-q4",
             "question": "What is the difference between the following two sentences?\nA) Er tut, als ob er müde wäre.\nB) Er tut, als wäre er müde.",
-            "answer": "الجملتان متطابقتان في المعنى، لكن ب تستخدم Inversion بعد als.",
+            "answer": "The two sentences mean the same, but B uses inversion after als.",
             "options": [
-              "الجملة أ تعني الحاضر والجملة ب تعني الماضي.",
-              "الجملتان متطابقتان في المعنى، لكن ب تستخدم Inversion بعد als.",
-              "الجملة ب خاطئة نحوياً.",
-              "الجملة أ تعبّر عن حقيقة والجملة ب تعبّر عن خيال."
+              "Sentence A refers to the present and sentence B to the past.",
+              "The two sentences mean the same, but B uses inversion after als.",
+              "Sentence B is grammatically wrong.",
+              "Sentence A describes a fact and sentence B something imagined."
             ],
-            "hint": "عند حذف ob، يأتي الفعل مباشرةً بعد als (Inversion)."
+            "hint": "When ob is left out, the verb comes directly after als (inversion)."
           },
           {
             "type": "fill-blank",
             "id": "b2-18-q5",
             "question": "Listen to the sentence and complete the blank: Das Kind weint, als ob die Welt ___.",
             "answer": "unterginge",
-            "hint": "الفعل untergehen في Konjunktiv II هو: unterginge.",
+            "hint": "The verb untergehen in Konjunktiv II: unterginge.",
             "audioPrompt": "Das Kind weint, als ob die Welt unterginge."
           },
           {
@@ -10354,19 +10354,19 @@
             "pairs": [
               {
                 "left": "Er gibt Geld aus, als ob er Millionär wäre.",
-                "right": "ينفق المال كأنه مليونير."
+                "right": "He spends money as if he were a millionaire."
               },
               {
                 "left": "Sie wirkt, als wenn sie nervös wäre.",
-                "right": "تبدو كأنها متوترة."
+                "right": "She seems as if she were nervous."
               },
               {
                 "left": "Er spricht, als hätte er alles verstanden.",
-                "right": "يتكلم كأنه فهم كل شيء."
+                "right": "He speaks as if he had understood everything."
               },
               {
                 "left": "Sie benimmt sich, als wäre sie die Chefin.",
-                "right": "تتصرف كأنها المديرة."
+                "right": "She behaves as if she were the boss."
               }
             ]
           },
@@ -10385,14 +10385,14 @@
               "nie",
               "getroffen."
             ],
-            "hint": "في الصيغة المختصرة مع als، يأتي الفعل في Konjunktiv II مباشرةً بعد als."
+            "hint": "In the short form with als, the verb in Konjunktiv II comes directly after als."
           },
           {
             "type": "speaking",
             "id": "b2-18-q8",
             "question": "Look at this situation and express it with a complete sentence using als ob or als wenn: (Your friend pretends not to know you, but he knows you well.)",
             "answer": "Er tut, als ob er mich nicht kennen würde. / Er tut, als würde er mich nicht kennen.",
-            "hint": "استخدم: Er tut, als ob er ... + Konjunktiv II"
+            "hint": "Use: Er tut, als ob er ... + Konjunktiv II"
           }
         ]
       }
@@ -10402,7 +10402,7 @@
       "title": "Two-Part Connectors in German — Zweiteilige Konnektoren",
       "grammar": {
         "title": "Two-Part Connectors — Zweiteilige Konnektoren",
-        "content": "Two-part connectors, or **Zweiteilige Konnektoren**, never appear alone; they split across two inseparable halves, where the first half signals that the second is coming, and neither can be dropped or swapped for another connector. Their core function is to link two grammatically parallel elements — whether full clauses, single words, or phrases within the same sentence — giving the style a logical precision that simple connectors cannot match.\n\nsowohl...als auch expresses a positive combination of two elements, both being true or present at once, corresponding to 'both... and.' **weder...noch** is its exact opposite: it negates both elements simultaneously and already carries negation within itself, so it never needs an additional nicht or kein in the same clause — doing so would produce an unacceptable double negative. entweder...oder expresses an exclusive choice between two alternatives with no third option, and it has the distinctive property that when a sentence actually opens with entweder, it triggers **inversion** — the conjugated verb comes directly before the subject, as in Entweder kommst du mit, oder ich gehe allein (Either you come along, or I go alone).\n\nnicht nur...sondern auch adds information beyond what's expected, showing that something isn't limited to the first element but extends to a second, often surprising one, usually with a note of emphasis. zwar...aber serves a different purpose: the speaker concedes a fact in the first half, then counters it with a reservation in the second — a staple of argumentative writing and opinion pieces, since it shows balance before a final judgment.\n\nMost of these connectors keep normal word order, except weder and entweder when they open the sentence, where the order becomes: opening element, then verb, then subject. Unlike subordinating connectors such as weil or dass, two-part connectors do not push the verb to the end of the second clause, since they link two equal units rather than a main clause and a subordinate one.\n\nThe most common mistake is adding nicht or kein inside a clause that already contains weder...noch, producing the incorrect Er hat weder kein Geld noch keine Zeit instead of the correct Er hat weder Geld noch Zeit, since weder...noch already carries full negation and needs no extra negating word.",
+        "content": "Two-part connectors, or **Zweiteilige Konnektoren**, never appear alone; they split across two inseparable halves, where the first half signals that the second is coming, and neither can be dropped or swapped for another connector. Their core function is to link two grammatically parallel elements — whether full clauses, single words, or phrases within the same sentence — giving the style a logical precision that simple connectors cannot match.\n\nsowohl...als auch expresses a positive combination of two elements, both being true or present at once, corresponding to 'both... and.' **weder...noch** is its exact opposite: it negates both elements simultaneously and already carries negation within itself, so it never needs an additional nicht or kein in the same clause — doing so would produce an unacceptable double negative. entweder...oder expresses an exclusive choice between two alternatives with no third option. When a sentence opens with entweder, two word orders are correct: **inversion**, with the conjugated verb directly before the subject, as in Entweder kommst du mit, oder ich gehe allein (Either you come along, or I go alone), or normal order, as in Entweder du kommst mit, oder ich gehe allein.\n\nnicht nur...sondern auch adds information beyond what's expected, showing that something isn't limited to the first element but extends to a second, often surprising one, usually with a note of emphasis. zwar...aber serves a different purpose: the speaker concedes a fact in the first half, then counters it with a reservation in the second — a staple of argumentative writing and opinion pieces, since it shows balance before a final judgment.\n\nIn the middle of a sentence, these connectors do not change the word order. When weder, zwar or nicht nur opens a whole clause, the verb comes next and then the subject (Zwar ist es spät, aber ich komme noch); after entweder, both orders are possible. When the connector only belongs to the subject, nothing changes (Nicht nur das Wetter war schlecht). Unlike subordinating connectors such as weil or dass, two-part connectors do not push the verb to the end of the second clause, since they link two equal units rather than a main clause and a subordinate one.\n\nThe most common mistake is adding nicht or kein inside a clause that already contains weder...noch, producing the incorrect Er hat weder kein Geld noch keine Zeit instead of the correct Er hat weder Geld noch Zeit, since weder...noch already carries full negation and needs no extra negating word.",
         "tables": [
           {
             "title": "Table of Two-Part Connectors — Zweiteilige Konnektoren",
@@ -10486,24 +10486,24 @@
                 "cells": [
                   "entweder … oder",
                   "at the beginning or in the middle of the sentence",
-                  "Yes — Inversion if the sentence begins with entweder",
-                  "Entweder kommt er, oder wir gehen ohne ihn."
+                  "Both orders are possible if the sentence begins with entweder",
+                  "Entweder kommt er, oder wir gehen ohne ihn. / Entweder er kommt, oder wir gehen ohne ihn."
                 ]
               },
               {
                 "cells": [
                   "nicht nur … sondern auch",
-                  "in the middle of the sentence",
-                  "No — normal word order",
+                  "in the middle of the sentence or at the beginning",
+                  "No — normal word order; Inversion only if nicht nur opens a whole clause",
                   "Er ist nicht nur müde, sondern auch krank."
                 ]
               },
               {
                 "cells": [
                   "zwar … aber",
-                  "in the middle of the sentence",
-                  "No — normal word order",
-                  "Das ist zwar richtig, aber nicht vollständig."
+                  "at the beginning or in the middle of the sentence",
+                  "Yes — Inversion if the sentence begins with zwar",
+                  "Das ist zwar richtig, aber nicht vollständig. / Zwar ist das richtig, aber es ist nicht vollständig."
                 ]
               }
             ],
@@ -10522,12 +10522,12 @@
             "translation": "She has neither time nor desire to go to the cinema."
           },
           {
-            "rule": "entweder … oder: expresses exclusive choice. When the sentence begins with entweder, Inversion occurs (the verb comes before the subject).",
+            "rule": "entweder … oder: expresses exclusive choice. When the sentence begins with entweder, the verb can come before the subject (Inversion) or after it; both are correct.",
             "example": "Entweder lernst du jetzt, oder du fällst durch die Prüfung.",
             "translation": "Either you study now, or you will fail the exam."
           },
           {
-            "rule": "nicht nur … sondern auch and zwar … aber: the first adds and emphasizes, the second acknowledges a fact then opposes it. Both do not change the basic word order of the sentence.",
+            "rule": "nicht nur … sondern auch and zwar … aber: the first adds and emphasizes, the second acknowledges a fact then opposes it. In the middle of the sentence, neither changes the word order; when zwar opens the sentence, the verb comes directly after it.",
             "example": "Das Restaurant ist zwar teuer, aber das Essen ist ausgezeichnet.",
             "translation": "The restaurant is admittedly expensive, but the food is excellent."
           }
@@ -10670,7 +10670,7 @@
           {
             "type": "multiple-choice",
             "id": "b2-20-q1",
-            "question": "Choose the correct connector to complete the sentence: ___ das Wetter schlecht war, haben wir den Ausflug genossen.",
+            "question": "Choose the correct connector to complete the sentence: ___ war das Wetter schlecht, aber wir haben den Ausflug genossen.",
             "answer": "Zwar",
             "options": [
               "Sowohl",
@@ -10713,7 +10713,7 @@
               "Projekt",
               "absagen"
             ],
-            "hint": "Remember: when the sentence begins with entweder, Inversion occurs in the first clause."
+            "hint": "After entweder at the beginning, the verb can come directly before the subject (Inversion)."
           },
           {
             "type": "multiple-choice",
@@ -10736,23 +10736,23 @@
             "pairs": [
               {
                 "left": "sowohl … als auch",
-                "right": "جمع إيجابي بين عنصرين"
+                "right": "positive combination of two elements"
               },
               {
                 "left": "weder … noch",
-                "right": "نفي كلا العنصرين"
+                "right": "negation of both elements"
               },
               {
                 "left": "entweder … oder",
-                "right": "الاختيار بين بديلين"
+                "right": "choice between two alternatives"
               },
               {
                 "left": "nicht nur … sondern auch",
-                "right": "إضافة مع تأكيد وتجاوز التوقعات"
+                "right": "addition with emphasis, going beyond what is expected"
               },
               {
                 "left": "zwar … aber",
-                "right": "إقرار بحقيقة مع معارضتها"
+                "right": "admitting a fact, then setting something against it"
               }
             ]
           },
@@ -10778,7 +10778,7 @@
       "title": "Prepositions with Genitive — Präpositionen mit Genitiv",
       "grammar": {
         "title": "Prepositions that take the Genitive case — trotz, während, wegen, aufgrund, (an)statt, innerhalb, außerhalb",
-        "content": "Having already learned the prepositions that require the accusative or the dative, B2 introduces a further group that requires an entirely different case: the **genitive**, which marks possession or an indirect relationship of belonging rather than location or movement. Its effect is most visible in how the definite article and the ending of masculine and neuter nouns change.\n\nThe key prepositions here are trotz (despite), which signals that a result is unaffected by the stated cause; während (during), which marks a simultaneous time frame; wegen and aufgrund, both expressing cause, though aufgrund is more formal and typical of reports and administrative writing; (an)statt, which expresses substitution or a preferred alternative; and innerhalb / außerhalb, which mark spatial or temporal boundaries, inside and outside.\n\nMorphologically, the central rule is this: with masculine and neuter nouns, the article der or das becomes des, and the noun itself takes an -s or -es ending (especially with one-syllable nouns), as in des Mannes or des Kindes. With feminine nouns and plurals, only the article changes, to der, while the noun itself stays unchanged, as in der Frau or der Kinder. This extra change to the noun's ending is what fundamentally sets the **genitive** apart from the dative and accusative, which usually only change the article.\n\nIt is worth knowing that the genitive belongs more to written and formal registers than to everyday spoken language; in casual speech, German speakers frequently replace the genitive with the dative after wegen or trotz, saying wegen dem Regen instead of wegen des Regens. This usage is considered non-standard and is marked wrong in exams and formal or academic writing, which is exactly the register this lesson targets.\n\nThe most common mistake, especially for learners whose native language has no comparable case system that reshapes both noun and article together, is forgetting to add -s or -es to a masculine or neuter noun after des, producing the incorrect des Mann instead of des Mannes. Remember that the genitive always demands two simultaneous changes — article and noun — with masculine and neuter nouns.",
+        "content": "Having already learned the prepositions that require the accusative or the dative, B2 introduces a further group that requires an entirely different case: the **genitive**, which marks possession or an indirect relationship of belonging rather than location or movement. Its effect is most visible in how the definite article and the ending of masculine and neuter nouns change.\n\nThe key prepositions here are trotz (despite), which signals that a result is unaffected by the stated cause; während (during), which marks a simultaneous time frame; wegen and aufgrund, both expressing cause, though aufgrund is more formal and typical of reports and administrative writing; (an)statt, which expresses substitution or a preferred alternative; and innerhalb / außerhalb, which mark spatial or temporal boundaries, inside and outside.\n\nMorphologically, the central rule is this: with masculine and neuter nouns, the article der or das becomes des, and the noun itself takes an -s or -es ending (especially with one-syllable nouns), as in des Mannes or des Kindes. Weak masculine nouns take -n or -en instead: des Kollegen, des Kunden, des Patienten. With feminine nouns and plurals, only the article changes, to der, while the noun itself stays unchanged, as in der Frau or der Kinder. This extra change to the noun's ending is what fundamentally sets the **genitive** apart from the dative and accusative, which usually only change the article.\n\nIt is worth knowing that the genitive belongs more to written and formal registers than to everyday spoken language; in casual speech, German speakers frequently replace the genitive with the dative after wegen or trotz, saying wegen dem Regen instead of wegen des Regens. This usage is colloquial; in exams and in formal or academic writing, which is exactly the register this lesson targets, use the genitive. Two dative forms are standard, however: plural nouns without an article or adjective, because they cannot show the genitive (trotz Beweisen, wegen Problemen), and nouns after innerhalb von and außerhalb von (innerhalb von zwei Tagen).\n\nThe most common mistake, especially for learners whose native language has no comparable case system that reshapes both noun and article together, is forgetting to add -s or -es to a masculine or neuter noun after des, producing the incorrect des Mann instead of des Mannes. Remember that the genitive always demands two simultaneous changes — article and noun — with masculine and neuter nouns.",
         "tables": [
           {
             "title": "Declension of the definite article in Genitive case",
@@ -10896,7 +10896,7 @@
         ],
         "rules": [
           {
-            "rule": "The prepositions trotz, wegen, während, (an)statt, aufgrund, innerhalb, and außerhalb always require the Genitive case in formal writing and exams.",
+            "rule": "The prepositions trotz, wegen, während, (an)statt, aufgrund, innerhalb, and außerhalb take the Genitive case in formal writing and exams. Exceptions: plural nouns without an article or adjective (trotz Beweisen) and innerhalb/außerhalb von + dative (innerhalb von zwei Tagen).",
             "example": "Trotz des schlechten Wetters gingen wir spazieren.",
             "translation": "Despite the bad weather, we went for a walk."
           },
@@ -10926,7 +10926,7 @@
           "Außerhalb der Geschäftszeiten ist das Büro nicht erreichbar. — Outside business hours, the office is not reachable.",
           "Trotz ihrer Müdigkeit beendete sie den Bericht noch am selben Abend. — Despite her tiredness, she finished the report the same evening."
         ],
-        "tip": "💡 Remember a golden rule: when you see one of these prepositions (trotz, wegen, während, aufgrund, statt, innerhalb, außerhalb), check the gender of the noun that follows — if it is masculine or neuter, add **-(e)s** to the noun and change the article to **des**; if it is feminine or plural, change the article to **der** only without changing the noun. This simple rule covers 90% of cases!"
+        "tip": "💡 Remember a golden rule: when you see one of these prepositions (trotz, wegen, während, aufgrund, statt, innerhalb, außerhalb), check the gender of the noun that follows — if it is masculine or neuter, add **-(e)s** to the noun (weak nouns: **-(e)n**, des Kunden) and change the article to **des**; if it is feminine or plural, change the article to **der** only without changing the noun. This simple rule covers 90% of cases!"
       },
       "vocabulary": [
         {
@@ -11122,27 +11122,27 @@
             "pairs": [
               {
                 "left": "trotz",
-                "right": "رغم / على الرغم من"
+                "right": "despite / in spite of"
               },
               {
                 "left": "während",
-                "right": "خلال / أثناء"
+                "right": "during"
               },
               {
                 "left": "wegen",
-                "right": "بسبب"
+                "right": "because of"
               },
               {
                 "left": "statt",
-                "right": "بدلاً من"
+                "right": "instead of"
               },
               {
                 "left": "innerhalb",
-                "right": "داخل / في غضون"
+                "right": "inside / within"
               },
               {
                 "left": "außerhalb",
-                "right": "خارج"
+                "right": "outside"
               }
             ]
           },

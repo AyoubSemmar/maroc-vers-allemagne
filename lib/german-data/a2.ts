@@ -614,7 +614,7 @@ export const A2: Level = {
           {
             type: 'speaking', id: 'a2-03-q7',
             question: 'قل بالألمانية: "أسكن منذ سنة مع صديقي"',
-            answer: 'Ich wohne seit einem Jahr mit meinem Freund',
+            answer: 'Ich wohne seit einem Jahr mit meinem Freund zusammen',
           },
           {
             type: 'fill-blank', id: 'a2-03-q8',
@@ -635,7 +635,7 @@ export const A2: Level = {
             answer: 'aus',
             hint: 'مع البلد الأصلي نستخدم aus',
           },
-          { type: 'fill-blank', id: 'a2-03-q11', question: 'أكمل: "Ich gehe ___ Schule." (zu + die)', answer: 'zur', hint: 'zu + der (Dativ مؤنث) = zur' },
+          { type: 'fill-blank', id: 'a2-03-q11', question: 'أكمل: "Ich gehe ___ Schule." (zu + der)', answer: 'zur', hint: 'zu + der (Dativ مؤنث) = zur' },
           { type: 'multiple-choice', id: 'a2-03-q12', question: 'أيّ فعل يأخذ Dativ؟', options: ['kaufen', 'sehen', 'gefallen', 'haben'], answer: 'gefallen' },
           { type: 'fill-blank', id: 'a2-03-q13', question: 'أكمل: "Ich gratuliere ___ zum Geburtstag." (لك → Dativ)', answer: 'dir', hint: 'du → dir في Dativ' },
           { type: 'multiple-choice', id: 'a2-03-q14', question: 'الجملة الصحيحة:', options: ['Ich helfe meinen Vater.', 'Ich helfe meinem Vater.', 'Ich helfe mein Vater.', 'Ich helfe meinen Vaters.'], answer: 'Ich helfe meinem Vater.' },
@@ -996,7 +996,7 @@ export const A2: Level = {
           {
             type: 'multiple-choice', id: 'a2-05-q1',
             question: 'ما Komparativ من "groß"؟',
-            options: ['größer', 'mehr groß', 'grösser', 'am größten'],
+            options: ['größer', 'mehr groß', 'großer', 'am größten'],
             answer: 'größer',
           },
           {
@@ -1238,13 +1238,13 @@ export const A2: Level = {
           {
             type: 'drag-drop', id: 'a2-06-q6',
             question: 'رتّب: "أبقى في البيت لأنها تمطر"',
-            words: ['Ich', 'bleibe', 'zu', 'Hause', 'weil', 'es', 'regnet'],
-            answer: 'Ich bleibe zu Hause weil es regnet',
+            words: ['Ich', 'bleibe', 'zu', 'Hause,', 'weil', 'es', 'regnet'],
+            answer: 'Ich bleibe zu Hause, weil es regnet',
           },
           {
             type: 'speaking', id: 'a2-06-q7',
             question: 'قل بالألمانية: "أعتقد أن الفيلم مثير"',
-            answer: 'Ich glaube dass der Film interessant ist',
+            answer: 'Ich glaube, dass der Film interessant ist',
           },
           {
             type: 'fill-blank', id: 'a2-06-q8',
@@ -1349,7 +1349,7 @@ export const A2: Level = {
           },
           {
             rule: 'في السؤال: الضمير بعد الفاعل.',
-            example: '**Wäscht du dich**?',
+            example: '**Wäschst du dich**?',
             translation: 'هل تغتسل؟',
           },
           {
@@ -2009,7 +2009,7 @@ export const A2: Level = {
         { german: 'Schnee', arabic: 'الثلج', gender: 'der', example: 'Der Schnee ist weiß.', exampleArabic: 'الثلج أبيض.', type: 'noun' },
         { german: 'Wind', arabic: 'الريح', gender: 'der', plural: 'Winde', example: 'Der Wind weht.', exampleArabic: 'الريح تهب.', type: 'noun' },
         { german: 'Wolke', arabic: 'السحابة', gender: 'die', plural: 'Wolken', example: 'Viele Wolken am Himmel.', exampleArabic: 'سحب كثيرة في السماء.', type: 'noun' },
-        { german: 'Nebel', arabic: 'الضباب', gender: 'der', example: 'Der Nebel ist dick.', exampleArabic: 'الضباب كثيف.', type: 'noun' },
+        { german: 'Nebel', arabic: 'الضباب', gender: 'der', example: 'Der Nebel ist dicht.', exampleArabic: 'الضباب كثيف.', type: 'noun' },
         { german: 'Himmel', arabic: 'السماء', gender: 'der', example: 'Der Himmel ist blau.', exampleArabic: 'السماء زرقاء.', type: 'noun' },
         { german: 'Gewitter', arabic: 'العاصفة الرعدية', gender: 'das', plural: 'Gewitter', example: 'Es gibt ein Gewitter.', exampleArabic: 'هناك عاصفة.', type: 'noun' },
         { german: 'Regenschirm', arabic: 'المظلة', gender: 'der', plural: 'Regenschirme', example: 'Nimm deinen Regenschirm!', exampleArabic: 'خذ مظلتك!', type: 'noun' },
@@ -2492,8 +2492,8 @@ export const A2: Level = {
           {
             type: 'drag-drop', id: 'a2-12-q6',
             question: 'رتّب: "أعتقد أنك محق"',
-            words: ['Ich', 'glaube', 'dass', 'du', 'Recht', 'hast'],
-            answer: 'Ich glaube dass du Recht hast',
+            words: ['Ich', 'glaube,', 'dass', 'du', 'Recht', 'hast'],
+            answer: 'Ich glaube, dass du Recht hast',
           },
           {
             type: 'speaking', id: 'a2-12-q7',
@@ -2757,7 +2757,7 @@ Ich habe gestern arbeiten müssen. وليس Ich habe gearbeitet gemusst.
         { german: 'machen',    arabic: 'يفعل',          example: 'Was wolltest du machen?',        exampleArabic: 'ماذا أردت أن تفعل؟',  type: 'verb' },
         { german: 'die Prüfung', arabic: 'الامتحان',     example: 'Ich musste für die Prüfung lernen.', exampleArabic: 'كان عليّ الدراسة للامتحان.', type: 'noun', gender: 'die', plural: 'die Prüfungen' },
         { german: 'die Schule', arabic: 'المدرسة',       example: 'Als Kind musste ich in die Schule gehen.', exampleArabic: 'حين كنت طفلاً كان عليّ الذهاب للمدرسة.', type: 'noun', gender: 'die', plural: 'die Schulen' },
-        { german: 'der Termin', arabic: 'الموعد',        example: 'Ich konnte den Termin nicht halten.', exampleArabic: 'لم أستطع الالتزام بالموعد.', type: 'noun', gender: 'der', plural: 'die Termine' },
+        { german: 'der Termin', arabic: 'الموعد',        example: 'Ich konnte den Termin nicht einhalten.', exampleArabic: 'لم أستطع الالتزام بالموعد.', type: 'noun', gender: 'der', plural: 'die Termine' },
         { german: 'das Wochenende', arabic: 'عطلة الأسبوع', example: 'Am Wochenende wollte ich schlafen.', exampleArabic: 'في عطلة الأسبوع أردت النوم.', type: 'noun', gender: 'das', plural: 'die Wochenenden' },
         { german: 'der Urlaub', arabic: 'الإجازة',        example: 'Im Urlaub konnten wir nicht reisen.', exampleArabic: 'في الإجازة لم نستطع السفر.', type: 'noun', gender: 'der', plural: 'die Urlaube' },
         { german: 'leider',    arabic: 'للأسف',          example: 'Ich konnte leider nicht kommen.', exampleArabic: 'للأسف لم أستطع المجيء.', type: 'adverb' },
@@ -2790,7 +2790,7 @@ Ich habe gestern arbeiten müssen. وليس Ich habe gearbeitet gemusst.
           ], answer: 'matched' },
           { type: 'drag-drop', id: 'a2-14-q7', question: 'رتّب (Präteritum): "أبي أراد السفر إلى برلين"', words: ['Mein', 'Vater', 'wollte', 'nach', 'Berlin', 'reisen'], answer: 'Mein Vater wollte nach Berlin reisen' },
           { type: 'speaking', id: 'a2-14-q8', question: 'قل بـ Präteritum: "كان عليّ الاستيقاظ مبكراً"', answer: 'Ich musste früh aufstehen' },
-          { type: 'fill-blank', id: 'a2-14-q9', question: 'استمع وأكمل: "Wir ___ ins Kino gehen." (durften / dürfen)', audioPrompt: 'Wir durften ins Kino gehen.', answer: 'durften', hint: 'dürfen في الماضي → durften (wir)' },
+          { type: 'fill-blank', id: 'a2-14-q9', question: 'استمع وأكمل: "Wir ___ ins Kino gehen." (dürfen)', audioPrompt: 'Wir durften ins Kino gehen.', answer: 'durften', hint: 'dürfen في الماضي → durften (wir)' },
           { type: 'multiple-choice', id: 'a2-14-q10', question: 'في 95% من الحالات اليومية نستعمل أيّ صيغة للأفعال الناقصة في الماضي؟', options: ['Perfekt', 'Präteritum', 'Plusquamperfekt', 'Konjunktiv'], answer: 'Präteritum' },
           { type: 'fill-blank', id: 'a2-14-q11', question: 'Präteritum من dürfen مع wir؟', answer: 'durften', hint: 'dürfen → durfte/durften' },
           { type: 'multiple-choice', id: 'a2-14-q12', question: 'صيغة Präteritum من sollen مع ich؟', options: ['solle', 'sollte', 'sollst', 'sollten'], answer: 'sollte' },
@@ -3053,7 +3053,7 @@ würde زائد مصدر الفعل في نهاية الجملة: صيغة عا�
         { german: 'achten auf', arabic: 'ينتبه إلى',         example: 'Achte auf den Verkehr!',           exampleArabic: 'انتبه إلى المرور!',  type: 'verb' },
         { german: 'sich erinnern an', arabic: 'يتذكر',       example: 'Ich erinnere mich an dich.',        exampleArabic: 'أتذكّرك.',          type: 'verb' },
         { german: 'glauben an', arabic: 'يؤمن بـ',           example: 'Ich glaube an dich.',               exampleArabic: 'أنا أؤمن بك.',      type: 'verb' },
-        { german: 'die Sache', arabic: 'الشيء / الموضوع',     example: 'Was ist die Sache?',                exampleArabic: 'ما الموضوع؟',       type: 'noun', gender: 'die', plural: 'die Sachen' },
+        { german: 'die Sache', arabic: 'الشيء / الموضوع',     example: 'Das ist eine wichtige Sache.',                exampleArabic: 'ما الموضوع؟',       type: 'noun', gender: 'die', plural: 'die Sachen' },
         { german: 'das Thema', arabic: 'الموضوع',             example: 'Wir haben ein wichtiges Thema.',   exampleArabic: 'لدينا موضوع مهم.',  type: 'noun', gender: 'das', plural: 'die Themen' },
         { german: 'die Frage', arabic: 'السؤال',              example: 'Eine Frage, bitte.',                exampleArabic: 'سؤال من فضلك.',     type: 'noun', gender: 'die', plural: 'die Fragen' },
         { german: 'die Antwort', arabic: 'الإجابة',            example: 'Was ist die Antwort?',              exampleArabic: 'ما الإجابة؟',       type: 'noun', gender: 'die', plural: 'die Antworten' },

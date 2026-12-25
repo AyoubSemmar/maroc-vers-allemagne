@@ -1,11 +1,12 @@
 'use client'
 
-import { useRef, useState, useEffect, type ReactNode } from 'react'
+import { useRef, useState, useEffect } from 'react'
 import { useTranslations, useLocale } from 'next-intl'
 import { Link } from '@/i18n/navigation'
 import { dirFor, type AppLocale } from '@/i18n/routing'
 import type { Lesson, Level, GrammarTable, VocabItem, Gender } from '@/lib/german-data/types'
 import { useProgress } from '@/lib/useProgress'
+import BidiText from '@/components/learn-german/BidiText'
 import AudioButton from '@/components/learn-german/AudioButton'
 import { isRight } from '@/lib/learn-german/checkAnswer'
 import DragDropExercise from '@/components/learn-german/DragDropExercise'
@@ -22,56 +23,6 @@ import Icon, { type IconName } from '@/components/ui/Icon'
 import AdSlot from '@/components/ads/AdSlot'
 
 type Tab = 'grammar' | 'vocab' | 'exercise' | 'skills'
-
-// Auto-detects Latin-script runs (German words/phrases) inside Arabic prose
-// and isolates their direction so punctuation doesn't scramble; ** markers
-// (the data's inline-emphasis convention, e.g. "arbeit**e**st") are parsed
-// into real <strong> — the data was never passed through a markdown
-// renderer, so without this every "**" showed up as literal asterisks.
-const LATIN_RUN = /"[^"]+"|„[^"]+(?:"|")|«[^»]+»|'[^']+'|[A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß0-9 ,.\-!?':;()]*[A-Za-zÄÖÜäöüß.!?]/g
-const BOLD_SPAN = /\*\*(.+?)\*\*/g
-
-function wrapLatinRuns(segment: string, keyPrefix: string): ReactNode[] {
-  const parts: ReactNode[] = []
-  let lastIndex = 0
-  let match
-  let key = 0
-  LATIN_RUN.lastIndex = 0
-  while ((match = LATIN_RUN.exec(segment)) !== null) {
-    if (match.index > lastIndex) {
-      parts.push(<span key={`${keyPrefix}-t${key++}`}>{segment.slice(lastIndex, match.index)}</span>)
-    }
-    parts.push(
-      <bdi key={`${keyPrefix}-b${key++}`} dir="ltr" style={{ unicodeBidi: 'isolate' }}>
-        {match[0]}
-      </bdi>
-    )
-    lastIndex = LATIN_RUN.lastIndex
-  }
-  if (lastIndex < segment.length) {
-    parts.push(<span key={`${keyPrefix}-t${key++}`}>{segment.slice(lastIndex)}</span>)
-  }
-  return parts
-}
-
-function BidiText({ text, className }: { text: string; className?: string }) {
-  const out: ReactNode[] = []
-  let lastIndex = 0
-  let match
-  let key = 0
-  BOLD_SPAN.lastIndex = 0
-  while ((match = BOLD_SPAN.exec(text)) !== null) {
-    if (match.index > lastIndex) {
-      out.push(...wrapLatinRuns(text.slice(lastIndex, match.index), `p${key++}`))
-    }
-    out.push(<strong key={`s${key}`}>{wrapLatinRuns(match[1], `s${key++}`)}</strong>)
-    lastIndex = BOLD_SPAN.lastIndex
-  }
-  if (lastIndex < text.length) {
-    out.push(...wrapLatinRuns(text.slice(lastIndex), `p${key++}`))
-  }
-  return <span className={className}>{out}</span>
-}
 
 const GENDER_STYLES: Record<Gender, { bg: string; text: string; label: string }> = {
   der: { bg: 'bg-blue-100', text: 'text-blue-700', label: 'der' },

@@ -108,7 +108,7 @@
               {
                 "cells": [
                   "Sprechen Sie Deutsch?",
-                  "Do you speak German?",
+                  "Do you speak German? (yes/no question: the verb comes first)",
                   "Ja, ein bisschen."
                 ]
               }
@@ -268,15 +268,15 @@
         {
           "german": "marokkanisch",
           "arabic": "Moroccan",
-          "example": "Ich bin marokkanisch.",
-          "exampleArabic": "I am Moroccan.",
+          "example": "Mein Pass ist marokkanisch.",
+          "exampleArabic": "My passport is Moroccan.",
           "type": "adjective"
         },
         {
           "german": "deutsch",
           "arabic": "German",
-          "example": "Er ist deutsch.",
-          "exampleArabic": "He is German.",
+          "example": "Das Auto ist deutsch.",
+          "exampleArabic": "The car is German.",
           "type": "adjective"
         },
         {
@@ -386,8 +386,8 @@
           "german": "das Alter",
           "arabic": "age",
           "gender": "das",
-          "example": "Mein Alter ist 25.",
-          "exampleArabic": "I'm 25.",
+          "example": "Er ist in meinem Alter.",
+          "exampleArabic": "He is my age.",
           "type": "noun"
         },
         {
@@ -884,7 +884,7 @@
         {
           "german": "eins",
           "arabic": "1 (one)",
-          "example": "Ein Kaffee, bitte.",
+          "example": "Einen Kaffee, bitte.",
           "exampleArabic": "A coffee, please.",
           "type": "number"
         },
@@ -1581,15 +1581,15 @@
         {
           "german": "kochen",
           "arabic": "to cook",
-          "example": "Ich koche Abendessen.",
+          "example": "Ich koche das Abendessen.",
           "exampleArabic": "I cook dinner.",
           "type": "verb"
         },
         {
           "german": "schlafen",
           "arabic": "to sleep",
-          "example": "Ich schlafe um 23 Uhr.",
-          "exampleArabic": "I sleep at 11 PM.",
+          "example": "Ich gehe um 23 Uhr schlafen.",
+          "exampleArabic": "I go to sleep at 11 PM.",
           "type": "verb"
         },
         {
@@ -1660,7 +1660,7 @@
           "arabic": "weekend",
           "gender": "das",
           "plural": "Wochenenden",
-          "example": "Am Wochenende schlafe ich lang.",
+          "example": "Am Wochenende schlafe ich lange.",
           "exampleArabic": "On the weekend I sleep in.",
           "type": "noun"
         },
@@ -1693,8 +1693,8 @@
           "german": "Abendessen",
           "arabic": "dinner / evening meal",
           "gender": "das",
-          "example": "Wir essen Abendessen um 19 Uhr.",
-          "exampleArabic": "We have dinner at 7 PM.",
+          "example": "Das Abendessen ist um 19 Uhr.",
+          "exampleArabic": "Dinner is at 7 PM.",
           "type": "noun"
         },
         {
@@ -2286,8 +2286,8 @@
           "arabic": "table",
           "gender": "der",
           "plural": "Tische",
-          "example": "Ein Tisch für zwei.",
-          "exampleArabic": "A table for two.",
+          "example": "Einen Tisch für zwei, bitte.",
+          "exampleArabic": "A table for two, please.",
           "type": "noun"
         },
         {
@@ -2368,8 +2368,8 @@
           "german": "das Abendessen",
           "arabic": "dinner",
           "gender": "das",
-          "example": "Wir essen Abendessen um 19 Uhr.",
-          "exampleArabic": "We have dinner at 7pm.",
+          "example": "Das Abendessen ist um 19 Uhr.",
+          "exampleArabic": "Dinner is at 7pm.",
           "type": "noun"
         },
         {
@@ -2408,7 +2408,7 @@
           "german": "der Käse",
           "arabic": "cheese",
           "gender": "der",
-          "example": "Käsebrot, bitte.",
+          "example": "Ein Käsebrot, bitte.",
           "exampleArabic": "Cheese sandwich, please.",
           "type": "noun"
         },
@@ -2506,7 +2506,7 @@
             "options": [
               "Die Speisekarte, bitte!",
               "Die Rechnung, bitte!",
-              "Ein Tisch, bitte!",
+              "Einen Tisch, bitte!",
               "Das Essen, bitte!"
             ],
             "answer": "Die Rechnung, bitte!"
@@ -2706,7 +2706,7 @@
       "order": 5,
       "grammar": {
         "title": "Possessive Pronouns — mein, dein, sein, ihr",
-        "content": "When you talk about your family, you constantly need to say my father, my mother, my brother, your sister. That is exactly what possessive pronouns do in German: mein, dein, sein, ihr, unser, euer. But they work in a fundamentally different way than in many other languages, so let's build the idea step by step.\n\nIn some languages, possession is shown by attaching an ending directly onto the noun itself, so the possessor and the noun fuse into one word. German never does this. The possessive is always a separate word placed in front of the noun, as in mein Vater (my father, literally \"my father\" as two words). Keep this first rule firmly in mind: in German it is always two separate words.\n\nThe second, trickier point is that a German possessive actually has two parts. The first part is the stem, and it depends on who the owner is: I gives mein, you gives dein, he gives sein, she gives ihr, we gives unser, you-plural gives euer. The second part is the ending, and this is the part that trips learners up, because the ending changes according to the gender and case of the thing owned — the noun that follows — not according to the owner.\n\nFor example: mein Vater has no ending at all, because Vater is masculine. But meine Mutter adds -e, because Mutter is feminine. Notice that mein itself did not change because the speaker is still \"I\" — what changed is the gender of the object owned. And if that masculine noun becomes the direct object (accusative case), for instance after a verb like \"to love,\" the ending changes again to -en: Ich liebe meinen Bruder.\n\nOne detail worth flagging: the word ihr covers three different meanings depending on context — her, their, or even your (plural, informal). There is no separate form to distinguish them; only the full sentence tells you which one is meant.\n\nA very common mistake is forgetting the ending altogether and saying mein Mutter instead of meine Mutter, because the possessive feels like it \"shouldn't\" change. The fix: always check the gender of the thing owned first, then pick the ending that matches it — never the gender of the owner.",
+        "content": "When you talk about your family, you constantly need to say my father, my mother, my brother, your sister. That is exactly what possessive pronouns do in German: mein, dein, sein, ihr, unser, euer. But they work in a fundamentally different way than in many other languages, so let's build the idea step by step.\n\nIn some languages, possession is shown by attaching an ending directly onto the noun itself, so the possessor and the noun fuse into one word. German never does this. The possessive is always a separate word placed in front of the noun, as in mein Vater (my father, literally \"my father\" as two words). Keep this first rule firmly in mind: in German it is always two separate words.\n\nThe second, trickier point is that a German possessive actually has two parts. The first part is the stem, and it depends on who the owner is: I gives mein, you gives dein, he gives sein, she gives ihr, we gives unser, you-plural gives euer. The second part is the ending, and this is the part that trips learners up, because the ending changes according to the gender and case of the thing owned — the noun that follows — not according to the owner.\n\nFor example: mein Vater has no ending at all, because Vater is masculine. But meine Mutter adds -e, because Mutter is feminine. Notice that mein itself did not change because the speaker is still \"I\" — what changed is the gender of the object owned. And if that masculine noun becomes the direct object (accusative case), for instance after a verb like \"to love,\" the ending changes again to -en: Ich liebe meinen Bruder.\n\nOne detail worth flagging: the possessive ihr can mean her or their, and only the full sentence tells you which one is meant. With a capital letter, Ihr means your (formal). For a group of friends, your is euer or eure: euer Vater, eure Mutter.\n\nA very common mistake is forgetting the ending altogether and saying mein Mutter instead of meine Mutter, because the possessive feels like it \"shouldn't\" change. The fix: always check the gender of the thing owned first, then pick the ending that matches it — never the gender of the owner.",
         "tables": [
           {
             "title": "Possessive Pronouns — Stem by Owner",
@@ -2841,7 +2841,7 @@
           "Ihre Kinder gehen schon zur Schule. — Her children already go to school.",
           "Meine Großmutter kocht das beste Couscous! — My grandmother cooks the best couscous!"
         ],
-        "tip": "💡 Note that \"ihr\" can mean \"her\" or \"their\" or \"your (pl.)\" — context clarifies the meaning. When \"Ihr\" is capitalized mid-sentence, it means \"your\" (formal)."
+        "tip": "💡 Note that \"ihr\" can mean \"her\" or \"their\" — context clarifies the meaning. When \"Ihr\" is capitalized mid-sentence, it means \"your\" (formal). When you talk to several friends, \"your\" is \"euer/eure\"."
       },
       "vocabulary": [
         {
@@ -3523,7 +3523,7 @@
           "Meine Wohnung ist hell und groß. — My apartment is bright and large.",
           "Das Bild hängt an der Wand. — The picture is hanging on the wall."
         ],
-        "tip": "💡 In Germany, the ground floor = Erdgeschoss (EG), the first floor = 1. Stock, etc. So the German \"first floor\" is the American second floor!"
+        "tip": "💡 In Germany, the ground floor is the Erdgeschoss (EG), and 1. Stock is one floor above it. This course counts the German way: im dritten Stock means on the third floor, three floors above the ground floor. In American English, that is the fourth floor."
       },
       "vocabulary": [
         {
@@ -3680,10 +3680,10 @@
           "type": "noun"
         },
         {
-          "german": "Stock / Etage",
+          "german": "der Stock / die Etage",
           "arabic": "floor / story",
           "gender": "der",
-          "plural": "Stockwerke",
+          "plural": "Stockwerke / Etagen",
           "example": "Ich wohne im 2. Stock.",
           "exampleArabic": "I live on the 2nd floor.",
           "type": "noun"
@@ -4073,7 +4073,7 @@
       "order": 7,
       "grammar": {
         "title": "The verb haben + Negation with nicht and kein",
-        "content": "Negation in German splits into two completely different tools depending on what you are negating, and that is the first thing to rewire in your thinking if you are used to a single all-purpose negation word.\n\nThe first tool is nicht, used to negate verbs, as in Ich arbeite nicht (I don't work); adjectives, as in Das ist nicht gut (that's not good); and nouns that already have a definite article or a possessive, as in Das ist nicht mein Auto. The second tool is kein, used exclusively to negate indefinite nouns — nouns that would have taken ein or eine in a positive sentence, or nouns with no article at all, especially plurals. In fact kein is really just ein with negation built in, so it behaves exactly like ein: keinen for masculine in the accusative, keine for feminine and plural, kein for neuter and masculine in the nominative.\n\nHere's the practical test: first check whether the positive version of the sentence would have used ein or eine. If yes, negate with kein/keine. If there was never an ein to begin with — a verb, an adjective, or a definite noun — negate with nicht.\n\nThis lesson also introduces the verb haben (to have), one of the most important verbs in German because it expresses possession, age, hunger, and much more, as in Ich habe Zeit or Ich habe Hunger. Its conjugation is slightly irregular: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben — notice how the b disappears in du hast and er hat.\n\nOne last important point: when stating your profession in German, you never use an indefinite article. You say Ich bin Lehrer (I am a teacher), not Ich bin ein Lehrer. If your own language also drops the article before a profession, lean on that instinct here rather than translating word for word from English.\n\nA very common mistake is reaching for nicht in every situation because it feels like the universal negator, producing Ich habe nicht Auto instead of the correct Ich habe kein Auto. Auto is an indefinite noun that would have taken ein in the positive sentence, so it needs kein, not nicht.",
+        "content": "Negation in German splits into two completely different tools depending on what you are negating, and that is the first thing to rewire in your thinking if you are used to a single all-purpose negation word.\n\nThe first tool is nicht, used to negate verbs, as in Ich arbeite nicht (I don't work); adjectives, as in Das ist nicht gut (that's not good); and nouns that already have a definite article or a possessive, as in Das ist nicht mein Auto. The second tool is kein, used exclusively to negate indefinite nouns — nouns that would have taken ein or eine in a positive sentence, or nouns with no article at all, especially plurals. In fact kein is really just ein with negation built in, so it behaves exactly like ein: keinen for masculine in the accusative, keine for feminine and plural, kein for neuter and masculine in the nominative.\n\nHere's the practical test: look at what you are negating in the positive sentence. If it is a noun with ein/eine or with no article at all (Zeit, Hunger, Kinder), negate with kein/keine. If it is a verb, an adjective, or a noun with der/die/das or a word like mein, negate with nicht.\n\nThis lesson also introduces the verb haben (to have), one of the most important verbs in German because it expresses possession, time, hunger, and much more, as in Ich habe Zeit or Ich habe Hunger. Age is different: it uses sein, as in Ich bin 20 Jahre alt. The conjugation of haben is slightly irregular: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben — notice how the b disappears in du hast and er hat.\n\nOne last important point: when stating your profession in German, you never use an indefinite article. You say Ich bin Lehrer (I am a teacher), not Ich bin ein Lehrer. To negate it, both Ich bin kein Lehrer and Ich bin nicht Lehrer are correct; kein is more common. If your own language also drops the article before a profession, lean on that instinct here rather than translating word for word from English.\n\nA very common mistake is reaching for nicht in every situation because it feels like the universal negator, producing Ich habe nicht Auto instead of the correct Ich habe kein Auto. Auto is an indefinite noun that would have taken ein in the positive sentence, so it needs kein, not nicht.",
         "tables": [
           {
             "title": "Conjugation of haben (to have)",
@@ -4180,7 +4180,7 @@
             "translation": "I don't work. / That's not good."
           },
           {
-            "rule": "Use kein/keine/kein to negate indefinite nouns (ein/eine) or plurals without an article.",
+            "rule": "Use kein/keine/keinen to negate nouns with ein/eine or nouns without an article (plurals, Zeit, Hunger).",
             "example": "Ich habe **keinen** Bruder. / Wir haben **keine** Kinder.",
             "translation": "I don't have a brother. / We don't have children."
           },
@@ -4194,13 +4194,13 @@
           "Ich bin Arzt von Beruf. — I am a doctor by profession.",
           "Sie arbeitet als Lehrerin. — She works as a teacher.",
           "Er hat keinen Job. Er sucht Arbeit. — He doesn't have a job. He's looking for work.",
-          "Ich habe keine Zeit heute. — I don't have time today.",
+          "Ich habe heute keine Zeit. — I don't have time today.",
           "Wir haben ein Auto, aber kein Fahrrad. — We have a car but no bicycle.",
           "Ich arbeite nicht am Wochenende. — I don't work on weekends.",
           "Mein Chef ist sehr nett. — My boss is very nice.",
           "Was bist du von Beruf? — Ich bin Ingenieur. — What's your profession? — I'm an engineer."
         ],
-        "tip": "💡 Practical rule: If the sentence contains ein/eine → negate it with kein/keine. If it doesn't contain ein → negate it with nicht."
+        "tip": "💡 Practical rule: a noun with ein/eine or with no article → negate it with kein/keine/keinen (Ich habe keine Zeit). A verb, an adjective, or a noun with der/die/das or mein → negate it with nicht."
       },
       "vocabulary": [
         {
@@ -5036,8 +5036,8 @@
           "german": "Freitag",
           "arabic": "Friday",
           "gender": "der",
-          "example": "Am Freitag ist Wochenende.",
-          "exampleArabic": "Friday is the weekend.",
+          "example": "Am Freitag gehe ich ins Kino.",
+          "exampleArabic": "I'm going to the cinema on Friday.",
           "type": "noun"
         },
         {
@@ -5247,7 +5247,7 @@
           "type": "verb"
         },
         {
-          "german": "ein Termin haben",
+          "german": "einen Termin haben",
           "arabic": "to have an appointment",
           "example": "Ich habe um 10 einen Termin.",
           "exampleArabic": "I have an appointment at 10.",
@@ -5511,7 +5511,7 @@
       "order": 9,
       "grammar": {
         "title": "Adjectives with Akkusativ + dieser/diese",
-        "content": "In many languages, adjective order is fixed and simple: the noun comes first, then the adjective follows it, with the adjective agreeing only in gender, as in \"pants blue\" said the other way around. German flips this completely: the adjective always comes directly before the noun, as in ein blauer Pullover (a blue sweater), literally \"a blue sweater\" with blue in front. That word order is the first habit to build.\n\nBut harder than the word order is the fact that a German adjective placed before a noun takes a changing ending, decided by three factors together: the noun's gender (masculine, feminine, or neuter), its grammatical case (nominative or accusative here), and the type of article in front of it (ein, eine, or none at all). This is a genuinely new concept for many learners, since in everyday speech an adjective often stays the same regardless of its grammatical role in the sentence.\n\nThis lesson focuses on adjectives after ein or eine in the accusative case — that is, when the adjective and noun together are the direct object of a verb like kaufen (to buy) or möchten (would like). With masculine nouns, add -en, as in einen roten Pullover; with feminine nouns, add -e, as in eine blaue Hose; with neuter nouns, add -es, as in ein weißes Hemd; and with plurals (no article), add -e, as in rote Schuhe. These endings are not random — they follow a pattern that reappears elsewhere in German, and you'll recognize it more and more as you progress.\n\nThe second point in this lesson is the demonstrative dieser/diese/dieses (this), extremely useful when shopping to point at a specific item in front of you. The good news is that it behaves exactly like der/die/das that you already know: dieser for masculine, diese for feminine and plural, dieses for neuter, and in the accusative, masculine dieser becomes diesen — just as der becomes den.\n\nFinally, the word zu here means \"too\" (excessively), not the more familiar \"to\": Das ist zu teuer means \"this is too expensive.\" It's extremely handy for complaining about price or size while shopping.\n\nA very common mistake among beginners is forgetting to change the adjective ending, or always defaulting to -e because it feels easiest, producing einen blaue Hose instead of eine blaue Hose — the mind isn't yet used to one adjective wearing different endings depending on the noun it describes. Practical tip: instead of memorizing the rule in the abstract, memorize whole ready-made phrases like einen roten Pullover and eine blaue Hose, and the pattern will start to feel natural over time.",
+        "content": "In many languages, adjective order is fixed and simple: the noun comes first, then the adjective follows it, with the adjective agreeing only in gender, as in \"pants blue\" said the other way around. German flips this completely: the adjective always comes directly before the noun, as in ein blauer Pullover (a blue sweater), literally \"a blue sweater\" with blue in front. That word order is the first habit to build.\n\nBut harder than the word order is the fact that a German adjective placed before a noun takes a changing ending, decided by three factors together: the noun's gender (masculine, feminine, or neuter), its grammatical case (nominative or accusative here), and the type of article in front of it (ein, eine, or none at all). This is a genuinely new concept for many learners, since in everyday speech an adjective often stays the same regardless of its grammatical role in the sentence.\n\nThis lesson focuses on adjectives after ein or eine in the accusative case — that is, when the adjective and noun together are the direct object of a verb like kaufen (to buy) or möchten (would like). With masculine nouns, add -en, as in einen roten Pullover; with feminine nouns, add -e, as in eine blaue Hose; with neuter nouns, add -es, as in ein weißes Hemd; and with plurals (no article), add -e, as in rote Schuhe. The colors rosa, lila and orange normally take no ending: ein rosa Pullover, eine orange Mütze. These endings are not random — they follow a pattern that reappears elsewhere in German, and you'll recognize it more and more as you progress.\n\nThe second point in this lesson is the demonstrative dieser/diese/dieses (this), extremely useful when shopping to point at a specific item in front of you. The good news is that it behaves exactly like der/die/das that you already know: dieser for masculine, diese for feminine and plural, dieses for neuter, and in the accusative, masculine dieser becomes diesen — just as der becomes den.\n\nFinally, the word zu here means \"too\" (excessively), not the more familiar \"to\": Das ist zu teuer means \"this is too expensive.\" It's extremely handy for complaining about price or size while shopping.\n\nA very common mistake among beginners is forgetting to change the adjective ending, or always defaulting to -e because it feels easiest, producing einen blaue Hose instead of eine blaue Hose — the mind isn't yet used to one adjective wearing different endings depending on the noun it describes. Practical tip: instead of memorizing the rule in the abstract, memorize whole ready-made phrases like einen roten Pullover and eine blaue Hose, and the pattern will start to feel natural over time.",
         "tables": [
           {
             "title": "Adjectives after ein/eine in Akkusativ",
@@ -5652,7 +5652,7 @@
             "translation": "How much does this cost? / What size do you have?"
           },
           {
-            "rule": "When comparing, use zu (= too much).",
+            "rule": "zu before an adjective means \"too\" (too much). To compare two things, German uses als, which you learn in A2.",
             "example": "Das ist **zu** teuer. / Die Hose ist **zu** klein.",
             "translation": "That's too expensive. / The pants are too small."
           },
@@ -6326,7 +6326,7 @@
               {
                 "cells": [
                   "sollen",
-                  "should, to be supposed to",
+                  "to be supposed to (someone told you to)",
                   "Du sollst viel trinken."
                 ]
               },
@@ -6424,9 +6424,9 @@
           "Ich kann heute nicht arbeiten. Ich bin krank. — I can't work today. I'm sick.",
           "Du musst viel Wasser trinken. — You have to drink a lot of water.",
           "Kann ich bitte ein Rezept bekommen? — Can I please get a prescription?",
-          "Ich will heute früh schlafen. — I want to sleep early today.",
+          "Ich will heute früh schlafen gehen. — I want to sleep early today.",
           "Hier darf man nicht rauchen. — Smoking is not allowed here.",
-          "Sie sollen diese Tabletten dreimal täglich nehmen. — You should take these pills three times daily."
+          "Sie sollen diese Tabletten dreimal täglich nehmen. — You are supposed to take these pills three times daily."
         ],
         "tip": "💡 When visiting a doctor in Germany, don't forget your health insurance card (Krankenkarte). You'll usually need an appointment in advance (Termin). Essential phrases: Wo tut es weh? (Where does it hurt?) and seit wann? (Since when?)."
       },
@@ -6955,7 +6955,7 @@
             "type": "speaking",
             "id": "a1-10-q16",
             "question": "Say: \"Get well soon! Rest a lot\"",
-            "answer": "Gute Besserung Erhol dich gut"
+            "answer": "Gute Besserung Ruh dich gut aus"
           },
           {
             "type": "fill-blank",
@@ -7183,7 +7183,7 @@
           "Mach bitte die Tür zu! — Please close the door!",
           "Ich hole dich vom Bahnhof ab. — I'll pick you up from the station."
         ],
-        "tip": "💡 When learning a new verb, check if the prefix is separable or not. General rule: prefixes be-, ge-, er-, ver-, zer-, emp-, ent- are **not separable**. All other prefixes are usually **separable**."
+        "tip": "💡 When learning a new verb, check if the prefix is separable or not. General rule: prefixes be-, ge-, er-, ver-, zer-, emp-, ent- are **not separable**. All other prefixes are usually **separable**. A few verbs with wieder-, über- or unter- stay together too: ich wiederhole, ich übersetze."
       },
       "vocabulary": [
         {
@@ -7657,14 +7657,14 @@
           {
             "type": "multiple-choice",
             "id": "a1-11-q20",
-            "question": "In Partizip II, the separable prefix:",
+            "question": "In a normal sentence like \"Ich stehe um 7 Uhr auf\", the separable prefix:",
             "options": [
               "disappears",
-              "joins + ge in the middle: aufgestanden",
-              "stays separate",
+              "goes to the end of the sentence",
+              "stays in front of the verb",
               "changes"
             ],
-            "answer": "joins + ge in the middle: aufgestanden"
+            "answer": "goes to the end of the sentence"
           }
         ]
       }
@@ -7810,7 +7810,7 @@
           }
         ],
         "examples": [
-          "Entschuldigung, sprechen Sie langsamer bitte? — Excuse me, can you speak more slowly please?",
+          "Entschuldigung, können Sie bitte langsamer sprechen? — Excuse me, can you speak more slowly please?",
           "Wie bitte? Ich habe das nicht verstanden. — Pardon? I didn't understand that.",
           "Können Sie das wiederholen, bitte? — Can you repeat that, please?",
           "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte. — I'm learning German because I want to work in Germany.",
@@ -7929,7 +7929,7 @@
         },
         {
           "german": "denn",
-          "arabic": "because (colloquial)",
+          "arabic": "because",
           "example": "Ich bleibe, denn es regnet.",
           "exampleArabic": "I'm staying, because it's raining.",
           "type": "conjunction"
@@ -8203,13 +8203,13 @@
             "words": [
               "Ich",
               "lerne",
-              "Deutsch",
+              "Deutsch,",
               "weil",
               "ich",
               "es",
               "liebe"
             ],
-            "answer": "Ich lerne Deutsch weil ich es liebe"
+            "answer": "Ich lerne Deutsch, weil ich es liebe"
           },
           {
             "type": "speaking",
@@ -8358,7 +8358,7 @@
       "order": 13,
       "grammar": {
         "title": "The six modal verbs + position of the main verb",
-        "content": "You've already met the idea of modal verbs; this lesson covers all six of them and locks in the sentence-building pattern you'll need in almost every conversation: can, must, want, like, may, should.\n\nEach of the six — können, müssen, wollen, mögen, dürfen, sollen — expresses a different stance toward another action. Können is physical or mental ability (\"I know how\"). Müssen is strong, unavoidable necessity. Wollen is personal will. Mögen, in its polite form möchte, is desire or preference. Dürfen is permission granted from outside. Sollen is advice or an assignment from someone else. The difference between müssen and sollen matters: müssen means there's really no choice, as with medical or legal necessity, while sollen is closer to someone else's recommendation — the decision still rests somewhat with you.\n\nStructurally, the rule holds: the modal verb conjugates and takes second position; the main verb stays unconjugated, in the infinitive, at the end. One detail saves many mistakes: for modal verbs, the ich and er/sie/es forms are identical, without the usual -t ending regular verbs take. So it's ich kann and er kann (never er kannt), likewise ich muss and sie muss — an exception unique to modal verbs.\n\nSometimes the main verb can be dropped entirely when the meaning is obvious from context, especially with verbs of motion or knowledge: Ich kann Deutsch implicitly means \"I can speak German,\" even without sprechen. In yes/no questions, the modal verb itself jumps to the front: Kannst du Arabisch sprechen? — but the main verb sprechen still stays at the very end, even in a question.\n\nThe most common mistake is conjugating the main verb too, producing Ich kann spreche instead of Ich kann sprechen. Only one verb in the sentence ever conjugates — the modal — and the second verb always stays in its plain, unconjugated form.",
+        "content": "You've already met the idea of modal verbs; this lesson covers all six of them and locks in the sentence-building pattern you'll need in almost every conversation: can, must, want, like, may, be supposed to.\n\nEach of the six — können, müssen, wollen, mögen, dürfen, sollen — expresses a different stance toward another action. Können is physical or mental ability (\"I know how\"). Müssen is strong, unavoidable necessity. Wollen is personal will. Mögen, in its polite form möchte, is desire or preference. Dürfen is permission granted from outside. Sollen is an instruction or a wish that comes from someone else, such as a doctor or a boss. For your own advice to a friend, German uses solltest: Du solltest mehr schlafen. The difference between müssen and sollen matters: müssen means there's really no choice, as with medical or legal necessity, while sollen passes on what someone else wants or has told you to do.\n\nStructurally, the rule holds: the modal verb conjugates and takes second position; the main verb stays unconjugated, in the infinitive, at the end. One detail saves many mistakes: for modal verbs, the ich and er/sie/es forms are identical, without the usual -t ending regular verbs take. So it's ich kann and er kann (never er kannt), likewise ich muss and sie muss — an exception unique to modal verbs.\n\nSometimes the main verb can be dropped entirely when the meaning is obvious from context, especially with verbs of motion or knowledge: Ich kann Deutsch implicitly means \"I can speak German,\" even without sprechen. In yes/no questions, the modal verb itself jumps to the front: Kannst du Arabisch sprechen? — but the main verb sprechen still stays at the very end, even in a question.\n\nThe most common mistake is conjugating the main verb too, producing Ich kann spreche instead of Ich kann sprechen. Only one verb in the sentence ever conjugates — the modal — and the second verb always stays in its plain, unconjugated form.",
         "tables": [
           {
             "title": "Conjugation of the six modal verbs in the present",
@@ -8489,8 +8489,8 @@
               {
                 "cells": [
                   "sollen",
-                  "advice/duty (should)",
-                  "Du sollst zum Arzt gehen."
+                  "duty, instruction from someone else (be supposed to)",
+                  "Ich soll viel Wasser trinken."
                 ]
               }
             ],
@@ -8570,13 +8570,13 @@
           "Wir wollen nach Berlin reisen. — We want to travel to Berlin.",
           "Sie mag keinen Kaffee. — She doesn't like coffee.",
           "Hier darf man nicht rauchen. — Smoking is not allowed here.",
-          "Du sollst mehr Wasser trinken. — You should drink more water.",
+          "Der Arzt sagt, du sollst mehr Wasser trinken. — The doctor says you should drink more water.",
           "Können Sie mir helfen? — Can you help me? (polite)",
           "Ich möchte einen Tee, bitte. — I'd like a tea, please.",
           "Mein Vater muss heute arbeiten. — My father has to work today.",
           "Was willst du essen? — What do you want to eat?"
         ],
-        "tip": "Memorize the big table by heart. Modal verb + main verb at the end = a pattern you'll use in almost every A1 sentence. Practice 5 minutes a day on the Drill page."
+        "tip": "Memorize the big table by heart. Modal verb + main verb at the end = a pattern you'll use in almost every A1 sentence. Practice 5 minutes a day."
       },
       "vocabulary": [
         {
@@ -8623,9 +8623,9 @@
         },
         {
           "german": "sollen",
-          "arabic": "should",
-          "example": "Du sollst zum Arzt gehen.",
-          "exampleArabic": "You should go to the doctor.",
+          "arabic": "be supposed to",
+          "example": "Ich soll viel Wasser trinken.",
+          "exampleArabic": "I'm supposed to drink a lot of water.",
           "type": "verb"
         },
         {
@@ -8863,7 +8863,7 @@
           {
             "type": "fill-blank",
             "id": "a1-13-q3",
-            "question": "Complete: \"Du ___ mehr Wasser trinken.\" (should)",
+            "question": "Complete: \"Der Arzt sagt, du ___ mehr Wasser trinken.\" (are supposed to)",
             "answer": "sollst",
             "hint": "sollen — du form"
           },
@@ -8913,7 +8913,7 @@
               },
               {
                 "left": "sollen",
-                "right": "should"
+                "right": "be supposed to"
               }
             ],
             "answer": "matched"
@@ -9014,7 +9014,7 @@
               },
               {
                 "left": "Ich soll.",
-                "right": "I should."
+                "right": "I'm supposed to."
               }
             ],
             "answer": "matched"
@@ -9538,7 +9538,7 @@
           {
             "type": "multiple-choice",
             "id": "a1-14-q2",
-            "question": "Which pronoun is correct? \"Ich liebe ___.\"",
+            "question": "Which pronoun is correct for \"I love you\"? \"Ich liebe ___.\"",
             "options": [
               "du",
               "dich",
@@ -9757,7 +9757,7 @@
       "order": 15,
       "grammar": {
         "title": "The imperative for three persons + the polite form",
-        "content": "Imagine asking a friend to come over, telling a group of friends to wait, or asking a shop assistant for help. In all these situations you need the **imperative** — the form German uses to tell someone to do something directly, without a question, just a straightforward instruction or request.\n\nGerman changes the verb depending on who you're talking to, but the deciding factor isn't gender or number — it's your relationship to the person and which pronoun you'd normally use for them. One friend you'd call **du**? A group of friends you'd call **ihr**? Someone you address more formally with **Sie**? The three imperative forms map exactly onto these pronouns you already know.\n\nBuilding the imperative is straightforward once you know the steps. Start from the present-tense verb form for that pronoun, then drop the pronoun itself. With du, also drop the ending -st: du kommst becomes Komm!. With ihr, keep the ending as is: ihr kommt becomes Kommt!. With Sie, keep the verb exactly as it appears with Sie, but move Sie after the verb instead of before it: Sie kommen becomes Kommen Sie!. Verbs that change their stem vowel in the present tense (sprechen → du sprichst) keep that change only in the du form — Sprich! — while ihr and Sie stay unchanged.\n\nA point worth remembering: with du and ihr, the pronoun disappears completely — you say Komm! and Kommt!, never a stated pronoun before the verb. With Sie, though, the pronoun can never be dropped: it must stay right after the verb, because the verb form alone (kommen) doesn't tell the listener who is being addressed.\n\nA common mistake is leaving du in front of the verb as in a normal statement (Du kommst!) instead of dropping it and adjusting the verb (Komm!), or forgetting to invert the word order in the Sie form and saying Sie kommen! instead of the correct Kommen Sie!.",
+        "content": "Imagine asking a friend to come over, telling a group of friends to wait, or asking a shop assistant for help. In all these situations you need the **imperative** — the form German uses to tell someone to do something directly, without a question, just a straightforward instruction or request.\n\nGerman changes the verb depending on who you're talking to, but gender plays no role. What matters is how many people you are talking to and whether you normally call them du or Sie. One friend you'd call **du**? A group of friends you'd call **ihr**? Someone you address more formally with **Sie**? The three imperative forms map exactly onto these pronouns you already know.\n\nBuilding the imperative is straightforward once you know the steps. Start from the present-tense verb form for that pronoun, then drop the pronoun itself. With du, also drop the ending -st: du kommst becomes Komm!. With ihr, keep the ending as is: ihr kommt becomes Kommt!. With Sie, keep the verb exactly as it appears with Sie, but move Sie after the verb instead of before it: Sie kommen becomes Kommen Sie!. Verbs that change e to i or ie in the present tense (sprechen → du sprichst, lesen → du liest) keep that change only in the du form — Sprich!, Lies! — while ihr and Sie stay unchanged. Verbs that change a to ä do not keep it: du fährst but Fahr!, du schläfst but Schlaf!.\n\nA point worth remembering: with du and ihr, the pronoun disappears completely — you say Komm! and Kommt!, never a stated pronoun before the verb. With Sie, though, the pronoun can never be dropped: it must stay right after the verb, because the verb form alone (kommen) doesn't tell the listener who is being addressed.\n\nA common mistake is leaving du in front of the verb as in a normal statement (Du kommst!) instead of dropping it and adjusting the verb (Komm!), or forgetting to invert the word order in the Sie form and saying Sie kommen! instead of the correct Kommen Sie!.",
         "tables": [
           {
             "title": "Imperative forms of common verbs",
@@ -9873,11 +9873,11 @@
         "rules": [
           {
             "rule": "In the imperative, the pronoun du is dropped. Just verb + (complement) + exclamation mark.",
-            "example": "Komm hier! (not Du komm hier!)",
+            "example": "Komm her! (not Du komm her!)",
             "translation": "Come here!"
           },
           {
-            "rule": "The polite Sie form always keeps the pronoun Sie at the end.",
+            "rule": "The polite Sie form always keeps the pronoun Sie, right after the verb.",
             "example": "Kommen Sie bitte! / Hören Sie zu!",
             "translation": "Please come! / Listen!"
           },
@@ -9893,7 +9893,7 @@
           }
         ],
         "examples": [
-          "Komm hier! — Come here!",
+          "Komm her! — Come here!",
           "Hör zu! — Listen!",
           "Sprich langsamer, bitte. — Speak more slowly, please.",
           "Lest das Buch zusammen! — Read the book together!",
@@ -9902,7 +9902,7 @@
           "Geht nach Hause! — Go home!",
           "Helfen Sie mir, bitte! — Help me, please!"
         ],
-        "tip": "In ads and shops, the Sie form is the rule. With friends use du. With a group of friends use ihr. Don't mix them up!"
+        "tip": "With strangers, for example in shops and offices, the Sie form is the rule. Many advertisements use du. With friends use du. With a group of friends use ihr. Don't mix them up!"
       },
       "vocabulary": [
         {
@@ -10340,7 +10340,7 @@
           {
             "type": "multiple-choice",
             "id": "a1-15-q17",
-            "question": "In ads and shops, we use the form:",
+            "question": "When you speak to a customer you do not know in a shop, you use the form:",
             "options": [
               "du",
               "ihr",
@@ -10546,7 +10546,7 @@
           "Meine Eltern kommen morgen. — My parents are coming tomorrow.",
           "Wo sind die Schlüssel? — Where are the keys?"
         ],
-        "tip": "In daily life you'll need to know at most 50 plurals — memorize them. The rest you'll pick up by use. Try the Drill page to refresh your memory."
+        "tip": "In daily life you'll need to know at most 50 plurals — memorize them. The rest you'll pick up by use."
       },
       "vocabulary": [
         {
@@ -11262,7 +11262,7 @@
           "arabic": "tea",
           "gender": "der",
           "plural": "-",
-          "example": "Ich trinke Tee, denn ich mag Kaffee nicht.",
+          "example": "Ich trinke Tee, denn ich mag keinen Kaffee.",
           "exampleArabic": "I drink tea because I don't like coffee.",
           "type": "noun"
         },
@@ -11381,23 +11381,23 @@
             "pairs": [
               {
                 "left": "und",
-                "right": "و"
+                "right": "and"
               },
               {
                 "left": "oder",
-                "right": "أو"
+                "right": "or"
               },
               {
                 "left": "aber",
-                "right": "لكن"
+                "right": "but"
               },
               {
                 "left": "denn",
-                "right": "لأن"
+                "right": "because"
               },
               {
                 "left": "sondern",
-                "right": "بل / وإنما"
+                "right": "but rather, on the contrary"
               }
             ]
           },
@@ -11656,7 +11656,7 @@
               {
                 "cells": [
                   "ö",
-                  "like 'ur' with rounded lips",
+                  "'ay' said with rounded lips",
                   "Öl (oil)"
                 ]
               },
@@ -11686,8 +11686,8 @@
               {
                 "cells": [
                   "ch",
-                  "kh (a raspy sound after a, o, u)",
-                  "Buch (book)"
+                  "after a, o, u: kh (raspy); after e, i, ä, ö, ü: a soft sound like the h in 'huge'",
+                  "Buch (book) / ich (I)"
                 ]
               },
               {
@@ -11731,7 +11731,7 @@
             "translation": "my friend / love"
           },
           {
-            "rule": "sch is pronounced 'sh', and ch after a/o/u is pronounced 'kh'.",
+            "rule": "sch is pronounced 'sh', and ch after a/o/u is pronounced 'kh'. After e, i, ä, ö, ü, ch is soft, as in ich.",
             "example": "die Schule / das Buch",
             "translation": "the school / the book"
           },

@@ -1,4 +1,4 @@
-import alsoRight from './alsoRight.json'
+import alsoRight from './alsoRight.json' with { type: 'json' }
 
 /**
  * Answers that are just as correct as the one in the exercise: another word

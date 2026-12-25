@@ -61,6 +61,8 @@ export type LocalizedTopic = {
   level: Level
   prev?: GrammarTopic
   next?: GrammarTopic
+  prevTitle?: string
+  nextTitle?: string
 }
 
 // Resolve a slug to its fully-localized lesson for a given locale, plus the
@@ -74,12 +76,20 @@ export function localizedTopic(slug: string, locale: AppLocale): LocalizedTopic 
   if (!lesson) return undefined
   const inLevel = grammarTopics.filter((t) => t.levelId === topic.levelId).sort((a, b) => a.order - b.order)
   const idx = inLevel.findIndex((t) => t.slug === slug)
+  const prev = idx > 0 ? inLevel[idx - 1] : undefined
+  const next = idx >= 0 && idx < inLevel.length - 1 ? inLevel[idx + 1] : undefined
+  const titleOf = (t?: GrammarTopic) => {
+    const l = t && level.lessons.find((x) => x.id === t.lessonId)
+    return l ? localizeLesson(l, topic.levelId, locale).grammar?.title || t.enTitle : undefined
+  }
   return {
     topic,
     lesson: localizeLesson(lesson, topic.levelId, locale),
     level,
-    prev: idx > 0 ? inLevel[idx - 1] : undefined,
-    next: idx >= 0 && idx < inLevel.length - 1 ? inLevel[idx + 1] : undefined,
+    prev,
+    next,
+    prevTitle: titleOf(prev),
+    nextTitle: titleOf(next),
   }
 }
 
