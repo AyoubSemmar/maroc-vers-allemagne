@@ -45,13 +45,13 @@
   --r-xl: 40px;
 
   /* Typography stack — refreshed Apr 2026.
-     - Fraunces (variable opsz) for display: hero, h1/h2/h3, stat numbers,
-       FAQ questions, card titles. Italic style is reserved for accent words.
+     - Display (h1/h2/h3) uses the body font: Fraunces was named here but
+       never loaded, so readers saw Times New Roman.
      - Inter for Latin body text, buttons, navigation, forms.
      - IBM Plex Sans Arabic for everything in Arabic locales (Tajawal stays
        as a fallback for users who already have it cached).
      - JetBrains Mono for eyebrows, kickers, step labels, status pills. */
-  --font-display: 'Fraunces', 'Times New Roman', Georgia, serif;
+  --font-display: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-body:    'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-ar:      'IBM Plex Sans Arabic', 'Tajawal', system-ui, sans-serif;
   --font-en:      var(--font-body); /* legacy alias — kept for compat */
@@ -113,13 +113,13 @@ body {
 }
 
 /* Arabic locale uses IBM Plex Sans Arabic across body + headings —
-   Fraunces and Inter don't ship Arabic glyphs. */
+   Inter doesn't ship Arabic glyphs. */
 html[lang="ar"] body,
 html[dir="rtl"] body {
   font-family: var(--font-ar);
 }
 
-/* Display headings: Fraunces serif on Latin pages. Arabic locales
+/* Display headings. Arabic locales
    fall back to --font-ar via the rule below so the hero, FAQ
    questions, etc. still render in IBM Plex Arabic. */
 h1, h2, h3 {
@@ -5072,6 +5072,7 @@ body { line-height: 1.65; }
    Two per page, plus one each side on wide screens. Generous margins keep them away from buttons and links, which
    AdSense requires, and the reserved height stops the text from jumping. */
 .ad-slot {
+  color-scheme: light; /* else browsers paint the ad frame white in dark mode */
   width: 100%;
   max-width: 970px;
   min-width: 0;

@@ -73,7 +73,7 @@ export default function ArticlesClient({ articles }: { articles: Article[] }) {
 
   return (
     <div dir={dirFor(locale)}>
-      <div className="wrap" style={{ paddingTop: 20 }}><SearchButton /></div>
+      <div style={{ maxWidth: 1100, margin: '0 auto', padding: '20px 20px 0' }}><SearchButton /></div>
       {/* Category filter pills */}
       <div className="rihla-articles-filter">
         <div className="rihla-articles-filter-inner">

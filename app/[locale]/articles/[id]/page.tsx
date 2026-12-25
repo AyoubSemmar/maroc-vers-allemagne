@@ -1,3 +1,4 @@
+import { notFound } from 'next/navigation'
 import { articlePhoto } from '@/lib/articleImage'
 import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
@@ -127,21 +128,18 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
   const { id, locale } = await params
   const t = await getTranslations({ locale, namespace: 'articles' })
 
-  const { data: rawArticle } = await supabase
+  if (!/^\d+$/.test(id)) notFound()
+  const { data: rawArticle, error } = await supabase
     .from('articles')
     .select('*')
     .eq('id', id)
-    .single()
+    .maybeSingle()
 
-  const article: any = rawArticle ? localizeRow(rawArticle as any, locale) : null
-
-  if (!article) {
-    return (
-      <div data-no-ads className="min-h-screen bg-gray-50 flex items-center justify-center" dir={dirFor(locale)}>
-        <p className="text-gray-500">{t('notFound')}</p>
-      </div>
-    )
-  }
+  // A database problem must not be cached for days as "not found": throw, and
+  // the page that was cached before stays online.
+  if (error) throw new Error(`article ${id}: ${error.message}`)
+  if (!rawArticle) notFound()
+  const article: any = localizeRow(rawArticle as any, locale)
 
   // Related articles: lib/relatedArticles.json holds the nearest ones by
   // likeness (scripts/content/related.py). Its order makes sure that every
