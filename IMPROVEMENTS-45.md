@@ -6,25 +6,25 @@ Status: ✅ live · 🟡 done, not live · ⬜ open · 👤 needs the owner
 ## A. Urgent
 | # | What | Status | Notes |
 |---|---|---|---|
-| 1 | Uploaded documents private | 🟡 | Listing by strangers stopped 2026-12-25. Links are now signed (5 min). After this release is live, run `db/migrations/2026-12-25_b_storage-private.sql` |
-| 2 | Job board | 🟡 | Now a form that opens arbeitsagentur.de. Their terms forbid using the interface without a written agreement |
-| 3 | Wrong tool answers | 🟡 | Licence, Chancenkarte, blocked account, checklist, grade, insurance, living cost |
-| 4 | Eligibility: €1,048 for trainees | 🟡 | |
-| 5 | "Recognised by German embassies" removed | 🟡 | |
-| 6 | False promises removed | 🟡 | 64 texts in 15 languages, source in `scripts/content/texts-a` |
-| 7 | Daily AI limits | 🟡 | `lib/ai-limits.ts`: reading 10, writing 10, homework 15 a day |
-| 8 | Next.js 16.5.3 | 🟡 | From 16.2.4, closes several critical security holes |
-| 9 | Ausbildung and study pages list articles | 🟡 | |
+| 1 | Uploaded documents private | ✅ | Listing by strangers stopped 2026-12-25. Links are now signed (5 min). Storage made private 2026-12-25 after the release; an old public address now answers 400 |
+| 2 | Job board | ✅ | Now a form that opens arbeitsagentur.de. Their terms forbid using the interface without a written agreement |
+| 3 | Wrong tool answers | ✅ | Licence, Chancenkarte, blocked account, checklist, grade, insurance, living cost |
+| 4 | Eligibility: €1,048 for trainees | ✅ | |
+| 5 | "Recognised by German embassies" removed | ✅ | |
+| 6 | False promises removed | ✅ | 64 texts in 15 languages, source in `scripts/content/texts-a` |
+| 7 | Daily AI limits | ✅ | `lib/ai-limits.ts`: reading 10, writing 10, homework 15 a day |
+| 8 | Next.js 16.5.3 | ✅ | From 16.2.4, closes several critical security holes |
+| 9 | Ausbildung and study pages list articles | ✅ | |
 
 ## B. Speed and Google
 | # | What | Status |
 |---|---|---|
-| 10 | Delete the loading screen (`app/[locale]/loading.tsx`) | 🟡 |
-| 11 | Load ad code later, smaller phone photos. Ad code done, lessons send 60% less data; photos still open | 🟡 |
-| 12 | Wrong language signals (hreflang header) | 🟡 |
-| 13 | Lessons visible to Google: links in the page and 1 sitemap entry per language | 🟡 |
-| 14 | Preview picture for shared links | 🟡 |
-| 15 | Alerts when a page breaks, tested backup. Page check every 3 hours done (`scripts/site-check.mjs`); backup test still open | 🟡 |
+| 10 | Delete the loading screen (`app/[locale]/loading.tsx`) | ✅ |
+| 11 | Ad code only near an ad; phone-size photos (222 KB to about 30 KB) | 🟡 |
+| 12 | Wrong language signals (hreflang header) | ✅ |
+| 13 | Lessons visible to Google: links in the page and 1 sitemap entry per language | ✅ |
+| 14 | Preview picture for shared links | ✅ |
+| 15 | Alerts when a page breaks (every 3 hours), second backup outside Supabase with a restore test (`scripts/backup-content.mjs`, `scripts/backup-restore-test.mjs`) | 🟡 |
 
 ## C. Tools
 | # | What | Status |

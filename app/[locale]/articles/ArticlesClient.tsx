@@ -1,5 +1,6 @@
 'use client'
 
+import { articlePhoto } from '@/lib/articleImage'
 import { useEffect, useState } from 'react'
 import { useTranslations, useLocale } from 'next-intl'
 import { dirFor, type AppLocale } from '@/i18n/routing'
@@ -134,8 +135,8 @@ export default function ArticlesClient({ articles }: { articles: Article[] }) {
               <h2>{t('featuredHeading')}</h2>
             </div>
             <div className={`rihla-articles-grid featured${view === 'list' ? ' list' : ''}`}>
-              {featured.map(a => (
-                <ArticleCard key={a.id} article={a} size={view === 'list' ? 'normal' : 'large'} view={view}
+              {featured.map((a, i) => (
+                <ArticleCard key={a.id} article={a} priority={i === 0} size={view === 'list' ? 'normal' : 'large'} view={view}
                   catLabel={catLabel} categoryEmoji={categoryEmoji} formatDate={formatDate} />
               ))}
             </div>
@@ -153,8 +154,8 @@ export default function ArticlesClient({ articles }: { articles: Article[] }) {
               </div>
             )}
             <div className={`rihla-articles-grid${view === 'list' ? ' list' : ''}`}>
-              {pageRest.map(a => (
-                <ArticleCard key={a.id} article={a} view={view}
+              {pageRest.map((a, i) => (
+                <ArticleCard key={a.id} article={a} priority={i === 0 && featured.length === 0} view={view}
                   catLabel={catLabel} categoryEmoji={categoryEmoji} formatDate={formatDate} />
               ))}
             </div>
@@ -174,9 +175,11 @@ export default function ArticlesClient({ articles }: { articles: Article[] }) {
 }
 
 function ArticleCard({
-  article, size = 'normal', view = 'grid', catLabel, categoryEmoji, formatDate,
+  article, size = 'normal', view = 'grid', priority = false, catLabel, categoryEmoji, formatDate,
 }: {
   article: Article; size?: 'large' | 'normal'; view?: 'grid' | 'list'
+  /** First photo on the page: load it at once instead of lazily. */
+  priority?: boolean
   catLabel: (cat: string) => string
   categoryEmoji: (cat: string) => string
   formatDate: (d: string) => string
@@ -186,7 +189,7 @@ function ArticleCard({
       <div className="rihla-acard-img">
         {article.image_url
           ? // eslint-disable-next-line @next/next/no-img-element
-            <img src={article.image_url} alt={article.title} loading="lazy" decoding="async" />
+            <img {...articlePhoto(article.image_url, view === 'list' ? 'thumb' : 'card')} alt={article.title} loading={priority ? 'eager' : 'lazy'} fetchPriority={priority ? 'high' : undefined} decoding="async" />
           : <div className="rihla-acard-img-placeholder">{categoryEmoji(article.category)}</div>
         }
         {article.featured && (

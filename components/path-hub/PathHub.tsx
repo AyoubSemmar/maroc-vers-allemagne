@@ -1,3 +1,4 @@
+import { articlePhoto } from '@/lib/articleImage'
 import type { AppLocale } from '@/i18n/routing'
 import { Link } from '@/i18n/navigation'
 import { getTranslations } from 'next-intl/server'
@@ -188,7 +189,7 @@ export default async function PathHub({ config }: { config: PathHubConfig }) {
                   <div className="article-img">
                     {a.image_url ? (
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img src={a.image_url} alt={a.title} />
+                      <img {...articlePhoto(a.image_url, 'card')} alt={a.title} loading="lazy" decoding="async" />
                     ) : (
                       <div
                         style={{

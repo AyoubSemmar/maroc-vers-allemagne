@@ -1,5 +1,6 @@
 'use client'
 
+import { articlePhoto } from '@/lib/articleImage'
 import { useEffect, useState, useRef } from 'react'
 import { useLocale, useTranslations } from 'next-intl'
 import { createClient } from '@/lib/supabase-browser'
@@ -553,7 +554,7 @@ export default function RihlaLanding({ articles }: { articles: Article[] }) {
                   <div className="article-img">
                     {a.image_url ? (
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img src={a.image_url} alt={a.title} loading="lazy" decoding="async" />
+                      <img {...articlePhoto(a.image_url, 'card')} alt={a.title} loading="lazy" decoding="async" />
                     ) : (
                       <div style={{ width: '100%', height: '100%', display: 'grid', placeItems: 'center', fontSize: 48 }}>📰</div>
                     )}

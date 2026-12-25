@@ -1,3 +1,4 @@
+import { articlePhoto } from '@/lib/articleImage'
 import { Fragment } from 'react'
 import { getTranslations } from 'next-intl/server'
 import { supabase } from '@/lib/supabase'
@@ -95,7 +96,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ name:
               </div>
               {article.image_url && (
                 // eslint-disable-next-line @next/next/no-img-element
-                <img src={article.image_url} alt={article.title} loading="lazy" decoding="async" width={144} height={96} className="w-36 h-24 object-cover rounded-lg flex-shrink-0" />
+                <img {...articlePhoto(article.image_url, 'thumb')} alt={article.title} loading="lazy" decoding="async" width={144} height={96} className="w-36 h-24 object-cover rounded-lg flex-shrink-0" />
               )}
             </Link>
             </Fragment>

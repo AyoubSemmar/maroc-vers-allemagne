@@ -1,3 +1,4 @@
+import { articlePhoto } from '@/lib/articleImage'
 import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 import { supabase } from '@/lib/supabase'
@@ -298,8 +299,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
 
         {article.image_url && (
           <img
-            src={article.image_url}
+            {...articlePhoto(article.image_url, 'hero')}
             alt={article.title}
+            fetchPriority="high"
             className="w-full h-72 object-cover rounded-xl mb-6"
           />
         )}
@@ -361,7 +363,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
                   </div>
                   {r.image_url && (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={r.image_url} alt={r.title} loading="lazy" decoding="async" width={96} height={64} className="w-24 h-16 object-cover rounded-lg flex-shrink-0" />
+                    <img {...articlePhoto(r.image_url, 'thumb')} alt={r.title} loading="lazy" decoding="async" width={96} height={64} className="w-24 h-16 object-cover rounded-lg flex-shrink-0" />
                   )}
                 </Link>
               ))}

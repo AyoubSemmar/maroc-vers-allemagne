@@ -16,6 +16,8 @@
 // Read the key lazily at call time — scripts load .env.local AFTER importing
 // this module (ESM imports are hoisted), so capturing it at module top would
 // always see undefined.
+import { photoCopies } from './photo-copies.mjs'
+
 function pexelsKey() {
   return process.env.PEXELS_API_KEY || process.env.ARTICLE_GEN_PEXELS_KEY
 }
@@ -183,5 +185,7 @@ export async function makePexelsImage(topic, sb, opts = {}) {
     .from('article-images')
     .upload(filename, buf, { contentType: 'image/jpeg' })
   if (error) throw new Error(`upload: ${error.message}`)
+  // Small copies: lib/articleImage.ts expects them for every pexels-*.jpg.
+  await photoCopies(sb.storage.from('article-images'), filename.replace('.jpg', ''), buf)
   return sb.storage.from('article-images').getPublicUrl(up.path).data.publicUrl
 }

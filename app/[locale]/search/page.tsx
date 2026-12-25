@@ -1,3 +1,4 @@
+import { articlePhoto } from '@/lib/articleImage'
 import { getTranslations } from 'next-intl/server'
 import { supabase } from '@/lib/supabase'
 import { Link } from '@/i18n/navigation'
@@ -103,7 +104,7 @@ export default async function SearchPage({ params, searchParams }: Props) {
                   </div>
                   {article.image_url && (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={article.image_url} alt={article.title} loading="lazy" decoding="async" width={96} height={64} className="w-24 h-16 object-cover rounded-lg flex-shrink-0" />
+                    <img {...articlePhoto(article.image_url, 'thumb')} alt={article.title} loading="lazy" decoding="async" width={96} height={64} className="w-24 h-16 object-cover rounded-lg flex-shrink-0" />
                   )}
                 </Link>
               ))}
