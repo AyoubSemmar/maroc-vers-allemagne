@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect, type ReactNode } from 'react'
+import { useRef, useState, useEffect, type ReactNode } from 'react'
 import { useTranslations, useLocale } from 'next-intl'
 import { Link } from '@/i18n/navigation'
 import { dirFor, type AppLocale } from '@/i18n/routing'
@@ -220,6 +220,11 @@ export default function LessonClient({
   const [tab, setTab] = useState<Tab>('grammar')
   const [answers, setAnswers] = useState<Record<string, string>>({})
   const [matchingResults, setMatchingResults] = useState<Record<string, boolean>>({})
+  // Speaking is voluntary: it counts only when the learner did it.
+  const [spoken, setSpoken] = useState<Record<string, boolean>>({})
+  // A new number makes every exercise start afresh.
+  const [attempt, setAttempt] = useState(1)
+  const exercisesRef = useRef<HTMLDivElement>(null)
   const [submitted, setSubmitted] = useState(false)
   const [vocabSearch, setVocabSearch] = useState('')
   const { completeLesson, saveLessonScore, isAdmin, isAuthed } = useProgress(level.id)
@@ -303,16 +308,18 @@ export default function LessonClient({
 
   function calculateScore() {
     let correct = 0
+    let skipped = 0
     for (const q of questions) {
       if (q.type === 'matching') {
         if (matchingResults[q.id]) correct++
       } else if (q.type === 'speaking') {
-        correct++
+        if (spoken[q.id]) correct++
+        else skipped++
       } else {
         if (isRight(answers[q.id] ?? '', q)) correct++
       }
     }
-    return Math.round((correct / questions.length) * 100)
+    return Math.round((correct / Math.max(1, questions.length - skipped)) * 100)
   }
 
   const score = submitted ? calculateScore() : null
@@ -565,7 +572,7 @@ export default function LessonClient({
 
         {/* ══════════════════ EXERCISE TAB ══════════════════ */}
         {tab === 'exercise' && (
-          <div className="flex flex-col gap-6">
+          <div ref={exercisesRef} className="flex flex-col gap-6 scroll-mt-24">
 
             <div className="bg-white rounded-2xl border border-gray-200 p-4">
               <div className="flex items-center justify-between text-sm mb-2">
@@ -588,17 +595,17 @@ export default function LessonClient({
 
               return (
                 <div
-                  key={q.id}
+                  key={`${attempt}-${q.id}`}
                   className={`bg-white rounded-2xl border-2 p-5 transition-all
-                    ${submitted && q.type !== 'matching' && q.type !== 'speaking'
-                      ? isCorrect ? 'border-green-300' : 'border-red-300'
+                    ${submitted && q.type !== 'speaking'
+                      ? isCorrect || matchingResults[q.id] ? 'border-green-300' : 'border-red-300'
                       : 'border-gray-200'
                     }`}
                 >
                   <div className="flex items-start gap-3 mb-4">
                     <span className={`w-7 h-7 rounded-full flex items-center justify-center text-sm font-bold shrink-0 mt-0.5
-                      ${submitted && q.type !== 'matching' && q.type !== 'speaking'
-                        ? isCorrect ? 'bg-green-100 text-green-700' : 'bg-red-100 text-red-600'
+                      ${submitted && q.type !== 'speaking'
+                        ? isCorrect || matchingResults[q.id] ? 'bg-green-100 text-green-700' : 'bg-red-100 text-red-600'
                         : 'bg-gray-100 text-gray-600'
                       }`}>
                       {i + 1}
@@ -700,6 +707,7 @@ export default function LessonClient({
                       <SpeakingExercise
                         target={q.answer}
                         hint={q.hint}
+                        onResult={(ok) => { if (!submitted) setSpoken((prev) => ({ ...prev, [q.id]: ok })) }}
                       />
                     </div>
                   )}
@@ -774,13 +782,22 @@ export default function LessonClient({
                     </Link>
                   )}
                   <button
-                    onClick={() => { setSubmitted(false); setAnswers({}); setMatchingResults({}) }}
+                    onClick={() => exercisesRef.current?.scrollIntoView({ behavior: 'smooth' })}
+                    className="px-6 py-2.5 rounded-full text-sm font-semibold bg-gray-100 text-gray-700 hover:bg-gray-200"
+                  >
+                    {t('exerciseCard.reviewAnswers')}
+                  </button>
+                  <button
+                    onClick={() => {
+                      setSubmitted(false); setAnswers({}); setMatchingResults({}); setSpoken({}); setAttempt((n) => n + 1)
+                      exercisesRef.current?.scrollIntoView({ behavior: 'smooth' })
+                    }}
                     className={`px-6 py-2.5 rounded-full text-sm font-semibold
                       ${score! < 70
                         ? 'bg-orange-500 text-white hover:bg-orange-600'
                         : 'bg-gray-100 text-gray-700 hover:bg-gray-200'}`}
                   >
-                    {score! < 70 ? t('exerciseCard.tryAgain') : t('exerciseCard.reviewAnswers')}
+                    {t('exerciseCard.tryAgain')}
                   </button>
                 </div>
               </div>

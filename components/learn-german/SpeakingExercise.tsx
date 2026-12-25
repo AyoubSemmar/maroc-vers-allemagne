@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useTranslations } from 'next-intl'
 import AudioButton from './AudioButton'
+import { norm } from '@/lib/learn-german/checkAnswer'
 import Icon from '@/components/ui/Icon'
 
 interface Props {
@@ -84,10 +85,11 @@ export default function SpeakingExercise({ target, hint, onResult }: Props) {
           alts.push(String(resultSet[i].transcript || '').toLowerCase().trim())
         }
       }
-      const tgt = target.toLowerCase().trim()
-      const matched = alts.some(r => {
+      const tgt = norm(target)
+      const matched = alts.map(norm).some(r => {
         if (!r) return false
-        if (r === tgt || r.includes(tgt) || tgt.includes(r)) return true
+        // One word out of a long sentence is not enough.
+        if (r.includes(tgt) || (tgt.includes(r) && r.length >= tgt.length * 0.7)) return true
         // Allow up to 25% Levenshtein distance for forgiving comparison.
         return levenshtein(r, tgt) <= Math.floor(tgt.length * 0.25)
       })

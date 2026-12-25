@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { useTranslations } from 'next-intl'
 
 interface Pair { left: string; right: string }
@@ -13,6 +13,7 @@ interface Props {
 
 export default function MatchingExercise({ pairs, submitted, onAnswer }: Props) {
   const t = useTranslations('learnGerman.matching')
+  const slips = useRef(0)
   const [selectedLeft, setSelectedLeft] = useState<number | null>(null)
   const [matched, setMatched] = useState<Record<number, number>>({}) // leftIdx → rightIdx
   const [shuffledRight, setShuffledRight] = useState<Pair[]>([])
@@ -30,7 +31,8 @@ export default function MatchingExercise({ pairs, submitted, onAnswer }: Props) 
       const allCorrect = Object.entries(matched).every(([li, ri]) => {
         return pairs.some((p) => p.left === pairs[Number(li)].left && p.right === shuffledRight[Number(ri)].right)
       })
-      onAnswer(allCorrect)
+      // Wrong pairs are refused at once, so trying long enough always works. One slip is fine.
+      onAnswer(allCorrect && slips.current <= 1)
     }
   }, [matched])
 
@@ -57,6 +59,7 @@ export default function MatchingExercise({ pairs, submitted, onAnswer }: Props) 
     const isCorrect = pairs.some((p) => p.left === pairs[selectedLeft].left && p.right === shuffledRight[ri].right)
 
     if (!isCorrect) {
+      slips.current++
       setWrongFlash(ri)
       setTimeout(() => setWrongFlash(null), 600)
       setSelectedLeft(null)
