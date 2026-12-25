@@ -21,6 +21,7 @@ const PAGES = [
   ['/ar/tools/sperrkonto-calculator'], ['/en/tools/brutto-netto-rechner'], ['/en/tools/living-cost-calculator'],
   ['/en/tools/chancenkarte-calculator'], ['/en/tools/blue-card-salary-check'], ['/ar/tools/residence-date-calculator'], ['/en/tools/visa-interview-practice'], ['/en/tools/german-letters'], ['/en/search'], ['/en/tools/german-grade-calculator'],
   ['/en/articles/325'], ['/ar/articles/325'],
+  ...['/en/jobs', '/ar/visa', '/tr/banking', '/fr/simcards', '/en/housing'].map((p) => [p, articles(5)]),
   ['/en/universities'], ['/en/visa/ausbildung'], ['/en/login'],
 ]
 const FILES = [
