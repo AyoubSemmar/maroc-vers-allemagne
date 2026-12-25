@@ -1,0 +1,60 @@
+/* Main menu: words with small lists on wide screens, one button on phones. */
+.nav-word {
+  background: none; border: 0; padding: 6px 0; margin: 0; cursor: pointer; font: inherit; font-size: 15px;
+  color: var(--ink-soft); text-decoration: none; white-space: nowrap; display: inline-flex; align-items: center; gap: 5px;
+}
+.nav-word:hover, .nav-word[aria-expanded='true'] { color: var(--brand); }
+.nav-chev { transition: transform .2s; }
+.nav-word[aria-expanded='true'] .nav-chev { transform: rotate(180deg); }
+.nav-dd { position: relative; }
+.nav-dd-list {
+  position: absolute; top: calc(100% + 14px); inset-inline-start: -14px; z-index: 5; min-width: 250px;
+  display: grid; padding: 8px; border-radius: 16px; background: var(--bg-elev, #fff); border: 1px solid var(--line);
+  box-shadow: 0 18px 40px -14px rgba(0, 0, 0, .35);
+}
+.nav-dd-list a { padding: 10px 12px; border-radius: 10px; color: var(--ink); font-size: 15px; font-weight: 500; text-decoration: none; }
+.nav-dd-list a:hover, .nav-dd-list a:focus-visible { background: var(--bg-warm); color: var(--ink); }
+.nav-dd-list .nav-all { margin-top: 4px; border-top: 1px solid var(--line); border-radius: 0 0 10px 10px; font-weight: 700; }
+.nav-wide { display: contents; }
+.rihla-icon-btn.nav-wide { display: grid; }
+.rihla-nav .btn.nav-wide { display: inline-flex; }
+.nav-menu-btn {
+  display: none; align-items: center; gap: 7px; min-height: 40px; padding: 0 14px; border-radius: 999px; cursor: pointer;
+  font: inherit; font-size: 14px; font-weight: 700; color: var(--ink); background: var(--bg-warm); border: 1.5px solid var(--line);
+}
+
+.nav-sheet, .nav-search { border: 0; padding: 0; color: var(--ink); background: var(--bg, #fff); font-family: var(--font-ar); }
+.nav-sheet::backdrop, .nav-search::backdrop { background: rgba(20, 14, 10, .5); }
+.nav-sheet { margin: 0; margin-inline-start: auto; width: min(420px, 100vw); height: 100dvh; max-height: none; max-width: none; }
+.nav-sheet-in { padding: 14px 18px 32px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; }
+.nav-sheet-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-size: 18px; }
+.nav-sheet h2 { font-family: inherit; margin: 18px 0 4px; font-size: 13px; font-weight: 700; color: var(--ink-soft); }
+.nav-sheet a:not(.btn) { color: var(--ink); text-decoration: none; }
+.nav-sheet-big { padding: 11px 2px; font-size: 18px; font-weight: 800; border-bottom: 1px solid var(--line); }
+.nav-sheet-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 14px; }
+.nav-sheet-grid a { padding: 10px 2px; font-size: 15px; min-height: 44px; display: flex; align-items: center; }
+.nav-sheet-grid .nav-all { font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+.nav-sheet-search {
+  display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 14px; margin-bottom: 6px; border-radius: 14px; cursor: pointer;
+  font: inherit; font-size: 15px; color: var(--ink-soft); background: var(--bg-warm); border: 1.5px solid var(--line);
+}
+.nav-sheet-end { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 22px; }
+
+.nav-search { width: min(720px, calc(100vw - 24px)); max-width: none; max-height: calc(100dvh - 48px); margin: 24px auto auto; border-radius: 20px; }
+.nav-search-in { position: relative; padding: 18px; }
+.nav-search-close { position: absolute; top: 10px; inset-inline-end: 14px; }
+
+@media (max-width: 1040px) {
+  .rihla-nav-links, .rihla-nav .nav-wide, .rihla-nav .btn.nav-wide, .rihla-icon-btn.nav-wide { display: none; }
+  .nav-menu-btn { display: inline-flex; }
+  .rihla-nav .rihla-icon-btn, .rihla-nav .rihla-avatar { width: 40px; height: 40px; }
+  .rihla-nav { transition: transform .25s ease; }
+  .rihla-nav.is-away { transform: translateY(-140%); }
+  .rihla-nav.is-away:focus-within { transform: none; }
+}
+@media (max-width: 640px) {
+  .nav-search { width: 100vw; margin: 0; border-radius: 0; max-height: 100dvh; min-height: 60dvh; }
+}
+@media (prefers-reduced-motion: reduce) { .rihla-nav, .nav-chev { transition: none; } }
+.lang-select { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: var(--ink-soft); }
+.lang-select select { min-height: 42px; padding: 0 10px; font: inherit; font-size: 16px; color: var(--ink); background: var(--bg-elev, #fff); border: 1.5px solid var(--line); border-radius: 12px; }

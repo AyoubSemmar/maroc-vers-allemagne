@@ -27,9 +27,9 @@ export type EligibilityInput = {
   hasContract?: boolean         // ausbildung only — signed Ausbildungsvertrag
   hasAdmission?: boolean        // studium only — Zulassung
   hasAps?: boolean              // studium only — APS certificate
-  /** Bac average on /20. Studium-only filter — ≥14/20 = direct Bachelor;
-   *  12–13.99 = Studienkolleg likely required; <12 = usually doesn't qualify. */
-  bacAverage?: number
+  /** School-leaving grade converted to the German scale (1.0 best, 4.0 pass, 5 = not passed).
+   *  It decides about courses with limited places, not about the right to study. */
+  schoolGrade?: number
   financial: FinancialKey
   passportValid12mo: boolean
   cleanRecord: boolean
@@ -117,13 +117,13 @@ const RULES: Rule[] = [
     blocker: false,
     weight: 2,
     appliesTo: ['studium'],
-    evaluate: ({ bacAverage, studiumGoal, education }) => {
+    evaluate: ({ schoolGrade, studiumGoal, education }) => {
       // Only matters for Bachelor (Master uses university grades, not Bac)
       if (studiumGoal !== 'bachelor') return { status: 'na', explainKey: '' }
-      if (education === 'no_bac' || bacAverage === undefined) return { status: 'na', explainKey: '' }
-      if (bacAverage >= 14) return { status: 'pass', explainKey: 'bac_grade_studium.tres_bien' }
-      if (bacAverage >= 12) return { status: 'warn', explainKey: 'bac_grade_studium.assez_bien' }
-      if (bacAverage >= 10) return { status: 'fail', explainKey: 'bac_grade_studium.passable' }
+      if (education === 'no_bac' || schoolGrade === undefined) return { status: 'na', explainKey: '' }
+      if (schoolGrade <= 2.5) return { status: 'pass', explainKey: 'bac_grade_studium.tres_bien' }
+      if (schoolGrade <= 3.5) return { status: 'warn', explainKey: 'bac_grade_studium.assez_bien' }
+      if (schoolGrade <= 4) return { status: 'warn', explainKey: 'bac_grade_studium.passable' }
       return { status: 'fail', explainKey: 'bac_grade_studium.failing' }
     },
   },

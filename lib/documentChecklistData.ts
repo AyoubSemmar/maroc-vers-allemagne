@@ -18,6 +18,8 @@
 //   - Schengen C-visa fee: €90 (raised June 2024 from €80)
 //   - APS fees: India ~€225, China ~€340, Vietnam ~€140, Mongolia ~€150, Pakistan ~€100
 
+import { COUNTRY_NAMES } from './countryNames'
+
 export type PathKey = 'ausbildung' | 'studium' | 'tourist' | 'family_reunification'
 export type EducationKey = 'bac' | 'bac_plus_2' | 'bac_plus_3' | 'bac_plus_5'
 export type FamilyKey = 'single' | 'married' | 'married_kids'
@@ -350,7 +352,7 @@ export const COUNTRIES: Record<CountryKey, CountryRule> = {
   ),
   pk: visa_leg(
     { ar: 'باكستان', fr: 'Pakistan', en: 'Pakistan', de: 'Pakistan', es: 'Pakistán', tr: 'Pakistan', fa: 'پاکستان', pt: 'Paquistão', ru: 'Пакистан' }, '🇵🇰',
-    [50, 100], [21, 56], true, [80, 120], 90, 'aps',
+    [50, 100], [21, 56], false, [0, 0], 90, // no APS: uni-assist's Pakistan page asks for HEC attestation (checked 2026-12-25)
   ),
   ph: visa_leg(
     { ar: 'الفلبين', fr: 'Philippines', en: 'Philippines', de: 'Philippinen', es: 'Filipinas', tr: 'Filipinler', fa: 'فیلیپین', pt: 'Filipinas', ru: 'Филиппины' }, '🇵🇭',
@@ -398,6 +400,10 @@ export const COUNTRIES: Record<CountryKey, CountryRule> = {
     translationPerPageEur: [20, 60], apsRequired: false, apsFeeEur: [0, 0],
     touristVisaRequired: true, nationalDVisaRequired: true, touristVisaFeeEur: 90, noteKey: 'generic',
   },
+}
+
+for (const [loc, names] of Object.entries(COUNTRY_NAMES)) {
+  for (const k of Object.keys(COUNTRIES) as CountryKey[]) COUNTRIES[k].name[loc] ??= names[k]
 }
 
 export const COUNTRY_ORDER: CountryKey[] = [

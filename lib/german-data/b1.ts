@@ -65,7 +65,7 @@ export const B1: Level = {
           'Könntest du mir helfen? — هل يمكنك مساعدتي؟',
           'An deiner Stelle würde ich das nicht machen. — لو كنت مكانك، لما فعلت ذلك.',
           'Wir könnten ins Kino gehen. — يمكننا الذهاب للسينما.',
-          'Es wäre schön, wenn du kommst. — سيكون جميلاً لو أتيت.',
+          'Es wäre schön, wenn du kommen würdest. — سيكون جميلاً لو أتيت.',
           'Ich würde lieber bleiben. — أفضّل البقاء.',
           'Hättest du Lust auf Pizza? — هل ترغب في بيتزا؟',
         ],
@@ -148,7 +148,7 @@ export const B1: Level = {
 
 نقطة مهمة جداً: حين تحوّل جملة من المبني للمعلوم، Aktiv، إلى المبني للمجهول، Passiv، فإن المفعول به في الجملة الأصلية يصبح هو الفاعل الجديد في بداية الجملة. مثلاً Der Mann baut das Haus تصبح Das Haus wird gebaut، ولاحظ أن das Haus انتقل من مفعول به في حالة Akkusativ إلى فاعل في حالة Nominativ في بداية الجملة.
 
-إذا أردت مع ذلك أن تذكر من قام بالفعل، فلديك أداتان: **von** زائد Dativ للشخص أو الكائن الفاعل الحقيقي، مثل von dem Mann، و**durch** زائد Akkusativ للوسيلة أو السبب غير الحي، مثل durch ein Feuer. هذا التمييز بين von وdurch يسبب ارتباكاً للمتعلمين الناطقين بالعربية لأن العربية تستعمل غالباً من قبل أو بواسطة دون هذا الفرق الدقيق.
+إذا أردت مع ذلك أن تذكر من قام بالفعل أو ما قام به، فاستعمل **von** زائد Dativ للشخص الذي يقوم بالفعل، مثل von dem Mann، و**durch** زائد Akkusativ للسبب أو الوسيلة، مثل durch ein Feuer. أما الأداة التي يستعملها شخص ما فتأخذ **mit** زائد Dativ، مثل mit einem Messer.
 
 الخطأ الأكثر شيوعاً هو نسيان أن الفاعل الأصلي يصبح اختيارياً تماماً في Passiv، فيصرّ بعض المتعلمين على ذكره دائماً بـ von، بينما أغلب جمل Passiv في الألمانية الحقيقية لا تذكر الفاعل إطلاقاً لأنه غير مهم، وهذا هو بيت القصيد من استعمال هذه الصيغة أصلاً.`,
         tables: [
@@ -180,7 +180,7 @@ export const B1: Level = {
         rules: [
           { rule: 'Passiv Präsens: werden + PII', example: 'Der Kuchen wird gebacken.', translation: 'تُخبز الكعكة.' },
           { rule: 'von + Dativ (الشخص)', example: 'Das Buch wird von dem Autor geschrieben.', translation: 'الكتاب يُكتب من قبل المؤلف.' },
-          { rule: 'durch + Akkusativ (الوسيلة)', example: 'Die Stadt wurde durch ein Feuer zerstört.', translation: 'دُمرت المدينة بواسطة حريق.' },
+          { rule: 'durch + Akkusativ (السبب أو الوسيلة؛ أما الأداة فتأخذ mit + Dativ)', example: 'Die Stadt wurde durch ein Feuer zerstört.', translation: 'دُمرت المدينة بواسطة حريق.' },
         ],
         examples: [
           'Die Tür wird geöffnet. — يُفتح الباب.',
@@ -250,7 +250,7 @@ export const B1: Level = {
           { id: 'b1-02-q15', type: 'matching', question: 'اربط زمن Passiv بمثاله:', pairs: [{ left: 'Passiv Präsens', right: 'wird gebaut' }, { left: 'Passiv Präteritum', right: 'wurde gebaut' }, { left: 'Passiv Perfekt', right: 'ist gebaut worden' }, { left: 'Passiv Futur', right: 'wird gebaut werden' }], answer: 'matched' },
           { id: 'b1-02-q16', type: 'drag-drop', question: 'رتّب: "تُصنَع السيارات في ألمانيا"', words: ['Autos', 'werden', 'in', 'Deutschland', 'produziert'], answer: 'Autos werden in Deutschland produziert' },
           { id: 'b1-02-q17', type: 'speaking', question: 'قل بالألمانية: "تم بناء البيت العام الماضي"', answer: 'Das Haus wurde letztes Jahr gebaut' },
-          { id: 'b1-02-q18', type: 'fill-blank', question: 'استمع: "Der Brief ___ ___ einem Kollegen geschickt." (von)', audioPrompt: 'Der Brief wurde von einem Kollegen geschickt.', answer: 'wurde, von', hint: 'Passiv Präteritum + von' },
+          { id: 'b1-02-q18', type: 'fill-blank', question: 'استمع واكتب الكلمتين الناقصتين: "Der Brief ___ ___ einem Kollegen geschickt."', audioPrompt: 'Der Brief wurde von einem Kollegen geschickt.', answer: 'wurde, von', hint: 'Passiv Präteritum + von' },
           { id: 'b1-02-q19', type: 'multiple-choice', question: 'متى نستخدم "durch" في Passiv؟', options: ['مع شخص', 'مع وسيلة/سبب', 'مع زمن', 'مع مكان'], answer: 'مع وسيلة/سبب' },
           { id: 'b1-02-q20', type: 'drag-drop', question: 'رتّب: "تم اكتشاف العلاج العام الماضي"', words: ['Die', 'Lösung', 'wurde', 'letztes', 'Jahr', 'gefunden'], answer: 'Die Lösung wurde letztes Jahr gefunden' },
         ],
@@ -267,7 +267,7 @@ export const B1: Level = {
 
 في العربية، نعبّر عن الملكية بالإضافة المباشرة: بيتُ الرجلِ، وهذا قريب جداً من فكرة Genitiv الألمانية، لكن الفرق أن الألمانية تضع أداة التعريف والاسم الممتلِك بعد الشيء المملوك، وتضيف نهاية خاصة على الاسم نفسه. القاعدة الأساسية: مع الأسماء المذكرة والمحايدة في المفرد، تتحول أداة التعريف der أو das إلى **des**، ويُضاف للاسم نفسه -s أو -es في نهايته، مثل der Mann التي تصبح des Mannes، بينما مع الأسماء المؤنثة والجمع تتحول der أو die إلى der فقط دون أي تغيير في نهاية الاسم.
 
-نقطة يجب الانتباه لها: هذه هي الحالة النحوية الوحيدة التي تغيّر شكل الاسم نفسه وليس فقط أداة التعريف، وهذا يجعلها تبدو معقدة أول وهلة، لكن القاعدة ثابتة ومحدودة الاستثناءات.
+نقطة يجب الانتباه لها: هنا يتغير الاسم نفسه وليس أداة التعريف فقط. قد يبدو هذا معقداً أول وهلة، لكن القاعدة منتظمة، وأنت تعرف شيئاً مشابهاً من Dativ الجمع، حيث تضيف أغلب الأسماء -n (mit den Kindern).
 
 من الناحية العملية، يجب أن تعرف أن اللغة الألمانية المحكية اليومية تتجنب Genitiv كثيراً وتستبدله بتركيب أبسط: **von** زائد Dativ. فبدل أن تقول das Auto des Mannes، يمكنك ببساطة أن تقول das Auto von dem Mann، وهذا مقبول تماماً وشائع جداً في الحديث اليومي، بينما Genitiv الحقيقي يبقى أكثر شيوعاً في الكتابة الرسمية والصحافة والنصوص الأدبية.
 
@@ -347,7 +347,7 @@ export const B1: Level = {
         { german: 'angesichts', arabic: 'في ضوء / نظراً لـ', type: 'preposition' },
         { german: 'aufgrund', arabic: 'استناداً إلى', type: 'preposition' },
         { german: 'mithilfe', arabic: 'بمساعدة', type: 'preposition' },
-        { german: 'gemäß', arabic: 'وفقاً لـ', type: 'preposition' },
+        { german: 'gemäß', arabic: 'وفقاً لـ (+ Dativ)', type: 'preposition' },
         { german: 'der Inhalt', arabic: 'المحتوى', plural: 'die Inhalte', type: 'noun', gender: 'der' },
         { german: 'der Ursprung', arabic: 'الأصل', plural: 'die Ursprünge', type: 'noun', gender: 'der' },
         { german: 'das Ziel', arabic: 'الهدف', plural: 'die Ziele', type: 'noun', gender: 'das' },
@@ -355,7 +355,7 @@ export const B1: Level = {
       exercise: {
         questions: [
           { id: 'b1-03-q1', type: 'multiple-choice', question: 'بيت أبي (Genitiv):', options: ['das Haus mein Vater', 'das Haus meines Vaters', 'das Haus von mein Vater', 'das Haus meinem Vater'], answer: 'das Haus meines Vaters' },
-          { id: 'b1-03-q2', type: 'multiple-choice', question: 'بسبب المطر:', options: ['wegen dem Regen', 'wegen der Regen', 'wegen des Regens', 'wegen den Regen'], answer: 'wegen des Regens' },
+          { id: 'b1-03-q2', type: 'multiple-choice', question: 'بسبب المطر (Genitiv):', options: ['wegen dem Regen', 'wegen der Regen', 'wegen des Regens', 'wegen den Regen'], answer: 'wegen des Regens' },
           { id: 'b1-03-q3', type: 'fill-blank', question: 'Das Buch ___ Lehrers ist neu. (des)', answer: 'des' },
           { id: 'b1-03-q4', type: 'fill-blank', question: 'Die Tasche ___ Schwester. (meiner)', answer: 'meiner' },
           { id: 'b1-03-q5', type: 'drag-drop', question: 'رتّب: [der / Die / ist / Farbe / Tür / blau]', words: ['Die', 'Farbe', 'der', 'Tür', 'ist', 'blau'], answer: 'Die Farbe der Tür ist blau' },
@@ -386,7 +386,7 @@ export const B1: Level = {
         title: 'der, die, das الموصولة',
         content: `عندما تريد أن تصف شخصاً أو شيئاً بجملة كاملة بدل صفة واحدة، تحتاج في العربية إلى استعمال "الذي" أو "التي": الرجل الذي يقف هناك هو أبي. في الألمانية توجد أداة مشابهة تماماً في المعنى تسمى Relativsatz (الجملة الموصولة)، لكنها أكثر دقة قليلاً لأن الضمير الموصول فيها لا يتحدد فقط بجنس وعدد الاسم الذي يصفه، بل أيضاً بدوره النحوي داخل الجملة الموصولة نفسها.
 
-لماذا نحتاج هذه البنية؟ لأن التواصل الطبيعي في مستوى B1 يتطلب دمج المعلومات في جمل أطول وأكثر سلاسة، بدل تقطيع الكلام إلى جمل قصيرة منفصلة. فبدل أن تقول أعرف امرأة، والمرأة تسكن في برلين، يمكنك دمجهما في جملة واحدة أنيقة: Die Frau, die ich kenne, kommt aus Berlin.
+لماذا نحتاج هذه البنية؟ لأن التواصل الطبيعي في مستوى B1 يتطلب دمج المعلومات في جمل أطول وأكثر سلاسة، بدل تقطيع الكلام إلى جمل قصيرة منفصلة. فبدل أن تقول أعرف امرأة، والمرأة تسكن في برلين، يمكنك دمجهما في جملة واحدة أنيقة: Die Frau, die ich kenne, wohnt in Berlin.
 
 آلية العمل تقوم على مبدأين منفصلين يجب التمييز بينهما جيداً. أولاً، جنس وعدد الضمير الموصول (der/die/das أو الجمع die) يُؤخذان من الاسم الذي يصفه في الجملة الرئيسية — هذا الجزء يشبه العربية حيث تطابق الذي والتي والذين الاسم في الجنس والعدد. ثانياً، وهذا هو الجزء الجديد على المتعلم العربي، حالة الضمير الموصول (Nominativ, Akkusativ, Dativ, Genitiv) لا علاقة لها بدور الاسم في الجملة الرئيسية، بل تتحدد حصرياً بدوره داخل الجملة الموصولة ذاتها: هل هو فاعل فيها؟ مفعول به؟ يأتي بعد حرف جر؟ ولحسن الحظ فإن معظم الضمائر الموصولة مطابقة تماماً لأدوات التعريف المعروفة، مع استثناءين فقط يجب حفظهما: Dativ الجمع هو denen وليس den، وGenitiv هو dessen للمذكر والمحايد وderen للمؤنث والجمع.
 
@@ -590,20 +590,20 @@ export const B1: Level = {
           { id: 'b1-05-q2', type: 'multiple-choice', question: 'Ich gehe nach Hause, ___ es spät ist.', options: ['deshalb', 'trotzdem', 'weil', 'aber'], answer: 'weil' },
           { id: 'b1-05-q3', type: 'fill-blank', question: 'Es regnet, ___ gehen wir spazieren. (رغم ذلك)', answer: 'trotzdem' },
           { id: 'b1-05-q4', type: 'fill-blank', question: 'Ich lerne, ___ ich die Prüfung bestehe. (لكي - damit)', answer: 'damit' },
-          { id: 'b1-05-q5', type: 'drag-drop', question: 'رتّب: [, / zu / es / deshalb / spät / ist / Hause / Ich / gehe]', words: ['Es', 'ist', 'spät', ',', 'deshalb', 'gehe', 'ich', 'nach', 'Hause'], answer: 'Es ist spät , deshalb gehe ich nach Hause' },
+          { id: 'b1-05-q5', type: 'drag-drop', question: 'رتّب: [, / nach / es / deshalb / spät / ist / Hause / Ich / gehe]', words: ['Es', 'ist', 'spät', ',', 'deshalb', 'gehe', 'ich', 'nach', 'Hause'], answer: 'Es ist spät , deshalb gehe ich nach Hause' },
           { id: 'b1-05-q6', type: 'drag-drop', question: 'رتّب بـ weil: [regnet / , / zu / Hause / Ich / weil / bleibe / es]', words: ['Ich', 'bleibe', 'zu', 'Hause', ',', 'weil', 'es', 'regnet'], answer: 'Ich bleibe zu Hause , weil es regnet' },
           { id: 'b1-05-q7', type: 'matching', question: 'صل الأداة بمعناها:', pairs: [{ left: 'deshalb', right: 'لذلك' }, { left: 'trotzdem', right: 'رغم ذلك' }, { left: 'außerdem', right: 'علاوة على ذلك' }, { left: 'damit', right: 'لكي' }], answer: 'match' },
           { id: 'b1-05-q8', type: 'multiple-choice', question: '"zwar kalt, ___ schön"', options: ['und', 'aber', 'oder', 'denn'], answer: 'aber' },
-          { id: 'b1-05-q9', type: 'speaking', question: 'قل: "أتعلم الألمانية لكي أعمل في ألمانيا."', answer: 'Ich lerne Deutsch, damit ich in Deutschland arbeiten kann', hint: 'damit + الفعل في الآخر' },
+          { id: 'b1-05-q9', type: 'speaking', question: 'قل: "أتعلم الألمانية لكي أستطيع العمل في ألمانيا."', answer: 'Ich lerne Deutsch, damit ich in Deutschland arbeiten kann', hint: 'damit + الفعل في الآخر' },
           { id: 'b1-05-q10', type: 'multiple-choice', question: 'استمع واختر:', audioPrompt: 'Obwohl es regnet, gehen wir in den Park.', options: ['بسبب المطر نذهب للحديقة', 'رغم أن المطر يسقط نذهب للحديقة', 'لا نذهب للحديقة', 'سنذهب للحديقة غداً'], answer: 'رغم أن المطر يسقط نذهب للحديقة' },
-          { id: 'b1-05-q11', type: 'fill-blank', question: 'أكمل (نتيجة): "Es ist kalt, ___ ich bleibe zu Hause."', answer: 'deshalb', hint: 'النتيجة → deshalb (Inversion)' },
+          { id: 'b1-05-q11', type: 'fill-blank', question: 'أكمل (نتيجة): "Es ist kalt, ___ bleibe ich zu Hause."', answer: 'deshalb', hint: 'النتيجة → deshalb (Inversion)' },
           { id: 'b1-05-q12', type: 'multiple-choice', question: 'بعد deshalb يأتي:', options: ['الفعل أولاً', 'الفعل في الآخر', 'الفاعل أولاً', 'لا تغيير'], answer: 'الفعل أولاً' },
           { id: 'b1-05-q13', type: 'fill-blank', question: '"Ich lerne viel, ___ ich die Prüfung bestehe." (لكي)', answer: 'damit', hint: 'الهدف = damit' },
           { id: 'b1-05-q14', type: 'multiple-choice', question: 'الفرق بين denn و weil؟', options: ['نفس المعنى ونفس الترتيب', 'denn يحتفظ بالترتيب العادي، weil يرسل الفعل للنهاية', 'denn يرسل للنهاية', 'لا فرق'], answer: 'denn يحتفظ بالترتيب العادي، weil يرسل الفعل للنهاية' },
           { id: 'b1-05-q15', type: 'matching', question: 'اربط الـ Konnektor بنوعه:', pairs: [{ left: 'weil', right: 'Subjunktion (الفعل في الآخر)' }, { left: 'denn', right: 'Position 0 (ترتيب عادي)' }, { left: 'deshalb', right: 'Position 1 (Inversion)' }, { left: 'trotzdem', right: 'Position 1 (Inversion)' }], answer: 'matched' },
           { id: 'b1-05-q16', type: 'drag-drop', question: 'رتّب: "بمجرد أن أصل سأتصل بك"', words: ['Sobald', 'ich', 'ankomme,', 'rufe', 'ich', 'dich', 'an'], answer: 'Sobald ich ankomme, rufe ich dich an' },
           { id: 'b1-05-q17', type: 'speaking', question: 'قل: "صحيح أن العمل صعب لكنه ممتع"', answer: 'Zwar ist die Arbeit schwer, aber sie ist interessant' },
-          { id: 'b1-05-q18', type: 'fill-blank', question: 'استمع: "Ich gehe nicht ins Kino, ___ ich kein Geld habe." (لأن)', audioPrompt: 'Ich gehe nicht ins Kino, weil ich kein Geld habe.', answer: 'weil', hint: 'السبب الرسمي = weil' },
+          { id: 'b1-05-q18', type: 'fill-blank', question: 'استمع: "Ich gehe nicht ins Kino, ___ ich kein Geld habe." (لأن)', audioPrompt: 'Ich gehe nicht ins Kino, weil ich kein Geld habe.', answer: 'weil', hint: 'السبب ← weil (الفعل في النهاية)' },
           { id: 'b1-05-q19', type: 'multiple-choice', question: 'أيّ Konnektor يعني "بمجرد أن"؟', options: ['solange', 'sobald', 'falls', 'während'], answer: 'sobald' },
           { id: 'b1-05-q20', type: 'drag-drop', question: 'رتّب: "علاوة على ذلك أنا متعب"', words: ['Außerdem', 'bin', 'ich', 'müde'], answer: 'Außerdem bin ich müde' },
         ],
@@ -618,9 +618,9 @@ export const B1: Level = {
         title: 'لغة العمل وتقديم الطلبات',
         content: `هذا الدرس يجمع بين مفردات مهنية ضرورية وبين نقطتين نحويتين محددتين تجعلان رسالتك في سوق العمل الألماني تبدو احترافية بدل أن تبدو مترجمة حرفياً من العربية أو الفرنسية.
 
-النقطة الأولى هي الأفعال المرتبطة بحروف جر وحالات إعرابية ثابتة يجب حفظها ككتلة واحدة، أهمها sich bewerben um + Akkusativ بمعنى أتقدم لكذا، حيث حرف الجر um ثابت لا يتغير مهما كان السياق، بعكس ما قد يوحي به التفكير بالعربية أو الفرنسية حيث نقول أتقدم لـ أو postuler pour مما يدفع الذهن نحو für بدل um. والفعل الثاني arbeiten als بمعنى أعمل كـ يليه اسم المهنة مباشرة بدون أداة تعريف أو تنكير على الإطلاق، تماماً كما يحدث بعد الفعل sein عند ذكر المهنة، فنقول Ich bin Ingenieur وليس Ich bin ein Ingenieur.
+النقطة الأولى هي الأفعال المرتبطة بحروف جر وحالات إعرابية ثابتة يجب حفظها ككتلة واحدة، أهمها sich bewerben um + Akkusativ بمعنى أتقدم لوظيفة. وستصادف كثيراً أيضاً sich bewerben auf + Akkusativ (sich auf eine Stelle bewerben)، أما الشركة فتأخذ **bei**: Ich bewerbe mich bei Siemens um eine Stelle. لا تستعمل für أبداً، مع أن التفكير بالعربية أو الفرنسية، حيث نقول أتقدم لـ أو postuler pour، قد يدفعك إليها. والفعل الثاني arbeiten als بمعنى أعمل كـ يليه اسم المهنة مباشرة بدون أداة تعريف أو تنكير على الإطلاق، تماماً كما يحدث بعد الفعل sein عند ذكر المهنة، فنقول Ich bin Ingenieur وليس Ich bin ein Ingenieur.
 
-النقطة الثانية والأهم هي استعمال Konjunktiv II في خطاب التقديم Anschreiben كأداة تهذيب. في الثقافة الألمانية المهنية، الطلب المباشر بصيغة الأمر أو الحاضر البسيط مثل Ich will أو Geben Sie mir يبدو فظاً جداً في رسالة رسمية، بينما صيغة Konjunktiv II مثل Ich würde mich freuen, wenn... أو Es wäre mir eine Ehre... تنقل نفس الطلب لكن بلطف واحترام واضحين. هذا يختلف عن الأسلوب العربي في المراسلات الرسمية، حيث يتحقق التهذيب غالباً عبر عبارات افتتاحية طويلة مثل السادة الأفاضل، تحية طيبة وبعد، وأفعال مثل أرجو أو ألتمس، وليس عبر صيغة فعلية خاصة، بينما الألمانية تحوّل الفعل نفسه إلى صيغة أخرى würde بدل werde لتبليغ نفس الإحساس بالتهذيب والتردد المهذب.
+النقطة الثانية والأهم هي استعمال Konjunktiv II في خطاب التقديم Anschreiben كأداة تهذيب. في الثقافة الألمانية المهنية، الطلب المباشر بصيغة الأمر أو الحاضر البسيط مثل Ich will أو Geben Sie mir يبدو فظاً جداً في رسالة رسمية، بينما صيغة Konjunktiv II مثل Ich würde mich freuen, wenn... أو Über eine Einladung würde ich mich freuen تنقل نفس الطلب لكن بلطف واحترام واضحين. هذا يختلف عن الأسلوب العربي في المراسلات الرسمية، حيث يتحقق التهذيب غالباً عبر عبارات افتتاحية طويلة مثل السادة الأفاضل، تحية طيبة وبعد، وأفعال مثل أرجو أو ألتمس، وليس عبر صيغة فعلية خاصة، بينما الألمانية تحوّل الفعل نفسه إلى صيغة أخرى würde بدل werde لتبليغ نفس الإحساس بالتهذيب والتردد المهذب.
 
 من الناحية العملية، رسالة التقديم الألمانية لها هيكل شبه ثابت يجب إتقانه: تبدأ بـ Sehr geehrte Damen und Herren إذا كنت لا تعرف اسم المسؤول، تمر عبر جملة تعريفية بنفسك وبالوظيفة المطلوبة باستعمال sich bewerben um، ثم فقرة عن الخبرة والمؤهلات، وتنتهي بعبارة تطلّع مهذبة مثل Ich freue mich auf Ihre Rückmeldung وتوقيع بـ Mit freundlichen Grüßen.
 
@@ -665,7 +665,7 @@ export const B1: Level = {
           'Ich habe gekündigt und suche eine neue Stelle. — استقلت وأبحث عن وظيفة جديدة.',
           'Der Arbeitsvertrag ist unbefristet. — العقد غير محدد المدة.',
         ],
-        tip: 'في Anschreiben، استعمل Konjunktiv II ("Ich würde gerne...", "Es wäre mir eine Ehre...") لإظهار الاحترام.',
+        tip: 'في Anschreiben، استعمل Konjunktiv II ("Ich würde gerne...", "Über eine Einladung würde ich mich freuen.") لإظهار الاحترام.',
       },
       vocabulary: [
         { german: 'die Bewerbung', arabic: 'طلب التوظيف', plural: 'die Bewerbungen', type: 'noun', gender: 'die' },
@@ -819,7 +819,7 @@ export const B1: Level = {
         { german: 'die Quelle', arabic: 'المصدر', plural: 'die Quellen', type: 'noun', gender: 'die' },
         { german: 'der Zeuge', arabic: 'الشاهد', plural: 'die Zeugen', type: 'noun', gender: 'der' },
         { german: 'der Journalist', arabic: 'الصحفي', plural: 'die Journalisten', type: 'noun', gender: 'der' },
-        { german: 'angeblich', arabic: 'يُزعم أن', type: 'adverb' },
+        { german: 'vermutlich', arabic: 'على الأرجح', type: 'adverb' },
         { german: 'tatsächlich', arabic: 'في الواقع', type: 'adverb' },
         { german: 'offenbar', arabic: 'فيما يبدو', type: 'adverb' },
       ],
@@ -838,7 +838,7 @@ export const B1: Level = {
           { id: 'b1-07-q11', type: 'fill-blank', question: 'Er sagt, er ___ Zeit. (Konjunktiv I من haben)', answer: 'habe', hint: 'haben → habe' },
           { id: 'b1-07-q12', type: 'multiple-choice', question: 'Direkte: "Wann kommst du?" → Indirekte:', options: ['Er fragt, dass ich komme', 'Er fragt, ob ich komme', 'Er fragt, wann ich komme', 'Er sagt, ich komme'], answer: 'Er fragt, wann ich komme' },
           { id: 'b1-07-q13', type: 'fill-blank', question: 'Er behauptet, er ___ das Buch gelesen. (haben → Konj. I)', answer: 'habe', hint: 'haben → habe' },
-          { id: 'b1-07-q14', type: 'multiple-choice', question: 'في Indirekte Rede الفعل في الجملة الفرعية يكون عادة في:', options: ['Indikativ Präsens', 'Konjunktiv I', 'Imperativ', 'Konjunktiv II فقط'], answer: 'Konjunktiv I' },
+          { id: 'b1-07-q14', type: 'multiple-choice', question: 'في Indirekte Rede الرسمية، يكون الفعل في الجملة الفرعية عادة في:', options: ['Indikativ Präsens', 'Konjunktiv I', 'Imperativ', 'Konjunktiv II فقط'], answer: 'Konjunktiv I' },
           { id: 'b1-07-q15', type: 'matching', question: 'اربط الفعل بـ Konj. I (er):', pairs: [{ left: 'sein', right: 'sei' }, { left: 'haben', right: 'habe' }, { left: 'werden', right: 'werde' }, { left: 'können', right: 'könne' }, { left: 'müssen', right: 'müsse' }], answer: 'matched' },
           { id: 'b1-07-q16', type: 'drag-drop', question: 'رتّب: "تقول إنها لا تستطيع المجيء"', words: ['Sie', 'sagt,', 'sie', 'könne', 'nicht', 'kommen'], answer: 'Sie sagt, sie könne nicht kommen' },
           { id: 'b1-07-q17', type: 'speaking', question: 'قل بالألمانية: "يدّعي أنه قرأ الكتاب"', answer: 'Er behauptet, er habe das Buch gelesen' },
@@ -857,11 +857,11 @@ export const B1: Level = {
         title: 'Plusquamperfekt: nachdem ich gegessen hatte',
         content: `تخيّل أنك تحكي لصديقك قصة عن يومك، وتريد أن توضح أن حدثاً معيّناً وقع قبل حدث ماضٍ آخر ذكرته للتو. في العربية نقول مثلاً "بعد أن كنت قد أكلت، ذهبت للنوم" مستخدمين "كنت قد" للإشارة إلى أن الأكل سبق النوم زمنياً. الألمانية لها زمن مخصص لهذه الفكرة بالضبط اسمه Plusquamperfekt، ويمكن تسميته "ماضي الماضي"، لأنه يصف حدثاً وقع قبل حدث ماضٍ آخر مذكور في الجملة نفسها أو في السياق المباشر.
 
-لماذا تحتاج الألمانية زمناً خاصاً لهذا؟ لأنها، خلافاً للعربية التي تعتمد كثيراً على السياق وكلمات مثل "قبل" و"سبق" لإيصال ترتيب الأحداث، تُلزم المتكلم بإظهار التسلسل الزمني بوضوح عبر اختيار الزمن النحوي نفسه، وخصوصاً عند الربط بأداة nachdem (بعد أن). فحين تربط جملتين بـ nachdem، يجب أن يكون الحدث الذي وقع أولاً في Plusquamperfekt، بينما الحدث الذي تلاه يُصاغ في Präteritum (أو Perfekt إذا كانت الجملة الرئيسية في زمن حاضر).
+لماذا تحتاج الألمانية زمناً خاصاً لهذا؟ لأنها، خلافاً للعربية التي تعتمد كثيراً على السياق وكلمات مثل "قبل" و"سبق" لإيصال ترتيب الأحداث، تُلزم المتكلم بإظهار التسلسل الزمني بوضوح عبر اختيار الزمن النحوي نفسه، وخصوصاً عند الربط بأداة nachdem (بعد أن). فحين تربط جملتين بـ nachdem وتكون الجملة الرئيسية في الماضي (Präteritum أو Perfekt)، يجب أن يكون الحدث الذي وقع أولاً في Plusquamperfekt. أما إذا كانت الجملة الرئيسية في الحاضر أو المستقبل، فتأخذ جملة nachdem زمن Perfekt: Nachdem ich gegessen habe, gehe ich schlafen.
 
-أما آلية البناء فبسيطة إذا كنت تتقن Perfekt بالفعل: تأخذ الفعل المساعد haben أو sein لكن في صيغة Präteritum، أي hatte بدل habe، أو war بدل bin، ثم تضيف Partizip II في آخر الجملة تماماً كما في Perfekt. وقاعدة اختيار haben أو sein هي نفسها التي تعرفها من Perfekt: sein مع أفعال الحركة مثل gehen وfahren، ومع أفعال التغيير مثل aufwachen وwerden، وhaben مع كل البقية.
+أما آلية البناء فبسيطة إذا كنت تتقن Perfekt بالفعل: تأخذ الفعل المساعد haben أو sein لكن في صيغة Präteritum، أي hatte بدل habe، أو war بدل bin، ثم تضيف Partizip II في آخر الجملة تماماً كما في Perfekt. وقاعدة اختيار haben أو sein هي نفسها التي تعرفها من Perfekt: sein مع أفعال الحركة مثل gehen وfahren، ومع أفعال التغيير مثل aufwachen وwerden، ومع bleiben و sein و passieren و geschehen، وhaben مع البقية تقريباً.
 
-الفرق الجوهري عن العربية أن العربية تكتفي غالباً بفهم الترتيب من السياق دون تغيير صيغة الفعل بشكل صارم، بينما الألمانية تُلزمك نحوياً باختيار الزمن الدقيق، وأي خطأ هنا يُفقد الجملة وضوحها الزمني. والخطأ الأكثر شيوعاً بين الناطقين بالعربية هو استعمال Perfekt العادي بدل Plusquamperfekt داخل جملة nachdem حين تكون الجملة الرئيسية في Präteritum، فيكتبون "Nachdem ich gegessen habe, ging ich schlafen" بدل الصحيح "Nachdem ich gegessen hatte, ging ich schlafen". تذكّر القاعدة الذهبية: الحدث الأقدم دائماً في Plusquamperfekt، والحدث الأحدث في Präteritum أو Perfekt، ولا يمكن أبداً أن يتساوى الزمنان في نفس الجملة.`,
+الفرق الجوهري عن العربية أن العربية تكتفي غالباً بفهم الترتيب من السياق دون تغيير صيغة الفعل بشكل صارم، بينما الألمانية تُلزمك نحوياً باختيار الزمن الدقيق، وأي خطأ هنا يُفقد الجملة وضوحها الزمني. والخطأ الأكثر شيوعاً بين الناطقين بالعربية هو استعمال Perfekt العادي بدل Plusquamperfekt داخل جملة nachdem حين تكون الجملة الرئيسية في Präteritum، فيكتبون "Nachdem ich gegessen habe, ging ich schlafen" بدل الصحيح "Nachdem ich gegessen hatte, ging ich schlafen". تذكّر القاعدة الذهبية في قصص الماضي: مع nachdem يكون الحدث الأقدم في Plusquamperfekt، والحدث الأحدث في Präteritum أو Perfekt.`,
         tables: [
           {
             title: 'Plusquamperfekt — التكوين',
@@ -940,7 +940,7 @@ export const B1: Level = {
         { german: 'das Jahr', arabic: 'السنة', plural: 'die Jahre', type: 'noun', gender: 'das' },
         { german: 'plötzlich', arabic: 'فجأة', type: 'adverb' },
         { german: 'gleichzeitig', arabic: 'في نفس الوقت', type: 'adverb' },
-        { german: 'die Reihenfolge', arabic: 'الترتيب الزمني', gender: 'die', plural: 'Reihenfolgen', type: 'noun' },
+        { german: 'der Ablauf', arabic: 'سير الأحداث', gender: 'der', plural: 'die Abläufe', type: 'noun' },
       ],
       exercise: {
         questions: [
@@ -962,7 +962,7 @@ export const B1: Level = {
           { id: 'b1-08-q16', type: 'drag-drop', question: 'رتّب: "بعد أن غادر القطار وصلت إلى المحطة"', words: ['Nachdem', 'der', 'Zug', 'abgefahren', 'war,', 'kam', 'ich', 'am', 'Bahnhof', 'an'], answer: 'Nachdem der Zug abgefahren war, kam ich am Bahnhof an' },
           { id: 'b1-08-q17', type: 'speaking', question: 'قل بالألمانية: "كنت قد قرأت الكتاب من قبل"', answer: 'Ich hatte das Buch schon gelesen' },
           { id: 'b1-08-q18', type: 'fill-blank', question: 'استمع: "Bevor es regnete, ___ wir das Haus verlassen." (Plusquam مع haben)', audioPrompt: 'Bevor es regnete, hatten wir das Haus verlassen.', answer: 'hatten', hint: 'haben + wir' },
-          { id: 'b1-08-q19', type: 'multiple-choice', question: 'الترتيب الزمني الصحيح:', options: ['Plusquam → Perfekt', 'Plusquam → Präteritum', 'Präteritum → Plusquam', 'لا يهم'], answer: 'Plusquam → Präteritum' },
+          { id: 'b1-08-q19', type: 'multiple-choice', question: 'الترتيب الزمني الصحيح:', options: ['Perfekt → Plusquam', 'Plusquam → Präteritum', 'Präteritum → Plusquam', 'لا يهم'], answer: 'Plusquam → Präteritum' },
           { id: 'b1-08-q20', type: 'drag-drop', question: 'رتّب: "بعد أن استيقظت ذهبت إلى الحمام"', words: ['Nachdem', 'ich', 'aufgewacht', 'war,', 'ging', 'ich', 'ins', 'Bad'], answer: 'Nachdem ich aufgewacht war, ging ich ins Bad' },
         ],
       },
@@ -983,7 +983,7 @@ export const B1: Level = {
 الخطأ الأكثر شيوعاً بين الناطقين بالعربية هو التعامل مع الصفة الألمانية كما لو كانت صفة عربية ثابتة النهاية، فيكتبون الصفة بصيغة واحدة في كل الجمل بغض النظر عن الأداة أو الحالة، مثل قول "Ich sehe der große Mann" أو استعمال نفس النهاية دائماً بلا تمييز بين Nominativ وAkkusativ. تذكّر القاعدة الذهبية: انظر أولاً إلى الأداة، إن كانت واضحة الجنس والحالة فالصفة تأخذ -e أو -en فقط، وإن كانت غامضة أو غائبة فالصفة نفسها تحمل مسؤولية إظهار تلك المعلومة.`,
         tables: [
           {
-            title: 'مع der/die/das (Nominativ + Akkusativ)',
+            title: 'مع der/die/das (Nominativ, Akkusativ, Dativ, Genitiv)',
             theme: 'cases',
             headers: ['Kasus', 'der Mann', 'die Frau', 'das Kind', 'die Kinder'],
             rows: [
@@ -994,7 +994,7 @@ export const B1: Level = {
             ],
           },
           {
-            title: 'مع ein/kein/mein (Nominativ + Akkusativ)',
+            title: 'مع ein/kein/mein (Nominativ, Akkusativ, Dativ)',
             theme: 'cases',
             headers: ['Kasus', 'ein Mann', 'eine Frau', 'ein Kind', 'keine Kinder'],
             rows: [
@@ -1006,7 +1006,7 @@ export const B1: Level = {
         ],
         rules: [
           { rule: 'بعد der/die/das → -e أو -en', example: 'der große Mann', translation: 'الرجل الطويل' },
-          { rule: 'بعد ein/kein/mein → -er/-e/-es', example: 'ein großer Mann', translation: 'رجل طويل' },
+          { rule: 'بعد ein/kein/mein → -er/-e/-es في Nominativ (المؤنث والمحايد في Akkusativ أيضاً)، وإلا -en', example: 'ein großer Mann', translation: 'رجل طويل' },
           { rule: 'بدون أداة → نهايات قوية', example: 'großer Mann (Nom)', translation: 'رجل طويل' },
         ],
         examples: [
@@ -1070,9 +1070,9 @@ export const B1: Level = {
           { id: 'b1-09-q8', type: 'multiple-choice', question: 'Mit dem ___ Auto.', options: ['rot', 'rote', 'roter', 'roten'], answer: 'roten' },
           { id: 'b1-09-q9', type: 'speaking', question: 'قل: "رجل طويل." (مع ein)', answer: 'Ein großer Mann' },
           { id: 'b1-09-q10', type: 'multiple-choice', question: 'استمع واختر:', audioPrompt: 'Die freundlichen Nachbarn wohnen nebenan.', options: ['جيراني يعيشون بعيداً', 'الجيران الودودون يسكنون بجانبي', 'لا أعرف جيراني', 'جيراني غير ودودين'], answer: 'الجيران الودودون يسكنون بجانبي' },
-          { id: 'b1-09-q11', type: 'fill-blank', question: 'Mit einer ___ Frau. (شَابَّة — junge → جنس مؤنث)', answer: 'jungen', hint: 'einer + jungen في Dativ' },
+          { id: 'b1-09-q11', type: 'fill-blank', question: 'Mit einer ___ Frau. (jung، Dativ مؤنث)', answer: 'jungen', hint: 'einer + jungen في Dativ' },
           { id: 'b1-09-q12', type: 'multiple-choice', question: 'بدون أداة Nominativ مذكر:', options: ['guter Kaffee', 'gute Kaffee', 'gutes Kaffee', 'guten Kaffee'], answer: 'guter Kaffee' },
-          { id: 'b1-09-q13', type: 'fill-blank', question: 'بعد der/die/das + Akkusativ مذكر: "den ___ Mann"', answer: 'großen', hint: 'الأداة der تظهر الجنس → -en' },
+          { id: 'b1-09-q13', type: 'fill-blank', question: 'بعد der/die/das + Akkusativ مذكر: "den ___ Mann" (groß)', answer: 'großen', hint: 'الأداة den تظهر الحالة → -en' },
           { id: 'b1-09-q14', type: 'multiple-choice', question: 'القاعدة الذهبية:', options: ['دائماً -e', 'إذا الأداة واضحة: -e/-en', 'دائماً -er', 'دائماً -es'], answer: 'إذا الأداة واضحة: -e/-en' },
           { id: 'b1-09-q15', type: 'matching', question: 'اربط الجملة بالنهاية:', pairs: [{ left: 'ein ___ Mann (Nom)', right: 'großer' }, { left: 'eine ___ Frau (Nom)', right: 'große' }, { left: 'ein ___ Kind (Nom)', right: 'großes' }, { left: 'der ___ Mann (Nom)', right: 'große' }], answer: 'matched' },
           { id: 'b1-09-q16', type: 'drag-drop', question: 'رتّب: "أشتري سيارة جديدة"', words: ['Ich', 'kaufe', 'ein', 'neues', 'Auto'], answer: 'Ich kaufe ein neues Auto' },
@@ -1090,11 +1090,11 @@ export const B1: Level = {
       order: 10,
       grammar: {
         title: 'لغة المناقشة والقضايا الحالية',
-        content: `بعد أن أتقنت في A1 وA2 أساسيات وصف الحياة اليومية، يطلب منك مستوى B1 مهارة جديدة نوعياً: التعبير عن رأيك ومناقشة قضايا مجتمعية عامة مثل البيئة والهجرة والتكنولوجيا، وهذا تحديداً ما يُختبر في الجزء الشفهي الثالث Sprechen Teil 3 من امتحان Goethe B1، حيث يُطلب منك أن تُناقش موضوعاً لا أن تصف فقط. الفرق بين الوصف والمناقشة هو أن المناقشة تحتاج أدوات لغوية خاصة تربط الآراء وتُقدّم وجهات نظر متعددة، وليس مجرد مفردات عن الموضوع.
+        content: `بعد أن أتقنت في A1 وA2 أساسيات وصف الحياة اليومية، يطلب منك مستوى B1 مهارة جديدة نوعياً: التعبير عن رأيك ومناقشة قضايا مجتمعية عامة مثل البيئة والهجرة والتكنولوجيا، وهذا ما يختبره أيضاً الامتحان الشفهي. ففي Goethe B1 تقدّم موضوعاً في Sprechen Teil 2 مع رأيك الخاص وحجج مع وضد؛ وفي Teil 3 تعطي ملاحظات على عرض شريكك وتطرح سؤالاً عنه وتجيب عن أسئلة حول عرضك. أما في telc B1 فتتحدث أنت وشريكك معاً حول موضوع. الفرق بين الوصف والمناقشة هو أن المناقشة تحتاج أدوات لغوية خاصة تربط الآراء وتُقدّم وجهات نظر متعددة، وليس مجرد مفردات عن الموضوع.
 
 من أهم هذه الأدوات البنية الثنائية Einerseits... andererseits...، أي "من ناحية... ومن ناحية أخرى..."، وهي مثالية لعرض جانبين متعارضين لنفس القضية دون أن تنحاز فوراً لأحدهما، وهذا أسلوب يُقدَّر عالياً في الامتحان الشفهي لأنه يُظهر قدرة على التفكير المتوازن. كذلك تحتاج جملاً تُقدّم رأياً بأسلوب غير مباشر ومهذّب بدل الجزم المباشر، مثل Es ist wichtig, dass... (من المهم أن...) وDas Problem ist, dass... (المشكلة هي أن...)، ولاحظ أن dass هنا تفتح جملة فرعية يذهب فعلها إلى النهاية تماماً كما تعلمت مع nachdem وobwohl في دروس أخرى.
 
-فعل sollen في صيغة Präteritum، أي sollten، يُستعمل هنا ليس للدلالة على الماضي بل للتعبير عن نصيحة مهذبة أو توصية عامة، بمعنى "ينبغي"، وهذا استعمال يقترب من صيغة Konjunktiv II في لطفه، فتقول Wir sollten weniger Plastik verwenden بدل الأمر المباشر Verwendet weniger Plastik الذي يبدو فظاً في نقاش رسمي. أما الضمير man فهو أداة أساسية في اللغة الألمانية للحديث عن قاعدة عامة تخص "الناس" أو "أي شخص" دون تحديد فاعل بعينه، وهو يقابل في العربية استعمال صيغة المبني للمجهول أو عبارة "يجب على المرء"، فتقول Man muss die Umwelt schützen بدل تحديد فاعل معيّن.
+صيغة sollten تُستعمل هنا للتعبير عن نصيحة مهذبة أو توصية عامة، بمعنى "ينبغي". وهي Konjunktiv II من sollen؛ تشبه Präteritum تماماً لكنها لا تتحدث عن الماضي، فتقول Wir sollten weniger Plastik verwenden بدل الأمر المباشر Verwendet weniger Plastik الذي يبدو فظاً في نقاش رسمي. أما الضمير man فهو أداة أساسية في اللغة الألمانية للحديث عن قاعدة عامة تخص "الناس" أو "أي شخص" دون تحديد فاعل بعينه، وهو يقابل في العربية استعمال صيغة المبني للمجهول أو عبارة "يجب على المرء"، فتقول Man muss die Umwelt schützen بدل تحديد فاعل معيّن.
 
 نقطة يخطئ فيها كثير من الناطقين بالعربية هي معاملة man كأنها ضمير شخصي عادي يمكن تصريفه بحرية أو استبداله بـ er أو sie، بينما هي في الحقيقة ضمير غير شخصي ثابت الصيغة في Nominativ فقط (ولها صيغة مختلفة einen/einem في الحالات الأخرى)، ولا يجوز أبداً استعمالها كضمير إشارة إلى شخص محدد سبق ذكره.`,
         tables: [
@@ -1125,7 +1125,7 @@ export const B1: Level = {
           'Integration bedeutet Teilhabe. — الاندماج يعني المشاركة.',
           'Wir sollten Bäume pflanzen. — ينبغي علينا زرع الأشجار.',
         ],
-        tip: 'في Goethe B1 الشفهي (Teil 3)، ستُناقش موضوعاً — احفظ 5 عبارات نقاش قوية ("Ich finde, dass...", "Einerseits...", "Das Problem ist...").',
+        tip: 'في امتحان Goethe B1 الشفهي، تقدّم موضوعاً (Teil 2) ثم تتحدثان عن العرضين (Teil 3) — احفظ 5 عبارات قوية لإبداء الرأي ("Ich finde, dass...", "Einerseits...", "Das Problem ist...").',
       },
       vocabulary: [
         { german: 'die Umwelt', arabic: 'البيئة', type: 'noun', gender: 'die' },
@@ -1196,13 +1196,13 @@ export const B1: Level = {
       order: 11,
       grammar: {
         title: 'التحدث عن تجارب السفر',
-        content: `الحديث عن رحلة قمت بها هو أحد أكثر المواضيع تكراراً في الامتحان الشفهي لمستوى B1، تحديداً في Sprechen Teil 2 حيث تُقدّم عرضاً قصيراً منظماً عن تجربة شخصية. هذا يتطلب منك أن تُوظّف معاً ثلاث أدوات نحوية تعلمتها بشكل منفصل من قبل، وتجمعها هنا في سياق سردي واحد متماسك: زمن Perfekt لسرد سلسلة الأحداث الرئيسية بترتيبها، وPlusquamperfekt حين تحتاج إلى الإشارة إلى حدث سابق لحدث ماضٍ آخر ذكرته، وRelativsätze أي الجمل الوصلية لوصف الأماكن والأشخاص بتفصيل أكبر من مجرد صفة واحدة، كما في Das Hotel, in dem wir wohnten, war sehr schön.
+        content: `السفر موضوع متكرر في مستوى B1. ففي Goethe B1 Sprechen Teil 2 تقدّم عرضاً قصيراً حول موضوع معطى، متبعاً خمس شرائح: الموضوع والبنية، تجربتك الخاصة، الوضع في بلدك، الإيجابيات والسلبيات مع رأيك، ثم خاتمة مع الشكر. وعندما تتحدث عن تجربتك الخاصة، غالباً ما تحكي قصة قصيرة. هذا يتطلب منك أن تُوظّف معاً ثلاث أدوات نحوية تعلمتها بشكل منفصل من قبل، وتجمعها هنا في سياق سردي واحد متماسك: زمن Perfekt لسرد سلسلة الأحداث الرئيسية بترتيبها، وPlusquamperfekt حين تحتاج إلى الإشارة إلى حدث سابق لحدث ماضٍ آخر ذكرته، وRelativsätze أي الجمل الوصلية لوصف الأماكن والأشخاص بتفصيل أكبر من مجرد صفة واحدة، كما في Das Hotel, in dem wir wohnten, war sehr schön.
 
-نقطة تستحق انتباهاً خاصاً هي حروف الجر التي تُستعمل مع الوجهات، لأن اختيارها في الألمانية يعتمد على نوع المكان وليس فقط على المعنى العام لكلمة "إلى"، وهذا يختلف عن العربية التي تكتفي غالباً بحرف "إلى" لكل الوجهات. فمع أسماء المدن والدول المحايدة الجنس (وهي أغلب الدول) تُستعمل nach مباشرة بلا أداة تعريف، مثل nach Marokko أو nach Berlin؛ أما مع الدول ذات الجنس المؤنث أو الجمع كـ die Türkei أو die Schweiz أو die USA، فتُستعمل in die لأن هذه الدول تحمل أداة تعريف ثابتة يجب إظهارها؛ ومع الوجهات الطبيعية كالبحر أو الجبل تُستعمل an أو auf بحسب طبيعة المكان، مثل ans Meer أو auf die Insel.
+نقطة تستحق انتباهاً خاصاً هي حروف الجر التي تُستعمل مع الوجهات، لأن اختيارها في الألمانية يعتمد على نوع المكان وليس فقط على المعنى العام لكلمة "إلى"، وهذا يختلف عن العربية التي تكتفي غالباً بحرف "إلى" لكل الوجهات. فمع أسماء المدن والدول المحايدة الجنس (وهي أغلب الدول) تُستعمل nach مباشرة بلا أداة تعريف، مثل nach Marokko أو nach Berlin؛ أما مع الدول ذات الجنس المؤنث أو الجمع كـ die Türkei أو die Schweiz أو die USA، فتُستعمل in die لأن هذه الدول تحمل أداة تعريف ثابتة يجب إظهارها؛ ومع الوجهات الطبيعية يعتمد حرف الجر على نوع المكان: ans Meer و auf die Insel و in die Berge، لكن auf den Berg لجبل واحد.
 
 فعل Perfekt هنا لا يكفي وحده لسرد قصة غنية؛ فالجملة النموذجية في القصص المستوى B1 تمزج بين الأحداث الرئيسية بـ Perfekt وبين لمسات وصفية إضافية بجمل وصلية أو بعبارات تعبيرية جاهزة مثل Das hat mich beeindruckt (أثّر ذلك فيّ) أو Es hat mir sehr gefallen (أعجبني كثيراً)، وهذه العبارات تمنح السرد طابعاً شخصياً وعاطفياً يميّزه عن مجرد سرد وقائع جافة.
 
-الخطأ الأكثر شيوعاً بين الناطقين بالعربية هو استعمال in بدل nach عند الحديث عن الوجهة (Wohin؟) بدل الموقع (Wo؟)، فيقولون Ich fahre in Deutschland بمعنى "أنا مسافر داخل ألمانيا" بينما يقصدون "أنا مسافر إلى ألمانيا" والصحيح Ich fahre nach Deutschland؛ فتذكّر أن in تدل على التواجد داخل مكان، بينما nach تدل على التوجه نحوه، وهذا فرق حاسم في حروف الجر الألمانية للحركة.`,
+الخطأ الأكثر شيوعاً بين الناطقين بالعربية هو استعمال in بدل nach عند الحديث عن الوجهة (Wohin؟) بدل الموقع (Wo؟)، فيقولون Ich fahre in Deutschland بمعنى "أنا مسافر داخل ألمانيا" بينما يقصدون "أنا مسافر إلى ألمانيا" والصحيح Ich fahre nach Deutschland؛ فتذكّر: مع المدن والدول التي ليست لها أداة تعريف، تجيب in عن wo? (in Deutschland) وتجيب nach عن wohin? (nach Deutschland). أما الدول التي لها أداة تعريف فتستعمل in في الحالتين: in der Türkei, in die Türkei.`,
         tables: [
           {
             title: 'حروف الجر مع الدول والمدن',
@@ -1232,7 +1232,7 @@ export const B1: Level = {
           'Das Hotel, in dem wir wohnten, war sehr schön. — الفندق الذي نزلنا فيه كان جميلاً.',
           'Am liebsten reise ich ans Meer. — أفضّل السفر إلى البحر.',
         ],
-        tip: 'في Goethe B1 Sprechen Teil 2، ستُقدّم موضوعاً — جهّز قصة سفر مسبقاً مع 10 جمل.',
+        tip: 'في Goethe B1 Sprechen Teil 2، تقدّم موضوعاً معطى على خمس شرائح — تدرّب على الخطوات الخمس مع مواضيع مختلفة بدل حفظ قصة سفر واحدة.',
       },
       vocabulary: [
         { german: 'die Reise', arabic: 'الرحلة', plural: 'die Reisen', type: 'noun', gender: 'die' },
@@ -1303,7 +1303,7 @@ export const B1: Level = {
       order: 12,
       grammar: {
         title: 'خلاصة B1 والاستعداد لـ Goethe-Zertifikat',
-        content: `وصلتَ الآن إلى نهاية مستوى B1، وهذا الدرس ليس قاعدة نحوية جديدة، بل وقفة ضرورية تُعيد ترتيب كل ما بنيته خلال الأشهر الماضية في رأسك، لأن اللغة لا تُتعلَّم بتراكم قواعد منفصلة، بل بربطها ببعضها حتى تصبح أداة واحدة تستعملها بلا تفكير.
+        content: `اقتربتَ من نهاية مستوى B1، وهذا الدرس ليس قاعدة نحوية جديدة، بل وقفة ضرورية تُعيد ترتيب كل ما بنيته خلال الأشهر الماضية في رأسك، لأن اللغة لا تُتعلَّم بتراكم قواعد منفصلة، بل بربطها ببعضها حتى تصبح أداة واحدة تستعملها بلا تفكير.
 
 فكّر في الأمر هكذا: في A1 وA2 تعلمت أن تصف الحاضر والماضي البسيط وتطلب وتُجيب. أما في B1 فقد اكتسبتَ أدوات لتُعبّر عن أشياء أكثر تعقيداً وتجريداً — أشياء لم تحدث بعد لكنها ممكنة (Konjunktiv II)، أفعال حدثت لك دون أن تكون أنت فاعلها (Passiv)، أشياء تخص شخصاً آخر (Genitiv)، جملة تصف اسماً بجملة أخرى بداخلها (Relativsätze)، أفكار مرتبطة بالسبب والتناقض مثل deshalb وobwohl، حدث سابق لحدث ماضٍ آخر (Plusquamperfekt)، ونقل كلام شخص آخر دون تكرار كلماته حرفياً (indirekte Rede). هذه ليست قواعد مبعثرة، بل معاً تشكّل قدرتك على الحكي والنقاش والتفاوض في الحياة الحقيقية — في السكن، العمل، الجامعة، عند الطبيب أو في مقابلة عمل.
 
@@ -1314,16 +1314,16 @@ export const B1: Level = {
 الخطأ الأكثر شيوعاً عند المغاربة في هذه المرحلة هو التركيز على حفظ القواعد نظرياً دون تدريب الأذن والفم يومياً، فتجدهم يعرفون القاعدة على الورق لكنهم يترددون في الكلام أمام الممتحن أو في الشارع. الحل الوحيد هو ما ذكرناه في النصائح: تكلّم كل يوم، ولو 15 دقيقة، حتى تتحول هذه القواعد الثماني من معرفة نظرية إلى ردّة فعل تلقائية.`,
         tables: [
           {
-            title: 'خلاصة الأزمنة الستة',
+            title: 'خلاصة: الأزمنة و Konjunktiv II',
             theme: 'conjugation',
             headers: ['Zeit', 'التكوين', 'مثال'],
             rows: [
-              { cells: ['Präsens', 'الفعل الأساسي', 'ich gehe'] },
+              { cells: ['Präsens', 'جذع الفعل + النهاية', 'ich gehe'] },
               { cells: ['Perfekt', 'haben/sein + PII', 'ich bin gegangen'] },
-              { cells: ['Präteritum', 'جذع الفعل + ضمير', 'ich ging'] },
+              { cells: ['Präteritum', 'الجذع + -te + النهاية (machte) أو جذع متغير (ging)', 'ich ging'] },
               { cells: ['Plusquamperfekt', 'hatte/war + PII', 'ich war gegangen'], highlight: true },
               { cells: ['Futur I', 'werden + Infinitiv', 'ich werde gehen'] },
-              { cells: ['Konjunktiv II', 'würde + Infinitiv', 'ich würde gehen'] },
+              { cells: ['Konjunktiv II (صيغة وليست زمناً)', 'würde + Infinitiv', 'ich würde gehen'] },
             ],
           },
         ],
@@ -1342,7 +1342,7 @@ export const B1: Level = {
           'Ich mag den großen roten Hund. — أحب الكلب الأحمر الكبير.',
           'Meiner Meinung nach ist das wichtig. — في رأيي، هذا مهم.',
         ],
-        tip: 'بعد B1 تستطيع العمل والدراسة في ألمانيا! استمر لـ B2 لفهم الأخبار والمحاضرات بالكامل.',
+        tip: 'B1 يكفي للحياة اليومية ولكثير من الوظائف. المهن المنظَّمة مثل التمريض تطلب عادة B2، والدراسة بالألمانية تطلب عادة C1، فاستمر إلى B2!',
       },
       vocabulary: [
         { german: 'die Prüfung', arabic: 'الامتحان', plural: 'die Prüfungen', type: 'noun', gender: 'die' },
@@ -1353,7 +1353,7 @@ export const B1: Level = {
         { german: 'üben', arabic: 'يتدرب', type: 'verb' },
         { german: 'vorbereiten', arabic: 'يحضّر', type: 'verb' },
         { german: 'die Vorbereitung', arabic: 'التحضير', type: 'noun', gender: 'die' },
-        { german: 'der Fortschritt', arabic: 'التقدم', plural: 'die Fortschritte', type: 'noun', gender: 'der' },
+        { german: 'der Lernplan', arabic: 'خطة الدراسة', plural: 'die Lernpläne', type: 'noun', gender: 'der' },
         { german: 'das Niveau', arabic: 'المستوى', plural: 'die Niveaus', type: 'noun', gender: 'das' },
         { german: 'die Grammatik', arabic: 'القواعد', type: 'noun', gender: 'die' },
         { german: 'das Vokabular', arabic: 'المفردات', type: 'noun', gender: 'das' },
@@ -1415,7 +1415,7 @@ export const B1: Level = {
       order: 13,
       grammar: {
         title: 'werden + Infinitiv (المستقبل البسيط) + werden + Partizip + haben/sein (المستقبل التام)',
-        content: `في العربية، لتتحدث عن المستقبل يكفي أن تضيف حرف السين أو كلمة سوف قبل الفعل المضارع: سأذهب، سوف يذهب. هذه الإضافة بسيطة ولا تغيّر شكل الفعل نفسه. الألمانية تسلك طريقاً مختلفاً تماماً: بدل إضافة حرف، تستعمل فعلاً مساعداً كاملاً هو werden، ومعناه الأصلي يصبح، يتصرّف حسب الفاعل، ثم تضع الفعل الرئيسي في آخر الجملة بصيغة المصدر Infinitiv بلا أي تصريف. هذا التركيب يُسمّى Futur I: werden المصرَّف في مكانه الثاني المعتاد، ثم الفعل الرئيسي في صورته الأصلية في نهاية الجملة.\n\nمثال: Ich werde morgen nach Berlin fahren — هنا werde تصرّف حسب ich، وfahren بقي بلا تغيير في آخر الجملة، تماماً كما يحدث مع الأفعال الشكلية Modalverben التي تعلمتها سابقاً في A2، مثل ich kann fahren. فإذا كنت قد أتقنت ترتيب الجملة مع Modalverben، فأنت تعرف بالفعل بنية Futur I دون أن تدري.\n\nلكن المفاجأة الحقيقية لمتعلم عربي هي أن الألمان أنفسهم نادراً ما يستعملون Futur I في الحديث اليومي. فحين يكون هناك ظرف زمني واضح يدل على المستقبل مثل morgen أو nächste Woche، يفضّلون ببساطة الفعل المضارع Präsens: Ich gehe morgen ins Kino بدل Ich werde morgen ins Kino gehen. كلا الجملتين صحيحتان نحوياً، لكن الأولى أكثر طبيعية وشيوعاً في الاستعمال اليومي. فيبقى Futur I محجوزاً لحالات معينة: الوعد الجازم مثل Ich werde dich nicht vergessen، التنبؤ مثل Es wird morgen regnen، أو الإصرار والتهديد مثل Du wirst das jetzt machen!\n\nهناك استعمال آخر مربك: عندما يُرفق Futur I بكلمة مثل wohl أو sicher، فهو لا يتحدث عن المستقبل إطلاقاً، بل يعبّر عن **تخمين بخصوص الحاضر** — فجملة Er wird wohl krank sein تعني هو على الأرجح مريض الآن، وليس سيكون مريضاً غداً.\n\nأما Futur II، وتركيبه werden زائد Partizip II زائد haben أو sein، فيُستعمل نادراً جداً، للتعبير عن أن فعلاً سيكون قد اكتمل بحلول نقطة زمنية مستقبلية، كما في Bis Ende des Jahres werde ich Deutschland erreicht haben. لا داعي للقلق بشأنه كثيراً في هذا المستوى.\n\nالخطأ الشائع عند الناطقين بالعربية هو الإفراط في استعمال werden في كل جملة تتحدث عن المستقبل، ظناً منهم أنها الترجمة المباشرة لحرف السين، بينما الأصح غالباً هو استعمال المضارع مع ظرف زمني، وترك werden للحالات التي تحمل تأكيداً أو وعداً أو تنبؤاً حقيقياً.`,
+        content: `في العربية، لتتحدث عن المستقبل يكفي أن تضيف حرف السين أو كلمة سوف قبل الفعل المضارع: سأذهب، سوف يذهب. هذه الإضافة بسيطة ولا تغيّر شكل الفعل نفسه. الألمانية تسلك طريقاً مختلفاً تماماً: بدل إضافة حرف، تستعمل فعلاً مساعداً كاملاً هو werden، ومعناه الأصلي يصبح، يتصرّف حسب الفاعل، ثم تضع الفعل الرئيسي في آخر الجملة بصيغة المصدر Infinitiv بلا أي تصريف. هذا التركيب يُسمّى Futur I: werden المصرَّف في مكانه الثاني المعتاد، ثم الفعل الرئيسي في صورته الأصلية في نهاية الجملة.\n\nمثال: Ich werde morgen nach Berlin fahren — هنا werde تصرّف حسب ich، وfahren بقي بلا تغيير في آخر الجملة، تماماً كما يحدث مع الأفعال الشكلية Modalverben التي تعلمتها سابقاً في A2، مثل ich kann fahren. فإذا كنت قد أتقنت ترتيب الجملة مع Modalverben، فأنت تعرف بالفعل بنية Futur I دون أن تدري.\n\nلكن المفاجأة الحقيقية لمتعلم عربي هي أن الألمان أنفسهم نادراً ما يستعملون Futur I في الحديث اليومي. فحين يكون هناك ظرف زمني واضح يدل على المستقبل مثل morgen أو nächste Woche، يفضّلون ببساطة الفعل المضارع Präsens: Ich gehe morgen ins Kino بدل Ich werde morgen ins Kino gehen. كلا الجملتين صحيحتان نحوياً، لكن الأولى أكثر طبيعية وشيوعاً في الاستعمال اليومي. فيبقى Futur I محجوزاً لحالات معينة: الوعد الجازم مثل Ich werde dich nicht vergessen، التنبؤ مثل Es wird morgen regnen، أو الإصرار والتهديد مثل Du wirst das jetzt machen!\n\nهناك استعمال آخر مربك: عندما يُرفق Futur I بكلمة مثل wohl، فهو في الغالب لا يتحدث عن المستقبل إطلاقاً، بل يعبّر عن **تخمين بخصوص الحاضر** — فجملة Er wird wohl krank sein تعني هو على الأرجح مريض الآن، وليس سيكون مريضاً غداً. والسياق هو الذي يحسم: Du wirst die Prüfung sicher bestehen تتحدث عن المستقبل.\n\nأما Futur II، وتركيبه werden زائد Partizip II زائد haben أو sein، فيُستعمل نادراً جداً، للتعبير عن أن فعلاً سيكون قد اكتمل بحلول نقطة زمنية مستقبلية، كما في Bis Ende des Jahres werde ich Deutschland erreicht haben. لا داعي للقلق بشأنه كثيراً في هذا المستوى.\n\nالخطأ الشائع عند الناطقين بالعربية هو الإفراط في استعمال werden في كل جملة تتحدث عن المستقبل، ظناً منهم أنها الترجمة المباشرة لحرف السين، بينما الأصح غالباً هو استعمال المضارع مع ظرف زمني، وترك werden للحالات التي تحمل تأكيداً أو وعداً أو تنبؤاً حقيقياً.`,
         tables: [
           { title: 'Futur I — تصريف werden', headers: ['Pronomen', 'werden', 'مثال'], rows: [
             { cells: ['ich', 'werde', 'Ich werde lernen.'] },
@@ -1435,7 +1435,7 @@ export const B1: Level = {
         rules: [
           { rule: 'في الكلام اليومي، استعمل Präsens + ظرف زمني بدلاً من Futur I.', example: 'Ich gehe morgen ins Kino.', translation: 'سأذهب غداً إلى السينما.' },
           { rule: 'استعمل Futur I للوعود والتنبّؤات.', example: 'Es wird kalt werden.', translation: 'سيصبح الجو بارداً.' },
-          { rule: 'Futur I + wohl/sicher = تخمين عن الحاضر، ليس مستقبل!', example: 'Er wird wohl krank sein.', translation: 'هو على الأرجح مريض الآن.' },
+          { rule: 'Futur I + wohl غالباً تخمين عن الحاضر، وليس عن المستقبل!', example: 'Er wird wohl krank sein.', translation: 'هو على الأرجح مريض الآن.' },
           { rule: 'Futur II نادر — "بحلول وقت X سأكون قد...".', example: 'Bis Ende des Jahres werde ich Deutschland erreicht haben.', translation: 'بحلول نهاية السنة سأكون قد وصلت إلى ألمانيا.' },
         ],
         examples: [
@@ -1518,7 +1518,7 @@ export const B1: Level = {
           { type: 'multiple-choice', id: 'b1-13-q17', question: 'wirst يستعمل مع:', options: ['ich', 'du', 'er', 'wir'], answer: 'du' },
           { type: 'speaking', id: 'b1-13-q18', question: 'قل: "غداً سأذهب إلى الجامعة" (ابتعد عن Futur I)', answer: 'Morgen gehe ich zur Universität' },
           { type: 'fill-blank', id: 'b1-13-q19', question: '"Wir ___ uns nächstes Jahr treffen." (werden)', answer: 'werden', hint: 'werden + wir' },
-          { type: 'multiple-choice', id: 'b1-13-q20', question: 'الجملة "Er wird wohl krank sein" تعني:', options: ['سيمرض', 'هو على الأرجح مريض الآن', 'سيكون مريضاً غداً', 'يجب أن يكون مريضاً'], answer: 'هو على الأرجح مريض الآن' },
+          { type: 'multiple-choice', id: 'b1-13-q20', question: 'الجملة "Er wird wohl krank sein" تعني:', options: ['سيمرض', 'هو على الأرجح مريض الآن', 'سيكون مريضاً غداً', 'كان مريضاً أمس'], answer: 'هو على الأرجح مريض الآن' },
         ],
       },
     },
@@ -1531,7 +1531,7 @@ export const B1: Level = {
       order: 14,
       grammar: {
         title: 'الأفعال التي تتطلب حرف جر معين + الحالة الصحيحة',
-        content: `كثير من الأفعال الألمانية لا تكتفي بمفعول مباشر، بل تحتاج إلى حرف جر ثابت يربطها بما بعدها، وهذا الحرف ليس اختيارياً ولا قابلاً للتخمين من المعنى — إنه جزء لا يتجزأ من الفعل نفسه، تماماً كما تحتاج بعض الأفعال الألمانية إلى بادئة انفصالية ثابتة. فالفعل warten، بمعنى ينتظر، لا يُستعمل وحده أمام اسم، بل دائماً warten auf، والفعل sich freuen، بمعنى يفرح، يحتاج auf أو über حسب المعنى الدقيق المقصود.\n\nالمشكلة الأساسية أمام المتعلم المغربي هي أن حرف الجر في الألمانية نادراً ما يطابق حرف الجر الذي نستعمله في العربية أو حتى في الفرنسية لنفس الفعل. فنحن نقول ينتظر الحافلة بلا حرف جر إطلاقاً، بينما الألمانية تُصرّ على auf: warten auf den Bus. ونقول يفكر في، بحرف في، لكن الألمانية تستعمل an: denken an dich، وليس in. لهذا السبب فإن الترجمة الحرفية من العربية فخ حقيقي هنا، والحل الوحيد هو التعامل مع كل فعل وحرف الجر الملازم له كوحدة واحدة تُحفظ سوياً منذ البداية، تماماً كما تحفظ كلمة جديدة بجنسها der أو die أو das.\n\nهناك نقطة ثانية مهمة: حرف الجر بعد هذه الأفعال يفرض حالة نحوية معينة، Akkusativ أو Dativ، بغض النظر عمّا قد يفعله الحرف نفسه في سياقات أخرى؛ فمثلاً an وauf وin وüber تأتي هنا دائماً مع Akkusativ رغم أنها في الاستعمال المكاني العادي قد تأخذ Dativ حسب السؤال wo أو wohin. لذلك يجب حفظ الثلاثي كاملاً معاً: الفعل، ثم الحرف، ثم الحالة.\n\nوحين تريد الإشارة إلى شيء غير حي بدل إعادة ذكر الاسم كله، لا تقول auf es أو über es، بل تستعمل صيغة خاصة تبدأ بـ da أو dar إذا كان الحرف يبدأ بحرف متحرك، مثل darauf أو daran: Wartest du auf den Bus؟ — Ja, ich warte darauf. أما إذا كان الشيء المُشار إليه شخصاً، فتستعمل الحرف نفسه مع ضمير عادي: Ich warte auf ihn.\n\nومن الأفعال التي تستحق انتباهاً خاصاً sich freuen، لأنها تنقسم إلى معنيين مختلفين تماماً حسب الحرف المستعمل بعدها: **sich freuen auf** تعني التطلع لشيء لم يحدث بعد، كالإجازة القادمة، بينما **sich freuen über** تعني الفرح بشيء وقع فعلاً الآن، كهدية استلمتها للتو.\n\nالخطأ الأكثر تكراراً عند المغاربة هو ترجمة حرف الجر مباشرة من العربية أو الفرنسية بدل حفظ الزوج الألماني كما هو، فتسمع أخطاء مثل warten für بدل warten auf. العلاج الوحيد لهذا هو التكرار والحفظ التراكمي، لا محاولة اشتقاق الحرف منطقياً من المعنى.`,
+        content: `كثير من الأفعال الألمانية لا تكتفي بمفعول مباشر، بل تحتاج إلى حرف جر ثابت يربطها بما بعدها، وهذا الحرف ليس اختيارياً ولا قابلاً للتخمين من المعنى — إنه جزء لا يتجزأ من الفعل نفسه، تماماً كما تحتاج بعض الأفعال الألمانية إلى بادئة انفصالية ثابتة. فالفعل warten، بمعنى ينتظر، لا يُستعمل وحده أمام اسم، بل دائماً warten auf، والفعل sich freuen، بمعنى يفرح، يحتاج auf أو über حسب المعنى الدقيق المقصود.\n\nالمشكلة الأساسية أمام المتعلم المغربي هي أن حرف الجر في الألمانية نادراً ما يطابق حرف الجر الذي نستعمله في العربية أو حتى في الفرنسية لنفس الفعل. فنحن نقول ينتظر الحافلة بلا حرف جر إطلاقاً، بينما الألمانية تُصرّ على auf: warten auf den Bus. ونقول يفكر في، بحرف في، لكن الألمانية تستعمل an: denken an dich، وليس in. لهذا السبب فإن الترجمة الحرفية من العربية فخ حقيقي هنا، والحل الوحيد هو التعامل مع كل فعل وحرف الجر الملازم له كوحدة واحدة تُحفظ سوياً منذ البداية، تماماً كما تحفظ كلمة جديدة بجنسها der أو die أو das.\n\nهناك نقطة ثانية مهمة: حرف الجر بعد هذه الأفعال يفرض حالة نحوية معينة، Akkusativ أو Dativ، بغض النظر عمّا قد يفعله الحرف نفسه في سياقات أخرى؛ فمثلاً über تأتي هنا دائماً مع Akkusativ، وauf وan غالباً كذلك (warten auf den Bus, denken an dich)، لكن بعض الأفعال تأخذ Dativ: bestehen auf, teilnehmen an, arbeiten an. والسؤال wo أو wohin لا يفيدك مع هذه الأفعال. لذلك يجب حفظ الثلاثي كاملاً معاً: الفعل، ثم الحرف، ثم الحالة.\n\nوحين تريد الإشارة إلى شيء غير حي بدل إعادة ذكر الاسم كله، لا تقول auf es أو über es، بل تستعمل صيغة خاصة تبدأ بـ da أو dar إذا كان الحرف يبدأ بحرف متحرك، مثل darauf أو daran: Wartest du auf den Bus؟ — Ja, ich warte darauf. أما إذا كان الشيء المُشار إليه شخصاً، فتستعمل الحرف نفسه مع ضمير عادي: Ich warte auf ihn.\n\nومن الأفعال التي تستحق انتباهاً خاصاً sich freuen، لأنها تنقسم إلى معنيين مختلفين تماماً حسب الحرف المستعمل بعدها: **sich freuen auf** تعني التطلع لشيء لم يحدث بعد، كالإجازة القادمة، بينما **sich freuen über** تعني الفرح بشيء وقع فعلاً الآن، كهدية استلمتها للتو.\n\nالخطأ الأكثر تكراراً عند المغاربة هو ترجمة حرف الجر مباشرة من العربية أو الفرنسية بدل حفظ الزوج الألماني كما هو، فتسمع أخطاء مثل warten für بدل warten auf. العلاج الوحيد لهذا هو التكرار والحفظ التراكمي، لا محاولة اشتقاق الحرف منطقياً من المعنى.`,
         tables: [
           { title: 'الأفعال + حرف الجر (Akkusativ)', headers: ['الفعل', 'حرف', 'الحالة', 'مثال'], rows: [
             { cells: ['warten', 'auf', 'Akk', 'Ich warte auf den Bus.'] },
@@ -1558,8 +1558,8 @@ export const B1: Level = {
         ],
         rules: [
           { rule: 'احفظ الأزواج كوحدة: warten auf, denken an. لا تترجم من العربية.', example: 'Ich warte auf den Bus.', translation: 'أنتظر الحافلة.' },
-          { rule: 'مع شيء، استعمل da(r)-: warte ich darauf?', example: 'Wartest du? — Ja, ich warte darauf.', translation: 'هل تنتظر؟ — نعم، أنتظره.' },
-          { rule: 'مع شخص، استعمل حرف الجر + ضمير: für ihn, mit ihr.', example: 'Auf wen wartest du? — Auf ihn.', translation: 'لمن؟ — له.' },
+          { rule: 'مع شيء، استعمل da(r)- + حرف الجر: darauf, daran, damit.', example: 'Wartest du? — Ja, ich warte darauf.', translation: 'هل تنتظر؟ — نعم، أنتظره.' },
+          { rule: 'مع شخص، استعمل حرف الجر + ضمير: für ihn, mit ihr.', example: 'Auf wen wartest du? — Auf ihn.', translation: 'من تنتظر؟ — أنتظره.' },
           { rule: 'sich freuen auf (مستقبل) ≠ sich freuen über (حدث الآن).', example: 'Ich freue mich auf den Urlaub. / über das Geschenk.', translation: 'أتطلّع للإجازة. / أفرح بالهدية.' },
         ],
         examples: [
@@ -1619,7 +1619,7 @@ export const B1: Level = {
           { type: 'multiple-choice', id: 'b1-14-q2', question: 'حرف الجر مع denken؟', options: ['für', 'an', 'auf', 'mit'], answer: 'an' },
           { type: 'fill-blank', id: 'b1-14-q3', question: '"Ich freue mich ___ den Urlaub." (مستقبل)', answer: 'auf', hint: 'sich freuen auf = مستقبل' },
           { type: 'multiple-choice', id: 'b1-14-q4', question: 'أيّ حرف جر مع sich kümmern؟', options: ['für', 'um', 'an', 'auf'], answer: 'um' },
-          { type: 'fill-blank', id: 'b1-14-q5', question: '"Sie spricht ___ dem Lehrer." (Dativ)', answer: 'mit', hint: 'sprechen + mit' },
+          { type: 'fill-blank', id: 'b1-14-q5', question: '"Sie spricht ___ dem Lehrer." (هما يتحادثان. Dativ)', answer: 'mit', hint: 'sprechen + mit' },
           { type: 'matching', id: 'b1-14-q6', question: 'اربط الفعل بحرف جره:', pairs: [
             { left: 'warten', right: 'auf' },
             { left: 'denken', right: 'an' },

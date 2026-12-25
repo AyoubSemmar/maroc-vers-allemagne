@@ -19,11 +19,12 @@ const PAGES = [
   ['/en/ausbildung-jobs'], ['/ar/ausbildung-jobs'],
   ['/en/tools/eligibility-checker'], ['/en/tools/document-checklist/ma/ausbildung'],
   ['/ar/tools/sperrkonto-calculator'], ['/en/tools/brutto-netto-rechner'], ['/en/tools/living-cost-calculator'],
-  ['/en/tools/chancenkarte-calculator'], ['/en/tools/german-grade-calculator'],
+  ['/en/tools/chancenkarte-calculator'], ['/en/tools/blue-card-salary-check'], ['/ar/tools/residence-date-calculator'], ['/en/tools/visa-interview-practice'], ['/en/tools/german-letters'], ['/en/search'], ['/en/tools/german-grade-calculator'],
   ['/en/articles/325'], ['/ar/articles/325'],
   ['/en/universities'], ['/en/visa/ausbildung'], ['/en/login'],
 ]
 const FILES = [
+  ...['ar', 'en', 'uk'].map((l) => [`/api/search-index/${l}`, (t) => JSON.parse(t).length > 300 || 'search list too short']),
   ['/favicon.ico'],
   ['/ads.txt', (t) => t.includes('pub-4265650830157827') || 'publisher id missing'],
   ['/robots.txt', (t) => /sitemap/i.test(t) || 'no sitemap line'],

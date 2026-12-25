@@ -50,7 +50,7 @@ export const A1: Level = {
               { cells: ['Wo wohnst du?', 'أين تسكن؟', 'Ich wohne in Berlin.'] },
               { cells: ['Wie alt bist du?', 'كم عمرك؟', 'Ich bin 25 Jahre alt.'] },
               { cells: ['Was machst du?', 'ماذا تعمل؟', 'Ich bin Student.'] },
-              { cells: ['Sprechen Sie Deutsch?', 'هل تتكلم الألمانية؟', 'Ja, ein bisschen.'] },
+              { cells: ['Sprechen Sie Deutsch?', 'هل تتكلم الألمانية؟ (سؤال نعم/لا: الفعل يأتي أولاً)', 'Ja, ein bisschen.'] },
             ],
             theme: 'default',
           },
@@ -100,8 +100,8 @@ export const A1: Level = {
         { german: 'Land', arabic: 'البلد', gender: 'das', plural: 'Länder', example: 'Mein Land ist Marokko.', exampleArabic: 'بلدي هو المغرب.', type: 'noun' },
         { german: 'Marokko', arabic: 'المغرب', example: 'Ich komme aus Marokko.', exampleArabic: 'أنا من المغرب.', type: 'noun' },
         { german: 'Deutschland', arabic: 'ألمانيا', example: 'Ich wohne in Deutschland.', exampleArabic: 'أسكن في ألمانيا.', type: 'noun' },
-        { german: 'marokkanisch', arabic: 'مغربي', example: 'Mein Pass ist marokkanisch.', exampleArabic: 'أنا مغربي.', type: 'adjective' },
-        { german: 'deutsch', arabic: 'ألماني', example: 'Das Auto ist deutsch.', exampleArabic: 'هو ألماني.', type: 'adjective' },
+        { german: 'marokkanisch', arabic: 'مغربي', example: 'Mein Pass ist marokkanisch.', exampleArabic: 'جواز سفري مغربي.', type: 'adjective' },
+        { german: 'deutsch', arabic: 'ألماني', example: 'Das Auto ist deutsch.', exampleArabic: 'السيارة ألمانية.', type: 'adjective' },
         { german: 'verheiratet', arabic: 'متزوج', example: 'Ich bin verheiratet.', exampleArabic: 'أنا متزوج.', type: 'adjective' },
         { german: 'ledig', arabic: 'أعزب', example: 'Ich bin noch ledig.', exampleArabic: 'ما زلت أعزب.', type: 'adjective' },
         { german: 'Hallo', arabic: 'مرحبا', example: 'Hallo, wie geht\'s?', exampleArabic: 'مرحبا، كيف الحال؟', type: 'phrase' },
@@ -115,7 +115,7 @@ export const A1: Level = {
         { german: 'die E-Mail', arabic: 'البريد الإلكتروني', gender: 'die', plural: 'die E-Mails', example: 'Meine E-Mail ist sara@mail.de.', exampleArabic: 'بريدي الإلكتروني هو sara@mail.de.', type: 'noun' },
         { german: 'der Kollege', arabic: 'الزميل', gender: 'der', plural: 'die Kollegen', example: 'Das ist mein Kollege.', exampleArabic: 'هذا زميلي.', type: 'noun' },
         { german: 'die Familie', arabic: 'العائلة', gender: 'die', plural: 'die Familien', example: 'Meine Familie wohnt in Casablanca.', exampleArabic: 'عائلتي تسكن في الدار البيضاء.', type: 'noun' },
-        { german: 'das Alter', arabic: 'العمر', gender: 'das', example: 'Er ist in meinem Alter.', exampleArabic: 'عمري 25.', type: 'noun' },
+        { german: 'das Alter', arabic: 'العمر', gender: 'das', example: 'Er ist in meinem Alter.', exampleArabic: 'هو في مثل عمري.', type: 'noun' },
         { german: 'willkommen', arabic: 'مرحباً (ترحيب)', example: 'Willkommen in Deutschland!', exampleArabic: 'أهلاً بك في ألمانيا!', type: 'phrase' },
         { german: 'Tschüss', arabic: 'إلى اللقاء (غير رسمي)', example: 'Tschüss, bis morgen!', exampleArabic: 'إلى اللقاء، إلى الغد!', type: 'phrase' },
         { german: 'Auf Wiedersehen', arabic: 'إلى اللقاء (رسمي)', example: 'Auf Wiedersehen, Frau Schmidt!', exampleArabic: 'إلى اللقاء يا سيدة شميت!', type: 'phrase' },
@@ -511,7 +511,7 @@ export const A1: Level = {
         { german: 'arbeiten', arabic: 'يعمل', example: 'Ich arbeite in einem Büro.', exampleArabic: 'أعمل في مكتب.', type: 'verb' },
         { german: 'lernen', arabic: 'يتعلم / يدرس', example: 'Ich lerne jeden Tag Deutsch.', exampleArabic: 'أتعلم الألمانية كل يوم.', type: 'verb' },
         { german: 'kochen', arabic: 'يطبخ', example: 'Ich koche das Abendessen.', exampleArabic: 'أطبخ العشاء.', type: 'verb' },
-        { german: 'schlafen', arabic: 'ينام', example: 'Ich gehe um 23 Uhr schlafen.', exampleArabic: 'أنام الساعة 11 مساءً.', type: 'verb' },
+        { german: 'schlafen', arabic: 'ينام', example: 'Ich gehe um 23 Uhr schlafen.', exampleArabic: 'أذهب إلى النوم الساعة 11 مساءً.', type: 'verb' },
         { german: 'essen', arabic: 'يأكل', example: 'Ich esse gern Couscous.', exampleArabic: 'أحب أكل الكسكس.', type: 'verb' },
         { german: 'trinken', arabic: 'يشرب', example: 'Ich trinke Tee.', exampleArabic: 'أشرب الشاي.', type: 'verb' },
         { german: 'fahren', arabic: 'يقود / يذهب بمركبة', example: 'Ich fahre mit dem Bus.', exampleArabic: 'أذهب بالحافلة.', type: 'verb' },
@@ -525,7 +525,7 @@ export const A1: Level = {
         { german: 'Alltag', arabic: 'الحياة اليومية', gender: 'der', example: 'Mein Alltag ist voll.', exampleArabic: 'يومي مزدحم.', type: 'noun' },
         { german: 'Arbeit', arabic: 'العمل', gender: 'die', plural: 'Arbeiten', example: 'Ich gehe zur Arbeit.', exampleArabic: 'أذهب إلى العمل.', type: 'noun' },
         { german: 'Frühstück', arabic: 'الفطور', gender: 'das', example: 'Das Frühstück ist fertig.', exampleArabic: 'الفطور جاهز.', type: 'noun' },
-        { german: 'Abendessen', arabic: 'العشاء', gender: 'das', example: 'Das Abendessen ist um 19 Uhr.', exampleArabic: 'نتعشى الساعة 7.', type: 'noun' },
+        { german: 'Abendessen', arabic: 'العشاء', gender: 'das', example: 'Das Abendessen ist um 19 Uhr.', exampleArabic: 'العشاء الساعة 7.', type: 'noun' },
         { german: 'zusammen', arabic: 'معاً', example: 'Wir essen zusammen.', exampleArabic: 'نأكل معاً.', type: 'adverb' },
         { german: 'oft / manchmal / nie', arabic: 'غالباً / أحياناً / أبداً', example: 'Ich trinke oft Tee.', exampleArabic: 'أشرب الشاي غالباً.', type: 'adverb' },
         { german: 'sich duschen', arabic: 'يستحم', example: 'Ich dusche mich morgens.', exampleArabic: 'أستحم صباحاً.', type: 'verb' },
@@ -718,7 +718,7 @@ export const A1: Level = {
         { german: 'Apfel', arabic: 'التفاح', gender: 'der', plural: 'Äpfel', example: 'Ein Apfel pro Tag!', exampleArabic: 'تفاحة كل يوم!', type: 'noun' },
         { german: 'Speisekarte', arabic: 'قائمة الطعام', gender: 'die', plural: 'Speisekarten', example: 'Die Speisekarte, bitte!', exampleArabic: 'قائمة الطعام من فضلك!', type: 'noun' },
         { german: 'Rechnung', arabic: 'الحساب', gender: 'die', plural: 'Rechnungen', example: 'Die Rechnung, bitte!', exampleArabic: 'الحساب من فضلك!', type: 'noun' },
-        { german: 'Tisch', arabic: 'الطاولة', gender: 'der', plural: 'Tische', example: 'Einen Tisch für zwei, bitte.', exampleArabic: 'طاولة لشخصين.', type: 'noun' },
+        { german: 'Tisch', arabic: 'الطاولة', gender: 'der', plural: 'Tische', example: 'Einen Tisch für zwei, bitte.', exampleArabic: 'طاولة لشخصين، من فضلك.', type: 'noun' },
         { german: 'Restaurant', arabic: 'المطعم', gender: 'das', plural: 'Restaurants', example: 'Das Restaurant ist gut.', exampleArabic: 'المطعم جيد.', type: 'noun' },
         { german: 'möchten', arabic: 'يريد / يود', example: 'Ich möchte bestellen.', exampleArabic: 'أريد أن أطلب.', type: 'verb' },
         { german: 'nehmen', arabic: 'يأخذ / يختار', example: 'Ich nehme die Suppe.', exampleArabic: 'سآخذ الشوربة.', type: 'verb' },
@@ -729,7 +729,7 @@ export const A1: Level = {
         { german: 'bitte / danke', arabic: 'من فضلك / شكراً', example: 'Einen Tisch, bitte.', exampleArabic: 'طاولة من فضلك.', type: 'phrase' },
         { german: 'das Frühstück', arabic: 'الفطور', gender: 'das', example: 'Das Frühstück ist um 8 Uhr.', exampleArabic: 'الفطور الساعة 8.', type: 'noun' },
         { german: 'das Mittagessen', arabic: 'الغداء', gender: 'das', example: 'Was gibt es zum Mittagessen?', exampleArabic: 'ما الغداء؟', type: 'noun' },
-        { german: 'das Abendessen', arabic: 'العشاء', gender: 'das', example: 'Das Abendessen ist um 19 Uhr.', exampleArabic: 'نتعشى الساعة 7.', type: 'noun' },
+        { german: 'das Abendessen', arabic: 'العشاء', gender: 'das', example: 'Das Abendessen ist um 19 Uhr.', exampleArabic: 'العشاء الساعة 7.', type: 'noun' },
         { german: 'die Milch', arabic: 'الحليب', gender: 'die', example: 'Kaffee mit Milch.', exampleArabic: 'قهوة بالحليب.', type: 'noun' },
         { german: 'der Zucker', arabic: 'السكر', gender: 'der', example: 'Tee ohne Zucker.', exampleArabic: 'شاي بدون سكر.', type: 'noun' },
         { german: 'das Salz', arabic: 'الملح', gender: 'das', example: 'Das Salz, bitte.', exampleArabic: 'الملح من فضلك.', type: 'noun' },
@@ -854,7 +854,7 @@ export const A1: Level = {
 
 فمثلاً: mein Vater بدون أي نهاية، لأن Vater مذكر. لكن meine Mutter بإضافة -e، لأن Mutter مؤنث. لاحظ أن كلمة mein نفسها لم تتغير لأن المتكلم هو نفسه (أنا)، بل تغير جنس الشيء المملوك. وإذا وضعنا الاسم المذكر في حالة المفعول به Akkusativ، مثل بعد فعل أحب، تتغير النهاية مرة أخرى إلى -en: Ich liebe meinen Bruder.
 
-نقطة تستحق الانتباه: كلمة ihr تحمل ثلاثة معانٍ مختلفة حسب السياق: لها (her)، أو لهم (their)، أو حتى لكم بصيغة الجمع (your). لا يوجد شكل مختلف يميزها، فقط سياق الجملة كاملة يوضح المقصود.
+نقطة تستحق الانتباه: ضمير الملكية ihr يمكن أن يعني «لها» أو «لهم»، وسياق الجملة كاملة هو الذي يوضح المقصود. وبحرف كبير Ihr يعني «لحضرتك» (رسمي). أما مع مجموعة من الأصدقاء فنستعمل euer أو eure: euer Vater, eure Mutter.
 
 الخطأ الأكثر شيوعاً عند الناطقين بالعربية هو نسيان إضافة النهاية تماماً، فيقولون mein Mutter بدلاً من meine Mutter، لأن عقلهم اعتاد أن الضمير في العربية لا يتغير أبداً حسب جنس الكلمة التي يلتصق بها. تذكر دائماً: انظر أولاً إلى جنس الشيء المملوك، ثم اختر النهاية المناسبة للضمير.`,
         tables: [
@@ -912,7 +912,7 @@ export const A1: Level = {
           'Ihre Kinder gehen schon zur Schule. — أطفالها يذهبون للمدرسة.',
           'Meine Großmutter kocht das beste Couscous! — جدتي تطبخ أفضل كسكس!',
         ],
-        tip: '💡 لاحظ أن "ihr" تعني "لها" (her) أو "لهم" (their) أو "لكم" (your pl.) — السياق هو ما يوضح المعنى. عند كتابة "Ihr" بحرف كبير في وسط الجملة، تعني "لحضرتك" (رسمي).',
+        tip: '💡 لاحظ أن "ihr" تعني "لها" (her) أو "لهم" (their) — السياق هو ما يوضح المعنى. عند كتابة "Ihr" بحرف كبير في وسط الجملة، تعني "لحضرتك" (رسمي). وعندما تخاطب عدة أصدقاء، تكون «لكم» هي "euer/eure".',
       },
       vocabulary: [
         { german: 'Vater', arabic: 'الأب', gender: 'der', plural: 'Väter', example: 'Mein Vater arbeitet als Arzt.', exampleArabic: 'أبي يعمل طبيباً.', type: 'noun' },
@@ -1113,7 +1113,7 @@ export const A1: Level = {
           'Meine Wohnung ist hell und groß. — شقتي مضيئة وكبيرة.',
           'Das Bild hängt an der Wand. — الصورة معلقة على الحائط.',
         ],
-        tip: '💡 في ألمانيا، الطابق الأرضي = Erdgeschoss (EG)، الطابق الأول = 1. Stock، إلخ. لذا "الطابق الأول" الألماني هو الطابق الثاني الأمريكي!',
+        tip: '💡 في ألمانيا، الطابق الأرضي هو Erdgeschoss (EG)، و 1. Stock هو الطابق الذي فوقه. هذه الدورة تعدّ على الطريقة الألمانية: im dritten Stock تعني في الطابق الثالث، أي ثلاثة طوابق فوق الطابق الأرضي. وفي الإنجليزية الأمريكية يُسمى هذا الطابق الرابع.',
       },
       vocabulary: [
         { german: 'Wohnung', arabic: 'الشقة', gender: 'die', plural: 'Wohnungen', example: 'Ich suche eine Wohnung.', exampleArabic: 'أبحث عن شقة.', type: 'noun' },
@@ -1260,11 +1260,11 @@ export const A1: Level = {
 
 الأداة الأولى هي nicht، وتُستخدم لنفي الأفعال، مثل Ich arbeite nicht أي لا أعمل، والصفات، مثل Das ist nicht gut أي هذا ليس جيداً، والأسماء المعرَّفة التي تسبقها أداة تعريف أو ضمير ملكية، مثل Das ist nicht mein Auto. الأداة الثانية هي kein، وتُستخدم حصرياً لنفي الأسماء النكرة، أي الأسماء التي كانت ستأخذ ein أو eine في الجملة المثبتة، أو الأسماء بدون أداة أصلاً وخاصة الجمع. فكلمة kein هي في الحقيقة ein مع معنى النفي مضافاً إليها، ولهذا فهي تتصرف بنفس طريقة ein: keinen للمذكر في Akkusativ، keine للمؤنث والجمع، kein للمحايد والمذكر في Nominativ.
 
-القاعدة العملية التي تساعدك: انظر أولاً هل كانت الجملة المثبتة تحتوي على ein أو eine؟ إن كان الجواب نعم، انفِها بـ kein أو keine. إن لم تكن تحتوي على ein أصلاً، فعل أو صفة أو اسم معرف، انفِها بـ nicht.
+القاعدة العملية التي تساعدك: انظر إلى ما تنفيه في الجملة المثبتة. إن كان اسماً مع ein/eine أو بدون أي أداة (Zeit, Hunger, Kinder)، فانفِه بـ kein أو keine. وإن كان فعلاً أو صفة أو اسماً مع der/die/das أو مع كلمة مثل mein، فانفِه بـ nicht.
 
-هذا الدرس يقدم أيضاً فعل haben، أي يملك، وهو من أهم الأفعال في الألمانية لأنه يُستخدم للتعبير عن الملكية والعمر والجوع وأشياء كثيرة أخرى، مثل Ich habe Zeit وIch habe Hunger. تصريفه غير منتظم قليلاً: ich habe، du hast، er أو sie أو es hat، wir haben، ihr habt، sie أو Sie haben، ولاحظ كيف يفقد الفعل حرف الـ b في du hast وer hat.
+هذا الدرس يقدم أيضاً فعل haben، أي يملك، وهو من أهم الأفعال في الألمانية لأنه يُستخدم للتعبير عن الملكية والوقت والجوع وأشياء كثيرة أخرى، مثل Ich habe Zeit وIch habe Hunger. أما العمر فمختلف: نستعمل معه sein، مثل Ich bin 20 Jahre alt. تصريف haben غير منتظم قليلاً: ich habe، du hast، er أو sie أو es hat، wir haben، ihr habt، sie أو Sie haben، ولاحظ كيف يفقد الفعل حرف الـ b في du hast وer hat.
 
-نقطة أخيرة مهمة: عند ذكر مهنتك في الألمانية، لا تستخدم أداة نكرة إطلاقاً، فتقول Ich bin Lehrer أي أنا معلم، وليس Ich bin ein Lehrer. هذه نقطة تتوافق فعلياً مع العربية، فنحن أيضاً لا نقول أنا طبيبٌ واحدٌ بل أنا طبيب مباشرة، فاستفد من هذا التشابه بدل الوقوع في فخ الترجمة من لغات أخرى.
+نقطة أخيرة مهمة: عند ذكر مهنتك في الألمانية، لا تستخدم أداة نكرة إطلاقاً، فتقول Ich bin Lehrer أي أنا معلم، وليس Ich bin ein Lehrer. وعند النفي، كلتا الجملتين Ich bin kein Lehrer و Ich bin nicht Lehrer صحيحة، لكن kein أكثر استعمالاً. هذه نقطة تتوافق فعلياً مع العربية، فنحن أيضاً لا نقول أنا طبيبٌ واحدٌ بل أنا طبيب مباشرة، فاستفد من هذا التشابه بدل الوقوع في فخ الترجمة من لغات أخرى.
 
 الخطأ الأكثر شيوعاً عند الناطقين بالعربية هو استخدام nicht في كل الحالات لأنها أشبه بـ لا العربية الشاملة، فيقولون Ich habe nicht Auto بدلاً من الصحيح Ich habe kein Auto، متناسين أن Auto اسم نكرة كان يفترض أن يأخذ ein في الجملة المثبتة.`,
         tables: [
@@ -1300,7 +1300,7 @@ export const A1: Level = {
             translation: 'لا أعمل. / هذا ليس جيداً.',
           },
           {
-            rule: 'استخدم kein/keine/kein لنفي أسماء نكرة (ein/eine) أو جمع بدون أداة.',
+            rule: 'استخدم kein/keine/keinen لنفي الأسماء مع ein/eine أو الأسماء بدون أداة (الجمع، Zeit، Hunger).',
             example: 'Ich habe **keinen** Bruder. / Wir haben **keine** Kinder.',
             translation: 'ليس لدي أخ. / ليس لدينا أطفال.',
           },
@@ -1320,7 +1320,7 @@ export const A1: Level = {
           'Mein Chef ist sehr nett. — مديري لطيف جداً.',
           'Was bist du von Beruf? — Ich bin Ingenieur. — ما مهنتك؟ — أنا مهندس.',
         ],
-        tip: '💡 قاعدة عملية: إذا كانت الجملة تحتوي ein/eine → انفِها بـ kein/keine. إذا لم تحتوي ein → انفِها بـ nicht.',
+        tip: '💡 قاعدة عملية: اسم مع ein/eine أو بدون أداة → انفِه بـ kein/keine/keinen (Ich habe keine Zeit). فعل أو صفة أو اسم مع der/die/das أو mein → انفِه بـ nicht.',
       },
       vocabulary: [
         { german: 'Arzt', arabic: 'الطبيب', gender: 'der', plural: 'Ärzte', example: 'Mein Vater ist Arzt.', exampleArabic: 'أبي طبيب.', type: 'noun' },
@@ -1558,7 +1558,7 @@ export const A1: Level = {
         { german: 'Jahr', arabic: 'السنة', gender: 'das', plural: 'Jahre', example: 'Das Jahr 2024.', exampleArabic: 'سنة 2024.', type: 'noun' },
         { german: 'Montag', arabic: 'الاثنين', gender: 'der', example: 'Am Montag arbeite ich.', exampleArabic: 'يوم الاثنين أعمل.', type: 'noun' },
         { german: 'Mittwoch', arabic: 'الأربعاء', gender: 'der', example: 'Am Mittwoch habe ich Kurs.', exampleArabic: 'يوم الأربعاء عندي دورة.', type: 'noun' },
-        { german: 'Freitag', arabic: 'الجمعة', gender: 'der', example: 'Am Freitag gehe ich ins Kino.', exampleArabic: 'الجمعة عطلة.', type: 'noun' },
+        { german: 'Freitag', arabic: 'الجمعة', gender: 'der', example: 'Am Freitag gehe ich ins Kino.', exampleArabic: 'سأذهب إلى السينما يوم الجمعة.', type: 'noun' },
         { german: 'Samstag', arabic: 'السبت', gender: 'der', example: 'Am Samstag schlafe ich lange.', exampleArabic: 'السبت أنام طويلاً.', type: 'noun' },
         { german: 'Sonntag', arabic: 'الأحد', gender: 'der', example: 'Am Sonntag besuche ich Freunde.', exampleArabic: 'الأحد أزور أصدقاء.', type: 'noun' },
         { german: 'Januar', arabic: 'يناير', gender: 'der', example: 'Im Januar ist es kalt.', exampleArabic: 'في يناير البرد.', type: 'noun' },
@@ -1691,7 +1691,7 @@ export const A1: Level = {
 
 لكن الأصعب من ترتيب الكلمات هو أن الصفة الألمانية الموضوعة قبل الاسم تأخذ نهاية متغيرة، تتحدد حسب ثلاثة عوامل مجتمعة: جنس الاسم، مذكر أو مؤنث أو محايد، وحالته النحوية، Nominativ أو Akkusativ، ونوع الأداة التي تسبقها، ein أو eine أو لا شيء. هذا مفهوم غريب تماماً على العربية، لأن صفتنا لا تتصرف أبداً حسب موقع الجملة الإعرابي في الاستخدام اليومي، بل تبقى تقريباً كما هي.
 
-في هذا الدرس نركز على الصفات بعد ein أو eine في حالة Akkusativ، أي عندما تكون الصفة والاسم معاً مفعولاً به لفعل مثل kaufen أو möchten: مع المذكر تضاف -en، كما في einen roten Pullover، ومع المؤنث تضاف -e، كما في eine blaue Hose، ومع المحايد تضاف -es، كما في ein weißes Hemd، ومع الجمع بدون أداة تضاف -e، كما في rote Schuhe. لاحظ أن هذه النهايات ليست عشوائية بل تتبع نمطاً يتكرر في مواضع أخرى من اللغة، وستتعرف عليه أكثر كلما تقدمت.
+في هذا الدرس نركز على الصفات بعد ein أو eine في حالة Akkusativ، أي عندما تكون الصفة والاسم معاً مفعولاً به لفعل مثل kaufen أو möchten: مع المذكر تضاف -en، كما في einen roten Pullover، ومع المؤنث تضاف -e، كما في eine blaue Hose، ومع المحايد تضاف -es، كما في ein weißes Hemd، ومع الجمع بدون أداة تضاف -e، كما في rote Schuhe. أما الألوان rosa و lila و orange فلا تأخذ عادة أي نهاية: ein rosa Pullover, eine orange Mütze. لاحظ أن هذه النهايات ليست عشوائية بل تتبع نمطاً يتكرر في مواضع أخرى من اللغة، وستتعرف عليه أكثر كلما تقدمت.
 
 نقطة ثانية في الدرس هي أداة الإشارة dieser وdiese وdieses، أي هذا وهذه، وهي مفيدة جداً عند التسوق للإشارة إلى قطعة محددة أمامك. الخبر الجيد أنها تتصرف بالضبط مثل der وdie وdas التي تعرفها بالفعل: dieser للمذكر، diese للمؤنث والجمع، dieses للمحايد، وفي Akkusativ يتحول dieser المذكر إلى diesen، تماماً كما يتحول der إلى den.
 
@@ -1741,7 +1741,7 @@ export const A1: Level = {
             translation: 'كم يكلف هذا؟ / ما هو مقاسك؟',
           },
           {
-            rule: 'عند المقارنة استخدم zu (= أكثر من اللازم).',
+            rule: 'zu قبل الصفة تعني أكثر من اللازم. وللمقارنة بين شيئين تستعمل الألمانية als، وستتعلمها في A2.',
             example: 'Das ist **zu** teuer. / Die Hose ist **zu** klein.',
             translation: 'هذا غالٍ جداً. / البنطلون صغير جداً.',
           },
@@ -1937,7 +1937,7 @@ export const A1: Level = {
               { cells: ['müssen', 'يجب', 'Ich muss zur Arbeit gehen.'] },
               { cells: ['wollen', 'يريد', 'Ich will Deutsch lernen.'] },
               { cells: ['dürfen', 'مسموح له', 'Hier darf man nicht rauchen.'] },
-              { cells: ['sollen', 'يُفترض أن', 'Du sollst viel trinken.'] },
+              { cells: ['sollen', 'من المفترض أن (طلب منك شخص ذلك)', 'Du sollst viel trinken.'] },
               { cells: ['möchten', 'يود', 'Ich möchte einen Kaffee.'] },
             ],
             theme: 'default',
@@ -1981,7 +1981,7 @@ export const A1: Level = {
           'Kann ich bitte ein Rezept bekommen? — هل يمكنني الحصول على وصفة من فضلك؟',
           'Ich will heute früh schlafen gehen. — أريد النوم مبكراً اليوم.',
           'Hier darf man nicht rauchen. — التدخين ممنوع هنا.',
-          'Sie sollen diese Tabletten dreimal täglich nehmen. — يجب أن تأخذ هذه الأقراص 3 مرات يومياً.',
+          'Sie sollen diese Tabletten dreimal täglich nehmen. — من المفترض أن تأخذ هذه الأقراص 3 مرات يومياً.',
         ],
         tip: '💡 عند زيارة الطبيب في ألمانيا، لا تنسَ بطاقة التأمين الصحي (Krankenkarte). وستحتاج غالباً لموعد مسبق (Termin). الكلمات الأساسية: Wo tut es weh? (أين تشعر بالألم؟) و seit wann? (منذ متى؟).',
       },
@@ -2210,7 +2210,7 @@ export const A1: Level = {
           'Mach bitte die Tür zu! — أغلق الباب من فضلك!',
           'Ich hole dich vom Bahnhof ab. — سأقلّك من المحطة.',
         ],
-        tip: '💡 عندما تتعلم فعلاً جديداً، تحقق إذا كانت البادئة منفصلة أم لا. القاعدة العامة: البوادئ be-, ge-, er-, ver-, zer-, emp-, ent- **غير منفصلة**. كل البوادئ الأخرى عادة **منفصلة**.',
+        tip: '💡 عندما تتعلم فعلاً جديداً، تحقق إذا كانت البادئة منفصلة أم لا. القاعدة العامة: البوادئ be-, ge-, er-, ver-, zer-, emp-, ent- **غير منفصلة**. كل البوادئ الأخرى عادة **منفصلة**. وبعض الأفعال التي تبدأ بـ wieder- أو über- أو unter- تبقى متصلة أيضاً: ich wiederhole, ich übersetze.',
       },
       vocabulary: [
         { german: 'aufstehen', arabic: 'يستيقظ', example: 'Ich stehe um 7 Uhr auf.', exampleArabic: 'أستيقظ الساعة 7.', type: 'verb' },
@@ -2343,7 +2343,7 @@ export const A1: Level = {
           { type: 'fill-blank', id: 'a1-11-q17', question: 'استمع: "Du siehst gut ___" (تبدو)', audioPrompt: 'Du siehst gut aus.', answer: 'aus', hint: 'aussehen' },
           { type: 'multiple-choice', id: 'a1-11-q18', question: 'مع الفعل الناقص (modal verb)، أين تذهب البادئة؟', options: ['في البداية', 'تبقى مع الفعل في النهاية', 'في الوسط', 'تُحذف'], answer: 'تبقى مع الفعل في النهاية' },
           { type: 'fill-blank', id: 'a1-11-q19', question: '"Ich ___ später zurück." (أعود)', answer: 'komme', hint: 'zurückkommen + ich' },
-          { type: 'multiple-choice', id: 'a1-11-q20', question: 'في Partizip II، البادئة المنفصلة:', options: ['تُحذف', 'تُلصق + ge في الوسط: aufgestanden', 'تبقى منفصلة', 'تتغير'], answer: 'تُلصق + ge في الوسط: aufgestanden' },
+          { type: 'multiple-choice', id: 'a1-11-q20', question: 'في جملة عادية مثل "Ich stehe um 7 Uhr auf"، البادئة المنفصلة:', options: ['تُحذف', 'تذهب إلى آخر الجملة', 'تبقى قبل الفعل', 'تتغير'], answer: 'تذهب إلى آخر الجملة' },
         ],
       },
     },
@@ -2439,7 +2439,7 @@ export const A1: Level = {
         { german: 'aber', arabic: 'لكن', example: 'Ich bin müde, aber glücklich.', exampleArabic: 'أنا متعب لكن سعيد.', type: 'conjunction' },
         { german: 'und', arabic: 'و', example: 'Ich und du.', exampleArabic: 'أنا وأنت.', type: 'conjunction' },
         { german: 'oder', arabic: 'أو', example: 'Tee oder Kaffee?', exampleArabic: 'شاي أم قهوة؟', type: 'conjunction' },
-        { german: 'denn', arabic: 'لأن (عامي)', example: 'Ich bleibe, denn es regnet.', exampleArabic: 'أبقى لأنها تمطر.', type: 'conjunction' },
+        { german: 'denn', arabic: 'لأن', example: 'Ich bleibe, denn es regnet.', exampleArabic: 'أبقى لأنها تمطر.', type: 'conjunction' },
         { german: 'Hilfe', arabic: 'المساعدة', gender: 'die', example: 'Ich brauche Hilfe!', exampleArabic: 'أحتاج مساعدة!', type: 'noun' },
         { german: 'helfen', arabic: 'يساعد', example: 'Kannst du mir helfen?', exampleArabic: 'هل يمكنك مساعدتي؟', type: 'verb' },
         { german: 'verstehen', arabic: 'يفهم', example: 'Ich verstehe Deutsch.', exampleArabic: 'أفهم الألمانية.', type: 'verb' },
@@ -2577,9 +2577,9 @@ export const A1: Level = {
       order: 13,
       grammar: {
         title: 'الأفعال الناقصة الستة + موقع الفعل الثاني',
-        content: `سبق أن تعرّفت في درس سابق على فكرة الأفعال الناقصة، وهذا الدرس يوسّع الصورة لتشمل الأفعال الستة كلها، ويثبّت في ذهنك آلية بناء الجملة معها، لأنها الأداة التي ستحتاجها في كل حديث تقريباً: أستطيع، يجب، أريد، أحب، يُسمح لي، ينبغي.
+        content: `سبق أن تعرّفت في درس سابق على فكرة الأفعال الناقصة، وهذا الدرس يوسّع الصورة لتشمل الأفعال الستة كلها، ويثبّت في ذهنك آلية بناء الجملة معها، لأنها الأداة التي ستحتاجها في كل حديث تقريباً: أستطيع، يجب، أريد، أحب، يُسمح لي، من المفترض أن.
 
-كل واحد من هذه الأفعال الستة، können و müssen و wollen و mögen و dürfen و sollen، يعبّر عن موقف مختلف تجاه فعل آخر: können عن القدرة الجسدية أو المعرفية، أي أعرف كيف أفعل هذا. müssen عن ضرورة قوية لا مفر منها. wollen عن إرادة شخصية قوية. mögen، وصيغتها المهذبة möchte، عن الرغبة أو الميل. dürfen عن الإذن المسموح به من الخارج. وsollen عن نصيحة أو تكليف من شخص آخر. الفرق بين müssen و sollen مهم: müssen يعني أنه لا يوجد خيار حقيقي، كأن يكون الأمر طبياً أو قانونياً، بينما sollen أقرب لتوصية من شخص آخر، والقرار يبقى نوعاً ما بيدك.
+كل واحد من هذه الأفعال الستة، können و müssen و wollen و mögen و dürfen و sollen، يعبّر عن موقف مختلف تجاه فعل آخر: können عن القدرة الجسدية أو المعرفية، أي أعرف كيف أفعل هذا. müssen عن ضرورة قوية لا مفر منها. wollen عن إرادة شخصية قوية. mögen، وصيغتها المهذبة möchte، عن الرغبة أو الميل. dürfen عن الإذن المسموح به من الخارج. وsollen عن تكليف أو رغبة تأتي من شخص آخر، مثل الطبيب أو المدير. أما نصيحتك أنت لصديق فتستعمل فيها الألمانية solltest: Du solltest mehr schlafen. الفرق بين müssen و sollen مهم: müssen يعني أنه لا يوجد خيار حقيقي، كأن يكون الأمر طبياً أو قانونياً، بينما sollen تنقل ما يريده شخص آخر أو ما طلب منك أن تفعله.
 
 من ناحية البناء، تذكّر القاعدة التي رأيتها سابقاً: الفعل الناقص يتصرف ويأخذ الموضع الثاني، والفعل الرئيسي يبقى بدون تصريف في صيغة المصدر Infinitiv في آخر الجملة. لكن هناك تفصيل صغير سيوفر عليك أخطاء كثيرة: عند تصريف الأفعال الناقصة، صيغتا ich و er/sie/es متطابقتان تماماً وبدون حرف -t المعتاد في نهاية الأفعال العادية. فنقول ich kann و er kann، وليس er kannt، وكذلك ich muss و sie muss. هذا استثناء خاص بالأفعال الناقصة فقط.
 
@@ -2610,7 +2610,7 @@ export const A1: Level = {
               { cells: ['wollen', 'الرغبة الإرادية (يريد)',     'Ich will nach Berlin.'] },
               { cells: ['mögen',  'يحب (مع mögen) أو يودّ (möchte)', 'Ich mag Kaffee.'] },
               { cells: ['dürfen', 'الإذن (يُسمح)',              'Hier darf man rauchen.'] },
-              { cells: ['sollen', 'النصيحة/التكليف (ينبغي)',     'Ich soll viel Wasser trinken.'] },
+              { cells: ['sollen', 'واجب أو تكليف من شخص آخر (من المفترض أن)',     'Ich soll viel Wasser trinken.'] },
             ],
             theme: 'default',
           },
@@ -2655,13 +2655,13 @@ export const A1: Level = {
           'Wir wollen nach Berlin reisen. — نريد السفر إلى برلين.',
           'Sie mag keinen Kaffee. — هي لا تحب القهوة.',
           'Hier darf man nicht rauchen. — لا يُسمح بالتدخين هنا.',
-          'Der Arzt sagt, du sollst mehr Wasser trinken. — ينبغي عليك شرب المزيد من الماء.',
+          'Der Arzt sagt, du sollst mehr Wasser trinken. — يقول الطبيب إن عليك أن تشرب المزيد من الماء.',
           'Können Sie mir helfen? — هل يمكنك مساعدتي؟ (مهذّب)',
           'Ich möchte einen Tee, bitte. — أودّ شاياً من فضلك.',
           'Mein Vater muss heute arbeiten. — والدي يجب أن يعمل اليوم.',
           'Was willst du essen? — ماذا تريد أن تأكل؟',
         ],
-        tip: 'احفظ الجدول الكبير غيباً. الفعل الناقص + الفعل الرئيسي في النهاية = نمط ستستخدمه في كل جملة A1 تقريباً. تدرّب 5 دقائق يومياً في صفحة Drill (تدريب التصريف).',
+        tip: 'احفظ الجدول الكبير غيباً. الفعل الناقص + الفعل الرئيسي في النهاية = نمط ستستخدمه في كل جملة A1 تقريباً. تدرّب 5 دقائق يومياً.',
       },
       vocabulary: [
         // Core modal verbs
@@ -2671,7 +2671,7 @@ export const A1: Level = {
         { german: 'mögen',     arabic: 'يحب',              example: 'Magst du Tee?',                    exampleArabic: 'هل تحب الشاي؟',        type: 'verb' },
         { german: 'möchten',   arabic: 'يودّ (مهذّب)',     example: 'Ich möchte einen Kaffee.',         exampleArabic: 'أودّ قهوة.',            type: 'verb' },
         { german: 'dürfen',    arabic: 'يُسمح له',         example: 'Hier darf man parken.',            exampleArabic: 'يُسمح بالوقوف هنا.',    type: 'verb' },
-        { german: 'sollen',    arabic: 'ينبغي',            example: 'Ich soll viel Wasser trinken.',        exampleArabic: 'ينبغي أن تذهب للطبيب.', type: 'verb' },
+        { german: 'sollen',    arabic: 'من المفترض أن',            example: 'Ich soll viel Wasser trinken.',        exampleArabic: 'من المفترض أن أشرب الكثير من الماء.', type: 'verb' },
         { german: 'der Infinitiv', arabic: 'صيغة المصدر',  example: 'sprechen ist ein Infinitiv.',      exampleArabic: 'sprechen صيغة مصدر.',  type: 'noun', gender: 'der' },
         // Common verbs that pair with modals
         { german: 'rauchen',   arabic: 'يدخّن',            example: 'Hier darf man nicht rauchen.',     exampleArabic: 'لا يُسمح بالتدخين هنا.', type: 'verb' },
@@ -2721,7 +2721,7 @@ export const A1: Level = {
           },
           {
             type: 'fill-blank', id: 'a1-13-q3',
-            question: 'أكمل: "Der Arzt sagt, du ___ mehr Wasser trinken." (ينبغي)',
+            question: 'أكمل: "Der Arzt sagt, du ___ mehr Wasser trinken." (من المفترض أن)',
             answer: 'sollst',
             hint: 'sollen — صيغة du',
           },
@@ -2751,7 +2751,7 @@ export const A1: Level = {
               { left: 'wollen', right: 'يريد' },
               { left: 'mögen',  right: 'يحب' },
               { left: 'dürfen', right: 'يُسمح له' },
-              { left: 'sollen', right: 'ينبغي' },
+              { left: 'sollen', right: 'من المفترض أن' },
             ],
             answer: 'matched',
           },
@@ -2792,7 +2792,7 @@ export const A1: Level = {
             { left: 'Ich kann.', right: 'أستطيع.' },
             { left: 'Ich darf.', right: 'يُسمح لي.' },
             { left: 'Ich möchte.', right: 'أودّ.' },
-            { left: 'Ich soll.', right: 'ينبغي عليّ.' },
+            { left: 'Ich soll.', right: 'من المفترض أن أفعل.' },
           ], answer: 'matched' },
           { type: 'fill-blank', id: 'a1-13-q16', question: 'استمع: "Du ___ jetzt schlafen!" (يجب)', audioPrompt: 'Du musst jetzt schlafen!', answer: 'musst', hint: 'müssen + du' },
           { type: 'multiple-choice', id: 'a1-13-q17', question: '"Möchtest du Wasser?" — أصلها هو:', options: ['möchten', 'mögen', 'wollen', 'müssen'], answer: 'mögen' },
@@ -2911,7 +2911,7 @@ export const A1: Level = {
       exercise: {
         questions: [
           { type: 'fill-blank', id: 'a1-14-q1', question: 'أكمل: "Ich sehe ___ Mann." (der → ?)', answer: 'den', hint: 'der المذكّر يصبح den في Akkusativ' },
-          { type: 'multiple-choice', id: 'a1-14-q2', question: 'أيّ ضمير صحيح؟ "Ich liebe ___."', options: ['du', 'dich', 'dir', 'mich'], answer: 'dich' },
+          { type: 'multiple-choice', id: 'a1-14-q2', question: 'أيّ ضمير صحيح لقول "أنا أحبك"؟ "Ich liebe ___."', options: ['du', 'dich', 'dir', 'mich'], answer: 'dich' },
           { type: 'fill-blank', id: 'a1-14-q3', question: 'أكمل: "Hast du ___ Bruder?" (مذكّر نكرة)', answer: 'einen', hint: 'ein → einen' },
           { type: 'multiple-choice', id: 'a1-14-q4', question: 'أيّ جملة صحيحة؟', options: ['Ich kaufe der Apfel.', 'Ich kaufe den Apfel.', 'Ich kaufe das Apfel.', 'Ich kaufe ein Apfel.'], answer: 'Ich kaufe den Apfel.' },
           { type: 'fill-blank', id: 'a1-14-q5', question: 'أكمل: "Das ist ___ dich." (من أجلك)', answer: 'für', hint: 'für + Akkusativ' },
@@ -2955,9 +2955,9 @@ export const A1: Level = {
         title: 'الأمر للأشخاص الثلاثة + النداء المهذّب',
         content: `تخيل أنك تريد أن تطلب من صديقك أن يأتي، أو من مجموعة من الأصدقاء أن ينتظروا، أو من موظف في محل أن يساعدك. في كل هذه المواقف أنت تستعمل صيغة الأمر — Imperativ — وهي الصيغة التي نستعملها لنطلب من شخص أن يفعل شيئاً مباشرة، بدون سؤال وبدون وصف، بل أمر أو طلب مباشر.
 
-في العربية، الفعل في الأمر يتغيّر حسب جنس وعدد من تخاطبه: تعالَ (لمذكر واحد)، تعالي (لمؤنث واحدة)، تعالوا (لجمع). الألمانية أيضاً تغيّر شكل الفعل حسب من تخاطبه، لكن المعيار مختلف كليّاً: ليس حسب الجنس، بل حسب علاقتك بالشخص ومن هو المخاطَب. هل هو صديق واحد تناديه بـ du؟ هل هي مجموعة أصدقاء تناديهم بـ ihr؟ أم هل هو شخص تحترمه ولا تعرفه جيداً فتناديه بـ Sie؟ بمعنى آخر، صيغ الأمر الثلاث في الألمانية تطابق تماماً الضمائر الثلاثة التي تعلمتها من قبل: du و ihr و Sie.
+في العربية، الفعل في الأمر يتغيّر حسب جنس وعدد من تخاطبه: تعالَ (لمذكر واحد)، تعالي (لمؤنث واحدة)، تعالوا (لجمع). الألمانية أيضاً تغيّر شكل الفعل حسب من تخاطبه، لكن الجنس لا يلعب أي دور. المهم هو عدد من تخاطبهم، وهل تناديهم عادةً بـ du أم بـ Sie. هل هو صديق واحد تناديه بـ du؟ هل هي مجموعة أصدقاء تناديهم بـ ihr؟ أم هل هو شخص تحترمه ولا تعرفه جيداً فتناديه بـ Sie؟ بمعنى آخر، صيغ الأمر الثلاث في الألمانية تطابق تماماً الضمائر الثلاثة التي تعلمتها من قبل: du و ihr و Sie.
 
-طريقة البناء بسيطة إذا فهمت الخطوات: خذ تصريف الفعل في المضارع مع الضمير المطلوب، ثم احذف الضمير نفسه. مع du، تحذف أيضاً النهاية -st: du kommst تصبح Komm!. مع ihr، تبقي النهاية كما هي: ihr kommt تصبح Kommt!. مع Sie، تبقي شكل الفعل كما هو مع الضمير Sie لكن بعد الفعل وليس قبله: Sie kommen تصبح Kommen Sie!. لاحظ أن الأفعال التي تغيّر حرفها الجذري في المضارع (مثل sprechen التي تصبح du sprichst) تحافظ على هذا التغيير في صيغة du فقط: Sprich!، بينما ihr و Sie يبقيان بدون تغيير.
+طريقة البناء بسيطة إذا فهمت الخطوات: خذ تصريف الفعل في المضارع مع الضمير المطلوب، ثم احذف الضمير نفسه. مع du، تحذف أيضاً النهاية -st: du kommst تصبح Komm!. مع ihr، تبقي النهاية كما هي: ihr kommt تصبح Kommt!. مع Sie، تبقي شكل الفعل كما هو مع الضمير Sie لكن بعد الفعل وليس قبله: Sie kommen تصبح Kommen Sie!. لاحظ أن الأفعال التي تغيّر e إلى i أو ie في المضارع (مثل sprechen → du sprichst و lesen → du liest) تحافظ على هذا التغيير في صيغة du فقط: Sprich!، Lies!، بينما ihr و Sie يبقيان بدون تغيير. أما الأفعال التي تغيّر a إلى ä فلا تحافظ عليه: du fährst لكن Fahr!، و du schläfst لكن Schlaf!.
 
 هنا نقطة تستحق الانتباه: في العربية عندما تُصدر أمراً، الضمير يختفي تماماً من الجملة لأنه مندمج في شكل الفعل نفسه — لا تقول أنت تعالَ. الألمانية تفعل الشيء نفسه مع du و ihr، فتحذف الضمير كلياً: Komm! وليس Du komm!. لكن مع Sie الأمر مختلف: الضمير Sie لا يُحذف أبداً، بل يبقى ضرورياً بعد الفعل مباشرة لأن شكل الفعل وحده (kommen) لا يميّز من هو المخاطَب.
 
@@ -2991,8 +2991,8 @@ export const A1: Level = {
           },
         ],
         rules: [
-          { rule: 'في الأمر، ضمير du يُحذف. فقط الفعل + (مكمّل) + علامة تعجّب.', example: 'Komm hier! (وليس Du komm hier!)', translation: 'تعالَ هنا!' },
-          { rule: 'صيغة Sie المهذّبة دائماً تحافظ على ضمير Sie في النهاية.', example: 'Kommen Sie bitte! / Hören Sie zu!', translation: 'تفضلوا من فضلكم! / استمعوا!' },
+          { rule: 'في الأمر، ضمير du يُحذف. فقط الفعل + (مكمّل) + علامة تعجّب.', example: 'Komm her! (وليس Du komm her!)', translation: 'تعالَ هنا!' },
+          { rule: 'صيغة Sie المهذّبة دائماً تحافظ على ضمير Sie، بعد الفعل مباشرة.', example: 'Kommen Sie bitte! / Hören Sie zu!', translation: 'تفضلوا من فضلكم! / استمعوا!' },
           { rule: 'كلمة bitte (من فضلك) تجعل الأمر مهذّباً. ضعها في النهاية أو بعد الفعل.', example: 'Komm bitte! / Bitte komm!', translation: 'تعالَ من فضلك!' },
           { rule: 'الأفعال ذات تغيير الجذر e → i / e → ie تحتفظ به في صيغة du فقط.', example: 'Sprich langsamer, bitte! (sprechen → Sprich)', translation: 'تكلّم ببطء أكثر من فضلك!' },
         ],
@@ -3006,7 +3006,7 @@ export const A1: Level = {
           'Geht nach Hause! — اذهبوا إلى البيت!',
           'Helfen Sie mir, bitte! — ساعدوني من فضلكم!',
         ],
-        tip: 'في الإعلانات والمحلات، صيغة Sie هي القاعدة. مع الأصدقاء استعمل du. مع جروب أصدقاء استعمل ihr. لا تخلط بينهم!',
+        tip: 'مع الغرباء، مثلاً في المحلات والإدارات، صيغة Sie هي القاعدة. وكثير من الإعلانات تستعمل du. مع الأصدقاء استعمل du. مع جروب أصدقاء استعمل ihr. لا تخلط بينهم!',
       },
       vocabulary: [
         { german: 'kommen',  arabic: 'يأتي',        example: 'Komm hierher!',           exampleArabic: 'تعالَ إلى هنا!',     type: 'verb' },
@@ -3073,7 +3073,7 @@ export const A1: Level = {
           ], answer: 'matched' },
           { type: 'drag-drop', id: 'a1-15-q15', question: 'رتّب: "افتح النافذة من فضلك" (du)', words: ['Mach', 'das', 'Fenster', 'bitte', 'auf'], answer: 'Mach das Fenster bitte auf' },
           { type: 'fill-blank', id: 'a1-15-q16', question: 'استمع: "___ leise, bitte!" (تحدّث ببطء)', audioPrompt: 'Sprich leise, bitte!', answer: 'Sprich', hint: 'sprechen → Sprich' },
-          { type: 'multiple-choice', id: 'a1-15-q17', question: 'في الإعلانات والمحلات، نستعمل صيغة:', options: ['du', 'ihr', 'Sie', 'wir'], answer: 'Sie' },
+          { type: 'multiple-choice', id: 'a1-15-q17', question: 'عندما تخاطب زبوناً لا تعرفه في محل، تستعمل صيغة:', options: ['du', 'ihr', 'Sie', 'wir'], answer: 'Sie' },
           { type: 'speaking', id: 'a1-15-q18', question: 'قل لمجموعة أصدقاء: "اقرؤوا الكتاب!"', answer: 'Lest das Buch' },
           { type: 'fill-blank', id: 'a1-15-q19', question: '"___ Sie mir, bitte!" (helfen → Sie)', answer: 'Helfen', hint: 'صيغة Sie من helfen' },
           { type: 'multiple-choice', id: 'a1-15-q20', question: 'الجملة المهذّبة لطلب الجلوس:', options: ['Setz dich!', 'Setzt euch!', 'Nehmen Sie Platz!', 'Sitz!'], answer: 'Nehmen Sie Platz!' },
@@ -3143,7 +3143,7 @@ export const A1: Level = {
           'Meine Eltern kommen morgen. — والداي يأتيان غداً.',
           'Wo sind die Schlüssel? — أين المفاتيح؟',
         ],
-        tip: 'في حياتك اليومية ستحتاج جمع 50 اسم على الأكثر — احفظهم. بقية الأسماء تتعلّمها مع الاستعمال. جرّب صفحة Drill (تدريب التصريف) لإصلاح ذاكرتك.',
+        tip: 'في حياتك اليومية ستحتاج جمع 50 اسم على الأكثر — احفظهم. بقية الأسماء تتعلّمها مع الاستعمال.',
       },
       vocabulary: [
         { german: 'der Tag',     arabic: 'اليوم',          example: 'Es gibt sieben Tage in der Woche.', exampleArabic: 'هناك سبعة أيام في الأسبوع.', type: 'noun', gender: 'der', plural: 'die Tage' },

@@ -21,9 +21,9 @@ export const B2: Level = {
 
 آلية التحويل تسير في ثلاثة اتجاهات رئيسية. الأول هو تحويل صيغة المصدر Infinitiv مباشرة إلى اسم محايد الجنس das بإضافة أداة التعريف فقط دون أي تغيير في شكل الفعل، مثل lesen التي تصبح das Lesen (القراءة). الثاني هو اشتقاق اسم مؤنث بإضافة اللاحقة -ung إلى جذع الفعل، وهي أكثر اللواحق إنتاجية في الألمانية، مثل prüfen التي تصبح die Prüfung. أما الثالث فهو اشتقاق اسم الفاعل بإضافة -er للمذكر der Lehrer أو -erin للمؤنث. توجد أيضاً لواحق أخرى أقل انتظاماً مثل -nis (Verständnis) و-tum و-heit، يجب حفظها فعلاً بفعل.
 
-بعد تكوين الاسم، يُربط بالجملة الرئيسية عادة بحرف جر يوضّح العلاقة الزمنية أو السببية: bei وnach وvor وdurch وwegen هي الأكثر شيوعاً، وكل واحد منها يفرض حالة إعرابية معينة، الداتيف غالباً مع bei/nach/vor، والجينيتيف أو الداتيف مع wegen/durch حسب السياق.
+بعد تكوين الاسم، يُربط بالجملة الرئيسية عادة بحرف جر يوضّح العلاقة الزمنية أو السببية: bei وnach وvor وdurch وwegen هي الأكثر شيوعاً، وكل واحد منها يفرض حالة إعرابية معينة، الداتيف مع bei وnach وvor في عبارات كهذه، والأكوزاتيف مع durch، والجينيتيف مع wegen (والداتيف في الكلام اليومي).
 
-الخطأ الأكثر شيوعاً عند المتعلمين هو الإبقاء على تركيب الجملة الفرعية الكامل بأداة الربط والفعل المصرَّف ثم إضافة اسم زائد، بدل حذف الفعل المصرَّف بالكامل وتعويضه باسم واحد يحمل الوظيفة نفسها، فتصبح الجملة مزدوجة وغير طبيعية. الخطأ الثاني هو نسيان جنس الاسم المشتق عند إضافة حرف الجر وأداة التعريف، لأن جنس الاسم المشتق بـ -ung ليس بالضرورة نفس جنس das + Infinitiv.`,
+الخطأ الأكثر شيوعاً عند المتعلمين هو الإبقاء على تركيب الجملة الفرعية الكامل بأداة الربط والفعل المصرَّف ثم إضافة اسم زائد، بدل حذف الفعل المصرَّف بالكامل وتعويضه باسم واحد يحمل الوظيفة نفسها، فتصبح الجملة مزدوجة وغير طبيعية. الخطأ الثاني هو نسيان جنس الاسم المشتق عند إضافة حرف الجر وأداة التعريف، لأن الاسم المشتق بـ -ung مؤنث دائماً، بينما اسم das + Infinitiv محايد دائماً.`,
         tables: [
           {
             title: 'تحويل الأفعال إلى أسماء',
@@ -110,7 +110,7 @@ export const B2: Level = {
         questions: [
           { id: 'b2-01-q1', type: 'multiple-choice', question: 'التدخين (كاسم):', options: ['rauchen', 'das Rauchen', 'geraucht', 'Raucher'], answer: 'das Rauchen' },
           { id: 'b2-01-q2', type: 'multiple-choice', question: 'تطور التكنولوجيا:', options: ['Technologie entwickeln', 'die Entwicklung der Technologie', 'Technologie entwickelt', 'entwickelt Technologie'], answer: 'die Entwicklung der Technologie' },
-          { id: 'b2-01-q3', type: 'fill-blank', question: '___ Regen bleiben wir zu Hause. (حالة)', answer: 'Bei' },
+          { id: 'b2-01-q3', type: 'fill-blank', question: '___ Regen bleiben wir zu Hause. (في حالة)', answer: 'Bei' },
           { id: 'b2-01-q4', type: 'fill-blank', question: 'Nach ___ Abreise war es ruhig. (der)', answer: 'der' },
           { id: 'b2-01-q5', type: 'drag-drop', question: 'رتّب: [braucht / Sprache / Das / einer / Lernen / Zeit / neuen]', words: ['Das', 'Lernen', 'einer', 'neuen', 'Sprache', 'braucht', 'Zeit'], answer: 'Das Lernen einer neuen Sprache braucht Zeit' },
           { id: 'b2-01-q6', type: 'drag-drop', question: 'رتّب: [rasant / Technologie / Die / der / ist / Entwicklung]', words: ['Die', 'Entwicklung', 'der', 'Technologie', 'ist', 'rasant'], answer: 'Die Entwicklung der Technologie ist rasant' },
@@ -140,20 +140,20 @@ export const B2: Level = {
         title: 'der lesende Mann / das gelesene Buch',
         content: `في الألمانية، يمكن اختصار جملة صفة كاملة، مثل الرجل الذي يقرأ، إلى صفة واحدة توضع قبل الاسم مباشرة، وذلك باستعمال صيغتين مشتقتين من الفعل: Partizip I وPartizip II. هذا التركيب يشبه تماماً ما تعرفه في العربية من اسم الفاعل واسم المفعول، فـ Partizip I يقابل وظيفياً اسم الفاعل (القارئ، النائم، الباكي)، بينما Partizip II يقابل اسم المفعول (المقروء، المفتوح، المطبوخ). هذا التقارب يجعل الفكرة الأساسية مألوفة لديك، لكن الألمانية تصوغها بقواعد صرفية مختلفة تماماً ويجب إتقانها من الصفر.
 
-Partizip I يُكوَّن بإضافة اللاحقة -end إلى جذع الفعل في صورته الأصلية Infinitiv، دون أي تغيير آخر: lesen تصبح lesend، schlafen تصبح schlafend. معناه دائماً فعل جارٍ أو مستمر ونشِط، أي أن الاسم الذي يصفه هو من يقوم بالفعل فعلياً وقت الحدث: der lesende Mann هو الرجل الذي يقرأ الآن، وليس رجلاً قرأ أو سيقرأ.
+Partizip I يُكوَّن بإضافة **-d** إلى المصدر Infinitiv، دون أي تغيير آخر: lesen تصبح lesend، schlafen تصبح schlafend، lächeln تصبح lächelnd. معناه دائماً فعل جارٍ أو مستمر ونشِط، أي أن الاسم الذي يصفه هو من يقوم بالفعل في الوقت نفسه مع الفعل الرئيسي، مهما كان زمنه: في Der lesende Mann bemerkte mich nicht ("الرجل القارئ لم يلاحظني") كان الرجل يقرأ في تلك اللحظة بالذات.
 
 Partizip II هو نفسه التصريف الثالث الذي تعرفه من زمن الـ Perfekt (gelesen، geöffnet، gekocht)، وحين يُستعمل كصفة فهو يدل غالباً على فعل مكتمل أو منتهٍ، وفي أغلب الأفعال المتعدية التي تأخذ مفعولاً به يحمل معنى المبني للمجهول: das gelesene Buch هو الكتاب الذي قُرئ (تم قراءته)، وليس الكتاب الذي يقرأ. أما مع الأفعال اللازمة الدالة على حركة أو تغيّر حالة وتُصرَّف بـ sein في الـ Perfekt، مثل fallen وankommen وaufwachen، فإن Partizip II لا يحمل معنى المبني للمجهول بل معنى الفاعل المكتمل الفعل: der gefallene Baum هو الشجرة التي سقطت، وليس شجرة أسقطها أحد.
 
 من الناحية الصرفية، كلا النوعين يُعامَل تماماً كأي صفة عادية توضع قبل الاسم، أي أنه يأخذ نهاية تصريف الصفات Adjektivdeklination بحسب جنس الاسم وعدده وحالته الإعرابية، وبحسب ما إذا كان مسبوقاً بأداة تعريف أو أداة تنكير أو بلا أداة على الإطلاق، تماماً كما تتصرف klein أو groß.
 
-الخطأ الأكثر شيوعاً هو افتراض أن Partizip II يعني دائماً المبني للمجهول، فيحاول المتعلم صياغة der gefallene Mann بمعنى الرجل الذي أُسقط بدل الرجل الذي سقط، متجاهلاً أن الأفعال اللازمة لا تُبنى للمجهول أصلاً. خطأ آخر شائع هو نسيان نهاية تصريف الصفة بعد Partizip، فيُقال مثلاً mit dem lesend Mann بدل mit dem lesenden Mann.`,
+الخطأ الأكثر شيوعاً هو افتراض أن Partizip II يعني دائماً المبني للمجهول، فيحاول المتعلم صياغة der gefallene Mann بمعنى الرجل الذي أُسقط بدل الرجل الذي سقط، متجاهلاً أن أفعالاً مثل fallen، التي تكوّن Perfekt مع sein، ليس لها هنا معنى المبني للمجهول. خطأ آخر شائع هو نسيان نهاية تصريف الصفة بعد Partizip، فيُقال مثلاً mit dem lesend Mann بدل mit dem lesenden Mann.`,
         tables: [
           {
             title: 'Partizip I vs Partizip II',
             theme: 'default',
             headers: ['النوع', 'التكوين', 'المعنى', 'مثال'],
             rows: [
-              { cells: ['Partizip I', 'فعل + end', 'فعل جارٍ (فاعل)', 'der singende Mann'], highlight: true },
+              { cells: ['Partizip I', 'المصدر + d', 'فعل جارٍ (فاعل)', 'der singende Mann'], highlight: true },
               { cells: ['Partizip II', 'التصريف الثالث', 'فعل مكتمل/passiv', 'das gebackene Brot'] },
             ],
           },
@@ -192,7 +192,7 @@ Partizip II هو نفسه التصريف الثالث الذي تعرفه من �
         { german: 'weinen', arabic: 'يبكي', type: 'verb' },
         { german: 'lachen', arabic: 'يضحك', type: 'verb' },
         { german: 'schlafen', arabic: 'ينام', type: 'verb' },
-        { german: 'wachen', arabic: 'يستيقظ/يحرس', type: 'verb' },
+        { german: 'wachen', arabic: 'يكون مستيقظاً / يسهر للحراسة', type: 'verb' },
         { german: 'wachsen', arabic: 'ينمو', type: 'verb' },
         { german: 'fließen', arabic: 'يتدفق', type: 'verb' },
         { german: 'brennen', arabic: 'يحترق', type: 'verb' },
@@ -213,7 +213,7 @@ Partizip II هو نفسه التصريف الثالث الذي تعرفه من �
         { german: 'die Tür', arabic: 'الباب', plural: 'die Türen', type: 'noun', gender: 'die' },
         { german: 'das Fenster', arabic: 'النافذة', plural: 'die Fenster', type: 'noun', gender: 'das' },
         { german: 'das Brot', arabic: 'الخبز', plural: 'die Brote', type: 'noun', gender: 'das' },
-        { german: 'aufgeweckt', arabic: 'مستيقظ / نَبه', type: 'adjective' },
+        { german: 'aufgeweckt', arabic: 'نبيه، يقظ', type: 'adjective' },
         { german: 'wachsend', arabic: 'متنامٍ', type: 'adjective' },
         { german: 'fließend', arabic: 'متدفق / بطلاقة', type: 'adjective' },
         { german: 'brennend', arabic: 'مشتعل', type: 'adjective' },
@@ -254,13 +254,13 @@ Partizip II هو نفسه التصريف الثالث الذي تعرفه من �
       order: 3,
       grammar: {
         title: 'التعبير عن الهدف',
-        content: `للتعبير عن الهدف أو الغاية من فعل ما، أي الإجابة عن سؤال لماذا بمعنى من أجل ماذا وليس بسبب ماذا، تستعمل الألمانية تركيبين مختلفين تماماً عن بعضهما، والاختيار بينهما ليس أسلوبياً بل إلزامي ويعتمد على قاعدة نحوية دقيقة: هل فاعل الجملة الرئيسية هو نفسه من سيحقق الهدف، أم أن الهدف يعود على شخص آخر؟
+        content: `للتعبير عن الهدف أو الغاية من فعل ما، أي الإجابة عن سؤال لماذا بمعنى من أجل ماذا وليس بسبب ماذا، تستعمل الألمانية تركيبين مختلفين تماماً عن بعضهما، والاختيار بينهما يعتمد أساساً على الفاعل: هل فاعل الجملة الرئيسية هو نفسه من سيحقق الهدف، أم أن الهدف يعود على شخص آخر؟
 
-إذا كان الفاعل واحداً في الجملتين، تُستعمل صيغة um ... zu + Infinitiv، وهي تركيب لا يحتوي على فاعل ولا فعل مصرَّف في جزئه الثاني، بل ينتهي بالمصدر مسبوقاً بـ zu: Ich lerne Deutsch, um in Deutschland zu arbeiten (أتعلم الألمانية لكي أعمل في ألمانيا) — أنا الذي أتعلم وأنا الذي سأعمل.
+إذا كان الفاعل واحداً في الجملتين، تُستعمل عادةً صيغة um ... zu + Infinitiv، وهي تركيب لا يحتوي على فاعل ولا فعل مصرَّف في جزئه الثاني، بل ينتهي بالمصدر مسبوقاً بـ zu: Ich lerne Deutsch, um in Deutschland zu arbeiten (أتعلم الألمانية لكي أعمل في ألمانيا) — أنا الذي أتعلم وأنا الذي سأعمل. وجملة damit صحيحة أيضاً مع الفاعل نفسه (Ich lerne viel, damit ich die Prüfung bestehe)، لكن um ... zu أقصر وأكثر استعمالاً.
 
 أما إذا اختلف الفاعل، فيجب استعمال damit متبوعة بجملة فرعية كاملة تحتوي فاعلاً وفعلاً مصرَّفاً يُدفع إلى نهاية الجملة كما في كل الجمل الفرعية الألمانية: Ich spreche langsam, damit du mich verstehst (أتكلم ببطء لكي تفهمني) — أنا الذي أتكلم، لكن الفهم يعود على أنت.
 
-هذا التمييز الصارم بين البنيتين غير موجود في العربية، حيث نستعمل لكي أو حتى أو من أجل أن مع المضارع المنصوب بغض النظر عن هوية الفاعل في الجملتين: أتكلم ببطء لكي تفهمني وأذهب لأشتري تصلحان بالتركيب نفسه في العربية، بينما الألمانية تفرض عليك تغيير البنية النحوية كلياً بحسب الفاعل. لهذا السبب بالذات يخطئ متعلمو الألمانية الناطقون بالعربية كثيراً في هذه النقطة.
+في لغات كثيرة، ومنها العربية، تكفي أداة واحدة (لكي، حتى) للحالتين بغض النظر عن هوية الفاعل. أما في الألمانية فلا يمكن استعمال um ... zu إلا إذا بقي الفاعل نفسه؛ وما إن يتغير الفاعل حتى تحتاج إلى جملة damit كاملة، ولهذا بالضبط يخطئ المتعلمون كثيراً في هذه النقطة.
 
 يجب أيضاً التفريق بين هدف الفعل وسببه: weil وdenn تُجيبان عن لماذا حدث الشيء، وهو السبب الذي دفع إليه، بينما um...zu وdamit تُجيبان عن الغاية التي يسعى إليها الفاعل، وهي النتيجة المرجوة مستقبلاً. فالجملة Ich lerne, weil ich muss تعني أتعلم لأنني مضطر (سبب)، بينما Ich lerne, um zu bestehen تعني أتعلم لكي أنجح (هدف).
 
@@ -271,8 +271,8 @@ Partizip II هو نفسه التصريف الثالث الذي تعرفه من �
             theme: 'default',
             headers: ['الأداة', 'الشرط', 'الفعل'],
             rows: [
-              { cells: ['um ... zu', 'نفس الفاعل', 'Infinitiv في الآخر'], highlight: true },
-              { cells: ['damit', 'فاعل مختلف', 'مُصرّف في الآخر'] },
+              { cells: ['um ... zu', 'نفس الفاعل فقط', 'Infinitiv في الآخر'], highlight: true },
+              { cells: ['damit', 'فاعل مختلف (ممكن أيضاً مع الفاعل نفسه)', 'مُصرّف في الآخر'] },
             ],
           },
           {
@@ -287,7 +287,7 @@ Partizip II هو نفسه التصريف الثالث الذي تعرفه من �
         ],
         rules: [
           { rule: 'um + zu + Infinitiv (نفس الفاعل)', example: 'Ich gehe zum Arzt, um gesund zu werden.', translation: 'أذهب للطبيب لأُشفى.' },
-          { rule: 'damit + Nebensatz (فاعل مختلف)', example: 'Ich lerne, damit meine Eltern stolz sind.', translation: 'أتعلم لكي يفخر والداي.' },
+          { rule: 'damit + Nebensatz (ضرورية مع فاعل مختلف)', example: 'Ich lerne, damit meine Eltern stolz sind.', translation: 'أتعلم لكي يفخر والداي.' },
           { rule: 'الفعل في الآخر مع كليهما', example: 'damit du kommst', translation: 'لكي تأتي' },
         ],
         examples: [
@@ -352,7 +352,7 @@ Partizip II هو نفسه التصريف الثالث الذي تعرفه من �
           { id: 'b2-03-q9', type: 'speaking', question: 'قل: "أدرس لكي أنجح."', answer: 'Ich lerne, um zu bestehen' },
           { id: 'b2-03-q10', type: 'multiple-choice', question: 'استمع:', audioPrompt: 'Ich stehe früh auf, um pünktlich zur Arbeit zu kommen.', options: ['أستيقظ مبكراً لأصل للعمل في الوقت', 'أصل متأخراً', 'أنام كثيراً', 'لا أعمل'], answer: 'أستيقظ مبكراً لأصل للعمل في الوقت' },
           { id: 'b2-03-q11', type: 'fill-blank', question: 'أكمل: "Ich lerne, ___ die Prüfung zu bestehen." (نفس الفاعل)', answer: 'um', hint: 'um + zu + Inf' },
-          { id: 'b2-03-q12', type: 'multiple-choice', question: 'متى نستعمل damit بدل um zu؟', options: ['نفس الفاعل دائماً', 'فاعل مختلف', 'سبب', 'لا فرق'], answer: 'فاعل مختلف' },
+          { id: 'b2-03-q12', type: 'multiple-choice', question: 'متى يجب أن نستعمل damit وليس um ... zu؟', options: ['نفس الفاعل دائماً', 'فاعل مختلف', 'سبب', 'لا فرق'], answer: 'فاعل مختلف' },
           { id: 'b2-03-q13', type: 'fill-blank', question: '"Sie kauft ein Geschenk, ___ ihre Mutter sich freut."', answer: 'damit', hint: 'فاعل مختلف → damit' },
           { id: 'b2-03-q14', type: 'multiple-choice', question: 'في "um zu"، أين الفعل؟', options: ['في البداية', 'في الوسط', 'في النهاية كـ Infinitiv', 'يُحذف'], answer: 'في النهاية كـ Infinitiv' },
           { id: 'b2-03-q15', type: 'matching', question: 'اربط الفعل بالاسم:', pairs: [{ left: 'planen', right: 'der Plan' }, { left: 'beabsichtigen', right: 'die Absicht' }, { left: 'sich bemühen', right: 'die Bemühung' }, { left: 'investieren', right: 'die Investition' }, { left: 'zielen', right: 'das Ziel' }], answer: 'matched' },
@@ -436,7 +436,7 @@ Partizip II هو نفسه التصريف الثالث الذي تعرفه من �
         { german: 'wirken', arabic: 'يؤثّر/يبدو', type: 'verb' },
         { german: 'etwa', arabic: 'تقريباً', type: 'adverb' },
         { german: 'die Annahme', arabic: 'الفرضية', plural: 'die Annahmen', type: 'noun', gender: 'die' },
-        { german: 'die Gewissheit', arabic: 'الشبهة', type: 'noun', gender: 'die' },
+        { german: 'die Gewissheit', arabic: 'اليقين', type: 'noun', gender: 'die' },
         { german: 'die Tatsache', arabic: 'الحقيقة', plural: 'die Tatsachen', type: 'noun', gender: 'die' },
         { german: 'die Information', arabic: 'المعلومة', plural: 'die Informationen', type: 'noun', gender: 'die' },
         { german: 'feststellen', arabic: 'يلاحظ / يثبت', type: 'verb' },
@@ -487,7 +487,7 @@ Partizip II هو نفسه التصريف الثالث الذي تعرفه من �
 
 في الأزمنة الأخرى، يتغير فقط تصريف الفعل الشرطي: في الـ Präteritum مثلاً Das Formular musste ausgefüllt werden، بينما يبقى الجزء الأخير ausgefüllt werden ثابتاً بلا تغيير في كل الأزمنة تقريباً، لأن الزمن كله يُحمَل على الفعل الشرطي وحده.
 
-توجد أيضاً ثلاثة بدائل مختصرة تؤدي المعنى نفسه دون استعمال Passiv الصريح، وكلها شائعة جداً في النصوص الرسمية: أولها sein + zu + Infinitiv، حيث Das Formular ist auszufüllen تعني تماماً muss ausgefüllt werden؛ وثانيها sich lassen + Infinitiv الذي يعبّر عن الإمكانية، فـ Das lässt sich machen بمعنى kann gemacht werden؛ وثالثها صفات مشتقة بلاحقة -bar تحمل معنى القابلية للفعل، مثل lesbar بمعنى قابل للقراءة أي يمكن أن يُقرأ.
+توجد أيضاً ثلاثة بدائل مختصرة تؤدي المعنى نفسه دون استعمال Passiv الصريح، وكلها شائعة جداً في النصوص الرسمية: أولها sein + zu + Infinitiv، حيث Das Formular ist auszufüllen تعني muss ausgefüllt werden، بينما في سياقات أخرى تعني الصيغة نفسها kann (Das ist leicht zu lesen، "هذا سهل القراءة")؛ وثانيها sich lassen + Infinitiv الذي يعبّر عن الإمكانية، فـ Das lässt sich machen بمعنى kann gemacht werden؛ وثالثها صفات مشتقة بلاحقة -bar تحمل معنى القابلية للفعل، مثل lesbar بمعنى قابل للقراءة أي يمكن أن يُقرأ.
 
 هذا الدمج بين الإلزام والمبني للمجهول موجود مفهومياً في العربية أيضاً، كما في يجب أن تُملأ الاستمارة، لكن العربية تستعمل فعلين منفصلين مصرَّفين كل على حدة، يجب ثم تُملأ في صيغة المبني للمجهول، بينما تُجمِّع الألمانية الفعلين الشرطي والمساعد werden في تركيب واحد متلاصق في آخر الجملة. الخطأ الأكثر شيوعاً هو استعمال sein بدل werden في هذا التركيب، خلطاً مع Zustandspassiv الذي يصف حالة نتيجة لا حدثاً، أو نسيان دفع Partizip II وwerden معاً إلى نهاية الجملة وتركهما في مكان الفعل النشط العادي.`,
         tables: [
@@ -528,7 +528,7 @@ Partizip II هو نفسه التصريف الثالث الذي تعرفه من �
           'Dieses Wort ist leicht lesbar. — هذه الكلمة سهلة القراءة.',
           'Der Text musste bis morgen geschrieben werden. — كان يجب كتابة النص حتى الغد.',
         ],
-        tip: 'في القوانين والتعليمات الألمانية، Passiv + Modalverben هو النمط الأكثر شيوعاً — أتقنه لفهم الأوراق الرسمية.',
+        tip: 'في التعليمات الألمانية وقوانين السكن والرسائل الرسمية، Passiv + Modalverben شائع جداً — أتقنه لفهم الأوراق الرسمية.',
       },
       vocabulary: [
         { german: 'erledigen', arabic: 'ينجز', type: 'verb' },
@@ -587,7 +587,7 @@ Partizip II هو نفسه التصريف الثالث الذي تعرفه من �
           { id: 'b2-05-q16', type: 'drag-drop', question: 'رتّب: "يجب توقيع الطلب فوراً"', words: ['Der', 'Antrag', 'muss', 'sofort', 'unterzeichnet', 'werden'], answer: 'Der Antrag muss sofort unterzeichnet werden' },
           { id: 'b2-05-q17', type: 'speaking', question: 'قل: "هذا يمكن حله بسهولة"', answer: 'Das lässt sich leicht lösen' },
           { id: 'b2-05-q18', type: 'fill-blank', question: 'استمع: "Die Regeln müssen ___ werden." (befolgt)', audioPrompt: 'Die Regeln müssen befolgt werden.', answer: 'befolgt', hint: 'befolgen → befolgt' },
-          { id: 'b2-05-q19', type: 'multiple-choice', question: 'في القوانين الرسمية، الصيغة الأكثر استعمالاً:', options: ['Aktiv', 'Passiv + Modalverb', 'Imperativ', 'Konjunktiv'], answer: 'Passiv + Modalverb' },
+          { id: 'b2-05-q19', type: 'multiple-choice', question: 'أيّ صيغة هي المميّزة للتعليمات الرسمية التي لا تسمّي شخصاً؟', options: ['Aktiv', 'Passiv + Modalverb', 'Imperativ', 'Konjunktiv'], answer: 'Passiv + Modalverb' },
           { id: 'b2-05-q20', type: 'drag-drop', question: 'رتّب (sein + zu): "هذا يجب مراعاته"', words: ['Das', 'ist', 'zu', 'beachten'], answer: 'Das ist zu beachten' },
         ],
       },
@@ -601,11 +601,11 @@ Partizip II هو نفسه التصريف الثالث الذي تعرفه من �
         title: 'warten auf, denken an, sprechen über',
         content: `في اللغة الألمانية، هناك عدد كبير من الأفعال لا تكتمل دلالتها بمفعول مباشر وحسب، بل تحتاج إلى حرف جر ثابت يلتصق بها التصاقاً تاماً، بحيث يصبح الفعل وحرف الجر وحدة معجمية واحدة لا يجوز فصل أجزائها أو استبدال الحرف بحرف آخر قريب في المعنى. هذا ما يُسمى Verben mit Präpositionen أو الأفعال ذات حروف الجر الثابتة، ويقابلها في وظيفتها النحوية ما يُعرف بـ Präpositionalobjekt، أي المفعول المجرور الذي يكمل معنى الفعل.
 
-الفكرة الأساسية أن اختيار حرف الجر هنا ليس منطقياً أو قابلاً للتخمين انطلاقاً من المعنى العام، بل هو خاصية عشوائية لكل فعل يجب حفظها كما تُحفظ الكلمة نفسها. فالفعل warten (ينتظر) يستدعي auf، بينما الفعل denken (يفكر) يستدعي an، رغم أن الفعلين قريبان من حيث الوظيفة الذهنية. الأخطر أن حرف الجر يفرض أيضاً حالة إعرابية محددة، أكاديمية أو دائرية، مثل warten auf + Akkusativ أو teilnehmen an + Dativ، وهذه الحالة لا علاقة لها بقواعد Wechselpräpositionen المعتادة التي تفرّق بين السكون والحركة، بل هي ثابتة مرتبطة بالفعل وحده بصرف النظر عن السياق.
+الفكرة الأساسية أن اختيار حرف الجر هنا ليس منطقياً أو قابلاً للتخمين انطلاقاً من المعنى العام، بل هو خاصية عشوائية لكل فعل يجب حفظها كما تُحفظ الكلمة نفسها. فالفعل warten (ينتظر) يستدعي auf، بينما الفعل denken (يفكر) يستدعي an، ولا شيء في معنى الفعلين يفسّر السبب. الأخطر أن حرف الجر يفرض أيضاً حالة إعرابية محددة، أكاديمية أو دائرية، مثل warten auf + Akkusativ أو teilnehmen an + Dativ، وهذه الحالة لا علاقة لها بقواعد Wechselpräpositionen المعتادة التي تفرّق بين السكون والحركة، بل هي ثابتة مرتبطة بالفعل وحده بصرف النظر عن السياق.
 
 حين يكون المفعول المجرور شخصاً، تُستعمل ضمائر عادية بعد حرف الجر، مثل warten auf ihn. أما حين يكون المفعول شيئاً أو فكرة أو جملة كاملة، فإن الألمانية تتجنب قول auf es وتلجأ بدلاً من ذلك إلى تركيب da- + حرف الجر، فيصبح darauf أو daran أو darüber، وهو ما يُعرف بـ da-Komposita. وللسؤال عن هذا المفعول غير البشري تُستعمل تركيبة wo- بالطريقة نفسها، مثل Woran denkst du.
 
-قد يظن متحدث العربية أن ترجمة الفعل حرفياً كافية لاختيار حرف الجر الصحيح، لأن العربية أيضاً تربط أفعالاً بحروف جر ثابتة مثل يفكر في أو يتحدث عن، لكن هذا التطابق مصادفة جزئية لا قاعدة عامة، والاعتماد عليه يقود إلى أخطاء متكررة كقول denken über بدلاً من denken an. الخطأ الأكثر شيوعاً عند متعلمي الألمانية هو نسيان استعمال da-/wo- مع الأشياء والاكتفاء بالضمير es بعد حرف الجر، وهو تركيب غير مقبول في الألمانية المعيارية ويجب تجنبه بشكل قاطع.`,
+قد يظن متحدث العربية أن ترجمة الفعل حرفياً كافية لاختيار حرف الجر الصحيح، لأن العربية أيضاً تربط أفعالاً بحروف جر ثابتة مثل يفكر في أو يتحدث عن، لكن هذا التطابق مصادفة جزئية لا قاعدة عامة، والاعتماد عليه يقود إلى أخطاء متكررة كقول warten für بدلاً من warten auf. الخطأ الأكثر شيوعاً عند متعلمي الألمانية هو نسيان استعمال da-/wo- مع الأشياء والاكتفاء بالضمير es بعد حرف الجر، وهو تركيب غير مقبول في الألمانية المعيارية ويجب تجنبه بشكل قاطع.`,
         tables: [
           {
             title: 'أهم الأفعال مع حروف الجر',
@@ -686,7 +686,7 @@ Partizip II هو نفسه التصريف الثالث الذي تعرفه من �
         { german: 'leiden unter', arabic: 'يعاني من', type: 'verb' },
         { german: 'protestieren gegen', arabic: 'يحتج على', type: 'verb' },
         { german: 'kämpfen für', arabic: 'يناضل من أجل', type: 'verb' },
-        { german: 'abhängen von', arabic: 'يعتاد على', type: 'verb' },
+        { german: 'abhängen von', arabic: 'يعتمد على', type: 'verb' },
         { german: 'rechnen mit', arabic: 'يتوقّع', type: 'verb' },
         { german: 'sich bedanken für', arabic: 'يشكر على', type: 'verb' },
       ],
@@ -728,7 +728,7 @@ Partizip II هو نفسه التصريف الثالث الذي تعرفه من �
 
 من الناحية العملية، تُستعمل هذه الصفات غالباً بعد الفعل sein، ويأتي حرف الجر مباشرة بعد الصفة ثم الاسم أو الضمير في الحالة المطلوبة: Ich bin stolz auf dich. وحين يكون ما يلي حرف الجر جملة كاملة بدلاً من اسم، تُستعمل نفس تراكيب da-/wo- التي تعلمناها مع الأفعال، فيمكن أن نقول Ich bin stolz darauf, dass ich es geschafft habe، أي أنا فخور بأنني نجحت في ذلك، بدلاً من محاولة وضع جملة كاملة مباشرة بعد حرف الجر.
 
-هناك أيضاً تجمعات دلالية مفيدة للحفظ: حروف الجر auf وüber ترتبط غالباً بمشاعر مثل الفخر والغضب والحزن والفرح، بينما mit وvon ترتبطان أكثر بعلاقات الاعتماد والرضا، وan وfür ترتبطان بالاهتمام والقدرة. لكن هذه ليست قاعدة صارمة بل أداة تنظيمية تسهّل الحفظ لا أكثر.
+هناك أيضاً تجمعات دلالية مفيدة للحفظ: حروف الجر auf وüber ترتبط غالباً بمشاعر مثل الفخر والغضب والحزن والفرح، بينما mit وvon ترتبطان أكثر بعلاقات الاعتماد والرضا، وغالباً ما ترتبط an بالاهتمام (interessiert an) وfür بالمسؤولية (verantwortlich für). لكن هذه ليست قاعدة صارمة بل أداة تنظيمية تسهّل الحفظ لا أكثر.
 
 الخطأ الأكثر شيوعاً بين متعلمي الألمانية هو نقل حرف الجر من اللغة الأم أو من الإنجليزية مباشرة، فيقال مثلاً stolz von بدلاً من stolz auf تأثراً بتركيب مشابه في لغة أخرى، أو يُنسى تغيير حالة الاسم بعد حرف الجر بحسب ما يفرضه، فيُستعمل Akkusativ حيث يجب Dativ والعكس. الحل الوحيد الفعّال هو حفظ كل صفة مع حرف جرها وحالتها كوحدة واحدة متماسكة، تماماً كما نحفظ المفردة نفسها.`,
         tables: [
@@ -840,9 +840,9 @@ Partizip II هو نفسه التصريف الثالث الذي تعرفه من �
 
 sodass، وصيغتها الموسّعة so...dass، تُستعمل للتعبير عن نتيجة مباشرة نابعة من سبب مذكور في الجملة الأولى؛ الفرق بينهما أن sodass تربط بين جملتين كاملتين كأداة ربط تابعة تدفع الفعل إلى نهاية الجملة، بينما so...dass تتوزع بين صفة أو ظرف في الجملة الأولى وأداة dass في الجملة الثانية، مما يمنح تأكيداً أقوى على شدة السبب نفسه، كما في Es ist so kalt, dass ich friere.
 
-تركيبة je...desto أو je...umso فريدة من نوعها لأنها تصف تناسباً طردياً بين متغيرين، أي أن تغيّر الأول يستتبع تغيّراً موازياً في الثاني. من الناحية النحوية، يجب أن يُتبع كل من je وdesto مباشرة بصيغة المقارنة Komparativ للصفة أو الظرف، ويأتي الفعل في نهاية الجملة الأولى بعد je لأنها أداة ربط تابعة، بينما يتقدم الفعل مباشرة بعد desto في الجملة الثانية لأنها تسلك سلوك الجملة الرئيسية، كما في Je mehr du lernst, desto besser wirst du.
+تركيبة je...desto أو je...umso فريدة من نوعها لأنها تصف تناسباً طردياً بين متغيرين، أي أن تغيّر الأول يستتبع تغيّراً موازياً في الثاني. من الناحية النحوية، يجب أن يُتبع كل من je وdesto مباشرة بصيغة المقارنة Komparativ للصفة أو الظرف، ويأتي الفعل في نهاية الجملة الأولى بعد je لأنها أداة ربط تابعة، بينما في الجملة الثانية، التي تسلك سلوك الجملة الرئيسية، يأتي الفعل مباشرة بعد desto + صيغة المقارنة، كما في Je mehr du lernst, desto besser wirst du.
 
-anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح فعل آخر يُختار فعلاً، وتُستعملان مع مصدر مسبوق بـ zu حين يكون فاعل الفعلين واحداً، بينما ohne...zu تعبّر عن غياب فعل متوقع كان ينبغي أن يرافق الفعل الرئيسي. أما als ob وals wenn فتُدخلان مقارنة افتراضية غير حقيقية، ولهذا يُلزمان دائماً باستعمال Konjunktiv II بعدهما، مثل Er tut, als ob er krank wäre، أي أنه يتصرف كأنه مريض مع أنه ليس كذلك فعلاً؛ وهذا الشرط الإلزامي لصيغة Konjunktiv II هو ما يميز als ob عن بقية أدوات الربط في هذا الدرس.
+anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح فعل آخر يُختار فعلاً، وتُستعملان مع مصدر مسبوق بـ zu حين يكون فاعل الفعلين واحداً، بينما ohne...zu تعبّر عن غياب فعل متوقع كان ينبغي أن يرافق الفعل الرئيسي. أما als ob وals wenn فتُدخلان مقارنة افتراضية غير حقيقية، ولهذا يأخذان عادةً Konjunktiv II، مثل Er tut, als ob er krank wäre، أي أنه يتصرف كأنه مريض مع أنه ليس كذلك فعلاً؛ وKonjunktiv I (als ob er krank sei) صحيحة أيضاً في الكتابة الرسمية، وصيغة الإخبار العادية شائعة في الكلام اليومي. وهذا الاستعمال لصيغة Konjunktiv هو ما يميز als ob عن بقية أدوات الربط في هذا الدرس.
 
 الخطأ الأكثر شيوعاً هو الخلط بين ترتيب الفعل بعد je وبعد desto، إذ يميل المتعلمون إلى معاملة الجزأين بالطريقة النحوية نفسها فيضعون الفعل في آخر الجملتين معاً، بينما القاعدة تفرض معاملتين مختلفتين: تابعة بعد je ورئيسية بعد desto.`,
         tables: [
@@ -927,7 +927,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
           { id: 'b2-08-q9', type: 'speaking', question: 'قل: "كلما أسرعت، كلما أفضل."', answer: 'Je schneller, desto besser' },
           { id: 'b2-08-q10', type: 'multiple-choice', question: 'استمع:', audioPrompt: 'Anstatt zu lernen, spielt er am Handy.', options: ['يدرس ويلعب', 'بدلاً من الدراسة يلعب بالهاتف', 'يدرس بالهاتف', 'لا يدرس ولا يلعب'], answer: 'بدلاً من الدراسة يلعب بالهاتف' },
           { id: 'b2-08-q11', type: 'fill-blank', question: 'أكمل: "Je mehr du übst, ___ besser wirst du."', answer: 'desto', hint: 'je ... desto' },
-          { id: 'b2-08-q12', type: 'multiple-choice', question: 'بعد "als ob" ما الفعل المطلوب؟', options: ['Indikativ', 'Infinitiv', 'Konjunktiv II', 'Imperativ'], answer: 'Konjunktiv II' },
+          { id: 'b2-08-q12', type: 'multiple-choice', question: 'أيّ صيغة فعلية تأتي عادةً بعد "als ob"؟', options: ['Indikativ', 'Infinitiv', 'Konjunktiv II', 'Imperativ'], answer: 'Konjunktiv II' },
           { id: 'b2-08-q13', type: 'fill-blank', question: '"Ich lerne, ___ ich jeden Tag lese." (عن طريق)', answer: 'indem', hint: 'indem = الوسيلة' },
           { id: 'b2-08-q14', type: 'multiple-choice', question: '"sodass" يعبّر عن:', options: ['سبب', 'هدف', 'نتيجة', 'شرط'], answer: 'نتيجة' },
           { id: 'b2-08-q15', type: 'matching', question: 'اربط Konnektor بمعناه:', pairs: [{ left: 'sodass', right: 'نتيجة' }, { left: 'je...desto', right: 'مقارنة متوازنة' }, { left: 'indem', right: 'وسيلة' }, { left: 'als ob', right: 'كما لو' }, { left: 'anstatt zu', right: 'بديل' }], answer: 'matched' },
@@ -952,7 +952,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
 
 نقطة تقنية مهمة يجب حفظها جيداً: كثير من أفعال وصفات عالم العمل ترتبط بحرف جر ثابت وحالة إعرابية محددة، ولا يمكن تخمينها من المعنى وحده، بل يجب حفظها كوحدة واحدة، مثل verantwortlich für (وليس von)، أو sich bewerben um (وليس an)، أو leiten التي تأخذ Akkusativ مباشرة دون حرف جر أصلاً.
 
-الخطأ الشائع عند الناطقين بالعربية هو نقل مباشر لدرجة الرسمية من الفرنسية أو العامية، فيستعملون "Ich will" (أريد بشكل حاد) في سياق يتطلب "Ich möchte" أو "Ich würde gerne"، أو ينسون حرف الجر الصحيح المرافق للفعل فيقولون "verantwortlich von die Kunden" بدل "verantwortlich für die Kunden"، وهو خطأ يبدو بسيطاً لكنه يكشف فوراً في أذن الألماني أن المتكلم لم يتعلم الفعل كوحدة كاملة مع حرف جره.`,
+الخطأ الشائع عند الناطقين بالعربية هو نقل أسلوب مباشر أكثر من اللازم من لغة الحياة اليومية، فيستعملون "Ich will" (أريد بشكل حاد) في سياق يتطلب "Ich möchte" أو "Ich würde gerne"، أو ينسون حرف الجر الصحيح المرافق للفعل فيقولون "verantwortlich von die Kunden" بدل "verantwortlich für die Kunden"، وهو خطأ يبدو بسيطاً لكنه يكشف فوراً في أذن الألماني أن المتكلم لم يتعلم الفعل كوحدة كاملة مع حرف جره.`,
         tables: [
           {
             title: 'مفردات الإدارة والعمل',
@@ -996,8 +996,8 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
         { german: 'die Deadline', arabic: 'الموعد النهائي', type: 'noun', gender: 'die' },
         { german: 'die Gehaltserhöhung', arabic: 'زيادة الراتب', plural: 'die Gehaltserhöhungen', type: 'noun', gender: 'die' },
         { german: 'die Beförderung', arabic: 'الترقية', plural: 'die Beförderungen', type: 'noun', gender: 'die' },
-        { german: 'die Kündigung', arabic: 'الاستقالة', plural: 'die Kündigungen', type: 'noun', gender: 'die' },
-        { german: 'die Einstellung', arabic: 'التوظيف', plural: 'die Einstellungen', type: 'noun', gender: 'die' },
+        { german: 'die Kündigung', arabic: 'الإشعار بإنهاء العقد (من أي من الطرفين)', plural: 'die Kündigungen', type: 'noun', gender: 'die' },
+        { german: 'die Einstellung', arabic: 'التوظيف، استقطاب الموظفين', plural: 'die Einstellungen', type: 'noun', gender: 'die' },
         { german: 'die Teamarbeit', arabic: 'العمل الجماعي', type: 'noun', gender: 'die' },
         { german: 'die Zusammenarbeit', arabic: 'التعاون', type: 'noun', gender: 'die' },
         { german: 'der Konflikt', arabic: 'الصراع', plural: 'die Konflikte', type: 'noun', gender: 'der' },
@@ -1032,15 +1032,15 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
           { id: 'b2-09-q4', type: 'fill-blank', question: 'Ich bin verantwortlich ___ die Kunden. (für)', answer: 'für' },
           { id: 'b2-09-q5', type: 'drag-drop', question: 'رتّب: [einhalten / die / wir / Deadline / müssen]', words: ['Wir', 'müssen', 'die', 'Deadline', 'einhalten'], answer: 'Wir müssen die Deadline einhalten' },
           { id: 'b2-09-q6', type: 'drag-drop', question: 'رتّب: [eine / besprechen / Ich / Gehaltserhöhung / möchte]', words: ['Ich', 'möchte', 'eine', 'Gehaltserhöhung', 'besprechen'], answer: 'Ich möchte eine Gehaltserhöhung besprechen' },
-          { id: 'b2-09-q7', type: 'matching', question: 'صل:', pairs: [{ left: 'Teamarbeit', right: 'العمل الجماعي' }, { left: 'Beförderung', right: 'الترقية' }, { left: 'Kündigung', right: 'الاستقالة' }, { left: 'Kompromiss', right: 'التسوية' }], answer: 'match' },
+          { id: 'b2-09-q7', type: 'matching', question: 'صل:', pairs: [{ left: 'Teamarbeit', right: 'العمل الجماعي' }, { left: 'Beförderung', right: 'الترقية' }, { left: 'Kündigung', right: 'إنهاء العقد (الإشعار)' }, { left: 'Kompromiss', right: 'التسوية' }], answer: 'match' },
           { id: 'b2-09-q8', type: 'multiple-choice', question: 'يتفاوض:', options: ['verhandeln', 'verstehen', 'versprechen', 'verlieren'], answer: 'verhandeln' },
           { id: 'b2-09-q9', type: 'speaking', question: 'قل: "فريقنا يعمل على مشروع مهم."', answer: 'Unser Team arbeitet an einem wichtigen Projekt' },
           { id: 'b2-09-q10', type: 'multiple-choice', question: 'استمع:', audioPrompt: 'Der Chef hat ihn letzte Woche befördert.', options: ['فصل المدير', 'رقاه المدير الأسبوع الماضي', 'كان المدير', 'عمل مع المدير'], answer: 'رقاه المدير الأسبوع الماضي' },
           { id: 'b2-09-q11', type: 'fill-blank', question: '"Sie hat sich ___ eine Stelle beworben." (um)', answer: 'um', hint: 'sich bewerben um + Akk' },
           { id: 'b2-09-q12', type: 'multiple-choice', question: 'ما معنى "die Beförderung"؟', options: ['الاستقالة', 'التوظيف', 'الترقية', 'الراتب'], answer: 'الترقية' },
           { id: 'b2-09-q13', type: 'fill-blank', question: '"Wir haben einen ___ erreicht." (تسوية)', answer: 'Kompromiss', hint: 'der Kompromiss' },
-          { id: 'b2-09-q14', type: 'multiple-choice', question: 'الفرق بين "kündigen" و "entlassen":', options: ['نفس الشيء', 'kündigen = الموظف يستقيل، entlassen = صاحب العمل يفصل', 'العكس', 'لا فرق'], answer: 'kündigen = الموظف يستقيل، entlassen = صاحب العمل يفصل' },
-          { id: 'b2-09-q15', type: 'matching', question: 'اربط مصطلح العمل بمعناه:', pairs: [{ left: 'die Besprechung', right: 'الاجتماع' }, { left: 'die Beförderung', right: 'الترقية' }, { left: 'die Kündigung', right: 'الاستقالة' }, { left: 'der Vorgesetzte', right: 'الرئيس المباشر' }, { left: 'die Weiterbildung', right: 'التدريب المستمر' }], answer: 'matched' },
+          { id: 'b2-09-q14', type: 'multiple-choice', question: 'الفرق بين "kündigen" و "entlassen":', options: ['نفس الشيء', 'kündigen = أي من الطرفين ينهي العقد، entlassen = صاحب العمل يفصل شخصاً', 'العكس', 'لا فرق'], answer: 'kündigen = أي من الطرفين ينهي العقد، entlassen = صاحب العمل يفصل شخصاً' },
+          { id: 'b2-09-q15', type: 'matching', question: 'اربط مصطلح العمل بمعناه:', pairs: [{ left: 'die Besprechung', right: 'الاجتماع' }, { left: 'die Beförderung', right: 'الترقية' }, { left: 'die Kündigung', right: 'الإشعار بإنهاء العقد' }, { left: 'der Vorgesetzte', right: 'الرئيس المباشر' }, { left: 'die Weiterbildung', right: 'التدريب المستمر' }], answer: 'matched' },
           { id: 'b2-09-q16', type: 'drag-drop', question: 'رتّب: "أريد مناقشة زيادة الراتب"', words: ['Ich', 'möchte', 'eine', 'Gehaltserhöhung', 'besprechen'], answer: 'Ich möchte eine Gehaltserhöhung besprechen' },
           { id: 'b2-09-q17', type: 'speaking', question: 'قل: "العمل الجماعي مهم جداً للنجاح"', answer: 'Teamarbeit ist sehr wichtig für den Erfolg' },
           { id: 'b2-09-q18', type: 'fill-blank', question: 'استمع: "Wir müssen die ___ einhalten." (الموعد النهائي)', audioPrompt: 'Wir müssen die Deadline einhalten.', answer: 'Deadline', hint: 'die Deadline / der Termin' },
@@ -1091,7 +1091,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
           'Die Zulassung zum Studium ist schwierig. — القبول بالدراسة صعب.',
           'Ich bewerbe mich um ein Stipendium. — أتقدم لمنحة دراسية.',
         ],
-        tip: 'كطالب أجنبي، ابحث عن **DAAD-Stipendium** — منحة دراسية ألمانية مشهورة.',
+        tip: 'كطالب أجنبي، اطّلع على المنح الدراسية لـ **DAAD** (Deutscher Akademischer Austauschdienst، الهيئة الألمانية للتبادل الأكاديمي)، وهي منظمة تموّل الطلاب والباحثين من كل أنحاء العالم.',
       },
       vocabulary: [
         { german: 'die Universität', arabic: 'الجامعة', plural: 'die Universitäten', type: 'noun', gender: 'die' },
@@ -1151,7 +1151,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
           { id: 'b2-10-q16', type: 'drag-drop', question: 'رتّب: "أكتب رسالة الماستر عن الذكاء الاصطناعي"', words: ['Ich', 'schreibe', 'meine', 'Masterarbeit', 'über', 'KI'], answer: 'Ich schreibe meine Masterarbeit über KI' },
           { id: 'b2-10-q17', type: 'speaking', question: 'قل: "أدرس علوم الحاسوب في جامعة برلين"', answer: 'Ich studiere Informatik an der Universität Berlin' },
           { id: 'b2-10-q18', type: 'fill-blank', question: 'استمع: "Ich lege eine ___ ab." (أؤدي امتحاناً)', audioPrompt: 'Ich lege eine Prüfung ab.', answer: 'Prüfung', hint: 'eine Prüfung ablegen' },
-          { id: 'b2-10-q19', type: 'multiple-choice', question: 'ما هو DAAD؟', options: ['نوع امتحان', 'منحة دراسية ألمانية', 'برنامج دكتوراه', 'كلية معينة'], answer: 'منحة دراسية ألمانية' },
+          { id: 'b2-10-q19', type: 'multiple-choice', question: 'ما هو DAAD؟', options: ['نوع امتحان', 'منظمة تمنح منحاً دراسية', 'برنامج دكتوراه', 'كلية معينة'], answer: 'منظمة تمنح منحاً دراسية' },
           { id: 'b2-10-q20', type: 'drag-drop', question: 'رتّب: "بعد البكالوريوس سأدرس ماستر"', words: ['Nach', 'dem', 'Bachelor', 'mache', 'ich', 'einen', 'Master'], answer: 'Nach dem Bachelor mache ich einen Master' },
         ],
       },
@@ -1163,7 +1163,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
       order: 11,
       grammar: {
         title: 'بناء حجة متكاملة',
-        content: `الكتابة الحجاجية في B2 ليست مجرد التعبير عن رأي، بل بناء موقف مدعوم بمنطق واضح يمكن لقارئ ألماني أن يتتبعه خطوة بخطوة دون التباس. هذا هو جوهر ما يقيسه Goethe-Zertifikat B2 في جزء Schreiben عندما يطلب منك كتابة Kommentar من حوالي 150 كلمة: ليس المطلوب فقط أن يكون لديك رأي، بل أن تنظّمه في هيكل صارم يتوقعه القارئ الألماني.
+        content: `الكتابة الحجاجية في B2 ليست مجرد التعبير عن رأي، بل بناء موقف مدعوم بمنطق واضح يمكن لقارئ ألماني أن يتتبعه خطوة بخطوة دون التباس. هذا هو جوهر ما يقيسه Goethe-Zertifikat B2 في جزء Schreiben عندما يطلب منك كتابة مشاركة في منتدى (Forumsbeitrag) من حوالي 150 كلمة: ليس المطلوب فقط أن يكون لديك رأي، بل أن تنظّمه في هيكل صارم يتوقعه القارئ الألماني.
 
 البنية القياسية خمس خطوات: مقدمة (Einleitung) تعرض الموضوع بحياد، أطروحة (These) تعلن موقفك الرئيسي بوضوح، حجج (Argumente) تدعم هذا الموقف بأمثلة ملموسة وليس فقط تأكيدات مجردة، حجة مضادة (Gegenargument) تعترف فيها بوجهة نظر مخالفة ثم تفندها، وأخيراً خاتمة (Schluss) تلخص وتفتح أفقاً للتفكير. هذا الترتيب الخطي يعكس منطقاً ثقافياً ألمانياً يقدّر الوضوح والتسلسل المباشر من الفكرة إلى النتيجة، بينما الخطابة العربية التقليدية غالباً ما تسمح بتكرار الفكرة بصياغات مختلفة أو الاستطراد الجانبي كوسيلة للإقناع العاطفي، وهو أسلوب قد يُقرأ في الألمانية على أنه تشتت أو غياب تنظيم، حتى لو كان المحتوى نفسه سليماً.
 
@@ -1186,7 +1186,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
           },
         ],
         rules: [
-          { rule: 'Ich bin der Meinung, dass + آخر الجملة', example: 'Ich bin der Meinung, dass das wichtig ist.', translation: 'أرى أن هذا مهم.' },
+          { rule: 'Ich bin der Meinung, dass + الفعل في النهاية', example: 'Ich bin der Meinung, dass das wichtig ist.', translation: 'أرى أن هذا مهم.' },
           { rule: 'Einerseits ... andererseits', example: 'Einerseits gut, andererseits teuer.', translation: 'من ناحية جيد، من ناحية أخرى غالٍ.' },
           { rule: 'Aus meiner Sicht', example: 'Aus meiner Sicht ist es falsch.', translation: 'من وجهة نظري، هذا خطأ.' },
         ],
@@ -1260,7 +1260,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
           { id: 'b2-11-q16', type: 'drag-drop', question: 'رتّب: "أنا مقتنع تماماً بأن البيئة هي الأهم"', words: ['Ich', 'bin', 'der', 'festen', 'Überzeugung,', 'dass', 'die', 'Umwelt', 'das', 'Wichtigste', 'ist'], answer: 'Ich bin der festen Überzeugung, dass die Umwelt das Wichtigste ist' },
           { id: 'b2-11-q17', type: 'speaking', question: 'قل: "من ناحية أخرى، هذا غالٍ"', answer: 'Andererseits ist das teuer' },
           { id: 'b2-11-q18', type: 'fill-blank', question: 'استمع: "___ kann man sagen, dass..." (zusammenfassend)', audioPrompt: 'Zusammenfassend kann man sagen, dass...', answer: 'Zusammenfassend', hint: 'في الخاتمة' },
-          { id: 'b2-11-q19', type: 'multiple-choice', question: 'في كتابة Goethe B2، طول التعليق:', options: ['50 كلمة', '150 كلمة', '500 كلمة', '1000 كلمة'], answer: '150 كلمة' },
+          { id: 'b2-11-q19', type: 'multiple-choice', question: 'في كتابة Goethe B2، كم ينبغي أن يكون طول مشاركة المنتدى (تقريباً)؟', options: ['50 كلمة', '150 كلمة', '500 كلمة', '1000 كلمة'], answer: '150 كلمة' },
           { id: 'b2-11-q20', type: 'drag-drop', question: 'رتّب: "علاوة على ذلك، يقدّم هذا فرصاً جديدة"', words: ['Darüber', 'hinaus', 'bietet', 'das', 'neue', 'Möglichkeiten'], answer: 'Darüber hinaus bietet das neue Möglichkeiten' },
         ],
       },
@@ -1278,7 +1278,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
 
 بنية امتحان B2 نفسها تستحق فهماً استراتيجياً: Lesen (65 دقيقة، خمسة نصوص متفاوتة الصعوبة تتطلب سرعة قراءة وفهم إجمالي أكثر من فهم كل كلمة)، Hören (40 دقيقة تشمل حوارات ونشرات إخبارية تحاكي الواقع)، Schreiben (75 دقيقة لكتابة منشور منتدى وإيميل رسمي، وهنا بالضبط تُستثمر قواعد Nominalstil وPassiv وKonnektoren التي راجعناها)، وأخيراً Sprechen (15 دقيقة تشمل عرضاً قصيراً ثم نقاشاً تفاعلياً).
 
-أهم نصيحة عملية في هذه المرحلة ليست قاعدة نحوية بل عادة يومية: التعرض المستمر للغة الأصلية الحقيقية، سواء بقراءة عشر دقائق من صحيفة مثل Die Zeit أو الاستماع لنشرة Tagesschau، لأن هذا يدرّب أذنك وعينك على وتيرة الجملة الألمانية الرسمية بشكل لا يستطيع أي تمرين مدرسي أن يعوّضه. وتذكّر أن B2 هو الحد الأدنى المقبول عملياً للعمل والدراسة الجامعية في ألمانيا، بينما C1 يبقى ضرورياً للمهن الأكاديمية والطبية والتخصصات التي تتطلب دقة لغوية أعلى.`,
+أهم نصيحة عملية في هذه المرحلة ليست قاعدة نحوية بل عادة يومية: التعرض المستمر للغة الأصلية الحقيقية، سواء بقراءة عشر دقائق من صحيفة مثل Die Zeit أو الاستماع لنشرة Tagesschau، لأن هذا يدرّب أذنك وعينك على وتيرة الجملة الألمانية الرسمية بشكل لا يستطيع أي تمرين مدرسي أن يعوّضه. وتذكّر أن B2 يكفي لكثير من الوظائف في ألمانيا وهو المستوى المطلوب عادةً في التمريض، بينما تتطلب الدراسة باللغة الألمانية عادةً C1 (مثلاً DSH-2 أو TestDaF 4)؛ وبـ B2 تمنح الجامعات في أحسن الأحوال قبولاً مشروطاً عادةً. أما الأطباء فيحتاجون إلى ألمانية عامة بمستوى B2 بالإضافة إلى امتحان لغة طبية بمستوى C1.`,
         tables: [
           {
             title: 'ملخص أهم القواعد',
@@ -1309,7 +1309,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
           'Sie ist stolz auf ihre Leistung. — هي فخورة بإنجازها.',
           'Meiner Meinung nach ist Bildung der Schlüssel. — في رأيي، التعليم هو المفتاح.',
         ],
-        tip: 'بعد B2، تستطيع العمل والدراسة الجامعية في ألمانيا. C1 هو المستوى المطلوب للوظائف الأكاديمية والطبية.',
+        tip: 'B2 يفتح الباب أمام كثير من الوظائف في ألمانيا وهو المستوى المطلوب عادةً في التمريض. أما الدراسة باللغة الألمانية فتطلب لها الجامعات عادةً C1 (مثلاً DSH-2 أو TestDaF 4). ويحتاج الأطباء إلى B2 بالإضافة إلى امتحان لغة طبية بمستوى C1. تحقق دائماً من شروط جامعتك أو الجهة المختصة.',
       },
       vocabulary: [
         { german: 'die Prüfung', arabic: 'الامتحان', plural: 'die Prüfungen', type: 'noun', gender: 'die' },
@@ -1368,7 +1368,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
           { id: 'b2-12-q16', type: 'drag-drop', question: 'رتّب: "نجحت في B2 لأنني تدرّبت بانتظام"', words: ['Ich', 'habe', 'B2', 'bestanden,', 'weil', 'ich', 'regelmäßig', 'geübt', 'habe'], answer: 'Ich habe B2 bestanden, weil ich regelmäßig geübt habe' },
           { id: 'b2-12-q17', type: 'speaking', question: 'قل: "أنا فخور بمستواي في الألمانية"', answer: 'Ich bin stolz auf mein Deutsch-Niveau' },
           { id: 'b2-12-q18', type: 'fill-blank', question: 'استمع: "Mein Wortschatz ___ sich täglich." (يتوسع)', audioPrompt: 'Mein Wortschatz erweitert sich täglich.', answer: 'erweitert', hint: 'sich erweitern' },
-          { id: 'b2-12-q19', type: 'multiple-choice', question: 'المستوى B2 يكفي لـ:', options: ['زيارة قصيرة فقط', 'الدراسة الجامعية والعمل', 'الترجمة الفورية', 'الحاضرات الأكاديمية المعقدة'], answer: 'الدراسة الجامعية والعمل' },
+          { id: 'b2-12-q19', type: 'multiple-choice', question: 'المستوى B2 يكفي لـ:', options: ['زيارة قصيرة فقط', 'كثير من الوظائف، مثلاً في التمريض', 'الترجمة الفورية', 'الحاضرات الأكاديمية المعقدة'], answer: 'كثير من الوظائف، مثلاً في التمريض' },
           { id: 'b2-12-q20', type: 'drag-drop', question: 'رتّب: "تهانينا، لقد أنجزت B2"', words: ['Glückwunsch!', 'Du', 'hast', 'B2', 'geschafft'], answer: 'Glückwunsch! Du hast B2 geschafft' },
         ],
       },
@@ -1382,7 +1382,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
       order: 13,
       grammar: {
         title: 'Konjunktiv I لنقل أقوال الآخرين بحياد + متى نلجأ لـ Konjunktiv II',
-        content: `Konjunktiv I صيغة فعل خاصة لا وجود لمقابل مباشر لها في العربية، ووظيفتها الأساسية هي نقل كلام شخص آخر دون أن يتحمّل الناقل مسؤولية صحته أو كذبه. حين تقول بالعربية "الوزير قال إنه لا وقت لديه"، فإن أداة "إنّ" وحدها لا تميّز بين نقلك المحايد لكلامه وتبنّيك الشخصي له. الألمانية الرسمية، خصوصاً لغة الصحافة والتقارير والأخبار، تحل هذا الغموض عبر صيغة فعل مختلفة تماماً عن indikativ، فتقول Er sagt, er habe keine Zeit بدل er hat، وبذلك يعرف القارئ فوراً أن هذا كلام منقول حرفياً عن الوزير، وأن الصحيفة لا تؤكده ولا تنفيه، بل تنقله فقط. هذا الحياد هو بالضبط ما يميز الأسلوب الصحفي الألماني عن الأسلوب الإخباري الذي قد نعرفه، ولهذا فإن Konjunktiv I شبه غائب عن الكلام اليومي، لكنه حاضر بقوة في كل نشرة أخبار وكل تقرير رسمي.\n\nمن الناحية الميكانيكية، يُبنى Konjunktiv I من جذع الفعل مضافاً إليه نهايات ثابتة عبر جميع الأفعال تقريباً: -e لـ ich وer/sie/es، -est لـ du، -en لـ wir وsie/Sie، -et لـ ihr، وهذا ما يجعله منتظماً بشكل يفوق حتى الفعل sein نفسه، إذ نجد ich sei، du seist، er sei، وهي أشكال خاصة يجب حفظها. أما في الأزمنة الأخرى، فإن الحاضر يُصرَّف كما ذُكر، والماضي يُبنى بمساعد habe أو sei زائد التصريف الثالث (sie habe das gesagt)، والمستقبل يُبنى بـ werde زائد المصدر (er werde kommen)، تماماً كما تُبنى هذه الأزمنة في Indikativ لكن بمساعد في صيغة Konjunktiv I.\n\nهنا تكمن أدق نقطة في الدرس كله: حين يتطابق تصريف Konjunktiv I صدفة مع Indikativ العادي، كما يحدث كثيراً مع ich وwir وsie/Sie (مثل sie sagen التي تبقى sie sagen في كلا الصيغتين)، يصبح الشكل عديم الفائدة لأنه لا يميز شيئاً، فيلجأ الألمان حينها إلى Konjunktiv II كبديل، إما بصيغته البسيطة إن وُجدت (sagten) أو بصيغة würde + مصدر (sie würden sagen). هذا التبديل ليس اختيارياً بل إلزامياً كلما حدث التطابق، وهو تحديداً ما يجعل الأفعال بصيغة ich وwir تظهر غالباً بـ Konjunktiv II (hätte بدل habe) بدل Konjunktiv I في الاستعمال الفعلي.\n\nالخطأ الأشيع عند الناطقين بالعربية هو محاولة استعمال dass مع Konjunktiv I معاً، فيكتبون Er sagt, dass er habe keine Zeit، بينما القاعدة الرسمية تقتضي حذف dass تماماً عند استعمال Konjunktiv I والإبقاء على ترتيب الجملة الرئيسية العادي (الفعل في المرتبة الثانية): Er sagt, er habe keine Zeit. وإذا أراد المتكلم الإبقاء على dass لأي سبب، فعليه العودة إلى ترتيب الجملة الفرعية بدفع الفعل إلى النهاية: Er sagt, dass er keine Zeit habe.`,
+        content: `Konjunktiv I صيغة فعل خاصة لا وجود لمقابل مباشر لها في العربية، ووظيفتها الأساسية هي نقل كلام شخص آخر دون أن يتحمّل الناقل مسؤولية صحته أو كذبه. حين تقول بالعربية "الوزير قال إنه لا وقت لديه"، فإن أداة "إنّ" وحدها لا تميّز بين نقلك المحايد لكلامه وتبنّيك الشخصي له. الألمانية الرسمية، خصوصاً لغة الصحافة والتقارير والأخبار، تحل هذا الغموض عبر صيغة فعل مختلفة تماماً عن indikativ، فتقول Er sagt, er habe keine Zeit بدل er hat، وبذلك يعرف القارئ فوراً أن هذا كلام منقول حرفياً عن الوزير، وأن الصحيفة لا تؤكده ولا تنفيه، بل تنقله فقط. هذا الحياد هو بالضبط ما يميز الأسلوب الصحفي الألماني عن الأسلوب الإخباري الذي قد نعرفه، ولهذا فإن Konjunktiv I شبه غائب عن الكلام اليومي، لكنه حاضر بقوة في كل نشرة أخبار وكل تقرير رسمي.\n\nمن الناحية الميكانيكية، يُبنى Konjunktiv I من جذع الفعل مضافاً إليه نهايات ثابتة عبر جميع الأفعال تقريباً: -e لـ ich وer/sie/es، -est لـ du، -en لـ wir وsie/Sie، -et لـ ihr، وهذا ما يجعله منتظماً بشكل يفوق حتى الفعل sein نفسه، إذ نجد ich sei، du seist، er sei، وهي أشكال خاصة يجب حفظها. أما في الأزمنة الأخرى، فإن الحاضر يُصرَّف كما ذُكر، والماضي يُبنى بمساعد habe أو sei زائد التصريف الثالث (sie habe das gesagt)، والمستقبل يُبنى بـ werde زائد المصدر (er werde kommen)، تماماً كما تُبنى هذه الأزمنة في Indikativ لكن بمساعد في صيغة Konjunktiv I.\n\nهنا تكمن أدق نقطة في الدرس كله: حين يتطابق تصريف Konjunktiv I صدفة مع Indikativ العادي، كما يحدث كثيراً مع ich وwir وsie/Sie (مثل sie sagen التي تبقى sie sagen في كلا الصيغتين)، يصبح الشكل عديم الفائدة لأنه لا يميز شيئاً، فيلجأ الألمان حينها إلى Konjunktiv II كبديل، إما بصيغته البسيطة إن وُجدت (sagten) أو بصيغة würde + مصدر (sie würden sagen). هذا التبديل ليس اختيارياً بل إلزامياً كلما حدث التطابق، وهو تحديداً ما يجعل الأفعال بصيغة ich وwir تظهر غالباً بـ Konjunktiv II (hätte بدل habe) بدل Konjunktiv I في الاستعمال الفعلي.\n\nالخطأ الأشيع هو الخلط بين ترتيبين للكلمات، فيكتبون Er sagt, dass er habe keine Zeit. إن Konjunktiv I صحيحة مع dass وبدونها، لكن مكان الفعل يتغير. بدون dass تحتفظ الجملة بترتيب الجملة الرئيسية (الفعل في المرتبة الثانية): Er sagt, er habe keine Zeit. ومع dass يذهب الفعل إلى النهاية: Er sagt, dass er keine Zeit habe.`,
         tables: [
           { title: 'Konjunktiv I — تصريف الأفعال الشائعة', headers: ['Pronomen', 'sein', 'haben', 'sagen', 'kommen'], rows: [
             { cells: ['ich', 'sei', 'habe', 'sage', 'komme'] },
@@ -1391,7 +1391,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
             { cells: ['wir', 'seien', 'haben', 'sagen', 'kommen'] },
             { cells: ['ihr', 'seiet', 'habet', 'saget', 'kommet'] },
             { cells: ['sie/Sie', 'seien', 'haben', 'sagen', 'kommen'] },
-          ], theme: 'conjugation', note: 'sein هو الوحيد المنتظم تماماً في Konj. I. الباقي يضيف -e- على الجذر.' },
+          ], theme: 'conjugation', note: 'sein هو الفعل الوحيد غير المنتظم في Konj. I (ich sei, er sei، بدون -e). كل الأفعال الأخرى تضيف النهايات -e, -est, -e, -en, -et, -en إلى الجذر.' },
           { title: 'متى نلجأ لـ Konjunktiv II', headers: ['الحالة', 'مثال', 'السبب'], rows: [
             { cells: ['Konj.I = Indikativ', 'sie sagen → sie sagen', 'لا فرق — استبدله بـ würde + Inf'] },
             { cells: ['البديل', 'sie würden sagen', 'يحلّ الالتباس'] },
@@ -1404,21 +1404,21 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
           ], theme: 'default', note: 'الماضي في Konj. I يستعمل دائماً Perfekt (haben/sein + Partizip).' },
         ],
         rules: [
-          { rule: 'في الكلام غير المباشر الرسمي، استعمل Konj. I دون "dass"؛ ترتيب الكلمات يبقى كالجملة العادية.', example: 'Er sagt, er habe Zeit. (وليس Er sagt, dass er habe Zeit.)', translation: 'يقول إنه لديه وقت.' },
+          { rule: 'في الكلام غير المباشر الرسمي، تُستعمل Konj. I غالباً دون "dass"؛ وعندها يبقى ترتيب الكلمات كالجملة العادية. ومع "dass" يذهب الفعل إلى النهاية.', example: 'Er sagt, er habe Zeit. / Er sagt, dass er Zeit habe. (وليس Er sagt, dass er habe Zeit.)', translation: 'يقول إنه لديه وقت.' },
           { rule: 'إذا تطابقت Konj. I مع Indikativ، استبدلها بـ Konj. II (würde + Inf أو forme einfach).', example: 'sie sagen → sie würden sagen / sie sagten', translation: 'يقولون.' },
           { rule: 'اقتصر استعمال Konj. I على الصحافة، التقارير، الكتابة الأكاديمية، والامتحانات الرسمية.', example: 'In den Nachrichten: "Der Präsident habe das nicht gewusst."', translation: 'في الأخبار: الرئيس قال إنه لم يكن يعلم.' },
-          { rule: 'صيغة sei/seien في Konj. I تُستعمل أيضاً في تعليمات وصفات الطعام: "Man nehme..."', example: 'Man nehme drei Eier.', translation: 'يؤخذ ثلاث بيضات. (وصفة)' },
+          { rule: 'تُستعمل Konj. I أيضاً في تعليمات وصفات الطعام: "Man nehme..."', example: 'Man nehme drei Eier.', translation: 'يؤخذ ثلاث بيضات. (وصفة)' },
         ],
         examples: [
           'Der Politiker sagt, er sei unschuldig. — السياسي يقول إنه بريء.',
           'Sie behauptet, sie habe nichts davon gewusst. — تدّعي أنها لم تكن تعلم.',
-          'Die Forscher berichten, die Inflation nehme zu. — وفقاً للدراسة، التضخم يتزايد.',
+          'Die Forscher berichten, die Inflation nehme zu. — يفيد الباحثون بأن التضخم يتزايد.',
           'Der Arzt erklärt, der Patient brauche mehr Ruhe. — الطبيب يوضّح أن المريض يحتاج راحة أكثر.',
           'Er fragt, ob sie kommen werde. — يسأل ما إذا كانت ستأتي.',
           'Die Zeitung berichtet, der Minister habe das Land verlassen. — الصحيفة تذكر أن الوزير غادر البلد.',
           'Man sagt, das Wetter werde besser. — يُقال إن الطقس سيتحسّن.',
         ],
-        tip: 'اختبار B2 يختبر بالأخص نقل الأخبار من المباشر إلى Konj. I. تدرّب 10 جمل يومياً من الجرائد الألمانية: حوّل "ich sage" إلى "er sagt, er sage". خلال أسبوعين تتقن البنية.',
+        tip: 'في مستوى B2 تحتاج أساساً إلى التعرف على Konj. I في الأخبار والتقارير. للتدرب، خذ قولاً مباشراً من جريدة ألمانية وانقله: "Ich habe keine Zeit." تصبح Er sagt, er habe keine Zeit.',
       },
       vocabulary: [
         { german: 'sagen', arabic: 'يقول', example: 'Er sagt, er habe Zeit.', exampleArabic: 'يقول إن لديه وقتاً.', type: 'verb' },
@@ -1453,7 +1453,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
         { german: 'kontrovers', arabic: 'مثير للجدل', example: 'Eine kontroverse Behauptung.', exampleArabic: 'ادعاء مثير للجدل.', type: 'adjective' },
         { german: 'glaubwürdig', arabic: 'موثوق', example: 'Eine glaubwürdige Quelle.', exampleArabic: 'مصدر موثوق.', type: 'adjective' },
         { german: 'der Sprecher', arabic: 'المتحدّث', plural: 'die Sprecher', example: 'Der Sprecher äußerte sich.', exampleArabic: 'تحدّث المتحدّث.', type: 'noun', gender: 'der' },
-        { german: 'die Äußerung', arabic: 'التصريح', plural: 'die Äußerungen', example: 'Seine Äußerung ist umstritten.', exampleArabic: 'تصريح مهم.', type: 'noun', gender: 'die' },
+        { german: 'die Äußerung', arabic: 'الملاحظة، التعليق', plural: 'die Äußerungen', example: 'Seine Äußerung ist umstritten.', exampleArabic: 'ملاحظته مثيرة للجدل.', type: 'noun', gender: 'die' },
         { german: 'die Pressekonferenz', arabic: 'المؤتمر الصحفي', plural: 'die Pressekonferenzen', example: 'Die Pressekonferenz beginnt.', exampleArabic: 'يبدأ المؤتمر.', type: 'noun', gender: 'die' },
         { german: 'die Stellungnahme', arabic: 'الموقف الرسمي', plural: 'die Stellungnahmen', example: 'Eine offizielle Stellungnahme.', exampleArabic: 'موقف رسمي.', type: 'noun', gender: 'die' },
       ],
@@ -1489,7 +1489,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
           { type: 'multiple-choice', id: 'b2-13-q17', question: 'متى نلجأ لـ würde + Inf؟', options: ['دائماً', 'حين Konj. I = Indikativ', 'مع haben فقط', 'في الكلام اليومي'], answer: 'حين Konj. I = Indikativ' },
           { type: 'speaking', id: 'b2-13-q18', question: 'قل بـ Konj. I: "السياسي يقول إنه بريء"', answer: 'Der Politiker sagt, er sei unschuldig' },
           { type: 'fill-blank', id: 'b2-13-q19', question: '"Der Minister erklärt, die Arbeitslosigkeit ___ zu." (zunehmen Konj. I)', answer: 'nehme', hint: 'zunehmen → nehme...zu' },
-          { type: 'multiple-choice', id: 'b2-13-q20', question: 'صيغة sei في jussive (وصفة طعام):', options: ['اقتراح', 'وصف', '"يؤخذ..."', 'سؤال'], answer: '"يؤخذ..."' },
+          { type: 'multiple-choice', id: 'b2-13-q20', question: 'ماذا تعبّر Konj. I في وصفة "Man nehme drei Eier"؟', options: ['كلام منقول', 'حدث في الماضي', 'تعليمة ("خذ ثلاث بيضات")', 'سؤال'], answer: 'تعليمة ("خذ ثلاث بيضات")' },
         ],
       },
     },
@@ -1502,13 +1502,13 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
       order: 14,
       grammar: {
         title: 'doch, halt, eben, ja, mal, denn, wohl — كيف تجعل كلامك ألمانياً حقيقياً',
-        content: `توجد في اللغة الألمانية طبقة كاملة من الكلام لا تُدرَّس عادة بشكل صريح في الكتب المدرسية: كلمات قصيرة جداً، لا تُصرَّف ولا تتغيّر شكلاً، ولا تحمل معنى معجمياً ثابتاً يمكن ترجمته بكلمة واحدة، لكنها تحمل قدراً كبيراً من المعنى العاطفي والتواصلي. هذه الكلمات تسمى Modalpartikeln (أو Abtönungspartikeln)، ومنها doch وhalt وeben وja وmal وdenn وwohl. وظيفتها ليست نقل معلومة جديدة، بل تلوين الجملة بموقف المتكلم منها: هل هو متفاجئ، متسامح مع الأمر الواقع، متلطف في طلبه، فضولي، متأكد، أم مجرد متخمّن.\n\nهذا هو بالضبط الفارق بين متعلّم يتقن القواعد وينتج جملاً صحيحة لكنها تبدو مترجمة حرفياً، وبين متحدث يبدو طبيعياً. فجملة Komm her صحيحة نحوياً لكنها أمر جاف يكاد يكون فظاً، أما Komm mal her فهي نفس الأمر لكن بنبرة ودّية غير رسمية، لأن mal هنا يخفّف من حدّة الأمر ويجعله أقرب إلى اقتراح لطيف.\n\nمن حيث الآلية، تُوضَع هذه الأدوات عادة بعد الفعل المصرَّف مباشرة أو بعد الضمير الفاعل إن وُجد، ولا تُنطَق بنبرة قوية، ولا تُترجم كلمة بكلمة إلى العربية غالباً، بل يُعبَّر عن أثرها بنبرة الصوت أو بعبارة مساعدة مثل يا ترى أو بصراحة أو على كل حال. فـ denn في السؤال Was machst du denn hier لا تضيف معلومة، بل تحوّل السؤال من استجواب بارد إلى استفسار فضولي ودود. وdoch في Das ist doch klar تفيد التذكير بشيء يُفترض أنه معروف مسبقاً، أي أشبه بقولنا ألا تعلم أن هذا واضح.\n\nفي العربية لا يوجد مقابل بنيوي لهذه الفئة الصرفية، وأقرب ما نملكه هو أدوات وتعابير متفرقة مثل بل، يا ترى، فعلاً، على أي حال، أو نبرة الصوت وحدها، ولهذا يميل متعلّمو الألمانية من متحدثي العربية إما إلى إغفال هذه الكلمات كلياً فتبدو جملهم رسمية جافة، وإما إلى استعمال doch في كل موضع لأنها الأشهر بينهم، بينما لكل أداة سياقها الخاص الذي لا يقبل التبادل. والخطأ الأكثر شيوعاً هو حشو أكثر من Modalpartikel واحدة في نفس الجملة القصيرة ظناً أن ذلك يزيدها طبيعية، بينما النتيجة جملة مثقلة تبدو مصطنعة؛ الأفضل عند البداية هو إتقان أداة واحدة في سياق واحد بدقة تامة قبل الانتقال إلى غيرها.`,
+        content: `توجد في اللغة الألمانية طبقة كاملة من الكلام لا تُدرَّس عادة بشكل صريح في الكتب المدرسية: كلمات قصيرة جداً، لا تُصرَّف ولا تتغيّر شكلاً، ولا تحمل معنى معجمياً ثابتاً يمكن ترجمته بكلمة واحدة، لكنها تحمل قدراً كبيراً من المعنى العاطفي والتواصلي. هذه الكلمات تسمى Modalpartikeln (أو Abtönungspartikeln)، ومنها doch وhalt وeben وja وmal وdenn وwohl. وظيفتها ليست نقل معلومة جديدة، بل تلوين الجملة بموقف المتكلم منها: هل هو متفاجئ، متسامح مع الأمر الواقع، متلطف في طلبه، فضولي، متأكد، أم مجرد متخمّن.\n\nهذا هو بالضبط الفارق بين متعلّم يتقن القواعد وينتج جملاً صحيحة لكنها تبدو مترجمة حرفياً، وبين متحدث يبدو طبيعياً. فجملة Komm her صحيحة نحوياً لكنها أمر جاف يكاد يكون فظاً، أما Komm mal her فهي نفس الأمر لكن بنبرة ودّية غير رسمية، لأن mal هنا يخفّف من حدّة الأمر ويجعله أقرب إلى اقتراح لطيف.\n\nمن حيث الآلية، تُوضَع هذه الأدوات عادة بعد الفعل المصرَّف مباشرة أو بعد الضمير الفاعل إن وُجد، ولا تُنطَق بنبرة قوية، ولا تُترجم كلمة بكلمة إلى العربية غالباً، بل يُعبَّر عن أثرها بنبرة الصوت أو بعبارة مساعدة مثل يا ترى أو بصراحة أو على كل حال. فـ denn في السؤال Was machst du denn hier لا تضيف معلومة، بل تحوّل السؤال من استجواب بارد إلى استفسار فضولي ودود. وdoch في Das ist doch klar تفيد التذكير بشيء يُفترض أنه معروف مسبقاً، أي أشبه بقولنا ألا تعلم أن هذا واضح.\n\nفي العربية لا يوجد مقابل بنيوي لهذه الفئة الصرفية، وأقرب ما نملكه هو أدوات وتعابير متفرقة مثل بل، يا ترى، فعلاً، على أي حال، أو نبرة الصوت وحدها، ولهذا يميل متعلّمو الألمانية من متحدثي العربية إما إلى إغفال هذه الكلمات كلياً فتبدو جملهم رسمية جافة، وإما إلى استعمال doch في كل موضع لأنها الأشهر بينهم، بينما لكل أداة سياقها الخاص الذي لا يقبل التبادل. وبعض الأزواج ثابتة وتبدو طبيعية، مثل doch mal (Komm doch mal!) أو denn eigentlich، أما حشو أدوات أخرى عشوائياً في جملة قصيرة فيجعلها مثقلة ومصطنعة؛ الأفضل عند البداية هو إتقان أداة واحدة في سياق واحد بدقة تامة قبل الانتقال إلى غيرها.`,
         tables: [
           { title: 'الـ Modalpartikeln الأساسية + استعمالها', headers: ['الكلمة', 'الاستعمال الرئيسي', 'مثال', 'الترجمة'], rows: [
-            { cells: ['doch', 'استغراب / إصرار', 'Das ist doch klar!', 'لكن هذا واضح!'] },
+            { cells: ['doch', 'تذكير / اعتراض / إصرار', 'Das ist doch klar!', 'لكن هذا واضح!'] },
             { cells: ['halt', 'تسليم بالأمر', 'Das ist halt so.', 'هكذا هي الأمور.'] },
-            { cells: ['eben', 'تأكيد بديهي', 'Das ist eben das Problem.', 'هذه بالضبط المشكلة.'] },
-            { cells: ['ja', 'تأكيد معلوم', 'Du weißt ja, dass...', 'كما تعلم...'] },
+            { cells: ['eben', 'تأكيد بديهي / استسلام للأمر الواقع', 'Das ist eben das Problem.', 'هذه بالضبط المشكلة.'] },
+            { cells: ['ja', 'تأكيد معلوم؛ استغراب (Das ist ja toll!)', 'Du weißt ja, dass...', 'كما تعلم...'] },
             { cells: ['mal', 'تلطيف الأمر', 'Komm mal her!', 'تعالَ من فضلك.'] },
             { cells: ['denn', 'فضول في السؤال', 'Wo bist du denn?', 'أين أنت يا ترى؟'] },
             { cells: ['wohl', 'تخمين', 'Er ist wohl zu Hause.', 'هو على الأرجح بالبيت.'] },
@@ -1522,9 +1522,9 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
           ], theme: 'default', note: 'بدون Modalpartikel، الكلام صحيح لكن "بارد" — كأنك تقرأ تعليمات.' },
         ],
         rules: [
-          { rule: 'احفظ كل Modalpartikel مع موقف واحد فقط في البداية. doch = استغراب، mal = تلطيف، denn = فضول.', example: 'Komm mal! / Das geht doch nicht!', translation: 'تعالَ! / لكن هذا لا يصح!' },
-          { rule: 'في السؤال، استعمل denn — يجعله أقل تحقيقاً، أكثر فضولاً.', example: 'Wie heißt du denn? (وليس Wie heißt du?)', translation: 'ما اسمك يا ترى؟' },
-          { rule: 'mal ينعّم الأوامر — استعمله دائماً عند الطلبات.', example: 'Schau mal! / Hör mal zu!', translation: 'انظر! / استمع!' },
+          { rule: 'احفظ كل Modalpartikel مع موقف واحد فقط في البداية. doch = إصرار، mal = تلطيف، denn = فضول.', example: 'Komm mal! / Das geht doch nicht!', translation: 'تعالَ! / لكن هذا لا يصح!' },
+          { rule: 'في السؤال، استعمل denn — يجعله أقل تحقيقاً، أكثر فضولاً.', example: 'Wie heißt du denn? (Wie heißt du? صحيحة أيضاً، لكنها أكثر حياداً)', translation: 'ما اسمك يا ترى؟' },
+          { rule: 'mal ينعّم الأوامر — استعمله في الطلبات الودية غير الرسمية.', example: 'Schau mal! / Hör mal zu!', translation: 'انظر! / استمع!' },
           { rule: 'doch تجيب بـ "بل" على سؤال نفي: "Du kommst nicht?" — "Doch, ich komme."', example: 'Hast du keine Zeit? — Doch, ich habe Zeit!', translation: 'ألا لديك وقت؟ — بل لدي وقت!' },
         ],
         examples: [
@@ -1538,7 +1538,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
           'Hör mal, ich muss dir was sagen. — اسمع، لازم أقولك شيء.',
           'Was hast du nur getan? — ماذا فعلت بالضبط؟',
         ],
-        tip: 'لا تحاول استعمال كلها دفعة واحدة. اختر 3 (مثلاً mal/denn/doch) واستعملها أسبوعاً كاملاً في كل جملة. ثم أضِف 3 أخرى. خلال شهر تتكلّم مثل ناطق.',
+        tip: 'لا تحاول استعمالها كلها دفعة واحدة. اختر 3 (مثلاً mal/denn/doch)، وانتبه لسماعها هذا الأسبوع واستعمل كل واحدة حيث تناسب. ثم أضِف 3 أخرى. خطوة بخطوة ستبدو ألمانيتك أكثر طبيعية.',
       },
       vocabulary: [
         { german: 'doch', arabic: 'لكن / بل', example: 'Das ist doch klar!', exampleArabic: 'لكن هذا واضح!', type: 'adverb' },
@@ -1581,13 +1581,13 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
         questions: [
           { type: 'fill-blank', id: 'b2-14-q1', question: 'تلطيف الأمر: "Komm ___ her!"', answer: 'mal', hint: 'mal = تلطيف الطلبات' },
           { type: 'multiple-choice', id: 'b2-14-q2', question: 'في سؤال للفضول: "Was machst du ___ hier?"', options: ['mal', 'doch', 'denn', 'halt'], answer: 'denn' },
-          { type: 'fill-blank', id: 'b2-14-q3', question: 'استغراب: "Das ist ___ unmöglich!"', answer: 'doch', hint: 'doch = استغراب/إصرار' },
+          { type: 'fill-blank', id: 'b2-14-q3', question: 'أنت تعترض على شخص: "Das ist ___ unmöglich!"', answer: 'doch', hint: 'doch = اعتراض / إصرار' },
           { type: 'multiple-choice', id: 'b2-14-q4', question: 'تخمين: "Er ist ___ zu Hause."', options: ['mal', 'wohl', 'doch', 'eben'], answer: 'wohl' },
           { type: 'fill-blank', id: 'b2-14-q5', question: 'تسليم: "Das ist ___ so im Leben."', answer: 'eben', hint: 'eben = هكذا هي/تسليم' },
           { type: 'matching', id: 'b2-14-q6', question: 'اربط Modalpartikel باستعمالها:', pairs: [
             { left: 'mal', right: 'تلطيف' },
             { left: 'denn', right: 'فضول في السؤال' },
-            { left: 'doch', right: 'استغراب' },
+            { left: 'doch', right: 'إصرار / اعتراض' },
             { left: 'wohl', right: 'تخمين' },
             { left: 'eben', right: 'تسليم' },
             { left: 'ja', right: 'كما تعلم' },
@@ -1606,7 +1606,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
             { left: 'Er ist wohl da.', right: 'تخمين' },
           ], answer: 'matched' },
           { type: 'drag-drop', id: 'b2-14-q15', question: 'رتّب (مع تخمين): "هو على الأرجح في البيت"', words: ['Er', 'ist', 'wohl', 'zu', 'Hause'], answer: 'Er ist wohl zu Hause' },
-          { type: 'fill-blank', id: 'b2-14-q16', question: 'استمع: "Das ist ___ unmöglich!" (لكن — استغراب)', audioPrompt: 'Das ist doch unmöglich!', answer: 'doch', hint: 'doch = استغراب' },
+          { type: 'fill-blank', id: 'b2-14-q16', question: 'استمع: "Das ist ___ unmöglich!" (لكن — إصرار)', audioPrompt: 'Das ist doch unmöglich!', answer: 'doch', hint: 'doch = إصرار' },
           { type: 'multiple-choice', id: 'b2-14-q17', question: 'في الجملة: "Hast du etwa kein Geld?"', options: ['طلب', 'استغراب/استنكار', 'تأكيد', 'إخبار'], answer: 'استغراب/استنكار' },
           { type: 'speaking', id: 'b2-14-q18', question: 'قل (مع تسليم): "هكذا هي الحياة"', answer: 'Das ist halt so im Leben' },
           { type: 'fill-blank', id: 'b2-14-q19', question: 'إجابة على سؤال نفي: "Du kommst nicht?" — "___, ich komme!"', answer: 'Doch', hint: 'Doch = بل (نفي للنفي)' },
@@ -1623,10 +1623,10 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
       order: 15,
       grammar: {
         title: 'الكلمات المركّبة (Komposita) + اللواحق -keit/-heit/-ung + البادئات ver-/ent-/be-/zer-',
-        content: `تشتهر اللغة الألمانية بقدرتها على توليد كلمات جديدة عملياً بلا حدود، دون اللجوء غالباً إلى الاستعارة من لغات أخرى، وذلك عبر آليتين رئيسيتين: التركيب (Komposition) الذي يلصق كلمتين مستقلتين أو أكثر لتكوين كلمة واحدة جديدة، والاشتقاق (Derivation) عبر إضافة لواحق (Suffixe) أو بادئات (Präfixe) إلى جذر موجود. إتقان هاتين الآليتين يفتح الباب لفهم آلاف الكلمات المركّبة أو المشتقّة دون الحاجة إلى حفظها فرداً فرداً، لأن معناها ينبني من مكوّناتها بمنطق يمكن تفكيكه بسهولة.\n\nفي التركيب، القاعدة الحاسمة هي أن الكلمة الأخيرة في السلسلة هي التي تحدّد الجنس النحوي والمعنى الأساسي للكلمة المركّبة بأكملها، بينما الكلمات التي قبلها تلعب دور الصفة أو التخصيص. فـ der Schlüssel (المفتاح) حين يُلصَق بـ die Tür (الباب) لا يعطينا باب المفتاح بل der Türschlüssel، أي مفتاح خاص بالباب، ويأخذ جنس Schlüssel المذكر لأنه الكلمة الأخيرة. هذا يعني أن أفضل استراتيجية لفهم كلمة ألمانية طويلة غير مألوفة هي قراءتها من اليمين إلى اليسار: تُحدَّد أولاً الكلمة الأساسية في آخر السلسلة، ثم تُضاف إليها المعاني التخصيصية للكلمات التي تسبقها تدريجياً، حتى الكلمات المهيبة الطول مثل Lebensversicherungsgesellschaft تتفكك بسهولة إلى Gesellschaft بمعنى شركة، تُخصَّص بـ Versicherung بمعنى تأمين، تُخصَّص بدورها بـ Leben بمعنى حياة، أي شركة تأمين على الحياة.\n\nأما الاشتقاق فيعمل بمنطق مختلف: لواحق مثل ung- وheit- وkeit- وschaft- وtion- تحوّل الأفعال أو الصفات إلى أسماء، وجميع الأسماء الناتجة عنها مؤنثة بلا استثناء تقريباً، وهذه قاعدة يمكن الاعتماد عليها بثقة عالية دون الحاجة لحفظ الجنس فرداً فرداً. أما البادئات مثل ver- وent- وbe- وzer- وer- فتُضاف إلى الأفعال لتغيّر معناها جذرياً أحياناً: kaufen بمعنى يشتري تصبح verkaufen بمعنى يبيع، وbrechen بمعنى يكسر تصبح zerbrechen بمعنى يتحطّم كلياً. وميزة عملية مهمة هي أن هذه البادئات، خلافاً للبادئات الانفصالية مثل auf- أو mit-، لا تنفصل عن الفعل ولا تأخذ ge- في صيغة Partizip II، فنقول verkauft وليس geverkauft، وهذا فرق يخلط فيه كثير من المتعلمين بين البادئات القابلة للفصل وغير القابلة له.\n\nالخطأ الشائع الآخر هو محاولة حفظ كل كلمة مركّبة كوحدة مستقلة بدل تدريب العين على تفكيكها إلى مكوناتها المألوفة، وهي مهارة تُختصر بها ساعات طويلة من حفظ المفردات، وتجعل الكلمات الطويلة مصدر ثقة بدل رهبة.`,
+        content: `تستعير اللغة الألمانية كلمات كثيرة من لغات أخرى، لكنها تشتهر أيضاً بقدرتها على توليد كلمات جديدة عملياً بلا حدود، وذلك عبر آليتين رئيسيتين: التركيب (Komposition) الذي يلصق كلمتين مستقلتين أو أكثر لتكوين كلمة واحدة جديدة، والاشتقاق (Derivation) عبر إضافة لواحق (Suffixe) أو بادئات (Präfixe) إلى جذر موجود. إتقان هاتين الآليتين يفتح الباب لفهم آلاف الكلمات المركّبة أو المشتقّة دون الحاجة إلى حفظها فرداً فرداً، لأن معناها ينبني من مكوّناتها بمنطق يمكن تفكيكه بسهولة.\n\nفي التركيب، القاعدة الحاسمة هي أن الكلمة الأخيرة في السلسلة هي التي تحدّد الجنس النحوي والمعنى الأساسي للكلمة المركّبة بأكملها، بينما الكلمات التي قبلها تلعب دور الصفة أو التخصيص. فـ der Schlüssel (المفتاح) حين يُلصَق بـ die Tür (الباب) لا يعطينا باب المفتاح بل der Türschlüssel، أي مفتاح خاص بالباب، ويأخذ جنس Schlüssel المذكر لأنه الكلمة الأخيرة. هذا يعني أن أفضل استراتيجية لفهم كلمة ألمانية طويلة غير مألوفة هي قراءتها من اليمين إلى اليسار: تُحدَّد أولاً الكلمة الأساسية في آخر السلسلة، ثم تُضاف إليها المعاني التخصيصية للكلمات التي تسبقها تدريجياً، حتى الكلمات المهيبة الطول مثل Lebensversicherungsgesellschaft تتفكك بسهولة إلى Gesellschaft بمعنى شركة، تُخصَّص بـ Versicherung بمعنى تأمين، تُخصَّص بدورها بـ Leben بمعنى حياة، أي شركة تأمين على الحياة.\n\nأما الاشتقاق فيعمل بمنطق مختلف: لواحق مثل ung- وheit- وkeit- وschaft- وtion- تحوّل الأفعال أو الصفات إلى أسماء، وجميع الأسماء الناتجة عنها مؤنثة بلا استثناء تقريباً، وهذه قاعدة يمكن الاعتماد عليها بثقة عالية دون الحاجة لحفظ الجنس فرداً فرداً. أما البادئات مثل ver- وent- وbe- وzer- وer- فتُضاف إلى الأفعال لتغيّر معناها جذرياً أحياناً: kaufen بمعنى يشتري تصبح verkaufen بمعنى يبيع، وbrechen بمعنى يكسر تصبح zerbrechen بمعنى يتحطّم كلياً. وميزة عملية مهمة هي أن هذه البادئات، خلافاً للبادئات الانفصالية مثل auf- أو mit-، لا تنفصل عن الفعل ولا تأخذ ge- في صيغة Partizip II، فنقول verkauft وليس geverkauft، وهذا فرق يخلط فيه كثير من المتعلمين بين البادئات القابلة للفصل وغير القابلة له.\n\nالخطأ الشائع الآخر هو محاولة حفظ كل كلمة مركّبة كوحدة مستقلة بدل تدريب العين على تفكيكها إلى مكوناتها المألوفة، وهي مهارة تُختصر بها ساعات طويلة من حفظ المفردات، وتجعل الكلمات الطويلة مصدر ثقة بدل رهبة.`,
         tables: [
           { title: 'اللواحق المُكوِّنة للأسماء', headers: ['اللاحقة', 'الأصل', 'مثال', 'المعنى'], rows: [
-            { cells: ['-ung', 'فعل', 'lernen → die Lernung (التعلّم)', 'فعلٌ كاسم'] },
+            { cells: ['-ung', 'فعل', 'lösen → die Lösung (الحل)', 'فعلٌ كاسم'] },
             { cells: ['-heit', 'صفة', 'frei → die Freiheit (الحرية)', 'صفة كحالة'] },
             { cells: ['-keit', 'صفة (تنتهي بـ -ig/-lich)', 'möglich → die Möglichkeit', 'صفة كحالة'] },
             { cells: ['-er', 'فعل', 'lehren → der Lehrer (المعلم)', 'الفاعل الذكر'] },
@@ -1653,8 +1653,8 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
         rules: [
           { rule: 'كل الأسماء التي تنتهي بـ -ung/-heit/-keit/-schaft/-tion/-ität **مؤنثة** (die).', example: 'die Lösung, die Schönheit, die Möglichkeit, die Universität', translation: 'الحل، الجمال، الإمكانية، الجامعة.' },
           { rule: 'البادئات ver/ent/be/zer/er/miss غير قابلة للفصل ولا تحمل ge- في Partizip II.', example: 'verkaufen → verkauft (وليس geverkauft)', translation: 'باع.' },
-          { rule: 'في Komposita، اللواحق الرابطة (-s-/-n-/-en-) تظهر أحياناً: Tageszeitung, Schweinefleisch.', example: 'der Tag + die Zeitung → die Tageszeitung', translation: 'الجريدة اليومية.' },
-          { rule: 'لا تخف من الكلمات الطويلة — قسّمها من اليمين لليسار: Lebensversicherungsgesellschaft = Gesellschaft (شركة) ← Versicherung (تأمين) ← Leben (حياة).', example: 'der Donaudampfschifffahrtskapitän', translation: 'قبطان شركة الشحن البخاري على نهر الدانوب.' },
+          { rule: 'في Komposita، تظهر أحياناً عناصر رابطة (-s-/-es-/-n-/-en-/-e-/-er-): Tageszeitung, Schweinefleisch.', example: 'der Tag + die Zeitung → die Tageszeitung', translation: 'الجريدة اليومية.' },
+          { rule: 'لا تخف من الكلمات الطويلة — قسّمها من اليمين لليسار: Lebensversicherungsgesellschaft = Gesellschaft (شركة) ← Versicherung (تأمين) ← Leben (حياة).', example: 'der Donaudampfschifffahrtskapitän', translation: 'قبطان السفينة البخارية على نهر الدانوب.' },
         ],
         examples: [
           'der Bahnhof = die Bahn + der Hof — محطة القطار.',
@@ -1699,7 +1699,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
         { german: 'der Geburtstag', arabic: 'يوم الميلاد', example: 'Mein Geburtstag ist im Mai.', exampleArabic: 'عيد ميلادي في ماي.', type: 'noun', gender: 'der', plural: 'die Geburtstage' },
         { german: 'die Handtasche', arabic: 'حقيبة اليد', example: 'Wo ist meine Handtasche?', exampleArabic: 'أين حقيبتي؟', type: 'noun', gender: 'die', plural: 'die Handtaschen' },
         { german: 'die Tageszeitung', arabic: 'الجريدة اليومية', example: 'Ich lese die Tageszeitung.', exampleArabic: 'أقرأ الجريدة اليومية.', type: 'noun', gender: 'die', plural: 'die Tageszeitungen' },
-        { german: 'die Sprachschule', arabic: 'مدرسة اللغات', example: 'Das Goethe-Institut ist eine Sprachschule.', exampleArabic: 'Goethe مدرسة لغات.', type: 'noun', gender: 'die', plural: 'die Sprachschulen' },
+        { german: 'die Sprachschule', arabic: 'مدرسة اللغات', example: 'Das Goethe-Institut ist eine Sprachschule.', exampleArabic: 'Goethe-Institut مدرسة لغات.', type: 'noun', gender: 'die', plural: 'die Sprachschulen' },
         { german: 'die Wortbildung', arabic: 'تكوين الكلمات', example: 'Wortbildung im Deutschen.', exampleArabic: 'تكوين الكلمات في الألمانية.', type: 'noun', gender: 'die' },
         { german: 'die Vorsilbe', arabic: 'البادئة', plural: 'die Vorsilben', example: 'be- ist eine Vorsilbe.', exampleArabic: 'be- بادئة.', type: 'noun', gender: 'die' },
         { german: 'die Nachsilbe', arabic: 'اللاحقة', plural: 'die Nachsilben', example: '-ung ist eine Nachsilbe.', exampleArabic: 'ung- لاحقة.', type: 'noun', gender: 'die' },
@@ -1707,7 +1707,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
       ],
       exercise: {
         questions: [
-          { type: 'fill-blank', id: 'b2-15-q1', question: 'لاحقة -ung تجعل الكلمة دائماً ___ (الجنس).', answer: 'die', hint: 'كل الأسماء بـ -ung مؤنّثة' },
+          { type: 'fill-blank', id: 'b2-15-q1', question: 'الأسماء التي تنتهي باللاحقة -ung أداتها دائماً ___ (der / die / das).', answer: 'die', hint: 'كل الأسماء بـ -ung مؤنّثة' },
           { type: 'multiple-choice', id: 'b2-15-q2', question: 'في Komposita "der Bahnhof"، الجنس يأتي من؟', options: ['الكلمة الأولى', 'الكلمة الأخيرة', 'يحدّده النحاة', 'kein Genus'], answer: 'الكلمة الأخيرة' },
           { type: 'fill-blank', id: 'b2-15-q3', question: 'البادئة لمعنى "يبيع" من kaufen هي ___-.', answer: 'ver', hint: 'verkaufen' },
           { type: 'multiple-choice', id: 'b2-15-q4', question: 'صفة → اسم بـ -keit: möglich → ?', options: ['Möglichung', 'Möglichkeit', 'Möglichheit', 'Möglichschaft'], answer: 'Möglichkeit' },
@@ -1722,7 +1722,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
           { type: 'drag-drop', id: 'b2-15-q7', question: 'كوّن: "محطة القطار في برلين"', words: ['Der', 'Bahnhof', 'ist', 'in', 'Berlin'], answer: 'Der Bahnhof ist in Berlin' },
           { type: 'speaking', id: 'b2-15-q8', question: 'قل: "أبحث عن حل" (مع كلمة Lösung)', answer: 'Ich suche eine Lösung' },
           { type: 'fill-blank', id: 'b2-15-q9', question: 'استمع: "Die ___ ist groß." (الصعوبة)', audioPrompt: 'Die Schwierigkeit ist groß.', answer: 'Schwierigkeit', hint: 'schwierig + -keit' },
-          { type: 'multiple-choice', id: 'b2-15-q10', question: 'كم مفردة الإفعال يمكن إضافة "ge-" في Partizip II؟', options: ['ver/ent/be', 'kaufen/lernen', 'الأفعال غير القابلة للفصل بـ ver/ent/be', 'كل الأفعال'], answer: 'الأفعال غير القابلة للفصل بـ ver/ent/be' },
+          { type: 'multiple-choice', id: 'b2-15-q10', question: 'كم مفردة الإفعال يمكن إضافة "ge-" في Partizip II؟', options: ['الأفعال المنفصلة auf/mit/an', 'kaufen/lernen', 'الأفعال غير القابلة للفصل بـ ver/ent/be', 'كل الأفعال'], answer: 'الأفعال غير القابلة للفصل بـ ver/ent/be' },
           { type: 'fill-blank', id: 'b2-15-q11', question: 'صفة → اسم بـ -heit: schön → die ___', answer: 'Schönheit', hint: 'schön + heit' },
           { type: 'multiple-choice', id: 'b2-15-q12', question: 'اللاحقة لاسم الفاعل المؤنث:', options: ['-er', '-in', '-tum', '-schaft'], answer: '-in' },
           { type: 'fill-blank', id: 'b2-15-q13', question: 'die Hand + der Schuh = der ___', answer: 'Handschuh', hint: 'الكلمة الأخيرة → der' },
@@ -1750,7 +1750,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
       order: 16,
       grammar: {
         title: 'wenn (شرطي) + شرط واقعي vs غير واقعي + Konjunktiv II للأماني',
-        content: `الجملة الشرطية تربط بين حدث افتراضي هو الشرط ونتيجته، وهي بنية موجودة في كل اللغات، لكن الألمانية تفرض تمييزاً صارماً بين ثلاث درجات من الواقعية لا يقابلها في العربية الفصحى نظام صرفي بنفس الدقة، إذ نعتمد غالباً على السياق أو على أداة لو مقابل إذا للتفريق بين الممكن والمستحيل. فهم هذا التمييز الثلاثي هو جوهر هذا الدرس.\n\nالدرجة الأولى هي الشرط الواقعي (reale Bedingung): حدث ممكن الوقوع فعلاً في الحاضر أو المستقبل، ويُصاغ بصيغة Indikativ العادية في الجملتين معاً، مثل Wenn es regnet, bleibe ich zu Hause، أي أن المطر احتمال حقيقي وارد. الدرجة الثانية هي الشرط غير الواقعي في الحاضر: افتراض يخالف الواقع الحالي أو أمنية بعيدة التحقق، ويستلزم Konjunktiv II في الجملة الشرطية وغالباً würde مع مصدر الفعل في جملة النتيجة، مثل Wenn ich reich wäre, würde ich helfen، وهو تماماً ما تؤديه لو في العربية بخلاف إذا التي تفيد إمكان الوقوع. الدرجة الثالثة هي الشرط غير الواقعي في الماضي: ندم أو تخيّل لما كان يمكن أن يحدث ولم يحدث، ويُبنى بـ hätte أو wäre مع Partizip II في الشقّين معاً، مثل Wenn ich Zeit gehabt hätte, wäre ich gekommen، أي لو كنت قد امتلكت وقتاً لكنت قد جئت، وهو افتراض يخصّ حدثاً فات أوانه نهائياً ولا سبيل لتغييره.\n\nمن الناحية البنيوية، حين تبدأ الجملة بـ wenn تكون هذه الجملة الفرعية فيها الفعل في آخرها، وتُتبع مباشرة بفاصلة ثم بالجملة الرئيسية التي يبدأ فيها الفعل المصرَّف فوراً دون ذكر الفاعل أولاً، لأن مكان الفاعل تشغله الجملة الشرطية نفسها كوحدة نحوية واحدة. ويمكن أيضاً حذف wenn كلياً والاستعاضة عنها بقلب ترتيب الفعل والفاعل في الجملة الشرطية نفسها، كما في Wäre ich du, würde ich es tun، وهذا أسلوب أكثر أدبية يُستعمل كثيراً في الكتابة الراقية والصحافة.\n\nالخطأ الأكثر شيوعاً بين متعلمي الألمانية هو خلط الدرجة الثانية بالدرجة الثالثة، أي استعمال würde مع مصدر الفعل للحديث عن حدث ماضٍ فات أوانه، بينما يجب حصراً استعمال hätte أو wäre مع Partizip II في هذه الحالة. وخطأ شائع آخر هو نسيان أن الفعلين sein وhaben في الشرط غير الواقعي يُفضَّل فيهما استعمال Konjunktiv II الأصلي أي wäre وhätte بدل würde sein أو würde haben التي تبدو ركيكة وغير طبيعية رغم شيوع würde مع بقية الأفعال.`,
+        content: `الجملة الشرطية تربط بين حدث افتراضي هو الشرط ونتيجته، وهي بنية موجودة في كل اللغات، لكن الألمانية تفرض تمييزاً صارماً بين ثلاث درجات من الواقعية لا يقابلها في العربية الفصحى نظام صرفي بنفس الدقة، إذ نعتمد غالباً على السياق أو على أداة لو مقابل إذا للتفريق بين الممكن والمستحيل. فهم هذا التمييز الثلاثي هو جوهر هذا الدرس.\n\nالدرجة الأولى هي الشرط الواقعي (reale Bedingung): حدث ممكن الوقوع فعلاً في الحاضر أو المستقبل، ويُصاغ بصيغة Indikativ العادية في الجملتين معاً، مثل Wenn es regnet, bleibe ich zu Hause، أي أن المطر احتمال حقيقي وارد. الدرجة الثانية هي الشرط غير الواقعي في الحاضر: افتراض يخالف الواقع الحالي أو أمنية بعيدة التحقق، ويستلزم Konjunktiv II في الجملة الشرطية وغالباً würde مع مصدر الفعل في جملة النتيجة، مثل Wenn ich reich wäre, würde ich helfen، وهو تماماً ما تؤديه لو في العربية بخلاف إذا التي تفيد إمكان الوقوع. الدرجة الثالثة هي الشرط غير الواقعي في الماضي: ندم أو تخيّل لما كان يمكن أن يحدث ولم يحدث، ويُبنى بـ hätte أو wäre مع Partizip II في الشقّين معاً، مثل Wenn ich Zeit gehabt hätte, wäre ich gekommen، أي لو كنت قد امتلكت وقتاً لكنت قد جئت، وهو افتراض يخصّ حدثاً فات أوانه نهائياً ولا سبيل لتغييره.\n\nمن الناحية البنيوية، حين تبدأ الجملة بـ wenn تكون هذه الجملة الفرعية فيها الفعل في آخرها، وتُتبع مباشرة بفاصلة ثم بالجملة الرئيسية التي يبدأ فيها الفعل المصرَّف فوراً دون ذكر الفاعل أولاً، لأن الجملة الشرطية بكاملها تشغل الموضع الأول في الجملة. ويمكن أيضاً حذف wenn كلياً والاستعاضة عنها بقلب ترتيب الفعل والفاعل في الجملة الشرطية نفسها، كما في Wäre ich du, würde ich es tun، وهذا أسلوب أكثر أدبية يُستعمل كثيراً في الكتابة الراقية والصحافة.\n\nالخطأ الأكثر شيوعاً بين متعلمي الألمانية هو خلط الدرجة الثانية بالدرجة الثالثة، أي استعمال würde مع مصدر الفعل للحديث عن حدث ماضٍ فات أوانه، بينما يجب حصراً استعمال hätte أو wäre مع Partizip II في هذه الحالة. وخطأ شائع آخر هو نسيان أن الفعلين sein وhaben في الشرط غير الواقعي يُفضَّل فيهما استعمال Konjunktiv II الأصلي أي wäre وhätte بدل würde sein أو würde haben التي تبدو ركيكة وغير طبيعية رغم شيوع würde مع بقية الأفعال.`,
         tables: [
           { title: 'الأنواع الثلاثة للجمل الشرطية', headers: ['النوع', 'الشرط', 'النتيجة', 'مثال'], rows: [
             { cells: ['واقعي (حاضر/مستقبل)', 'Indikativ', 'Indikativ', 'Wenn es regnet, bleibe ich zu Hause.'] },
@@ -1770,10 +1770,10 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
             { cells: ['können', 'könnte', 'Ich könnte helfen.'] },
             { cells: ['wissen', 'wüsste', 'Wenn ich es wüsste...'] },
             { cells: ['gehen', 'ginge / würde gehen', 'Ich würde gehen.'] },
-          ], theme: 'conjugation', note: 'الأفعال المنتظمة في Konj. II = Präteritum + ä/ö/ü. الباقي: würde + Inf.' },
+          ], theme: 'conjugation', note: 'الأفعال غير المنتظمة في Konj. II = Präteritum + -e، مع تحوّل a, o, u إلى ä, ö, ü (kam → käme). ومع أغلب الأفعال الأخرى: würde + Inf.' },
         ],
         rules: [
-          { rule: 'في الواقعي، الفعل في wenn-Satz ثاني، وفي الجملة الرئيسية أول (بعد wenn-Satz).', example: 'Wenn es regnet, bleibe ich zu Hause.', translation: 'إذا أمطرت، أبقى في البيت.' },
+          { rule: 'في الشرط الواقعي، يذهب الفعل في wenn-Satz إلى النهاية؛ ثم تبدأ الجملة الرئيسية بفعلها.', example: 'Wenn es regnet, bleibe ich zu Hause.', translation: 'إذا أمطرت، أبقى في البيت.' },
           { rule: 'غير الواقعي الحاضر = Konj. II (هو ما يقابل "لو" في العربية).', example: 'Wenn ich reich wäre, würde ich helfen.', translation: 'لو كنت غنياً، لساعدت.' },
           { rule: 'الماضي غير الواقعي = hätte/wäre + Partizip — "لو كنت قد..."', example: 'Wenn du gekommen wärst, hätten wir gespielt.', translation: 'لو كنت قد جئت، لكنا قد لعبنا.' },
           { rule: 'بدون wenn = الفعل في البداية: "Hätte ich Zeit, würde ich..."', example: 'Wäre ich du, würde ich es tun.', translation: 'لو كنت مكانك، لفعلتها.' },
@@ -1872,7 +1872,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
       order: 17,
       grammar: {
         title: 'indem, ohne dass, anstatt zu, dadurch, sodass — كيف تربط الأفكار بدقة',
-        content: `عند مستوى B2 لم يعد كافياً ربط الجمل بأدوات بسيطة مثل und أو aber أو weil، لأن الكتابة والحديث الراقيين يتطلبان التعبير بدقة عن نوع العلاقة المنطقية بين الأفكار: هل هي علاقة وسيلة وغاية، تناقض، نتيجة مترتبة، أم بديل مرفوض؟ لكل نوع من هذه العلاقات أدوات ربط (Konnektoren) خاصة بها، ولكل أداة قاعدة نحوية صارمة في ترتيب الفعل يجب إتقانها، لأن الخطأ فيها يُنتج جملة مفهومة لكنها ركيكة أو غير دقيقة المعنى.\n\nمن أهم أدوات ربط الوسيلة indem، التي تصف كيفية تحقيق فعل ما، أي بأن مع فعل في العربية، وتُدخِل جملة فرعية يذهب فيها الفعل إلى النهاية، كما في Sie verbessert ihr Deutsch, indem sie täglich liest، بمعنى أنها تحسّن ألمانيتها عبر وسيلة محددة هي القراءة اليومية. وقريب منها dadurch, dass التي تفيد السبب أو الوسيلة أيضاً لكن بصياغة أثقل قليلاً. أما ohne zu وanstatt zu فتُستعملان حين يكون فاعل الجملتين واحداً، متبوعتين مباشرة بمصدر الفعل دون حاجة لفاعل مكرر، مثل Er ging, ohne zu sprechen، بينما إذا اختلف الفاعل بين الجملتين وجب استعمال الصيغة الكاملة ohne dass أو anstatt dass مع جملة فرعية كاملة تحتوي فاعلها الخاص وفعلها في النهاية، مثل Er ging, ohne dass ich es wusste. هذا التمييز بين الصيغة المختصرة بـ zu ومصدر الفعل والصيغة الكاملة بـ dass وجملة فرعية، تبعاً لتطابق الفاعل من عدمه، هو أحد أدق فروق النحو الألماني في هذا المستوى.\n\nفي باب النتيجة، sodass تصف نتيجة مترتبة منطقياً على ما سبقها، ويأتي الفعل في نهاية الجملة الفرعية التي تليها مباشرة بعد فاصلة، مثل Er ist krank, sodass er nicht kommen kann. وتوجد بنية مرتبطة بها هي so مع صفة ثم dass، تُستعمل لتضخيم شدة صفة معينة وربطها بنتيجتها، كما في Es ist so kalt, dass wir frieren، أي أن البرودة بلغت درجة تسبّبت في التجمّد. أما في باب المقارنة المتلازمة، فإن je...desto تُترجم بكلما...كلما، وتفرض بنية خاصة: كل شطر من الجملتين يبدأ بصيغة مقارنة مباشرة بعد je أو desto، كما في Je mehr du übst, desto besser wirst du، مع ملاحظة أن الفعل يأتي في نهاية الشطر الأول بعد je بينما يأتي في المرتبة الثانية مباشرة بعد desto في الشطر الثاني، وهو استثناء يستحق انتباهاً خاصاً لأنه يخالف نمط أدوات الربط الأخرى.\n\nالخطأ الأكثر شيوعاً هو الخلط بين ohne zu وanstatt zu من جهة وohne dass وanstatt dass من جهة أخرى، أي استعمال المصدر رغم اختلاف الفاعلين، مما ينتج جملة غامضة أو خاطئة نحوياً؛ فقبل استعمال zu مع مصدر الفعل يجب دائماً التأكد أولاً من أن فاعل الجملتين واحد لا اثنان.`,
+        content: `عند مستوى B2 لم يعد كافياً ربط الجمل بأدوات بسيطة مثل und أو aber أو weil، لأن الكتابة والحديث الراقيين يتطلبان التعبير بدقة عن نوع العلاقة المنطقية بين الأفكار: هل هي علاقة وسيلة وغاية، تناقض، نتيجة مترتبة، أم بديل مرفوض؟ لكل نوع من هذه العلاقات أدوات ربط (Konnektoren) خاصة بها، ولكل أداة قاعدة نحوية صارمة في ترتيب الفعل يجب إتقانها، لأن الخطأ فيها يُنتج جملة مفهومة لكنها ركيكة أو غير دقيقة المعنى.\n\nمن أهم أدوات ربط الوسيلة indem، التي تصف كيفية تحقيق فعل ما، أي بأن مع فعل في العربية، وتُدخِل جملة فرعية يذهب فيها الفعل إلى النهاية، كما في Sie verbessert ihr Deutsch, indem sie täglich liest، بمعنى أنها تحسّن ألمانيتها عبر وسيلة محددة هي القراءة اليومية. وقريب منها dadurch, dass التي تفيد السبب أو الوسيلة أيضاً لكن بصياغة أثقل قليلاً. أما ohne zu وanstatt zu فتُستعملان حين يكون فاعل الجملتين واحداً، متبوعتين مباشرة بمصدر الفعل دون حاجة لفاعل مكرر، مثل Er ging, ohne zu sprechen، بينما إذا اختلف الفاعل بين الجملتين وجب استعمال الصيغة الكاملة ohne dass أو anstatt dass مع جملة فرعية كاملة تحتوي فاعلها الخاص وفعلها في النهاية، مثل Er ging, ohne dass ich es wusste. هذا التمييز بين الصيغة المختصرة بـ zu ومصدر الفعل والصيغة الكاملة بـ dass وجملة فرعية، تبعاً لتطابق الفاعل من عدمه، هو أحد أدق فروق النحو الألماني في هذا المستوى.\n\nفي باب النتيجة، sodass تصف نتيجة مترتبة منطقياً على ما سبقها، ويأتي الفعل في نهاية الجملة الفرعية التي تليها مباشرة بعد فاصلة، مثل Er ist krank, sodass er nicht kommen kann. وتوجد بنية مرتبطة بها هي so مع صفة ثم dass، تُستعمل لتضخيم شدة صفة معينة وربطها بنتيجتها، كما في Es ist so kalt, dass wir frieren، أي أن البرودة بلغت درجة تسبّبت في التجمّد. أما في باب المقارنة المتلازمة، فإن je...desto تُترجم بكلما...كلما، وتفرض بنية خاصة: كل شطر من الجملتين يبدأ بصيغة مقارنة مباشرة بعد je أو desto، كما في Je mehr du übst, desto besser wirst du، مع ملاحظة أن الفعل يأتي في نهاية الشطر الأول بعد je بينما يأتي مباشرة بعد desto + صيغة المقارنة في الشطر الثاني، وهو استثناء يستحق انتباهاً خاصاً لأنه يخالف نمط أدوات الربط الأخرى.\n\nالخطأ الأكثر شيوعاً هو الخلط بين ohne zu وanstatt zu من جهة وohne dass وanstatt dass من جهة أخرى، أي استعمال المصدر رغم اختلاف الفاعلين، مما ينتج جملة غامضة أو خاطئة نحوياً؛ فقبل استعمال zu مع مصدر الفعل يجب دائماً التأكد أولاً من أن فاعل الجملتين واحد لا اثنان.`,
         tables: [
           { title: 'روابط الطريقة والوسيلة', headers: ['الرابط', 'المعنى', 'مثال'], rows: [
             { cells: ['indem', 'بأن (وسيلة)', 'Ich lerne, indem ich viel lese.'] },
@@ -1895,7 +1895,7 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
           { rule: 'indem يصف الوسيلة — الفعل في النهاية: "Ich lerne, indem ich Filme schaue."', example: 'Sie verbessert ihr Deutsch, indem sie täglich liest.', translation: 'تحسّن ألمانيتها بأن تقرأ يومياً.' },
           { rule: 'ohne zu/anstatt zu للفاعل واحد. ohne dass/anstatt dass لفاعلين مختلفين.', example: 'Er ging, ohne zu sprechen. (نفس الفاعل) / Er ging, ohne dass ich es wusste. (فاعل مختلف)', translation: 'ذهب دون أن يتحدّث / دون أن أعلم.' },
           { rule: 'sodass تأتي بعد فاصلة وفعلها في النهاية. so + adj + dass تستعمل لتشديد سبب.', example: 'Er ist krank, sodass er nicht kommen kann. / Es ist so kalt, dass wir frieren.', translation: 'هو مريض بحيث لا يستطيع المجيء.' },
-          { rule: 'je...desto يبدأ بفاصلة كل جملة، ويستعمل صيغة المقارنة.', example: 'Je mehr du übst, desto besser wirst du.', translation: 'كلما تدرّبت أكثر، كلما تحسّنت.' },
+          { rule: 'je + صيغة المقارنة تفتتح الجملة الأولى (الفعل في النهاية)؛ و desto + صيغة المقارنة تفتتح الثانية (الفعل مباشرة بعد صيغة المقارنة). وتفصل بينهما فاصلة.', example: 'Je mehr du übst, desto besser wirst du.', translation: 'كلما تدرّبت أكثر، كلما تحسّنت.' },
         ],
         examples: [
           'Ich lerne Deutsch, indem ich Filme schaue. — أتعلّم الألمانية بمشاهدة الأفلام.',
@@ -1911,11 +1911,11 @@ anstatt...zu وstatt...zu تعبّران عن بديل مرفوض لصالح ف�
       },
       vocabulary: [
         { german: 'indem', arabic: 'بأن', example: 'Ich lerne, indem ich übe.', exampleArabic: 'أتعلّم بالتدريب.', type: 'conjunction' },
-        { german: 'dadurch, dass', arabic: 'بذلك أن', example: 'Dadurch, dass er hilft, lerne ich schneller.', exampleArabic: 'بذلك أنه يساعد، أتعلم أسرع.', type: 'conjunction' },
+        { german: 'dadurch, dass', arabic: 'بذلك أن', example: 'Dadurch, dass er hilft, lerne ich schneller.', exampleArabic: 'لأنه يساعد، أتعلم أسرع.', type: 'conjunction' },
         { german: 'ohne zu', arabic: 'دون أن', example: 'Er ging, ohne zu sprechen.', exampleArabic: 'ذهب دون أن يتحدّث.', type: 'conjunction' },
         { german: 'ohne dass', arabic: 'دون أن (فاعل مختلف)', example: 'Er kam, ohne dass ich es wusste.', exampleArabic: 'أتى دون أن أعلم.', type: 'conjunction' },
         { german: 'anstatt zu', arabic: 'بدلاً من أن', example: 'Anstatt zu lernen, spielt er.', exampleArabic: 'بدلاً من التعلّم، يلعب.', type: 'conjunction' },
-        { german: 'anstatt dass', arabic: 'بدلاً من أن (مختلف)', example: 'Anstatt dass er mir hilft, muss ich alles allein machen.', exampleArabic: 'بدلاً من أن يساعد، يضحك.', type: 'conjunction' },
+        { german: 'anstatt dass', arabic: 'بدلاً من أن (مختلف)', example: 'Anstatt dass er mir hilft, muss ich alles allein machen.', exampleArabic: 'بدلاً من أن يساعدني، عليّ أن أفعل كل شيء وحدي.', type: 'conjunction' },
         { german: 'sodass', arabic: 'بحيث', example: 'Es regnet, sodass wir bleiben.', exampleArabic: 'تمطر بحيث نبقى.', type: 'conjunction' },
         { german: 'so...dass', arabic: 'كذا...بحيث', example: 'Es ist so kalt, dass wir frieren.', exampleArabic: 'الجو بارد لدرجة أننا نتجمّد.', type: 'conjunction' },
         { german: 'trotzdem', arabic: 'مع ذلك', example: 'Es regnet. Trotzdem gehe ich.', exampleArabic: 'تمطر. مع ذلك أذهب.', type: 'adverb' },

@@ -3,7 +3,7 @@
 import { useMemo, useState } from 'react'
 import { Link } from '@/i18n/navigation'
 import { dirFor, type AppLocale } from '@/i18n/routing'
-import { pick3, type L3 } from '@/lib/toolStrings'
+import { pick3, toolIntl, type L3 } from '@/lib/toolStrings'
 import ToolHero from '@/components/tools/ToolHero'
 
 // Gross monthly training pay (2027 tariff averages, rounded) per Lehrjahr +
@@ -78,7 +78,7 @@ export default function SalaryExplorer({ locale }: { locale: AppLocale }) {
   const [query, setQuery] = useState('')
   const [selected, setSelected] = useState<Prof>(PROFESSIONS[0])
   const t = <V,>(v: L3<V>) => pick3(locale, v)
-  const nf = new Intl.NumberFormat(locale, { maximumFractionDigits: 0 })
+  const nf = new Intl.NumberFormat(toolIntl(locale), { maximumFractionDigits: 0 })
 
   const filtered = useMemo(
     () => PROFESSIONS.filter((p) => p.de.toLowerCase().includes(query.toLowerCase())),

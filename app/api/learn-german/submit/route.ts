@@ -124,7 +124,8 @@ export async function POST(req: NextRequest) {
       const choices: number[] = Array.isArray(body.choices) ? body.choices.map((n: any) => Number(n)) : []
       const key: number[] = Array.isArray(a.answer_key?.correct) ? a.answer_key.correct : []
       // Prefer the visitor's-language explanations; fall back to the French base.
-      const locExps = a.answer_key_i18n?.[String(body.locale ?? '')]?.explanations
+      const loc = String(body.locale ?? '')
+      const locExps = (a.answer_key_i18n?.[loc] ?? (loc === 'fr' ? undefined : a.answer_key_i18n?.en))?.explanations
       const explanations: string[] = Array.isArray(locExps)
         ? locExps
         : Array.isArray(a.answer_key?.explanations) ? a.answer_key.explanations : []

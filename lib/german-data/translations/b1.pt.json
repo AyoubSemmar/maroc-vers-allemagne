@@ -140,7 +140,7 @@
           "Könntest du mir helfen? — Você poderia me ajudar?",
           "An deiner Stelle würde ich das nicht machen. — No seu lugar, eu não faria isso.",
           "Wir könnten ins Kino gehen. — Poderíamos ir ao cinema.",
-          "Es wäre schön, wenn du kommst. — Seria legal se você viesse.",
+          "Es wäre schön, wenn du kommen würdest. — Seria legal se você viesse.",
           "Ich würde lieber bleiben. — Eu preferiria ficar.",
           "Hättest du Lust auf Pizza? — Você teria vontade de pizza?"
         ],
@@ -599,7 +599,7 @@
       "title": "Passiv — A Voz Passiva",
       "grammar": {
         "title": "Passiv com werden",
-        "content": "Quando você diz \"a casa foi construída\" ou \"a carta está sendo escrita\", você está descrevendo um evento que aconteceu a algo sem dizer quem realizou a ação — e é exatamente isso que a voz passiva, ou **Passiv**, faz em alemão. O alemão constrói essa forma de maneira muito sistemática usando o verbo auxiliar werden, em vez de depender apenas do contexto ou da escolha de palavras para sinalizar que o sujeito está do lado receptor da ação.\n\nUsamos o Passiv quando quem pratica a ação é desconhecido, sem importância, ou quando queremos focar no evento e na coisa afetada por ele em vez de em quem o fez. Isso é extremamente comum no alemão formal — notícias, regulamentos jurídicos, instruções e placas de lojas ou fábricas — então você vai encontrá-lo o tempo todo no dia a dia, desde uma placa que diz \"Hier wird nicht geraucht\" (proibido fumar aqui) até as instruções impressas nos produtos.\n\nEstruturalmente, a regra é: verbo auxiliar werden, conjugado conforme o sujeito e o tempo verbal, mais o Partizip II do verbo principal no fim. No Präsens: werden + Partizip II, como em \"Der Brief wird geschrieben.\" No Präteritum usamos wurde em vez de werden, como em \"Das Haus wurde gebaut.\" No Perfekt usamos ist/sind + Partizip II + worden — note que worden é uma forma especial, exclusiva do Passiv, usada em vez do habitual geworden.\n\nUm ponto crucial: converter uma frase da ativa (Aktiv) para a passiva (Passiv) transforma o objeto direto original no novo sujeito. \"Der Mann baut das Haus\" torna-se \"Das Haus wird gebaut\" — das Haus passa de objeto acusativo a sujeito nominativo no início da frase.\n\nSe ainda assim você quiser nomear quem agiu, tem duas opções: **von** + dativo para o agente real e vivo (\"von dem Mann\"), e **durch** + acusativo para um meio ou uma causa não viva (\"durch ein Feuer\"). Essa divisão von/durch confunde os aprendizes porque muitos idiomas usam uma única palavra como \"por\" para ambos os casos.\n\nO erro mais comum é esquecer que o agente é totalmente opcional — alguns aprendizes insistem em sempre nomeá-lo com von, quando na verdade a maioria das frases reais no Passiv nunca menciona o agente, já que omiti-lo é justamente o propósito da forma.",
+        "content": "Quando você diz \"a casa foi construída\" ou \"a carta está sendo escrita\", você está descrevendo um evento que aconteceu a algo sem dizer quem realizou a ação — e é exatamente isso que a voz passiva, ou **Passiv**, faz em alemão. O alemão constrói essa forma de maneira muito sistemática usando o verbo auxiliar werden, em vez de depender apenas do contexto ou da escolha de palavras para sinalizar que o sujeito está do lado receptor da ação.\n\nUsamos o Passiv quando quem pratica a ação é desconhecido, sem importância, ou quando queremos focar no evento e na coisa afetada por ele em vez de em quem o fez. Isso é extremamente comum no alemão formal — notícias, regulamentos jurídicos, instruções e placas de lojas ou fábricas — então você vai encontrá-lo o tempo todo no dia a dia, desde uma placa que diz \"Hier wird nicht geraucht\" (proibido fumar aqui) até as instruções impressas nos produtos.\n\nEstruturalmente, a regra é: verbo auxiliar werden, conjugado conforme o sujeito e o tempo verbal, mais o Partizip II do verbo principal no fim. No Präsens: werden + Partizip II, como em \"Der Brief wird geschrieben.\" No Präteritum usamos wurde em vez de werden, como em \"Das Haus wurde gebaut.\" No Perfekt usamos ist/sind + Partizip II + worden — note que worden é uma forma especial, exclusiva do Passiv, usada em vez do habitual geworden.\n\nUm ponto crucial: converter uma frase da ativa (Aktiv) para a passiva (Passiv) transforma o objeto direto original no novo sujeito. \"Der Mann baut das Haus\" torna-se \"Das Haus wird gebaut\" — das Haus passa de objeto acusativo a sujeito nominativo no início da frase.\n\nSe ainda assim você quiser nomear quem ou o que fez a ação, use **von** + dativo para a pessoa que age (\"von dem Mann\") e **durch** + acusativo para uma causa ou um meio (\"durch ein Feuer\"). A ferramenta que alguém usa pede **mit** + dativo (\"mit einem Messer\"). Essa divisão von/durch confunde os aprendizes porque muitos idiomas usam uma única palavra como \"por\" para ambos os casos.\n\nO erro mais comum é esquecer que o agente é totalmente opcional — alguns aprendizes insistem em sempre nomeá-lo com von, quando na verdade a maioria das frases reais no Passiv nunca menciona o agente, já que omiti-lo é justamente o propósito da forma.",
         "tables": [
           {
             "title": "werden em Präsens e Präteritum",
@@ -702,7 +702,7 @@
             "translation": "O livro é escrito pelo autor."
           },
           {
-            "rule": "durch + Akkusativ (o meio/instrumento)",
+            "rule": "durch + Akkusativ (a causa ou o meio; uma ferramenta pede mit + Dativ)",
             "example": "Die Stadt wurde durch ein Feuer zerstört.",
             "translation": "A cidade foi destruída por um incêndio."
           }
@@ -1122,7 +1122,7 @@
           {
             "id": "b1-02-q18",
             "type": "fill-blank",
-            "question": "Ouça: \"Der Brief ___ ___ einem Kollegen geschickt.\" (von)",
+            "question": "Ouça e escreva as duas palavras que faltam: \"Der Brief ___ ___ einem Kollegen geschickt.\"",
             "audioPrompt": "Der Brief wurde von einem Kollegen geschickt.",
             "answer": "wurde, von",
             "hint": "Passiv Präteritum + von"
@@ -1160,7 +1160,7 @@
       "title": "Genitiv — Caso Possessivo",
       "grammar": {
         "title": "Genitiv: das Auto des Mannes",
-        "content": "Você já aprendeu três casos gramaticais em alemão: Nominativ para o sujeito, Akkusativ para o objeto direto e Dativ para o objeto indireto. Agora você vai conhecer o quarto e último caso, **Genitiv**, o caso da posse e do pertencimento. Você o usa quando quer dizer \"a casa do homem\" ou \"a cor da porta\" — sempre que uma coisa ou pessoa possui outra ou pertence a outra.\n\nMuitos idiomas expressam a posse simplesmente colocando o possuidor ao lado da coisa possuída, e essa ideia se aproxima do que o Genitiv faz, mas o alemão coloca o artigo definido e o substantivo possuidor depois da coisa possuída, e acrescenta uma terminação especial ao próprio substantivo. A regra básica: com substantivos masculinos e neutros no singular, o artigo der ou das muda para **des**, e o próprio substantivo recebe -s ou -es no fim, de modo que der Mann torna-se des Mannes. Com substantivos femininos e todos os plurais, der ou die simplesmente muda para der, sem nenhuma alteração na terminação do substantivo.\n\nUm ponto importante: este é o único caso gramatical que altera a forma do próprio substantivo, não apenas o artigo — e é por isso que ele pode parecer intimidante no início, embora a regra em si seja fixa e tenha poucas exceções.\n\nNa prática, você deve saber que o alemão falado no dia a dia evita bastante o Genitiv e o substitui por uma construção mais simples: **von** mais dativo. Em vez de dizer \"das Auto des Mannes\", você pode simplesmente dizer \"das Auto von dem Mann\", o que é perfeitamente aceitável e muito comum na conversa cotidiana, enquanto o verdadeiro Genitiv continua mais comum na escrita formal, no jornalismo e em textos literários.\n\nOutro uso importante do Genitiv é um conjunto de preposições fixas que sempre o exigem, sobretudo wegen (por causa de), trotz (apesar de), während (durante), statt (em vez de) e innerhalb/außerhalb (dentro/fora de). Você deve memorizar essas preposições junto com o caso que elas exigem, assim como memorizou antes as preposições do Dativ e do Akkusativ.\n\nO erro mais comum é esquecer de acrescentar -s ou -es ao fim de um substantivo masculino ou neutro, mudando apenas o artigo e produzindo o incorreto \"wegen des Regen\" em vez do correto \"wegen des Regens.\" Lembre-se: no Genitiv, o artigo e o substantivo mudam juntos, não apenas um deles.",
+        "content": "Você já aprendeu três casos gramaticais em alemão: Nominativ para o sujeito, Akkusativ para o objeto direto e Dativ para o objeto indireto. Agora você vai conhecer o quarto e último caso, **Genitiv**, o caso da posse e do pertencimento. Você o usa quando quer dizer \"a casa do homem\" ou \"a cor da porta\" — sempre que uma coisa ou pessoa possui outra ou pertence a outra.\n\nMuitos idiomas expressam a posse simplesmente colocando o possuidor ao lado da coisa possuída, e essa ideia se aproxima do que o Genitiv faz, mas o alemão coloca o artigo definido e o substantivo possuidor depois da coisa possuída, e acrescenta uma terminação especial ao próprio substantivo. A regra básica: com substantivos masculinos e neutros no singular, o artigo der ou das muda para **des**, e o próprio substantivo recebe -s ou -es no fim, de modo que der Mann torna-se des Mannes. Com substantivos femininos e todos os plurais, der ou die simplesmente muda para der, sem nenhuma alteração na terminação do substantivo.\n\nUm ponto importante: aqui o próprio substantivo muda, não apenas o artigo. Isso pode parecer intimidante no início, mas a regra é regular, e você já conhece algo parecido do plural no Dativ, onde a maioria dos substantivos acrescenta -n (mit den Kindern).\n\nNa prática, você deve saber que o alemão falado no dia a dia evita bastante o Genitiv e o substitui por uma construção mais simples: **von** mais dativo. Em vez de dizer \"das Auto des Mannes\", você pode simplesmente dizer \"das Auto von dem Mann\", o que é perfeitamente aceitável e muito comum na conversa cotidiana, enquanto o verdadeiro Genitiv continua mais comum na escrita formal, no jornalismo e em textos literários.\n\nOutro uso importante do Genitiv é um conjunto de preposições fixas que sempre o exigem, sobretudo wegen (por causa de), trotz (apesar de), während (durante), statt (em vez de) e innerhalb/außerhalb (dentro/fora de). Você deve memorizar essas preposições junto com o caso que elas exigem, assim como memorizou antes as preposições do Dativ e do Akkusativ.\n\nO erro mais comum é esquecer de acrescentar -s ou -es ao fim de um substantivo masculino ou neutro, mudando apenas o artigo e produzindo o incorreto \"wegen des Regen\" em vez do correto \"wegen des Regens.\" Lembre-se: no Genitiv, o artigo e o substantivo mudam juntos, não apenas um deles.",
         "tables": [
           {
             "title": "Artigos Definidos nos Quatro Casos",
@@ -1477,7 +1477,7 @@
         },
         {
           "german": "gemäß",
-          "arabic": "de acordo com",
+          "arabic": "de acordo com (+ Dativ)",
           "type": "preposition"
         },
         {
@@ -1519,7 +1519,7 @@
           {
             "id": "b1-03-q2",
             "type": "multiple-choice",
-            "question": "Por causa da chuva:",
+            "question": "Por causa da chuva (Genitiv):",
             "options": [
               "wegen dem Regen",
               "wegen der Regen",
@@ -1748,7 +1748,7 @@
       "title": "Relativsätze — Orações Relativas",
       "grammar": {
         "title": "Relative der, die, das",
-        "content": "Quando você quer descrever uma pessoa ou coisa com uma oração inteira em vez de um único adjetivo, você recorre a uma palavra como \"que\" ou \"o qual\": O homem que está parado ali é meu pai. O alemão tem uma ferramenta muito parecida chamada Relativsatz (oração relativa), mas ela é um pouco mais precisa, porque seu pronome relativo é determinado não só pelo gênero e número do substantivo que descreve, mas também pelo papel gramatical que ele exerce dentro da própria oração relativa.\n\nPor que precisamos dessa estrutura? Porque a comunicação natural neste nível exige combinar informações em frases mais longas e fluidas, em vez de picotar a fala em pedaços curtos e separados. Em vez de dizer \"Conheço uma mulher. A mulher mora em Berlim\", você funde as duas em uma frase elegante: Die Frau, die ich kenne, kommt aus Berlin.\n\nO mecanismo repousa sobre dois princípios distintos que precisam ser mantidos separados. Primeiro, o gênero e o número do pronome relativo (der/die/das, ou o plural die) vêm do substantivo que ele descreve na oração principal — concordância comum, harmonizando com o substantivo em gênero e número. Segundo, e esta é a parte que surpreende a maioria dos aprendizes: o **caso** do pronome relativo (Nominativ, Akkusativ, Dativ, Genitiv) não tem nada a ver com o papel do substantivo na oração principal. Ele é determinado exclusivamente pelo papel que o pronome exerce dentro da própria oração relativa — ele é o sujeito ali? Um objeto direto? Vem depois de uma preposição? Felizmente, a maioria dos pronomes relativos coincide com os conhecidos artigos definidos, com duas exceções que vale a pena memorizar: o Dativ plural é denen, não den, e o Genitiv é dessen para masculino/neutro e deren para feminino/plural.\n\nOutra regra rígida sem exceções: o verbo conjugado sempre vai para o fim absoluto da oração relativa, exatamente como em qualquer oração subordinada introduzida por weil ou dass.\n\nA ideia central a reter é que esse pronome carrega duas informações ao mesmo tempo — gênero/número de um lado, caso do outro — em vez de permanecer um conector fixo e invariável. O erro mais comum é escolher o caso do pronome com base no papel do substantivo na oração principal em vez da oração relativa. Os aprendizes escrevem Der Mann, der ich kenne em vez do correto Der Mann, den ich kenne, porque der é o sujeito da oração principal — mas dentro da oração relativa ele é o objeto direto (eu o conheço), então tem de ser Akkusativ: den.",
+        "content": "Quando você quer descrever uma pessoa ou coisa com uma oração inteira em vez de um único adjetivo, você recorre a uma palavra como \"que\" ou \"o qual\": O homem que está parado ali é meu pai. O alemão tem uma ferramenta muito parecida chamada Relativsatz (oração relativa), mas ela é um pouco mais precisa, porque seu pronome relativo é determinado não só pelo gênero e número do substantivo que descreve, mas também pelo papel gramatical que ele exerce dentro da própria oração relativa.\n\nPor que precisamos dessa estrutura? Porque a comunicação natural neste nível exige combinar informações em frases mais longas e fluidas, em vez de picotar a fala em pedaços curtos e separados. Em vez de dizer \"Conheço uma mulher. A mulher mora em Berlim\", você funde as duas em uma frase elegante: Die Frau, die ich kenne, wohnt in Berlin.\n\nO mecanismo repousa sobre dois princípios distintos que precisam ser mantidos separados. Primeiro, o gênero e o número do pronome relativo (der/die/das, ou o plural die) vêm do substantivo que ele descreve na oração principal — concordância comum, harmonizando com o substantivo em gênero e número. Segundo, e esta é a parte que surpreende a maioria dos aprendizes: o **caso** do pronome relativo (Nominativ, Akkusativ, Dativ, Genitiv) não tem nada a ver com o papel do substantivo na oração principal. Ele é determinado exclusivamente pelo papel que o pronome exerce dentro da própria oração relativa — ele é o sujeito ali? Um objeto direto? Vem depois de uma preposição? Felizmente, a maioria dos pronomes relativos coincide com os conhecidos artigos definidos, com duas exceções que vale a pena memorizar: o Dativ plural é denen, não den, e o Genitiv é dessen para masculino/neutro e deren para feminino/plural.\n\nOutra regra rígida sem exceções: o verbo conjugado sempre vai para o fim absoluto da oração relativa, exatamente como em qualquer oração subordinada introduzida por weil ou dass.\n\nA ideia central a reter é que esse pronome carrega duas informações ao mesmo tempo — gênero/número de um lado, caso do outro — em vez de permanecer um conector fixo e invariável. O erro mais comum é escolher o caso do pronome com base no papel do substantivo na oração principal em vez da oração relativa. Os aprendizes escrevem Der Mann, der ich kenne em vez do correto Der Mann, den ich kenne, porque der é o sujeito da oração principal — mas dentro da oração relativa ele é o objeto direto (eu o conheço), então tem de ser Akkusativ: den.",
         "tables": [
           {
             "title": "Pronomes Relativos",
@@ -2651,7 +2651,7 @@
           {
             "id": "b1-05-q5",
             "type": "drag-drop",
-            "question": "Ordene: [, / zu / es / deshalb / spät / ist / Hause / Ich / gehe]",
+            "question": "Ordene: [, / nach / es / deshalb / spät / ist / Hause / Ich / gehe]",
             "words": [
               "Es",
               "ist",
@@ -2720,7 +2720,7 @@
           {
             "id": "b1-05-q9",
             "type": "speaking",
-            "question": "Diga: \"Estou aprendendo alemão para que trabalhe na Alemanha.\"",
+            "question": "Diga: \"Estou aprendendo alemão para poder trabalhar na Alemanha.\"",
             "answer": "Ich lerne Deutsch, damit ich in Deutschland arbeiten kann",
             "hint": "damit + verbo no final"
           },
@@ -2740,7 +2740,7 @@
           {
             "id": "b1-05-q11",
             "type": "fill-blank",
-            "question": "Preencha (consequência): \"Es ist kalt, ___ ich bleibe zu Hause.\"",
+            "question": "Preencha (consequência): \"Es ist kalt, ___ bleibe ich zu Hause.\"",
             "answer": "deshalb",
             "hint": "consequência → deshalb (Inversão)"
           },
@@ -2826,7 +2826,7 @@
             "question": "Ouça: \"Ich gehe nicht ins Kino, ___ ich kein Geld habe.\" (porque)",
             "audioPrompt": "Ich gehe nicht ins Kino, weil ich kein Geld habe.",
             "answer": "weil",
-            "hint": "causa formal = weil"
+            "hint": "motivo → weil (verbo no final)"
           },
           {
             "id": "b1-05-q19",
@@ -2859,7 +2859,7 @@
       "title": "Trabalho e Candidatura — Trabalho e Candidatura a Emprego",
       "grammar": {
         "title": "Linguagem de Trabalho e Redação de Candidatura",
-        "content": "Esta lição combina vocabulário profissional essencial com dois pontos gramaticais específicos que fazem sua mensagem no mercado de trabalho alemão soar profissional em vez de parecer uma tradução ao pé da letra.\n\nO primeiro ponto são os verbos ligados a preposições e casos fixos que precisam ser memorizados como um único bloco. O mais importante é **sich bewerben um + Akkusativ**, que significa \"candidatar-se a\", em que a preposição um é fixa e nunca muda, mesmo que o instinto possa puxar para für, já que \"candidatar-se a\" muitas vezes se traduz assim em outros idiomas. O segundo verbo, **arbeiten als**, que significa \"trabalhar como\", é seguido diretamente pelo cargo, sem nenhum artigo — exatamente como depois do verbo sein ao indicar uma profissão: Ich bin Ingenieur, e não Ich bin ein Ingenieur.\n\nO segundo ponto, e o mais importante, é o uso do **Konjunktiv II** em uma carta de apresentação (Anschreiben) como ferramenta de cortesia. Na cultura profissional alemã, um pedido direto usando o imperativo ou o presente simples, como Ich will ou Geben Sie mir, soa brusco demais em uma carta formal. Formas do Konjunktiv II como Ich würde mich freuen, wenn... ou Es wäre mir eine Ehre... transmitem o mesmo pedido com clara cortesia e respeito. Isso difere de estilos em que a cortesia vem principalmente de longas fórmulas de abertura e verbos como \"solicito gentilmente\", em vez de uma forma verbal dedicada — o alemão, em vez disso, muda o próprio verbo para uma forma diferente, würde em vez de werde, para transmitir esse mesmo sentido de comedimento cortês.\n\nNa prática, uma carta de apresentação alemã segue uma estrutura quase fixa que vale a pena dominar: abre com Sehr geehrte Damen und Herren se você não sabe o nome do responsável pela contratação, passa por uma frase apresentando você e a vaga usando sich bewerben um, depois um parágrafo sobre experiência e qualificações, e encerra com uma frase cortês e voltada para o futuro, como Ich freue mich auf Ihre Rückmeldung, com a despedida Mit freundlichen Grüßen.\n\nO erro mais comum é acrescentar um artigo depois de als, dizendo arbeite als ein Ingenieur em vez do correto arbeite als Ingenieur, ou usar für em vez de um depois de sich bewerben, ou formular pedidos de forma direta demais em vez de usar würde, que os leitores alemães esperam nesse contexto formal.",
+        "content": "Esta lição combina vocabulário profissional essencial com dois pontos gramaticais específicos que fazem sua mensagem no mercado de trabalho alemão soar profissional em vez de parecer uma tradução ao pé da letra.\n\nO primeiro ponto são os verbos ligados a preposições e casos fixos que precisam ser memorizados como um único bloco. O mais importante é **sich bewerben um + Akkusativ**, que significa \"candidatar-se a\", no sentido de se candidatar a um cargo. Você também vai ver com frequência **sich bewerben auf + Akkusativ** (sich auf eine Stelle bewerben), e a empresa vem com **bei**: Ich bewerbe mich bei Siemens um eine Stelle. Nunca use für, mesmo que \"candidatar-se a\" muitas vezes se traduza assim em outros idiomas. O segundo verbo, **arbeiten als**, que significa \"trabalhar como\", é seguido diretamente pelo cargo, sem nenhum artigo — exatamente como depois do verbo sein ao indicar uma profissão: Ich bin Ingenieur, e não Ich bin ein Ingenieur.\n\nO segundo ponto, e o mais importante, é o uso do **Konjunktiv II** em uma carta de apresentação (Anschreiben) como ferramenta de cortesia. Na cultura profissional alemã, um pedido direto usando o imperativo ou o presente simples, como Ich will ou Geben Sie mir, soa brusco demais em uma carta formal. Formas do Konjunktiv II como Ich würde mich freuen, wenn... ou Über eine Einladung würde ich mich freuen transmitem o mesmo pedido com clara cortesia e respeito. Isso difere de estilos em que a cortesia vem principalmente de longas fórmulas de abertura e verbos como \"solicito gentilmente\", em vez de uma forma verbal dedicada — o alemão, em vez disso, muda o próprio verbo para uma forma diferente, würde em vez de werde, para transmitir esse mesmo sentido de comedimento cortês.\n\nNa prática, uma carta de apresentação alemã segue uma estrutura quase fixa que vale a pena dominar: abre com Sehr geehrte Damen und Herren se você não sabe o nome do responsável pela contratação, passa por uma frase apresentando você e a vaga usando sich bewerben um, depois um parágrafo sobre experiência e qualificações, e encerra com uma frase cortês e voltada para o futuro, como Ich freue mich auf Ihre Rückmeldung, com a despedida Mit freundlichen Grüßen.\n\nO erro mais comum é acrescentar um artigo depois de als, dizendo arbeite als ein Ingenieur em vez do correto arbeite als Ingenieur, ou usar für em vez de um depois de sich bewerben, ou formular pedidos de forma direta demais em vez de usar würde, que os leitores alemães esperam nesse contexto formal.",
         "tables": [
           {
             "title": "Etapas da Busca de Emprego",
@@ -2969,7 +2969,7 @@
           "Ich habe gekündigt und suche eine neue Stelle. — Pedi demissão e estou procurando uma nova posição.",
           "Der Arbeitsvertrag ist unbefristet. — O contrato de trabalho é permanente."
         ],
-        "tip": "Em sua Anschreiben, use Konjunktiv II (\"Ich würde gerne...\", \"Es wäre mir eine Ehre...\") para demonstrar respeito e educação."
+        "tip": "Em sua Anschreiben, use Konjunktiv II (\"Ich würde gerne...\", \"Über eine Einladung würde ich mich freuen.\") para demonstrar respeito e educação."
       },
       "vocabulary": [
         {
@@ -3658,8 +3658,8 @@
           "type": "preposition"
         },
         {
-          "german": "angeblich",
-          "arabic": "supostamente",
+          "german": "vermutlich",
+          "arabic": "presumivelmente",
           "type": "adverb"
         },
         {
@@ -3842,7 +3842,7 @@
           {
             "id": "b1-07-q8",
             "type": "multiple-choice",
-            "question": "Direto: \"Ich komme.\" → Indireto:",
+            "question": "Direkte: \"Ich komme.\" → Indirekte (Konjunktiv I):",
             "options": [
               "Er sagt, ich komme",
               "Er sagt, er kommt",
@@ -3900,7 +3900,7 @@
           {
             "id": "b1-07-q14",
             "type": "multiple-choice",
-            "question": "Em Indirekte Rede, o verbo geralmente está em:",
+            "question": "Na Indirekte Rede formal, o verbo geralmente está em:",
             "options": [
               "Indikativ Präsens",
               "Konjunktiv I",
@@ -3999,7 +3999,7 @@
       "title": "Plusquamperfekt — Pretérito Mais-que-Perfeito",
       "grammar": {
         "title": "Plusquamperfekt: nachdem ich gegessen hatte",
-        "content": "Imagine que você está contando a um amigo sobre o seu dia e precisa deixar claro que um evento aconteceu antes de outro evento passado que você acabou de mencionar. Muitos idiomas lidam com isso de forma frouxa, deixando que palavras como \"já\" ou \"antes disso\" carreguem o sentido. O alemão, em vez disso, tem um tempo verbal dedicado exatamente a essa ideia: o **Plusquamperfekt**, muitas vezes chamado de \"mais-que-perfeito\". Ele descreve um evento que aconteceu antes de outro evento passado mencionado na mesma frase ou no contexto próximo — o \"passado do passado\".\n\nPor que o alemão precisa de um tempo verbal separado para isso? Porque a gramática alemã obriga o falante a mostrar a ordem dos eventos explicitamente por meio da própria escolha do tempo verbal, sobretudo ao ligar duas orações com **nachdem** (\"depois que\"). Quando você conecta duas orações com nachdem, o evento anterior deve estar no Plusquamperfekt, enquanto o evento posterior é expresso no Präteritum (ou no Perfekt, se a oração principal estiver em um tempo relacionado ao presente).\n\nA mecânica é simples uma vez que você conhece o Perfekt: pegue o verbo auxiliar haben ou sein, mas coloque-o na forma do Präteritum — hatte em vez de habe, ou war em vez de bin — e depois acrescente o Partizip II no fim da frase, exatamente como no Perfekt. A regra para escolher haben ou sein é a mesma que você já conhece: sein com verbos de movimento como gehen e fahren, e com verbos de mudança como aufwachen e werden; haben com todo o resto.\n\nUma diferença fundamental em relação a idiomas mais baseados no contexto é que o alemão não deixa você depender só do contexto — o próprio tempo verbal precisa carregar a linha do tempo, e errar isso deixa a cronologia da frase confusa. O erro mais comum é usar o Perfekt comum em vez do Plusquamperfekt dentro de uma oração com nachdem quando a oração principal está no Präteritum: escrever \"Nachdem ich gegessen habe, ging ich schlafen\" em vez do correto \"Nachdem ich gegessen hatte, ging ich schlafen.\" Lembre-se da regra de ouro: o evento anterior sempre vai no Plusquamperfekt, o posterior no Präteritum ou no Perfekt — os dois tempos nunca podem ser iguais na mesma frase.",
+        "content": "Imagine que você está contando a um amigo sobre o seu dia e precisa deixar claro que um evento aconteceu antes de outro evento passado que você acabou de mencionar. Muitos idiomas lidam com isso de forma frouxa, deixando que palavras como \"já\" ou \"antes disso\" carreguem o sentido. O alemão, em vez disso, tem um tempo verbal dedicado exatamente a essa ideia: o **Plusquamperfekt**, muitas vezes chamado de \"mais-que-perfeito\". Ele descreve um evento que aconteceu antes de outro evento passado mencionado na mesma frase ou no contexto próximo — o \"passado do passado\".\n\nPor que o alemão precisa de um tempo verbal separado para isso? Porque a gramática alemã obriga o falante a mostrar a ordem dos eventos explicitamente por meio da própria escolha do tempo verbal, sobretudo ao ligar duas orações com **nachdem** (\"depois que\"). Quando você conecta duas orações com nachdem e a oração principal está no passado (Präteritum ou Perfekt), o evento anterior deve estar no Plusquamperfekt. Quando a oração principal está no presente ou no futuro, a oração com nachdem usa o Perfekt: Nachdem ich gegessen habe, gehe ich schlafen.\n\nA mecânica é simples uma vez que você conhece o Perfekt: pegue o verbo auxiliar haben ou sein, mas coloque-o na forma do Präteritum — hatte em vez de habe, ou war em vez de bin — e depois acrescente o Partizip II no fim da frase, exatamente como no Perfekt. A regra para escolher haben ou sein é a mesma que você já conhece: sein com verbos de movimento como gehen e fahren, com verbos de mudança como aufwachen e werden, e com bleiben, sein, passieren e geschehen; haben com quase todo o resto.\n\nUma diferença fundamental em relação a idiomas mais baseados no contexto é que o alemão não deixa você depender só do contexto — o próprio tempo verbal precisa carregar a linha do tempo, e errar isso deixa a cronologia da frase confusa. O erro mais comum é usar o Perfekt comum em vez do Plusquamperfekt dentro de uma oração com nachdem quando a oração principal está no Präteritum: escrever \"Nachdem ich gegessen habe, ging ich schlafen\" em vez do correto \"Nachdem ich gegessen hatte, ging ich schlafen.\" Lembre-se da regra de ouro para histórias no passado: com nachdem, o evento anterior vai no Plusquamperfekt, o posterior no Präteritum ou no Perfekt.",
         "tables": [
           {
             "title": "Plusquamperfekt — Formação",
@@ -4315,10 +4315,10 @@
           "type": "adverb"
         },
         {
-          "german": "die Reihenfolge",
-          "arabic": "a ordem, sequência",
-          "gender": "die",
-          "plural": "Reihenfolgen",
+          "german": "der Ablauf",
+          "arabic": "o desenrolar dos acontecimentos",
+          "gender": "der",
+          "plural": "die Abläufe",
           "type": "noun"
         }
       ],
@@ -4550,7 +4550,7 @@
             "type": "multiple-choice",
             "question": "Ordem temporal correta:",
             "options": [
-              "Plusquam → Perfekt",
+              "Perfekt → Plusquam",
               "Plusquam → Präteritum",
               "Präteritum → Plusquam",
               "não importa"
@@ -4583,7 +4583,7 @@
         "content": "Em muitos idiomas, um adjetivo simplesmente concorda com o substantivo em gênero e número — nada mais. O alemão é um pouco mais exigente: um adjetivo colocado diretamente antes de um substantivo (não depois de uma forma do verbo \"ser/estar\") precisa carregar uma terminação que reflete três coisas ao mesmo tempo — o **gênero** do substantivo (masculino/feminino/neutro), o seu **caso** (Nominativ, Akkusativ, Dativ, Genitiv) e o seu **número**. Isso se chama **Adjektivdeklination**, a declinação do adjetivo, e é um dos tópicos do B1 que recompensa a prática sistemática em vez da memorização mecânica.\n\nO segredo não é memorizar tabelas enormes — é entender uma ideia: a frase precisa \"mostrar\" o gênero e o caso claramente uma única vez, seja pelo artigo (der/die/das ou ein/eine), seja pela própria terminação do adjetivo, caso o artigo esteja ausente ou seja ambíguo. Qual conjunto de terminações será usado depende de como essa tarefa é dividida entre o artigo e o adjetivo.\n\nHá três situações. Primeira: depois de um artigo definido claro como der, die, das ou diese, o artigo já mostrou o gênero e o caso, então o adjetivo só precisa de uma terminação fraca e neutra — ou -e ou, na maioria dos casos, -en; você diz der große Mann, mas den großen Mann. Segunda: depois de um artigo indefinido como ein, kein ou mein — que no Nominativ masculino e neutro não carregam nenhuma terminação clara própria (ein, e não einer ou eines) — o adjetivo precisa compensar essa terminação ausente, então você diz ein großer Mann (o adjetivo assume o -er que o artigo deveria ter mostrado), mas eine große Frau (eine já é claro, então o adjetivo apenas assume -e). Terceira: sem nenhum artigo, o adjetivo sozinho carrega todo o peso, assumindo terminações \"fortes\" que lembram as do próprio artigo definido, como em guter Kaffee ou kalten Tee no Akkusativ.\n\nO erro mais comum é tratar o adjetivo alemão como se ele tivesse uma única terminação fixa, usada da mesma forma em toda frase, independentemente do artigo ou do caso — por exemplo, \"Ich sehe der große Mann\", ignorando a diferença entre Nominativ e Akkusativ. Lembre-se da regra de ouro: verifique primeiro o artigo. Se ele mostra claramente o gênero e o caso, o adjetivo apenas assume -e ou -en; se ele é ambíguo ou está ausente, o próprio adjetivo precisa carregar essa informação.",
         "tables": [
           {
-            "title": "Com der/die/das (Nominativo + Acusativo)",
+            "title": "Com der/die/das (Nominativ, Akkusativ, Dativ, Genitiv)",
             "theme": "cases",
             "headers": [
               "Caso",
@@ -4633,7 +4633,7 @@
             ]
           },
           {
-            "title": "Com ein/kein/mein (Nominativo + Acusativo)",
+            "title": "Com ein/kein/mein (Nominativ, Akkusativ, Dativ)",
             "theme": "cases",
             "headers": [
               "Caso",
@@ -4680,7 +4680,7 @@
             "translation": "o homem alto"
           },
           {
-            "rule": "Após ein/kein/mein → -er/-e/-es",
+            "rule": "Após ein/kein/mein → -er/-e/-es no Nominativ (feminino e neutro também no Akkusativ), nos outros casos -en",
             "example": "ein großer Mann",
             "translation": "um homem alto"
           },
@@ -4999,7 +4999,7 @@
           {
             "id": "b1-09-q11",
             "type": "fill-blank",
-            "question": "Mit einer ___ Frau. (jovem — junge → fem)",
+            "question": "Mit einer ___ Frau. (jung, Dativ fem)",
             "answer": "jungen",
             "hint": "einer + jungen em Dativo"
           },
@@ -5018,9 +5018,9 @@
           {
             "id": "b1-09-q13",
             "type": "fill-blank",
-            "question": "Após der/die/das + Acusativo masc: \"den ___ Mann\"",
+            "question": "Após der/die/das + Akkusativ masc: \"den ___ Mann\" (groß)",
             "answer": "großen",
-            "hint": "der mostra o gênero → -en"
+            "hint": "den mostra o caso → -en"
           },
           {
             "id": "b1-09-q14",
@@ -5118,7 +5118,7 @@
       "title": "Umwelt und Gesellschaft — Meio Ambiente e Sociedade",
       "grammar": {
         "title": "Linguagem de Discussão e Questões Atuais",
-        "content": "Depois de dominar a descrição da vida cotidiana no A1 e no A2, o B1 pede uma habilidade qualitativamente nova: expressar opiniões e discutir questões sociais mais amplas, como o meio ambiente, a migração ou a tecnologia. É exatamente isso que é avaliado na terceira parte do exame oral (Sprechen Teil 3) do Goethe B1, em que se pede que você discuta um tema, e não apenas o descreva. A diferença entre descrever e discutir é que a discussão precisa de uma linguagem de conexão especial para ligar opiniões e apresentar múltiplos pontos de vista, não apenas de vocabulário sobre o tema.\n\nUma das ferramentas mais úteis é a estrutura pareada **Einerseits... andererseits...** (\"por um lado... por outro lado...\"), ideal para apresentar dois lados opostos de uma questão sem tomar partido de imediato — uma técnica muito valorizada no exame oral porque mostra um pensamento equilibrado. Você também vai precisar de frases que apresentam uma opinião de forma indireta e cortês em vez de brusca, como Es ist wichtig, dass... (\"é importante que...\") e Das Problem ist, dass... (\"o problema é que...\"); note que dass abre uma oração subordinada cujo verbo vai para o fim absoluto, tal como você aprendeu com nachdem e obwohl em outras lições.\n\nO verbo sollen em sua forma do Präteritum, sollten, é usado aqui não para marcar tempo passado, mas para expressar um conselho cortês ou uma recomendação geral, significando \"deveria\" — um uso que se aproxima do Konjunktiv II na sua suavidade. Você diria Wir sollten weniger Plastik verwenden em vez da ordem brusca Verwendet weniger Plastik, que soa dura em uma discussão formal. O pronome **man** é uma ferramenta central do alemão para falar de uma regra geral que se aplica às \"pessoas\" ou a \"qualquer um\" sem nomear um sujeito específico — mais ou menos equivalente a um \"a gente\" ou \"se\" impessoal em afirmações gerais, como em Man muss die Umwelt schützen (\"deve-se proteger o meio ambiente\").\n\nUm erro comum é tratar man como um pronome pessoal comum que pode ser livremente trocado por er ou sie, quando na verdade ele é um pronome impessoal com forma fixa apenas no Nominativ (assume formas diferentes, einen/einem, nos outros casos), e nunca deve ser usado para se referir a uma pessoa específica mencionada antes.",
+        "content": "Depois de dominar a descrição da vida cotidiana no A1 e no A2, o B1 pede uma habilidade qualitativamente nova: expressar opiniões e discutir questões sociais mais amplas, como o meio ambiente, a migração ou a tecnologia. O exame oral também avalia isso. No Goethe B1, você apresenta um tema no Sprechen Teil 2, com a sua própria opinião e argumentos a favor e contra; no Teil 3, você comenta a apresentação do seu parceiro, faz uma pergunta sobre ela e responde a perguntas sobre a sua. No telc B1, você e o seu parceiro conversam juntos sobre um tema. A diferença entre descrever e discutir é que a discussão precisa de uma linguagem de conexão especial para ligar opiniões e apresentar múltiplos pontos de vista, não apenas de vocabulário sobre o tema.\n\nUma das ferramentas mais úteis é a estrutura pareada **Einerseits... andererseits...** (\"por um lado... por outro lado...\"), ideal para apresentar dois lados opostos de uma questão sem tomar partido de imediato — uma técnica muito valorizada no exame oral porque mostra um pensamento equilibrado. Você também vai precisar de frases que apresentam uma opinião de forma indireta e cortês em vez de brusca, como Es ist wichtig, dass... (\"é importante que...\") e Das Problem ist, dass... (\"o problema é que...\"); note que dass abre uma oração subordinada cujo verbo vai para o fim absoluto, tal como você aprendeu com nachdem e obwohl em outras lições.\n\nA forma sollten é usada aqui para expressar um conselho cortês ou uma recomendação geral, significando \"deveria\". É o Konjunktiv II de sollen; é igualzinha ao Präteritum, mas não fala do passado. Você diria Wir sollten weniger Plastik verwenden em vez da ordem brusca Verwendet weniger Plastik, que soa dura em uma discussão formal. O pronome **man** é uma ferramenta central do alemão para falar de uma regra geral que se aplica às \"pessoas\" ou a \"qualquer um\" sem nomear um sujeito específico — mais ou menos equivalente a um \"a gente\" ou \"se\" impessoal em afirmações gerais, como em Man muss die Umwelt schützen (\"deve-se proteger o meio ambiente\").\n\nUm erro comum é tratar man como um pronome pessoal comum que pode ser livremente trocado por er ou sie, quando na verdade ele é um pronome impessoal com forma fixa apenas no Nominativ (assume formas diferentes, einen/einem, nos outros casos), e nunca deve ser usado para se referir a uma pessoa específica mencionada antes.",
         "tables": [
           {
             "title": "Preposições Temporais",
@@ -5187,7 +5187,7 @@
           "Integration bedeutet Teilhabe. — Integração significa participação.",
           "Wir sollten Bäume pflanzen. — Devemos plantar árvores."
         ],
-        "tip": "No exame oral Goethe B1 (Parte 3), você discutirá um tópico — memorize 5 frases de discussão fortes (\"Ich finde, dass...\", \"Einerseits...\", \"Das Problem ist...\")."
+        "tip": "No exame oral Goethe B1, você apresenta um tema (Teil 2) e depois conversa sobre as duas apresentações (Teil 3) — memorize 5 frases fortes para dar opiniões (\"Ich finde, dass...\", \"Einerseits...\", \"Das Problem ist...\")."
       },
       "vocabulary": [
         {
@@ -5644,7 +5644,7 @@
       "title": "Viagens e Experiências — Travel and Experiences",
       "grammar": {
         "title": "Falando sobre Experiências de Viagem",
-        "content": "Falar de uma viagem que você fez é um dos temas mais frequentes no exame oral do B1, especificamente no Sprechen Teil 2, em que você faz uma apresentação curta e organizada sobre uma experiência pessoal. Isso exige combinar três ferramentas gramaticais que você aprendeu separadamente em uma narrativa coerente: **Perfekt** para narrar a sequência principal de eventos em ordem, **Plusquamperfekt** quando você precisa apontar um evento que aconteceu antes de outro evento passado que você já mencionou, e **Relativsätze** (orações relativas) para descrever lugares e pessoas com mais detalhes do que um único adjetivo permite, como em Das Hotel, in dem wir wohnten, war sehr schön (\"O hotel em que ficamos era muito bonito\").\n\nUm ponto que merece atenção especial são as preposições usadas com destinos, já que a escolha em alemão depende do tipo de lugar, e não apenas de um sentido geral de \"para\". Isso difere de idiomas que muitas vezes se viram com uma única palavra multiuso para \"para\". Com cidades e a maioria dos países (gramaticalmente neutros), você usa **nach** sem nenhum artigo, como em nach Marokko ou nach Berlin. Com países gramaticalmente femininos ou plurais, como die Türkei, die Schweiz ou die USA, você usa **in die**, porque esses países carregam um artigo fixo que precisa permanecer visível. Com destinos naturais como o mar ou as montanhas, você usa an ou auf conforme o tipo de lugar, como em ans Meer ou auf die Insel.\n\nO Perfekt sozinho não basta para contar uma história rica; uma narrativa forte de nível B1 mistura os eventos principais no Perfekt com toques descritivos vindos de orações relativas ou de frases expressivas prontas como Das hat mich beeindruckt (\"isso me impressionou\") ou Es hat mir sehr gefallen (\"gostei muito\"), que dão à narração uma qualidade pessoal e emotiva, para além de uma lista seca de fatos.\n\nO erro mais comum é usar in em vez de nach ao falar de um destino (wohin?) em vez de uma localização (wo?), produzindo frases como Ich fahre in Deutschland quando o sentido pretendido é \"estou viajando para a Alemanha\" — a forma correta é Ich fahre nach Deutschland. Lembre-se: in marca o estar dentro de um lugar, enquanto nach marca o deslocar-se em direção a ele — uma distinção crucial entre as preposições de movimento do alemão.",
+        "content": "Viagem é um tema frequente no B1. No Goethe B1 Sprechen Teil 2, você faz uma apresentação curta sobre um tema dado, seguindo cinco slides: tema e estrutura, a sua própria experiência, a situação no seu país, vantagens e desvantagens com a sua opinião, e um encerramento com agradecimento. Ao falar da sua própria experiência, muitas vezes você conta uma pequena história. Isso exige combinar três ferramentas gramaticais que você aprendeu separadamente em uma narrativa coerente: **Perfekt** para narrar a sequência principal de eventos em ordem, **Plusquamperfekt** quando você precisa apontar um evento que aconteceu antes de outro evento passado que você já mencionou, e **Relativsätze** (orações relativas) para descrever lugares e pessoas com mais detalhes do que um único adjetivo permite, como em Das Hotel, in dem wir wohnten, war sehr schön (\"O hotel em que ficamos era muito bonito\").\n\nUm ponto que merece atenção especial são as preposições usadas com destinos, já que a escolha em alemão depende do tipo de lugar, e não apenas de um sentido geral de \"para\". Isso difere de idiomas que muitas vezes se viram com uma única palavra multiuso para \"para\". Com cidades e a maioria dos países (gramaticalmente neutros), você usa **nach** sem nenhum artigo, como em nach Marokko ou nach Berlin. Com países gramaticalmente femininos ou plurais, como die Türkei, die Schweiz ou die USA, você usa **in die**, porque esses países carregam um artigo fixo que precisa permanecer visível. Com destinos naturais, a preposição depende do tipo de lugar: ans Meer, auf die Insel, in die Berge, mas auf den Berg para uma única montanha.\n\nO Perfekt sozinho não basta para contar uma história rica; uma narrativa forte de nível B1 mistura os eventos principais no Perfekt com toques descritivos vindos de orações relativas ou de frases expressivas prontas como Das hat mich beeindruckt (\"isso me impressionou\") ou Es hat mir sehr gefallen (\"gostei muito\"), que dão à narração uma qualidade pessoal e emotiva, para além de uma lista seca de fatos.\n\nO erro mais comum é usar in em vez de nach ao falar de um destino (wohin?) em vez de uma localização (wo?), produzindo frases como Ich fahre in Deutschland quando o sentido pretendido é \"estou viajando para a Alemanha\" — a forma correta é Ich fahre nach Deutschland. Lembre-se: com cidades e países sem artigo, in responde a wo? (in Deutschland) e nach responde a wohin? (nach Deutschland). Países com artigo usam in nos dois casos: in der Türkei, in die Türkei.",
         "tables": [
           {
             "title": "Preposições com Países e Cidades",
@@ -5664,7 +5664,7 @@
               },
               {
                 "cells": [
-                  "País (neutro)",
+                  "País (neutro gramatical)",
                   "in Deutschland",
                   "nach Deutschland"
                 ]
@@ -5696,7 +5696,7 @@
         ],
         "rules": [
           {
-            "rule": "nach para cidades e países neutros",
+            "rule": "nach para cidades e países de gênero neutro",
             "example": "Ich fliege nach Marokko.",
             "translation": "Estou voando para Marrocos."
           },
@@ -5721,7 +5721,7 @@
           "Das Hotel, in dem wir wohnten, war sehr schön. — O hotel onde ficamos era muito bonito.",
           "Am liebsten reise ich ans Meer. — Prefiro viajar para o mar."
         ],
-        "tip": "No Goethe B1 Sprechen Teil 2, você apresentará um tópico — prepare uma história de viagem com antecedência com 10 frases."
+        "tip": "No Goethe B1 Sprechen Teil 2, você apresenta um tema dado em cinco slides — pratique os cinco passos com temas diferentes em vez de memorizar uma única história de viagem."
       },
       "vocabulary": [
         {
@@ -6193,10 +6193,10 @@
       "title": "Wiederholung B1 — Revisão Abrangente",
       "grammar": {
         "title": "Resumo B1 e Preparação para o Goethe-Zertifikat",
-        "content": "Você chegou ao fim do B1, e esta lição não é um novo ponto gramatical — é uma pausa deliberada para reorganizar tudo o que você construiu ao longo dos últimos meses em um único sistema conectado. A língua não se aprende como um monte de regras separadas; ela só se torna utilizável quando essas regras se ligam entre si em uma única ferramenta à qual você recorre sem pensar.\n\nEis o formato da jornada: no A1 e no A2 você aprendeu a descrever o presente e o passado simples, e a fazer e responder perguntas básicas. O B1 lhe deu ferramentas para expressar coisas muito mais abstratas — coisas que ainda não aconteceram, mas que poderiam (**Konjunktiv II**), ações que aconteceram a você em vez de por você (**Passiv**), coisas que pertencem a outra pessoa (**Genitiv**), uma oração que descreve um substantivo ao encaixar outra oração dentro dele (**Relativsätze**), causa e contradição como *deshalb* e *obwohl*, um evento anterior a outro evento passado (**Plusquamperfekt**), e relatar o que alguém disse sem repetir as palavras exatas (**indirekte Rede**). Essas não são regras dispersas — juntas, elas formam a sua capacidade de narrar, discutir e negociar em situações reais: moradia, trabalho, universidade, consultório médico, entrevista de emprego.\n\nO exame Goethe-Zertifikat B1 é construído exatamente sobre essa lógica. Suas quatro seções — Lesen, Hören, Schreiben, Sprechen — não testam se você consegue recitar uma regra isolada; elas testam se você consegue usá-la naturalmente: entender um anúncio, escrever um e-mail de reclamação, planejar algo junto com um parceiro no exame oral.\n\nA diferença entre o B1 e os níveis anteriores é que já não se espera que você seja impecável com cada regra — espera-se que você seja compreendido e fluente o suficiente, já que os examinadores buscam **comunicação eficaz** muito mais do que ausência de erros.\n\nO erro mais comum nesta etapa é memorizar regras no papel sem treinar o ouvido e a boca diariamente, de modo que os aprendizes conhecem uma regra perfeitamente por escrito, mas hesitam em falar diante de um examinador ou na rua. A solução: fale todos os dias, mesmo que 15 minutos, até essas estruturas passarem de conhecimento teórico a reflexo automático.",
+        "content": "Você está perto do fim do B1, e esta lição não é um novo ponto gramatical — é uma pausa deliberada para reorganizar tudo o que você construiu ao longo dos últimos meses em um único sistema conectado. A língua não se aprende como um monte de regras separadas; ela só se torna utilizável quando essas regras se ligam entre si em uma única ferramenta à qual você recorre sem pensar.\n\nEis o formato da jornada: no A1 e no A2 você aprendeu a descrever o presente e o passado simples, e a fazer e responder perguntas básicas. O B1 lhe deu ferramentas para expressar coisas muito mais abstratas — coisas que ainda não aconteceram, mas que poderiam (**Konjunktiv II**), ações que aconteceram a você em vez de por você (**Passiv**), coisas que pertencem a outra pessoa (**Genitiv**), uma oração que descreve um substantivo ao encaixar outra oração dentro dele (**Relativsätze**), causa e contradição como *deshalb* e *obwohl*, um evento anterior a outro evento passado (**Plusquamperfekt**), e relatar o que alguém disse sem repetir as palavras exatas (**indirekte Rede**). Essas não são regras dispersas — juntas, elas formam a sua capacidade de narrar, discutir e negociar em situações reais: moradia, trabalho, universidade, consultório médico, entrevista de emprego.\n\nO exame Goethe-Zertifikat B1 é construído exatamente sobre essa lógica. Suas quatro seções — Lesen, Hören, Schreiben, Sprechen — não testam se você consegue recitar uma regra isolada; elas testam se você consegue usá-la naturalmente: entender um anúncio, escrever um e-mail de reclamação, planejar algo junto com um parceiro no exame oral.\n\nA diferença entre o B1 e os níveis anteriores é que já não se espera que você seja impecável com cada regra — espera-se que você seja compreendido e fluente o suficiente, já que os examinadores buscam **comunicação eficaz** muito mais do que ausência de erros.\n\nO erro mais comum nesta etapa é memorizar regras no papel sem treinar o ouvido e a boca diariamente, de modo que os aprendizes conhecem uma regra perfeitamente por escrito, mas hesitam em falar diante de um examinador ou na rua. A solução: fale todos os dias, mesmo que 15 minutos, até essas estruturas passarem de conhecimento teórico a reflexo automático.",
         "tables": [
           {
-            "title": "Resumo dos Seis Tempos",
+            "title": "Resumo: Tempos e Konjunktiv II",
             "theme": "conjugation",
             "headers": [
               "Zeit",
@@ -6207,7 +6207,7 @@
               {
                 "cells": [
                   "Präsens",
-                  "verbo básico",
+                  "raiz do verbo + terminação",
                   "ich gehe"
                 ]
               },
@@ -6221,7 +6221,7 @@
               {
                 "cells": [
                   "Präteritum",
-                  "raiz do verbo + pronome",
+                  "raiz + -te + terminação (machte) ou raiz modificada (ging)",
                   "ich ging"
                 ]
               },
@@ -6242,7 +6242,7 @@
               },
               {
                 "cells": [
-                  "Konjunktiv II",
+                  "Konjunktiv II (modo, não um tempo)",
                   "würde + Infinitiv",
                   "ich würde gehen"
                 ]
@@ -6277,7 +6277,7 @@
           "Ich mag den großen roten Hund. — Eu gosto do cachorro grande e vermelho.",
           "Meiner Meinung nach ist das wichtig. — Na minha opinião, isso é importante."
         ],
-        "tip": "Depois de B1, você pode trabalhar e estudar na Alemanha! Continue para B2 para entender completamente as notícias e palestras."
+        "tip": "O B1 basta para o dia a dia e para muitos empregos. Profissões regulamentadas, como a enfermagem, geralmente exigem B2, e um curso superior em alemão geralmente exige C1, então continue para o B2!"
       },
       "vocabulary": [
         {
@@ -6326,9 +6326,9 @@
           "gender": "die"
         },
         {
-          "german": "der Fortschritt",
-          "arabic": "o progresso",
-          "plural": "die Fortschritte",
+          "german": "der Lernplan",
+          "arabic": "o plano de estudos",
+          "plural": "die Lernpläne",
           "type": "noun",
           "gender": "der"
         },
@@ -6743,7 +6743,7 @@
       "title": "O tempo futuro — Futur I + Futur II",
       "grammar": {
         "title": "werden + Infinitiv (futuro simples) + werden + Partizip + haben/sein (futuro perfeito)",
-        "content": "Muitos idiomas marcam o futuro com uma pequena partícula ligada ao verbo no presente, deixando a forma do verbo intacta. O alemão segue um caminho diferente: usa um verbo auxiliar completo, **werden** (literalmente \"tornar-se\"), conjugado conforme o sujeito, enquanto o verbo principal vai para o fim absoluto da frase na sua forma não conjugada, o infinitivo. Essa estrutura é o **Futur I**: *werden* conjugado na sua segunda posição habitual, verbo principal na forma básica no fim.\n\nExemplo: *Ich werde morgen nach Berlin fahren* — *werde* está conjugado para *ich*, e *fahren* permanece inalterado no fim, exatamente como os verbos modais (**Modalverben**) do A2, como *ich kann fahren*. Se você domina a ordem das palavras com os verbos modais, já conhece a estrutura do Futur I sem perceber.\n\nA verdadeira surpresa é que os falantes de alemão raramente usam o Futur I na conversa cotidiana. Quando uma expressão de tempo já sinaliza o futuro — *morgen*, *nächste Woche* — os falantes simplesmente usam o presente (**Präsens**): *Ich gehe morgen ins Kino* em vez de *Ich werde morgen ins Kino gehen*. Ambos estão corretos, mas o primeiro é muito mais natural. O Futur I fica reservado para situações específicas: uma promessa firme (*Ich werde dich nicht vergessen*), uma previsão (*Es wird morgen regnen*) ou uma insistência (*Du wirst das jetzt machen!*).\n\nUma reviravolta adicional: com uma palavra como *wohl* ou *sicher*, o Futur I não trata de futuro nenhum — ele expressa uma **suposição sobre o presente**. *Er wird wohl krank sein* significa \"ele provavelmente está doente agora\", não \"ele estará doente amanhã\".\n\nO **Futur II** (*werden* + particípio passado + *haben*/*sein*) é raro, usado para dizer que uma ação já estará concluída em algum ponto futuro, como em *Bis Ende des Jahres werde ich Deutschland erreicht haben*. Não se preocupe muito com ele neste nível.\n\nUm erro comum é usar *werden* em excesso em toda frase de futuro, tratando-o como um equivalente direto de uma partícula de futuro. Geralmente, a escolha melhor é o presente mais uma expressão de tempo, guardando *werden* para promessas genuínas, previsões ou ênfase.",
+        "content": "Muitos idiomas marcam o futuro com uma pequena partícula ligada ao verbo no presente, deixando a forma do verbo intacta. O alemão segue um caminho diferente: usa um verbo auxiliar completo, **werden** (literalmente \"tornar-se\"), conjugado conforme o sujeito, enquanto o verbo principal vai para o fim absoluto da frase na sua forma não conjugada, o infinitivo. Essa estrutura é o **Futur I**: *werden* conjugado na sua segunda posição habitual, verbo principal na forma básica no fim.\n\nExemplo: *Ich werde morgen nach Berlin fahren* — *werde* está conjugado para *ich*, e *fahren* permanece inalterado no fim, exatamente como os verbos modais (**Modalverben**) do A2, como *ich kann fahren*. Se você domina a ordem das palavras com os verbos modais, já conhece a estrutura do Futur I sem perceber.\n\nA verdadeira surpresa é que os falantes de alemão raramente usam o Futur I na conversa cotidiana. Quando uma expressão de tempo já sinaliza o futuro — *morgen*, *nächste Woche* — os falantes simplesmente usam o presente (**Präsens**): *Ich gehe morgen ins Kino* em vez de *Ich werde morgen ins Kino gehen*. Ambos estão corretos, mas o primeiro é muito mais natural. O Futur I fica reservado para situações específicas: uma promessa firme (*Ich werde dich nicht vergessen*), uma previsão (*Es wird morgen regnen*) ou uma insistência (*Du wirst das jetzt machen!*).\n\nUma reviravolta adicional: com uma palavra como *wohl*, o Futur I muitas vezes não trata de futuro nenhum — ele expressa uma **suposição sobre o presente**. *Er wird wohl krank sein* significa \"ele provavelmente está doente agora\", não \"ele estará doente amanhã\". O contexto decide: *Du wirst die Prüfung sicher bestehen* fala do futuro.\n\nO **Futur II** (*werden* + particípio passado + *haben*/*sein*) é raro, usado para dizer que uma ação já estará concluída em algum ponto futuro, como em *Bis Ende des Jahres werde ich Deutschland erreicht haben*. Não se preocupe muito com ele neste nível.\n\nUm erro comum é usar *werden* em excesso em toda frase de futuro, tratando-o como um equivalente direto de uma partícula de futuro. Geralmente, a escolha melhor é o presente mais uma expressão de tempo, guardando *werden* para promessas genuínas, previsões ou ênfase.",
         "tables": [
           {
             "title": "Futur I — conjugação de werden",
@@ -6853,7 +6853,7 @@
             "translation": "Vai ficar frio."
           },
           {
-            "rule": "Futur I + wohl/sicher = suposição sobre o presente, não futuro!",
+            "rule": "Futur I + wohl muitas vezes é uma suposição sobre o presente, não sobre o futuro!",
             "example": "Er wird wohl krank sein.",
             "translation": "Ele provavelmente está doente agora."
           },
@@ -7367,7 +7367,7 @@
               "Ele ficará doente",
               "Ele provavelmente está doente agora",
               "Ele estará doente amanhã",
-              "Ele deve estar doente"
+              "Ele estava doente ontem"
             ],
             "answer": "Ele provavelmente está doente agora"
           }
@@ -7378,7 +7378,7 @@
       "title": "Verbos com preposições — Verben mit Präpositionen",
       "grammar": {
         "title": "Verbos que exigem uma preposição específica + o caso correto",
-        "content": "Muitos verbos alemães não aceitam um objeto direto por conta própria — eles precisam de uma preposição fixa que os ligue ao que vem a seguir, e essa preposição não é opcional nem dedutível a partir do significado. Ela é simplesmente parte do verbo, da mesma forma que certos verbos vêm sempre com um prefixo separável fixo. O verbo *warten* (\"esperar\") nunca é usado sozinho antes de um substantivo; é sempre *warten auf*. O verbo *sich freuen* (\"alegrar-se\") precisa de *auf* ou *über* conforme o sentido preciso pretendido.\n\nO desafio central é que a preposição alemã raramente coincide com a usada para o verbo equivalente em outro idioma que você conheça. Você pode dizer \"esperar pelo ônibus\", mas o alemão insiste em *auf*: *warten auf den Bus*. Você pode dizer \"pensar em\", mas o alemão usa *an*: *denken an dich*, e não *in*. A tradução ao pé da letra é uma armadilha real, e a única solução é tratar cada verbo junto com sua preposição como uma única unidade memorizada desde o primeiro dia — da mesma forma que você memoriza um substantivo novo junto com seu artigo *der*, *die* ou *das*.\n\nUm segundo ponto importante: a preposição depois desses verbos força um caso específico, **Akkusativ** ou **Dativ**, independentemente do que essa preposição faça em outros contextos. Por exemplo, *an*, *auf*, *in* e *über* sempre exigem Akkusativ aqui, ainda que no uso espacial comum possam exigir Dativ conforme a pergunta *wo* ou *wohin*. Memorize o trio completo junto: verbo, preposição, caso.\n\nPara se referir de volta a uma coisa em vez de repetir o substantivo, não diga *auf es* — use uma forma que começa com *da-* ou *dar-* (antes de vogal), como *darauf*, *daran*: *Wartest du auf den Bus? — Ja, ich warte darauf.* Para uma pessoa, mantenha a preposição comum mais o pronome: *Ich warte auf ihn.*\n\nUm verbo merece atenção especial: **sich freuen** se divide em dois significados conforme a preposição. **sich freuen auf** significa aguardar com expectativa algo que ainda não aconteceu, como umas férias; **sich freuen über** significa estar feliz com algo que já aconteceu, como um presente recém-recebido.\n\nO erro mais frequente é traduzir a preposição diretamente de outro idioma em vez de memorizar o par alemão como ele é, produzindo erros como *warten für* em vez de *warten auf*. O remédio é a repetição e a memorização cumulativa, não deduzir a preposição logicamente a partir do significado.",
+        "content": "Muitos verbos alemães não aceitam um objeto direto por conta própria — eles precisam de uma preposição fixa que os ligue ao que vem a seguir, e essa preposição não é opcional nem dedutível a partir do significado. Ela é simplesmente parte do verbo, da mesma forma que certos verbos vêm sempre com um prefixo separável fixo. O verbo *warten* (\"esperar\") nunca é usado sozinho antes de um substantivo; é sempre *warten auf*. O verbo *sich freuen* (\"alegrar-se\") precisa de *auf* ou *über* conforme o sentido preciso pretendido.\n\nO desafio central é que a preposição alemã raramente coincide com a usada para o verbo equivalente em outro idioma que você conheça. Você pode dizer \"esperar pelo ônibus\", mas o alemão insiste em *auf*: *warten auf den Bus*. Você pode dizer \"pensar em\", mas o alemão usa *an*: *denken an dich*, e não *in*. A tradução ao pé da letra é uma armadilha real, e a única solução é tratar cada verbo junto com sua preposição como uma única unidade memorizada desde o primeiro dia — da mesma forma que você memoriza um substantivo novo junto com seu artigo *der*, *die* ou *das*.\n\nUm segundo ponto importante: a preposição depois desses verbos força um caso específico, **Akkusativ** ou **Dativ**, independentemente do que essa preposição faça em outros contextos. Por exemplo, *über* sempre exige Akkusativ aqui, e *auf* e *an* geralmente também (*warten auf den Bus*, *denken an dich*), mas alguns verbos pedem Dativ: *bestehen auf*, *teilnehmen an*, *arbeiten an*. A pergunta *wo* ou *wohin* não ajuda com esses verbos. Memorize o trio completo junto: verbo, preposição, caso.\n\nPara se referir de volta a uma coisa em vez de repetir o substantivo, não diga *auf es* — use uma forma que começa com *da-* ou *dar-* (antes de vogal), como *darauf*, *daran*: *Wartest du auf den Bus? — Ja, ich warte darauf.* Para uma pessoa, mantenha a preposição comum mais o pronome: *Ich warte auf ihn.*\n\nUm verbo merece atenção especial: **sich freuen** se divide em dois significados conforme a preposição. **sich freuen auf** significa aguardar com expectativa algo que ainda não aconteceu, como umas férias; **sich freuen über** significa estar feliz com algo que já aconteceu, como um presente recém-recebido.\n\nO erro mais frequente é traduzir a preposição diretamente de outro idioma em vez de memorizar o par alemão como ele é, produzindo erros como *warten für* em vez de *warten auf*. O remédio é a repetição e a memorização cumulativa, não deduzir a preposição logicamente a partir do significado.",
         "tables": [
           {
             "title": "Verbos + preposição (Acusativo)",
@@ -7560,14 +7560,14 @@
             "translation": "Estou esperando o ônibus."
           },
           {
-            "rule": "Com uma coisa, use da(r)-: warte ich darauf?",
+            "rule": "Com uma coisa, use da(r)- + preposição: darauf, daran, damit.",
             "example": "Wartest du? — Ja, ich warte darauf.",
             "translation": "Você está esperando? — Sim, estou esperando por isso."
           },
           {
             "rule": "Com uma pessoa, use preposição + pronome: für ihn, mit ihr.",
             "example": "Auf wen wartest du? — Auf ihn.",
-            "translation": "Esperando por quem? — Por ele."
+            "translation": "Por quem você está esperando? — Por ele."
           },
           {
             "rule": "sich freuen auf (futuro) ≠ sich freuen über (algo acontecendo agora/passado).",
@@ -7892,7 +7892,7 @@
           {
             "type": "fill-blank",
             "id": "b1-14-q5",
-            "question": "\"Sie spricht ___ dem Lehrer.\" (Dativo)",
+            "question": "\"Sie spricht ___ dem Lehrer.\" (Eles estão conversando. Dativ)",
             "answer": "mit",
             "hint": "sprechen + mit"
           },
@@ -8089,7 +8089,7 @@
       "title": "Substantivos Fracos (n-Deklination) — n-Deklination (schwache Nomen)",
       "grammar": {
         "title": "Substantivos Fracos — n-Deklination (schwache Nomen)",
-        "content": "Imagine falar de um estudante: você diz \"o estudante está estudando\" e, mais tarde, \"eu conheço o estudante\". Em muitos idiomas a palavra para \"estudante\" permanece exatamente a mesma, não importa o papel que ela exerça na frase. O alemão tem um grupo especial de substantivos masculinos que se comporta de forma muito diferente: o próprio substantivo muda de forma conforme seu papel gramatical, não apenas o artigo à sua frente. Esse grupo se chama **substantivos fracos** (schwache Nomen), regidos pelo que se conhece como declinação em -n (n-Deklination).\n\nPor que essa regra existe? Em alemão, o artigo (der, den, dem, des) normalmente carrega a informação sobre o caso, enquanto o próprio substantivo permanece fixo, como em der Mann, den Mann, dem Mann. Mas um antigo grupo de substantivos, referentes na maioria a pessoas, manteve um padrão mais antigo que acrescenta uma terminação ao próprio substantivo para marcar seu papel, de modo que o substantivo carrega o sinal do caso por si mesmo em vez de depender puramente do artigo.\n\nO mecanismo é simples uma vez que você o trate como uma única regra: no **Nominativ** (sujeito), o substantivo permanece inalterado. Nos outros três casos — **Akkusativ** (objeto direto), **Dativ** (objeto indireto) e **Genitiv** (posse) — você precisa acrescentar a terminação -(e)n ao próprio substantivo, além da mudança do artigo. Quais substantivos seguem isso? Principalmente pessoas, profissões e nacionalidades como der Student e der Kollege; substantivos terminados em -e como der Junge e der Kunde; e substantivos emprestados de outros idiomas terminados em -ist, -ent, -ant ou -at, como der Journalist, der Praktikant e der Soldat. Der Herr é um caso especial, tomando -n no singular e -en no plural.\n\nUm ponto merece atenção extra: no Genitiv, os substantivos regulares tomam -s, como em des Mannes, mas os substantivos fracos tomam -en, nunca -s — então é des Studenten, e não des Students, uma diferença que atrapalha muitos aprendizes que aplicam automaticamente a regra regular do Genitiv a todo substantivo.\n\nO erro mais comum é mudar apenas o artigo e deixar o próprio substantivo sem marca, já que uma mudança dessas normalmente só afeta palavras de ligação, e não a forma do substantivo. Um aprendiz pode dizer Ich kenne den Student em vez de den Studenten, supondo que o artigo den sozinho basta para sinalizar o sentido. A regra a lembrar: sempre que você vir um substantivo desse grupo que não seja o sujeito, acrescente -(e)n imediatamente, sem hesitar.",
+        "content": "Imagine falar de um estudante: você diz \"o estudante está estudando\" e, mais tarde, \"eu conheço o estudante\". Em muitos idiomas a palavra para \"estudante\" permanece exatamente a mesma, não importa o papel que ela exerça na frase. O alemão tem um grupo especial de substantivos masculinos que se comporta de forma muito diferente: o próprio substantivo muda de forma conforme seu papel gramatical, não apenas o artigo à sua frente. Esse grupo se chama **substantivos fracos** (schwache Nomen), regidos pelo que se conhece como declinação em -n (n-Deklination).\n\nPor que essa regra existe? Em alemão, o artigo (der, den, dem, des) normalmente carrega a informação sobre o caso, enquanto o próprio substantivo permanece fixo, como em der Mann, den Mann, dem Mann. Mas um antigo grupo de substantivos, referentes na maioria a pessoas, manteve um padrão mais antigo que acrescenta uma terminação ao próprio substantivo para marcar seu papel, de modo que o substantivo carrega o sinal do caso por si mesmo em vez de depender puramente do artigo.\n\nO mecanismo é simples uma vez que você o trate como uma única regra: no **Nominativ** (sujeito), o substantivo permanece inalterado. Nos outros três casos — **Akkusativ** (objeto direto), **Dativ** (objeto indireto) e **Genitiv** (posse) — você precisa acrescentar a terminação -(e)n ao próprio substantivo, além da mudança do artigo. Quais substantivos seguem isso? Principalmente pessoas, profissões e nacionalidades como der Student e der Kollege; substantivos terminados em -e como der Junge e der Kunde; e substantivos emprestados de outros idiomas terminados em -ist, -ent, -ant ou -at, como der Journalist, der Praktikant e der Soldat. Der Herr é um caso especial, tomando -n no singular e -en no plural.\n\nUm ponto merece atenção extra: no Genitiv, os substantivos regulares tomam -(e)s, como em des Mannes, mas os substantivos fracos tomam apenas -(e)n — então é des Studenten, e não des Students, uma diferença que atrapalha muitos aprendizes que aplicam automaticamente a regra regular do Genitiv a todo substantivo. Alguns substantivos terminados em -e recebem os dois, -ns: der Name vira des Namens, assim como der Gedanke, der Glaube e der Buchstabe.\n\nO erro mais comum é mudar apenas o artigo e deixar o próprio substantivo sem marca, já que uma mudança dessas normalmente só afeta palavras de ligação, e não a forma do substantivo. Um aprendiz pode dizer Ich kenne den Student em vez de den Studenten, supondo que o artigo den sozinho basta para sinalizar o sentido. A regra a lembrar: sempre que você vir um substantivo desse grupo que não seja o sujeito, acrescente -(e)n imediatamente, sem hesitar.",
         "tables": [
           {
             "title": "Declinação dos substantivos fracos — exemplo: der Student / der Junge / der Herr",
@@ -8213,7 +8213,7 @@
           "Das ist das Buch des Kollegen. — Este é o livro do colega.",
           "Der Kunde möchte ein Zimmer reservieren. — O cliente quer reservar um quarto.",
           "Die Lehrerin erklärt dem Jungen die Aufgabe. — A professora explica a tarefa ao menino.",
-          "Ich habe dem Herrn Müller eine E-Mail geschickt. — Eu enviei um e-mail ao Senhor Müller.",
+          "Ich habe Herrn Müller eine E-Mail geschickt. — Eu enviei um e-mail ao Senhor Müller.",
           "Der Praktikant arbeitet seit einem Monat in der Firma. — O estagiário trabalha na empresa há um mês."
         ],
         "tip": "💡 Sempre que você vir um substantivo masculino terminado em -e, -ent, -ist ou -ant, lembre-se de que provavelmente é um substantivo fraco! Pergunte a si mesmo: ele está no Nominativ? Se não, adicione -(e)n imediatamente. Essa regra cobre mais de 90% dos casos no nível B1."
@@ -8362,9 +8362,9 @@
           {
             "type": "fill-blank",
             "id": "b1-15-q3",
-            "question": "🎧 Ouça e complete a frase com a palavra que falta:",
+            "question": "🎧 Ouça e complete a frase com a palavra que falta:\nDas ist das Büro des ___________.",
             "answer": "Kollegen",
-            "hint": "Após des estamos no Genitiv — o substantivo fraco recebe -en.",
+            "hint": "Após des estamos no Genitiv — der Kollege é um substantivo fraco terminado em -e, por isso recebe -n.",
             "audioPrompt": "Das ist das Büro des Kollegen."
           },
           {
@@ -8430,9 +8430,9 @@
           {
             "type": "speaking",
             "id": "b1-15-q8",
-            "question": "Pronuncie a seguinte frase em voz alta, prestando atenção à pronúncia do sufixo -en:\n«Ich habe Herrn Müller eine Nachricht geschickt.»",
+            "question": "Pronuncie a seguinte frase em voz alta, prestando atenção à terminação -n em Herrn:\n«Ich habe Herrn Müller eine Nachricht geschickt.»",
             "answer": "Ich habe Herrn Müller eine Nachricht geschickt.",
-            "hint": "Lembre-se: Herrn = der Herr no Dativ. A pronúncia de -en é suave no final da palavra."
+            "hint": "Lembre-se: Herrn = Herr no Dativ. O -n é pronunciado de leve no final da palavra."
           }
         ]
       }
@@ -8488,9 +8488,9 @@
               {
                 "cells": [
                   "wollen",
-                  "querer / ser pretendido",
+                  "precisa ser (com voz passiva)",
                   "Das will gut geplant werden.",
-                  "Pretende-se que isso seja bem planejado."
+                  "Isso precisa ser bem planejado."
                 ]
               }
             ],
@@ -8565,7 +8565,7 @@
             "translation": "Ele diz que a porta precisa ser fechada."
           },
           {
-            "rule": "O sujeito não é mencionado na voz passiva; o foco está na ação em si, não em quem a realiza",
+            "rule": "Quem realiza a ação geralmente não é mencionado na voz passiva; o foco está na ação em si, não em quem a realiza",
             "example": "Das Licht muss ausgemacht werden.",
             "translation": "A luz precisa ser apagada. (não importa quem a apaga)"
           }
@@ -8714,7 +8714,7 @@
           {
             "type": "fill-blank",
             "id": "b1-16-q2",
-            "question": "Complete a frase escolhendo a forma correta: Das Problem _____ gelöst werden. (O problema pode ser resolvido.)",
+            "question": "Complete a frase com a forma correta de können: Das Problem _____ gelöst werden. (O problema pode ser resolvido.)",
             "answer": "kann",
             "options": [
               "kann",
@@ -8767,19 +8767,19 @@
             "pairs": [
               {
                 "left": "Das Licht muss ausgemacht werden.",
-                "right": "يجب إطفاء الضوء."
+                "right": "A luz precisa ser apagada."
               },
               {
                 "left": "Die Rechnung kann online bezahlt werden.",
-                "right": "يمكن دفع الفاتورة عبر الإنترنت."
+                "right": "A conta pode ser paga pela internet."
               },
               {
                 "left": "Hier darf nicht geparkt werden.",
-                "right": "لا يُسمح بالوقوف هنا."
+                "right": "Não é permitido estacionar aqui."
               },
               {
                 "left": "Die Aufgabe soll rechtzeitig erledigt werden.",
-                "right": "يُفترض إنجاز المهمة في الوقت المحدد."
+                "right": "A tarefa deve ser concluída no prazo."
               }
             ]
           },
@@ -8815,7 +8815,7 @@
       "title": "O Konjunktiv II no passado — Konjunktiv II der Vergangenheit",
       "grammar": {
         "title": "O Konjunktiv II no passado — hätte/wäre + Partizip II",
-        "content": "Na lição anterior você aprendeu o Konjunktiv II para coisas hipotéticas no presente ou no futuro, como \"se eu tivesse tempo, viajaria\". Mas e se você quiser falar de algo que não aconteceu no passado, e você se arrepende disso ou imagina o que teria acontecido se tivesse acontecido? É aí que entra o **Konjunktiv II der Vergangenheit** (o subjuntivo II do passado) — a forma que você usa para dizer \"gostaria de ter estudado mais\" ou \"se você tivesse me ligado, eu teria ajudado você\".\n\nEssa forma é importante no dia a dia porque os falantes de alemão a usam constantemente para expressar arrependimento por uma decisão passada ou por uma oportunidade perdida, ou para imaginar um resultado alternativo caso algo no passado tivesse ocorrido de forma diferente. Ela tem uma estrutura notavelmente diferente da hipotética do presente, então ajuda manter as duas formas mentalmente separadas em vez de tratá-las como intercambiáveis.\n\nEstruturalmente, a forma sempre tem duas partes: o verbo auxiliar **hätte** ou **wäre**, conjugado conforme o sujeito, seguido do Partizip II do verbo principal no fim da frase. A escolha entre hätte e wäre segue exatamente a mesma regra que você já conhece do tempo Perfekt: verbos que formam seu Perfekt com haben — a maioria dos verbos, sobretudo os transitivos — usam hätte, enquanto verbos de movimento e de mudança de estado que formam seu Perfekt com sein, como gehen, kommen, fahren e werden, usam wäre.\n\nUm ponto essencial a memorizar: o Partizip II nesta forma nunca muda, não importa como o sujeito mude — toda a conjugação acontece só em hätte ou wäre. Por exemplo, gelernt permanece gelernt quer você diga ich hätte gelernt, quer wir hätten gelernt.\n\nEm frases condicionais que começam com wenn, a estrutura fica um pouco mais longa porque tanto a oração subordinada quanto a principal precisam, cada uma, do seu próprio hätte ou wäre, e o Partizip II vem logo antes do verbo auxiliar no fim da oração subordinada: \"Wenn ich mehr Zeit gehabt hätte, hätte ich geholfen.\"\n\nUm erro comum é confundir essa forma com a forma mais simples do presente würde mais infinitivo, produzindo algo como \"ich würde gelernt haben\" em vez do natural \"ich hätte gelernt.\" Lembre-se: falar de um passado irreal sempre precisa de hätte ou wäre diretamente com o Partizip II, nunca de würde.",
+        "content": "Na lição anterior você aprendeu o Konjunktiv II para coisas hipotéticas no presente ou no futuro, como \"se eu tivesse tempo, viajaria\". Mas e se você quiser falar de algo que não aconteceu no passado, e você se arrepende disso ou imagina o que teria acontecido se tivesse acontecido? É aí que entra o **Konjunktiv II der Vergangenheit** (o subjuntivo II do passado) — a forma que você usa para dizer \"gostaria de ter estudado mais\" ou \"se você tivesse me ligado, eu teria ajudado você\".\n\nEssa forma é importante no dia a dia porque os falantes de alemão a usam constantemente para expressar arrependimento por uma decisão passada ou por uma oportunidade perdida, ou para imaginar um resultado alternativo caso algo no passado tivesse ocorrido de forma diferente. Ela tem uma estrutura notavelmente diferente da hipotética do presente, então ajuda manter as duas formas mentalmente separadas em vez de tratá-las como intercambiáveis.\n\nEstruturalmente, a forma normalmente tem duas partes: o verbo auxiliar **hätte** ou **wäre**, conjugado conforme o sujeito, seguido do Partizip II do verbo principal no fim da frase. A escolha entre hätte e wäre segue exatamente a mesma regra que você já conhece do tempo Perfekt: verbos que formam seu Perfekt com haben — a maioria dos verbos, sobretudo os transitivos — usam hätte, enquanto verbos que formam seu Perfekt com sein usam wäre: verbos de movimento e de mudança de estado, como gehen, kommen, fahren e werden, e também bleiben e sein.\n\nUm ponto essencial a memorizar: o Partizip II nesta forma nunca muda, não importa como o sujeito mude — toda a conjugação acontece só em hätte ou wäre. Por exemplo, gelernt permanece gelernt quer você diga ich hätte gelernt, quer wir hätten gelernt.\n\nEm frases condicionais que começam com wenn, a estrutura fica um pouco mais longa porque tanto a oração subordinada quanto a principal precisam, cada uma, do seu próprio hätte ou wäre, e o Partizip II vem logo antes do verbo auxiliar no fim da oração subordinada: \"Wenn ich mehr Zeit gehabt hätte, hätte ich geholfen.\"\n\nUm erro comum é confundir essa forma com a forma mais simples do presente würde mais infinitivo, produzindo algo como \"ich würde gelernt haben\" em vez do natural \"ich hätte gelernt.\" Lembre-se: o passado irreal precisa de hätte ou wäre, não de würde.\n\nDois padrões são um pouco diferentes. Com um verbo modal, dois infinitivos ficam no fim em vez do Partizip II: \"Ich hätte mehr lernen sollen\" (eu deveria ter estudado mais), \"Sie hätte mir helfen können\" (ela poderia ter me ajudado). E para um desejo, coloque hätte ou wäre em primeiro lugar e acrescente nur: \"Hätte ich nur mehr gelernt!\" (quem me dera ter estudado mais!).",
         "tables": [
           {
             "title": "Conjugação de hätte com Partizip II — verbos com haben",
@@ -8831,7 +8831,7 @@
                   "ich",
                   "hätte",
                   "Ich hätte gelernt.",
-                  "Eu teria aprendido / Quem me dera ter aprendido"
+                  "Eu teria aprendido"
                 ]
               },
               {
@@ -8892,7 +8892,7 @@
                   "ich",
                   "wäre",
                   "Ich wäre gegangen.",
-                  "Eu teria ido / Quem me dera ter ido"
+                  "Eu teria ido"
                 ]
               },
               {
@@ -8944,7 +8944,7 @@
           {
             "rule": "Forma básica com hätte: para verbos que usam haben no Perfekt",
             "example": "Ich hätte mehr geschlafen.",
-            "translation": "Quem me dera ter dormido mais."
+            "translation": "Eu teria dormido mais."
           },
           {
             "rule": "Forma básica com wäre: para verbos que usam sein no Perfekt (movimento e transformação)",
@@ -8969,10 +8969,10 @@
           "Sie hätte mir helfen können. — Ela poderia ter me ajudado.",
           "Wenn du mitgekommen wärst, hätten wir Spaß gehabt. — Se você tivesse vindo conosco, teríamos nos divertido.",
           "Ich wäre lieber zu Hause geblieben. — Eu teria preferido ficar em casa.",
-          "Er hätte das Geld nicht ausgegeben. — Ele não deveria ter gastado o dinheiro.",
+          "Er hätte das Geld nicht ausgegeben. — Ele não teria gastado o dinheiro.",
           "Hättest du früher angerufen, hätte ich gewartet. — Se você tivesse ligado mais cedo, eu teria esperado."
         ],
-        "tip": "💡 Lembre-se da diferença entre hätte e wäre assim: se o verbo é de movimento ou transformação (gehen, kommen, fahren, werden, sein), use **wäre**; em todos os outros casos, use **hätte** — exatamente como você faz no Perfekt normal!"
+        "tip": "💡 Lembre-se da diferença entre hätte e wäre assim: se o verbo é de movimento ou transformação (gehen, kommen, fahren, werden) ou é um dos verbos sein e bleiben, use **wäre**; em todos os outros casos, use **hätte** — exatamente como você faz no Perfekt normal!"
       },
       "vocabulary": [
         {
@@ -9052,7 +9052,7 @@
           "german": "ausgeben",
           "arabic": "gastar (dinheiro)",
           "example": "Er hätte das Geld nicht ausgegeben.",
-          "exampleArabic": "Ele não deveria ter gastado o dinheiro.",
+          "exampleArabic": "Ele não teria gastado o dinheiro.",
           "type": "verb"
         },
         {
@@ -9121,7 +9121,7 @@
           {
             "type": "drag-drop",
             "id": "b1-17-q4",
-            "question": "Ordene as palavras para formar uma frase correta: Quem me dera ela tivesse me ligado mais cedo.",
+            "question": "Ordene as palavras para formar uma frase correta: Ela teria me ligado mais cedo.",
             "answer": "Sie hätte mich früher angerufen.",
             "words": [
               "angerufen",
@@ -9143,7 +9143,7 @@
               "Ich hätte mehr Deutsch lernen sollen.",
               "Ich werde Deutsch lernen."
             ],
-            "hint": "A forma hätte + Partizip II indica arrependimento no passado"
+            "hint": "hätte + Infinitiv + sollen significa \"deveria ter\" e exprime arrependimento sobre o passado"
           },
           {
             "type": "matching",
@@ -9153,19 +9153,19 @@
             "pairs": [
               {
                 "left": "Er wäre früher gekommen.",
-                "right": "كان سيأتي مبكّرًا."
+                "right": "Ele teria vindo mais cedo."
               },
               {
                 "left": "Wir hätten das Buch gekauft.",
-                "right": "كنّا سنشتري الكتاب."
+                "right": "Nós teríamos comprado o livro."
               },
               {
                 "left": "Du hättest schlafen sollen.",
-                "right": "كان ينبغي لك أن تنام."
+                "right": "Você deveria ter dormido."
               },
               {
                 "left": "Sie wäre in Berlin geblieben.",
-                "right": "كانت ستبقى في برلين."
+                "right": "Ela teria ficado em Berlim."
               }
             ]
           },
@@ -9185,7 +9185,7 @@
               "uns",
               "Wenn"
             ],
-            "hint": "Na oração com Wenn, hätte vem no final; na oração principal, hätte vem na primeira posição"
+            "hint": "Na oração com Wenn, hätte vem no final; na oração principal, hätte vem logo depois da vírgula"
           },
           {
             "type": "speaking",
@@ -9305,9 +9305,9 @@
             "translation": "Vou te ligar antes de voltar para casa."
           },
           {
-            "rule": "Com nachdem: use Perfekt na oração subordinada se a oração principal estiver no Präsens ou Perfekt, e use Plusquamperfekt se a oração principal estiver no Präteritum.",
+            "rule": "Com nachdem: use Perfekt na oração subordinada se a oração principal estiver no Präsens, e use Plusquamperfekt se a oração principal estiver no Präteritum ou no Perfekt.",
             "example": "Nachdem er das Buch gelesen hat, geht er schlafen.",
-            "translation": "Depois que leu o livro, foi dormir."
+            "translation": "Depois que ele lê o livro, vai dormir."
           },
           {
             "rule": "obwohl expressa contradição: a oração subordinada contém uma razão que se esperava impedir o evento, mas não o impediu.",
@@ -9321,7 +9321,7 @@
           }
         ],
         "examples": [
-          "Nachdem ich gefrühstückt habe, fahre ich zur Arbeit. — Depois que tomei café da manhã, vou para o trabalho.",
+          "Nachdem ich gefrühstückt habe, fahre ich zur Arbeit. — Depois que tomo o café da manhã, vou para o trabalho.",
           "Bevor du schlafen gehst, musst du dir die Zähne putzen. — Antes de dormir, você precisa escovar os dentes.",
           "Während meine Mutter kocht, mache ich meine Hausaufgaben. — Enquanto minha mãe cozinha, faço minha lição de casa.",
           "Seitdem er in Deutschland wohnt, spricht er sehr gut Deutsch. — Desde que mora na Alemanha, ele fala alemão muito bem.",
@@ -9364,7 +9364,7 @@
           "german": "frühstücken",
           "arabic": "tomar café da manhã",
           "example": "Nachdem ich gefrühstückt habe, gehe ich zur Schule.",
-          "exampleArabic": "Depois que tomei café da manhã, vou para a escola.",
+          "exampleArabic": "Depois que tomo o café da manhã, vou para a escola.",
           "type": "verb"
         },
         {
@@ -9378,7 +9378,7 @@
           "german": "aufräumen",
           "arabic": "arrumar / organizar",
           "example": "Nachdem sie gegessen hat, räumt sie die Küche auf.",
-          "exampleArabic": "Depois que comeu, ela arrumou a cozinha.",
+          "exampleArabic": "Depois que come, ela arruma a cozinha.",
           "type": "verb"
         },
         {
@@ -9428,7 +9428,7 @@
           "german": "ankommen",
           "arabic": "chegar",
           "example": "Nachdem er angekommen ist, ruft er seine Familie an.",
-          "exampleArabic": "Depois que chegou, ele ligou para a família.",
+          "exampleArabic": "Depois que chega, ele liga para a família.",
           "type": "verb"
         },
         {
@@ -9444,7 +9444,7 @@
           {
             "type": "multiple-choice",
             "id": "b1-18-q1",
-            "question": "Escolha a conjunção correta: ___ er gegessen hat, geht er schlafen. (Depois que comeu, foi dormir)",
+            "question": "Escolha a conjunção correta: ___ er gegessen hat, geht er schlafen. (Depois que come, ele vai dormir.)",
             "answer": "Nachdem",
             "options": [
               "Bevor",
@@ -9506,23 +9506,23 @@
             "pairs": [
               {
                 "left": "nachdem",
-                "right": "بعدما"
+                "right": "depois que"
               },
               {
                 "left": "bevor",
-                "right": "قبل أن"
+                "right": "antes que"
               },
               {
                 "left": "während",
-                "right": "بينما / أثناء"
+                "right": "enquanto"
               },
               {
                 "left": "seitdem",
-                "right": "منذ أن"
+                "right": "desde que"
               },
               {
                 "left": "obwohl",
-                "right": "رغم أن"
+                "right": "embora"
               }
             ]
           },
@@ -9538,7 +9538,7 @@
             "id": "b1-18-q8",
             "question": "Complete a frase com a forma correta do verbo: Nachdem sie die Prüfung _______ (bestehen), hat sie gefeiert.",
             "answer": "bestanden hatte",
-            "hint": "Com nachdem usamos Perfekt na oração subordinada: Partizip II + hat/haben no final."
+            "hint": "A oração principal está no passado (hat gefeiert), então nachdem pede Plusquamperfekt: Partizip II + hatte no final."
           }
         ]
       }

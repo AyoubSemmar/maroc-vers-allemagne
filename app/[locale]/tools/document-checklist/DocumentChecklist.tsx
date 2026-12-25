@@ -20,6 +20,7 @@ import {
   type FamilyKey,
   type PathKey,
 } from '@/lib/documentChecklistData'
+import { countryForLocale, countryFromClock } from '@/lib/homeCountry'
 import './document-checklist.css'
 
 const PATHS: PathKey[] = ['ausbildung', 'studium', 'tourist', 'family_reunification']
@@ -47,7 +48,7 @@ export default function DocumentChecklist({
   const fmt = useMemo(() => new Intl.NumberFormat(INTL[locale], { maximumFractionDigits: 0 }), [locale])
 
   // ── Inputs ────────────────────────────────────────────────
-  const [country, setCountry] = useState<CountryKey>(initialCountry ?? 'ma')
+  const [country, setCountry] = useState<CountryKey>(initialCountry ?? countryForLocale(locale))
   const [path, setPath] = useState<PathKey>(initialPath ?? 'ausbildung')
   const [education, setEducation] = useState<EducationKey>('bac')
   const [family, setFamily] = useState<FamilyKey>('single')
@@ -64,8 +65,10 @@ export default function DocumentChecklist({
     if (initialCountry) return
     try {
       const saved = localStorage.getItem(COUNTRY_KEY) as CountryKey | null
-      if (saved && saved in COUNTRIES) setCountry(saved)
+      if (saved && saved in COUNTRIES) { setCountry(saved); return }
     } catch {}
+    const c = countryFromClock()
+    if (c) setCountry(c)
   }, [initialCountry])
   function selectCountry(c: CountryKey) {
     setCountry(c)

@@ -1,6 +1,6 @@
 'use client'
 
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { useTranslations } from 'next-intl'
 import ToolHero from '@/components/tools/ToolHero'
 import { dirFor, type AppLocale } from '@/i18n/routing'
@@ -18,6 +18,7 @@ import {
   type StudiumGoal,
 } from '@/lib/eligibilityCheckerData'
 import { COUNTRIES, COUNTRY_ORDER, type CountryKey } from '@/lib/documentChecklistData'
+import { countryForLocale, countryFromClock, gradeScale, toGermanGrade } from '@/lib/homeCountry'
 import TimelineStep from './TimelineStep'
 import './eligibility-checker.css'
 
@@ -34,11 +35,17 @@ const STATUS_COLOR: Record<string, string> = {
   fail: 'var(--ec-c-fail)',
 }
 
+// A usual mark to start from: two thirds of the way from the pass mark to the best mark.
+function middleMarks(c: CountryKey) {
+  const [best, pass] = gradeScale(c)
+  return { mark: Math.round((pass + ((best - pass) * 2) / 3) * 10) / 10, best, pass }
+}
+
 export default function EligibilityChecker({ locale }: { locale: AppLocale }) {
   const t = useTranslations('eligibilityChecker')
   const dir = dirFor(locale)
 
-  const [country, setCountry] = useState<CountryKey>('ma')
+  const [country, setCountry] = useState<CountryKey>(() => countryForLocale(locale))
   const [path, setPath] = useState<PathKey>('ausbildung')
   const [age, setAge] = useState(22)
   const [education, setEducation] = useState<EducationKey>('bac')
@@ -48,18 +55,24 @@ export default function EligibilityChecker({ locale }: { locale: AppLocale }) {
   const [hasAdmission, setHasAdmission] = useState(false)
   const [hasAps, setHasAps] = useState(false)
   const [englishTaughtProgram, setEnglishTaughtProgram] = useState(false)
-  const [bacAverage, setBacAverage] = useState<number>(13)
+  const [marks, setMarks] = useState(() => middleMarks(countryForLocale(locale)))
+  const chooseCountry = (c: CountryKey) => { setCountry(c); setMarks(middleMarks(c)) }
+  useEffect(() => {
+    const c = countryFromClock()
+    if (c) { setCountry(c); setMarks(middleMarks(c)) }
+  }, [])
   const [financial, setFinancial] = useState<FinancialKey>('sperrkonto')
   const [passportValid12mo, setPassportValid12mo] = useState(true)
   const [cleanRecord, setCleanRecord] = useState(true)
 
+  const schoolGrade = toGermanGrade(marks.mark, marks.best, marks.pass) ?? undefined
   const input: EligibilityInput = {
     country, path, age, education, germanLevel, studiumGoal, hasContract, hasAdmission, hasAps,
-    bacAverage, englishTaughtProgram, financial, passportValid12mo, cleanRecord,
+    schoolGrade, englishTaughtProgram, financial, passportValid12mo, cleanRecord,
   }
   const result = useMemo(() => evaluate(input),
     [country, path, age, education, germanLevel, studiumGoal, hasContract, hasAdmission, hasAps,
-      bacAverage, englishTaughtProgram, financial, passportValid12mo, cleanRecord])
+      schoolGrade, englishTaughtProgram, financial, passportValid12mo, cleanRecord])
 
   const apsNeeded = COUNTRIES[country]?.apsRequired ?? false
 
@@ -84,7 +97,7 @@ export default function EligibilityChecker({ locale }: { locale: AppLocale }) {
             {/* Country */}
             <div className="ec-field">
               <label className="ec-label">🌍 {t('countryLabel')}</label>
-              <select className="ec-select" value={country} onChange={e => setCountry(e.target.value as CountryKey)}>
+              <select className="ec-select" value={country} onChange={e => chooseCountry(e.target.value as CountryKey)}>
                 {COUNTRY_ORDER.map(c => (
                   <option key={c} value={c}>{COUNTRIES[c].flag} {COUNTRIES[c].name[locale]}</option>
                 ))}
@@ -131,22 +144,25 @@ export default function EligibilityChecker({ locale }: { locale: AppLocale }) {
               </select>
             </div>
 
-            {/* Bac average — only for Studium Bachelor (Moroccan Bac ≥ 14/20 needed) */}
+            {/* School-leaving grade, on the reader's own scale. Only for a Bachelor. */}
             {path === 'studium' && studiumGoal === 'bachelor' && education !== 'no_bac' && (
               <div className="ec-field">
                 <label className="ec-label">📊 {t('bacAverageLabel')}</label>
-                <div className="ec-bac-input">
-                  <input
-                    type="number"
-                    className="ec-input"
-                    value={bacAverage}
-                    min={0}
-                    max={20}
-                    step={0.1}
-                    onChange={e => setBacAverage(parseFloat(e.target.value) || 0)}
-                  />
-                  <span className="ec-bac-suffix">/ 20</span>
+                <div className="ec-marks">
+                  {([['mark', t('gradeYours')], ['best', t('gradeBest')], ['pass', t('gradePass')]] as const).map(([k, label]) => (
+                    <label key={k} className="ec-mark">
+                      <span>{label}</span>
+                      <input
+                        type="number" inputMode="decimal" className="ec-input" min={0} step={0.1}
+                        value={marks[k]}
+                        onChange={e => setMarks(m => ({ ...m, [k]: parseFloat(e.target.value) || 0 }))}
+                      />
+                    </label>
+                  ))}
                 </div>
+                {schoolGrade !== undefined && (
+                  <p className="ec-grade">{schoolGrade > 4 ? t('gradeNotPassed') : t('gradeGerman', { grade: schoolGrade.toLocaleString(locale === 'ar' || locale === 'fa' || locale === 'ur' ? 'en' : locale, { minimumFractionDigits: 1 }) })}</p>
+                )}
                 <p className="ec-hint">{t('bacAverageHint')}</p>
               </div>
             )}

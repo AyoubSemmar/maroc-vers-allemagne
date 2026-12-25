@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react'
 import { useTranslations } from 'next-intl'
 import { Link } from '@/i18n/navigation'
+import { ADSENSE_CLIENT } from '@/components/ads/config'
 
 const STORAGE_KEY = 'cookie-consent' // 'all' | 'essential'
 
@@ -25,7 +26,22 @@ function updateConsent(granted: boolean) {
   }
 }
 
+// Countries where Google must ask with its own window before it shows ads (EU,
+// Norway, Iceland, Liechtenstein, UK, Switzerland), read from the device clock.
+const NOT_THERE = /^Europe\/(Moscow|Istanbul|Ki?e?y?i?v|Uzhgorod|Zaporozhye|Minsk|Samara|Volgograd|Saratov|Kaliningrad|Simferopol|Ulyanovsk|Astrakhan|Kirov|Belgrade|Sarajevo|Skopje|Podgorica|Tirane|Chisinau|Tiraspol)$/
+function googleAsksHere(): boolean {
+  if (!ADSENSE_CLIENT) return false
+  try {
+    const zone = Intl.DateTimeFormat().resolvedOptions().timeZone ?? ''
+    return (/^Europe\//.test(zone) && !NOT_THERE.test(zone)) || /^(Atlantic\/(Canary|Madeira|Azores|Reykjavik)|Arctic\/Longyearbyen|Asia\/(Nicosia|Famagusta))$/.test(zone)
+  } catch { return false }
+}
+
 /**
+ * One question per visitor: where Google has to ask about ad cookies itself,
+ * this box stays closed. Statistics cookies (Clarity, Meta, Analytics) are then
+ * off, unless the visitor turns them on with "Cookie preferences" in the footer.
+ *
  * Minimal GDPR/ePrivacy consent banner wired to Google Consent Mode v2.
  * The layout sets consent defaults to "denied" BEFORE gtag loads; this
  * banner records the visitor's choice and updates consent. Choice is
@@ -40,7 +56,7 @@ export default function CookieConsent() {
     try { stored = localStorage.getItem(STORAGE_KEY) } catch {}
     if (stored === 'all') updateConsent(true)
     else if (stored === 'essential') updateConsent(false)
-    else setVisible(true)
+    else setVisible(!googleAsksHere())
 
     // The footer's "Cookie preferences" link re-opens the banner so users
     // can change their mind at any time (GDPR requirement).

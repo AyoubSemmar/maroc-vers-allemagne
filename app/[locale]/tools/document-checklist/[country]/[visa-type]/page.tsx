@@ -7,6 +7,7 @@ import RelatedTools from '@/components/seo/RelatedTools'
 import ProvideNamespaces from '@/components/i18n/ProvideNamespaces'
 import DocumentChecklist from '../../DocumentChecklist'
 import SeoContent from './SeoContent'
+import { toolIntl } from '@/lib/toolStrings'
 import {
   COUNTRIES,
   COUNTRY_ORDER,
@@ -105,7 +106,7 @@ export default async function CountryVisaPage({ params }: Props) {
   })
 
   const authLabel = result.authMethod === 'apostille' ? t('apostille') : t('legalization')
-  const fmt = new Intl.NumberFormat(locale === 'ar' ? 'ar-MA' : locale === 'fa' ? 'fa-IR' : 'fr-FR', { maximumFractionDigits: 0 })
+  const fmt = new Intl.NumberFormat(toolIntl(locale), { maximumFractionDigits: 0 })
 
   return (
     <div className="cvp-root">

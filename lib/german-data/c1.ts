@@ -43,8 +43,8 @@ export const C1: Level = {
             rows: [
               { cells: ['Ich hätte lernen **sollen**.', 'كان يجب أن أدرس.'] },
               { cells: ['Du hättest kommen **können**.', 'كان بإمكانك أن تأتي.'] },
-              { cells: ['Sie hätte bleiben **müssen**.', 'كان يتعين عليها البقاء.'] },
-              { cells: ['Wir hätten gehen **dürfen**.', 'كان مسموحاً لنا بالذهاب.'] },
+              { cells: ['Sie hätte bleiben **müssen**.', 'كان ينبغي لها أن تبقى. / كان سيتعين عليها البقاء.'] },
+              { cells: ['Wir hätten gehen **dürfen**.', 'كان سيُسمح لنا بالذهاب.'] },
             ],
             theme: 'default',
           },
@@ -133,10 +133,10 @@ export const C1: Level = {
       title: 'n-Deklination — انحراف الأسماء الضعيفة',
       order: 2,
       grammar: {
-        title: 'أسماء تأخذ -n / -en في كل الحالات عدا Nominativ',
+        title: 'أسماء تأخذ -n / -en في كل الحالات عدا Nominativ المفرد',
         content: `في العربية، تصريف الاسم لا يغيّر شكله بحسب موقعه في الجملة بالطريقة التي تفعلها الألمانية عبر حالات Nominativ وAkkusativ وDativ وGenitiv؛ عادةً يكفي أن تتغيّر أداة التعريف (der، den، dem، des) بينما يبقى جسم الاسم نفسه ثابتاً. لكن توجد في الألمانية مجموعة خاصة من الأسماء المذكرة تخرج عن هذه القاعدة: فهي لا تكتفي بتغيير الأداة، بل يتغيّر الاسم نفسه أيضاً بإضافة -n أو -en في كل الحالات ما عدا Nominativ المفرد. هذه المجموعة تُعرف بـ n-Deklination أو "الأسماء الضعيفة" (schwache Substantive)، وهي ظاهرة تُربك حتى المتحدثين الأجانب المتقدمين لأنها غير متوقَّعة قياساً على بقية الأسماء المذكرة.
 
-من أين تأتي هذه الأسماء؟ أغلبها ينتمي إلى فئات يمكن التعرّف عليها: أسماء أشخاص ومهن منتهية غالباً بـ -e (der Kollege، der Junge، der Nachbar)، أسماء حيوانات (der Löwe، der Bär، der Affe)، جنسيات (der Türke، der Franzose)، وكذلك كلمات أصلها لاتيني أو يوناني تنتهي بلاحقات مثل -ist أو -ent أو -ant أو -at (der Student، der Präsident، der Journalist، der Demokrat). معرفة هذه الأنماط الصرفية تساعدك على توقّع أي اسم جديد سيسلك هذا المسلك دون الحاجة لحفظه فردياً.
+من أين تأتي هذه الأسماء؟ أغلبها ينتمي إلى فئات يمكن التعرّف عليها: أسماء أشخاص ومهن منتهية بـ -e (der Kollege، der Junge، der Kunde)، أسماء حيوانات منتهية بـ -e (der Löwe، der Affe)، جنسيات (der Türke، der Franzose)، وكذلك كلمات أصلها لاتيني أو يوناني تنتهي بلاحقات مثل -ist أو -ent أو -ant أو -at (der Student، der Präsident، der Journalist، der Demokrat). وبعض الأسماء الشائعة جداً ليست لها نهاية كهذه ويجب حفظها: der Nachbar, der Herr, der Mensch, der Bauer, der Held, der Bär. معرفة هذه الأنماط الصرفية تساعدك على توقّع سلوك أغلب الأسماء الجديدة دون الحاجة لحفظ كل واحد منها على حدة.
 
 القاعدة العملية بسيطة بمجرد فهمها: Nominativ المفرد يبقى بلا نهاية إضافية (der Student)، لكن Akkusativ وDativ وGenitiv المفرد تأخذ جميعها -en (den/dem/des Studenten). في صيغة الجمع، تسلك هذه الأسماء عموماً السلوك المعتاد لأسماء الجمع بـ -en في كل الحالات، فلا فرق يُذكر هناك. توجد حالتان شاذّتان تستحقان انتباهاً خاصاً: der Herr يأخذ -n فقط في المفرد (den Herrn) لكن -en في الجمع (die Herren)؛ وder Name ينضم إلى هذه المجموعة لكنه يضيف أيضاً -s في حالة Genitiv المفرد (des Namens) بدل الاكتفاء بـ -n وحدها، وهو استثناء يشترك فيه مع كلمات مشابهة مثل der Gedanke وder Glaube.
 
@@ -179,9 +179,9 @@ export const C1: Level = {
           },
         ],
         rules: [
-          { rule: 'الأسماء المذكرة من n-Deklination تأخذ -n في كل الحالات عدا Nominativ', example: 'Ich helfe dem Nachbarn.', translation: 'أساعد الجار.' },
-          { rule: 'Herr يأخذ -n في المفرد و-en في الجمع', example: 'Ich kenne Herrn Müller.', translation: 'صباح الخير، سيد مولر!' },
-          { rule: 'Name يأخذ -n + -s في Genitiv (شاذ)', example: 'Die Schreibweise des Namens ist ungewöhnlich.', translation: 'اسم الكتاب (des Namens)' },
+          { rule: 'الأسماء المذكرة من n-Deklination تأخذ -n أو -en في كل الصيغ عدا Nominativ المفرد', example: 'Ich helfe dem Nachbarn.', translation: 'أساعد الجار.' },
+          { rule: 'Herr يأخذ -n في المفرد و-en في الجمع', example: 'Ich kenne Herrn Müller.', translation: 'أنا أعرف السيد مولر.' },
+          { rule: 'Name يأخذ -n + -s في Genitiv (شاذ)', example: 'Die Schreibweise des Namens ist ungewöhnlich.', translation: 'تهجئة الاسم غير مألوفة.' },
         ],
         examples: [
           'Ich kenne den Studenten aus Berlin. — أعرف الطالب من برلين.',
@@ -221,14 +221,14 @@ export const C1: Level = {
         { german: 'der Architekt', arabic: 'المهندس المعماري', gender: 'der', plural: 'Architekten', type: 'noun' },
         { german: 'der Pilot', arabic: 'الطيار', gender: 'der', plural: 'Piloten', type: 'noun' },
         { german: 'der Bauer', arabic: 'الفلاح', gender: 'der', plural: 'Bauern', type: 'noun' },
-        { german: 'der Heilige', arabic: 'القدّيس', gender: 'der', plural: 'Heiligen', type: 'noun' },
+        { german: 'der Heilige', arabic: 'القدّيس (صفة مستعملة كاسم: ein Heiliger, die Heiligen)', gender: 'der', plural: 'Heiligen', type: 'noun' },
         { german: 'der Held', arabic: 'البطل', gender: 'der', plural: 'Helden', type: 'noun' },
         { german: 'der Idiot', arabic: 'الأحمق', gender: 'der', plural: 'Idioten', type: 'noun' },
         { german: 'der Kandidat', arabic: 'المرشّح', gender: 'der', plural: 'Kandidaten', type: 'noun' },
         { german: 'der Tourist', arabic: 'السائح', gender: 'der', plural: 'Touristen', type: 'noun' },
         { german: 'der Kapitalist', arabic: 'الرأسمالي', gender: 'der', plural: 'Kapitalisten', type: 'noun' },
         { german: 'der Soldat', arabic: 'الجندي', gender: 'der', plural: 'Soldaten', type: 'noun' },
-        { german: 'der Mediziner', arabic: 'الطبيب الباحث', gender: 'der', plural: 'Mediziner', type: 'noun' },
+        { german: 'der Mediziner', arabic: 'الطبيب الباحث (ليس من n-Deklination: den Mediziner)', gender: 'der', plural: 'Mediziner', type: 'noun' },
         { german: 'der Junggeselle', arabic: 'الأعزب', gender: 'der', plural: 'Junggesellen', type: 'noun' },
         { german: 'der Sklave', arabic: 'العبد', gender: 'der', plural: 'Sklaven', type: 'noun' },
       ],
@@ -307,7 +307,7 @@ export const C1: Level = {
           'Dieses Gerät ist reparierbar. — هذا الجهاز قابل للإصلاح.',
           'Die Frage ist noch zu klären. — السؤال لا يزال بحاجة إلى توضيح.',
           'Die Tür lässt sich nicht öffnen. — الباب لا يمكن فتحه.',
-          'Die Pilze sind essbar. — هذه الفطريات صالحة للأكل.',
+          'Die Pilze sind essbar. — الفطريات صالحة للأكل.',
           'Das Ergebnis ist nicht vorhersehbar. — النتيجة لا يمكن التنبؤ بها.',
           'Ich bekomme das Paket morgen geliefert. — سأتلقى الطرد غداً.',
         ],
@@ -359,7 +359,7 @@ export const C1: Level = {
           { id: 'c1-03-q5', type: 'drag-drop', question: 'رتب:', words: ['Die', 'Frage', 'lässt', 'sich', 'beantworten'], answer: 'Die Frage lässt sich beantworten' },
           { id: 'c1-03-q6', type: 'multiple-choice', question: 'أي صفة تعني "قابل للتطبيق"؟', options: ['vorstellbar', 'umsetzbar', 'denkbar', 'lesbar'], answer: 'umsetzbar' },
           { id: 'c1-03-q7', type: 'matching', question: 'طابق:', pairs: [{ left: 'machbar', right: 'kann gemacht werden' }, { left: 'lösbar', right: 'kann gelöst werden' }, { left: 'erreichbar', right: 'kann erreicht werden' }, { left: 'essbar', right: 'kann gegessen werden' }], answer: 'matched' },
-          { id: 'c1-03-q8', type: 'fill-blank', question: 'أكمل: "Das Ziel ist ___." (قابل للتحقيق)', answer: 'erreichbar', hint: 'صفة بـ -bar' },
+          { id: 'c1-03-q8', type: 'fill-blank', question: 'أكمل: "Das Ziel ist ___." (يمكن بلوغه)', answer: 'erreichbar', hint: 'صفة من erreichen + bar' },
           { id: 'c1-03-q9', type: 'speaking', question: 'قل: "Die Frage ist noch zu klären."', audioPrompt: 'Die Frage ist noch zu klären.', answer: 'Die Frage ist noch zu klären' },
           { id: 'c1-03-q10', type: 'drag-drop', question: 'رتب:', words: ['Diese', 'Pilze', 'sind', 'nicht', 'essbar'], answer: 'Diese Pilze sind nicht essbar' },
           { id: 'c1-03-q11', type: 'fill-blank', question: '"Das Problem ___ sich lösen." (sich lassen)', answer: 'lässt', hint: 'lässt sich + Inf' },
@@ -387,7 +387,7 @@ export const C1: Level = {
 
 من الناحية الأسلوبية، تبدأ الجملة الرئيسية أحياناً بأداة so اختيارية وظيفتها الإشارة بوضوح إلى أن ما قبلها كان شرطاً وليس سؤالاً مستقلاً (Hilft er mir, so helfe ich ihm)؛ هذا الاستخدام أقرب إلى الأدب الكلاسيكي والنصوص الرسمية جداً، بينما في الصحافة والمراسلات الرسمية الحديثة يُستغنى عنها غالباً وتكتفي الفاصلة بالفصل بين الشرط والنتيجة. من أكثر الصيغ انتشاراً في هذا القالب صيغة Sollten Sie + Infinitiv، الشائعة جداً في رسائل الشركات والإعلانات الرسمية: Sollten Sie Fragen haben, kontaktieren Sie uns — وهي بديل مهذّب ورسمي لـ Wenn Sie Fragen haben sollten.
 
-بالمقارنة مع ما تعرفه من قبل في B1/B2، حيث كانت wenn هي الخيار شبه الوحيد لصياغة الشرط، هذا التركيب لا يُستخدم في الحديث اليومي إطلاقاً — استخدامه في محادثة عادية يبدو متكلَّفاً وغريباً؛ مجاله الطبيعي هو النصوص المكتوبة الرسمية والأدبية والقانونية. الخطأ الشائع عند المتعلمين المتقدمين هو محاولة استخدام هذا الترتيب في كلام شفوي عفوي، أو نسيان أن الفعل الذي يُقدَّم يجب أن يكون الفعل المُصرَّف (الفعل المساعد إن وُجد) لا الفعل الرئيسي، فتُكتب بالخطأ جملة تُقدّم فيها Partizip II بدل hätte/wäre المساعد.`,
+بالمقارنة مع ما تعرفه من قبل في B1/B2، حيث كانت wenn هي الخيار شبه الوحيد لصياغة الشرط، هذا التركيب مع فعل في صيغة الإخبار ينتمي إلى النصوص المكتوبة الرسمية والأدبية والقانونية: Hat er Geld, kauft er es تبدو متكلَّفة في الكلام العادي. أما الصيغ مع hätte وwäre وsollte فهي عادية أيضاً في المحادثة: Hätte ich das gewusst! أو Sollte es regnen, bleiben wir zu Hause. الخطأ الشائع عند المتعلمين المتقدمين هو نسيان أن الفعل الذي يُقدَّم يجب أن يكون الفعل المُصرَّف (الفعل المساعد إن وُجد) لا الفعل الرئيسي، فتُكتب بالخطأ جملة تُقدّم فيها Partizip II بدل hätte/wäre المساعد.`,
         tables: [
           {
             title: 'مقارنة: مع wenn vs بدون wenn',
@@ -427,7 +427,7 @@ export const C1: Level = {
         { german: 'sollen', arabic: 'يجب (هنا: إذا كان...)', type: 'verb' },
         { german: 'zurückhaltend', arabic: 'متحفظ / هادئ', type: 'adjective' },
         { german: 'berücksichtigen', arabic: 'يأخذ بعين الاعتبار', type: 'verb' },
-        { german: 'umstehend', arabic: 'المذكور / المرفق', type: 'adjective' },
+        { german: 'umstehend', arabic: 'على ظهر الصفحة / الواقفون حول المكان (die Umstehenden = المتفرجون)', type: 'adjective' },
         { german: 'auftreten', arabic: 'يظهر / يحدث (مشكلة)', type: 'verb' },
         { german: 'die Unklarheit', arabic: 'الغموض / الإبهام', gender: 'die', plural: 'Unklarheiten', type: 'noun' },
         { german: 'die Rückfrage', arabic: 'الاستفسار', gender: 'die', plural: 'Rückfragen', type: 'noun' },
@@ -486,13 +486,13 @@ export const C1: Level = {
       order: 5,
       grammar: {
         title: 'تركيبات فعل + اسم في اللغة الرسمية',
-        content: `الـ Funktionsverbgefüge (وتُختصر FVG) هي تركيبة ثابتة من فعل ووظيفي (Funktionsverb) مع اسم مجرد، غالباً مشتق من فعل، بحيث يفقد الفعل معناه المعجمي الأصلي ويتحول إلى مجرد حامل للزمن والصيغة والشخص، بينما يحمل الاسم المعنى الحقيقي للعبارة كلها. بعبارة أخرى: الوحدة الدلالية لم تعد الفعل وحده، بل الفعل والاسم معاً كوحدة واحدة تُترجم غالباً بفعل بسيط واحد في العربية أو حتى بفعل ألماني بسيط مرادف موجود أصلاً في اللغة، مثل treffen eine Entscheidung مقابل entscheiden ببساطة.
+        content: `الـ Funktionsverbgefüge (وتُختصر FVG) هي تركيبة ثابتة من فعل ووظيفي (Funktionsverb) مع اسم مجرد، غالباً مشتق من فعل، بحيث يفقد الفعل معناه المعجمي الأصلي ويتحول إلى مجرد حامل للزمن والصيغة والشخص، بينما يحمل الاسم المعنى الحقيقي للعبارة كلها. بعبارة أخرى: الوحدة الدلالية لم تعد الفعل وحده، بل الفعل والاسم معاً كوحدة واحدة تُترجم غالباً بفعل بسيط واحد في العربية أو حتى بفعل ألماني بسيط مرادف موجود أصلاً في اللغة، مثل eine Entscheidung treffen مقابل entscheiden ببساطة.
 
 السبب في وجود هذا التركيب وانتشاره الواسع في الألمانية الرسمية والإدارية والصحفية والقانونية والأكاديمية هو أنه يمنح الكاتب مرونة تعبيرية أكبر مما يتيحه الفعل البسيط: يمكن إضافة صفات إلى الاسم (eine wichtige Entscheidung treffen)، ويمكن تحويله بسهولة إلى جملة اسمية أو إلى Passiv (eine Entscheidung wurde getroffen)، كما يعطي جرساً أكثر رسمية وموضوعية يناسب سجل الكتابة الإدارية والصحفية. لذلك فإن إتقانها علامة واضحة على بلوغ مستوى C1، إذ يميّز المتحدث الأصلي بين النص العامي البسيط والنص الرسمي المصقول.
 
-من الناحية الميكانيكية، لا يمكن التنبؤ منطقياً بأي فعل وظيفي يُستخدم مع أي اسم؛ فالأمر أشبه بمتلازمات لفظية (collocations) يجب حفظها كوحدات جاهزة: treffen مع Entscheidung وMaßnahmen، وbringen مع zum Ausdruck وzur Sprache، وnehmen مع Rücksicht وBezug، وstellen مع Antrag وFrage، وkommen مع in Frage، وstehen مع zur Verfügung. كثير من هذه التراكيب يرافقها حرف جر ثابت لا يتغير، وأحياناً يظهر الاسم بلا Artikel كما في in Frage kommen أو zur Verfügung stehen، وهذا يخالف قاعدة الأسماء التي تعلمها الدارس في B1/B2 حيث يرافق الاسم غالباً أداة تعريف أو تنكير.
+من الناحية الميكانيكية، لا يمكن التنبؤ منطقياً بأي فعل وظيفي يُستخدم مع أي اسم؛ فالأمر أشبه بمتلازمات لفظية (collocations) يجب حفظها كوحدات جاهزة: treffen مع Entscheidung وMaßnahmen، وbringen مع zum Ausdruck وzur Sprache، وnehmen مع Rücksicht وBezug، وstellen مع Antrag وFrage، وkommen مع in Frage، وstehen مع zur Verfügung. كثير من هذه التراكيب يرافقها حرف جر ثابت لا يتغير، وأحياناً يظهر الاسم بلا Artikel كما في in Kraft treten أو Bezug nehmen، وهذا يخالف قاعدة الأسماء التي تعلمها الدارس في B1/B2 حيث يرافق الاسم غالباً أداة تعريف أو تنكير.
 
-الخطأ الشائع جداً عند المتعلمين المتقدمين هو محاولة بناء FVG جديدة بالقياس المنطقي، فيقولون مثلاً machen eine Entscheidung بدل treffen eine Entscheidung، أو ينسون حرف الجر الثابت المرافق كما في nehmen Rücksicht بدون auf، أو يضيفون أداة تعريف حيث لا ينبغي ذلك مثل in die Frage kommen بدل in Frage kommen. الحل الوحيد هو حفظ كل FVG كوحدة كاملة بحرف جرها وحالتها الإعرابية، تماماً كما تُحفظ التعبيرات الاصطلاحية، وليس بتفكيكها إلى فعل واسم منفصلين.`,
+الخطأ الشائع جداً عند المتعلمين المتقدمين هو محاولة بناء FVG جديدة بالقياس المنطقي، فيقولون مثلاً eine Entscheidung machen بدل eine Entscheidung treffen، أو ينسون حرف الجر الثابت المرافق كما في Rücksicht nehmen بدون auf، أو يضيفون أداة تعريف حيث لا ينبغي ذلك مثل in die Frage kommen بدل in Frage kommen. الحل الوحيد هو حفظ كل FVG كوحدة كاملة بحرف جرها وحالتها الإعرابية، تماماً كما تُحفظ التعبيرات الاصطلاحية، وليس بتفكيكها إلى فعل واسم منفصلين.`,
         tables: [
           {
             title: 'أهم المركبات الفعلية الوظيفية',
@@ -616,7 +616,7 @@ export const C1: Level = {
 
 هذا الأسلوب هو السمة الأبرز للغة الصحافة الألمانية الجادة (مثل Zeit وFAZ وSpiegel) وللنصوص الأكاديمية والقانونية، لأنه يسمح بحشو معلومات كثيفة داخل جملة واحدة موجزة دون تكرار الفاعل أو اللجوء إلى جمل فرعية متتالية تُثقل النص. القارئ الأصلي يستخرج المعلومة المضغوطة تلقائياً، لكنها تمثل عقبة حقيقية أمام متعلم اللغة لأنه يجب أن يقرأ السلسلة كاملة قبل أن يصل إلى الاسم الذي تصفه، بعكس العربية التي تضع الصفة أو الجملة الوصفية غالباً بعد الموصوف مباشرة لا قبله.
 
-من الناحية الميكانيكية يجب أولاً التمييز بين نوعي الصيغة: Partizip I (فعل + -end) يُعبّر عن حدث متزامن أو مستمر وله معنى فاعل نشط، فـ der lesende Student تعني الطالب الذي يقرأ الآن (فعل ناقص/مستمر). أما Partizip II (صيغة الماضي التام المألوفة) فتُعبّر عن حدث مكتمل أو معنى مبني للمجهول، فـ das geöffnete Fenster تعني النافذة التي فُتحت (نتيجة فعل انتهى). وعند التحويل من جملة وصل مبنية للمجهول (اسم + Passiv) يُستخدم دائماً Partizip II وليس Partizip I، وهذا أحد أدق فروق المعنى في هذا الباب.
+من الناحية الميكانيكية يجب أولاً التمييز بين نوعي الصيغة: Partizip I (فعل + -end) يُعبّر عن حدث متزامن أو مستمر وله معنى فاعل نشط، فـ der lesende Student تعني الطالب الذي يقرأ الآن (فعل ناقص/مستمر). أما Partizip II (صيغة الماضي التام المألوفة) فتُعبّر عن حدث مكتمل أو معنى مبني للمجهول، فـ das geöffnete Fenster تعني النافذة التي فُتحت (نتيجة فعل انتهى). ومع الأفعال التي تكوّن Perfekt مع sein يكون المعنى فاعلاً ومكتملاً: der angekommene Zug تعني القطار الذي وصل. أما الأفعال بدون مفعول به التي تكوّنه مع haben فلا تُستعمل بهذه الطريقة: der geschlafene Mann خطأ. وعند التحويل من جملة وصل مبنية للمجهول (اسم + Passiv) يُستخدم دائماً Partizip II وليس Partizip I، وهذا أحد أدق فروق المعنى في هذا الباب.
 
 أما التوسيع نفسه فيعني أن أي عنصر كان سيقع داخل الجملة الوصلية الأصلية — ظرف زمان أو مكان، أو شبه جملة جر، أو حتى فاعل مضاف — يُدفع الآن إلى ما قبل صيغة الفاعل/المفعول مباشرة، فتتكون سلسلة نحوية طويلة يجب على القارئ الاحتفاظ بها في الذهن حتى يظهر الاسم في النهاية ويكتمل المعنى: das gestern vom Parlament verabschiedete Gesetz. الخطأ الشائع عند المتعلمين هو نسيان تصريف نهاية الصفة في الاشتقاق نفسه حسب حالة الاسم وجنسه، أو محاولة اشتقاق هذا التركيب من أفعال لا تقبله بسهولة، أو الخلط بين Partizip I وII فينتج معنى معكوساً تماماً عما قُصد.`,
         tables: [
@@ -647,7 +647,7 @@ export const C1: Level = {
         ],
         rules: [
           { rule: 'Partizip I = فعل + -end (متزامن/مستمر)', example: 'der laufende Motor', translation: 'المحرك الذي يعمل' },
-          { rule: 'Partizip II = صيغة المضارع التام (مكتمل/مبني للمجهول)', example: 'das verabschiedete Gesetz', translation: 'القانون الذي أُقرّ' },
+          { rule: 'Partizip II = صيغة المضارع التام (مكتمل ومبني للمجهول، أو مكتمل وفاعل مع أفعال sein)', example: 'das verabschiedete Gesetz', translation: 'القانون الذي أُقرّ' },
           { rule: 'الاشتقاق يأخذ نهاية الصفة حسب الحالة والجنس', example: 'dem lesenden Studenten', translation: 'للطالب القارئ' },
         ],
         examples: [
@@ -660,7 +660,7 @@ export const C1: Level = {
           'Die in den 90er Jahren gebauten Häuser werden renoviert. — البيوت التي بُنيت في التسعينات تُرمم.',
           'Die an der Demonstration teilnehmenden Bürger fordern Reformen. — المواطنون المشاركون في المظاهرة يطالبون بالإصلاحات.',
         ],
-        tip: '💡 في المقالات الصحفية الألمانية (FAZ, Zeit, Spiegel) ستصادف هذه البنية في كل عنوان تقريباً. تعلمها يرفع مستوى القراءة الأكاديمية بشكل كبير.',
+        tip: '💡 في المقالات الصحفية الألمانية (FAZ, Zeit, Spiegel) ستصادف هذه البنية في أغلب المقالات الطويلة. تعلمها يرفع مستوى القراءة الأكاديمية بشكل كبير.',
       },
       vocabulary: [
         { german: 'verabschieden', arabic: 'يُقرّ (قانوناً)', type: 'verb' },
@@ -713,7 +713,7 @@ export const C1: Level = {
           { id: 'c1-06-q10', type: 'drag-drop', question: 'رتب:', words: ['der', 'von', 'der', 'Behörde', 'genehmigte', 'Antrag'], answer: 'der von der Behörde genehmigte Antrag' },
           { id: 'c1-06-q11', type: 'fill-blank', question: 'حوّل: "Die Tür wurde geöffnet" → "die ___ Tür"', answer: 'geöffnete', hint: 'Partizip II مع نهاية صفة' },
           { id: 'c1-06-q12', type: 'multiple-choice', question: 'Partizip I تعبّر عن:', options: ['فعل مكتمل', 'فعل جارٍ نشط', 'مبني للمجهول', 'مستقبل'], answer: 'فعل جارٍ نشط' },
-          { id: 'c1-06-q13', type: 'fill-blank', question: '"die ___ Krise" (الأزمة المستمرة)', answer: 'anhaltende', hint: 'anhalten → anhaltend' },
+          { id: 'c1-06-q13', type: 'fill-blank', question: '"die ___ Krise" (الأزمة المستمرة — من anhalten)', answer: 'anhaltende', hint: 'anhalten → anhaltend' },
           { id: 'c1-06-q14', type: 'multiple-choice', question: 'في صفة موسّعة، الصفات تأتي:', options: ['بعد الاسم', 'قبل الاسم بترتيب', 'في النهاية', 'لا قاعدة'], answer: 'قبل الاسم بترتيب' },
           { id: 'c1-06-q15', type: 'matching', question: 'اربط:', pairs: [{ left: 'das brennende Haus', right: 'البيت المشتعل' }, { left: 'das verlorene Buch', right: 'الكتاب المفقود' }, { left: 'die wachsende Stadt', right: 'المدينة المتنامية' }, { left: 'die fertige Arbeit', right: 'العمل المنتهي' }], answer: 'matched' },
           { id: 'c1-06-q16', type: 'drag-drop', question: 'رتّب: "البيت المبني في عام 1900 يُرمَّم"', words: ['Das', 'im', 'Jahr', '1900', 'gebaute', 'Haus', 'wird', 'renoviert'], answer: 'Das im Jahr 1900 gebaute Haus wird renoviert' },
@@ -826,7 +826,7 @@ export const C1: Level = {
           { id: 'c1-07-q3', type: 'multiple-choice', question: 'بديل أكاديمي لـ "viele":', options: ['voll', 'so viele', 'zahlreiche', 'ganz viele'], answer: 'zahlreiche' },
           { id: 'c1-07-q4', type: 'fill-blank', question: 'أكمل: "___ ist zu berücksichtigen, dass..." (علاوة على ذلك)', answer: 'Darüber hinaus', hint: 'أداة ربط رسمية للإضافة' },
           { id: 'c1-07-q5', type: 'multiple-choice', question: 'ما البديل الرسمي لـ "aber"؟', options: ['auch', 'jedoch', 'und', 'weil'], answer: 'jedoch' },
-          { id: 'c1-07-q6', type: 'matching', question: 'طابق:', pairs: [{ left: 'sagen', right: 'äußern' }, { left: 'zeigen', right: 'darstellen' }, { left: 'wichtig', right: 'relevant' }, { left: 'klar', right: 'eindeutig' }], answer: 'matched' },
+          { id: 'c1-07-q6', type: 'matching', question: 'صِل كل كلمة بمقابلها الأكاديمي:', pairs: [{ left: 'sagen', right: 'äußern' }, { left: 'zeigen', right: 'darstellen' }, { left: 'wichtig', right: 'relevant' }, { left: 'klar', right: 'eindeutig' }], answer: 'matched' },
           { id: 'c1-07-q7', type: 'fill-blank', question: 'أكمل: "Die Hypothese wurde durch Daten ___." (تم تأكيدها)', answer: 'bestätigt', hint: 'Partizip II من bestätigen' },
           { id: 'c1-07-q8', type: 'drag-drop', question: 'رتب:', words: ['Die', 'vorliegende', 'Arbeit', 'beschäftigt', 'sich', 'mit', 'der', 'Frage'], answer: 'Die vorliegende Arbeit beschäftigt sich mit der Frage' },
           { id: 'c1-07-q9', type: 'speaking', question: 'قل: "Daraus lässt sich schließen, dass..."', audioPrompt: 'Daraus lässt sich schließen, dass weitere Forschung nötig ist.', answer: 'Daraus lässt sich schließen' },
@@ -850,9 +850,9 @@ export const C1: Level = {
       order: 8,
       grammar: {
         title: 'الأمثال والتعابير الشائعة في C1',
-        content: `التعابير الاصطلاحية (Redewendungen) هي وحدات لغوية جاهزة يتجاوز معناها الكلي مجموع معاني كلماتها المفردة؛ فحين نقول jemandem die Daumen drücken لا نتحدث فعلاً عن ضغط الإبهامين، بل عن تمني الحظ لشخص ما، تماماً كما لا نُقصد بالعربية بـ طفح به الكيل أن إناءً امتلأ فعلاً. إتقان هذه التعابير في C1 لم يعد اختيارياً، لأنها تتخلل الأدب والصحافة والحوار اليومي غير الرسمي بكثافة، ومن دونها يفهم المتعلم الكلمات لكنه يُخطئ فهم المعنى المقصود كلياً، بل قد يفهمه معكوساً تماماً كما في حالة das ist nicht mein Bier التي لا علاقة لها بالبيرة إطلاقاً بل تعني أن الأمر لا يخصني.
+        content: `التعابير الاصطلاحية (Redewendungen) هي وحدات لغوية جاهزة يتجاوز معناها الكلي مجموع معاني كلماتها المفردة؛ فحين نقول jemandem die Daumen drücken لا نتحدث فعلاً عن ضغط الإبهامين، بل عن تمني الحظ لشخص ما، تماماً كما لا نُقصد بالعربية بـ طفح به الكيل أن إناءً امتلأ فعلاً. إتقان هذه التعابير في C1 لم يعد اختيارياً، لأنها تتخلل الأدب والصحافة والحوار اليومي غير الرسمي بكثافة، ومن دونها يفهم المتعلم الكلمات لكنه يُخطئ فهم المعنى المقصود كلياً، بل كما في حالة das ist nicht mein Bier التي لا علاقة لها بالبيرة إطلاقاً بل تعني أن الأمر لا يخصني.
 
-تنقسم هذه التعابير من حيث المصدر إلى عدة عائلات متكررة يسهل تصنيفها: تعابير مبنية على أجزاء الجسد مثل die Nase voll haben (سئم) وsich den Kopf zerbrechen (يفكر بعمق)، وتعابير من عالم الحيوان مثل den Stier bei den Hörnern packen (يواجه المشكلة بحزم)، وتعابير من الطبيعة والسماء مثل auf Wolke 7 schweben (يطير فرحاً) وaus allen Wolken fallen (يُصدم بشدة)، وتعابير من الحياة المهنية والحرفية مثل in trockenen Tüchern sein (محسوم ومنجز، أصلها من تجفيف الغسيل). معرفة العائلة التي ينتمي إليها التعبير تساعد على تذكره، لكنها لا تُغني أبداً عن حفظ صيغته الكاملة بحروف جره وتصريفه.
+تنقسم هذه التعابير من حيث المصدر إلى عدة عائلات متكررة يسهل تصنيفها: تعابير مبنية على أجزاء الجسد مثل die Nase voll haben (سئم) وsich den Kopf zerbrechen (يفكر بعمق)، وتعابير من عالم الحيوان مثل den Stier bei den Hörnern packen (يواجه المشكلة بحزم)، وتعابير من الطبيعة والسماء مثل auf Wolke 7 schweben (يطير فرحاً) وaus allen Wolken fallen (يُصدم بشدة)، وتعابير من الحياة المهنية والحرفية مثل in trockenen Tüchern sein (محسوم ومنجز). معرفة العائلة التي ينتمي إليها التعبير تساعد على تذكره، لكنها لا تُغني أبداً عن حفظ صيغته الكاملة بحروف جره وتصريفه.
 
 وهنا يكمن التحذير الأهم: الترجمة الحرفية كلمة بكلمة تخدع المتعلم دائماً تقريباً، لأن التعبير وحدة دلالية مغلقة لا يمكن تفكيكها أو استبدال أحد مكوناتها بمرادف والاحتفاظ بالمعنى؛ فلا يصح مثلاً استبدال die Katze aus dem Sack lassen (يكشف السر) بـ die Katze aus der Tasche lassen ظناً أن Tasche مرادف مقبول لـ Sack، لأن التعبير الاصطلاحي ثابت الصياغة تماماً كالمثل. كذلك يجب الانتباه إلى أن بعض التعابير تختلف صياغتها أو استعمالها بين ألمانيا والنمسا وسويسرا، فما هو شائع في برلين قد يكون غريباً في فيينا.
 
@@ -889,7 +889,7 @@ export const C1: Level = {
         ],
         rules: [
           { rule: 'لا تترجم التعابير حرفياً — تعلمها كوحدة واحدة', example: 'Ich drücke dir die Daumen!', translation: 'أتمنى لك التوفيق!' },
-          { rule: 'التعابير تختلف حسب المنطقة (ألمانيا / النمسا / سويسرا)', example: 'Das ist nicht mein Bier.', translation: 'هذا ليس شأني.' },
+          { rule: 'كثير من التعابير عامية — لا تستعملها في الرسائل الرسمية', example: 'Das ist nicht mein Bier.', translation: 'هذا ليس شأني.' },
           { rule: 'استخدام التعابير يدل على إتقان اللغة', example: 'Jetzt ist alles in trockenen Tüchern.', translation: 'الآن كل شيء محسوم.' },
         ],
         examples: [
@@ -927,7 +927,7 @@ export const C1: Level = {
         { german: 'Schwein haben', arabic: 'يحالفه الحظ', type: 'phrase' },
         { german: 'jdm. einen Bären aufbinden', arabic: 'يخدع شخصاً', type: 'phrase' },
         { german: 'sich aus dem Staub machen', arabic: 'يهرب', type: 'phrase' },
-        { german: 'etwas auf den Punkt bringen', arabic: 'يلخّص بدقة', type: 'phrase' },
+        { german: 'etwas auf den Punkt bringen', arabic: 'يلخّص شيئاً بدقة / يقوله باختصار مركّز', type: 'phrase' },
         { german: 'bei null anfangen', arabic: 'يبدأ من الصفر', type: 'phrase' },
         { german: 'das ist nicht mein Bier', arabic: 'هذا ليس شأني', type: 'phrase' },
         { german: 'unter vier Augen', arabic: 'وجهاً لوجه (خصوصية)', type: 'phrase' },
@@ -974,11 +974,11 @@ export const C1: Level = {
         title: 'المفردات الرسمية للاقتصاد والسياسة',
         content: `في هذا الدرس ننتقل من الألمانية "اليومية" التي أتقنتها في B2 إلى ما يُعرف بـ Bildungssprache أو لغة الإعلام والمؤسسات، وهي السجل الذي تُكتب به نشرات الأخبار والمقالات الاقتصادية والوثائق البرلمانية. هذا السجل لا يضيف مفردات جديدة فحسب، بل يفرض طريقة مختلفة في بناء الجملة: بدل "jemand hat das Gesetz verabschiedet" (شخص ما أقرّ القانون)، تفضّل الألمانية الصحفية حذف الفاعل والتركيز على الحدث نفسه: "Das Gesetz wurde verabschiedet". هذا هو الـ **Passiv** الموضوعي، وهو يخلق مسافة ونبرة حيادية توحي بأن الكلام تقرير لا رأي شخصي، وهي بالضبط النبرة التي يتوقعها ممتحن C1 في القراءة والكتابة.
 
-الميزة الثانية لهذا السجل هي التركيب الاسمي Nominalstil: بدل الفعل "die Preise steigen" (ترتفع الأسعار) تجد الاسم المشتق "der Preisanstieg"، وبدل "die Wirtschaft wächst" تجد "das Wirtschaftswachstum". الألمانية تحوّل الأفعال إلى أسماء مركّبة طويلة بلاحقات ثابتة مثل -ung، -ion، -heit، -keit، وغالباً ما تكون هذه الأسماء مؤنثة. هذا يختلف جذرياً عن العربية التي تبني الجملة الاسمية عادة عبر الإضافة (ارتفاعُ الأسعار) لا عبر كلمة واحدة مركّبة، فحين تقرأ Arbeitslosenquote أو Handelsbilanz، درّب نفسك على تفكيك الكلمة إلى مكوناتها (Arbeitslose + Quote، Handel + Bilanz) بدل الشعور بالإرهاق أمام طولها.
+الميزة الثانية لهذا السجل هي التركيب الاسمي Nominalstil: بدل الفعل "die Preise steigen" (ترتفع الأسعار) تجد الاسم المشتق "der Preisanstieg"، وبدل "die Wirtschaft wächst" تجد "das Wirtschaftswachstum". الألمانية تشتق كثيراً من هذه الأسماء بلاحقات ثابتة مثل -ung، -ion، -heit، -keit، والأسماء بهذه اللاحقات مؤنثة دائماً؛ أما الأسماء المشتقة من فعل بدون لاحقة، مثل der Anstieg، فأغلبها مذكر. هذا يختلف جذرياً عن العربية التي تبني الجملة الاسمية عادة عبر الإضافة (ارتفاعُ الأسعار) لا عبر كلمة واحدة مركّبة، فحين تقرأ Arbeitslosenquote أو Handelsbilanz، درّب نفسك على تفكيك الكلمة إلى مكوناتها (Arbeitslose + Quote، Handel + Bilanz) بدل الشعور بالإرهاق أمام طولها.
 
 أخيراً، الصحافة الألمانية مولعة بالاختصارات المؤسساتية (BIP، EU، وأسماء الأحزاب كـ CDU وSPD) التي تُفترض معرفتها مسبقاً دون شرح، تماماً كما تفترض الصحافة العربية معرفتك باختصارات مؤسسات وأحزاب معروفة.
 
-الخطأ الشائع عند المتعلمين المتقدمين هو ترجمة هذه الأسماء المركّبة كلمة بكلمة بدل فهمها ككتلة دلالية واحدة، أو الإفراط في استخدام صيغة Aktiv الشخصية في كتاباتهم الأكاديمية، مما يجعل نصهم يبدو محادثة عادية لا تقريراً صحفياً رصيناً.`,
+الخطأ الشائع عند المتعلمين المتقدمين هو ترجمة هذه الأسماء المركّبة كلمة بكلمة بدل فهمها ككتلة دلالية واحدة، أو ملء نص أكاديمي بجمل تبدأ بـ ich أو wir أو man، مما يجعل النص يبدو محادثة عادية لا تقريراً رصيناً. أما صيغة Aktiv نفسها فعادية تماماً في الألمانية الأكاديمية؛ والنصوص الجيدة تجمع بين المبني للمعلوم والمبني للمجهول وبدائله.`,
         tables: [
           {
             title: 'مصطلحات اقتصادية',
@@ -1012,13 +1012,13 @@ export const C1: Level = {
           },
         ],
         rules: [
-          { rule: 'معظم المصطلحات مؤنثة بنهاية -ung أو -ion', example: 'die Regierung, die Inflation', translation: 'الحكومة، التضخم' },
+          { rule: 'الأسماء المنتهية بـ -ung أو -ion أو -heit أو -keit مؤنثة دائماً', example: 'die Regierung, die Inflation', translation: 'الحكومة، التضخم' },
           { rule: 'استخدم Passiv في النصوص الصحفية', example: 'Das Gesetz wurde verabschiedet.', translation: 'أُقرّ القانون.' },
           { rule: 'الاختصارات شائعة: BIP, EU, SPD, CDU', example: 'Die CDU hat die Wahl gewonnen.', translation: 'فاز CDU بالانتخابات.' },
         ],
         examples: [
           'Die Inflation ist im letzten Quartal gestiegen. — ارتفع التضخم في الربع الأخير.',
-          'Die Regierung hat ein neues Gesetz verabschiedet. — أقرّت الحكومة قانوناً جديداً.',
+          'Die Regierung hat einen neuen Gesetzesentwurf vorgelegt. — قدّمت الحكومة مشروع قانون جديداً.',
           'Das BIP wuchs um 2,5 Prozent. — نما الناتج المحلي الإجمالي بنسبة 2.5%.',
           'Die Opposition kritisiert den Haushaltsplan. — تنتقد المعارضة خطة الميزانية.',
           'Die Arbeitslosenquote ist gesunken. — انخفضت نسبة البطالة.',
@@ -1048,7 +1048,7 @@ export const C1: Level = {
         { german: 'verhandeln', arabic: 'يتفاوض', type: 'verb' },
         { german: 'verabschieden', arabic: 'يُقرّ (قانوناً)', type: 'verb' },
         { german: 'der Abschwung', arabic: 'الانحدار الاقتصادي', gender: 'der', type: 'noun' },
-        { german: 'der Aufschwung', arabic: 'الازدهار الاقتصادي', gender: 'der', type: 'noun' },
+        { german: 'der Aufschwung', arabic: 'الانتعاش الاقتصادي', gender: 'der', type: 'noun' },
         { german: 'die Demokratie', arabic: 'الديمقراطية', gender: 'die', plural: 'Demokratien', type: 'noun' },
         { german: 'die Diktatur', arabic: 'الديكتاتورية', gender: 'die', plural: 'Diktaturen', type: 'noun' },
         { german: 'der Klimaschutz', arabic: 'حماية المناخ', gender: 'der', type: 'noun' },
@@ -1073,13 +1073,13 @@ export const C1: Level = {
           { id: 'c1-09-q3', type: 'multiple-choice', question: '"der Bundeskanzler" هو:', options: ['الرئيس', 'المستشار', 'الوزير', 'النائب'], answer: 'المستشار' },
           { id: 'c1-09-q4', type: 'fill-blank', question: 'أكمل: "Die Arbeitslosen___ ist gesunken." (نسبة)', answer: 'quote', hint: 'كلمة تعني "نسبة / حصة"' },
           { id: 'c1-09-q5', type: 'drag-drop', question: 'رتب:', words: ['Die', 'EU', 'hat', 'neue', 'Sanktionen', 'verhängt'], answer: 'Die EU hat neue Sanktionen verhängt' },
-          { id: 'c1-09-q6', type: 'multiple-choice', question: 'ما البديل الرسمي لـ "das Wachstum"؟', options: ['die Rezession', 'die Inflation', 'der Aufschwung', 'die Steuer'], answer: 'der Aufschwung' },
+          { id: 'c1-09-q6', type: 'multiple-choice', question: 'ما عكس "der Abschwung"؟', options: ['die Rezession', 'die Inflation', 'der Aufschwung', 'die Steuer'], answer: 'der Aufschwung' },
           { id: 'c1-09-q7', type: 'matching', question: 'طابق:', pairs: [{ left: 'die Wahl', right: 'الانتخابات' }, { left: 'der Abgeordnete', right: 'النائب' }, { left: 'die Koalition', right: 'التحالف' }, { left: 'das Gesetz', right: 'القانون' }], answer: 'matched' },
           { id: 'c1-09-q8', type: 'fill-blank', question: 'أكمل: "Das ___ wuchs um 2,5 Prozent." (الناتج المحلي الإجمالي)', answer: 'BIP', hint: 'اختصار' },
           { id: 'c1-09-q9', type: 'speaking', question: 'قل: "Die Regierung hat einen neuen Gesetzesentwurf vorgelegt."', audioPrompt: 'Die Regierung hat einen neuen Gesetzesentwurf vorgelegt.', answer: 'Die Regierung hat einen neuen Gesetzesentwurf vorgelegt' },
           { id: 'c1-09-q10', type: 'drag-drop', question: 'رتب:', words: ['Die', 'Opposition', 'kritisiert', 'den', 'Haushaltsplan'], answer: 'Die Opposition kritisiert den Haushaltsplan' },
           { id: 'c1-09-q11', type: 'fill-blank', question: '"Die ___ ist im Quartal gestiegen." (التضخم)', answer: 'Inflation', hint: 'die Inflation' },
-          { id: 'c1-09-q12', type: 'multiple-choice', question: 'البرلمان الألماني يُسمى:', options: ['das Parlament', 'der Bundestag', 'die Regierung', 'die Koalition'], answer: 'der Bundestag' },
+          { id: 'c1-09-q12', type: 'multiple-choice', question: 'ما اسم البرلمان الاتحادي الألماني؟', options: ['das Parlament', 'der Bundestag', 'die Regierung', 'die Koalition'], answer: 'der Bundestag' },
           { id: 'c1-09-q13', type: 'fill-blank', question: '"Das Gesetz wurde im Bundestag ___." (verabschiedet)', answer: 'verabschiedet', hint: 'verabschieden → verabschiedet' },
           { id: 'c1-09-q14', type: 'multiple-choice', question: 'ما المختصر "BIP"؟', options: ['البطالة', 'الناتج المحلي الإجمالي', 'البرلمان', 'البنك'], answer: 'الناتج المحلي الإجمالي' },
           { id: 'c1-09-q15', type: 'matching', question: 'اربط:', pairs: [{ left: 'Bundestag', right: 'البرلمان' }, { left: 'Bundeskanzler', right: 'المستشار' }, { left: 'Inflation', right: 'التضخم' }, { left: 'Sanktion', right: 'العقوبة' }, { left: 'Wahl', right: 'الانتخابات' }], answer: 'matched' },
@@ -1097,13 +1097,13 @@ export const C1: Level = {
       order: 10,
       grammar: {
         title: 'مصطلحات النقد الأدبي والثقافي',
-        content: `النقد الأدبي بالألمانية له سجل ومنهجية تحليل ثابتة يتوقعها منك امتحان Goethe-Zertifikat C1 وTestDaF حين يطلبان التعليق على نص أدبي قصير أو قصيدة. الخطوة الأولى دائماً هي تحديد الجنس الأدبي، die Gattung: هل النص Prosa (رواية، قصة قصيرة، Novelle)، أم Lyrik (شعر)، أم Drama (مسرحية)؟ هذا التصنيف ليس شكلياً، فكل جنس له أدوات تحليل مختلفة: في القصة تحلّل die Handlung وErzählperspektive، وفي الشعر تحلّل Strophen وReim وMetrum، وفي المسرحية تحلّل Dialog وRegieanweisungen.
+        content: `النقد الأدبي بالألمانية له سجل ومنهجية تحليل ثابتة. امتحانات C1 لا تطلب منك تحليل قصيدة ولا معرفة العصور الأدبية، لكنك تصادف هذه اللغة في مراجعات الكتب والمسرح، وفي الصفحات الثقافية للجرائد (Feuilleton)، وفي الجامعة. الخطوة الأولى دائماً هي تحديد الجنس الأدبي، die Gattung: هل النص Epik (نثر سردي: رواية، قصة قصيرة، Novelle)، أم Lyrik (شعر)، أم Dramatik (مسرحيات)؟ هذا التصنيف ليس شكلياً، فكل جنس له أدوات تحليل مختلفة: في القصة تحلّل die Handlung وErzählperspektive، وفي الشعر تحلّل Strophen وReim وMetrum، وفي المسرحية تحلّل Dialog وRegieanweisungen.
 
 بعد التصنيف يأتي تفكيك بنية العمل: من يروي الأحداث، der Erzähler؟ هل هو مشارك في القصة (Ich-Erzähler) أم عليم بكل شيء من الخارج (auktorialer Erzähler)؟ ما الحبكة die Handlung وأين ذروتها der Höhepunkt؟ ثم تأتي القراءة الرمزية: ما الاستعارات Metaphern والرموز Symbole التي يستخدمها الكاتب، وما الفكرة المتكررة das Motiv التي تربط النص كله؟
 
-هنا تكمن نقطة تختلف فيها الألمانية عن توقعاتك القادمة من العربية أو الفرنسية: عند سرد أحداث رواية أو قصة، تستخدم الألمانية **زمن المضارع التاريخي**، Präsens historicum، حتى لو كانت أحداث النص بصيغة الماضي في الأصل. فتقول "Der Protagonist verliebt sich in..." وليس "verliebte sich"، لأن العمل الأدبي يُعتبر حاضراً في كل قراءة جديدة له. هذه قاعدة صارمة يخطئ فيها كثير من المتعلمين المتقدمين لأنهم ينقلون عادة لغتهم الأم التي تسرد الأحداث بالماضي دون تفكير.
+هنا تكمن نقطة تختلف فيها الألمانية عن توقعاتك القادمة من العربية أو الفرنسية: عند سرد أحداث رواية أو قصة، عند تلخيص حبكة رواية أو قصة تستخدم الألمانية **زمن المضارع** (Präsens)، حتى لو كانت أحداث النص بصيغة الماضي في الأصل؛ وما حدث قبل اللحظة التي تصفها يأتي في Perfekt. فتقول "Der Protagonist verliebt sich in..." وليس "verliebte sich"، لأن العمل الأدبي يُعتبر حاضراً في كل قراءة جديدة له. هذه قاعدة صارمة يخطئ فيها كثير من المتعلمين المتقدمين لأنهم ينقلون عادة لغتهم الأم التي تسرد الأحداث بالماضي دون تفكير.
 
-إضافة إلى ذلك، يُطلب منك أحياناً وضع العمل في سياقه التاريخي عبر معرفة العصور الأدبية الألمانية الكبرى، Aufklärung وRomantik وRealismus وExpressionismus وغيرها، وربط الكاتب بعصره وتياره الفكري، تماماً كما تربط في العربية بين شاعر جاهلي أو عباسي وسياقه. الفرق أن الامتحان الألماني يتوقع منك أسماء وتواريخ محددة، لا انطباعاً عاماً فقط.`,
+إضافة إلى ذلك، يُطلب منك أحياناً وضع العمل في سياقه التاريخي عبر معرفة العصور الأدبية الألمانية الكبرى، Aufklärung وRomantik وRealismus وExpressionismus وغيرها، وربط الكاتب بعصره وتياره الفكري، تماماً كما تربط في العربية بين شاعر جاهلي أو عباسي وسياقه.`,
         tables: [
           {
             title: 'مصطلحات النقد الأدبي',
@@ -1220,7 +1220,7 @@ export const C1: Level = {
       order: 11,
       grammar: {
         title: 'مهارات العرض والجدال الشفهي',
-        content: `في مستوى C1 لا يكفي أن تتحدث الألمانية بطلاقة؛ يُقيَّم القسم الشفهي من الامتحان، Goethe-Zertifikat C1 أو TestDaF Mündlich، على قدرتك على بناء عرض متماسك ومُهيكل والمشاركة في نقاش بأسلوب دبلوماسي واثق. هذا سجل مختلف عن الحديث العفوي اليومي الذي أتقنته في B2؛ إنه أقرب لما يُسمى Bildungssprache الشفهية: جمل مكتملة، انتقالات واضحة، وتحفّظ لبق عند الاختلاف في الرأي.
+        content: `في مستوى C1 لا يكفي أن تتحدث الألمانية بطلاقة. ففي Goethe-Zertifikat C1 وفي telc C1 Hochschule تقدّم عرضاً قصيراً منظماً وتشارك في نقاش؛ أما في TestDaF فلا يوجد شريك حي: تتحدث إلى حاسوب وتحلّ سبع مهام قصيرة. وكلها تكافئ البنية الواضحة والثقة الدبلوماسية. هذا سجل مختلف عن الحديث العفوي اليومي الذي أتقنته في B2؛ إنه أقرب لما يُسمى Bildungssprache الشفهية: جمل مكتملة، انتقالات واضحة، وتحفّظ لبق عند الاختلاف في الرأي.
 
 هيكل العرض الرسمي يتبع ثلاث مراحل واضحة يُتوقع أن تُشير إليها صراحة بعبارات ربط، لا بالمحتوى وحده: مقدمة تُعلن فيها الموضوع وخطة العرض ("Ich werde in drei Schritten vorgehen")، ثم جزء رئيسي تنتقل فيه بين النقاط بعبارات مثل zunächst وals Nächstes وschließlich، ثم خاتمة تلخّص وتفتح باب الأسئلة. هذه الإشارات اللغوية الصريحة، Gliederungssignale، هي ما يميّز عرضاً بمستوى C1 عن سرد عشوائي للأفكار بمستوى B1 أو B2؛ فالممتحن يستمع لمنطق ترتيبك بقدر ما يستمع لصحة قواعدك.
 
@@ -1265,7 +1265,7 @@ export const C1: Level = {
           'Zunächst werde ich auf die Vorteile eingehen. — أولاً سأتناول المزايا.',
           'Abschließend komme ich zu meiner persönlichen Einschätzung. — في النهاية أصل إلى تقييمي الشخصي.',
           'Da stimme ich Ihnen grundsätzlich zu. — أتفق معك من حيث المبدأ.',
-          'Das sehe ich allerdings differenzierter. — لكنني أراه بشكل أكثر دقة.',
+          'Das sehe ich allerdings differenzierter. — لكنني أرى ذلك بنظرة أكثر تفصيلاً.',
           'Könnten Sie das Argument näher erläutern? — هل يمكنك توضيح الحجة أكثر؟',
           'Vielen Dank für Ihre Aufmerksamkeit. Gibt es noch Fragen? — شكراً لاهتمامكم. هل هناك أسئلة؟',
           'Wenn ich Sie richtig verstehe, plädieren Sie für... — إذا فهمتك جيداً، فأنت تدعو إلى...',
@@ -1318,7 +1318,7 @@ export const C1: Level = {
           { id: 'c1-11-q5', type: 'drag-drop', question: 'رتب:', words: ['Vielen', 'Dank', 'für', 'Ihre', 'Aufmerksamkeit'], answer: 'Vielen Dank für Ihre Aufmerksamkeit' },
           { id: 'c1-11-q6', type: 'multiple-choice', question: '"Da stimme ich Ihnen zu" تعني:', options: ['أعارضك.', 'أتفق معك.', 'لا أفهمك.', 'اشرح أكثر.'], answer: 'أتفق معك.' },
           { id: 'c1-11-q7', type: 'matching', question: 'طابق:', pairs: [{ left: 'zunächst', right: 'في البداية' }, { left: 'abschließend', right: 'في الختام' }, { left: 'zustimmen', right: 'يوافق' }, { left: 'widersprechen', right: 'يعارض' }], answer: 'matched' },
-          { id: 'c1-11-q8', type: 'fill-blank', question: 'أكمل: "Könnten Sie das ___ erläutern?" (أكثر / أقرب)', answer: 'näher', hint: 'صفة للتوسع في التوضيح' },
+          { id: 'c1-11-q8', type: 'fill-blank', question: 'أكمل: "Könnten Sie das ___ erläutern?" (أكثر / أقرب)', answer: 'näher', hint: 'صيغة المقارنة من nah' },
           { id: 'c1-11-q9', type: 'speaking', question: 'قل: "Meiner Meinung nach ist das sinnvoll."', audioPrompt: 'Meiner Meinung nach ist das sinnvoll.', answer: 'Meiner Meinung nach ist das sinnvoll' },
           { id: 'c1-11-q10', type: 'drag-drop', question: 'رتب:', words: ['Wenn', 'ich', 'Sie', 'richtig', 'verstehe,', 'plädieren', 'Sie', 'für', 'Reformen'], answer: 'Wenn ich Sie richtig verstehe, plädieren Sie für Reformen' },
           { id: 'c1-11-q11', type: 'fill-blank', question: '"___ komme ich zu meiner Einschätzung." (في الختام)', answer: 'Abschließend', hint: 'في النهاية' },
@@ -1384,7 +1384,7 @@ export const C1: Level = {
         ],
         examples: [
           'Hätte ich früher gewusst, dass das Problem so komplex ist, wäre ich anders vorgegangen. — لو كنت أعلم مبكراً أن المشكلة بهذا التعقيد، لتصرفت بشكل مختلف.',
-          'Der von der Regierung verabschiedete Gesetzesentwurf tritt nächste Woche in Kraft. — مشروع القانون الذي أقرته الحكومة يدخل حيز التنفيذ الأسبوع المقبل.',
+          'Der von der Regierung vorgelegte Gesetzesentwurf wird nächste Woche im Bundestag beraten. — مشروع القانون الذي قدّمته الحكومة سيُناقش في البوندستاغ الأسبوع المقبل.',
           'Das Problem lässt sich nicht ohne weiteres lösen. — لا يمكن حل المشكلة بسهولة.',
           'Die seit Jahren anhaltende Debatte über die Bildung führt zu keiner Lösung. — النقاش المستمر منذ سنوات حول التعليم لا يؤدي لأي حل.',
           'Folglich ist davon auszugehen, dass weitere Reformen nötig sind. — وبالتالي يُفترض أن مزيداً من الإصلاحات ضروري.',
@@ -1392,7 +1392,7 @@ export const C1: Level = {
           'Hätten wir mehr Zeit, würden wir intensiver recherchieren. — لو كان لدينا وقت أكثر، لبحثنا بعمق أكبر.',
           'Die Digitalisierung stellt uns vor neue Herausforderungen. — الرقمنة تضعنا أمام تحديات جديدة.',
         ],
-        tip: '💡 بعد C1: امتحانات TestDaF (للجامعات) و Goethe-Zertifikat C2 (للإتقان الكامل). معظم الجامعات الألمانية تطلب C1 أو TestDaF 4x4.',
+        tip: '💡 امتحانات مستوى C1: Goethe-Zertifikat C1 و telc C1 Hochschule و TestDaF و DSH. والخطوة التالية بعد C1 هي Goethe-Zertifikat C2 (للإتقان الكامل). وللدراسة الجامعية بالألمانية تطلب الجامعات عادةً TestDaF 4x4 أو DSH-2 أو telc C1 Hochschule؛ اسأل جامعتك عن الشهادات الأخرى التي تقبلها.',
       },
       vocabulary: [
         { german: 'bedauern', arabic: 'يندم', type: 'verb' },
@@ -1436,7 +1436,7 @@ export const C1: Level = {
           { id: 'c1-12-q1', type: 'multiple-choice', question: 'اختر Konjunktiv II Vergangenheit: "Ich ___ gekommen, wenn ich Zeit gehabt hätte."', options: ['wäre', 'hätte', 'würde', 'war'], answer: 'wäre' },
           { id: 'c1-12-q2', type: 'fill-blank', question: 'أكمل (n-Deklination): "Ich helfe dem ___." (الزميل)', answer: 'Kollegen', hint: 'Dativ + n-Deklination' },
           { id: 'c1-12-q3', type: 'multiple-choice', question: 'أي جملة تستخدم Passiversatz بـ "lassen"؟', options: ['Das wird gemacht.', 'Das lässt sich machen.', 'Das ist gemacht.', 'Das war gemacht.'], answer: 'Das lässt sich machen.' },
-          { id: 'c1-12-q4', type: 'fill-blank', question: 'أكمل: "der von der Regierung ___ Antrag" (الموافَق عليه)', answer: 'genehmigte', hint: 'Partizip II + نهاية صفة' },
+          { id: 'c1-12-q4', type: 'fill-blank', question: 'أكمل: "der von der Regierung ___ Antrag" (الموافَق عليه — من genehmigen)', answer: 'genehmigte', hint: 'Partizip II + نهاية صفة' },
           { id: 'c1-12-q5', type: 'drag-drop', question: 'رتب (konditional ohne wenn):', words: ['Hätte', 'ich', 'Zeit,', 'käme', 'ich'], answer: 'Hätte ich Zeit, käme ich' },
           { id: 'c1-12-q6', type: 'multiple-choice', question: 'أي FVG صحيح؟', options: ['eine Frage machen', 'eine Entscheidung treffen', 'ein Gesetz tun', 'Kritik werden'], answer: 'eine Entscheidung treffen' },
           { id: 'c1-12-q7', type: 'matching', question: 'طابق:', pairs: [{ left: 'Konjunktiv II Vergangenheit', right: 'hätte gemacht' }, { left: 'n-Deklination', right: 'den Studenten' }, { left: 'sein + zu', right: 'ist zu tun' }, { left: 'FVG', right: 'in Kraft treten' }], answer: 'matched' },
@@ -1444,10 +1444,10 @@ export const C1: Level = {
           { id: 'c1-12-q9', type: 'speaking', question: 'قل: "Das Problem lässt sich nicht ohne weiteres lösen."', audioPrompt: 'Das Problem lässt sich nicht ohne weiteres lösen.', answer: 'Das Problem lässt sich nicht ohne weiteres lösen' },
           { id: 'c1-12-q10', type: 'drag-drop', question: 'رتب:', words: ['Die', 'Digitalisierung', 'stellt', 'uns', 'vor', 'neue', 'Herausforderungen'], answer: 'Die Digitalisierung stellt uns vor neue Herausforderungen' },
           { id: 'c1-12-q11', type: 'fill-blank', question: '"Hätten wir mehr Zeit, ___ wir intensiver recherchieren." (würden)', answer: 'würden', hint: 'Konjunktiv II' },
-          { id: 'c1-12-q12', type: 'multiple-choice', question: 'بعد C1 يمكن:', options: ['البدء من A1', 'الانتقال إلى C2 / TestDaF', 'فقط القراءة', 'لا شيء'], answer: 'الانتقال إلى C2 / TestDaF' },
+          { id: 'c1-12-q12', type: 'multiple-choice', question: 'بعد C1 يمكن:', options: ['البدء من A1', 'الانتقال إلى C2', 'فقط القراءة', 'لا شيء'], answer: 'الانتقال إلى C2' },
           { id: 'c1-12-q13', type: 'fill-blank', question: '"Folglich ist davon ___, dass weitere Reformen nötig sind." (auszugehen)', answer: 'auszugehen', hint: 'davon auszugehen' },
           { id: 'c1-12-q14', type: 'multiple-choice', question: 'C1 يكفي لـ:', options: ['زيارة قصيرة فقط', 'الدراسة الجامعية والوظائف الأكاديمية', 'فقط الترجمة', 'لا شيء'], answer: 'الدراسة الجامعية والوظائف الأكاديمية' },
-          { id: 'c1-12-q15', type: 'matching', question: 'اربط مصطلح C1 بمعناه:', pairs: [{ left: 'Konjunktiv II Vergangenheit', right: 'hätte/wäre + Partizip II' }, { left: 'n-Deklination', right: 'der Mensch → den Menschen' }, { left: 'FVG', right: 'eine Entscheidung treffen' }, { left: 'Partizipialattribut', right: 'فعل + اسم رسمي' }, { left: 'Konditional ohne wenn', right: 'Hätte ich Zeit, würde ich' }], answer: 'matched' },
+          { id: 'c1-12-q15', type: 'matching', question: 'اربط مصطلح C1 بمعناه:', pairs: [{ left: 'Konjunktiv II Vergangenheit', right: 'hätte/wäre + Partizip II' }, { left: 'n-Deklination', right: 'der Mensch → den Menschen' }, { left: 'FVG', right: 'eine Entscheidung treffen' }, { left: 'Partizipialattribut', right: 'der schlafende Hund' }, { left: 'Konditional ohne wenn', right: 'Hätte ich Zeit, würde ich' }], answer: 'matched' },
           { id: 'c1-12-q16', type: 'drag-drop', question: 'رتّب: "أنا أتقن الألمانية على مستوى C1"', words: ['Ich', 'beherrsche', 'Deutsch', 'auf', 'C1-Niveau'], answer: 'Ich beherrsche Deutsch auf C1-Niveau' },
           { id: 'c1-12-q17', type: 'speaking', question: 'قل: "بعد C1، يمكنني الدراسة في الجامعات الألمانية"', answer: 'Nach C1 kann ich an deutschen Universitäten studieren' },
           { id: 'c1-12-q18', type: 'fill-blank', question: 'استمع: "Ich werde meine Sprachkenntnisse weiter ___." (verfeinern)', audioPrompt: 'Ich werde meine Sprachkenntnisse weiter verfeinern.', answer: 'verfeinern', hint: 'يصقُل' },
@@ -1465,7 +1465,7 @@ export const C1: Level = {
       order: 13,
       grammar: {
         title: 'تركيبات Modalpartikeln المتقدمة + الفروق الدقيقة',
-        content: `في B2 تعلمت Modalpartikeln المفردة، doch وmal وja وdenn وeigentlich وغيرها، كل واحدة بمعنى تقريبي واحد. في C1 تكتشف أن الناطق الأصلي **يكدّس اثنتين أو ثلاثاً منها معاً** في الجملة الواحدة، وأن كل تركيبة تحمل ظلالاً عاطفية وبراغماتية دقيقة يستحيل التعبير عنها بكلمة معجمية واحدة أو حتى بترجمة حرفية. هذا أحد أوضح الفروق بين ألمانية المتعلم الأكاديمي وألمانية المتحدث الأصلي الطبيعي، وهو أيضاً أصعب ما يُتقن لأنه لا يخضع لقاعدة نحوية صارمة بقدر ما يخضع لحدس سمعي مكتسب بالتعرض المتكرر.\n\nآلية العمل: كل Modalpartikel تضيف طبقة من الموقف النفسي للمتكلم تجاه ما يقوله. doch وحدها تعني إلحاحاً ودياً؛ mal تعني تخفيفاً وعرضية الطلب. حين تجتمعان في doch mal يتراكم الإلحاح مع اللطف معاً: "Komm doch mal her!" ليست مجرد "تعال" بل "تعال، أرجوك، الأمر ليس ثقيلاً". وترتيب الكلمتين ثابت وغير قابل للتبديل العشوائي؛ فالتركيبات لها ترتيب متعارف عليه بين الناطقين (halt eben أشيع من eben halt في سياقات معينة)، وتغيير الترتيب أو إقحام كلمة غريبة داخل التركيبة يجعل الجملة تبدو مصطنعة رغم صحتها النحوية الظاهرية.\n\nمن المهم أن تدرك أن هذه الأداة لا مقابل نحوي مباشر لها في العربية الفصحى أو حتى الدارجة المغربية؛ فالعربية تنقل هذه الفروق عبر التنغيم الصوتي، أو أدوات تعجب وتوكيد منفصلة مثل بالله عليك أو غير كي أو والله، أو حتى تكرار الجملة، لا عبر كلمات صغيرة قابلة للتركيب داخل بنية الجملة نفسها. لذلك السبيل الوحيد لإتقانها ليس الحفظ الجدولي بل **التعرض السمعي الكثيف** لحوارات حقيقية، أفلام وروايات معاصرة وبودكاست، ومحاولة تقليد نغمتها.\n\nمهم أيضاً أن تتذكر أن هذه التركيبات حصرية بالسجل الشفهي وشبه الرسمي؛ استخدامها في نص أكاديمي مكتوب، مقال أو تقرير، خطأ أسلوبي فادح مهما كانت صحيحة نحوياً في الحوار. والخطأ الأكثر شيوعاً عند المتعلمين المتقدمين هو إما تجنبها كلياً فيبدو كلامهم كتابياً جامداً رغم طلاقتهم، أو استخدام تركيبة بمعناها الحرفي المترجم كلمة بكلمة فتنتج جملة صحيحة نحوياً لكن بنبرة غير التي قصدها.`,
+        content: `في B2 تعلمت Modalpartikeln المفردة، doch وmal وja وdenn وeigentlich وغيرها، كل واحدة بمعنى تقريبي واحد. في C1 تكتشف أن الناطق الأصلي **يكدّس اثنتين أو ثلاثاً منها معاً** في الجملة الواحدة، وأن كل تركيبة تحمل ظلالاً عاطفية وبراغماتية دقيقة يستحيل التعبير عنها بكلمة معجمية واحدة أو حتى بترجمة حرفية. هذا أحد أوضح الفروق بين ألمانية المتعلم الأكاديمي وألمانية المتحدث الأصلي الطبيعي، وهو أيضاً أصعب ما يُتقن لأنه لا يخضع لقاعدة نحوية صارمة بقدر ما يخضع لحدس سمعي مكتسب بالتعرض المتكرر.\n\nآلية العمل: كل Modalpartikel تضيف طبقة من الموقف النفسي للمتكلم تجاه ما يقوله. doch وحدها تعني إلحاحاً ودياً؛ mal تعني تخفيفاً وعرضية الطلب. حين تجتمعان في doch mal يتراكم الإلحاح مع اللطف معاً: "Komm doch mal her!" ليست مجرد "تعال" بل "تعال، أرجوك، الأمر ليس ثقيلاً". وترتيب الكلمات ثابت في بعض هذه التركيبات: doch mal وja wohl لا يمكن عكسهما. وفي غيرها يتغير: halt eben وeben halt، أو mal eben وeben mal، كلاهما مستعمل عادةً وبالمعنى نفسه.\n\nمن المهم أن تدرك أن هذه الأداة لا مقابل نحوي مباشر لها في العربية الفصحى أو حتى الدارجة المغربية؛ فالعربية تنقل هذه الفروق عبر التنغيم الصوتي، أو أدوات تعجب وتوكيد منفصلة مثل بالله عليك أو غير كي أو والله، أو حتى تكرار الجملة، لا عبر كلمات صغيرة قابلة للتركيب داخل بنية الجملة نفسها. لذلك السبيل الوحيد لإتقانها ليس الحفظ الجدولي بل **التعرض السمعي الكثيف** لحوارات حقيقية، أفلام وروايات معاصرة وبودكاست، ومحاولة تقليد نغمتها.\n\nمهم أيضاً أن تتذكر أن هذه التركيبات، مثل halt وmal وeben وحدها، تنتمي إلى السجل الشفهي وشبه الرسمي، ولا مكان لها في نص أكاديمي أو مقال أو تقرير. ولا ينطبق هذا على ظروف مثل allerdings وimmerhin وschließlich وdurchaus وkeineswegs: فهي مرحّب بها في المقالات. والخطأ الأكثر شيوعاً عند المتعلمين المتقدمين هو إما تجنبها كلياً فيبدو كلامهم كتابياً جامداً رغم طلاقتهم، أو استخدام تركيبة بمعناها الحرفي المترجم كلمة بكلمة فتنتج جملة صحيحة نحوياً لكن بنبرة غير التي قصدها.`,
         tables: [
           { title: 'تركيبات Modalpartikeln الشائعة', headers: ['التركيبة', 'الاستعمال', 'مثال'], rows: [
             { cells: ['doch mal', 'تأكيد + تلطيف', 'Komm doch mal her!'] },
@@ -1474,21 +1474,21 @@ export const C1: Level = {
             { cells: ['mal eben', 'لحظة سريعة', 'Kannst du mal eben helfen?'] },
             { cells: ['ja eigentlich', 'تأكيد + تأمّل', 'Das ist ja eigentlich logisch.'] },
             { cells: ['doch eigentlich', 'استغراب + تأمّل', 'Das ist doch eigentlich klar.'] },
-          ], theme: 'default', note: 'الترتيب يهم — التغيير يغيّر المعنى. تعلّم كل تركيبة كوحدة.' },
-          { title: 'Modalpartikeln إضافية لـ C1', headers: ['الكلمة', 'الاستعمال', 'مثال'], rows: [
+          ], theme: 'default', note: 'بعض الترتيبات ثابتة (doch mal, ja wohl)، وأخرى تتغير (halt eben / eben halt). تعلّم كل تركيبة كوحدة.' },
+          { title: 'ظروف وأدوات لمستوى C1', headers: ['الكلمة', 'الاستعمال', 'مثال'], rows: [
             { cells: ['allerdings', 'تخفيف الموافقة', 'Das ist allerdings teuer.'] },
             { cells: ['immerhin', 'على الأقل', 'Immerhin haben wir es versucht.'] },
             { cells: ['schließlich', 'في النهاية / فعلاً', 'Schließlich bist du erwachsen.'] },
             { cells: ['gerade', 'تأكيد على الكلمة التالية', 'Gerade du solltest das wissen.'] },
             { cells: ['ohnehin', 'على أي حال', 'Ich gehe ohnehin.'] },
             { cells: ['ruhig', 'بدون قلق', 'Du kannst ruhig fragen.'] },
-            { cells: ['etwa', 'حقاً؟ (في السؤال السلبي)', 'Hast du etwa keine Zeit?'] },
-          ], theme: 'default', note: 'هذه الـ Partikeln أكثر دقة من المستوى B2 — تظهر في الأدب والصحافة الراقية.' },
+            { cells: ['etwa', 'لا تقل لي إن...! (في سؤال نعم/لا)', 'Hast du etwa keine Zeit?'] },
+          ], theme: 'default', note: 'فقط ruhig و etwa هنا من Modalpartikeln. أما allerdings و immerhin و schließlich و ohnehin فهي ظروف: يمكنها أن تأتي قبل الفعل وتصح أيضاً في النصوص الرسمية. و gerade تركّز على الكلمة التي تليها.' },
         ],
         rules: [
           { rule: 'doch mal أكثر إصراراً من mal وحدها — استعملها للحثّ.', example: 'Komm doch mal her! (مع إصرار)', translation: 'تعالَ بالله عليك!' },
           { rule: 'gerade قبل اسم/ضمير = تأكيد عليه ("بالضبط هذا، لا غيره").', example: 'Gerade du solltest das verstehen.', translation: 'أنت بالذات يجب أن تفهم هذا.' },
-          { rule: 'etwa في السؤال السلبي = تعجّب/استنكار.', example: 'Hast du etwa kein Geld? (= ألا تقول إنك...؟)', translation: 'هل أنت حقاً بلا مال؟' },
+          { rule: 'etwa في سؤال نعم/لا = تعجّب/استنكار.', example: 'Hast du etwa kein Geld? (= ألا تقول إنك...؟)', translation: 'لا تقل لي إنك بلا مال!' },
           { rule: 'ruhig في الأمر = "بدون تردّد، أنا موافق".', example: 'Frag ruhig! / Bleib ruhig sitzen.', translation: 'اسأل بدون تردّد. / ابقَ جالساً، لا بأس.' },
         ],
         examples: [
@@ -1496,7 +1496,7 @@ export const C1: Level = {
           'Das ist halt eben so im Leben. — هكذا هي الحياة بكل بساطة.',
           'Gerade du solltest das wissen! — أنت بالذات يجب أن تعلم هذا!',
           'Frag ruhig, ich antworte gern. — اسأل بدون تردّد، سأجيب بسرور.',
-          'Hast du etwa keine Zeit? — هل أنت حقاً بلا وقت؟',
+          'Hast du etwa keine Zeit? — لا تقل لي إنك بلا وقت!',
           'Ich gehe ohnehin in die Stadt. — سأذهب على أي حال إلى المدينة.',
           'Allerdings ist das problematisch. — مع ذلك فهذا إشكالي.',
           'Schließlich sind wir hier, um zu lernen. — في النهاية نحن هنا للتعلّم.',
@@ -1512,7 +1512,7 @@ export const C1: Level = {
         { german: 'gerade', arabic: 'بالضبط', example: 'Gerade du solltest helfen.', exampleArabic: 'أنت بالذات يجب أن تساعد.', type: 'adverb' },
         { german: 'ohnehin', arabic: 'على أي حال', example: 'Ich gehe ohnehin.', exampleArabic: 'أذهب على أي حال.', type: 'adverb' },
         { german: 'ruhig', arabic: 'بدون قلق', example: 'Frag ruhig!', exampleArabic: 'اسأل بدون تردّد!', type: 'adverb' },
-        { german: 'etwa', arabic: 'حقاً؟', example: 'Hast du etwa Angst?', exampleArabic: 'هل أنت حقاً خائف؟', type: 'adverb' },
+        { german: 'etwa', arabic: 'حقاً؟', example: 'Hast du etwa Angst?', exampleArabic: 'لا تقل لي إنك خائف!', type: 'adverb' },
         { german: 'durchaus', arabic: 'تماماً', example: 'Das ist durchaus möglich.', exampleArabic: 'ذلك ممكن تماماً.', type: 'adverb' },
         { german: 'keineswegs', arabic: 'إطلاقاً', example: 'Das ist keineswegs einfach.', exampleArabic: 'هذا ليس سهلاً إطلاقاً.', type: 'adverb' },
         { german: 'gewiss', arabic: 'بالتأكيد', example: 'Gewiss kommt er.', exampleArabic: 'بالتأكيد سيأتي.', type: 'adverb' },
@@ -1562,7 +1562,7 @@ export const C1: Level = {
           { type: 'fill-blank', id: 'c1-13-q9', question: 'استمع: "Du weißt ___ ___, was zu tun ist."', audioPrompt: 'Du weißt ja wohl, was zu tun ist.', answer: 'ja wohl', hint: 'ja wohl = بالتأكيد' },
           { type: 'multiple-choice', id: 'c1-13-q10', question: 'الفرق بين B2 و C1 في Modalpartikeln:', options: ['كثرة الكلمات', 'استعمال التركيبات', 'لا فرق', 'حذف الـ Partikeln'], answer: 'استعمال التركيبات' },
           { type: 'fill-blank', id: 'c1-13-q11', question: '"Die Idee ist gut, ___ ist sie teuer." (تخفيف موافقة)', answer: 'allerdings', hint: 'allerdings = إنما' },
-          { type: 'multiple-choice', id: 'c1-13-q12', question: 'الفرق بين nahezu و beinahe؟', options: ['نفس المعنى تقريباً', 'nahezu أكاديمي، beinahe كلامي', 'nahezu للمستقبل', 'مختلفان جذرياً'], answer: 'nahezu أكاديمي، beinahe كلامي' },
+          { type: 'multiple-choice', id: 'c1-13-q12', question: 'الفرق بين nahezu و beinahe؟', options: ['نفس المعنى تقريباً', 'nahezu أكاديمي، beinahe كلامي', 'nahezu للمستقبل', 'مختلفان جذرياً'], answer: 'نفس المعنى تقريباً' },
           { type: 'fill-blank', id: 'c1-13-q13', question: '"Das ist ___ möglich." (تماماً ممكن)', answer: 'durchaus', hint: 'durchaus = تماماً' },
           { type: 'matching', id: 'c1-13-q14', question: 'اربط الكلمة المتقدمة بمعناها:', pairs: [
             { left: 'durchaus', right: 'تماماً' },
@@ -1571,8 +1571,8 @@ export const C1: Level = {
             { left: 'beinahe', right: 'تقريباً' },
           ], answer: 'matched' },
           { type: 'drag-drop', id: 'c1-13-q15', question: 'رتّب: "هكذا هي الأمور بكل بساطة"', words: ['Das', 'ist', 'halt', 'eben', 'so'], answer: 'Das ist halt eben so' },
-          { type: 'fill-blank', id: 'c1-13-q16', question: 'استمع: "___ stimme ich zu." (إلى هذا القدر)', audioPrompt: 'Das ist keineswegs einfach.', answer: 'keineswegs', hint: 'insofern = إلى هذا القدر' },
-          { type: 'multiple-choice', id: 'c1-13-q17', question: 'في النص الأدبي:', options: ['Modalpartikeln غير مستحبّة', 'تستعمل بكثرة لإغناء الأسلوب', 'تُحذف', 'فقط في الحوار'], answer: 'تستعمل بكثرة لإغناء الأسلوب' },
+          { type: 'fill-blank', id: 'c1-13-q16', question: 'استمع: "Das ist ___ einfach." (ليس بأي حال)', audioPrompt: 'Das ist keineswegs einfach.', answer: 'keineswegs', hint: 'keineswegs = ليس بأي حال' },
+          { type: 'multiple-choice', id: 'c1-13-q17', question: 'في حوار رواية، Modalpartikeln:', options: ['خطأ', 'تجعل الكلام يبدو طبيعياً', 'تُحذف دائماً', 'لا ترد إلا في الأسئلة'], answer: 'تجعل الكلام يبدو طبيعياً' },
           { type: 'speaking', id: 'c1-13-q18', question: 'قل: "اسأل بدون تردّد، أنا موافق"', answer: 'Frag ruhig, ich antworte gern' },
           { type: 'fill-blank', id: 'c1-13-q19', question: '"___ haben wir es versucht." (على الأقل)', answer: 'Immerhin', hint: 'immerhin = على الأقل' },
           { type: 'multiple-choice', id: 'c1-13-q20', question: 'في "Gerade du solltest das wissen!", تعني gerade:', options: ['الآن', 'بسرعة', 'بالضبط أنت', 'مستقيم'], answer: 'بالضبط أنت' },
@@ -1588,7 +1588,7 @@ export const C1: Level = {
       order: 14,
       grammar: {
         title: 'تحويل الأفعال إلى أسماء (Nominalisierung) والعكس — مهارة C1 الأساسية',
-        content: `في كل لغة أسلوبان أساسيان للتعبير عن الحدث: أسلوب يجعل الفعل مركز الجملة، وأسلوب يحوّل الحدث نفسه إلى اسم مجرد يُعامَل كأنه شيء قائم بذاته. في الألمانية يُسمّى الأول Verbalstil ويُسمّى الثاني Nominalstil، والانتقال السلس بينهما هو أحد أوضح علامات إتقان اللغة على مستوى C1، لأنه لا يتعلق بالصواب النحوي بل بالملاءمة الأسلوبية: أي صيغة تناسب أي سياق.\n\nVerbalstil يبني الجملة حول فعل تصريفي داخل جملة رئيسية وجملة فرعية مرتبطتين بأداة ربط مثل wenn أو weil أو obwohl، كما في: Wenn die Preise steigen, sinkt der Konsum. هذا الأسلوب أقرب إلى منطق الجملة الفعلية في العربية، وهو الأوضح والأكثر طبيعية في الكلام اليومي والحوار، لأنه يحافظ على تسلسل الأحداث زمنياً وسببياً بشكل صريح.\n\nNominalstil يستبدل الجملة الفرعية بأكملها بمجموعة اسمية واحدة مسبوقة بحرف جر مناسب (bei, durch, nach, trotz, wegen, vor...)، فتصبح الجملة السابقة: Bei Preisanstieg sinkt der Konsum. هنا اختفى الفعل steigen تماماً وتحوّل إلى اسم مجرد (Nominalisierung)، وأصبحت الجملة كلها جملة واحدة أكثر كثافة وإيجازاً. هذا الأسلوب هو المهيمن في اللغة الصحفية والعلمية والإدارية الألمانية، لأنه يسمح بحشد معلومات كثيرة في مساحة أصغر، ويمنح النص طابعاً موضوعياً غير شخصي يناسب التقارير والدراسات.\n\nمن الناحية الميكانيكية، عملية التحويل تمر بثلاث خطوات: أولاً تحديد الفعل الذي سيُحوَّل إلى اسم (غالباً بإضافة ung أو تغيير الجذر كما في steigen → der Anstieg)، ثانياً اختيار حرف الجر الذي يعكس العلاقة المنطقية الأصلية للأداة الرابطة (wenn/als → bei، weil/da → wegen، obwohl → trotz، nachdem → nach، bevor → vor)، وثالثاً وضع الاسم الناتج في الحالة التي يفرضها ذلك الحرف، جر (Dativ) أو إضافة (Genitiv).\n\nالخطأ الأكثر شيوعاً لدى المتعلمين المتقدمين هو الإفراط في استعمال Nominalstil ظناً منهم أنه أرقى في كل سياق، فتتحول الفقرة إلى سلسلة من الأسماء المركّبة الثقيلة يصعب فك شفرتها حتى على القارئ الألماني نفسه، كما في Die Verbesserung der Qualität durch Optimierung der Prozesse بدلاً من الصيغة الأوضح Wir verbessern die Qualität, indem wir die Prozesse optimieren. الأسلوب الجيد في الكتابة الأكاديمية يمزج بين الاثنين بوعي: يستعمل Nominalstil لتكثيف الأفكار الثانوية، ويعود إلى Verbalstil كلما احتاج النص إلى الوضوح المباشر.`,
+        content: `في كل لغة أسلوبان أساسيان للتعبير عن الحدث: أسلوب يجعل الفعل مركز الجملة، وأسلوب يحوّل الحدث نفسه إلى اسم مجرد يُعامَل كأنه شيء قائم بذاته. في الألمانية يُسمّى الأول Verbalstil ويُسمّى الثاني Nominalstil، والانتقال السلس بينهما هو أحد أوضح علامات إتقان اللغة على مستوى C1، لأنه لا يتعلق بالصواب النحوي بل بالملاءمة الأسلوبية: أي صيغة تناسب أي سياق.\n\nVerbalstil يبني الجملة حول فعل تصريفي داخل جملة رئيسية وجملة فرعية مرتبطتين بأداة ربط مثل wenn أو weil أو obwohl، كما في: Wenn die Preise steigen, sinkt der Konsum. هذا الأسلوب أقرب إلى منطق الجملة الفعلية في العربية، وهو الأوضح والأكثر طبيعية في الكلام اليومي والحوار، لأنه يحافظ على تسلسل الأحداث زمنياً وسببياً بشكل صريح.\n\nNominalstil يستبدل الجملة الفرعية بأكملها بمجموعة اسمية واحدة مسبوقة بحرف جر مناسب (bei, durch, nach, trotz, wegen, vor...)، فتصبح الجملة السابقة: Bei Preisanstieg sinkt der Konsum. هنا اختفى الفعل تماماً وحلّ محله الاسم المجرد der Anstieg (وتسمى هذه العملية Nominalisierung)، وأصبحت الجملة كلها جملة واحدة أكثر كثافة وإيجازاً. هذا الأسلوب هو المهيمن في اللغة الصحفية والعلمية والإدارية الألمانية، لأنه يسمح بحشد معلومات كثيرة في مساحة أصغر، ويمنح النص طابعاً موضوعياً غير شخصي يناسب التقارير والدراسات.\n\nمن الناحية الميكانيكية، عملية التحويل تمر بثلاث خطوات: أولاً تحديد الفعل الذي سيُحوَّل إلى اسم (غالباً بإضافة ung أو تغيير الجذر كما في ansteigen → der Anstieg)، ثانياً اختيار حرف الجر الذي يعكس العلاقة المنطقية الأصلية للأداة الرابطة (wenn/als → bei، weil/da → wegen، obwohl → trotz، nachdem → nach، bevor → vor)، وثالثاً وضع الاسم الناتج في الحالة التي يفرضها ذلك الحرف: Dativ بعد bei وnach وvor، وGenitiv بعد wegen وtrotz، وAkkusativ بعد durch وohne. اختر حسب المعنى لا بشكل آلي: الشرط أو ما يحدث في الوقت نفسه يأخذ bei، أما الفعل المكتمل فيأخذ nach، فتصبح Wenn das Projekt abgeschlossen ist هي Nach Abschluss des Projekts.\n\nالخطأ الأكثر شيوعاً لدى المتعلمين المتقدمين هو الإفراط في استعمال Nominalstil ظناً منهم أنه أرقى في كل سياق، فتتحول الفقرة إلى سلسلة من الأسماء المركّبة الثقيلة يصعب فك شفرتها حتى على القارئ الألماني نفسه، كما في Die Verbesserung der Qualität durch Optimierung der Prozesse بدلاً من الصيغة الأوضح Wir verbessern die Qualität, indem wir die Prozesse optimieren. الأسلوب الجيد في الكتابة الأكاديمية يمزج بين الاثنين بوعي: يستعمل Nominalstil لتكثيف الأفكار الثانوية، ويعود إلى Verbalstil كلما احتاج النص إلى الوضوح المباشر.`,
         tables: [
           { title: 'التحويل من Verbalstil إلى Nominalstil', headers: ['Verbalstil (فعل)', 'Nominalstil (اسم)', 'حرف الجر'], rows: [
             { cells: ['wenn er kommt', 'bei seinem Kommen', 'bei (شرط)'] },
@@ -1598,7 +1598,7 @@ export const C1: Level = {
             { cells: ['bevor wir abreisen', 'vor der Abreise', 'vor (وقت سابق)'] },
             { cells: ['indem er hilft', 'durch seine Hilfe', 'durch (وسيلة)'] },
             { cells: ['ohne zu helfen', 'ohne Hilfe', 'ohne (نفي)'] },
-            { cells: ['dass er kommt', 'sein Kommen', 'الحالة Genitiv'] },
+            { cells: ['dass er kommt', 'sein Kommen', 'بدون حرف جر: يصبح الفاعل ضمير ملكية أو Genitiv (das Kommen des Vaters)'] },
           ], theme: 'default', note: 'كل رابط في Verbalstil له حرف جر مقابل في Nominalstil.' },
           { title: 'Nominalisierung — تحويل الفعل إلى اسم', headers: ['الفعل', 'الاسم', 'الجنس'], rows: [
             { cells: ['kommen', 'das Kommen / die Ankunft', 'das/die'] },
@@ -1617,7 +1617,7 @@ export const C1: Level = {
         rules: [
           { rule: 'في الكتابة الأكاديمية والصحفية، استعمل Nominalstil — أكثف وأرسخ.', example: 'Bei Preisanstieg sinkt der Konsum. (= Wenn die Preise steigen, sinkt der Konsum.)', translation: 'بارتفاع الأسعار، ينخفض الاستهلاك.' },
           { rule: 'في الكلام والحوار، استعمل Verbalstil — أوضح وأطبيعي.', example: 'Weil es regnet, bleiben wir zu Hause. (= Wegen des Regens bleiben wir zu Hause.)', translation: 'لأنها تمطر، نبقى في البيت.' },
-          { rule: 'بعد bei/durch/wegen/trotz/nach/vor/ohne، الاسم يأخذ الحالة المناسبة (Dativ أو Genitiv).', example: 'wegen des Wetters (Genitiv) / bei dem Treffen (Dativ)', translation: 'بسبب الجو / في الاجتماع.' },
+          { rule: 'حرف الجر هو الذي يحدد الحالة: bei/nach/vor + Dativ، wegen/trotz + Genitiv، durch/ohne + Akkusativ.', example: 'wegen des Wetters (Genitiv) / bei dem Treffen (Dativ) / durch seine Hilfe (Akkusativ)', translation: 'بسبب الجو / في الاجتماع / بمساعدته.' },
           { rule: 'لا تبالغ في Nominalstil — جمل كثيرة بالأسماء قد تصبح غامضة. الأسلوب الجيد يخلط الاثنين.', example: 'Schlecht: Die Verbesserung der Qualität durch Optimierung der Prozesse... / Besser: Wir verbessern die Qualität, indem wir die Prozesse optimieren.', translation: 'الأسلوب المختلط أوضح.' },
         ],
         examples: [
@@ -1715,15 +1715,15 @@ export const C1: Level = {
       order: 15,
       grammar: {
         title: 'متى تضع فاصلة في الألمانية — قواعد الجمل الفرعية والقوائم والإضافات',
-        content: `الفاصلة في الألمانية ليست علامة اختيارية تعكس نبرة الكاتب أو إيقاع القراءة كما هو الحال في كثير من استعمالاتها بالعربية أو الفرنسية، بل هي عنصر نحوي بحت يخضع لقواعد صارمة ومحدودة العدد، وكل جملة ألمانية صحيحة لها توزيع فواصل واحد لا يقبل الاجتهاد الشخصي. هذا الفرق الجوهري هو ما يجعل Kommasetzung موضوعاً مستقلاً يُدرَّس ويُختبَر بدقة في مستوى C1، إذ يعامله الممتحنون كعلامة على النضج اللغوي بقدر ما يعاملون التركيب النحوي نفسه.\n\nالقاعدة المركزية التي تحكم معظم الحالات هي أن كل جملة فرعية (Nebensatz) تُفصل عن الجملة الرئيسية (Hauptsatz) بفاصلة إلزامية، بصرف النظر عن موقعها قبل الجملة الرئيسية أو بعدها أو داخلها، كما في Ich weiß, dass es schwer ist أو Mein Onkel, der in Berlin wohnt, kommt morgen، حيث تحاط الجملة الموصولة المعترضة بفاصلتين. هذه القاعدة وحدها تغطي أغلب الحالات العملية، لأن أي أداة ربط تابع مثل dass أو weil أو obwohl أو ضمير موصول يستدعي فاصلة قبله تلقائياً.\n\nإلى جانب ذلك توجد قواعد أضيق نطاقاً لكنها متكررة الاستعمال: في القوائم تُفصل العناصر بفواصل باستثناء العنصر الأخير المسبوق بـ und أو oder، الذي لا يأخذ فاصلة (Brot, Milch und Käse لا Brot, Milch, und Käse)؛ وقبل aber وsondern توضع فاصلة دائماً لأنهما يُعتبران رابطين بين جملتين مستقلتين حتى عند اختزال الجملة الثانية؛ وحول الإضافة الإيضاحية (Apposition) المعرِّفة لاسم سابق، كما في Mein Vater, ein Lehrer, lebt in Casablanca، توضع فاصلتان تحيطان بها كما تحاط الجملة المعترضة تماماً.\n\nالحالة الوحيدة التي تترك للكاتب هامشاً من الحرية هي وصل جملتين رئيسيتين تامتين بـ und، حيث يمكن كتابة Ich gehe und du bleibst بدون فاصلة أو Ich gehe, und du bleibst بفاصلة اختيارية توضع لأغراض إيقاعية أو للتمييز بين فاعلين مختلفين. أما في كل الحالات الأخرى فالقاعدة إلزامية وليست مسألة ذوق أو أسلوب شخصي.\n\nأكثر خطأ يقع فيه المتعلمون المتقدمون، القادمون غالباً من لغات لا تُلزم بالفاصلة بهذه الصرامة، هو نسيان الفاصلة الثانية التي تغلق الجملة الفرعية أو الإضافة المعترضة عندما تكون في وسط الجملة وليس في نهايتها، فيكتبون Mein Onkel, der in Berlin wohnt kommt morgen بفاصلة واحدة فقط، بينما القاعدة تفرض إحاطة الجملة المعترضة بأكملها من الجهتين. في امتحان الكتابة C1، خصوصاً DSH وTestDaF، تُخصَم نقاط ملموسة على كل فاصلة ناقصة أو زائدة، لذلك تصبح مراجعة الفواصل خطوة أخيرة ضرورية قبل تسليم أي نص.`,
+        content: `الفاصلة في الألمانية ليست علامة اختيارية تعكس نبرة الكاتب أو إيقاع القراءة كما هو الحال في كثير من استعمالاتها بالعربية أو الفرنسية، بل هي عنصر نحوي بحت يخضع لقواعد صارمة ومحدودة العدد: أغلب الفواصل إلزامية، ولا يُترك للكاتب إلا القليل منها. هذا الفرق الجوهري هو ما يجعل Kommasetzung موضوعاً مستقلاً يُدرَّس ويُختبَر بدقة في مستوى C1، إذ يعامله الممتحنون كعلامة على النضج اللغوي بقدر ما يعاملون التركيب النحوي نفسه.\n\nالقاعدة المركزية التي تحكم معظم الحالات هي أن كل جملة فرعية (Nebensatz) تُفصل عن الجملة الرئيسية (Hauptsatz) بفاصلة إلزامية، بصرف النظر عن موقعها قبل الجملة الرئيسية أو بعدها أو داخلها، كما في Ich weiß, dass es schwer ist أو Mein Onkel, der in Berlin wohnt, kommt morgen، حيث تحاط الجملة الموصولة المعترضة بفاصلتين. هذه القاعدة وحدها تغطي أغلب الحالات العملية، لأن أي أداة ربط تابع مثل dass أو weil أو obwohl أو ضمير موصول يستدعي فاصلة قبله تلقائياً.\n\nإلى جانب ذلك توجد قواعد أضيق نطاقاً لكنها متكررة الاستعمال: في القوائم تُفصل العناصر بفواصل باستثناء العنصر الأخير المسبوق بـ und أو oder، الذي لا يأخذ فاصلة (Brot, Milch und Käse لا Brot, Milch, und Käse)؛ وتوضع فاصلة قبل aber وsondern عندما تربطان بين جزأين، سواء كانا جملتين أو كلمتين (klein, aber fein)، لكن ليس عندما تكون aber داخل الجملة (Er kommt aber nicht)؛ وحول الإضافة الإيضاحية (Apposition) المعرِّفة لاسم سابق، كما في Mein Vater, ein Lehrer, lebt in Casablanca، توضع فاصلتان تحيطان بها كما تحاط الجملة المعترضة تماماً.\n\nأشهر حالة تترك للكاتب هامشاً من الحرية هي وصل جملتين رئيسيتين تامتين بـ und، حيث يمكن كتابة Ich gehe und du bleibst بدون فاصلة أو Ich gehe, und du bleibst بفاصلة اختيارية توضع لأغراض إيقاعية أو للتمييز بين فاعلين مختلفين. والفاصلة اختيارية أيضاً قبل مصدر بسيط (Er versucht zu lernen أو Er versucht, zu lernen)، وحول كثير من تراكيب Partizip، وبعد عبارات ثابتة مثل wie gesagt. وفيما عدا ذلك فالقاعدة إلزامية وليست مسألة ذوق.\n\nأكثر خطأ يقع فيه المتعلمون المتقدمون، القادمون غالباً من لغات لا تُلزم بالفاصلة بهذه الصرامة، هو نسيان الفاصلة الثانية التي تغلق الجملة الفرعية أو الإضافة المعترضة عندما تكون في وسط الجملة وليس في نهايتها، فيكتبون Mein Onkel, der in Berlin wohnt kommt morgen بفاصلة واحدة فقط، بينما القاعدة تفرض إحاطة الجملة المعترضة بأكملها من الجهتين. امتحانات الكتابة في C1 تقيّم الدقة ككل ولا تخصم عدداً ثابتاً من النقاط على كل فاصلة، لكن تكرار أخطاء الفاصلة يخفض العلامة، لذلك تصبح مراجعة الفواصل خطوة أخيرة مفيدة قبل تسليم أي نص.`,
         tables: [
           { title: 'القواعد الإلزامية للفاصلة', headers: ['الحالة', 'مثال', 'القاعدة'], rows: [
             { cells: ['Nebensatz', 'Ich weiß, dass du kommst.', 'دائماً قبل dass/weil/wenn/...'] },
             { cells: ['قائمة', 'Ich kaufe Brot, Milch und Käse.', 'لا فاصلة قبل آخر und'] },
-            { cells: ['aber/sondern', 'Er kommt, aber spät.', 'دائماً قبل aber/sondern'] },
+            { cells: ['aber/sondern', 'Er kommt, aber spät.', 'قبل aber/sondern عندما تربطان جزأين'] },
             { cells: ['Apposition', 'Mein Bruder, der Arzt, kommt.', 'حول الإضافة المعرّفة'] },
             { cells: ['Infinitiv mit zu', 'Ich versuche, das zu lernen.', 'بعد فعل مع zu-Inf مركّب'] },
-            { cells: ['Anrede', 'Hallo, Maria, wie geht\'s?', 'حول النداء'] },
+            { cells: ['Anrede', 'Hallo, Maria, wie geht\'s?', 'حول النداء (يكتب كثيرون: Hallo Maria, wie geht\'s?)'] },
           ], theme: 'default', note: 'هذه القواعد إلزامية في الكتابة الرسمية وامتحانات C1.' },
           { title: 'الحالات الاختيارية', headers: ['الحالة', 'بدون فاصلة', 'مع فاصلة'], rows: [
             { cells: ['HS + und + HS', 'Ich gehe und du bleibst.', 'Ich gehe, und du bleibst.'] },
@@ -1740,7 +1740,7 @@ export const C1: Level = {
         rules: [
           { rule: 'بين Hauptsatz و Nebensatz: فاصلة دائماً.', example: 'Ich weiß, dass es schwer ist.', translation: 'أعلم أن الأمر صعب.' },
           { rule: 'في القائمة، لا فاصلة قبل آخر und/oder.', example: 'Brot, Milch und Käse.', translation: 'خبز وحليب وجبن.' },
-          { rule: 'قبل aber/sondern، فاصلة دائماً.', example: 'Er ist klug, aber faul.', translation: 'هو ذكي، لكنه كسول.' },
+          { rule: 'قبل aber/sondern التي تربط جزأين، فاصلة دائماً (لكن: Er kommt aber nicht).', example: 'Er ist klug, aber faul.', translation: 'هو ذكي، لكنه كسول.' },
           { rule: 'حول الإضافة (Apposition) المعرّفة، فاصلتان.', example: 'Mein Vater, ein Lehrer, lebt in Casablanca.', translation: 'أبي، وهو معلم، يعيش في الدار البيضاء.' },
         ],
         examples: [
@@ -1808,8 +1808,8 @@ export const C1: Level = {
           ], answer: 'matched' },
           { type: 'drag-drop', id: 'c1-15-q7', question: 'رتّب جملة صحيحة الفواصل: "أعتقد أنك على حق"', words: ['Ich', 'glaube,', 'dass', 'du', 'recht', 'hast'], answer: 'Ich glaube, dass du recht hast' },
           { type: 'speaking', id: 'c1-15-q8', question: 'قل مع فواصل: "أبي، وهو معلم، يعيش في الدار البيضاء"', answer: 'Mein Vater, ein Lehrer, lebt in Casablanca' },
-          { type: 'fill-blank', id: 'c1-15-q9', question: 'استمع: "Wir kaufen Brot ___ Milch ___ Käse." (مع علامات الترقيم)', audioPrompt: 'Wir kaufen Brot, Milch und Käse.', answer: ', und', hint: 'فاصلة بعد الأولين، ثم und' },
-          { type: 'multiple-choice', id: 'c1-15-q10', question: 'الخطأ الشائع:', options: ['فاصلة بين dass والفاعل', 'فاصلة قبل aber', 'فاصلة قبل dass', 'فواصل حول Apposition'], answer: 'فاصلة بين dass والفاعل' },
+          { type: 'fill-blank', id: 'c1-15-q9', question: 'استمع: "Wir kaufen Brot ___ Milch ___ Käse." (مع علامات الترقيم)', audioPrompt: 'Wir kaufen Brot, Milch und Käse.', answer: ', und', hint: 'فاصلة بعد العنصر الأول، ثم und' },
+          { type: 'multiple-choice', id: 'c1-15-q10', question: 'أيّ من هذه خطأ؟', options: ['فاصلة بين dass والفاعل', 'فاصلة قبل aber', 'فاصلة قبل dass', 'فواصل حول Apposition'], answer: 'فاصلة بين dass والفاعل' },
           { type: 'fill-blank', id: 'c1-15-q11', question: 'فاصلة قبل sondern؟ "Er ist nicht traurig ___ glücklich."', answer: ', sondern', hint: 'sondern مثل aber' },
           { type: 'multiple-choice', id: 'c1-15-q12', question: 'فاصلة بعد ظرف الزمان في البداية؟', options: ['دائماً', 'لا، عادة', 'فقط مع heute', 'إجباري في الصحافة'], answer: 'لا، عادة' },
           { type: 'fill-blank', id: 'c1-15-q13', question: 'Apposition: "Mein Bruder ___ der Lehrer ___ kommt morgen."', answer: ', ,', hint: 'فاصلتان حول Apposition' },
@@ -1821,7 +1821,7 @@ export const C1: Level = {
           ], answer: 'matched' },
           { type: 'drag-drop', id: 'c1-15-q15', question: 'صحّح (مع فواصل صحيحة): "Ich glaube dass du recht hast"', words: ['Ich', 'glaube,', 'dass', 'du', 'recht', 'hast'], answer: 'Ich glaube, dass du recht hast' },
           { type: 'fill-blank', id: 'c1-15-q16', question: 'استمع: "Er ist klug ___ sehr beschäftigt."', audioPrompt: 'Er ist klug, aber sehr beschäftigt.', answer: ', aber', hint: 'aber دائماً مع فاصلة' },
-          { type: 'multiple-choice', id: 'c1-15-q17', question: 'في امتحان C1، خطأ في الفاصلة يخصم:', options: ['لا شيء', '0.5-1 نقطة', 'الموضوع كاملاً', 'يعفو القارئ'], answer: '0.5-1 نقطة' },
+          { type: 'multiple-choice', id: 'c1-15-q17', question: 'أيّ جملة فيها كل الفواصل اللازمة؟', options: ['Mein Onkel, der in Berlin wohnt kommt morgen.', 'Mein Onkel der in Berlin wohnt kommt morgen.', 'Mein Onkel, der in Berlin wohnt, kommt morgen.', 'Mein Onkel der in Berlin wohnt, kommt morgen.'], answer: 'Mein Onkel, der in Berlin wohnt, kommt morgen.' },
           { type: 'speaking', id: 'c1-15-q18', question: 'قل مع فواصل: "نشتري خبزاً وحليباً وجبناً وزبدة"', answer: 'Wir kaufen Brot, Milch, Käse und Butter' },
           { type: 'fill-blank', id: 'c1-15-q19', question: '"Ich versuche ___ das zu lernen." (Inf مركّب مع zu)', answer: ',', hint: 'فاصلة قبل zu-Inf مركّب' },
           { type: 'multiple-choice', id: 'c1-15-q20', question: 'في القائمة "Brot, Milch und Käse" نلاحظ:', options: ['فاصلة قبل und', 'لا فاصلة قبل und', 'فاصلتان قبل und', 'فواصل بين كل العناصر'], answer: 'لا فاصلة قبل und' },
@@ -1837,12 +1837,12 @@ export const C1: Level = {
       order: 16,
       grammar: {
         title: 'بناء جمل متعدّدة المستويات + التحكّم في تعقيد الأسلوب',
-        content: `بعد أن يتقن متعلم الألمانية بناء الجملة المفردة بشكل سليم، يبقى أمامه تحدٍّ أسلوبي أرقى: كيف يربط بين عدة أفكار في نص متماسك؟ اللغة الألمانية تتيح إستراتيجيتين متقابلتين تماماً لهذا الربط، ويُعرف اختيار إحداهما أو المزج بينهما بوعي كأحد أدق مؤشرات المستوى C1، لأنه ينقل الكفاءة من الجملة الصحيحة إلى النص المُتقَن الإيقاع.\n\nParataxe (الترصيف الجملي) يعني وضع جمل رئيسية مستقلة متتالية دون تداخل بينها، كل واحدة تحمل فكرة واحدة وتنتهي، مثل: Es regnet. Wir bleiben zu Hause. Wir lesen Bücher. هذا الأسلوب أقرب إلى منطق الكلام العفوي، فهو سريع الإيقاع، سهل الفهم فوراً، ويُستعمل بكثافة في الأخبار الصحفية القصيرة والخطابة العامة، لأنه يمنح كل جملة وزنها الخاص ويخلق تأثيراً من الحزم والوضوح، كما في الجملة الشهيرة Er kam. Er sah. Er siegte.\n\nHypotaxe (التراكب الجملي) على النقيض يبني جملة رئيسية واحدة تتفرّع منها جمل فرعية متعددة متداخلة أحياناً في بعضها البعض، فتصبح الفكرة كلها معلّقة داخل بنية واحدة معقدة، كما في: Da es regnet, bleiben wir, weil wir nicht nass werden wollen, zu Hause, wo wir Bücher lesen können, die wir lange aufgeschoben haben. هذا النمط هو السائد في الكتابة الأكاديمية والأدبية الرفيعة، لأنه يسمح بالتعبير عن علاقات منطقية دقيقة، سبب داخل نتيجة داخل وصف، في جملة واحدة متماسكة، لكنه يتطلب من القارئ تركيزاً أكبر لأن الفعل المصرَّف يتأخر غالباً إلى نهاية كل جملة فرعية.\n\nمن الناحية العملية، بناء Hypotaxe جيد يمر بخطوات: تُحدَّد الفكرة المركزية كجملة رئيسية، ثم تُلحق بها الأفكار الثانوية (سبب، نتيجة، شرط، وصف) كل واحدة بأداة الربط المناسبة (da أو weil للسبب، sodass للنتيجة، الجملة الموصولة للوصف)، مع الانتباه إلى ألا يتجاوز التداخل أربعة مستويات، لأن ما يتجاوز ذلك يصبح غامضاً حتى للقارئ الألماني الأصلي، كما يوضح المثال المتعمّد التعقيد Die Tatsache, dass die Studie, die wir gestern gelesen haben, in der die Daten... analysiert werden.\n\nخلافاً لتصوّر شائع لدى المتعلمين المتقدمين، فإن الكاتب الألماني الماهر لا يستعمل Hypotaxe حصراً باعتباره الأسلوب الراقي، بل يتعمّد المزج: فقرة أكاديمية تفتتح بجملة Hypotaxe طويلة تُرسي الحجة، ثم تُختتم بجملتين قصيرتين من نوع Parataxe لخلق تأثير تأكيدي حاسم، كما في Obwohl es schwer war, haben wir es geschafft. Es war hart. Aber wir sind hier. الخطأ الأكثر شيوعاً هو كتابة فقرة كاملة بجمل Hypotaxe متراكمة دون أي جملة قصيرة تُريح القارئ، فينتج نص ثقيل يفقد قارئه رغم صحته النحوية الكاملة.`,
+        content: `بعد أن يتقن متعلم الألمانية بناء الجملة المفردة بشكل سليم، يبقى أمامه تحدٍّ أسلوبي أرقى: كيف يربط بين عدة أفكار في نص متماسك؟ اللغة الألمانية تتيح إستراتيجيتين متقابلتين تماماً لهذا الربط، ويُعرف اختيار إحداهما أو المزج بينهما بوعي كأحد أدق مؤشرات المستوى C1، لأنه ينقل الكفاءة من الجملة الصحيحة إلى النص المُتقَن الإيقاع.\n\nParataxe (الترصيف الجملي) يعني وضع جمل رئيسية مستقلة متتالية دون تداخل بينها، كل واحدة تحمل فكرة واحدة وتنتهي، مثل: Es regnet. Wir bleiben zu Hause. Wir lesen Bücher. هذا الأسلوب أقرب إلى منطق الكلام العفوي، فهو سريع الإيقاع، سهل الفهم فوراً، ويُستعمل بكثافة في الأخبار الصحفية القصيرة والخطابة العامة، لأنه يمنح كل جملة وزنها الخاص ويخلق تأثيراً من الحزم والوضوح، كما في الجملة الشهيرة Er kam. Er sah. Er siegte.\n\nHypotaxe (التراكب الجملي) على النقيض يبني جملة رئيسية واحدة تتفرّع منها جمل فرعية متعددة متداخلة أحياناً في بعضها البعض، فتصبح الفكرة كلها معلّقة داخل بنية واحدة معقدة، كما في: Da es regnet, bleiben wir, weil wir nicht nass werden wollen, zu Hause, wo wir Bücher lesen können, die wir lange aufgeschoben haben. هذا النمط هو السائد في الكتابة الأكاديمية والقانونية، لأنه يسمح بالتعبير عن علاقات منطقية دقيقة، سبب داخل نتيجة داخل وصف، في جملة واحدة متماسكة، لكنه يتطلب من القارئ تركيزاً أكبر لأن الفعل المصرَّف يتأخر غالباً إلى نهاية كل جملة فرعية.\n\nمن الناحية العملية، بناء Hypotaxe جيد يمر بخطوات: تُحدَّد الفكرة المركزية كجملة رئيسية، ثم تُلحق بها الأفكار الثانوية (سبب، نتيجة، شرط، وصف) كل واحدة بأداة الربط المناسبة (da أو weil للسبب، sodass للنتيجة، الجملة الموصولة للوصف)، مع الانتباه إلى ألا يتجاوز التداخل أربعة مستويات، لأن ما يتجاوز ذلك يصبح غامضاً حتى للقارئ الألماني الأصلي، كما يوضح المثال المتعمّد التعقيد Die Tatsache, dass die Studie, die wir gestern gelesen haben, in der die Daten... analysiert werden.\n\nخلافاً لتصوّر شائع لدى المتعلمين المتقدمين، فإن الكاتب الألماني الماهر لا يستعمل Hypotaxe حصراً باعتباره الأسلوب الراقي، بل يتعمّد المزج: فقرة أكاديمية تفتتح بجملة Hypotaxe طويلة تُرسي الحجة، ثم تُختتم بجملتين قصيرتين من نوع Parataxe لخلق تأثير تأكيدي حاسم، كما في Obwohl es schwer war, haben wir es geschafft. Es war hart. Aber wir sind hier. الخطأ الأكثر شيوعاً هو كتابة فقرة كاملة بجمل Hypotaxe متراكمة دون أي جملة قصيرة تُريح القارئ، فينتج نص ثقيل يفقد قارئه رغم صحته النحوية الكاملة.`,
         tables: [
           { title: 'الفرق العملي بين Parataxe و Hypotaxe', headers: ['الجانب', 'Parataxe', 'Hypotaxe'], rows: [
             { cells: ['البنية', 'جمل قصيرة منفصلة', 'جملة طويلة بفروع'] },
             { cells: ['السهولة', 'سهلة القراءة', 'تتطلب تركيزاً'] },
-            { cells: ['الاستعمال', 'الكلام، التقارير الصحفية', 'الأدب، البحث الأكاديمي'] },
+            { cells: ['الاستعمال', 'الكلام، التقارير الصحفية', 'البحث الأكاديمي، النصوص القانونية'] },
             { cells: ['الإيقاع', 'سريع، حازم', 'بطيء، تأملي'] },
             { cells: ['التأثير', 'وضوح وقوة', 'دقة وعمق'] },
           ], theme: 'default', note: 'الكتابة الناجحة في C1 تخلط بينهما لتجنّب الملل.' },
@@ -1851,7 +1851,7 @@ export const C1: Level = {
             { cells: ['2', 'Nebensatz 1 (سبب)', 'weil es so stark regnet'] },
             { cells: ['3', 'Nebensatz 2 (نتيجة)', 'dass die Straßen gesperrt sind'] },
             { cells: ['4', 'Relativsatz (وصف)', 'die zum Bahnhof führen'] },
-            { cells: ['1–4', 'Infinitivsatz (هدف)', 'Wir bleiben zu Hause, weil es so stark regnet, dass die Straßen, die zum Bahnhof führen, gesperrt sind.'] },
+            { cells: ['1–4', 'الجملة بأكملها', 'Wir bleiben zu Hause, weil es so stark regnet, dass die Straßen, die zum Bahnhof führen, gesperrt sind.'] },
           ], theme: 'default', note: 'لا تتجاوز 3-4 مستويات في الجملة الواحدة — وإلا تصبح غامضة.' },
           { title: 'تحويل بين الأسلوبين', headers: ['Parataxe', 'Hypotaxe', 'الأداة'], rows: [
             { cells: ['Es regnet. Wir bleiben.', 'Da es regnet, bleiben wir.', 'da/weil'] },
@@ -1920,15 +1920,15 @@ export const C1: Level = {
           { type: 'multiple-choice', id: 'c1-16-q2', question: 'الجمل المتداخلة (HS + كذا NS) تسمّى:', options: ['Parataxe', 'Hypotaxe', 'Apposition', 'Konjunktion'], answer: 'Hypotaxe' },
           { type: 'fill-blank', id: 'c1-16-q3', question: 'حوّل إلى Hypotaxe: "Es regnet. Wir bleiben." → "___ es regnet, bleiben wir."', answer: 'Da', hint: 'da = weil' },
           { type: 'multiple-choice', id: 'c1-16-q4', question: 'أي أسلوب أنسب للأدب؟', options: ['Parataxe فقط', 'Hypotaxe فقط', 'مزيج بين الاثنين', 'Telegramme'], answer: 'مزيج بين الاثنين' },
-          { type: 'fill-blank', id: 'c1-16-q5', question: 'لا تتجاوز ___ مستويات في الجملة المعقّدة.', answer: 'dass', hint: '4 مستويات حد أعلى' },
+          { type: 'fill-blank', id: 'c1-16-q5', question: 'صِل بـ so ... dass: "Es ist so kalt, ___ wir frieren."', answer: 'dass', hint: 'so ... dass = نتيجة' },
           { type: 'matching', id: 'c1-16-q6', question: 'اربط الأسلوب باستعماله:', pairs: [
             { left: 'Parataxe', right: 'كلام / تقارير صحفية' },
-            { left: 'Hypotaxe', right: 'أدب / بحث أكاديمي' },
+            { left: 'Hypotaxe', right: 'النصوص الأكاديمية والقانونية' },
             { left: 'Mischstil', right: 'كتابة C1 الجيدة' },
             { left: 'Verschachtelung', right: 'يجب الحدّ منها' },
           ], answer: 'matched' },
           { type: 'drag-drop', id: 'c1-16-q7', question: 'كوّن Hypotaxe: "بما أن الجو بارد، نشرب شاياً ساخناً"', words: ['Da', 'es', 'kalt', 'ist,', 'trinken', 'wir', 'heißen', 'Tee'], answer: 'Da es kalt ist, trinken wir heißen Tee' },
-          { type: 'speaking', id: 'c1-16-q8', question: 'حوّل إلى Parataxe بإيقاع: "Er kam. Er sah. Er siegte"', answer: 'Er kam. Er sah. Er siegte' },
+          { type: 'speaking', id: 'c1-16-q8', question: 'حوّل إلى Parataxe بإيقاع (ثلاث جمل قصيرة): "Nachdem er gekommen war und alles gesehen hatte, siegte er."', answer: 'Er kam. Er sah. Er siegte' },
           { type: 'fill-blank', id: 'c1-16-q9', question: 'استمع: "Obwohl es schwer war, ___ wir es geschafft."', audioPrompt: 'Obwohl es schwer war, haben wir es geschafft.', answer: 'haben', hint: 'Hauptsatz: حركة الفعل' },
           { type: 'multiple-choice', id: 'c1-16-q10', question: 'الكتابة المثالية في C1:', options: ['Parataxe فقط', 'Hypotaxe فقط', 'مزيج للحفاظ على الإيقاع', 'جمل قصيرة فقط'], answer: 'مزيج للحفاظ على الإيقاع' },
           { type: 'fill-blank', id: 'c1-16-q11', question: 'حوّل Parataxe إلى Hypotaxe: "Es ist kalt. Wir frieren." → "___ es kalt ist, frieren wir."', answer: 'Da', hint: 'da/weil' },
@@ -1940,11 +1940,11 @@ export const C1: Level = {
             { left: 'الإيقاع المختلط', right: 'الأدب' },
             { left: 'كلام يومي', right: 'Parataxe بسيطة' },
           ], answer: 'matched' },
-          { type: 'drag-drop', id: 'c1-16-q15', question: 'كوّن Hypotaxe من 3 مستويات: "بما أن المناخ يتغيّر، نحتاج تدابير، تساعد البيئة"', words: ['Da', 'das', 'Klima', 'sich', 'verändert,', 'brauchen', 'wir', 'Maßnahmen,', 'die', 'der', 'Umwelt', 'helfen'], answer: 'Da das Klima sich verändert, brauchen wir Maßnahmen, die der Umwelt helfen' },
+          { type: 'drag-drop', id: 'c1-16-q15', question: 'كوّن Hypotaxe: "بما أن المناخ يتغيّر، نحتاج تدابير، تساعد البيئة"', words: ['Da', 'das', 'Klima', 'sich', 'verändert,', 'brauchen', 'wir', 'Maßnahmen,', 'die', 'der', 'Umwelt', 'helfen'], answer: 'Da das Klima sich verändert, brauchen wir Maßnahmen, die der Umwelt helfen' },
           { type: 'fill-blank', id: 'c1-16-q16', question: 'استمع: "Obwohl es schwer war, ___ wir es geschafft."', audioPrompt: 'Obwohl es schwer war, haben wir es geschafft.', answer: 'haben', hint: 'Hauptsatz: حركة الفعل (V2)' },
           { type: 'multiple-choice', id: 'c1-16-q17', question: 'الكاتب الجيد:', options: ['يستعمل Hypotaxe دائماً', 'يستعمل Parataxe دائماً', 'يخلط بين الأسلوبين بحذر', 'يكتب بدون روابط'], answer: 'يخلط بين الأسلوبين بحذر' },
           { type: 'speaking', id: 'c1-16-q18', question: 'قل (Hypotaxe): "بما أن الجو بارد، نشرب شاياً ساخناً"', answer: 'Da es kalt ist, trinken wir heißen Tee' },
-          { type: 'fill-blank', id: 'c1-16-q19', question: 'لا تتجاوز ___ مستويات في الجملة المعقّدة.', answer: 'Nachdem', hint: '3-4 حد أعلى' },
+          { type: 'fill-blank', id: 'c1-16-q19', question: 'حوّل إلى Hypotaxe: "Er arbeitete den ganzen Tag. Dann half er noch." ← "___ er den ganzen Tag gearbeitet hatte, half er noch."', answer: 'Nachdem', hint: 'أداة ربط بمعنى "بعد أن"، مع Plusquamperfekt' },
           { type: 'multiple-choice', id: 'c1-16-q20', question: '"Er kam. Er sah. Er siegte." هي مثال على:', options: ['Hypotaxe', 'Parataxe', 'Apposition', 'Relativsatz'], answer: 'Parataxe' },
         ],
       },

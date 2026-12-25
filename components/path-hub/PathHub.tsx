@@ -1,5 +1,5 @@
 import { articlePhoto } from '@/lib/articleImage'
-import type { AppLocale } from '@/i18n/routing'
+import { dirFor, type AppLocale } from '@/i18n/routing'
 import { Link } from '@/i18n/navigation'
 import { getTranslations } from 'next-intl/server'
 import PathConsultCta from './PathConsultCta'
@@ -163,7 +163,7 @@ export default async function PathHub({ config }: { config: PathHubConfig }) {
                 <h3>{tt(`${tool.key}.name`)}</h3>
                 <p>{tt(`${tool.key}.desc`)}</p>
                 <div className="tool-link">
-                  {tt('discover')} <span>←</span>
+                  {tt('discover')} <span aria-hidden>{dirFor(locale) === 'rtl' ? '←' : '→'}</span>
                 </div>
               </Link>
             ))}

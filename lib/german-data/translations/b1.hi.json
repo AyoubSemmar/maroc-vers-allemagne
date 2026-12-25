@@ -529,7 +529,7 @@
           {
             "id": "b1-02-q18",
             "type": "fill-blank",
-            "question": "सुनें: \"Der Brief ___ ___ einem Kollegen geschickt।\" (von)",
+            "question": "सुनें और दोनों छूटे हुए शब्द लिखें: \"Der Brief ___ ___ einem Kollegen geschickt.\"",
             "audioPrompt": "Der Brief wurde von einem Kollegen geschickt.",
             "answer": "wurde, von",
             "hint": "Passiv Präteritum + von"
@@ -884,7 +884,7 @@
         },
         {
           "german": "gemäß",
-          "arabic": "के अनुसार",
+          "arabic": "के अनुसार (+ Dativ)",
           "type": "preposition"
         },
         {
@@ -926,7 +926,7 @@
           {
             "id": "b1-03-q2",
             "type": "multiple-choice",
-            "question": "बारिश की वजह से:",
+            "question": "बारिश की वजह से (Genitiv):",
             "options": [
               "wegen dem Regen",
               "wegen der Regen",
@@ -2653,7 +2653,7 @@
           {
             "id": "b1-05-q5",
             "type": "drag-drop",
-            "question": "शब्दों को क्रम में लगाएं: [, / zu / es / deshalb / spät / ist / Hause / Ich / gehe]",
+            "question": "शब्दों को क्रम में लगाएं: [, / nach / es / deshalb / spät / ist / Hause / Ich / gehe]",
             "words": [
               "Es",
               "ist",
@@ -2742,7 +2742,7 @@
           {
             "id": "b1-05-q11",
             "type": "fill-blank",
-            "question": "भरें (परिणाम): \"ठंड है, ___ मैं घर पर रहता हूँ।\"",
+            "question": "भरें (परिणाम): \"Es ist kalt, ___ bleibe ich zu Hause.\"",
             "answer": "deshalb",
             "hint": "परिणाम → deshalb (Inversion)"
           },
@@ -2828,7 +2828,7 @@
             "question": "सुनें: \"मैं सिनेमा नहीं जाता, ___ मेरे पास पैसे नहीं हैं।\" (क्योंकि)",
             "audioPrompt": "Ich gehe nicht ins Kino, weil ich kein Geld habe.",
             "answer": "weil",
-            "hint": "औपचारिक कारण = weil"
+            "hint": "कारण → weil (क्रिया अंत में)"
           },
           {
             "id": "b1-05-q19",
@@ -3660,8 +3660,8 @@
           "type": "preposition"
         },
         {
-          "german": "angeblich",
-          "arabic": "कथित रूप से",
+          "german": "vermutlich",
+          "arabic": "संभवतः",
           "type": "adverb"
         },
         {
@@ -3844,7 +3844,7 @@
           {
             "id": "b1-07-q8",
             "type": "multiple-choice",
-            "question": "Direkte: \"Ich komme.\" → Indirekte:",
+            "question": "Direkte: \"Ich komme.\" → Indirekte (Konjunktiv I):",
             "options": [
               "Er sagt, ich komme",
               "Er sagt, er kommt",
@@ -3902,7 +3902,7 @@
           {
             "id": "b1-07-q14",
             "type": "multiple-choice",
-            "question": "अप्रत्यक्ष भाषण में, क्रिया आमतौर पर किस रूप में होती है:",
+            "question": "औपचारिक अप्रत्यक्ष भाषण (Indirekte Rede) में, क्रिया आमतौर पर किस रूप में होती है:",
             "options": [
               "Indikativ Präsens",
               "Konjunktiv I",
@@ -4420,7 +4420,7 @@
           {
             "id": "b1-09-q11",
             "type": "fill-blank",
-            "question": "Mit einer ___ Frau। (युवा — junge → fem)",
+            "question": "Mit einer ___ Frau. (jung, Dativ fem)",
             "answer": "jungen",
             "hint": "einer + jungen in Dativ"
           },
@@ -4439,9 +4439,9 @@
           {
             "id": "b1-09-q13",
             "type": "fill-blank",
-            "question": "der/die/das के बाद + Akkusativ masc: \"den ___ Mann\"",
+            "question": "der/die/das के बाद + Akkusativ masc: \"den ___ Mann\" (groß)",
             "answer": "großen",
-            "hint": "der लिंग दिखाता है → -en"
+            "hint": "den कारक (case) दिखाता है → -en"
           },
           {
             "id": "b1-09-q14",
@@ -4763,10 +4763,10 @@
           "gender": "die"
         },
         {
-          "german": "die Reihenfolge",
-          "arabic": "क्रम, अनुक्रम",
+          "german": "der Ablauf",
+          "arabic": "घटनाक्रम",
           "type": "noun",
-          "gender": "die"
+          "gender": "der"
         },
         {
           "german": "der Zeitpunkt",
@@ -5083,7 +5083,7 @@
             "type": "multiple-choice",
             "question": "सही समय क्रम:",
             "options": [
-              "Plusquam → Perfekt",
+              "Perfekt → Plusquam",
               "Plusquam → Präteritum",
               "Präteritum → Plusquam",
               "कोई फर्क नहीं"
@@ -6321,9 +6321,9 @@
           "gender": "die"
         },
         {
-          "german": "der Fortschritt",
-          "arabic": "प्रगति",
-          "plural": "die Fortschritte",
+          "german": "der Lernplan",
+          "arabic": "अध्ययन योजना",
+          "plural": "die Lernpläne",
           "type": "noun",
           "gender": "der"
         },
@@ -7362,7 +7362,7 @@
               "वह बीमार हो जाएगा",
               "वह शायद अभी बीमार है",
               "वह कल बीमार होगा",
-              "वह बीमार होना चाहिए"
+              "वह कल बीमार था"
             ],
             "answer": "वह शायद अभी बीमार है"
           }
@@ -7887,7 +7887,7 @@
           {
             "type": "fill-blank",
             "id": "b1-14-q5",
-            "question": "\"Sie spricht ___ dem Lehrer.\" (Dativ)",
+            "question": "\"Sie spricht ___ dem Lehrer.\" (वे आपस में बातचीत कर रहे हैं। Dativ)",
             "answer": "mit",
             "hint": "sprechen + mit"
           },
@@ -8357,9 +8357,9 @@
           {
             "type": "fill-blank",
             "id": "b1-15-q3",
-            "question": "🎧 सुनें और लुप्त शब्द से वाक्य पूरा करें:",
+            "question": "🎧 सुनें और लुप्त शब्द से वाक्य पूरा करें:\nDas ist das Büro des ___________.",
             "answer": "Kollegen",
-            "hint": "des के बाद हम Genitiv में हैं — कमज़ोर संज्ञा -en लेती है।",
+            "hint": "des के बाद हम Genitiv में हैं — der Kollege -e पर खत्म होने वाली कमज़ोर संज्ञा है, इसलिए इसमें -n लगता है।",
             "audioPrompt": "Das ist das Büro des Kollegen."
           },
           {
@@ -8425,9 +8425,9 @@
           {
             "type": "speaking",
             "id": "b1-15-q8",
-            "question": "निम्नलिखित वाक्य को -en प्रत्यय के उच्चारण पर ध्यान देते हुए ज़ोर से बोलें:\n«Ich habe Herrn Müller eine Nachricht geschickt.»",
+            "question": "निम्नलिखित वाक्य को Herrn में -n अंत पर ध्यान देते हुए ज़ोर से बोलें:\n«Ich habe Herrn Müller eine Nachricht geschickt.»",
             "answer": "Ich habe Herrn Müller eine Nachricht geschickt.",
-            "hint": "याद रखें: Herrn = der Herr Dativ में। -en का उच्चारण शब्द के अंत में हल्का होता है।"
+            "hint": "याद रखें: Herrn = Dativ में Herr। -n का उच्चारण शब्द के अंत में हल्का होता है।"
           }
         ]
       }
@@ -8709,7 +8709,7 @@
           {
             "type": "fill-blank",
             "id": "b1-16-q2",
-            "question": "सही रूप चुनकर वाक्य पूरा करें: Das Problem _____ gelöst werden. (समस्या हल की जा सकती है।)",
+            "question": "können के सही रूप से वाक्य पूरा करें: Das Problem _____ gelöst werden. (समस्या हल की जा सकती है।)",
             "answer": "kann",
             "options": [
               "kann",
@@ -8762,19 +8762,19 @@
             "pairs": [
               {
                 "left": "Das Licht muss ausgemacht werden.",
-                "right": "يجب إطفاء الضوء."
+                "right": "बत्ती बंद करनी होगी।"
               },
               {
                 "left": "Die Rechnung kann online bezahlt werden.",
-                "right": "يمكن دفع الفاتورة عبر الإنترنت."
+                "right": "बिल का भुगतान ऑनलाइन किया जा सकता है।"
               },
               {
                 "left": "Hier darf nicht geparkt werden.",
-                "right": "لا يُسمح بالوقوف هنا."
+                "right": "यहाँ पार्किंग की अनुमति नहीं है।"
               },
               {
                 "left": "Die Aufgabe soll rechtzeitig erledigt werden.",
-                "right": "يُفترض إنجاز المهمة في الوقت المحدد."
+                "right": "काम समय पर पूरा किया जाना अपेक्षित है।"
               }
             ]
           },
@@ -9047,7 +9047,7 @@
           "german": "ausgeben",
           "arabic": "खर्च करना (पैसे)",
           "example": "Er hätte das Geld nicht ausgegeben.",
-          "exampleArabic": "उसे वह पैसे खर्च नहीं करने चाहिए थे।",
+          "exampleArabic": "वह पैसे खर्च न करता।",
           "type": "verb"
         },
         {
@@ -9116,7 +9116,7 @@
           {
             "type": "drag-drop",
             "id": "b1-17-q4",
-            "question": "शब्दों को सही क्रम में लगाकर वाक्य बनाएँ: काश उसने मुझे पहले फ़ोन किया होता।",
+            "question": "शब्दों को सही क्रम में लगाकर वाक्य बनाएँ: उसने मुझे पहले फ़ोन कर दिया होता।",
             "answer": "Sie hätte mich früher angerufen.",
             "words": [
               "angerufen",
@@ -9138,7 +9138,7 @@
               "Ich hätte mehr Deutsch lernen sollen.",
               "Ich werde Deutsch lernen."
             ],
-            "hint": "hätte + Partizip II की संरचना भूतकाल में अफ़सोस दर्शाती है"
+            "hint": "hätte + Infinitiv + sollen का अर्थ है \"करना चाहिए था\" और यह भूतकाल के बारे में अफ़सोस व्यक्त करता है"
           },
           {
             "type": "matching",
@@ -9148,19 +9148,19 @@
             "pairs": [
               {
                 "left": "Er wäre früher gekommen.",
-                "right": "كان سيأتي مبكّرًا."
+                "right": "वह पहले आ गया होता।"
               },
               {
                 "left": "Wir hätten das Buch gekauft.",
-                "right": "كنّا سنشتري الكتاب."
+                "right": "हमने किताब खरीद ली होती।"
               },
               {
                 "left": "Du hättest schlafen sollen.",
-                "right": "كان ينبغي لك أن تنام."
+                "right": "तुम्हें सो जाना चाहिए था।"
               },
               {
                 "left": "Sie wäre in Berlin geblieben.",
-                "right": "كانت ستبقى في برلين."
+                "right": "वह बर्लिन में रुक गई होती।"
               }
             ]
           },
@@ -9180,7 +9180,7 @@
               "uns",
               "Wenn"
             ],
-            "hint": "Wenn वाले उपवाक्य में hätte अंत में आता है; मुख्य वाक्य में hätte पहले स्थान पर आता है"
+            "hint": "Wenn वाले उपवाक्य में hätte अंत में आता है; मुख्य वाक्य में hätte अल्पविराम के तुरंत बाद आता है"
           },
           {
             "type": "speaking",
@@ -9359,7 +9359,7 @@
           "german": "frühstücken",
           "arabic": "नाश्ता करना",
           "example": "Nachdem ich gefrühstückt habe, gehe ich zur Schule.",
-          "exampleArabic": "नाश्ता करने के बाद मैं स्कूल जाता हूँ।",
+          "exampleArabic": "नाश्ता कर लेने के बाद मैं स्कूल जाता हूँ।",
           "type": "verb"
         },
         {
@@ -9373,7 +9373,7 @@
           "german": "aufräumen",
           "arabic": "व्यवस्थित करना / साफ़ करना",
           "example": "Nachdem sie gegessen hat, räumt sie die Küche auf.",
-          "exampleArabic": "खाना खाने के बाद उसने रसोई व्यवस्थित की।",
+          "exampleArabic": "खाना खा लेने के बाद वह रसोई व्यवस्थित करती है।",
           "type": "verb"
         },
         {
@@ -9423,7 +9423,7 @@
           "german": "ankommen",
           "arabic": "पहुँचना",
           "example": "Nachdem er angekommen ist, ruft er seine Familie an.",
-          "exampleArabic": "पहुँचने के बाद उसने अपने परिवार को फ़ोन किया।",
+          "exampleArabic": "पहुँच जाने के बाद वह अपने परिवार को फ़ोन करता है।",
           "type": "verb"
         },
         {
@@ -9439,7 +9439,7 @@
           {
             "type": "multiple-choice",
             "id": "b1-18-q1",
-            "question": "सही संयोजक चुनें: ___ er gegessen hat, geht er schlafen. (खाने के बाद वह सोने गया)",
+            "question": "सही संयोजक चुनें: ___ er gegessen hat, geht er schlafen. (खाना खा लेने के बाद वह सोने जाता है।)",
             "answer": "Nachdem",
             "options": [
               "Bevor",
@@ -9501,23 +9501,23 @@
             "pairs": [
               {
                 "left": "nachdem",
-                "right": "بعدما"
+                "right": "के बाद"
               },
               {
                 "left": "bevor",
-                "right": "قبل أن"
+                "right": "से पहले"
               },
               {
                 "left": "während",
-                "right": "بينما / أثناء"
+                "right": "जबकि / के दौरान"
               },
               {
                 "left": "seitdem",
-                "right": "منذ أن"
+                "right": "जब से"
               },
               {
                 "left": "obwohl",
-                "right": "رغم أن"
+                "right": "हालाँकि"
               }
             ]
           },
@@ -9533,7 +9533,7 @@
             "id": "b1-18-q8",
             "question": "क्रिया के सही रूप से वाक्य पूरा करें: Nachdem sie die Prüfung _______ (bestehen), hat sie gefeiert.",
             "answer": "bestanden hatte",
-            "hint": "nachdem के साथ उपवाक्य में Perfekt का उपयोग होता है: Partizip II + hat/haben अंत में।"
+            "hint": "मुख्य वाक्य भूतकाल (hat gefeiert) में है, इसलिए nachdem के साथ Plusquamperfekt चाहिए: Partizip II + hatte अंत में।"
           }
         ]
       }

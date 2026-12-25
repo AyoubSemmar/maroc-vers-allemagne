@@ -35,6 +35,31 @@ function flagSrc(countryCode: string) {
   return `https://flagcdn.com/w40/${countryCode}.png`
 }
 
+/** Remember the language and load the same page in it. */
+function goToLocale(next: AppLocale, pathname: string) {
+  try {
+    localStorage.setItem('locale', next)
+    document.cookie = `NEXT_LOCALE=${next}; path=/; max-age=${60 * 60 * 24 * 365}`
+  } catch {}
+  const cleanPath = pathname === '/' ? '' : pathname
+  window.location.href = `/${next}${cleanPath}${window.location.search}${window.location.hash}`
+}
+
+/** The same choice as a plain list field, for inside the phone menu. */
+export function LanguageSelect() {
+  const locale = useLocale() as AppLocale
+  const t = useTranslations('language')
+  const pathname = usePathname()
+  return (
+    <label className="lang-select">
+      <span>{t('change')}</span>
+      <select value={locale} onChange={(e) => goToLocale(e.target.value as AppLocale, pathname)}>
+        {LOCALE_OPTIONS.map((o) => <option key={o.code} value={o.code} lang={o.code}>{o.label}</option>)}
+      </select>
+    </label>
+  )
+}
+
 export default function LanguageSwitcher() {
   const locale = useLocale() as AppLocale
   const t = useTranslations('language')
@@ -85,13 +110,7 @@ export default function LanguageSwitcher() {
 
   function pickLocale(next: AppLocale) {
     setOpen(false)
-    if (next === locale) return
-    try {
-      localStorage.setItem('locale', next)
-      document.cookie = `NEXT_LOCALE=${next}; path=/; max-age=${60 * 60 * 24 * 365}`
-    } catch {}
-    const cleanPath = pathname === '/' ? '' : pathname
-    window.location.href = `/${next}${cleanPath}${window.location.search}${window.location.hash}`
+    if (next !== locale) goToLocale(next, pathname)
   }
 
   const current =

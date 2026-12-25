@@ -22,7 +22,7 @@ const SKILL_RANK: Record<string, number> = { lesen: 0, hoeren: 1, schreiben: 2, 
 // the overlay doesn't cover (or when no overlay exists yet).
 function localizeDevoir(a: any, locale: string): ClientAssignment {
   const { content_i18n, ...rest } = a
-  const ov = content_i18n?.[locale]
+  const ov = content_i18n?.[locale] ?? (locale === 'fr' ? undefined : content_i18n?.en) // the base text is French
   if (!ov) return rest as ClientAssignment
   const base = a.content ?? {}
   const questions = Array.isArray(base.questions)

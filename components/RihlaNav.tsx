@@ -1,12 +1,14 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
-import { createPortal } from 'react-dom'
-import { useTranslations } from 'next-intl'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useLocale, useTranslations } from 'next-intl'
 import { createClient } from '@/lib/supabase-browser'
-import { Link, useRouter } from '@/i18n/navigation'
-import LanguageSwitcher from './LanguageSwitcher'
+import { Link, usePathname, useRouter } from '@/i18n/navigation'
+import { dirFor, type AppLocale } from '@/i18n/routing'
+import LanguageSwitcher, { LanguageSelect } from './LanguageSwitcher'
 import OpportunitiesPicker from './OpportunitiesPicker'
+import SiteSearch from './search/SiteSearch'
+import './nav.css'
 import { useCourseAccess } from '@/lib/useCourseAccess'
 import { CLASSES_ENABLED } from '@/lib/classes-flags'
 
@@ -28,25 +30,80 @@ function initialFromEmail(email?: string | null) {
   return first ? first.toUpperCase() : '?'
 }
 
+// The guide pages, by topic. Names: footer.sections.guides.<key>.
+const TOPICS = [
+  { key: 'ausbildung', href: '/ausbildung' },
+  { key: 'studium', href: '/studium' },
+  { key: 'jobs', href: '/jobs' },
+  { key: 'visa', href: '/visa' },
+  { key: 'housing', href: '/housing' },
+  { key: 'banking', href: '/banking' },
+  { key: 'simcards', href: '/simcards' },
+] as const
+// The six tools people use most; the rest is one click away on /tools.
+const TOP_TOOLS = [
+  { key: 'chancenkarte', href: '/tools/chancenkarte-calculator' },
+  { key: 'bruttoNetto', href: '/tools/brutto-netto-rechner' },
+  { key: 'sperrkonto', href: '/tools/sperrkonto-calculator' },
+  { key: 'gradeConverter', href: '/tools/german-grade-calculator' },
+  { key: 'documentChecklist', href: '/tools/document-checklist' },
+  { key: 'cv', href: '/cv-builder' },
+] as const
+
+const Icon = ({ children }: { children: ReactNode }) => (
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>{children}</svg>
+)
+const SEARCH_ICON = <Icon><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></Icon>
+const CLOSE_ICON = <Icon><path d="M6 6l12 12M18 6 6 18" /></Icon>
+
+/** A small list under a word of the menu. The list follows its button in the
+ *  page, so the Tab key goes straight into it. */
+function Dropdown({ label, children }: { label: string; children: (close: () => void) => ReactNode }) {
+  const [open, setOpen] = useState(false)
+  const box = useRef<HTMLDivElement>(null)
+  const button = useRef<HTMLButtonElement>(null)
+  useEffect(() => {
+    if (!open) return
+    const outside = (e: Event) => { if (!box.current?.contains(e.target as Node)) setOpen(false) }
+    const esc = (e: KeyboardEvent) => { if (e.key === 'Escape') { setOpen(false); button.current?.focus() } }
+    document.addEventListener('mousedown', outside)
+    document.addEventListener('focusin', outside)
+    document.addEventListener('keydown', esc)
+    return () => {
+      document.removeEventListener('mousedown', outside)
+      document.removeEventListener('focusin', outside)
+      document.removeEventListener('keydown', esc)
+    }
+  }, [open])
+  return (
+    <div ref={box} className="nav-dd">
+      <button ref={button} type="button" className="nav-word" aria-expanded={open} onClick={() => setOpen((v) => !v)}>
+        {label}
+        <svg className="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="m6 9 6 6 6-6" /></svg>
+      </button>
+      {open && <div className="nav-dd-list">{children(() => setOpen(false))}</div>}
+    </div>
+  )
+}
+
 export default function RihlaNav() {
   const tNav = useTranslations('nav')
-  const tCommon = useTranslations('common')
+  const tTools = useTranslations('landing.tools')
+  const tTopics = useTranslations('footer.sections.guides')
+  const tSearch = useTranslations('search')
+  const dir = dirFor(useLocale() as AppLocale)
   const { hasAccess: hasCourseAccess } = useCourseAccess()
   const [user, setUser] = useState<SbUser | null>(null)
   const [profileAvatar, setProfileAvatar] = useState<string | null>(null)
   const [theme, setTheme] = useState<Theme>('light')
   const [mounted, setMounted] = useState(false)
-  const [learnOpen, setLearnOpen] = useState(false)
-  const [learnPos, setLearnPos] = useState<{ top: number; left: number } | null>(null)
-  const [toolsMenuOpen, setToolsMenuOpen] = useState(false)
-  const [toolsMenuPos, setToolsMenuPos] = useState<{ top: number; left: number } | null>(null)
-  const tTools = useTranslations('landing.tools')
   const [oppPickerOpen, setOppPickerOpen] = useState(false)
-  const learnRef = useRef<HTMLDivElement | null>(null)
-  const learnTriggerRef = useRef<HTMLButtonElement | null>(null)
-  const toolsMenuRef = useRef<HTMLDivElement | null>(null)
-  const toolsMenuTriggerRef = useRef<HTMLButtonElement | null>(null)
+  const [searching, setSearching] = useState(false)
+  const [hidden, setHidden] = useState(false)
+  const menu = useRef<HTMLDialogElement>(null)
+  const search = useRef<HTMLDialogElement>(null)
   const router = useRouter()
+  const pathname = usePathname()
 
   useEffect(() => {
     const supabase = createClient()
@@ -83,29 +140,29 @@ export default function RihlaNav() {
     }
   }, [])
 
-  // Close the Learn / Tools dropdowns on outside click / Esc.
+  const openSearch = () => { menu.current?.close(); setSearching(true); search.current?.showModal() }
+  const closeAll = () => { menu.current?.close(); search.current?.close() }
+
+  // Search buttons elsewhere on the page (home, articles, 404) open this window.
   useEffect(() => {
-    if (!learnOpen && !toolsMenuOpen) return
-    function onDocClick(e: MouseEvent) {
-      const target = e.target as Node
-      // Triggers live in their refs; menus are portaled to body, so a click
-      // inside any .tools-dd-menu-portal is treated as "inside".
-      const inLearn = !!(learnRef.current && learnRef.current.contains(target))
-      const inTools = !!(toolsMenuRef.current && toolsMenuRef.current.contains(target))
-      const portal = (target instanceof Element ? target.closest('.tools-dd-menu-portal') : null)
-      if (!inLearn && !portal) setLearnOpen(false)
-      if (!inTools && !portal) setToolsMenuOpen(false)
+    const open = () => openSearch()
+    window.addEventListener('gg-open-search', open)
+    return () => window.removeEventListener('gg-open-search', open)
+  }, [])
+  useEffect(() => { closeAll() }, [pathname])
+
+  // On a phone the bar makes room while the reader scrolls down.
+  useEffect(() => {
+    let last = window.scrollY
+    const onScroll = () => {
+      const y = window.scrollY
+      if (Math.abs(y - last) < 8) return
+      setHidden(y > last && y > 160)
+      last = y
     }
-    function onEsc(e: KeyboardEvent) {
-      if (e.key === 'Escape') { setLearnOpen(false); setToolsMenuOpen(false) }
-    }
-    document.addEventListener('mousedown', onDocClick)
-    document.addEventListener('keydown', onEsc)
-    return () => {
-      document.removeEventListener('mousedown', onDocClick)
-      document.removeEventListener('keydown', onEsc)
-    }
-  }, [learnOpen, toolsMenuOpen])
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
 
   function toggleTheme() {
     const next: Theme = theme === 'dark' ? 'light' : 'dark'
@@ -122,9 +179,25 @@ export default function RihlaNav() {
 
   const avatarSrc = profileAvatar || user?.user_metadata?.avatar_url || user?.user_metadata?.picture || null
   const emailLabel = user?.email ?? ''
+  const themeButton = (
+    <button
+      type="button"
+      onClick={toggleTheme}
+      className="rihla-icon-btn"
+      aria-label={theme === 'dark' ? tNav('enableLight') : tNav('enableDark')}
+      title={theme === 'dark' ? tNav('lightMode') : tNav('darkMode')}
+    >
+      {mounted && theme === 'dark'
+        ? <Icon><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" /></Icon>
+        : <Icon><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></Icon>}
+    </button>
+  )
+  const closeButton = (label: string) => (
+    <button type="button" className="rihla-icon-btn" aria-label={label} onClick={closeAll}>{CLOSE_ICON}</button>
+  )
 
   return (
-    <nav className="rihla-nav">
+    <nav className={`rihla-nav${hidden ? ' is-away' : ''}`}>
       <div className="wrap rihla-nav-inner">
         {/* Brand — same in every language */}
         <Link href="/" className="rihla-logo" aria-label={tNav('homeAria')}>
@@ -139,181 +212,33 @@ export default function RihlaNav() {
         </Link>
 
         <div className="rihla-nav-links">
-          <Link href="/">{tNav('home')}</Link>
-          <button
-            type="button"
-            className="rihla-nav-linkbtn"
-            onClick={() => setOppPickerOpen(true)}
-          >
-            {tNav('opportunities')}
-          </button>
-
-          {/* Learn dropdown */}
-          <div ref={learnRef} className={`tools-dd ${learnOpen ? 'is-open' : ''}`}>
-            <button
-              ref={learnTriggerRef}
-              type="button"
-              className={`tools-dd-trigger ${learnOpen ? 'is-open' : ''}`}
-              aria-haspopup="menu"
-              aria-expanded={learnOpen}
-              onClick={() => {
-                setLearnOpen(v => {
-                  const next = !v
-                  if (next && learnTriggerRef.current) {
-                    const r = learnTriggerRef.current.getBoundingClientRect()
-                    setLearnPos({ top: r.bottom + 8, left: r.left })
-                  }
-                  return next
-                })
-              }}
-            >
-              {tNav('learn')}
-              <svg className="tools-dd-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                <path d="m6 9 6 6 6-6" />
-              </svg>
-            </button>
-            {learnOpen && mounted && createPortal(
-              <div
-                className="tools-dd-menu tools-dd-menu-portal"
-                role="menu"
-                style={learnPos ? { top: learnPos.top, left: learnPos.left } : undefined}
-              >
-                <Link href="/learn-german" role="menuitem" className="tools-dd-item" onClick={() => setLearnOpen(false)}>
-                  {tNav('learnGerman')}
-                </Link>
-                <Link href="/articles" role="menuitem" className="tools-dd-item" onClick={() => setLearnOpen(false)}>
-                  {tNav('articles')}
-                </Link>
-                <Link href="/#faq" role="menuitem" className="tools-dd-item" onClick={() => setLearnOpen(false)}>
-                  {tNav('faq')}
-                </Link>
-              </div>,
-              document.body,
+          <Dropdown label={tNav('guides')}>
+            {(close) => (
+              <>
+                {TOPICS.map((x) => <Link key={x.key} href={x.href} onClick={close}>{tTopics(x.key)}</Link>)}
+                <Link href="/articles" className="nav-all" onClick={close}>{tNav('allGuides')}</Link>
+              </>
             )}
-          </div>
-
-          {/* Tools dropdown — its own top-level menu (moved out of Learn). */}
-          <div ref={toolsMenuRef} className={`tools-dd ${toolsMenuOpen ? 'is-open' : ''}`}>
-            <button
-              ref={toolsMenuTriggerRef}
-              type="button"
-              className={`tools-dd-trigger ${toolsMenuOpen ? 'is-open' : ''}`}
-              aria-haspopup="menu"
-              aria-expanded={toolsMenuOpen}
-              onClick={() => {
-                setToolsMenuOpen(v => {
-                  const next = !v
-                  if (next && toolsMenuTriggerRef.current) {
-                    const r = toolsMenuTriggerRef.current.getBoundingClientRect()
-                    setToolsMenuPos({ top: r.bottom + 8, left: r.left })
-                  }
-                  return next
-                })
-              }}
-            >
-              {tNav('tools')}
-              <svg className="tools-dd-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                <path d="m6 9 6 6 6-6" />
-              </svg>
-            </button>
-            {toolsMenuOpen && mounted && createPortal(
-              <div
-                className="tools-dd-menu tools-dd-menu-portal"
-                role="menu"
-                style={toolsMenuPos ? { top: toolsMenuPos.top, left: toolsMenuPos.left } : undefined}
-              >
-                <Link href="/tools" role="menuitem" className="tools-dd-item" style={{ fontWeight: 700 }} onClick={() => setToolsMenuOpen(false)}>
-                  🧰 {tTools('allTools.name')} →
-                </Link>
-                <Link href="/cv-builder" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
-                  {tTools('cv.name')}
-                </Link>
-                <Link href="/anschreiben-generator" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
-                  {tTools('anschreiben.name')}
-                </Link>
-                <Link href="/interview-prep" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
-                  {tNav('interviewPrep')}
-                </Link>
-                <Link href="/tools/eligibility-checker" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
-                  {tTools('eligibilityChecker.name')}
-                </Link>
-                <Link href="/tools/document-checklist" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
-                  {tTools('documentChecklist.name')}
-                </Link>
-                <Link href="/tools/living-cost-calculator" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
-                  {tTools('livingCost.name')}
-                </Link>
-                <Link href="/tools/chancenkarte-calculator" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
-                  {tTools('chancenkarte.name')}
-                </Link>
-                <Link href="/tools/sperrkonto-calculator" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
-                  {tTools('sperrkonto.name')}
-                </Link>
-                <Link href="/tools/brutto-netto-rechner" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
-                  {tTools('bruttoNetto.name')}
-                </Link>
-                <Link href="/tools/anerkennung-wizard" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
-                  {tTools('anerkennung.name')}
-                </Link>
-                <Link href="/tools/german-grade-calculator" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
-                  {tTools('gradeConverter.name')}
-                </Link>
-                <Link href="/tools/ausbildung-salary" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
-                  {tTools('ausbSalary.name')}
-                </Link>
-                <Link href="/tools/driving-license-germany" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
-                  {tTools('license.name')}
-                </Link>
-                <Link href="/tools/health-insurance-germany" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
-                  {tTools('healthInsurance.name')}
-                </Link>
-                <Link href="/tools/tax-refund-calculator" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
-                  {tTools('taxRefund.name')}
-                </Link>
-                <Link href="/tools/furnished-housing" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
-                  {tTools('furnishedHousing.name')}
-                </Link>
-              </div>,
-              document.body,
+          </Dropdown>
+          <Dropdown label={tNav('tools')}>
+            {(close) => (
+              <>
+                {TOP_TOOLS.map((x) => <Link key={x.key} href={x.href} onClick={close}>{tTools(`${x.key}.name`)}</Link>)}
+                <Link href="/tools" className="nav-all" onClick={close}>{tTools('allTools.name')}</Link>
+              </>
             )}
-          </div>
-
-          {/* Dashboard is now visible to guests too — the dashboard renders
-              a guest banner asking them to sign in. */}
-          {mounted && (
-            <Link href="/dashboard">{tNav('dashboard')}</Link>
-          )}
-
-          {/* Paid live-class students get a direct link to their course.
-              On mobile the nav links become a horizontal scroll strip; the
-              `rihla-mycourse-link` class pins this one to the front so it's
-              visible without scrolling the strip sideways (see globals.css). */}
+          </Dropdown>
+          <Link href="/learn-german" className="nav-word">{tNav('learnGerman')}</Link>
+          <button type="button" className="nav-word" onClick={() => setOppPickerOpen(true)}>{tNav('opportunities')}</button>
+          {mounted && user && <Link href="/dashboard" className="nav-word">{tNav('dashboard')}</Link>}
           {mounted && CLASSES_ENABLED && hasCourseAccess && (
-            <Link href="/learn-german/my-course" className="rihla-mycourse-link" style={{ fontWeight: 600, color: '#16a34a' }}>📋 {tNav('myCourse')}</Link>
+            <Link href="/learn-german/my-course" className="nav-word">{tNav('myCourse')}</Link>
           )}
         </div>
 
         <div className="rihla-nav-cta">
-          <LanguageSwitcher />
-
-          <button
-            type="button"
-            onClick={toggleTheme}
-            className="rihla-icon-btn"
-            aria-label={theme === 'dark' ? tNav('enableLight') : tNav('enableDark')}
-            title={theme === 'dark' ? tNav('lightMode') : tNav('darkMode')}
-          >
-            {mounted && theme === 'dark' ? (
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <circle cx="12" cy="12" r="4" />
-                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
-              </svg>
-            ) : (
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-              </svg>
-            )}
-          </button>
+          <button type="button" className="rihla-icon-btn" aria-label={tSearch('label')} title={tSearch('label')} onClick={openSearch}>{SEARCH_ICON}</button>
+          <div className="nav-wide"><LanguageSwitcher />{themeButton}</div>
 
           {mounted && user ? (
             <>
@@ -329,7 +254,7 @@ export default function RihlaNav() {
               <button
                 type="button"
                 onClick={logout}
-                className="rihla-icon-btn"
+                className="rihla-icon-btn nav-wide"
                 aria-label={tNav('logout')}
                 title={tNav('logout')}
               >
@@ -342,12 +267,58 @@ export default function RihlaNav() {
             </>
           ) : (
             <>
-              <Link href="/login" className="btn btn-ghost btn-sm rihla-desktop-only">{tNav('login')}</Link>
-              <Link href="/signup" className="btn btn-brand btn-sm">{tNav('signup')}</Link>
+              <Link href="/login" className="btn btn-ghost btn-sm nav-wide">{tNav('login')}</Link>
+              <Link href="/signup" className="btn btn-brand btn-sm nav-wide">{tNav('signup')}</Link>
             </>
           )}
+          <button type="button" className="nav-menu-btn" aria-haspopup="dialog" onClick={() => menu.current?.showModal()}>
+            <Icon><path d="M4 7h16M4 12h16M4 17h16" /></Icon>
+            <span>{tNav('menu')}</span>
+          </button>
         </div>
       </div>
+
+      {/* Phone menu */}
+      <dialog ref={menu} className="nav-sheet" dir={dir} aria-label={tNav('menu')} onClick={(e) => { if (e.target === menu.current) closeAll() }}>
+        <div className="nav-sheet-in">
+          <div className="nav-sheet-top"><strong>{tNav('menu')}</strong>{closeButton(tNav('close'))}</div>
+          <button type="button" className="nav-sheet-search" onClick={openSearch}>{SEARCH_ICON}<span>{tSearch('placeholder')}</span></button>
+          <Link href="/learn-german" className="nav-sheet-big" onClick={closeAll}>{tNav('learnGerman')}</Link>
+          <Link href="/ausbildung-jobs" className="nav-sheet-big" onClick={closeAll}>{tTopics('ausbJobs')}</Link>
+          <Link href="/universities" className="nav-sheet-big" onClick={closeAll}>{tTopics('universities')}</Link>
+          {user && <Link href="/dashboard" className="nav-sheet-big" onClick={closeAll}>{tNav('dashboard')}</Link>}
+          <h2>{tNav('guides')}</h2>
+          <div className="nav-sheet-grid">
+            {TOPICS.map((x) => <Link key={x.key} href={x.href} onClick={closeAll}>{tTopics(x.key)}</Link>)}
+            <Link href="/articles" className="nav-all" onClick={closeAll}>{tNav('allGuides')}</Link>
+          </div>
+          <h2>{tNav('tools')}</h2>
+          <div className="nav-sheet-grid">
+            {TOP_TOOLS.map((x) => <Link key={x.key} href={x.href} onClick={closeAll}>{tTools(`${x.key}.name`)}</Link>)}
+            <Link href="/tools" className="nav-all" onClick={closeAll}>{tTools('allTools.name')}</Link>
+          </div>
+          <div className="nav-sheet-end">
+            {mounted && user ? (
+              <button type="button" className="btn btn-ghost btn-sm" onClick={() => { closeAll(); logout() }}>{tNav('logout')}</button>
+            ) : (
+              <>
+                <Link href="/login" className="btn btn-ghost btn-sm" onClick={closeAll}>{tNav('login')}</Link>
+                <Link href="/signup" className="btn btn-brand btn-sm" onClick={closeAll}>{tNav('signup')}</Link>
+              </>
+            )}
+            <LanguageSelect />
+            {themeButton}
+          </div>
+        </div>
+      </dialog>
+
+      {/* Search */}
+      <dialog ref={search} className="nav-search" dir={dir} aria-label={tSearch('label')} onClose={() => setSearching(false)} onClick={(e) => { if (e.target === search.current) closeAll() }}>
+        <div className="nav-search-in">
+          <div className="nav-search-close">{closeButton(tNav('close'))}</div>
+          {searching && <SiteSearch autoFocus onNavigate={closeAll} />}
+        </div>
+      </dialog>
       <OpportunitiesPicker open={oppPickerOpen} onClose={() => setOppPickerOpen(false)} />
     </nav>
   )

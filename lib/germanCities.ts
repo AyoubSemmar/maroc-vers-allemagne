@@ -74,5 +74,5 @@ export function cityLabel(arName: string | null | undefined, locale: AppLocale):
   if (!arName) return ''
   const entry = CITY_LABELS[arName]
   if (!entry) return arName  // unknown city — fall back to whatever's stored
-  return entry[locale] ?? arName
+  return entry[locale] ?? entry.en ?? arName
 }

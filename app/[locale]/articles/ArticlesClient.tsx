@@ -7,6 +7,7 @@ import { dirFor, type AppLocale } from '@/i18n/routing'
 import { Link } from '@/i18n/navigation'
 import Pager, { usePageSize } from '@/components/Pager'
 import { catLabelFrom } from '@/lib/article-cat'
+import SearchButton from '@/components/search/SearchButton'
 import AdSlot from '@/components/ads/AdSlot'
 
 type Article = {
@@ -72,6 +73,7 @@ export default function ArticlesClient({ articles }: { articles: Article[] }) {
 
   return (
     <div dir={dirFor(locale)}>
+      <div className="wrap" style={{ paddingTop: 20 }}><SearchButton /></div>
       {/* Category filter pills */}
       <div className="rihla-articles-filter">
         <div className="rihla-articles-filter-inner">

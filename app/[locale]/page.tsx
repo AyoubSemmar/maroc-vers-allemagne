@@ -5,8 +5,9 @@ import { getTranslations } from 'next-intl/server'
 import { supabase } from '@/lib/supabase'
 import RihlaLanding from '@/components/landing/RihlaLanding'
 import { localizeRows } from '@/lib/i18n-content'
-import { articleListFieldsWithReadTime, applyLocaleAvailability, loadArticleRows, rehydrateTranslationsList } from '@/lib/article-list-select'
+import { articleListFields, applyLocaleAvailability, loadArticleRows, rehydrateTranslationsList } from '@/lib/article-list-select'
 import { routing, type AppLocale } from '@/i18n/routing'
+import { POPULAR_ARTICLES } from '@/lib/popularArticles'
 import { buildLocaleMetadata } from '@/lib/seo/buildLocaleMetadata'
 
 // 1 day (was 10 min, 2026-10-31): new and edited articles refresh these
@@ -46,18 +47,16 @@ export default async function Home({
   const rawArticles = await loadArticleRows(() => applyLocaleAvailability(
     supabase
       .from('articles')
-      .select(articleListFieldsWithReadTime(locale))
-      .order('date', { ascending: false })
-      .limit(20),
+      .select(articleListFields(locale))
+      .in('id', POPULAR_ARTICLES),
     locale,
   ))
 
   const localized = localizeRows(rehydrateTranslationsList(rawArticles as any, locale), locale) as any[]
-  const featured = localized.filter((a) => a.featured)
-  const picked = featured.length > 0 ? featured.slice(0, 3) : localized.slice(0, 3)
-  // Drop `translations` after localization — title is already overridden,
-  // and the JSONB blob (content/summary per locale) is no longer needed.
-  const list = picked.map(({ translations, ...rest }) => rest)
+  const list = localized
+    .sort((a, b) => POPULAR_ARTICLES.indexOf(Number(a.id)) - POPULAR_ARTICLES.indexOf(Number(b.id)))
+    .slice(0, 6)
+    .map(({ id, title, category, image_url }) => ({ id, title, category, image_url }))
 
   return <RihlaLanding articles={list} />
 }

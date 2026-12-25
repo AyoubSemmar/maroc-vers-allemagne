@@ -246,7 +246,7 @@ export const A2: Level = {
 
 في العربية لا نميّز بين نوعين من الأفعال حسب فعل مساعد؛ الفعل الماضي واحد لكل الأفعال (ذهبتُ، أكلتُ، نمتُ) دون أي تفريق. لهذا يُعتبر هذا التمييز بين haben وsein من أكثر النقاط التي تحتاج تدريباً وحفظاً منظماً لدى الناطقين بالعربية، لأنه لا يقابله شيء في تفكيرنا اللغوي الأم.
 
-الخطأ الأكثر شيوعاً هو استعمال haben مع أفعال الحركة لأن المتعلم يعتبرها فعلاً عادياً كبقية الأفعال، فيقول بالخطأ Ich habe nach Berlin gefahren بدل الصحيح Ich bin nach Berlin gefahren. تذكّر: كل فعل حركة يغيّر المكان يستوجب sein بلا استثناء.`,
+الخطأ الأكثر شيوعاً هو استعمال haben مع أفعال الحركة لأن المتعلم يعتبرها فعلاً عادياً كبقية الأفعال، فيقول بالخطأ Ich habe nach Berlin gefahren بدل الصحيح Ich bin nach Berlin gefahren. تذكّر: فعل الحركة الذي يغيّر المكان يأخذ sein عندما لا يكون له مفعول به مباشر. ومع المفعول به المباشر يأخذ haben: Ich habe das Auto gefahren.`,
         tables: [
           {
             title: 'أفعال الحركة مع sein',
@@ -937,7 +937,7 @@ export const A2: Level = {
             translation: 'هو بعمري تماماً.',
           },
           {
-            rule: 'للتفضيل: "am" + صفة + "sten" (أو estem في بعض الصفات).',
+            rule: 'للتفضيل: "am" + صفة + "-sten". بعد t أو d أو s أو ß أو z تكون عادة "-esten" (am heißesten, am ältesten)، لكن: am größten.',
             example: 'Im Sommer ist es **am heißesten**.',
             translation: 'الصيف هو الأكثر حرارة.',
           },
@@ -1158,7 +1158,7 @@ export const A2: Level = {
           'Bevor ich schlafe, lese ich ein Buch. — قبل النوم أقرأ كتاباً.',
           'Nachdem er gegessen hat, ist er müde. — بعد أن أكل هو متعب.',
         ],
-        tip: '💡 الفرق بين weil و denn: كلاهما يعني "لأن"، لكن **weil** يرسل الفعل للنهاية (رسمي)، و**denn** لا يغير ترتيب الجملة (عامي). في الكتابة استخدم weil دائماً.',
+        tip: '💡 الفرق بين weil و denn: كلاهما يعني "لأن"، لكن **weil** يرسل الفعل للنهاية، و**denn** لا يغير ترتيب الجملة. كلاهما صحيح في الكلام وفي الكتابة. وفي الكلام اليومي weil أكثر استعمالاً بكثير.',
       },
       vocabulary: [
         { german: 'weil', arabic: 'لأن', example: 'Ich bleibe, weil ich müde bin.', exampleArabic: 'أبقى لأني متعب.', type: 'conjunction' },
@@ -1300,7 +1300,7 @@ export const A2: Level = {
         title: 'الأفعال المنعكسة مع sich',
         content: `بعض الأفعال في الألمانية تحتاج ضميرا إضافيا صغيرا يُسمى الضمير المنعكس (Reflexivpronomen) للدلالة على أن الفاعل يقوم بالفعل على نفسه أو من أجل نفسه: sich waschen تعني حرفيا يغسل نفسه. نحتاج هذا التركيب يوميا للحديث عن الروتين الصباحي (يغتسل، يرتدي ملابسه)، المشاعر (يفرح، يغضب)، أو حالات أخرى كثيرة لا علاقة لها بمعنى انعكاسي واضح في الترجمة.
 
-الضمير المنعكس sich ليس ثابتا، بل يتغير حسب الفاعل تماما مثل الضمائر الأخرى التي تعلمتها: ich → mich، du → dich، er/sie/es → sich، wir → uns، ihr → euch، sie/Sie → sich. لاحظ أن sich تبقى فقط مع الشخص الثالث المفرد والجمع الرسمي، أما باقي الأشخاص فتستخدم نفس ضمائر الأكوزاتيف mich, dich, uns, euch التي تعرفها مسبقا من A1، وهذا يجعل حفظها أسهل مما يبدو.
+الضمير المنعكس sich ليس ثابتا، بل يتغير حسب الفاعل تماما مثل الضمائر الأخرى التي تعلمتها: ich → mich، du → dich، er/sie/es → sich، wir → uns، ihr → euch، sie/Sie → sich. لاحظ أن sich تظهر مع er/sie/es ومع sie (هم) ومع Sie الرسمية، أما باقي الأشخاص فتستخدم نفس ضمائر الأكوزاتيف mich, dich, uns, euch التي تعرفها مسبقا من A1، وهذا يجعل حفظها أسهل مما يبدو.
 
 من ناحية الترتيب، الضمير المنعكس يأتي مباشرة بعد الفعل المصرَّف في الجملة الرئيسية: Ich wasche mich jeden Morgen. وفي جملة سؤال ينقلب ترتيب الفعل والفاعل كالمعتاد لكن الضمير يبقى بعد الفاعل: Wäschst du dich؟
 
@@ -1512,9 +1512,9 @@ export const A2: Level = {
 
 من الناحية الشكلية، هذه الأفعال تأخذ صورة خاصة يجب حفظها عن ظهر قلب: war, hatte, konnte، ثم تُضاف لها نهايات الأشخاص: بدون نهاية لـ ich وer/sie/es، ثم -st لـ du، و-n لـ wir وsie/Sie، و-t لـ ihr. لاحظ أن ich وer/sie/es لا تأخذان أي حرف إضافي، تماماً كما هو الحال مع الأفعال الناقصة في المضارع الذي تعرفه من A1.
 
-سبب تفضيل الألمان لـ Präteritum مع هذه الأفعال تحديداً هو أن صيغة Perfekt الخاصة بها، مثل ich bin gewesen أو ich habe gehabt أو ich habe gekonnt، تبدو ثقيلة وغير طبيعية في الكلام، بينما war وhatte وkonnte أخف وأسرع نطقاً وأكثر شيوعاً بشكل واضح.
+سبب تفضيل الألمان لـ Präteritum مع هذه الأفعال تحديداً هو أن صيغة Perfekt الخاصة بها، مثل ich bin gewesen أو ich habe gehabt أو ich habe gekonnt، تبدو أثقل في الكلام، بينما war وhatte وkonnte أخف وأسرع نطقاً وأكثر شيوعاً بشكل واضح.
 
-الخطأ الشائع عند الناطقين بالعربية هو محاولة تطبيق قاعدة Perfekt العامة على هذه الأفعال أيضاً، ظناً منهم أنها القاعدة الوحيدة لكل ماضٍ في الألمانية، فيقولون مثلاً «Ich bin krank gewesen» في مكان «Ich war krank» رغم أن الأخيرة هي الصيغة الصحيحة والطبيعية تماماً في كل حديث يومي.`,
+ستسمع أيضاً صيغة Perfekt لهذه الأفعال: «Ich bin krank gewesen» جملة ألمانية صحيحة، تُسمع غالباً في الجنوب وفي النمسا وسويسرا. لكن «Ich war krank» أقصر وأكثر شيوعاً، فاستعملها في الحديث اليومي.`,
         tables: [
           {
             title: 'sein و haben في Präteritum',
@@ -1828,7 +1828,7 @@ export const A2: Level = {
         { german: 'landen', arabic: 'يهبط', example: 'Wann landet das Flugzeug?', exampleArabic: 'متى تهبط الطائرة؟', type: 'verb' },
         { german: 'starten', arabic: 'يقلع / يبدأ', example: 'Das Flugzeug startet.', exampleArabic: 'الطائرة تقلع.', type: 'verb' },
         { german: 'reservieren', arabic: 'يحجز', example: 'Ich möchte einen Tisch reservieren.', exampleArabic: 'أريد حجز طاولة.', type: 'verb' },
-        { german: 'buchen', arabic: 'يحجز (إلكترونياً)', example: 'Ich buche einen Flug.', exampleArabic: 'أحجز رحلة.', type: 'verb' },
+        { german: 'buchen', arabic: 'يحجز', example: 'Ich buche einen Flug.', exampleArabic: 'أحجز رحلة.', type: 'verb' },
         { german: 'nächste Woche', arabic: 'الأسبوع القادم', example: 'Nächste Woche fliege ich.', exampleArabic: 'الأسبوع القادم سأطير.', type: 'phrase' },
         { german: 'übermorgen', arabic: 'بعد غد', example: 'Übermorgen kommen sie.', exampleArabic: 'بعد غد سيأتون.', type: 'adverb' },
         { german: 'das Reisebüro', arabic: 'وكالة السفر', gender: 'das', plural: 'Reisebüros', example: 'Im Reisebüro buche ich.', exampleArabic: 'في وكالة السفر أحجز.', type: 'noun' },
@@ -1903,7 +1903,7 @@ export const A2: Level = {
             question: 'أكمل: "Ich gehe ___ Fuß." (مشياً)',
             answer: 'zu',
           },
-          { type: 'multiple-choice', id: 'a2-09-q11', question: 'ما معنى "buchen"؟', options: ['يقرأ', 'يحجز إلكترونياً', 'يدفع', 'يكتب'], answer: 'يحجز إلكترونياً' },
+          { type: 'multiple-choice', id: 'a2-09-q11', question: 'ما معنى "buchen"؟', options: ['يقرأ', 'يحجز', 'يدفع', 'يكتب'], answer: 'يحجز' },
           { type: 'fill-blank', id: 'a2-09-q12', question: 'أكمل: "Wir ___ in Frankfurt um." (نغيّر — umsteigen)', answer: 'steigen', hint: 'فعل قابل للانفصال' },
           { type: 'multiple-choice', id: 'a2-09-q13', question: 'صيغة Futur I تتركّب من:', options: ['haben + Partizip II', 'sein + Partizip II', 'werden + Infinitiv', 'werden + Partizip II'], answer: 'werden + Infinitiv' },
           { type: 'fill-blank', id: 'a2-09-q14', question: 'أكمل: "Übermorgen ___ ich nach Köln." (سأذهب — Präsens مع زمن مستقبلي)', answer: 'fahre', hint: 'fahren مع ich' },
@@ -2138,7 +2138,7 @@ export const A2: Level = {
         title: 'الأمر مع Sie / du + ينصح / يجب',
         content: `عندما تريد أن تعطي نصيحة أو أمراً مباشراً لشخص آخر بالألمانية، كأن تقول لصديقك «اشرب ماء!» أو لطبيب يخاطب مريضه «خذ الدواء!»، تحتاج صيغة خاصة تسمى **Imperativ**، أي صيغة الأمر. هذه الصيغة تتغير حسب الشخص الذي تخاطبه: صديق مقرب du، أم شخص لا تعرفه جيداً أو تحترمه Sie.
 
-مع du، القاعدة الأساسية بسيطة: خذ جذر الفعل بدون -en من المصدر وضعه وحده في أول الجملة بلا أي نهاية: gehen يصبح Geh!، trinken يصبح Trink! لكن انتبه: الأفعال التي تُغيّر حرف العلة في تصريف du بالمضارع، مثل essen حيث نقول du isst، وsprechen حيث نقول du sprichst، تحتفظ بنفس هذا التغيير في صيغة الأمر: Iss! وليس Esse!، وSprich! وليس Spreche! هذا فرق دقيق لكنه مهم جداً ويستحق الحفظ جيداً.
+مع du، القاعدة الأساسية بسيطة: خذ جذر الفعل بدون -en من المصدر وضعه وحده في أول الجملة بلا أي نهاية: gehen يصبح Geh!، trinken يصبح Trink! لكن انتبه: الأفعال التي تُغيّر حرف العلة في تصريف du بالمضارع، التي تغيّر e إلى i أو ie، مثل essen حيث نقول du isst، وsprechen حيث نقول du sprichst، تحتفظ بنفس هذا التغيير في صيغة الأمر: Iss! وليس Esse!، وSprich! وليس Spreche! أما الأفعال التي تغيّر a إلى ä فلا تحافظ على التغيير: du schläfst لكن Schlaf!، و du fährst لكن Fahr! هذا فرق دقيق لكنه مهم جداً ويستحق الحفظ جيداً.
 
 مع Sie، الأمر أسهل بكثير: الفعل يبقى في صيغته الكاملة كما في المضارع، وتضيف Sie مباشرة بعده: Gehen Sie! Trinken Sie! Nehmen Sie die Tabletten!
 
@@ -2585,8 +2585,8 @@ export const A2: Level = {
         ],
         rules: [
           { rule: 'بدون أداة، الصفة تحمل دائماً نهاية الجنس: kalter Tee (شاي بارد), warme Milch (حليب دافئ).', example: 'Ich trinke kalten Tee.', translation: 'أشرب شاياً بارداً.' },
-          { rule: 'في Akkusativ، فقط der المذكّر يجبر الصفة على -en. الباقي يبقى نفسه.', example: 'Ich kaufe den neuen Tisch / die neue Lampe / das neue Auto.', translation: 'أشتري الطاولة الجديدة / المصباح / السيارة.' },
-          { rule: 'kein يتصرّف مثل ein. mein, dein, sein, ihr, unser, euer, Ihr — أيضاً.', example: 'mein neuer Bruder / keine alte Frau', translation: 'أخي الجديد / امرأة عجوز.' },
+          { rule: 'في Akkusativ يتغير المذكّر فقط: der يصبح den، والصفة تأخذ -en. المؤنث والمحايد يحتفظان بـ -e، والجمع يحتفظ بـ -en.', example: 'Ich kaufe den neuen Tisch / die neue Lampe / das neue Auto.', translation: 'أشتري الطاولة الجديدة / المصباح / السيارة.' },
+          { rule: 'kein يتصرّف مثل ein. mein, dein, sein, ihr, unser, euer, Ihr — أيضاً. وفي الجمع، بعد keine و meine تأخذ الصفة -en، مثلما بعد die: meine neuen Schuhe.', example: 'mein neuer Bruder / keine alte Frau', translation: 'أخي الجديد / امرأة عجوز.' },
         ],
         examples: [
           'Der nette Lehrer kommt aus Berlin. — المعلم اللطيف من برلين.',
@@ -2657,7 +2657,7 @@ export const A2: Level = {
           { type: 'multiple-choice', id: 'a2-13-q10', question: 'كلمة kein تتصرّف مثل:', options: ['der', 'die', 'das', 'ein'], answer: 'ein' },
           { type: 'fill-blank', id: 'a2-13-q11', question: 'أكمل: "Die alt___ Häuser sind schön." (جمع، Nom)', answer: 'en', hint: 'بعد die الجمع → -en' },
           { type: 'multiple-choice', id: 'a2-13-q12', question: 'أيّ صفة بدون أداة في Akk-mask؟', options: ['kalt Tee', 'kalter Tee', 'kalten Tee', 'kalte Tee'], answer: 'kalten Tee' },
-          { type: 'fill-blank', id: 'a2-13-q13', question: '"Mein neu___ Auto ist schnell." (مذكر/محايد، Nom)', answer: 'es', hint: 'mein/dein/sein... + neutrum → -es' },
+          { type: 'fill-blank', id: 'a2-13-q13', question: '"Mein neu___ Auto ist schnell." (محايد، Nom)', answer: 'es', hint: 'mein/dein/sein... + neutrum → -es' },
           { type: 'matching', id: 'a2-13-q14', question: 'اربط النهاية بالحالة:', pairs: [
             { left: 'der schöne...', right: '-e' },
             { left: 'einen schönen...', right: '-en' },
@@ -2690,7 +2690,7 @@ Ich habe gestern arbeiten müssen. وليس Ich habe gearbeitet gemusst.
 
 لاحظ الترتيب: haben يأتي في المكان الثاني كالعادة، ثم في نهاية الجملة نجد فعلين متتاليين بصيغة المصدر، الفعل الرئيسي أولاً ثم الفعل الناقص أخيراً. هذا الترتيب المعكوس، حيث الفعل الناقص وهو الأهم منطقياً يأتي أخيراً، يربك كثيراً من المتعلمين لأن العربية لا تعرف شيئاً كهذا: نقول كان يجب أن أعمل فنضع أداة الوجوب في البداية.
 
-الخبر المريح: في الاستعمال اليومي الشفهي، الألمان يتجنبون هذه البنية الثقيلة ويفضّلون الماضي البسيط Präteritum: musste، konnte، wollte، durfte، sollte، mochte. وهو سهل التكوين، جذر الفعل زائد te زائد نهاية الشخص، دون Umlaut في الأفعال التي كانت تحمله في المضارع: kann تصبح konnte، will تصبح wollte. فبدل الجملة الطويلة أعلاه، يكفي أن تقول Ich musste gestern arbeiten، وهذا كافٍ تماماً وهو الأكثر استعمالاً بلا منازع في الحياة اليومية وحتى في الكتابة.
+الخبر المريح: في الاستعمال اليومي الشفهي، الألمان يتجنبون هذه البنية الثقيلة ويفضّلون الماضي البسيط Präteritum: musste، konnte، wollte، durfte، sollte، mochte. وهو سهل التكوين، جذر الفعل زائد te زائد نهاية الشخص، ويختفي الـ Umlaut الموجود في المصدر: können تصبح konnte، و müssen تصبح musste. فبدل الجملة الطويلة أعلاه، يكفي أن تقول Ich musste gestern arbeiten، وهذا كافٍ تماماً وهو الأكثر استعمالاً بلا منازع في الحياة اليومية وحتى في الكتابة.
 
 انتبه لفخ صغير يقع فيه كثيرون: mochte، بمعنى أحببت من mögen، لا علاقة له بـ möchte بمعنى أودّ وهي صيغة تهذيب، رغم التشابه الكبير في الشكل. الأول ماضٍ بسيط والثاني مضارع مهذّب، فلا تستعمل أحدهما مكان الآخر.`,
         tables: [
@@ -2722,8 +2722,8 @@ Ich habe gestern arbeiten müssen. وليس Ich habe gearbeitet gemusst.
         rules: [
           { rule: 'بنية Doppelter Infinitiv: haben + Hauptverb + Modalverb (كلاهما مصدر، الترتيب مهم).', example: 'Ich habe gestern lange arbeiten müssen.', translation: 'كان عليّ العمل لوقت طويل أمس.' },
           { rule: 'الـ Präteritum يضاف -te- + النهاية: konnte, musste, wollte. ich = er/sie/es دائماً.', example: 'Sie konnte gut Deutsch sprechen.', translation: 'كانت تستطيع التحدث بالألمانية جيداً.' },
-          { rule: 'بدون فعل رئيسي، يُصرّف الفعل الناقص بشكل عادي مع haben/sein (نادر).', example: 'Ich habe das gewollt. (أردت ذلك)', translation: 'أردت ذلك.' },
-          { rule: 'mögen في الماضي يصبح mochte (دون umlaut أحياناً) — إيّاك والخلط بـ möchte.', example: 'Als Kind mochte ich keinen Kaffee.', translation: 'حين كنت طفلاً لم أحبّ القهوة.' },
+          { rule: 'بدون فعل رئيسي، يكوّن الفعل الناقص Perfekt عادياً مع haben، وليس مع sein أبداً، وله Partizip II خاص به: gewollt, gekonnt, gemusst.', example: 'Ich habe das gewollt. (أردت ذلك)', translation: 'أردت ذلك.' },
+          { rule: 'mögen في الماضي يصبح mochte، دائماً بدون umlaut — إيّاك والخلط بـ möchte.', example: 'Als Kind mochte ich keinen Kaffee.', translation: 'حين كنت طفلاً لم أحبّ القهوة.' },
         ],
         examples: [
           'Ich musste gestern früh aufstehen. — كان عليّ الاستيقاظ مبكراً أمس.',
@@ -3053,7 +3053,7 @@ würde زائد مصدر الفعل في نهاية الجملة: صيغة عا�
         { german: 'achten auf', arabic: 'ينتبه إلى',         example: 'Achte auf den Verkehr!',           exampleArabic: 'انتبه إلى المرور!',  type: 'verb' },
         { german: 'sich erinnern an', arabic: 'يتذكر',       example: 'Ich erinnere mich an dich.',        exampleArabic: 'أتذكّرك.',          type: 'verb' },
         { german: 'glauben an', arabic: 'يؤمن بـ',           example: 'Ich glaube an dich.',               exampleArabic: 'أنا أؤمن بك.',      type: 'verb' },
-        { german: 'die Sache', arabic: 'الشيء / الموضوع',     example: 'Das ist eine wichtige Sache.',                exampleArabic: 'ما الموضوع؟',       type: 'noun', gender: 'die', plural: 'die Sachen' },
+        { german: 'die Sache', arabic: 'الشيء / الموضوع',     example: 'Das ist eine wichtige Sache.',                exampleArabic: 'هذا أمر مهم.',       type: 'noun', gender: 'die', plural: 'die Sachen' },
         { german: 'das Thema', arabic: 'الموضوع',             example: 'Wir haben ein wichtiges Thema.',   exampleArabic: 'لدينا موضوع مهم.',  type: 'noun', gender: 'das', plural: 'die Themen' },
         { german: 'die Frage', arabic: 'السؤال',              example: 'Eine Frage, bitte.',                exampleArabic: 'سؤال من فضلك.',     type: 'noun', gender: 'die', plural: 'die Fragen' },
         { german: 'die Antwort', arabic: 'الإجابة',            example: 'Was ist die Antwort?',              exampleArabic: 'ما الإجابة؟',       type: 'noun', gender: 'die', plural: 'die Antworten' },

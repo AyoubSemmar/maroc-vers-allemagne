@@ -102,9 +102,10 @@
   box-shadow: 0 0 0 3px color-mix(in oklch, var(--brand) 20%, transparent);
 }
 
-.ec-bac-input { display: flex; align-items: center; gap: 10px; }
-.ec-bac-input .ec-input { flex: 1; }
-.ec-bac-suffix { font-weight: 800; color: var(--ink-mute); font-size: 14px; }
+.ec-marks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; align-items: end; }
+.ec-mark { display: grid; gap: 4px; font-size: 13px; color: var(--ink-mute); }
+.ec-mark .ec-input { width: 100%; }
+.ec-grade { margin: 8px 0 0; font-weight: 700; }
 
 /* Level bar */
 .ec-level-bar {

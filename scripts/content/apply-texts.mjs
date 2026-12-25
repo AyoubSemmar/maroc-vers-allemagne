@@ -4,7 +4,7 @@ import fs from 'node:fs'
 const dir = `scripts/content/${process.argv[2]}`
 const nums = (s) => (s.replace(/[۰-۹]/g, (d) => '۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).match(/\d[\d.,\s\u00a0\u202f٬٫’']*\d|\d/g) || []).map((x) => x.replace(/\D/g, '')).sort().join(' ')
 const en = JSON.parse(fs.readFileSync(`${dir}/en.json`, 'utf8'))
-for (const f of fs.readdirSync(dir)) {
+for (const f of fs.readdirSync(dir).filter((x) => /^[a-z]{2}\.json$/.test(x))) {
   const loc = f.replace('.json', '')
   const patch = JSON.parse(fs.readFileSync(`${dir}/${f}`, 'utf8'))
   const missing = Object.keys(en).filter((k) => !patch[k]?.trim())

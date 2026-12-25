@@ -3,6 +3,7 @@
 import { useLocale, useTranslations } from 'next-intl'
 import { Link } from '@/i18n/navigation'
 import { dirFor, type AppLocale } from '@/i18n/routing'
+import SearchButton from '@/components/search/SearchButton'
 
 // `not-found.tsx` inside [locale] handles both:
 //   - hard 404s (typo URLs that don't match any route)
@@ -63,6 +64,7 @@ export default function LocaleNotFound() {
         <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: 'var(--ink-soft)', maxWidth: 460 }}>
           {subtitle}
         </p>
+        <SearchButton />
         <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', justifyContent: 'center', marginTop: 8 }}>
           <Link
             href="/"
@@ -76,7 +78,7 @@ export default function LocaleNotFound() {
               textDecoration: 'none',
             }}
           >
-            ← {homeCta}
+            {homeCta}
           </Link>
           <Link
             href="/articles"
