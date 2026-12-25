@@ -31,7 +31,7 @@ Status: ✅ live · 🟡 done, not live · ⬜ open · 👤 needs the owner
 |---|---|---|
 | 16 | Rebuild tax refund and net salary | ✅ |
 | 17 | Translate 11 tools: tr, then fa, ru, es | ✅ |
-| 18 | Measure tool use, one clear next step. Counting starts once `db/migrations/2026-12-25_c_tool-events.sql` has been run in Supabase (needs the owner to sign in) | 🟡 👤 sign-in |
+| 18 | Measure tool use, one clear next step. Counting runs since 2026-12-25 | ✅ |
 | 19 | CV PDF from real text | ✅ |
 | 20 | Merge city comparison + living cost, eligibility + timeline | ✅ |
 | 21 | Blue Card salary check | ✅ |
