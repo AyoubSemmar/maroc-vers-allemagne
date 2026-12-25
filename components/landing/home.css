@@ -33,11 +33,11 @@
 .home-tools li a:hover strong { color: var(--brand); }
 
 .home .home-guides { background: var(--bg-warm); }
-.home-guides ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-.home-guides li a { display: grid; gap: 12px; color: var(--ink); text-decoration: none; }
-.home-guides img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; background: var(--line); }
-.home-guides li strong { display: block; margin-top: 2px; font-size: 17px; }
-.home-guides li a:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+.home-guides ul, .home-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.home-guides li a, .home-cards li a { display: grid; gap: 12px; color: var(--ink); text-decoration: none; }
+.home-guides img, .home-cards img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; background: var(--line); }
+.home-guides li strong, .home-cards strong { display: block; margin-top: 2px; font-size: 17px; }
+.home-guides li a:hover strong, .home-cards a:hover strong { text-decoration: underline; text-underline-offset: 3px; }
 
 .home-who p { max-width: 68ch; margin: 12px 0 14px; font-size: 17px; line-height: 1.65; }
 
@@ -51,13 +51,27 @@
   .home-goals a { padding: 12px 14px; gap: 14px; }
   .home-goals strong { font-size: 17px; }
   .home-tools ul { grid-template-columns: 1fr; }
-  .home-guides ul { grid-template-columns: 1fr; gap: 16px; }
-  .home-guides li a { grid-template-columns: 112px 1fr; align-items: start; }
-  .home-guides img { aspect-ratio: 4 / 3; border-radius: 10px; }
-  .home-guides li strong { font-size: 16px; }
+  .home-guides ul, .home-cards { grid-template-columns: 1fr; gap: 16px; }
+  .home-guides li a, .home-cards li a { grid-template-columns: 112px 1fr; align-items: start; }
+  .home-guides img, .home-cards img { aspect-ratio: 4 / 3; border-radius: 10px; }
+  .home-guides li strong, .home-cards strong { font-size: 16px; }
 }
 .home .newsletter small { color: inherit; }
 @media (max-width: 640px) {
   .home .newsletter { padding: 32px 20px; }
   .home .newsletter-form { flex-direction: column; align-items: stretch; }
 }
+
+/* Topic pages (/jobs, /visa, /banking, /simcards, /housing) */
+.topic { padding: 28px 0 56px; }
+.topic h1 { margin: 14px 0 0; font-size: clamp(30px, 4.4vw, 50px); font-weight: 900; line-height: 1.15; letter-spacing: -0.02em; }
+.topic .home-tools { margin-top: 44px; }
+.topic .home-tools ul { margin-top: 16px; }
+.topic-guides { margin-top: 48px; }
+.topic-guides .home-cards { margin: 18px 0 28px; }
+.topic-list { padding: 28px 0 0 !important; }
+.topic-list ul { margin-top: 10px; columns: 2; column-gap: 40px; }
+.topic-list li { break-inside: avoid; border-bottom: 1px solid var(--line); }
+.topic-list li a { display: block; padding: 11px 2px; font-size: 16px; line-height: 1.45; color: var(--ink); text-decoration: none; }
+.topic-list li a:hover { color: var(--brand); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 760px) { .topic-list ul { columns: 1; } }

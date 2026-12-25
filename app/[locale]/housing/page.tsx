@@ -2,8 +2,11 @@ import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 import StaticPage, { Section, SectionText, SectionList } from '@/components/StaticPage'
 import { Link } from '@/i18n/navigation'
+import { TopicGuides } from '@/components/topics/TopicHub'
 import type { AppLocale } from '@/i18n/routing'
 import { buildLocaleMetadata } from '@/lib/seo/buildLocaleMetadata'
+
+export const revalidate = 86400
 
 type Props = { params: Promise<{ locale: AppLocale }> }
 
@@ -60,7 +63,8 @@ const META: Partial<Record<AppLocale, { title: string; desc: string }>> = {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params
-  const m = META[locale] ?? META.fr!
+  const t = await getTranslations({ locale, namespace: 'static.housing' })
+  const m = META[locale] ?? { title: t('title'), desc: t('subtitle') }
   return buildLocaleMetadata({ locale, path: '/housing', title: m.title, description: m.desc })
 }
 
@@ -95,6 +99,7 @@ export default async function HousingPage({ params }: Props) {
       <Section heading={t('s6_h')}>
         <SectionText>{t('s6_b')}</SectionText>
       </Section>
+      <TopicGuides locale={locale} topic="housing" />
     </StaticPage>
   )
 }
