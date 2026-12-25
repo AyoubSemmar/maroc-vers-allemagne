@@ -1,0 +1,5 @@
+// node scripts/content/course/pull-homework.cjs <out.json> : published homework (tasks only, no student data), 20 rows at a time
+const fs=require('fs');const env=Object.fromEntries(fs.readFileSync('.env.local','utf8').split(/\r?\n/).filter(l=>l.includes('=')).map(l=>{const i=l.indexOf('=');return[l.slice(0,i).trim(),l.slice(i+1).trim().replace(/^["']|["']$/g,'')]}));
+const sb=require('@supabase/supabase-js').createClient(env.NEXT_PUBLIC_SUPABASE_URL,env.SUPABASE_SERVICE_ROLE_KEY,{auth:{persistSession:false}});
+(async()=>{const{count,error}=await sb.from('assignments').select('id',{count:'exact',head:true});if(error)throw error;const all=[];for(let i=0;i<count;i+=20){const{data,error:e}=await sb.from('assignments').select('*').order('id').range(i,i+19);if(e)throw e;all.push(...data);await new Promise(r=>setTimeout(r,200))}
+fs.writeFileSync(process.argv[2],JSON.stringify(all));console.log(count,Object.entries(all[0]).map(([k,v])=>k+':'+(typeof v==='object'&&v?JSON.stringify(v).length:String(v).slice(0,40))).join(' | '))})();

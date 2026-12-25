@@ -11,6 +11,11 @@ import { isRight } from '@/lib/learn-german/checkAnswer'
 import DragDropExercise from '@/components/learn-german/DragDropExercise'
 import MatchingExercise from '@/components/learn-german/MatchingExercise'
 import SpeakingExercise from '@/components/learn-german/SpeakingExercise'
+import FirstSteps from '@/components/learn-german/FirstSteps'
+import WarmUp from '@/components/learn-german/WarmUp'
+import type { WarmUpQuestion } from '@/lib/learn-german/warmUp'
+import { coreWords } from '@/lib/learn-german/coreWords'
+import { addLesson } from '@/lib/learn-german/wordBox'
 import LessonSkills, { useLessonDevoirs } from '@/components/learn-german/LessonSkills'
 import LiveClassesCta from '@/components/classes/LiveClassesCta'
 import Icon, { type IconName } from '@/components/ui/Icon'
@@ -94,7 +99,7 @@ const TABLE_HEADER_COLORS: Record<string, string> = {
   Sie: 'bg-red-700 text-white',
 }
 
-function GrammarTableRenderer({ table }: { table: GrammarTable }) {
+function GrammarTableRenderer({ table, sound }: { table: GrammarTable; sound?: (string | null)[] }) {
   return (
     <div className="my-4">
       {table.title && (
@@ -113,6 +118,7 @@ function GrammarTableRenderer({ table }: { table: GrammarTable }) {
                   {h}
                 </th>
               ))}
+              {sound && <th className="bg-gray-700 border-b border-white/20" />}
             </tr>
           </thead>
           <tbody>
@@ -131,6 +137,7 @@ function GrammarTableRenderer({ table }: { table: GrammarTable }) {
                     <BidiText text={cell} />
                   </td>
                 ))}
+                {sound && <td className="px-2 py-1.5 border-b border-gray-100">{sound[ri] && <AudioButton text={sound[ri]!} size="sm" whole />}</td>}
               </tr>
             ))}
           </tbody>
@@ -144,13 +151,11 @@ function GrammarTableRenderer({ table }: { table: GrammarTable }) {
 }
 
 function VocabCard({ item, typeLabel }: { item: VocabItem; typeLabel: (t: string) => string }) {
-  const [flipped, setFlipped] = useState(false)
   const g = item.gender ? GENDER_STYLES[item.gender] : null
 
   return (
     <div
-      className="bg-white rounded-2xl border border-gray-200 p-4 hover:shadow-md transition-all cursor-pointer group"
-      onClick={() => setFlipped(!flipped)}
+      className="bg-white rounded-2xl border border-gray-200 p-4"
     >
       <div className="flex items-start justify-between gap-3">
         <div className="flex-1 min-w-0">
@@ -173,7 +178,7 @@ function VocabCard({ item, typeLabel }: { item: VocabItem; typeLabel: (t: string
             <span className="text-xs text-gray-400 mt-0.5 block">{typeLabel(item.type)}</span>
           )}
 
-          <div className={`mt-2 transition-all ${flipped ? 'opacity-100' : 'opacity-0 group-hover:opacity-100'}`}>
+          <div className="mt-2">
             <span className="text-green-700 font-medium">{item.arabic}</span>
           </div>
 
@@ -190,13 +195,6 @@ function VocabCard({ item, typeLabel }: { item: VocabItem; typeLabel: (t: string
           )}
         </div>
 
-        {!flipped && (
-          <div className="shrink-0 text-gray-300 group-hover:text-green-400 transition-colors text-xs mt-1">
-            <svg viewBox="0 0 20 20" fill="currentColor" className="w-4 h-4">
-              <path d="M8 5a1 1 0 100 2h5.586l-1.293 1.293a1 1 0 001.414 1.414l3-3a1 1 0 000-1.414l-3-3a1 1 0 10-1.414 1.414L13.586 5H8zM12 15a1 1 0 100-2H6.414l1.293-1.293a1 1 0 10-1.414-1.414l-3 3a1 1 0 000 1.414l3 3a1 1 0 001.414-1.414L6.414 15H12z" />
-            </svg>
-          </div>
-        )}
       </div>
     </div>
   )
@@ -206,13 +204,19 @@ export default function LessonClient({
   lesson,
   level,
   nextLesson,
+  warmUp,
+  tableSound,
 }: {
   lesson: Lesson
   /** Only these fields: the full level would send every lesson with the page. */
   level: Pick<Level, 'id' | 'color'>
-  nextLesson: Pick<Lesson, 'id' | 'title'> | null
+  nextLesson: (Pick<Lesson, 'id' | 'title'> & { questions: number }) | null
+  warmUp: WarmUpQuestion[]
+  /** What to read aloud for each row of each grammar table. */
+  tableSound?: (string | null)[][]
 }) {
   const t = useTranslations('learnGerman.lesson')
+  const tl = useTranslations('learnGerman')
   const tData = useTranslations('learnGerman.data')
   const lessonTitle = (() => { try { return tData(`lessons.${lesson.id}` as any) } catch { return lesson.title } })()
   const nextLessonTitle = nextLesson ? (() => { try { return tData(`lessons.${nextLesson.id}` as any) } catch { return nextLesson.title } })() : ''
@@ -226,6 +230,10 @@ export default function LessonClient({
   const [attempt, setAttempt] = useState(1)
   const exercisesRef = useRef<HTMLDivElement>(null)
   const [submitted, setSubmitted] = useState(false)
+  // Long exercise sets come in two halves, each corrected on its own.
+  const [part, setPart] = useState<1 | 2>(1)
+  const [firstDone, setFirstDone] = useState(false)
+  const [allWords, setAllWords] = useState(false)
   const [vocabSearch, setVocabSearch] = useState('')
   const { completeLesson, saveLessonScore, isAdmin, isAuthed } = useProgress(level.id)
 
@@ -305,11 +313,33 @@ export default function LessonClient({
   ]
 
   const questions = lesson.exercise.questions
+  const half = questions.length > 12 ? Math.ceil(questions.length / 2) : 0
+  const offset = half && part === 2 ? half : 0
+  const shown = half ? questions.slice(offset, part === 1 ? half : undefined) : questions
+  const core = coreWords(lesson)
+  const partKey = `gg-part-${lesson.id}`
 
-  function calculateScore() {
+  // Whoever stopped after the first half goes on with the second.
+  useEffect(() => {
+    if (!half) return
+    try {
+      const saved = JSON.parse(localStorage.getItem(partKey) || 'null')
+      if (!saved) return
+      setAnswers(saved.answers ?? {}); setMatchingResults(saved.matching ?? {}); setSpoken(saved.spoken ?? {})
+      setFirstDone(true); setPart(2)
+    } catch { /* noop */ }
+  }, [half, partKey])
+
+  function checkFirstHalf() {
+    setFirstDone(true)
+    addLesson(lesson.id)
+    try { localStorage.setItem(partKey, JSON.stringify({ answers, matching: matchingResults, spoken })) } catch { /* noop */ }
+  }
+
+  function calculateScore(list = questions) {
     let correct = 0
     let skipped = 0
-    for (const q of questions) {
+    for (const q of list) {
       if (q.type === 'matching') {
         if (matchingResults[q.id]) correct++
       } else if (q.type === 'speaking') {
@@ -319,13 +349,14 @@ export default function LessonClient({
         if (isRight(answers[q.id] ?? '', q)) correct++
       }
     }
-    return Math.round((correct / Math.max(1, questions.length - skipped)) * 100)
+    const total = Math.max(1, list.length - skipped)
+    return { correct, total, percent: Math.round((correct / total) * 100) }
   }
 
-  const score = submitted ? calculateScore() : null
+  const score = submitted ? calculateScore().percent : null
 
   function handleAnswer(questionId: string, value: string) {
-    if (submitted) return
+    if (submitted || (firstDone && questions.findIndex((q) => q.id === questionId) < half)) return
     setAnswers(prev => ({ ...prev, [questionId]: value }))
   }
 
@@ -336,19 +367,23 @@ export default function LessonClient({
   function handleSubmit() {
     const nonMatchingNonSpeaking = questions.filter(q => q.type !== 'matching' && q.type !== 'speaking')
     if (nonMatchingNonSpeaking.some(q => !answers[q.id])) return
-    const s = calculateScore()
+    const s = calculateScore().percent
     setSubmitted(true)
+    addLesson(lesson.id)
+    try { localStorage.removeItem(partKey) } catch { /* noop */ }
     saveLessonScore(lesson.id, s)
     if (s >= 70 || isAdmin) completeLesson(lesson.id, nextLesson?.id ?? null)
   }
 
-  const answeredCount = questions.filter(q => {
+  const isAnswered = (q: (typeof questions)[number]) => {
     if (q.type === 'matching') return matchingResults[q.id] !== undefined
     if (q.type === 'speaking') return true
     return !!answers[q.id]
-  }).length
+  }
+  const answeredCount = questions.filter(isAnswered).length
+  const partReady = shown.every((q) => isAnswered(q) || q.type === 'matching')
 
-  const filteredVocab = lesson.vocabulary.filter(v =>
+  const filteredVocab = (allWords || vocabSearch ? lesson.vocabulary : core).filter(v =>
     !vocabSearch || v.german.toLowerCase().includes(vocabSearch.toLowerCase()) ||
     v.arabic.includes(vocabSearch)
   )
@@ -360,6 +395,8 @@ export default function LessonClient({
     if (type === 'matching')        return t('exerciseCard.types.match')
     return t('exerciseCard.types.speak')
   }
+
+  const done = submitted
 
   return (
     <div className="min-h-screen bg-gray-50" dir={dirFor(locale)}>
@@ -427,6 +464,10 @@ export default function LessonClient({
         {tab === 'grammar' && (
           <div className="flex flex-col gap-6">
 
+            {lesson.id === 'a1-00' && <FirstSteps lessonId={lesson.id} nextHref={nextLesson && lessonHref(nextLesson.id)} />}
+            {warmUp.length > 0 && <WarmUp items={warmUp} />}
+            <span id="letters" className="scroll-mt-24 -mb-6" />
+
             <div className={`rounded-2xl p-5 ${level.color} bg-opacity-10 border border-opacity-20`}
               style={{ backgroundColor: 'var(--tw-bg-opacity)' }}>
               <div className="flex items-center gap-3">
@@ -453,7 +494,7 @@ export default function LessonClient({
                   {t('grammarCard.tables')}
                 </h3>
                 {lesson.grammar.tables.map((table, i) => (
-                  <GrammarTableRenderer key={i} table={table} />
+                  <GrammarTableRenderer key={i} table={table} sound={tableSound?.[i]?.some(Boolean) ? tableSound[i] : undefined} />
                 ))}
               </div>
             )}
@@ -530,7 +571,7 @@ export default function LessonClient({
             <div className="flex items-center justify-between gap-3 flex-wrap">
               <div>
                 <h2 className="text-lg font-bold text-gray-900">{t('vocabCard.heading')}</h2>
-                <p className="text-xs text-gray-400">{t('vocabCard.sub', { n: lesson.vocabulary.length })}</p>
+                <p className="text-xs text-gray-500">{allWords || core.length === lesson.vocabulary.length ? t('vocabCard.sub', { n: lesson.vocabulary.length }) : tl('words.core')}</p>
               </div>
               <input
                 type="text"
@@ -555,6 +596,12 @@ export default function LessonClient({
                 <VocabCard key={i} item={item} typeLabel={typeLabel} />
               ))}
             </div>
+
+            {!vocabSearch && core.length < lesson.vocabulary.length && (
+              <button type="button" onClick={() => setAllWords(!allWords)} className="self-center rounded-full border-2 border-gray-200 bg-white px-6 py-2.5 text-sm font-semibold text-gray-700 hover:border-green-400">
+                {allWords ? tl('words.less') : tl('words.more', { n: lesson.vocabulary.length - core.length })}
+              </button>
+            )}
 
             {filteredVocab.length === 0 && (
               <p className="text-center text-gray-400 py-8">{t('vocabCard.noResults')}</p>
@@ -587,7 +634,23 @@ export default function LessonClient({
               </div>
             </div>
 
-            {questions.map((q, i) => {
+            {half > 0 && (
+              <div className="flex gap-2">
+                {([1, 2] as const).map((p) => (
+                  <button
+                    key={p} type="button" disabled={p === 2 && !firstDone && !submitted} aria-pressed={part === p}
+                    onClick={() => setPart(p)}
+                    className={`rounded-full px-5 py-2.5 text-sm font-semibold disabled:opacity-50 ${part === p ? 'bg-green-700 text-white' : 'bg-gray-100 text-gray-700'}`}
+                  >
+                    {tl('parts.part', { n: p })}
+                  </button>
+                ))}
+              </div>
+            )}
+
+            {shown.map((q, k) => {
+              const i = offset + k
+              const submitted = done || (firstDone && i < half)
               const selected = answers[q.id] ?? ''
               const isCorrect = submitted && q.type !== 'matching' && q.type !== 'speaking' &&
                 isRight(selected, q)
@@ -715,7 +778,31 @@ export default function LessonClient({
               )
             })}
 
-            {!submitted ? (
+            {half > 0 && part === 1 && !submitted && (firstDone ? (
+              <div className="rounded-3xl p-8 text-center border-2 bg-green-50 border-green-200">
+                <p className="text-xl font-bold text-green-800">{tl('parts.half', { right: calculateScore(shown).correct, total: calculateScore(shown).total })}</p>
+                <p className="text-gray-700 text-sm mt-2 mb-5">{tl('parts.pause')}</p>
+                <button
+                  type="button"
+                  onClick={() => { setPart(2); exercisesRef.current?.scrollIntoView({ behavior: 'smooth' }) }}
+                  className="bg-green-700 text-white px-6 py-3 rounded-full text-sm font-semibold hover:bg-green-800"
+                >
+                  {tl('parts.go')}
+                </button>
+              </div>
+            ) : (
+              <>
+                <button
+                  type="button" onClick={checkFirstHalf} disabled={!partReady}
+                  className="w-full bg-green-700 text-white rounded-2xl py-4 font-semibold hover:bg-green-800 disabled:opacity-40 disabled:cursor-not-allowed"
+                >
+                  {tl('parts.check')}
+                </button>
+                {!partReady && <p className="text-center text-sm text-gray-500 -mt-3">{tl('parts.missing')}</p>}
+              </>
+            ))}
+
+            {half > 0 && part === 1 && !submitted ? null : !submitted ? (
               <button
                 onClick={handleSubmit}
                 disabled={answeredCount < questions.filter(q => q.type !== 'matching' && q.type !== 'speaking').length}
@@ -747,6 +834,11 @@ export default function LessonClient({
                    score! >= 70 ? t('exerciseCard.scorePass') :
                    t('exerciseCard.scoreRetry')}
                 </p>
+
+                {nextLesson && score! >= 70 && (
+                  <p className="text-gray-600 text-sm mt-3">{tl('end.next', { min: nextLesson.questions > 12 ? 15 : 8 })}</p>
+                )}
+                <p className="text-gray-600 text-sm mt-1">{tl('end.tomorrow')} <Link href="/learn-german#words" className="font-semibold text-green-700 underline">{tl('daily.open')}</Link></p>
 
                 <div className="flex flex-wrap gap-3 justify-center mt-5">
                   {devoirsState.devoirs.length > 0 && (
@@ -790,6 +882,7 @@ export default function LessonClient({
                   <button
                     onClick={() => {
                       setSubmitted(false); setAnswers({}); setMatchingResults({}); setSpoken({}); setAttempt((n) => n + 1)
+                      setFirstDone(false); setPart(1)
                       exercisesRef.current?.scrollIntoView({ behavior: 'smooth' })
                     }}
                     className={`px-6 py-2.5 rounded-full text-sm font-semibold

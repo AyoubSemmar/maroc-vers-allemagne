@@ -18,7 +18,7 @@ for (const f of fs.readdirSync(dir)) {
   for (const [k, v] of Object.entries(patch)) {
     if (nums(v) !== nums(en[k])) console.warn(`${loc} ${k}: numbers "${nums(v)}" vs "${nums(en[k])}"`)
     const p = k.split('.'); const last = p.pop()
-    p.reduce((o, x) => o[x], m)[last] = v
+    p.reduce((o, x) => (o[x] ??= {}), m)[last] = v
   }
   fs.writeFileSync(file, ser(m))
 }

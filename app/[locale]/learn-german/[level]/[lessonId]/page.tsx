@@ -4,6 +4,8 @@ import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import type { AppLocale } from '@/i18n/routing'
 import { buildLocaleMetadata } from '@/lib/seo/buildLocaleMetadata'
+import { warmUpFor } from '@/lib/learn-german/warmUp'
+import tableSound from '@/lib/german-data/table-sound.json'
 import LessonClient from './LessonClient'
 
 // Every lesson × locale used to render with the site-default <title> and
@@ -58,7 +60,9 @@ export default async function LessonPage({
         <LessonClient
           lesson={lesson}
           level={{ id: level.id, color: level.color }}
-          nextLesson={nextLesson && { id: nextLesson.id, title: nextLesson.title }}
+          nextLesson={nextLesson && { id: nextLesson.id, title: nextLesson.title, questions: nextLesson.exercise.questions.length }}
+          warmUp={warmUpFor(lessonId, locale)}
+          tableSound={(tableSound as Record<string, (string | null)[][]>)[lessonId]}
         />
       </div>
     </div>

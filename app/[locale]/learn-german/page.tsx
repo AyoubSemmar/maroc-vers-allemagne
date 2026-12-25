@@ -6,6 +6,7 @@ import LevelsGrid from '@/components/learn-german/LevelsGrid'
 import MyCourseEntry from '@/components/learn-german/MyCourseEntry'
 import LiveClassesCta from '@/components/classes/LiveClassesCta'
 import ExamPrepCTA from '@/components/learn-german/ExamPrepCTA'
+import DailyWords from '@/components/learn-german/DailyWords'
 import { buildLocaleMetadata } from '@/lib/seo/buildLocaleMetadata'
 import JsonLd from '@/components/seo/JsonLd'
 import ToolSeoSection from '@/components/seo/ToolSeoSection'
@@ -130,6 +131,7 @@ export default async function LearnGermanPage({ params }: { params: Promise<{ lo
       <div className="lg-body wrap">
         {/* Signed-in students: jump straight to their graded course dashboard */}
         <MyCourseEntry />
+        <DailyWords />
 
         {/* Live classes CTA — self-gates: admins always see it (pre-launch
             preview); the public only sees it after launch + in Morocco. */}
