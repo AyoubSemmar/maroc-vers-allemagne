@@ -18,6 +18,7 @@ import {
   type StudiumGoal,
 } from '@/lib/eligibilityCheckerData'
 import { COUNTRIES, COUNTRY_ORDER, type CountryKey } from '@/lib/documentChecklistData'
+import TimelineStep from './TimelineStep'
 import './eligibility-checker.css'
 
 const PATHS: PathKey[] = ['ausbildung', 'studium']
@@ -309,6 +310,14 @@ export default function EligibilityChecker({ locale }: { locale: AppLocale }) {
             </ul>
           </section>
         )}
+
+        <TimelineStep
+          locale={locale}
+          path={path}
+          level={germanLevel}
+          placeSecured={path === 'ausbildung' ? hasContract : hasAdmission}
+          english={path === 'studium' && englishTaughtProgram}
+        />
 
         {/* CTA */}
         {CONSULTATIONS_ENABLED && (

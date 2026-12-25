@@ -1,12 +1,11 @@
 // Germany Migration Timeline Calculator — pure logic + lookup tables.
-// All values are months. Sources: DAAD pre-arrival guide, BAMF visa
-// processing averages 2025, ZAB recognition timelines, plus the
-// goausbildung playbook for Vorab approval.
+// All values are months. Visa: embassies publish between two weeks and three
+// months of processing (checked December 2026); the wait for an appointment
+// comes on top. A prior approval shortens the processing.
 
 export type PathKey = 'ausbildung' | 'studium'
 export type LevelKey = 'A0' | 'A1' | 'A2' | 'B1' | 'B2'
 export type IntensityKey = 'slow' | 'normal' | 'intensive'
-export type EducationKey = 'bac' | 'university' | 'other'
 
 export const LEVEL_ORDER: LevelKey[] = ['A0', 'A1', 'A2', 'B1', 'B2']
 
@@ -37,9 +36,12 @@ export type CalcInput = {
   path: PathKey
   currentLevel: LevelKey
   intensity: IntensityKey
-  education: EducationKey
   /** Only meaningful when path === 'ausbildung'. */
   vorab?: boolean
+  /** Contract signed or admission received: nothing left to apply for. */
+  placeSecured?: boolean
+  /** Programme taught in English: no German course before the visa. */
+  noGermanNeeded?: boolean
 }
 
 export type Phase = {
@@ -54,8 +56,6 @@ export type CalcResult = {
   totalFast: number
   totalAverage: number
   totalSlow: number
-  insights: string[]
-  tips: string[]
 }
 
 function germanLearningMonths(current: LevelKey, target: LevelKey, intensity: IntensityKey): Range {
@@ -74,23 +74,25 @@ function germanLearningMonths(current: LevelKey, target: LevelKey, intensity: In
 
 export function calculate(input: CalcInput): CalcResult {
   const target = TARGET_LEVEL[input.path]
-  const german = germanLearningMonths(input.currentLevel, target, input.intensity)
+  const german = input.noGermanNeeded ? r(0, 0) : germanLearningMonths(input.currentLevel, target, input.intensity)
 
   let application: Range, visa: Range, relocation: Range
   if (input.path === 'ausbildung') {
     application = r(2, 6)
-    visa = input.vorab ? r(2, 3) : r(6, 10)
+    visa = input.vorab ? r(1, 2) : r(2, 6)
     relocation = r(1, 2)
   } else {
     application = r(4, 8)
-    visa = r(6, 10)
+    visa = r(2, 6)
     relocation = r(1, 2)
   }
+
+  if (input.placeSecured) application = r(0, 0)
 
   const phases: Phase[] = [
     { key: 'german',      range: german,      detail: `${input.currentLevel} → ${target}` },
     { key: 'application', range: application },
-    { key: 'visa',        range: visa, detail: input.path === 'ausbildung' ? (input.vorab ? 'Vorab ✓' : 'Without Vorab') : undefined },
+    { key: 'visa',        range: visa, },
     { key: 'relocation',  range: relocation },
   ]
 
@@ -98,30 +100,7 @@ export function calculate(input: CalcInput): CalcResult {
   const totalSlow = phases.reduce((s, p) => s + p.range.max, 0)
   const totalAverage = phases.reduce((s, p) => s + p.range.avg, 0)
 
-  // ── Insights & tips ────────────────────────────────────────
-  const insights: string[] = []
-  const tips: string[] = []
-
-  if (LEVEL_ORDER.indexOf(input.currentLevel) <= LEVEL_ORDER.indexOf('A1')) {
-    insights.push('lowGerman')
-    tips.push('intensiveCourse')
-  }
-  if (input.path === 'ausbildung' && !input.vorab) {
-    insights.push('noVorab')
-    tips.push('getVorab')
-  }
-  if (input.intensity === 'slow') {
-    insights.push('slowPace')
-    tips.push('switchPace')
-  }
-  if (input.path === 'studium') {
-    insights.push('studyDocs')
-    tips.push('uniAssistEarly')
-  }
-  // Always-on universal tips
-  tips.push('startDocs')
-
-  return { phases, totalFast, totalAverage, totalSlow, insights, tips }
+  return { phases, totalFast, totalAverage, totalSlow }
 }
 
 // Pretty-print months as "X.Y" with at most 1 decimal, dropping trailing .0.

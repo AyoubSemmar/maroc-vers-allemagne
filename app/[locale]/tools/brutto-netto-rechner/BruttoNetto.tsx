@@ -201,7 +201,7 @@ export default function BruttoNetto({ locale }: { locale: AppLocale }) {
         </div>
 
         <div className="flex gap-2 flex-wrap mt-6">
-          <Link href="/tools/city-comparator" className="rounded-lg border border-green-600 text-green-700 hover:bg-green-50 text-xs font-semibold px-4 py-2 bg-white">{t(S.ctaCompare)}</Link>
+          <Link href="/tools/living-cost-calculator" className="rounded-lg border border-green-600 text-green-700 hover:bg-green-50 text-xs font-semibold px-4 py-2 bg-white">{t(S.ctaCompare)}</Link>
           <Link href="/tools/tax-refund-calculator" className="rounded-lg border border-green-600 text-green-700 hover:bg-green-50 text-xs font-semibold px-4 py-2 bg-white">{t(S.ctaRefund)}</Link>
         </div>
         <p className="text-xs text-gray-400 mt-6">{t(S.disclaimer)}</p>

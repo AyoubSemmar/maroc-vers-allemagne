@@ -94,7 +94,7 @@ export default function TemplateCompact({ data }: { data: CVData }) {
               {data.languages.map((l, i) => (
                 <div key={i} style={styles.langRow}>
                   <span>{l.language}</span>
-                  <span style={styles.langBadge}>{l.level}</span>
+                  <span style={styles.langBadge}>{(l.level === 'Native' ? 'Muttersprache' : l.level)}</span>
                 </div>
               ))}
             </section>
@@ -149,7 +149,7 @@ const styles: Record<string, React.CSSProperties> = {
   entryHead: { display: 'flex', justifyContent: 'space-between', gap: 6 },
   sub: { color: '#666', fontSize: 10, fontStyle: 'italic' },
   date: { fontSize: 9.5, color: '#888', whiteSpace: 'nowrap' },
-  bullets: { margin: '3px 0 0 14px', padding: 0, fontSize: 10 },
+  bullets: { listStyle: 'disc', margin: '3px 0 0 14px', padding: 0, fontSize: 10 },
   tagRow: { display: 'flex', flexWrap: 'wrap', gap: 4 },
   tag: { background: '#fee2e2', color: '#991b1b', padding: '2px 8px', borderRadius: 8, fontSize: 10, fontWeight: 500 },
   langRow: { display: 'flex', justifyContent: 'space-between', margin: '3px 0', fontSize: 10.5 },

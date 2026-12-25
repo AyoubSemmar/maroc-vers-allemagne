@@ -237,9 +237,6 @@ export default function RihlaNav() {
                 <Link href="/tools/eligibility-checker" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
                   {tTools('eligibilityChecker.name')}
                 </Link>
-                <Link href="/tools/migration-timeline" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
-                  {tTools('migrationTimeline.name')}
-                </Link>
                 <Link href="/tools/document-checklist" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
                   {tTools('documentChecklist.name')}
                 </Link>
@@ -257,9 +254,6 @@ export default function RihlaNav() {
                 </Link>
                 <Link href="/tools/anerkennung-wizard" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
                   {tTools('anerkennung.name')}
-                </Link>
-                <Link href="/tools/city-comparator" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
-                  {tTools('cityComparator.name')}
                 </Link>
                 <Link href="/tools/german-grade-calculator" role="menuitem" className="tools-dd-item" onClick={() => setToolsMenuOpen(false)}>
                   {tTools('gradeConverter.name')}

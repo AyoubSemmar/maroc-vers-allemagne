@@ -165,7 +165,7 @@ export default function AnschreibenClient() {
 
         {result && (
           <div className="ansch-preview-col" id="ansch-result" style={{ marginTop: 20 }}>
-            <AnschreibenPreview letter={result} fullName="" position="" />
+            <AnschreibenPreview letter={result} />
             <div style={{ textAlign: 'center', marginTop: 12 }}>
               <button type="button" className="ansch-btn-ghost" onClick={() => { setResult(''); setLetterText(''); setFile(null); window.scrollTo({ top: 0, behavior: 'smooth' }) }}>
                 ← {t('simple.startOver')}

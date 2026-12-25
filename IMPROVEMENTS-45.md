@@ -32,8 +32,8 @@ Status: ✅ live · 🟡 done, not live · ⬜ open · 👤 needs the owner
 | 16 | Rebuild tax refund and net salary | 🟡 |
 | 17 | Translate 11 tools: tr, then fa, ru, es | 🟡 |
 | 18 | Measure tool use, one clear next step | 🟡 |
-| 19 | CV PDF from real text | ⬜ |
-| 20 | Merge city comparison + living cost, eligibility + timeline | ⬜ |
+| 19 | CV PDF from real text | 🟡 |
+| 20 | Merge city comparison + living cost, eligibility + timeline | 🟡 |
 | 21 | Blue Card salary check | ⬜ |
 | 22 | Residence and citizenship date calculator | ⬜ |
 | 23 | Visa interview practice | ⬜ |

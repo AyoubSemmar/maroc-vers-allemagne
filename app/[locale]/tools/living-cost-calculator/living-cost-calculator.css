@@ -595,3 +595,10 @@
   .lcc-pill-label { font-size: 11.5px; }
   .lcc-pill-sub { font-size: 10px; }
 }
+
+/* Two cities side by side */
+.lcc-compare { width: 100%; margin-top: 16px; border-collapse: collapse; font-size: 14px; }
+.lcc-compare th, .lcc-compare td { padding: 9px 6px; border-bottom: 1px solid var(--line); text-align: end; }
+.lcc-compare th[scope='row'], .lcc-compare td:first-child { text-align: start; font-weight: 600; color: var(--ink-soft); }
+.lcc-compare-total th, .lcc-compare-total td { font-weight: 800; color: var(--ink) !important; border-bottom: 0; }
+.lcc-compare-verdict { margin: 12px 0 0; font-size: 14px; font-weight: 700; line-height: 1.6; }

@@ -95,7 +95,7 @@ export default function TemplateDark({ data }: { data: CVData }) {
               <h3 style={styles.h3}>Sprachen</h3>
               {data.languages.map((l, i) => (
                 <div key={i} style={styles.sideItem}>
-                  {l.language} — <span style={{ color: ACCENT }}>{l.level}</span>
+                  {l.language} — <span style={{ color: ACCENT }}>{(l.level === 'Native' ? 'Muttersprache' : l.level)}</span>
                 </div>
               ))}
             </section>
@@ -154,7 +154,7 @@ const styles: Record<string, React.CSSProperties> = {
   entryHead: { display: 'flex', justifyContent: 'space-between', gap: 8 },
   sub: { color: '#a1a1aa', fontSize: 11, fontStyle: 'italic', marginTop: 2 },
   date: { fontSize: 10.5, color: '#71717a', whiteSpace: 'nowrap' },
-  bullets: { margin: '5px 0 0 16px', padding: 0, fontSize: 11, color: '#d4d4d8' },
+  bullets: { listStyle: 'disc', margin: '5px 0 0 16px', padding: 0, fontSize: 11, color: '#d4d4d8' },
   para: { margin: '4px 0 0', fontSize: 11 },
   sideText: { fontSize: 11, margin: '2px 0', color: '#d4d4d8' },
   sideItem: { fontSize: 11, margin: '3px 0', color: '#d4d4d8' },

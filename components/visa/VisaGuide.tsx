@@ -166,11 +166,6 @@ export default function VisaGuide({
               <strong>{tShared('toolDocs')}</strong>
               <small>{tShared('toolDocsDesc')}</small>
             </Link>
-            <Link href="/tools/migration-timeline" className="vg-tool-card">
-              <span className="vg-tool-icon">🗺</span>
-              <strong>{tShared('toolTimeline')}</strong>
-              <small>{tShared('toolTimelineDesc')}</small>
-            </Link>
             <Link href="/tools/eligibility-checker" className="vg-tool-card">
               <span className="vg-tool-icon">✅</span>
               <strong>{tShared('toolEligibility')}</strong>

@@ -19,13 +19,11 @@ type ToolKey =
   | 'anschreiben'
   | 'eligibilityChecker'
   | 'documentChecklist'
-  | 'migrationTimeline'
   | 'livingCost'
   | 'chancenkarte'
   | 'sperrkonto'
   | 'bruttoNetto'
   | 'anerkennung'
-  | 'cityComparator'
   | 'gradeConverter'
   | 'ausbSalary'
   | 'license'
@@ -38,13 +36,11 @@ const HREF: Record<ToolKey, string> = {
   anschreiben: '/anschreiben-generator',
   eligibilityChecker: '/tools/eligibility-checker',
   documentChecklist: '/tools/document-checklist',
-  migrationTimeline: '/tools/migration-timeline',
   livingCost: '/tools/living-cost-calculator',
   chancenkarte: '/tools/chancenkarte-calculator',
   sperrkonto: '/tools/sperrkonto-calculator',
   bruttoNetto: '/tools/brutto-netto-rechner',
   anerkennung: '/tools/anerkennung-wizard',
-  cityComparator: '/tools/city-comparator',
   gradeConverter: '/tools/german-grade-calculator',
   ausbSalary: '/tools/ausbildung-salary',
   license: '/tools/driving-license-germany',
@@ -58,13 +54,11 @@ const ICON: Record<ToolKey, string> = {
   anschreiben: '✍️',
   eligibilityChecker: '✅',
   documentChecklist: '📋',
-  migrationTimeline: '🗺️',
   livingCost: '💶',
   chancenkarte: '🃏',
   sperrkonto: '🔒',
   bruttoNetto: '🧮',
   anerkennung: '📜',
-  cityComparator: '⚖️',
   gradeConverter: '🎓',
   ausbSalary: '💶',
   license: '🚗',
@@ -77,21 +71,19 @@ const ICON: Record<ToolKey, string> = {
 const RELATIONS: Record<ToolKey, [ToolKey, ToolKey, ToolKey]> = {
   cv:                 ['anschreiben', 'eligibilityChecker', 'bruttoNetto'],
   anschreiben:        ['cv', 'eligibilityChecker', 'documentChecklist'],
-  eligibilityChecker: ['chancenkarte', 'documentChecklist', 'migrationTimeline'],
+  eligibilityChecker: ['chancenkarte', 'documentChecklist', 'livingCost'],
   documentChecklist:  ['sperrkonto', 'eligibilityChecker', 'furnishedHousing'],
-  migrationTimeline:  ['eligibilityChecker', 'furnishedHousing', 'sperrkonto'],
-  livingCost:         ['cityComparator', 'furnishedHousing', 'migrationTimeline'],
+  livingCost:         ['furnishedHousing', 'bruttoNetto', 'sperrkonto'],
   chancenkarte:       ['sperrkonto', 'anerkennung', 'bruttoNetto'],
   sperrkonto:         ['healthInsurance', 'documentChecklist', 'chancenkarte'],
-  bruttoNetto:        ['taxRefund', 'cityComparator', 'livingCost'],
+  bruttoNetto:        ['taxRefund', 'livingCost', 'healthInsurance'],
   anerkennung:        ['gradeConverter', 'chancenkarte', 'documentChecklist'],
-  cityComparator:     ['livingCost', 'bruttoNetto', 'migrationTimeline'],
   gradeConverter:     ['anerkennung', 'documentChecklist', 'eligibilityChecker'],
   ausbSalary:         ['bruttoNetto', 'healthInsurance', 'eligibilityChecker'],
   license:            ['ausbSalary', 'livingCost', 'documentChecklist'],
   healthInsurance:    ['sperrkonto', 'bruttoNetto', 'livingCost'],
   taxRefund:          ['bruttoNetto', 'healthInsurance', 'ausbSalary'],
-  furnishedHousing:   ['cityComparator', 'livingCost', 'migrationTimeline'],
+  furnishedHousing:   ['livingCost', 'sperrkonto', 'documentChecklist'],
 }
 
 export default async function RelatedTools({

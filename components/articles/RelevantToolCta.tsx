@@ -23,7 +23,7 @@ const CAT_TOOL: Record<string, { href: string; key: string; icon: string }> = {
   'career-growth':     { href: '/tools/anerkennung-wizard',      key: 'anerkennung',        icon: '📜' },
   'daily-life':        { href: '/tools/living-cost-calculator',  key: 'livingCost',         icon: '💶' },
   family:              { href: '/tools/living-cost-calculator',  key: 'livingCost',         icon: '💶' },
-  integration:         { href: '/tools/migration-timeline',      key: 'migrationTimeline',  icon: '🗺️' },
+  integration:         { href: '/tools/eligibility-checker',     key: 'eligibilityChecker', icon: '✅' },
 }
 
 export default async function RelevantToolCta({

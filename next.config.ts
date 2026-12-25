@@ -14,6 +14,14 @@ const mergedRedirects = Object.entries(mergedArticles as Record<string, number>)
   permanent: true,
 }));
 
+// Tools merged into a bigger one (December 2026).
+const mergedTools = [
+  ['tools/city-comparator', 'tools/living-cost-calculator'],
+  ['tools/migration-timeline', 'tools/eligibility-checker'],
+  ['dashboard/city-comparator', 'dashboard/living-cost-calculator'],
+  ['dashboard/timeline', 'dashboard/eligibility'],
+].map(([from, to]) => ({ source: `/:locale(${LOCALE_RE})/${from}`, destination: `/:locale/${to}`, permanent: true }));
+
 const nextConfig: NextConfig = {
   experimental: {
     serverActions: {
@@ -31,6 +39,7 @@ const nextConfig: NextConfig = {
       { source: '/nl', destination: '/en', permanent: true },
       { source: '/nl/:path*', destination: '/en/:path*', permanent: true },
       ...mergedRedirects,
+      ...mergedTools,
     ]
   },
   // Security headers applied to every response.

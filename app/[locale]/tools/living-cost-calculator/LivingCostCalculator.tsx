@@ -63,6 +63,11 @@ export default function LivingCostCalculator({ locale }: { locale: AppLocale }) 
     [city, accommodation, lifestyle, stipend, withPartner]
   )
 
+  const [otherCity, setOtherCity] = useState<CityKey | ''>('')
+  const other = otherCity && otherCity !== city
+    ? calculate({ city: otherCity, accommodation, lifestyle, stipendMonthlyEur: stipend, withPartner })
+    : null
+
   const cityObj = CITIES.find(c => c.key === city)!
 
   // Donut chart: each cost category as a slice.
@@ -73,7 +78,7 @@ export default function LivingCostCalculator({ locale }: { locale: AppLocale }) 
     { key: 'utilities',     value: result.utilities,     color: 'var(--lcc-c-utilities)' },
     { key: 'insurance',     value: result.insurance,     color: 'var(--lcc-c-insurance)' },
     { key: 'entertainment', value: result.entertainment, color: 'var(--lcc-c-entertainment)' },
-  ]
+  ] as const
 
   // SVG donut math
   const radius = 70, stroke = 22, circumference = 2 * Math.PI * radius
@@ -284,6 +289,45 @@ export default function LivingCostCalculator({ locale }: { locale: AppLocale }) 
             </div>
           </section>
         </div>
+
+        {/* Compare two cities */}
+        <section className="lcc-info-card" id="compare">
+          <label className="lcc-label" htmlFor="lcc-other"><span className="lcc-label-icon">⚖️</span>{t('compareLabel')}</label>
+          <select id="lcc-other" className="lcc-select" value={otherCity} onChange={e => setOtherCity(e.target.value as CityKey | '')}>
+            <option value="">{t('compareNone')}</option>
+            {CITIES.filter(c => c.key !== city).map(c => <option key={c.key} value={c.key}>{t(`city.${c.key}`)}</option>)}
+          </select>
+          {other && otherCity && (
+            <>
+              <table className="lcc-compare">
+                <thead>
+                  <tr><td /><th scope="col">{t(`city.${city}`)}</th><th scope="col">{t(`city.${otherCity}`)}</th></tr>
+                </thead>
+                <tbody>
+                  {slices.map(s => (
+                    <tr key={s.key}>
+                      <th scope="row">{t(`category.${s.key}`)}</th>
+                      <td>€{fmt.format(s.value)}</td>
+                      <td>€{fmt.format(other[s.key])}</td>
+                    </tr>
+                  ))}
+                  <tr className="lcc-compare-total">
+                    <th scope="row">{t('costsShort')}</th>
+                    <td>€{fmt.format(result.total)}</td>
+                    <td>€{fmt.format(other.total)}</td>
+                  </tr>
+                </tbody>
+              </table>
+              <p className="lcc-compare-verdict">
+                💡 {Math.abs(result.total - other.total) < 30 ? t('compareSame') : t('compareCheaper', {
+                  city: t(`city.${other.total < result.total ? otherCity : city}`),
+                  monthly: fmt.format(Math.abs(result.total - other.total)),
+                  yearly: fmt.format(Math.abs(result.total - other.total) * 12),
+                })}
+              </p>
+            </>
+          )}
+        </section>
 
         {/* Disclosure */}
         <section className="lcc-info-card">

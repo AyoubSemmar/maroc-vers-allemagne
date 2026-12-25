@@ -91,7 +91,7 @@ export default function TemplateClassic({ data }: { data: CVData }) {
         <Section title="Sprachen">
           <div style={styles.dataGrid}>
             {data.languages.map((l, i) => (
-              <div key={i}><b>{l.language}:</b> {l.level}</div>
+              <div key={i}><b>{l.language}:</b> {(l.level === 'Native' ? 'Muttersprache' : l.level)}</div>
             ))}
           </div>
         </Section>
@@ -155,7 +155,7 @@ const styles: Record<string, React.CSSProperties> = {
   entryRow: { display: 'flex', justifyContent: 'space-between', gap: 8 },
   date: { color: '#555', fontSize: 11, whiteSpace: 'nowrap' },
   sub: { color: '#555', fontSize: 11, fontStyle: 'italic', marginTop: 2 },
-  bullets: { margin: '4px 0 0 16px', padding: 0 },
+  bullets: { listStyle: 'disc', margin: '4px 0 0 16px', padding: 0 },
   para: { margin: '4px 0 0', fontSize: 11 },
   dataGrid: { display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 4 },
   footer: { marginTop: 30, fontSize: 11, color: '#555', textAlign: 'right', fontStyle: 'italic' },

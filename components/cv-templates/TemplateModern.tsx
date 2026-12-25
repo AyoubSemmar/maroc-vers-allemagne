@@ -52,7 +52,7 @@ export default function TemplateModern({ data }: { data: CVData }) {
             {data.languages.map((l, i) => (
               <div key={i} style={styles.langRow}>
                 <span>{l.language}</span>
-                <span style={styles.langLevel}>{l.level}</span>
+                <span style={styles.langLevel}>{(l.level === 'Native' ? 'Muttersprache' : l.level)}</span>
               </div>
             ))}
           </div>
@@ -176,6 +176,6 @@ const styles: Record<string, React.CSSProperties> = {
   entryTitle: { fontSize: 12.5 },
   entrySub: { fontSize: 11, color: '#555', fontStyle: 'italic' },
   date: { fontSize: 11, color: '#777', whiteSpace: 'nowrap' },
-  bullets: { margin: '5px 0 0 16px', padding: 0, fontSize: 11 },
+  bullets: { listStyle: 'disc', margin: '5px 0 0 16px', padding: 0, fontSize: 11 },
   para: { margin: '5px 0 0', fontSize: 11 },
 }

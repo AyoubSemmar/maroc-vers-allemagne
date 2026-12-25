@@ -13,7 +13,7 @@ export default async function DashboardEligibilityPage({ params }: Props) {
   const { locale } = await params
   return (
     <>
-      <ProvideNamespaces only={['eligibilityChecker']}>
+      <ProvideNamespaces only={['eligibilityChecker', 'migrationTimeline']}>
         <EligibilityChecker locale={locale} />
       </ProvideNamespaces>
       <ToolSeoSection locale={locale} namespace="eligibilityChecker" />

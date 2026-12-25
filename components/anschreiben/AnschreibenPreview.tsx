@@ -5,12 +5,9 @@ import { useTranslations, useLocale } from 'next-intl'
 import { type AppLocale } from '@/i18n/routing'
 import { saveAnschreibenDocument } from '@/lib/documents'
 import { createClient } from '@/lib/supabase-browser'
+import { addUnicodeFont, fileName, isWestern } from '@/components/cv-builder/exportPdf'
 
-type Props = {
-  letter: string
-  fullName: string
-  position: string // raw user input — AI expands it inside the letter
-}
+type Props = { letter: string }
 
 // Lines that start with >>DATE>> are rendered right-aligned (date line)
 const DATE_MARKER = '>>DATE>>'
@@ -22,13 +19,16 @@ function parseLine(line: string): { text: string; isDate: boolean } {
   return { text: line, isDate: false }
 }
 
-export default function AnschreibenPreview({ letter, fullName, position }: Props) {
+export default function AnschreibenPreview({ letter }: Props) {
   const t = useTranslations('anschreiben.preview')
   const locale = useLocale() as AppLocale
   const [copied, setCopied] = useState(false)
   const [downloading, setDownloading] = useState(false)
   const [saving, setSaving] = useState(false)
   const [saveMsg, setSaveMsg] = useState('')
+
+  // The applicant's name is the line under the closing formula.
+  const fullName = letter.split(/Mit freundlichen Gr(?:ü|ue)(?:ß|ss)en,?/i)[1]?.split('\n').map((l) => l.trim()).find(Boolean)?.slice(0, 60) ?? ''
 
   // Clean letter for clipboard (strip markers)
   const cleanLetter = letter.replace(new RegExp(DATE_MARKER, 'g'), '')
@@ -63,9 +63,7 @@ export default function AnschreibenPreview({ letter, fullName, position }: Props
         }
         return
       }
-      const title = fullName
-        ? `${fullName} — ${position || t('defaultName')}`
-        : (position || t('defaultName'))
+      const title = fullName ? `${fullName} — ${t('defaultName')}` : t('defaultName')
       await saveAnschreibenDocument(title, letter)
       setSaveMsg(t('saveOk'))
       setTimeout(() => setSaveMsg(''), 3000)
@@ -89,20 +87,14 @@ export default function AnschreibenPreview({ letter, fullName, position }: Props
       const lineHeight = 7
       let y = margin
 
-      // Title only — no subtitle, no city
-      pdf.setFont('helvetica', 'bold')
-      pdf.setFontSize(13)
-      pdf.text('Bewerbungsanschreiben', margin, y)
-      y += 10
-
-      // Divider
-      pdf.setDrawColor(220)
-      pdf.line(margin, y, pageWidth - margin, y)
-      y += 8
-
       // Letter body
       pdf.setFontSize(11)
-      pdf.setFont('helvetica', 'normal')
+      // Names such as Yıldırım or Łukasz need letters the built-in font lacks.
+      if (isWestern(letter)) pdf.setFont('helvetica', 'normal')
+      else {
+        await addUnicodeFont(pdf)
+        pdf.setFont('Geist', 'normal')
+      }
 
       for (const rawLine of letter.split('\n')) {
         const { text, isDate } = parseLine(rawLine)
@@ -129,9 +121,8 @@ export default function AnschreibenPreview({ letter, fullName, position }: Props
         }
       }
 
-      const safeName = fullName.replace(/\s+/g, '_')
-      const safePos = position.replace(/\s+/g, '_').slice(0, 30)
-      pdf.save(`Anschreiben_${safeName}_${safePos}.pdf`)
+      pdf.setProperties({ title: `Anschreiben ${fullName}`.trim(), author: fullName })
+      pdf.save(`Anschreiben${fullName ? `_${fileName(fullName)}` : ''}.pdf`)
     } catch (e) {
       console.error(e)
       alert(t('downloadErr'))
@@ -145,7 +136,7 @@ export default function AnschreibenPreview({ letter, fullName, position }: Props
       <div className="ansch-preview-header">
         <div>
           <h2 className="ansch-section-title" style={{ margin: 0 }}>{t('title')}</h2>
-          <p className="ansch-hint-small" style={{ marginTop: 4 }}>{t('subtitle', { pos: position })}</p>
+          {fullName && <p className="ansch-hint-small" style={{ marginTop: 4 }}>{t('subtitle', { pos: fullName })}</p>}
         </div>
         <div className="ansch-preview-actions">
           <button type="button" className="ansch-btn-ghost" onClick={handleCopy}>

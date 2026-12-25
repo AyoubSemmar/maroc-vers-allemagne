@@ -173,7 +173,6 @@ export default function DashSidebar({
   ]
   const tools: NavItem[] = [
     { href: '/dashboard/eligibility',          label: t('eligibility'),       icon: I.check },
-    { href: '/dashboard/timeline',             label: t('timeline'),          icon: I.calendar },
     { href: '/dashboard/document-checklist',   label: t('documentChecklist'), icon: I.doc },
     { href: '/dashboard/living-cost-calculator', label: t('livingCost'),      icon: I.euro },
     { href: '/dashboard/furnished-housing',    label: tTools('furnishedHousing.name'), icon: I.home, badge: t('newBadge') },
@@ -186,7 +185,6 @@ export default function DashSidebar({
     { href: '/dashboard/brutto-netto',      label: tTools('bruttoNetto.name'),    icon: I.euro },
     { href: '/dashboard/grade-calculator',  label: tTools('gradeConverter.name'), icon: I.check },
     { href: '/dashboard/anerkennung',       label: tTools('anerkennung.name'),    icon: I.doc },
-    { href: '/dashboard/city-comparator',   label: tTools('cityComparator.name'), icon: I.home },
     { href: '/dashboard/ausbildung-salary', label: tTools('ausbSalary.name'),      icon: I.euro },
     { href: '/dashboard/driving-license',   label: tTools('license.name'),         icon: I.check },
     { href: '/dashboard/health-insurance',  label: tTools('healthInsurance.name'), icon: I.doc },

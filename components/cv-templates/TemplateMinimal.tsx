@@ -63,7 +63,7 @@ export default function TemplateMinimal({ data }: { data: CVData }) {
 
       {data.languages.length > 0 && (
         <Section title="Sprachen">
-          <p style={styles.para}>{data.languages.map(l => `${l.language} (${l.level})`).join(' · ')}</p>
+          <p style={styles.para}>{data.languages.map(l => `${l.language} (${(l.level === 'Native' ? 'Muttersprache' : l.level)})`).join(' · ')}</p>
         </Section>
       )}
     </div>
@@ -112,6 +112,6 @@ const styles: Record<string, React.CSSProperties> = {
   entryHead: { display: 'flex', justifyContent: 'space-between', gap: 8, alignItems: 'baseline' },
   sub: { color: '#64748b', fontSize: 11, marginTop: 2 },
   date: { fontSize: 10.5, color: '#94a3b8', whiteSpace: 'nowrap', letterSpacing: 0.5 },
-  bullets: { margin: '5px 0 0 16px', padding: 0, fontSize: 11, color: '#334155' },
+  bullets: { listStyle: 'disc', margin: '5px 0 0 16px', padding: 0, fontSize: 11, color: '#334155' },
   para: { margin: '4px 0', fontSize: 11 },
 }
