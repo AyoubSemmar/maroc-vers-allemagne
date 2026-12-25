@@ -34,10 +34,10 @@ Status: ✅ live · 🟡 done, not live · ⬜ open · 👤 needs the owner
 | 18 | Measure tool use, one clear next step | 🟡 |
 | 19 | CV PDF from real text | 🟡 |
 | 20 | Merge city comparison + living cost, eligibility + timeline | 🟡 |
-| 21 | Blue Card salary check | ⬜ |
-| 22 | Residence and citizenship date calculator | ⬜ |
-| 23 | Visa interview practice | ⬜ |
-| 24 | Six printable letters | ⬜ |
+| 21 | Blue Card salary check | 🟡 |
+| 22 | Residence and citizenship date calculator | 🟡 |
+| 23 | Visa interview practice | 🟡 |
+| 24 | Six printable letters | 🟡 |
 | 25 | Later: citizenship test, visa waiting times | ⬜ |
 
 ## D. Articles

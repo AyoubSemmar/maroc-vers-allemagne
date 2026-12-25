@@ -7,7 +7,8 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
 
 const TOOLS = 'app/[locale]/tools'
-const out = {}, problems = []
+// onlyEn: texts without French and Arabic beside them (the newer tools).
+const out = {}, onlyEn = {}, problems = []
 const add = (tool, s) => { if (s.trim() && !/^[a-z]{2}-[A-Z]{2}$/.test(s) && !out[tool].includes(s)) out[tool].push(s) }
 
 function texts(tool, node, file, src) {
@@ -23,6 +24,12 @@ function scan(tool, file) {
     if (ts.isObjectLiteralExpression(n)) {
       const by = Object.fromEntries(n.properties.filter((p) => p.name && p.initializer).map((p) => [p.name.getText(), p.initializer]))
       if (by.en && by.fr && by.ar) return texts(tool, by.en, file, src)
+      if (by.en && n.properties.length === 1) {
+        const before = new Set(out[tool])
+        texts(tool, by.en, file, src)
+        onlyEn[tool] = [...(onlyEn[tool] ?? []), ...out[tool].filter((s) => !before.has(s))]
+        return
+      }
     }
     if (ts.isCallExpression(n) && ts.isIdentifier(n.expression) && n.expression.text.length <= 2 && n.arguments.length === 3
       && n.arguments.every((a) => ts.isStringLiteral(a) || ts.isNoSubstitutionTemplateLiteral(a))) return add(tool, n.arguments[0].text)
@@ -32,7 +39,7 @@ function scan(tool, file) {
 }
 for (const d of readdirSync(TOOLS, { withFileTypes: true })) {
   if (!d.isDirectory()) continue
-  const files = readdirSync(join(TOOLS, d.name)).filter((f) => f.endsWith('.tsx')).map((f) => join(TOOLS, d.name, f))
+  const files = readdirSync(join(TOOLS, d.name)).filter((f) => /\.tsx?$/.test(f)).map((f) => join(TOOLS, d.name, f))
   if (!files.some((f) => readFileSync(f, 'utf8').includes('pick3'))) continue
   out[d.name] = []
   files.forEach((f) => scan(d.name, f))
@@ -41,7 +48,7 @@ out.shared = []
 for (const f of ['lib/toolStrings.ts', 'components/tools/ToolHero.tsx', 'components/seo/Tool3Seo.tsx']) if (existsSync(f)) scan('shared', f)
 out.hub = []
 scan('hub', join(TOOLS, 'page.tsx'))
-export { out, problems }
+export { out, onlyEn, problems }
 if (process.argv[1].endsWith('extract.mjs')) {
 console.log(JSON.stringify(out, null, 1))
 console.error(Object.entries(out).map(([k, v]) => `${k}: ${v.length} texts, ${v.join(' ').length} characters`).join('\n'))

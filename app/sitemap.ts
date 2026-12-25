@@ -85,6 +85,10 @@ const TOOLS3_PATHS = [
   '/tools/ausbildung-salary',
   '/tools/driving-license-germany',
   '/tools/health-insurance-germany',
+  '/tools/blue-card-salary-check',
+  '/tools/residence-date-calculator',
+  '/tools/visa-interview-practice',
+  '/tools/german-letters',
   '/tools/tax-refund-calculator',
   '/tools/furnished-housing',
 ]

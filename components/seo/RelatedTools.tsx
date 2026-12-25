@@ -30,6 +30,10 @@ type ToolKey =
   | 'healthInsurance'
   | 'taxRefund'
   | 'furnishedHousing'
+  | 'blueCard'
+  | 'residenceDates'
+  | 'visaInterview'
+  | 'germanLetters'
 
 const HREF: Record<ToolKey, string> = {
   cv: '/cv-builder',
@@ -47,6 +51,10 @@ const HREF: Record<ToolKey, string> = {
   healthInsurance: '/tools/health-insurance-germany',
   taxRefund: '/tools/tax-refund-calculator',
   furnishedHousing: '/tools/furnished-housing',
+  blueCard: '/tools/blue-card-salary-check',
+  residenceDates: '/tools/residence-date-calculator',
+  visaInterview: '/tools/visa-interview-practice',
+  germanLetters: '/tools/german-letters',
 }
 
 const ICON: Record<ToolKey, string> = {
@@ -65,6 +73,10 @@ const ICON: Record<ToolKey, string> = {
   healthInsurance: '🏥',
   taxRefund: '💰',
   furnishedHousing: '🏠',
+  blueCard: '💼',
+  residenceDates: '🗓️',
+  visaInterview: '🎙️',
+  germanLetters: '✉️',
 }
 
 // Each tool's three most logical follow-up tools.
@@ -72,18 +84,22 @@ const RELATIONS: Record<ToolKey, [ToolKey, ToolKey, ToolKey]> = {
   cv:                 ['anschreiben', 'eligibilityChecker', 'bruttoNetto'],
   anschreiben:        ['cv', 'eligibilityChecker', 'documentChecklist'],
   eligibilityChecker: ['chancenkarte', 'documentChecklist', 'livingCost'],
-  documentChecklist:  ['sperrkonto', 'eligibilityChecker', 'furnishedHousing'],
+  documentChecklist:  ['sperrkonto', 'visaInterview', 'eligibilityChecker'],
   livingCost:         ['furnishedHousing', 'bruttoNetto', 'sperrkonto'],
   chancenkarte:       ['sperrkonto', 'anerkennung', 'bruttoNetto'],
   sperrkonto:         ['healthInsurance', 'documentChecklist', 'chancenkarte'],
   bruttoNetto:        ['taxRefund', 'livingCost', 'healthInsurance'],
-  anerkennung:        ['gradeConverter', 'chancenkarte', 'documentChecklist'],
+  anerkennung:        ['gradeConverter', 'blueCard', 'chancenkarte'],
   gradeConverter:     ['anerkennung', 'documentChecklist', 'eligibilityChecker'],
   ausbSalary:         ['bruttoNetto', 'healthInsurance', 'eligibilityChecker'],
   license:            ['ausbSalary', 'livingCost', 'documentChecklist'],
   healthInsurance:    ['sperrkonto', 'bruttoNetto', 'livingCost'],
   taxRefund:          ['bruttoNetto', 'healthInsurance', 'ausbSalary'],
-  furnishedHousing:   ['livingCost', 'sperrkonto', 'documentChecklist'],
+  furnishedHousing:   ['livingCost', 'germanLetters', 'sperrkonto'],
+  blueCard:           ['bruttoNetto', 'residenceDates', 'anerkennung'],
+  residenceDates:     ['blueCard', 'germanLetters', 'bruttoNetto'],
+  visaInterview:      ['documentChecklist', 'sperrkonto', 'eligibilityChecker'],
+  germanLetters:      ['residenceDates', 'furnishedHousing', 'anschreiben'],
 }
 
 export default async function RelatedTools({

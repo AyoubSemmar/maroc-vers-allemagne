@@ -20,11 +20,15 @@ const TOOLS: { key: string; href: string; icon: string; gated?: boolean }[] = [
   { key: 'chancenkarte', href: '/tools/chancenkarte-calculator', icon: '🃏' },
   { key: 'sperrkonto', href: '/tools/sperrkonto-calculator', icon: '🔒' },
   { key: 'bruttoNetto', href: '/tools/brutto-netto-rechner', icon: '🧮' },
+  { key: 'blueCard', href: '/tools/blue-card-salary-check', icon: '💼' },
+  { key: 'residenceDates', href: '/tools/residence-date-calculator', icon: '🗓️' },
+  { key: 'visaInterview', href: '/tools/visa-interview-practice', icon: '🎙️' },
   { key: 'gradeConverter', href: '/tools/german-grade-calculator', icon: '🎓' },
   { key: 'anerkennung', href: '/tools/anerkennung-wizard', icon: '📜' },
   { key: 'livingCost', href: '/tools/living-cost-calculator', icon: '💶' },
   { key: 'eligibilityChecker', href: '/tools/eligibility-checker', icon: '✅' },
   { key: 'documentChecklist', href: '/tools/document-checklist', icon: '📋' },
+  { key: 'germanLetters', href: '/tools/german-letters', icon: '✉️' },
   { key: 'furnishedHousing', href: '/tools/furnished-housing', icon: '🛋️' },
   { key: 'cv', href: '/cv-builder', icon: '📄', gated: true },
   { key: 'anschreiben', href: '/anschreiben-generator', icon: '✍️', gated: true },
@@ -35,9 +39,9 @@ const TOOLS: { key: string; href: string; icon: string; gated?: boolean }[] = [
 ]
 
 const META: L3<{ t: string; d: string }> = {
-  en: { t: 'Free Tools for Moving to Germany — Calculators & Checklists | GoGermany', d: '17 free interactive tools: Chancenkarte points, Sperrkonto, salary & tax refund, health insurance, driving licence conversion, grade conversion and more.' },
-  fr: { t: 'Outils gratuits pour partir en Allemagne — Calculateurs & checklists | GoGermany', d: '17 outils interactifs gratuits : points Chancenkarte, Sperrkonto, salaire & remboursement d’impôts, assurance santé, échange de permis, conversion de notes…' },
-  ar: { t: 'أدوات مجانية للانتقال إلى ألمانيا — حاسبات وقوائم | GoGermany', d: '17 أداة تفاعلية مجانية: نقاط بطاقة الفرص، الحساب المجمّد، الراتب واسترجاع الضرائب، التأمين الصحي، تبديل رخصة السياقة، تحويل المعدل وغيرها.' },
+  en: { t: 'Free Tools for Moving to Germany — Calculators & Checklists | GoGermany', d: '19 free interactive tools: Chancenkarte points, Sperrkonto, salary & tax refund, health insurance, driving licence conversion, grade conversion and more.' },
+  fr: { t: 'Outils gratuits pour partir en Allemagne — Calculateurs & checklists | GoGermany', d: '19 outils interactifs gratuits : points Chancenkarte, Sperrkonto, salaire & remboursement d’impôts, assurance santé, échange de permis, conversion de notes…' },
+  ar: { t: 'أدوات مجانية للانتقال إلى ألمانيا — حاسبات وقوائم | GoGermany', d: '19 أداة تفاعلية مجانية: نقاط بطاقة الفرص، الحساب المجمّد، الراتب واسترجاع الضرائب، التأمين الصحي، تبديل رخصة السياقة، تحويل المعدل وغيرها.' },
 }
 
 const HEAD: L3<{ h1: string; sub: string }> = {

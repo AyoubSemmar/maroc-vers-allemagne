@@ -2,14 +2,14 @@
 // Lists English texts without a translation, leftovers of old texts, lost
 // {placeholders}, and numbers that differ from the English text.
 import { readFileSync, readdirSync } from 'node:fs'
-import { out, problems } from './extract.mjs'
+import { out, onlyEn, problems } from './extract.mjs'
 
 let bad = problems.length
 problems.forEach((p) => console.log('not plain text:', p))
-const digits = (s) => (s.match(/\d[\d.,\u00a0\u202f ]*/g) || []).map((n) => n.replace(/\D/g, '')).filter((n) => n.length > 1).sort().join(' ')
+const digits = (s) => (s.replace(/, |، /g, '; ').match(/\d[\d.,\u00a0\u202f ]*/g) || []).map((n) => n.replace(/\D/g, '')).filter((n) => n.length > 1).sort().join(' ')
 for (const f of readdirSync('lib/tool-i18n')) {
   const book = JSON.parse(readFileSync(`lib/tool-i18n/${f}`, 'utf8'))
-  for (const [tool, list] of Object.entries(out)) {
+  for (const [tool, list] of Object.entries(/^(fr|ar)/.test(f) ? onlyEn : out)) {
     if (!book[tool]) { console.log(`${f} ${tool}: not translated (${list.length} texts)`); bad++; continue }
     for (const s of list) {
       const t = book[tool][s]

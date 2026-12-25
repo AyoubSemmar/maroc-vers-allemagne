@@ -1,9 +1,9 @@
 // Texts of the calculators and wizards. English, French and Arabic are written
-// in the tool files. Other languages live in lib/tool-i18n/<locale>.json, one
+// in the tool files (newer tools: only English). Everything else lives in lib/tool-i18n/<locale>.json, one
 // block per tool, with the ENGLISH TEXT AS THE KEY: after changing an English
 // text run `node scripts/content/tool-i18n/check.mjs` to see what needs a new
 // translation. Without one the reader gets English.
-export type L3<T = string> = { en: T; fr: T; ar: T }
+export type L3<T = string> = { en: T; fr?: T; ar?: T }
 
 const added: Record<string, Record<string, string>> = {}
 
