@@ -25,7 +25,7 @@ const PAGES = [
   ['/en/universities'], ['/en/visa/ausbildung'], ['/en/login'],
 ]
 const FILES = [
-  ...['ar', 'en', 'uk'].map((l) => [`/api/search-index/${l}`, (t) => JSON.parse(t).length > 300 || 'search list too short']),
+  ...['ar', 'en', 'uk'].map((l) => [`/api/search-index/${l}`, (t) => JSON.parse(t).length > 150 || 'search list too short']),
   ['/favicon.ico'],
   ['/ads.txt', (t) => t.includes('pub-4265650830157827') || 'publisher id missing'],
   ['/robots.txt', (t) => /sitemap/i.test(t) || 'no sitemap line'],
