@@ -207,8 +207,9 @@ export default function LessonClient({
   nextLesson,
 }: {
   lesson: Lesson
-  level: Level
-  nextLesson: Lesson | null
+  /** Only these fields: the full level would send every lesson with the page. */
+  level: Pick<Level, 'id' | 'color'>
+  nextLesson: Pick<Lesson, 'id' | 'title'> | null
 }) {
   const t = useTranslations('learnGerman.lesson')
   const tData = useTranslations('learnGerman.data')

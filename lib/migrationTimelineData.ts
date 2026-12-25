@@ -120,7 +120,6 @@ export function calculate(input: CalcInput): CalcResult {
   }
   // Always-on universal tips
   tips.push('startDocs')
-  tips.push('bookConsult')
 
   return { phases, totalFast, totalAverage, totalSlow, insights, tips }
 }

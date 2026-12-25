@@ -31,7 +31,7 @@ export type LocaleMetaInput = {
   title: string
   /** Meta description + og:description. */
   description: string
-  /** Optional override for og:image. Defaults to the site-wide OG image (app/opengraph-image.tsx). */
+  /** Optional override for og:image. Defaults to the site-wide picture (public/og-default.png). */
   ogImage?: string
   /**
    * Locales this page should actually be INDEXED in. When set, a locale
@@ -50,7 +50,7 @@ export function buildLocaleMetadata({
   path,
   title,
   description,
-  ogImage,
+  ogImage = `${SITE}/og-default.png`,
   indexLocales,
 }: LocaleMetaInput): Metadata {
   const cleanPath = path.startsWith('/') || path === '' ? path : `/${path}`
@@ -92,13 +92,13 @@ export function buildLocaleMetadata({
       siteName: 'GoGermany',
       type: 'website',
       locale,
-      ...(ogImage ? { images: [{ url: ogImage }] } : {}),
+      images: [{ url: ogImage }],
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
-      ...(ogImage ? { images: [ogImage] } : {}),
+      images: [ogImage],
     },
   }
 }

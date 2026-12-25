@@ -122,7 +122,10 @@ const visa_leg = (n: N, flag: string, authFeeEur: [number, number], authDays: [n
 // ── Country data ──────────────────────────────────────────────────────────
 // Best-verified as of Q2 2026. Auth method reflects whether Germany accepts
 // apostille (not merely Hague membership — Germany has lodged objections to
-// Morocco, India, Pakistan, Philippines, Kosovo, Uzbekistan, Senegal, Rwanda).
+// Morocco, India, Pakistan, Philippines, Kosovo, Uzbekistan, Senegal, Rwanda,
+// Mongolia). Re-checked 2026-12-25 against the Hague Conference status table:
+// Indonesia (since 2022-06-04) and Saudi Arabia (2022-12-07) use the apostille;
+// Jordan is not a member. Check once a year.
 export const COUNTRIES: Record<CountryKey, CountryRule> = {
 
   // ── EU + Schengen + EEA ──────────────────────────────────────────────────
@@ -309,9 +312,9 @@ export const COUNTRIES: Record<CountryKey, CountryRule> = {
     { ar: 'الصين', fr: 'Chine', en: 'China', de: 'China', es: 'China', tr: 'Çin', fa: 'چین', pt: 'China', ru: 'Китай' }, '🇨🇳',
     [5, 20], [7, 21], true, [300, 340], 90, 'aps',
   ),
-  id: visa_leg(
+  id: visa_ap(
     { ar: 'إندونيسيا', fr: 'Indonésie', en: 'Indonesia', de: 'Indonesien', es: 'Indonesia', tr: 'Endonezya', fa: 'اندونزی', pt: 'Indonésia', ru: 'Индонезия' }, '🇮🇩',
-    [30, 80], [14, 42], false, [0, 0], 90,
+    [10, 30], [7, 21], false, [0, 0], 90,
   ),
   in: visa_leg(
     { ar: 'الهند', fr: 'Inde', en: 'India', de: 'Indien', es: 'India', tr: 'Hindistan', fa: 'هند', pt: 'Índia', ru: 'Индия' }, '🇮🇳',
@@ -325,9 +328,9 @@ export const COUNTRIES: Record<CountryKey, CountryRule> = {
     { ar: 'إيران', fr: 'Iran', en: 'Iran', de: 'Iran', es: 'Irán', tr: 'İran', fa: 'ایران', pt: 'Irã', ru: 'Иран' }, '🇮🇷',
     [60, 120], [28, 70], false, [0, 0], 90,
   ),
-  jo: visa_ap(
+  jo: visa_leg(
     { ar: 'الأردن', fr: 'Jordanie', en: 'Jordan', de: 'Jordanien', es: 'Jordania', tr: 'Ürdün', fa: 'اردن', pt: 'Jordânia', ru: 'Иордания' }, '🇯🇴',
-    [20, 50], [7, 28], false, [0, 0], 90,
+    [30, 80], [14, 42], false, [0, 0], 90,
   ),
   kz: visa_ap(
     { ar: 'كازاخستان', fr: 'Kazakhstan', en: 'Kazakhstan', de: 'Kasachstan', es: 'Kazajistán', tr: 'Kazakistan', fa: 'قزاقستان', pt: 'Cazaquistão', ru: 'Казахстан' }, '🇰🇿',
@@ -337,9 +340,9 @@ export const COUNTRIES: Record<CountryKey, CountryRule> = {
     { ar: 'قيرغيزستان', fr: 'Kirghizistan', en: 'Kyrgyzstan', de: 'Kirgisistan', es: 'Kirguistán', tr: 'Kırgızistan', fa: 'قرقیزستان', pt: 'Quirguistão', ru: 'Киргизия' }, '🇰🇬',
     [10, 30], [7, 21], false, [0, 0], 90,
   ),
-  mn: visa_ap(
+  mn: visa_leg(
     { ar: 'منغوليا', fr: 'Mongolie', en: 'Mongolia', de: 'Mongolei', es: 'Mongolia', tr: 'Moğolistan', fa: 'مغولستان', pt: 'Mongólia', ru: 'Монголия' }, '🇲🇳',
-    [10, 30], [7, 21], true, [100, 200], 90, 'aps',
+    [30, 80], [21, 56], true, [100, 200], 90, 'aps',
   ),
   np: visa_leg(
     { ar: 'نيبال', fr: 'Népal', en: 'Nepal', de: 'Nepal', es: 'Nepal', tr: 'Nepal', fa: 'نپال', pt: 'Nepal', ru: 'Непал' }, '🇳🇵',
@@ -353,9 +356,9 @@ export const COUNTRIES: Record<CountryKey, CountryRule> = {
     { ar: 'الفلبين', fr: 'Philippines', en: 'Philippines', de: 'Philippinen', es: 'Filipinas', tr: 'Filipinler', fa: 'فیلیپین', pt: 'Filipinas', ru: 'Филиппины' }, '🇵🇭',
     [32, 50], [14, 42], false, [0, 0], 90,
   ),
-  sa: visa_leg(
+  sa: visa_ap(
     { ar: 'المملكة العربية السعودية', fr: 'Arabie saoudite', en: 'Saudi Arabia', de: 'Saudi-Arabien', es: 'Arabia Saudita', tr: 'Suudi Arabistan', fa: 'عربستان سعودی', pt: 'Arábia Saudita', ru: 'Саудовская Аравия' }, '🇸🇦',
-    [30, 60], [14, 42], false, [0, 0], 90,
+    [10, 30], [7, 21], false, [0, 0], 90,
   ),
   lk: visa_leg(
     { ar: 'سريلانكا', fr: 'Sri Lanka', en: 'Sri Lanka', de: 'Sri Lanka', es: 'Sri Lanka', tr: 'Sri Lanka', fa: 'سریلانکا', pt: 'Sri Lanka', ru: 'Шри-Ланка' }, '🇱🇰',

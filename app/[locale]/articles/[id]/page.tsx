@@ -61,7 +61,7 @@ export async function generateMetadata({
   const article: any = localizeRow(row as any, locale)
   const title       = `${article.title} — GoGermany`
   const description = (article.summary as string)?.slice(0, 158) || `Read on GoGermany — guides for moving to Germany.`
-  const image       = article.image_url || `${SITE_URL}/opengraph-image`
+  const image       = article.image_url || `${SITE_URL}/og-default.png`
 
   // Locales this article was actually written in (see memory
   // article-locale-policy). Older articles with no _meta predate the policy

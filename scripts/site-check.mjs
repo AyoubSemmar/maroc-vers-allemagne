@@ -1,0 +1,62 @@
+// Checks that the important pages work. Used by .github/workflows/site-check.yml
+// (GitHub e-mails the owner when it fails) and by hand:
+//   node scripts/site-check.mjs [http://localhost:3000]
+const BASE = (process.argv[2] || 'https://www.gogermany.ma').replace(/\/$/, '')
+const LOCALES = ['ar', 'fr', 'en', 'de', 'es', 'tr', 'fa', 'pt', 'ru', 'hi', 'ur', 'zh', 'uk', 'sq', 'id']
+
+const count = (html, re) => new Set(html.match(re) || []).size
+const articles = (n) => (h) => count(h, /\/articles\/\d+/g) >= n || `only ${count(h, /\/articles\/\d+/g)} article links`
+const lessons = (h) => count(h, /\/learn-german\/a1\/a1-\d+/g) >= 10 || 'lesson links missing'
+
+/** [path, extra check]. A check returns true or the problem in words. */
+const PAGES = [
+  ...LOCALES.map((l) => [`/${l}`]),
+  ...LOCALES.map((l) => [`/${l}/articles`, articles(10)]),
+  ['/en/ausbildung', articles(5)], ['/ar/ausbildung', articles(5)],
+  ['/en/studium', articles(5)], ['/fr/studium', articles(5)],
+  ['/en/learn-german/a1', lessons], ['/ar/learn-german/a1', lessons],
+  ['/en/learn-german/a1/a1-02'], ['/tr/learn-german/grammar'],
+  ['/en/ausbildung-jobs'], ['/ar/ausbildung-jobs'],
+  ['/en/tools/eligibility-checker'], ['/en/tools/document-checklist/ma/ausbildung'],
+  ['/ar/tools/sperrkonto-calculator'], ['/en/tools/brutto-netto-rechner'], ['/en/tools/living-cost-calculator'],
+  ['/en/tools/chancenkarte-calculator'], ['/en/tools/german-grade-calculator'],
+  ['/en/articles/325'], ['/ar/articles/325'],
+  ['/en/universities'], ['/en/visa/ausbildung'], ['/en/login'],
+]
+const FILES = [
+  ['/favicon.ico'],
+  ['/ads.txt', (t) => t.includes('pub-4265650830157827') || 'publisher id missing'],
+  ['/robots.txt', (t) => /sitemap/i.test(t) || 'no sitemap line'],
+  ['/sitemap.xml', (t) => count(t, /<loc>[^<]*\/articles\/\d+/g) > 1000 || 'articles missing'],
+]
+
+async function check([path, extra], isPage) {
+  for (let attempt = 1; ; attempt++) {
+    let problem
+    try {
+      const res = await fetch(BASE + path, { signal: AbortSignal.timeout(20000), headers: { 'user-agent': 'site-check' } })
+      const body = await res.text()
+      if (res.status !== 200) problem = `status ${res.status}`
+      else if (isPage) {
+        const visible = body.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ')
+        // next-intl prints the key itself when a text is missing.
+        const key = visible.match(/\b(?:landing|articles|learnGerman|documentChecklist|eligibilityChecker|livingCost|ausbJobs|visaGuide|static|migrationTimeline)\.[a-z]\w*\.\w[\w.]*/)
+        if (!/<title>[^<]{5,}/.test(body)) problem = 'no title'
+        else if (key) problem = `text key shown: ${key[0]}`
+      }
+      if (!problem && extra) { const r = extra(body); if (r !== true) problem = r }
+    } catch (e) { problem = e.name === 'TimeoutError' ? 'no answer in 20 s' : e.message }
+    if (!problem) return null
+    if (attempt === 2) return `${path}: ${problem}`
+    await new Promise((r) => setTimeout(r, 5000))
+  }
+}
+
+const jobs = [...PAGES.map((p) => [p, true]), ...FILES.map((p) => [p, false])]
+const problems = []
+await Promise.all(Array.from({ length: 5 }, async () => {
+  for (let j; (j = jobs.shift());) { const r = await check(...j); if (r) problems.push(r) }
+}))
+console.log(`${PAGES.length + FILES.length} addresses checked on ${BASE}, ${problems.length} with a problem`)
+for (const p of problems) console.log('  ' + p)
+process.exit(problems.length ? 1 : 0)

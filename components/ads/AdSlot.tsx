@@ -18,6 +18,18 @@ function isAppOrEmbedded(): boolean {
   return nav.standalone === true || !!window.matchMedia?.('(display-mode: standalone)').matches
 }
 
+/** Loads Google's ad code once, the first time an ad is about to be shown.
+ *  Not in the page head: it is heavier than the rest of the page together. */
+function loadAdCode() {
+  if (document.getElementById('adsense-code')) return
+  const s = document.createElement('script')
+  s.id = 'adsense-code'
+  s.async = true
+  s.crossOrigin = 'anonymous'
+  s.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`
+  document.head.appendChild(s)
+}
+
 /**
  * One AdSense unit. Renders nothing on pages where ads are not allowed (see
  * ./config). Space is reserved up front so the text doesn't jump, the ad is
@@ -76,6 +88,7 @@ function LiveAd({ slot, placement, label, className }: { slot: string; placement
     if (state !== 'requested' || !el) return
     if (!requested.current) {
       requested.current = true
+      loadAdCode()
       try {
         const w = window as unknown as AdsWindow
         ;(w.adsbygoogle ||= [] as unknown as NonNullable<AdsWindow['adsbygoogle']>).push({})
@@ -92,7 +105,7 @@ function LiveAd({ slot, placement, label, className }: { slot: string; placement
     // Blocked script: AdSense never touches the element.
     const timer = window.setTimeout(() => {
       if (!el.getAttribute('data-adsbygoogle-status')) setState('closed')
-    }, 6000)
+    }, 12000)
     return () => {
       status.disconnect()
       window.clearTimeout(timer)

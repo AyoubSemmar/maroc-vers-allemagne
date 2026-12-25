@@ -1,0 +1,27 @@
+name: Site check
+
+# Opens the important pages every 3 hours. When one is broken the run fails and
+# GitHub e-mails the owner of the repository. No keys, no paid service.
+
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-check
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/site-check.mjs

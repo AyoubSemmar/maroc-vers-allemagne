@@ -25,6 +25,8 @@ const PRESETS: Preset[] = [
     note: M('Some universities count D (1.0) as the pass mark — edit the pass field if yours does.', 'Certaines universités prennent D (1,0) comme seuil — modifiez le champ si c’est votre cas.', 'بعض الجامعات تعتبر D (1.0) عتبة النجاح — عدّل الحقل إن كان ذلك ينطبق عليك.') },
   { key: 'uk70', flag: '🇬🇧', label: M('UK — percentage (First = 70)', 'Royaume-Uni — pourcentage (First = 70)', 'بريطانيا — نسبة مئوية (First = 70)'), max: 70, pass: 40,
     note: M('UK marks above 70 are rare, so 70 is used as the best grade — a First converts to 1.0.', 'Au-dessus de 70 les notes UK sont rares : 70 sert de note maximale — un First devient 1,0.', 'النقاط فوق 70 نادرة في بريطانيا، لذا تُعتمد 70 كأفضل علامة — درجة First تعادل 1.0.') },
+  { key: 'id4', flag: '🇮🇩', label: M('Indonesia — IPK (0–4)', 'Indonésie — IPK (0–4)', 'إندونيسيا — IPK (0–4)'), max: 4, pass: 2,
+    note: M('Check the pass mark in your university’s rules: 2.0 is usual for a bachelor’s degree. Edit the field if yours is different.', 'Vérifiez le seuil dans le règlement de votre université : 2,0 est courant en licence. Modifiez le champ si besoin.', 'تحقق من حد النجاح في لوائح جامعتك: 2.0 هو المعتاد للبكالوريوس. عدّل الحقل إن كان مختلفاً.') },
   { key: 'tr4', flag: '🇹🇷', label: M('Turkey — GPA 4.0', 'Turquie — GPA 4.0', 'تركيا — GPA 4.0'), max: 4, pass: 2 },
   { key: 'cn100', flag: '🇨🇳', label: M('China (100, pass 60)', 'Chine (100, seuil 60)', 'الصين (100، نجاح 60)'), max: 100, pass: 60 },
   { key: 'ru5', flag: '🇷🇺', label: M('Russia / Ukraine / CIS (5-point)', 'Russie / Ukraine / CEI (sur 5)', 'روسيا / أوكرانيا (من 5)'), max: 5, pass: 3 },
@@ -46,14 +48,14 @@ const S = {
   pass: { en: 'Minimum passing grade', fr: 'Note minimale de réussite', ar: 'أدنى علامة نجاح' } as L3,
   yours: { en: 'Your grade / average', fr: 'Votre note / moyenne', ar: 'علامتك / معدلك' } as L3,
   result: { en: 'German grade', fr: 'Note allemande', ar: 'المعدل الألماني' } as L3,
-  scaleNote: { en: 'German scale: 1.0 is the best, 4.0 the minimum pass.', fr: 'Échelle allemande : 1,0 est la meilleure note, 4,0 le minimum.', ar: 'السلم الألماني: 1.0 هي الأفضل و4.0 حد النجاح الأدنى.' } as L3,
+  scaleNote: { en: 'German scale: 1.0 is the best, 4.0 the minimum pass. One decimal, cut and not rounded.', fr: 'Échelle allemande : 1,0 est la meilleure note, 4,0 le minimum. Une décimale, sans arrondi.', ar: 'السلم الألماني: 1.0 هي الأفضل و4.0 حد النجاح الأدنى. رقم عشري واحد دون تقريب.' } as L3,
   labels: {
     en: { sehr: 'sehr gut (excellent)', gut: 'gut (good)', bef: 'befriedigend (satisfactory)', aus: 'ausreichend (sufficient)', fail: 'nicht bestanden (failed)' },
     fr: { sehr: 'sehr gut (excellent)', gut: 'gut (bien)', bef: 'befriedigend (assez bien)', aus: 'ausreichend (passable)', fail: 'nicht bestanden (échec)' },
     ar: { sehr: 'sehr gut (ممتاز)', gut: 'gut (جيد)', bef: 'befriedigend (مقبول جداً)', aus: 'ausreichend (كافٍ)', fail: 'nicht bestanden (راسب)' },
   } as L3<{ sehr: string; gut: string; bef: string; aus: string; fail: string }>,
   ctx13: { en: 'Strong grade: competitive for scholarships (DAAD, Deutschlandstipendium) and selective programs.', fr: 'Excellente note : compétitive pour les bourses (DAAD, Deutschlandstipendium) et les cursus sélectifs.', ar: 'معدل قوي: منافس للمنح (DAAD وDeutschlandstipendium) والبرامج الانتقائية.' } as L3,
-  ctx25: { en: 'Solid grade: meets the bar for most university programs and Blue Card recognition.', fr: 'Bonne note : suffisante pour la plupart des cursus universitaires.', ar: 'معدل جيد: يفي بمتطلبات معظم البرامج الجامعية.' } as L3,
+  ctx25: { en: 'Solid grade: meets the bar for most university programs.', fr: 'Bonne note : suffisante pour la plupart des cursus universitaires.', ar: 'معدل جيد: يفي بمتطلبات معظم البرامج الجامعية.' } as L3,
   ctx40: { en: 'Passing grade: admission depends on the program — NC-free programs remain open.', fr: 'Note de passage : l’admission dépend du cursus — les filières sans NC restent ouvertes.', ar: 'معدل نجاح: القبول يعتمد على التخصص — البرامج بدون NC تبقى متاحة.' } as L3,
   ctxFail: { en: 'Below the German pass threshold — check whether your system’s pass mark was entered correctly.', fr: 'Sous le seuil de réussite allemand — vérifiez la note minimale saisie.', ar: 'تحت عتبة النجاح الألمانية — تأكد من صحة أدنى علامة نجاح المدخلة.' } as L3,
   disclaimer: {
@@ -72,6 +74,11 @@ function germanGrade(max: number, pass: number, grade: number): number | null {
   if (grade > max || grade < 0) return null
   if (grade < pass) return 5
   return Math.min(4, Math.max(1, 1 + 3 * ((max - grade) / (max - pass))))
+}
+
+/** One decimal, cut and never rounded: the rule of the education ministers' conference. */
+export function cutGrade(g: number): string {
+  return (Math.floor(g * 10 + 1e-9) / 10).toFixed(1).replace('.', ',')
 }
 
 export default function GradeCalculator({ locale }: { locale: AppLocale }) {
@@ -94,11 +101,13 @@ export default function GradeCalculator({ locale }: { locale: AppLocale }) {
 
   const g = useMemo(() => germanGrade(max, pass, grade), [max, pass, grade])
   const L = t(S.labels)
-  const verdict = g == null ? null
-    : g > 4 ? { label: L.fail, color: 'text-red-600', bar: 'bg-red-400', ctx: t(S.ctxFail) }
-    : g <= 1.5 ? { label: L.sehr, color: 'text-green-700', bar: 'bg-green-500', ctx: t(S.ctx13) }
-    : g <= 2.5 ? { label: L.gut, color: 'text-green-600', bar: 'bg-green-500', ctx: g <= 2.0 ? t(S.ctx13) : t(S.ctx25) }
-    : g <= 3.5 ? { label: L.bef, color: 'text-amber-600', bar: 'bg-amber-400', ctx: t(S.ctx25) }
+  // The official grade is cut after one decimal, so judge the cut value too.
+  const cut = g == null ? null : Math.floor(g * 10 + 1e-9) / 10
+  const verdict = cut == null ? null
+    : cut > 4 ? { label: L.fail, color: 'text-red-600', bar: 'bg-red-400', ctx: t(S.ctxFail) }
+    : cut <= 1.5 ? { label: L.sehr, color: 'text-green-700', bar: 'bg-green-500', ctx: t(S.ctx13) }
+    : cut <= 2.5 ? { label: L.gut, color: 'text-green-600', bar: 'bg-green-500', ctx: cut <= 2.0 ? t(S.ctx13) : t(S.ctx25) }
+    : cut <= 3.5 ? { label: L.bef, color: 'text-amber-600', bar: 'bg-amber-400', ctx: t(S.ctx25) }
     : { label: L.aus, color: 'text-amber-700', bar: 'bg-amber-500', ctx: t(S.ctx40) }
 
   const num = (v: number, set: (n: number) => void, step = 0.1) => (
@@ -150,7 +159,7 @@ export default function GradeCalculator({ locale }: { locale: AppLocale }) {
             <p className="text-2xl font-black text-gray-300 mt-1">—</p>
           ) : (
             <>
-              <p className={`text-5xl font-black mt-1 ${verdict!.color}`} dir="ltr">{g > 4 ? '5,0' : g.toFixed(1).replace('.', ',')}</p>
+              <p className={`text-5xl font-black mt-1 ${verdict!.color}`} dir="ltr">{g > 4 ? '5,0' : cutGrade(g)}</p>
               <p className={`font-bold mt-1 ${verdict!.color}`}>{verdict!.label}</p>
               {/* Scale bar 1.0 → 4.0 */}
               <div className="relative w-full bg-gray-100 rounded-full h-3 mt-4" dir="ltr">

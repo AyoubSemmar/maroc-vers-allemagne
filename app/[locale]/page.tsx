@@ -1,10 +1,12 @@
 import type { Metadata } from 'next'
+import { notFound } from 'next/navigation'
+import { hasLocale } from 'next-intl'
 import { getTranslations } from 'next-intl/server'
 import { supabase } from '@/lib/supabase'
 import RihlaLanding from '@/components/landing/RihlaLanding'
 import { localizeRows } from '@/lib/i18n-content'
 import { articleListFieldsWithReadTime, applyLocaleAvailability, loadArticleRows, rehydrateTranslationsList } from '@/lib/article-list-select'
-import type { AppLocale } from '@/i18n/routing'
+import { routing, type AppLocale } from '@/i18n/routing'
 import { buildLocaleMetadata } from '@/lib/seo/buildLocaleMetadata'
 
 // 1 day (was 10 min, 2026-10-31): new and edited articles refresh these
@@ -17,6 +19,7 @@ export async function generateMetadata({
   params: Promise<{ locale: AppLocale }>
 }): Promise<Metadata> {
   const { locale } = await params
+  if (!hasLocale(routing.locales, locale)) return {}
   const tCommon = await getTranslations({ locale, namespace: 'common' })
   const tLanding = await getTranslations({ locale, namespace: 'landing.hero' })
   // Title: "GoGermany — <hero subline>" so the homepage stops sharing
@@ -36,6 +39,8 @@ export default async function Home({
   params: Promise<{ locale: AppLocale }>
 }) {
   const { locale } = await params
+  // /anything.txt lands here with the file name as "locale": answer 404, not 500.
+  if (!hasLocale(routing.locales, locale)) notFound()
   // Lightweight select: title/summary per locale via JSONB selectors
   // (not the full translations blob). See lib/article-list-select.ts.
   const rawArticles = await loadArticleRows(() => applyLocaleAvailability(

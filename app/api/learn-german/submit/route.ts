@@ -1,5 +1,6 @@
 import Anthropic from '@anthropic-ai/sdk'
 import { trackedMessage } from '@/lib/ai-usage'
+import { aiLimitReached, LIMIT_BODY } from '@/lib/ai-limits'
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
 import { createClient as createServerSupabase } from '@/lib/supabase-server'
@@ -92,6 +93,8 @@ export async function POST(req: NextRequest) {
 
       const apiKey = process.env.ANTHROPIC_API_KEY
       if (!apiKey) return NextResponse.json({ error: 'AI service not configured.' }, { status: 500 })
+
+      if (user && await aiLimitReached(user.id, 'homework')) return NextResponse.json(LIMIT_BODY, { status: 429 })
 
       const uiLocale = feedbackLocale(body.locale)
       const localeNameStr = localeName(uiLocale)

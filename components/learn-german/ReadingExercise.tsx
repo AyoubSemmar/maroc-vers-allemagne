@@ -115,7 +115,7 @@ export default function ReadingExercise({ level }: { level: ReadingLevel }) {
       })
       const data = await res.json()
       if (!res.ok) {
-        setError(data?.error || t('errorGeneric'))
+        setError(data?.code === 'daily_limit' ? t('dailyLimit') : data?.error || t('errorGeneric'))
         return
       }
       setExercise(data as Exercise)

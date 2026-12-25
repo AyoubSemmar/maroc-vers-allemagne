@@ -16,11 +16,12 @@ const PROVIDERS = {
 type Situation = 'student' | 'student30' | 'ausbildung' | 'employee' | 'visa' | 'freelancer'
 
 // 2027 GKV numbers: 14.6% general rate + ~2.9% avg Zusatzbeitrag (halved
-// with employer), PV 3.6% (+0.6 childless) also halved for employees.
+// with employer), PV 3.6%, halved for employees; childless members aged 23+ pay 0.9% more
+// (from 1 Jan 2027, § 55(3) SGB XI) entirely themselves.
 function employeeMonthly(gross: number, childless: boolean): number {
   const capped = Math.min(gross, 6375) // KV/PV contribution ceiling 2027
   const kv = capped * (0.146 + 0.029) / 2
-  const pv = capped * (0.036 / 2 + (childless ? 0.006 : 0))
+  const pv = capped * (0.036 / 2 + (childless ? 0.009 : 0))
   return Math.round(kv + pv)
 }
 
@@ -45,7 +46,7 @@ const T = {
 const REC: Record<Situation, { what: L3; cost: (gross: number, childless: boolean) => string; detail: L3; providers: (keyof typeof PROVIDERS)[] }> = {
   student: {
     what: { en: 'Public insurance (GKV) at the fixed student rate', fr: 'Assurance publique (GKV) au tarif étudiant fixe', ar: 'التأمين العمومي (GKV) بتعريفة الطالب الثابتة' },
-    cost: () => '≈ 130–145 €',
+    cost: () => '≈ 135–155 €',
     detail: { en: 'Every public insurer must offer the student tariff — full coverage, no health questions. TK is the most popular with internationals. Enrolment proof is required for university registration.', fr: 'Toute caisse publique doit offrir le tarif étudiant — couverture complète, sans questionnaire médical. TK est la plus populaire chez les internationaux. L’attestation est exigée pour l’inscription à l’université.', ar: 'كل صندوق عمومي ملزم بتعريفة الطالب — تغطية كاملة دون أسئلة صحية. TK الأكثر شعبية بين الدوليين. تُطلب شهادة التأمين للتسجيل الجامعي.' },
     providers: ['tk', 'feather', 'expatrio'],
   },
@@ -62,7 +63,7 @@ const REC: Record<Situation, { what: L3; cost: (gross: number, childless: boolea
     providers: ['tk', 'feather'],
   },
   employee: {
-    what: { en: 'Public insurance (GKV) — automatic; private optional above ~€6,150/month', fr: 'GKV automatique ; privée possible au-dessus de ~6 150 €/mois', ar: 'GKV تلقائي؛ والخاص ممكن فوق ~6150 €/شهر' },
+    what: { en: 'Public insurance (GKV) — automatic; private optional above €7,012.50/month', fr: 'GKV automatique ; privée possible au-dessus de 7 012,50 €/mois', ar: 'GKV تلقائي؛ والخاص ممكن فوق 7,012.50 €/شهر' },
     cost: (g, c) => `≈ ${employeeMonthly(g || 3000, c)} €`,
     detail: { en: 'Employees are auto-enrolled in GKV; the employer pays half. Private (PKV) becomes an option only above the income threshold — cheaper when young, riskier long-term. For most newcomers GKV is the right default.', fr: 'Les salariés sont inscrits d’office en GKV ; l’employeur paie la moitié. La privée (PKV) n’est possible qu’au-dessus du seuil de revenu — moins chère jeune, plus risquée à long terme. Pour la plupart des nouveaux arrivants, la GKV est le bon choix.', ar: 'الموظفون مسجلون تلقائياً في GKV ويدفع المشغّل النصف. الخاص (PKV) خيار فقط فوق عتبة الدخل — أرخص في الشباب وأخطر على المدى البعيد. للقادمين الجدد GKV هو الخيار الصائب غالباً.' },
     providers: ['tk', 'feather'],

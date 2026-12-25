@@ -1,5 +1,6 @@
 import Anthropic from '@anthropic-ai/sdk'
 import { trackedMessage } from '@/lib/ai-usage'
+import { aiLimitReached, LIMIT_BODY } from '@/lib/ai-limits'
 import { NextRequest, NextResponse } from 'next/server'
 import { LEVEL_SPECS, type WritingLevel } from '@/lib/writingExerciseData'
 import { createClient as createServerSupabase } from '@/lib/supabase-server'
@@ -150,6 +151,8 @@ export async function POST(req: NextRequest) {
     const uiLocale = (['en', 'fr', 'ar', 'de'] as const).includes(body.uiLocale)
       ? body.uiLocale
       : 'en'
+
+    if (await aiLimitReached(user.id, 'writing')) return NextResponse.json(LIMIT_BODY, { status: 429 })
 
     const client = new Anthropic({ apiKey })
     const prompt = buildPrompt({ ...body, text, themeInstruction, uiLocale })

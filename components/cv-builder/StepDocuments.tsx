@@ -78,7 +78,6 @@ export default function StepDocuments({ data, update }: Props) {
           uploading: false,
           savedId: saved.id,
           storagePath: saved.file_path ?? undefined,
-          storageUrl: saved.file_url ?? undefined,
         })
       } catch (e: any) {
         console.error('[cv-builder] doc upload failed:', e)
@@ -111,7 +110,6 @@ export default function StepDocuments({ data, update }: Props) {
           source: 'upload',
           title: target.name,
           file_path: target.storagePath ?? null,
-          file_url: target.storageUrl ?? null,
           created_at: '',
         } as UserDocument)
       } catch (e) {

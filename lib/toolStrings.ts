@@ -18,9 +18,9 @@ export const SPERRKONTO_PROVIDERS = [
     name: 'Fintiba',
     url: process.env.NEXT_PUBLIC_AFF_FINTIBA_URL || 'https://fintiba.com/',
     blurb: {
-      en: 'Fully digital, opens in ~10 minutes, officially recognised by German embassies. Insurance bundles available.',
-      fr: '100 % en ligne, ouverture en ~10 minutes, reconnu par les ambassades allemandes. Packs assurance disponibles.',
-      ar: 'رقمي بالكامل، يُفتح في نحو 10 دقائق، معترف به رسمياً لدى السفارات الألمانية. تتوفر باقات تأمين.',
+      en: 'Fully digital, opens in ~10 minutes. Insurance bundles available. German embassies do not recommend any provider; you choose freely.',
+      fr: '100 % en ligne, ouverture en ~10 minutes. Packs assurance disponibles. Les ambassades allemandes ne recommandent aucun prestataire : le choix est libre.',
+      ar: 'رقمي بالكامل، يُفتح في نحو 10 دقائق. تتوفر باقات تأمين. لا توصي السفارات الألمانية بأي مزوّد، والاختيار حر.',
     } as L3,
   },
   {

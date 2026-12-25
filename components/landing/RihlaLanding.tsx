@@ -239,12 +239,6 @@ export default function RihlaLanding({ articles }: { articles: Article[] }) {
               </Link>
             </div>
             <div className="hero-trust">
-              <div className="avatars">
-                <div>ي</div>
-                <div>س</div>
-                <div>ك</div>
-                <div>+</div>
-              </div>
               <span>{t('hero.trust')}</span>
             </div>
           </div>
@@ -344,7 +338,7 @@ export default function RihlaLanding({ articles }: { articles: Article[] }) {
               <h3>{t('paths.ausbildung.title')}</h3>
               <p>{t('paths.ausbildung.desc')}</p>
               <div className="tool-link">
-                {t('paths.ausbildung.cta')} <span>←</span>
+                {t('paths.ausbildung.cta')} <span aria-hidden>{dir === 'rtl' ? '←' : '→'}</span>
               </div>
             </Link>
             <Link href="/studium" className="tool reveal" data-c="teal">
@@ -352,7 +346,7 @@ export default function RihlaLanding({ articles }: { articles: Article[] }) {
               <h3>{t('paths.studium.title')}</h3>
               <p>{t('paths.studium.desc')}</p>
               <div className="tool-link">
-                {t('paths.studium.cta')} <span>←</span>
+                {t('paths.studium.cta')} <span aria-hidden>{dir === 'rtl' ? '←' : '→'}</span>
               </div>
             </Link>
           </div>
@@ -379,7 +373,7 @@ export default function RihlaLanding({ articles }: { articles: Article[] }) {
                 <h3>{t(`tools.${tool.key}.name`)}</h3>
                 <p>{t(`tools.${tool.key}.desc`)}</p>
                 <div className="tool-link">
-                  {t('tools.discover')} <span>←</span>
+                  {t('tools.discover')} <span aria-hidden>{dir === 'rtl' ? '←' : '→'}</span>
                 </div>
               </Link>
             ))}
@@ -401,7 +395,7 @@ export default function RihlaLanding({ articles }: { articles: Article[] }) {
               <h3>{t('opportunities.ausbildungJobs.title')}</h3>
               <p>{t('opportunities.ausbildungJobs.desc')}</p>
               <div className="tool-link">
-                {t('opportunities.ausbildungJobs.cta')} <span>←</span>
+                {t('opportunities.ausbildungJobs.cta')} <span aria-hidden>{dir === 'rtl' ? '←' : '→'}</span>
               </div>
             </Link>
             <Link href="/universities" className="tool reveal" data-c="teal">
@@ -409,7 +403,7 @@ export default function RihlaLanding({ articles }: { articles: Article[] }) {
               <h3>{t('opportunities.universities.title')}</h3>
               <p>{t('opportunities.universities.desc')}</p>
               <div className="tool-link">
-                {t('opportunities.universities.cta')} <span>←</span>
+                {t('opportunities.universities.cta')} <span aria-hidden>{dir === 'rtl' ? '←' : '→'}</span>
               </div>
             </Link>
           </div>

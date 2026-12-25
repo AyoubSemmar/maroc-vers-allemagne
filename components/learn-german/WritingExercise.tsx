@@ -111,7 +111,7 @@ export default function WritingExercise({ level }: { level: WritingLevel }) {
       })
       const data = await res.json()
       if (!res.ok) {
-        setError(data?.error || t('errorGeneric'))
+        setError(data?.code === 'daily_limit' ? t('dailyLimit') : data?.error || t('errorGeneric'))
         return
       }
       setResult(data as Result)

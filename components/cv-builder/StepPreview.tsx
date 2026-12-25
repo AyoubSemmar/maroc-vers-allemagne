@@ -9,7 +9,7 @@ import TemplateSelector from './TemplateSelector'
 import UpgradeModal from './UpgradeModal'
 import { exportCvToPdf } from './exportPdf'
 import { clearStorage, urlToDataUrl } from './utils'
-import { saveCvDocument } from '@/lib/documents'
+import { getDocumentUrl, saveCvDocument } from '@/lib/documents'
 import { createClient } from '@/lib/supabase-browser'
 
 type Props = {
@@ -91,8 +91,8 @@ export default function StepPreview({ data, update }: Props) {
     const out: { name: string; type: string; dataUrl: string }[] = []
     for (const d of list) {
       let dataUrl = d.dataUrl
-      if (!dataUrl && d.storageUrl) {
-        try { dataUrl = await urlToDataUrl(d.storageUrl) }
+      if (!dataUrl && d.storagePath) {
+        try { dataUrl = await urlToDataUrl(await getDocumentUrl(d.storagePath)) }
         catch (e) { console.error('[cv-builder] fetch doc failed:', d.name, e); continue }
       }
       if (!dataUrl) continue

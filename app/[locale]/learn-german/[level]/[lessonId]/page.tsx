@@ -57,8 +57,8 @@ export default async function LessonPage({
       <div className="mx-auto max-w-5xl px-4">
         <LessonClient
           lesson={lesson}
-          level={level}
-          nextLesson={nextLesson}
+          level={{ id: level.id, color: level.color }}
+          nextLesson={nextLesson && { id: nextLesson.id, title: nextLesson.title }}
         />
       </div>
     </div>

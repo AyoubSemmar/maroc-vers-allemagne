@@ -119,8 +119,6 @@ export async function uploadDocument(
     .upload(path, file, { contentType: file.type, upsert: false })
   if (uploadError) throw uploadError
 
-  const { data: urlData } = supabase.storage.from('user-documents').getPublicUrl(path)
-
   const { data, error } = await supabase
     .from('user_documents')
     .insert({
@@ -128,13 +126,22 @@ export async function uploadDocument(
       doc_type: docType,
       source: 'upload',
       title,
-      file_path: path,
-      file_url: urlData.publicUrl,
+      file_path: path, // the bucket is private: no public URL exists
     })
     .select()
     .single()
   if (error) throw error
   return data as UserDocument
+}
+
+// ── Read a user's own file (private bucket) ───────────────────
+/** Link to the signed-in user's own file. Stops working after five minutes. */
+export async function getDocumentUrl(filePath: string): Promise<string> {
+  const { data, error } = await createClient()
+    .storage.from('user-documents')
+    .createSignedUrl(filePath, 300)
+  if (error || !data) throw error ?? new Error('No link')
+  return data.signedUrl
 }
 
 // ── Delete a document (and its storage file if applicable) ───

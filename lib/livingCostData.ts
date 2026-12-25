@@ -17,37 +17,39 @@ export type City = {
   // Monthly rent ranges in € by accommodation type. We use the midpoint
   // for the calculation. Ranges are shown to the user separately.
   rent: Record<AccommodationKey, [number, number]>
-  // Public transport monthly ticket (Deutschland-Ticket subsidized rate
-  // varies; trainees mostly pay €30–60 for student/Azubi pass).
+  // Public transport per month. Many trainees and students get a cheaper pass.
   transport: number
   // Utilities (electricity, heating, water, internet) for a single
   // person in a shared/studio setting.
   utilities: number
 }
 
+/** Deutschlandticket 2027: €66.80 a month, valid in every city. */
+const DEUTSCHLANDTICKET = 67
+
 export const CITIES: City[] = [
   // ── Tier 1: most expensive ─────────────────────────────────
-  { key: 'munich',    tier: 1, rent: { dormitory: [350, 500], shared: [500, 800], studio: [900, 1400], apartment: [1200, 1800] }, transport: 60, utilities: 140 },
-  { key: 'frankfurt', tier: 1, rent: { dormitory: [320, 480], shared: [480, 750], studio: [850, 1300], apartment: [1100, 1650] }, transport: 65, utilities: 140 },
-  { key: 'hamburg',   tier: 1, rent: { dormitory: [300, 470], shared: [450, 700], studio: [800, 1250], apartment: [1050, 1550] }, transport: 60, utilities: 135 },
+  { key: 'munich',    tier: 1, rent: { dormitory: [350, 500], shared: [500, 800], studio: [900, 1400], apartment: [1200, 1800] }, transport: DEUTSCHLANDTICKET, utilities: 140 },
+  { key: 'frankfurt', tier: 1, rent: { dormitory: [320, 480], shared: [480, 750], studio: [850, 1300], apartment: [1100, 1650] }, transport: DEUTSCHLANDTICKET, utilities: 140 },
+  { key: 'hamburg',   tier: 1, rent: { dormitory: [300, 470], shared: [450, 700], studio: [800, 1250], apartment: [1050, 1550] }, transport: DEUTSCHLANDTICKET, utilities: 135 },
 
   // ── Tier 2: high ────────────────────────────────────────────
-  { key: 'stuttgart',  tier: 2, rent: { dormitory: [280, 450], shared: [430, 670], studio: [780, 1180], apartment: [1000, 1450] }, transport: 55, utilities: 130 },
-  { key: 'dusseldorf', tier: 2, rent: { dormitory: [280, 440], shared: [420, 660], studio: [770, 1150], apartment: [980,  1420] }, transport: 55, utilities: 130 },
-  { key: 'cologne',    tier: 2, rent: { dormitory: [270, 430], shared: [410, 640], studio: [750, 1120], apartment: [950,  1380] }, transport: 55, utilities: 130 },
-  { key: 'berlin',     tier: 2, rent: { dormitory: [270, 420], shared: [400, 650], studio: [750, 1150], apartment: [950,  1450] }, transport: 50, utilities: 130 },
+  { key: 'stuttgart',  tier: 2, rent: { dormitory: [280, 450], shared: [430, 670], studio: [780, 1180], apartment: [1000, 1450] }, transport: DEUTSCHLANDTICKET, utilities: 130 },
+  { key: 'dusseldorf', tier: 2, rent: { dormitory: [280, 440], shared: [420, 660], studio: [770, 1150], apartment: [980,  1420] }, transport: DEUTSCHLANDTICKET, utilities: 130 },
+  { key: 'cologne',    tier: 2, rent: { dormitory: [270, 430], shared: [410, 640], studio: [750, 1120], apartment: [950,  1380] }, transport: DEUTSCHLANDTICKET, utilities: 130 },
+  { key: 'berlin',     tier: 2, rent: { dormitory: [270, 420], shared: [400, 650], studio: [750, 1150], apartment: [950,  1450] }, transport: DEUTSCHLANDTICKET, utilities: 130 },
 
   // ── Tier 3: moderate ────────────────────────────────────────
-  { key: 'hannover',  tier: 3, rent: { dormitory: [220, 370], shared: [350, 540], studio: [620, 950],  apartment: [800, 1200] }, transport: 50, utilities: 125 },
-  { key: 'bremen',    tier: 3, rent: { dormitory: [210, 360], shared: [340, 530], studio: [600, 920],  apartment: [780, 1180] }, transport: 50, utilities: 120 },
-  { key: 'nuremberg', tier: 3, rent: { dormitory: [220, 370], shared: [350, 540], studio: [620, 940],  apartment: [800, 1200] }, transport: 50, utilities: 125 },
-  { key: 'dortmund',  tier: 3, rent: { dormitory: [200, 350], shared: [330, 520], studio: [580, 900],  apartment: [760, 1140] }, transport: 45, utilities: 120 },
+  { key: 'hannover',  tier: 3, rent: { dormitory: [220, 370], shared: [350, 540], studio: [620, 950],  apartment: [800, 1200] }, transport: DEUTSCHLANDTICKET, utilities: 125 },
+  { key: 'bremen',    tier: 3, rent: { dormitory: [210, 360], shared: [340, 530], studio: [600, 920],  apartment: [780, 1180] }, transport: DEUTSCHLANDTICKET, utilities: 120 },
+  { key: 'nuremberg', tier: 3, rent: { dormitory: [220, 370], shared: [350, 540], studio: [620, 940],  apartment: [800, 1200] }, transport: DEUTSCHLANDTICKET, utilities: 125 },
+  { key: 'dortmund',  tier: 3, rent: { dormitory: [200, 350], shared: [330, 520], studio: [580, 900],  apartment: [760, 1140] }, transport: DEUTSCHLANDTICKET, utilities: 120 },
 
   // ── Tier 4: most affordable ────────────────────────────────
-  { key: 'leipzig',   tier: 4, rent: { dormitory: [180, 320], shared: [330, 520], studio: [560, 850],  apartment: [720, 1080] }, transport: 45, utilities: 115 },
-  { key: 'dresden',   tier: 4, rent: { dormitory: [180, 320], shared: [320, 510], studio: [550, 830],  apartment: [710, 1060] }, transport: 45, utilities: 115 },
-  { key: 'bochum',    tier: 4, rent: { dormitory: [180, 310], shared: [300, 480], studio: [520, 800],  apartment: [680, 1020] }, transport: 45, utilities: 115 },
-  { key: 'chemnitz',  tier: 4, rent: { dormitory: [170, 300], shared: [290, 470], studio: [500, 780],  apartment: [660, 1000] }, transport: 40, utilities: 110 },
+  { key: 'leipzig',   tier: 4, rent: { dormitory: [180, 320], shared: [330, 520], studio: [560, 850],  apartment: [720, 1080] }, transport: DEUTSCHLANDTICKET, utilities: 115 },
+  { key: 'dresden',   tier: 4, rent: { dormitory: [180, 320], shared: [320, 510], studio: [550, 830],  apartment: [710, 1060] }, transport: DEUTSCHLANDTICKET, utilities: 115 },
+  { key: 'bochum',    tier: 4, rent: { dormitory: [180, 310], shared: [300, 480], studio: [520, 800],  apartment: [680, 1020] }, transport: DEUTSCHLANDTICKET, utilities: 115 },
+  { key: 'chemnitz',  tier: 4, rent: { dormitory: [170, 300], shared: [290, 470], studio: [500, 780],  apartment: [660, 1000] }, transport: DEUTSCHLANDTICKET, utilities: 110 },
 ]
 
 // Lifestyle determines food + entertainment/misc spending.

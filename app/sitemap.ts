@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next'
 import { routing } from '@/i18n/routing'
 import { supabase } from '@/lib/supabase'
 import { COUNTRIES, COUNTRY_ORDER, type CountryKey } from '@/lib/documentChecklistData'
+import { levels } from '@/lib/german-data'
 import { grammarTopics } from '@/lib/german-data/grammar-topics'
 
 const VISA_SLUGS = ['ausbildung', 'studium', 'tourist', 'family-reunification'] as const
@@ -194,5 +195,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })),
   )
 
-  return [...staticEntries, ...tools3Entries, ...checklistEntries, ...articleEntries, ...grammarEntries]
+  // The lessons themselves: explained in every language of the site.
+  const lessonEntries: MetadataRoute.Sitemap = levels.flatMap((level) =>
+    level.lessons.flatMap((lesson) => {
+      const path = `/learn-german/${level.id.toLowerCase()}/${lesson.id}`
+      return routing.locales.map((loc) => ({
+        url: `${SITE}/${loc}${path}`,
+        lastModified: yesterday,
+        changeFrequency: 'monthly' as const,
+        priority: 0.6,
+        alternates: langAlternates(routing.locales, (l) => `${SITE}/${l}${path}`),
+      }))
+    }),
+  )
+
+  return [...staticEntries, ...tools3Entries, ...checklistEntries, ...articleEntries, ...grammarEntries, ...lessonEntries]
 }

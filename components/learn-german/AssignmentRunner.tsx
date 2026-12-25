@@ -91,6 +91,7 @@ export default function AssignmentRunner({
       const data = await res.json()
       if (!res.ok) {
         if (res.status === 401 && data.code === 'auth_required') setNeedsLogin(true)
+        else if (data.code === 'daily_limit') setError(t('dailyLimit'))
         else setError(data.error || t('errGeneric'))
         return
       }

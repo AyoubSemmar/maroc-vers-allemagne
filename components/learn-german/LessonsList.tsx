@@ -13,7 +13,11 @@ import type { WritingLevel } from '@/lib/writingExerciseData'
 import type { ReadingLevel } from '@/lib/readingExerciseData'
 import AdSlot from '@/components/ads/AdSlot'
 
-export default function LessonsList({ level }: { level: Level }) {
+/** Only what a row needs: the full level (every text of every lesson) would
+ *  otherwise be sent to the browser with the page. */
+export type LessonRow = { id: string; order: number; title: string; words: number; questions: number }
+
+export default function LessonsList({ level }: { level: { id: Level['id']; lessons: LessonRow[] } }) {
   const t = useTranslations('learnGerman.level')
   const tData = useTranslations('learnGerman.data')
   const { isLessonCompleted, completedCount, loaded, isAuthed } = useProgress(level.id)
@@ -29,8 +33,8 @@ export default function LessonsList({ level }: { level: Level }) {
   const pct = total > 0 ? Math.round((completedCount / total) * 100) : 0
   const resumeLesson = level.lessons.find((l) => !isLessonCompleted(l.id))
 
-  if (!loaded) return null
-
+  // The rows render on the server too, so Google and slow phones get the links;
+  // progress and the sign-in hint follow once the saved progress is loaded.
   return (
     <div className="lg-lessons">
       {/* Top progress + Resume */}
@@ -60,7 +64,7 @@ export default function LessonsList({ level }: { level: Level }) {
       </div>
 
       {/* Auth nudge — only for unauthed users */}
-      {!isAuthed && (
+      {loaded && !isAuthed && (
         <div className="lg-auth-nudge">
           <span aria-hidden><Icon name="lock" size={26} /></span>
           <div>
@@ -94,8 +98,8 @@ export default function LessonsList({ level }: { level: Level }) {
                   <h4 className="lg-lesson-title">{lessonTitle(lesson.id, lesson.title)}</h4>
                   <div className="lg-lesson-meta">
                     <span>{t('lessonMeta.grammar')}</span>
-                    <span>{t('lessonMeta.vocab', { n: lesson.vocabulary.length })}</span>
-                    <span>{t('lessonMeta.exercise', { n: lesson.exercise.questions.length })}</span>
+                    <span>{t('lessonMeta.vocab', { n: lesson.words })}</span>
+                    <span>{t('lessonMeta.exercise', { n: lesson.questions })}</span>
                   </div>
                 </div>
                 <span className="lg-lesson-arrow">

@@ -29,15 +29,16 @@ const S = {
   gNone: { en: 'Below A2', fr: 'Moins de A2', ar: 'أقل من A2' } as L3,
   english: { en: 'English C1 or native', fr: 'Anglais C1 ou langue maternelle', ar: 'إنجليزية C1 أو لغة أم' } as L3,
   age: { en: 'Your age', fr: 'Votre âge', ar: 'عمرك' } as L3,
-  ageU35: { en: 'Under 35', fr: 'Moins de 35 ans', ar: 'أقل من 35 سنة' } as L3,
-  age35: { en: '35 – 39', fr: '35 – 39 ans', ar: '35 – 39 سنة' } as L3,
-  age40: { en: '40 or older', fr: '40 ans ou plus', ar: '40 سنة أو أكثر' } as L3,
+  ageU35: { en: '35 or younger', fr: '35 ans ou moins', ar: '35 سنة أو أقل' } as L3,
+  age35: { en: '36 – 40', fr: '36 – 40 ans', ar: '36 – 40 سنة' } as L3,
+  age40: { en: '41 or older', fr: '41 ans ou plus', ar: '41 سنة أو أكثر' } as L3,
+  ageNote: { en: 'Exactly 35 or 40? The law says “not older than”, so these ages still count. Some offices read it more strictly: ask your German mission.', fr: 'Exactement 35 ou 40 ans ? La loi dit « pas plus de » : ces âges comptent encore. Certains bureaux sont plus stricts : demandez à la représentation allemande.', ar: 'عمرك 35 أو 40 بالضبط؟ ينص القانون على «لا يتجاوز»، لذا تُحتسب هذه الأعمار. قد تفسّره بعض المكاتب بصرامة أكبر: اسأل البعثة الألمانية.' } as L3,
   stay: { en: 'I legally stayed in Germany ≥ 6 months in the last 5 years (not tourism)', fr: 'J’ai séjourné légalement en Allemagne ≥ 6 mois durant les 5 dernières années (hors tourisme)', ar: 'أقمت في ألمانيا بشكل قانوني 6 أشهر أو أكثر خلال آخر 5 سنوات (ليس سياحة)' } as L3,
   spouse: { en: 'My spouse/partner also meets the Chancenkarte requirements and applies with me', fr: 'Mon conjoint remplit aussi les conditions et dépose avec moi', ar: 'زوجي/زوجتي يستوفي الشروط أيضاً ويقدّم معي' } as L3,
   score: { en: 'Your score', fr: 'Votre score', ar: 'نقاطك' } as L3,
   eligible: { en: '🎉 You likely qualify for the Chancenkarte!', fr: '🎉 Vous êtes probablement éligible à la Chancenkarte !', ar: '🎉 من المرجّح أنك مؤهل لبطاقة الفرص!' } as L3,
-  fachkraft: { en: '🚀 Even better: with full recognition you qualify as a skilled worker (Fachkraft) — no points needed. You can apply directly for a work-search visa or a job-based visa.', fr: '🚀 Encore mieux : avec la reconnaissance complète, vous êtes qualifié·e comme Fachkraft — sans système de points. Visa de recherche d’emploi ou visa de travail direct possible.', ar: '🚀 أفضل من ذلك: مع الاعتراف الكامل تُعتبر عاملاً مؤهلاً (Fachkraft) — بدون نظام النقاط. يمكنك التقدّم مباشرة لتأشيرة البحث عن عمل أو تأشيرة عمل.' } as L3,
-  notEligibleBase: { en: '⚠️ The basic requirements are not met yet — points don’t count until both boxes in Step 1 are true.', fr: '⚠️ Les conditions de base ne sont pas remplies — les points ne comptent que si les deux cases de l’étape 1 sont cochées.', ar: '⚠️ الشروط الأساسية غير مستوفاة بعد — لا تُحتسب النقاط إلا إذا تحقق الشرطان في الخطوة 1.' } as L3,
+  fachkraft: { en: '🚀 Even better: with full recognition you qualify as a skilled worker (Fachkraft). You need no points and no language certificate for the Chancenkarte. You can apply directly for a work-search visa or a job-based visa.', fr: '🚀 Encore mieux : avec la reconnaissance complète, vous êtes qualifié·e comme Fachkraft. Ni points ni certificat de langue ne sont exigés pour la Chancenkarte. Visa de recherche d’emploi ou visa de travail direct possible.', ar: '🚀 أفضل من ذلك: مع الاعتراف الكامل تُعتبر عاملاً مؤهلاً (Fachkraft). لا تحتاج إلى نقاط ولا إلى شهادة لغة لبطاقة الفرص. يمكنك التقدّم مباشرة لتأشيرة البحث عن عمل أو تأشيرة عمل.' } as L3,
+  notEligibleBase: { en: '⚠️ The basic requirements are not met yet — points only count once the first two boxes in Step 1 are true, unless your qualification is fully recognised.', fr: '⚠️ Les conditions de base ne sont pas remplies — les points ne comptent que si les deux premières cases de l’étape 1 sont cochées, sauf si votre diplôme est pleinement reconnu.', ar: '⚠️ الشروط الأساسية غير مستوفاة بعد — لا تُحتسب النقاط إلا إذا تحقق الشرطان الأولان في الخطوة 1، ما لم تكن شهادتك معترفاً بها بالكامل.' } as L3,
   notEligible: { en: 'points — you need 6. Here’s how to close the gap:', fr: 'points — il en faut 6. Voici comment combler l’écart :', ar: 'نقطة — تحتاج إلى 6. إليك كيفية سدّ الفارق:' } as L3,
   eligiblePts: { en: 'points — 6 needed. You’re over the line!', fr: 'points — 6 requis. Vous dépassez le seuil !', ar: 'نقطة — المطلوب 6. لقد تجاوزت العتبة!' } as L3,
   tipA2: { en: 'Reach German A2 → +1 point (B1 → +2, B2 → +3). Our free A1–C1 lessons get you there.', fr: 'Atteignez l’allemand A2 → +1 point (B1 → +2, B2 → +3). Nos leçons gratuites A1–C1 vous y amènent.', ar: 'الوصول إلى A2 بالألمانية → +1 نقطة (B1 → +2، B2 → +3). دروسنا المجانية توصلك إلى ذلك.' } as L3,
@@ -59,9 +60,6 @@ const S = {
   pt: { en: 'pt', fr: 'pt', ar: 'نقطة' } as L3,
 }
 
-const GERMAN_LEVELS = [
-  { key: 'none', pts: 0 }, { key: 'a2', pts: 1 }, { key: 'b1', pts: 2 }, { key: 'b2', pts: 3 },
-] as const
 
 export default function ChancenkarteCalculator({ locale }: { locale: AppLocale }) {
   const t = <T,>(v: L3<T>) => pick3(locale, v)
@@ -91,8 +89,10 @@ export default function ChancenkarteCalculator({ locale }: { locale: AppLocale }
   ]), [partialRec, shortage, exp, german, english, age, stay, spouse])
 
   const points = rows.reduce((s, r) => s + (r.on ? r.pts : 0), 0)
-  const baseOk = qualif && baseLang
-  const eligible = baseOk && (fullRec || points >= 6)
+  // §20a (1) AufenthG: a fully recognised skilled worker needs neither points nor
+  // a language certificate. Everyone else needs both basics plus 6 points.
+  const baseOk = fullRec || (qualif && baseLang)
+  const eligible = fullRec || (baseOk && points >= 6)
 
   const check = (on: boolean, set: (v: boolean) => void, label: string, pts?: number) => (
     <label className={`flex items-start gap-3 rounded-xl border-2 px-4 py-3 cursor-pointer transition-colors ${on ? 'border-green-500 bg-green-50' : 'border-gray-200 bg-white hover:border-green-300'}`}>
@@ -158,6 +158,7 @@ export default function ChancenkarteCalculator({ locale }: { locale: AppLocale }
             {radio('a35', age, setAge, t(S.age35), 1)}
             {radio('a40', age, setAge, t(S.age40), 0)}
           </div>
+          <p className="text-xs text-gray-500">{t(S.ageNote)}</p>
 
           {check(stay, setStay, t(S.stay), 1)}
           {check(spouse, setSpouse, t(S.spouse), 1)}

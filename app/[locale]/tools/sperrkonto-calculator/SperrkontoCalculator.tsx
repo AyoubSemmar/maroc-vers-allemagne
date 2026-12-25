@@ -8,10 +8,12 @@ import { pick3, SPERRKONTO_PROVIDERS, type L3 } from '@/lib/toolStrings'
 
 // 2027 monthly requirement (BAnz/BAMF): students 992 €/mo (confirmed unchanged
 // for 2027, Federal Gazette Aug 2026); Chancenkarte / job seekers ~1,091 €/mo.
+// Stand-alone language course: 1,091 €/mo. The 992 € notice (BAnz AT 29.08.2025 B1)
+// leaves plain language courses out; 1,091 € is in the embassies' own checklists.
 // Trainees (digital.diplo.de/aus-und-weiterbildung, Dec 2026): company-based
 // 1,048 €/mo gross (822 € net), covered by their pay; school-based 959 €/mo.
 // Kept as named constants so the yearly bump is a one-line change.
-const MONTHLY = { student: 992, chancenkarte: 1091, language: 992, ausbildung: 1048, school: 959 } as const
+const MONTHLY = { student: 992, chancenkarte: 1091, language: 1091, ausbildung: 1048, school: 959 } as const
 
 const S = {
   eyebrow: { en: 'Blocked account', fr: 'Compte bloqué', ar: 'الحساب المجمّد' } as L3,
@@ -52,12 +54,12 @@ const S = {
   oneTime: { en: 'One-time costs', fr: 'Frais uniques', ar: 'التكاليف لمرة واحدة' } as L3,
   total: { en: 'Total you should budget', fr: 'Budget total à prévoir', ar: 'الميزانية الإجمالية المطلوبة' } as L3,
   monthlyBack: { en: 'Once in Germany, the bank releases your money monthly:', fr: 'Une fois en Allemagne, la banque libère votre argent chaque mois :', ar: 'بعد وصولك إلى ألمانيا، يُفرج البنك عن أموالك شهرياً:' } as L3,
-  providersTitle: { en: 'Open your blocked account (embassy-recognised)', fr: 'Ouvrez votre compte bloqué (reconnu par les ambassades)', ar: 'افتح حسابك المجمّد (معترف به لدى السفارات)' } as L3,
+  providersTitle: { en: 'Open your blocked account', fr: 'Ouvrez votre compte bloqué', ar: 'افتح حسابك المجمّد' } as L3,
   open: { en: 'Open account →', fr: 'Ouvrir un compte →', ar: 'فتح حساب ←' } as L3,
   disclaimer: {
-    en: 'Amounts per BAMF/embassy guidance for 2027 (992 €/month for students; trainees 1,048 € gross or 959 € for school-based training, as of December 2026). Requirements vary by embassy — always confirm with your local German mission.',
-    fr: 'Montants selon les directives BAMF/ambassades pour 2027 (992 €/mois pour étudiants ; apprentis 1 048 € brut, ou 959 € pour une formation en école, état décembre 2026). Les exigences varient — confirmez toujours auprès de votre ambassade.',
-    ar: 'المبالغ وفق توجيهات BAMF/السفارات لسنة 2027 (992 €/شهر للطلبة؛ وللمتدربين 1,048 € إجمالي أو 959 € للتدريب المدرسي، حسب ديسمبر 2026). قد تختلف المتطلبات — تحقق دائماً لدى سفارتك.',
+    en: 'Amounts per BAMF/embassy guidance for 2027 (992 €/month for students; 1,091 € for a language course or the Chancenkarte; trainees 1,048 € gross or 959 € for school-based training, as of December 2026). Requirements vary by embassy — always confirm with your local German mission.',
+    fr: 'Montants selon les directives BAMF/ambassades pour 2027 (992 €/mois pour étudiants ; 1 091 € pour un cours de langue ou la Chancenkarte ; apprentis 1 048 € brut, ou 959 € pour une formation en école, état décembre 2026). Les exigences varient — confirmez toujours auprès de votre ambassade.',
+    ar: 'المبالغ وفق توجيهات BAMF/السفارات لسنة 2027 (992 €/شهر للطلبة؛ و1,091 € لدورة اللغة أو بطاقة الفرص؛ وللمتدربين 1,048 € إجمالي أو 959 € للتدريب المدرسي، حسب ديسمبر 2026). قد تختلف المتطلبات — تحقق دائماً لدى سفارتك.',
   } as L3,
   ctaChecklist: { en: 'Full document checklist →', fr: 'Checklist complète des documents →', ar: 'قائمة الوثائق الكاملة ←' } as L3,
 }

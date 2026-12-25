@@ -71,7 +71,15 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
         <LiveClassesCta locale={locale} />
         <ExamPrepCTA compact />
         <h2 className="lg-section-title">{t('lessonsHeading')}</h2>
-        <LessonsList level={level} />
+        <LessonsList
+          level={{
+            id: level.id,
+            lessons: level.lessons.map((l) => ({
+              id: l.id, order: l.order, title: l.title,
+              words: l.vocabulary.length, questions: l.exercise.questions.length,
+            })),
+          }}
+        />
       </div>
     </div>
   )

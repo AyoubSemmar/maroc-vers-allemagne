@@ -10,7 +10,8 @@ import ToolHero from '@/components/tools/ToolHero'
 // countries get a full or partial exchange; everyone else may drive 6 months
 // after registering residence, then needs the full German exams. Always
 // verify with the local Führerscheinstelle — the annex changes.
-type Group = 'eu' | 'full' | 'partial' | 'exam'
+// Checked line by line against gesetze-im-internet.de/fev_2010/anlage_11.html on 2026-12-25.
+type Group = 'eu' | 'full' | 'practical' | 'partial' | 'exam'
 type Country = { name: L3; group: Group; note?: L3 }
 
 // EU/EEA licences are handled as one grouped option (the '__eu__' sentinel),
@@ -41,7 +42,7 @@ const COUNTRIES: Country[] = [
   { name: { en: 'Jordan', fr: 'Jordanie', ar: 'الأردن' }, group: 'exam' },
   { name: { en: 'Saudi Arabia', fr: 'Arabie saoudite', ar: 'السعودية' }, group: 'exam' },
   { name: { en: 'UAE', fr: 'Émirats arabes unis', ar: 'الإمارات' }, group: 'exam' },
-  { name: { en: 'Ukraine', fr: 'Ukraine', ar: 'أوكرانيا' }, group: 'exam', note: { en: 'Special temporary rules have applied for refugees — check current status.', fr: 'Des règles temporaires spéciales existent pour les réfugiés — vérifiez le statut actuel.', ar: 'طُبقت قواعد مؤقتة خاصة للاجئين — تحقق من الوضع الحالي.' } },
+  { name: { en: 'Ukraine', fr: 'Ukraine', ar: 'أوكرانيا' }, group: 'full', note: { en: 'On the official list since 18 August 2026. Mopeds (AM), A2 and tractor classes are not covered.', fr: 'Sur la liste officielle depuis le 18 août 2026. Les classes AM, A2 et tracteurs ne sont pas couvertes.', ar: 'ضمن القائمة الرسمية منذ 18 أغسطس 2026. لا تشمل فئات AM وA2 والجرارات.' } },
   { name: { en: 'United Kingdom', fr: 'Royaume-Uni', ar: 'المملكة المتحدة' }, group: 'full' },
   { name: { en: 'Switzerland', fr: 'Suisse', ar: 'سويسرا' }, group: 'full' },
   { name: { en: 'Japan', fr: 'Japon', ar: 'اليابان' }, group: 'full' },
@@ -55,13 +56,16 @@ const COUNTRIES: Country[] = [
   { name: { en: 'Bosnia & Herzegovina', fr: 'Bosnie-Herzégovine', ar: 'البوسنة والهرسك' }, group: 'full' },
   { name: { en: 'Kosovo', fr: 'Kosovo', ar: 'كوسوفو' }, group: 'full' },
   { name: { en: 'North Macedonia', fr: 'Macédoine du Nord', ar: 'مقدونيا الشمالية' }, group: 'full' },
-  { name: { en: 'Moldova', fr: 'Moldavie', ar: 'مولدوفا' }, group: 'full' },
+  { name: { en: 'Moldova', fr: 'Moldavie', ar: 'مولدوفا' }, group: 'practical' },
+  { name: { en: 'Albania', fr: 'Albanie', ar: 'ألبانيا' }, group: 'full', note: { en: 'Only the moped class (AM) needs a practical test.', fr: 'Seule la classe cyclomoteur (AM) exige un examen pratique.', ar: 'فئة الدراجات الصغيرة (AM) وحدها تتطلب امتحاناً تطبيقياً.' } },
+  { name: { en: 'Montenegro', fr: 'Monténégro', ar: 'الجبل الأسود' }, group: 'full' },
+  { name: { en: 'Namibia', fr: 'Namibie', ar: 'ناميبيا' }, group: 'full' },
   { name: { en: 'Monaco', fr: 'Monaco', ar: 'موناكو' }, group: 'full' },
   { name: { en: 'San Marino', fr: 'Saint-Marin', ar: 'سان مارينو' }, group: 'full' },
   { name: { en: 'Andorra', fr: 'Andorre', ar: 'أندورا' }, group: 'full' },
-  { name: { en: 'United States', fr: 'États-Unis', ar: 'الولايات المتحدة' }, group: 'partial', note: { en: 'Depends on the state: many states exchange without exams, some require the theory test, a few require both.', fr: 'Selon l’État : beaucoup échangent sans examen, certains exigent la théorie, quelques-uns les deux.', ar: 'حسب الولاية: كثير منها يبدّل دون امتحان، وبعضها يشترط النظري، وقليل يشترط الاثنين.' } },
-  { name: { en: 'Canada', fr: 'Canada', ar: 'كندا' }, group: 'partial', note: { en: 'Most provinces exchange without exams — a few have conditions. Check your province.', fr: 'La plupart des provinces échangent sans examen — quelques-unes ont des conditions.', ar: 'معظم المقاطعات تبدّل دون امتحان — لبعضها شروط. تحقق من مقاطعتك.' } },
-  { name: { en: 'Taiwan', fr: 'Taïwan', ar: 'تايوان' }, group: 'partial', note: { en: 'Theory test required, no practical test.', fr: 'Examen théorique requis, pas de pratique.', ar: 'يشترط الامتحان النظري فقط دون التطبيقي.' } },
+  { name: { en: 'United States', fr: 'États-Unis', ar: 'الولايات المتحدة' }, group: 'partial', note: { en: 'Car licences only. Theory test needed: Connecticut, Florida, Indiana, Minnesota, Mississippi, Missouri, Nebraska, North Carolina, Oregon, Tennessee, Washington D.C. Most other states: no test. States that are not on the list, such as California and New York, need both German exams.', fr: 'Permis voiture seulement. Théorie exigée : Connecticut, Floride, Indiana, Minnesota, Mississippi, Missouri, Nebraska, Caroline du Nord, Oregon, Tennessee, Washington D.C. La plupart des autres États : aucun examen. Les États absents de la liste, comme la Californie et New York, exigent les deux examens allemands.', ar: 'رخص السيارات فقط. الامتحان النظري مطلوب في: كونيتيكت، فلوريدا، إنديانا، مينيسوتا، ميسيسيبي، ميزوري، نبراسكا، كارولاينا الشمالية، أوريغون، تينيسي، واشنطن العاصمة. معظم الولايات الأخرى: دون امتحان. أما الولايات غير المدرجة مثل كاليفورنيا ونيويورك فتتطلب الامتحانين الألمانيين.' } },
+  { name: { en: 'Canada', fr: 'Canada', ar: 'كندا' }, group: 'full', note: { en: 'Car licences from the listed provinces and territories need no test. Nunavut is not on the list.', fr: 'Permis voiture des provinces et territoires listés : aucun examen. Le Nunavut n’est pas sur la liste.', ar: 'رخص السيارات من المقاطعات والأقاليم المدرجة: دون امتحان. إقليم نونافوت غير مدرج.' } },
+  { name: { en: 'Taiwan', fr: 'Taïwan', ar: 'تايوان' }, group: 'full', note: { en: 'Car licences only (class B).', fr: 'Permis voiture seulement (classe B).', ar: 'رخص السيارات فقط (الفئة B).' } },
 ]
 
 const RESULT: Record<Group, { badge: L3; validity: L3; steps: L3<string[]>; cost: L3 }> = {
@@ -76,6 +80,12 @@ const RESULT: Record<Group, { badge: L3; validity: L3; steps: L3<string[]>; cost
     validity: { en: 'You may drive for 6 months after registering residence. Your licence is on the privileged list (Anlage 11): it converts by simple exchange, no theory or practical test.', fr: 'Vous pouvez conduire 6 mois après votre Anmeldung. Votre permis figure sur la liste privilégiée (Anlage 11) : échange simple, sans examen théorique ni pratique.', ar: 'يمكنك القيادة 6 أشهر بعد تسجيل الإقامة. رخصتك ضمن القائمة المميزة (Anlage 11): تُبدَّل مباشرة دون امتحان نظري أو تطبيقي.' },
     steps: { en: ['Book an appointment at the Führerscheinstelle', 'Bring licence + certified translation if requested, passport, biometric photo, eye test', 'Hand in your foreign licence, receive the German one (~3–6 weeks)'], fr: ['Prenez rendez-vous à la Führerscheinstelle', 'Apportez permis + traduction certifiée si demandée, passeport, photo biométrique, test de vue', 'Remettez votre permis étranger, recevez l’allemand (~3–6 semaines)'], ar: ['احجز موعداً في مكتب الرخص (Führerscheinstelle)', 'أحضر الرخصة + ترجمة معتمدة إن طُلبت، وجواز السفر، وصورة بيومترية، وفحص نظر', 'تسلّم رخصتك الأجنبية وتستلم الألمانية (3–6 أسابيع تقريباً)'] },
     cost: { en: 'Cost: ~€40–80 (fees + photo + eye test)', fr: 'Coût : ~40–80 € (frais + photo + test de vue)', ar: 'التكلفة: نحو 40–80 € (رسوم + صورة + فحص نظر)' },
+  },
+  practical: {
+    badge: { en: '🟡 Practical test only', fr: '🟡 Examen pratique seulement', ar: '🟡 الامتحان التطبيقي فقط' },
+    validity: { en: 'You may drive for 6 months after registering residence. After that you exchange your licence: no theory test, but you must pass the German practical test.', fr: 'Vous pouvez conduire 6 mois après votre Anmeldung. Ensuite, vous échangez votre permis : pas d’examen théorique, mais l’examen pratique allemand est obligatoire.', ar: 'يمكنك القيادة 6 أشهر بعد تسجيل الإقامة. بعدها تبدّل رخصتك: دون امتحان نظري، لكن يجب اجتياز الامتحان التطبيقي الألماني.' },
+    steps: { en: ['Apply for the exchange at the Führerscheinstelle', 'Register at a Fahrschule and take a few refresher lessons', 'Pass the practical test, then collect your German licence'], fr: ['Déposez la demande d’échange à la Führerscheinstelle', 'Inscrivez-vous dans une Fahrschule et prenez quelques leçons', 'Réussissez l’examen pratique, puis retirez votre permis allemand'], ar: ['قدّم طلب التبديل لدى مكتب الرخص (Führerscheinstelle)', 'سجّل في مدرسة سياقة وخذ بضع دروس للمراجعة', 'اجتز الامتحان التطبيقي ثم تسلّم رخصتك الألمانية'] },
+    cost: { en: 'Cost: fees plus the practical test and any lessons you take. Ask the driving school for a price.', fr: 'Coût : frais, examen pratique et leçons éventuelles. Demandez un devis à l’auto-école.', ar: 'التكلفة: الرسوم مع الامتحان التطبيقي وأي دروس تأخذها. اطلب السعر من مدرسة السياقة.' },
   },
   partial: {
     badge: { en: '🟡 Exchange with conditions', fr: '🟡 Échange sous conditions', ar: '🟡 تبديل بشروط' },
@@ -132,7 +142,7 @@ export default function LicenseChecker({ locale }: { locale: AppLocale }) {
           <span className={`inline-block text-sm font-black rounded-full px-4 py-1.5 ${
             group === 'eu' ? 'bg-green-100 text-green-800'
             : group === 'full' ? 'bg-emerald-100 text-emerald-800'
-            : group === 'partial' ? 'bg-yellow-100 text-yellow-800'
+            : group === 'partial' || group === 'practical' ? 'bg-yellow-100 text-yellow-800'
             : 'bg-orange-100 text-orange-800'
           }`}>
             {t(r.badge)}

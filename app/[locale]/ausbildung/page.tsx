@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   })
 }
 
-const AUSBILDUNG_CATEGORIES = ['Ausbildung', 'العمل']
+const AUSBILDUNG_CATEGORIES = ['ausbildung']
 
 const PILLARS: [PathPillar, PathPillar, PathPillar] = [
   { key: 'learnGerman', icon: <Icon name="book"   size={28} />, href: '/learn-german' },

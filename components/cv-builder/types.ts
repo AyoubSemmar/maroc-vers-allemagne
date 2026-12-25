@@ -45,7 +45,6 @@ export type DocumentFile = {
   // Populated when the file has been auto-uploaded to Supabase Storage
   // and a row inserted into user_documents.
   storagePath?: string
-  storageUrl?: string
   savedId?: string       // user_documents.id
   uploading?: boolean
   uploadError?: string

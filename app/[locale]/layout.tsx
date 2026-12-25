@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Geist } from "next/font/google";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
@@ -23,7 +22,6 @@ import SideAds from "@/components/ads/SideAds";
 import { ADSENSE_CLIENT } from "@/components/ads/config";
 
 
-const geist = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -123,7 +121,7 @@ export default async function LocaleLayout({
   // whole site can be CDN/ISR-cached. The StudyBuddy-tracker exclusion that used
   // to read the Host header here now lives in <NonTrackerHost> (client-side host
   // check) — see that component for why. The head scripts below (consent /
-  // AdSense loader / brand JSON-LD) render on every host; that's harmless on the
+  // AdSense account / brand JSON-LD) render on every host; that's harmless on the
   // internal tracker (not indexed, no ad slots) and keeps AdSense verification
   // working on the real domain.
 
@@ -131,25 +129,16 @@ export default async function LocaleLayout({
     <html
       lang={typedLocale}
       dir={dir}
-      className={`${geist.variable} h-full antialiased`}
+      className="h-full antialiased"
       suppressHydrationWarning
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
         <script dangerouslySetInnerHTML={{ __html: consentInitScript }} />
-        {/* AdSense loader — emitted as a literal <script> in <head> (React 19
-            hoists it) so AdSense's verifier finds the exact snippet. next/script
-            only renders a preload + JS injector, which the crawler doesn't
-            recognise. Rendered on every host (harmless on the internal tracker:
-            it's not indexed and has no ad slots). */}
-        {ADSENSE_CLIENT && (
-          // eslint-disable-next-line @next/next/no-sync-scripts
-          <script
-            async
-            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
-            crossOrigin="anonymous"
-          />
-        )}
+        {/* Tells AdSense whose site this is. The ad code itself (about 370 KB
+            with Google's consent window) is loaded by AdSlot, when a reader gets
+            close to an ad. */}
+        {ADSENSE_CLIENT && <meta name="google-adsense-account" content={ADSENSE_CLIENT} />}
         {/* Site-wide Organization + WebSite schema. The WebSite node's
             SearchAction makes the site eligible for a Google sitelinks search
             box. Rendered on every host — harmless on the internal tracker, which

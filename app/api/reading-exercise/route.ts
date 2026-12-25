@@ -1,5 +1,6 @@
 import Anthropic from '@anthropic-ai/sdk'
 import { trackedMessage } from '@/lib/ai-usage'
+import { aiLimitReached, LIMIT_BODY } from '@/lib/ai-limits'
 import { NextRequest, NextResponse } from 'next/server'
 import { READING_SPECS, type ReadingLevel } from '@/lib/readingExerciseData'
 import { createClient as createServerSupabase } from '@/lib/supabase-server'
@@ -116,6 +117,8 @@ export async function POST(req: NextRequest) {
     const dateKey = body.dateKey || new Date().toISOString().slice(0, 10)
     const seed = `${user.id}|${body.level}|${dateKey}`
     const topic = pickRandom(spec.topics, seed)
+
+    if (await aiLimitReached(user.id, 'reading')) return NextResponse.json(LIMIT_BODY, { status: 429 })
 
     const client = new Anthropic({ apiKey })
     const resp = await trackedMessage(client, {

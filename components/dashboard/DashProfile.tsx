@@ -14,7 +14,7 @@ import { createClient } from '@/lib/supabase-browser'
 import {
   UserDocument, DocumentType,
   DOC_TYPE_LABELS, UPLOAD_TYPES,
-  fetchDocuments, uploadDocument, deleteDocument,
+  fetchDocuments, uploadDocument, deleteDocument, getDocumentUrl,
 } from '@/lib/documents'
 import { STORAGE_KEY } from '@/components/cv-builder/utils'
 import { useCourseAccess } from '@/lib/useCourseAccess'
@@ -98,6 +98,24 @@ export default function DashProfile() {
     setDocs(ctx.docs)
     setDocsLoading(false)
   }, [ctx.docs])
+
+  async function handleOpenFile(doc: UserDocument) {
+    if (!doc.file_path) return
+    // Open the tab inside the click, or the browser blocks it as a pop-up.
+    const tab = window.open('', '_blank')
+    try {
+      const url = await getDocumentUrl(doc.file_path)
+      if (tab) {
+        tab.opener = null
+        tab.location.href = url
+      } else {
+        window.location.href = url
+      }
+    } catch {
+      tab?.close()
+      showToast(tProf('docs.openFileErr'))
+    }
+  }
 
   // ── Delete account ────────────────────────────────────────────
   const [showDeleteConfirm, setShowDeleteConfirm] = useState(false)
@@ -533,10 +551,10 @@ export default function DashProfile() {
                           {tProf('docs.viewLetter')}
                         </button>
                       )}
-                      {doc.source === 'upload' && doc.file_url && (
-                        <a href={doc.file_url} target="_blank" rel="noopener noreferrer" className="dashprof-chip">
+                      {doc.source === 'upload' && doc.file_path && (
+                        <button type="button" onClick={() => handleOpenFile(doc)} className="dashprof-chip">
                           {tProf('docs.openFile')}
-                        </a>
+                        </button>
                       )}
                       <button type="button" onClick={() => handleDeleteDoc(doc)} className="dashprof-chip dashprof-chip-danger">
                         {tProf('docs.delete')}

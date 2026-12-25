@@ -38,6 +38,15 @@ const PROFESSIONS: Prof[] = [
   { de: 'Friseur/in', years: [750, 850, 1000], start: 2300 },
 ]
 
+// Word for the official job search: most titles work with the part before the
+// slash; the ones that would be too broad ("Kaufmann") are named here.
+const SEARCH_WORDS: [RegExp, string][] = [
+  [/Büromanagement/, 'Büromanagement'], [/Einzelhandel/, 'Kaufmann Einzelhandel'],
+  [/^Medizinische/, 'Medizinische Fachangestellte'], [/^Zahnmedizinische/, 'Zahnmedizinische Fachangestellte'],
+  [/SHK/, 'Anlagenmechaniker SHK'], [/Lagerlogistik/, 'Fachkraft Lagerlogistik'],
+]
+const searchWord = (de: string) => SEARCH_WORDS.find(([re]) => re.test(de))?.[1] ?? de.split('/')[0]
+
 // Training pay sits below the income-tax threshold in almost all cases, so
 // net ≈ gross minus employee social contributions (~20.4%).
 const SOCIAL = 0.204
@@ -56,7 +65,7 @@ const T = {
   netY1: { en: '≈ net in year 1', fr: '≈ net en 1ʳᵉ année', ar: '≈ الصافي في السنة الأولى' } as L3,
   start: { en: 'Typical starting salary after the Ausbildung', fr: 'Salaire de départ typique après l’Ausbildung', ar: 'راتب البداية المعتاد بعد الأوسبيلدونغ' } as L3,
   startNote: { en: 'gross/month, rises with experience', fr: 'brut/mois, augmente avec l’expérience', ar: 'إجمالي شهرياً، يرتفع مع الخبرة' } as L3,
-  jobsCta: { en: 'See live offers for this profession', fr: 'Voir les offres en direct pour ce métier', ar: 'شاهد العروض الحية لهذه المهنة' } as L3,
+  jobsCta: { en: 'Find offers for this profession', fr: 'Trouver des offres pour ce métier', ar: 'ابحث عن عروض لهذه المهنة' } as L3,
   netCta: { en: 'Compute the exact net with our Brutto-Netto calculator', fr: 'Calculez le net exact avec notre calculateur brut-net', ar: 'احسب الصافي بدقة عبر حاسبة الراتب الصافي' } as L3,
   disclaimer: {
     en: 'Tariff averages (2027), rounded. Actual pay varies by employer, region and collective agreement. The legal minimum training wage is €764/month in year 1 (2027).',
@@ -143,7 +152,7 @@ export default function SalaryExplorer({ locale }: { locale: AppLocale }) {
 
           <div className="flex flex-col gap-2 mt-5">
             <Link
-              href="/ausbildung-jobs"
+              href={{ pathname: '/ausbildung-jobs', query: { was: searchWord(selected.de) } }}
               className="block text-center bg-green-700 hover:bg-green-800 text-white font-bold rounded-xl px-5 py-3 text-sm transition-colors"
             >
               {t(T.jobsCta)} →
