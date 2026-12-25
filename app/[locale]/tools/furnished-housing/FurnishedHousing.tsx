@@ -25,7 +25,7 @@ const T = {
   // Why furnished-first
   whyTitle: { en: 'Why start with a furnished, mid-term rental?', fr: 'Pourquoi commencer par une location meublée à moyen terme ?', ar: 'لماذا تبدأ بسكن مفروش متوسط المدة؟' } as L3,
   why1: {
-    en: 'Book from your phone, before you fly. No in-person viewing, no German bank account, no Schufa credit record required — the exact things you cannot have yet from Morocco.',
+    en: 'Book from your phone, before you fly. No in-person viewing, no German bank account, no Schufa credit record required — the exact things you cannot have yet from abroad.',
     fr: 'Réservez depuis votre téléphone, avant de partir. Sans visite sur place, sans compte bancaire allemand, sans Schufa — précisément ce que vous ne pouvez pas encore avoir depuis le Maroc.',
     ar: 'احجز من هاتفك قبل السفر. دون معاينة شخصية، دون حساب بنكي ألماني، دون سجل Schufa — وهي بالضبط الأمور التي لا يمكنك امتلاكها بعد من المغرب.',
   } as L3,

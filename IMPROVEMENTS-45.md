@@ -20,18 +20,18 @@ Status: ✅ live · 🟡 done, not live · ⬜ open · 👤 needs the owner
 | # | What | Status |
 |---|---|---|
 | 10 | Delete the loading screen (`app/[locale]/loading.tsx`) | ✅ |
-| 11 | Ad code only near an ad; phone-size photos (222 KB to about 30 KB) | 🟡 |
+| 11 | Ad code only near an ad; phone-size photos (222 KB to about 30 KB) | ✅ |
 | 12 | Wrong language signals (hreflang header) | ✅ |
 | 13 | Lessons visible to Google: links in the page and 1 sitemap entry per language | ✅ |
 | 14 | Preview picture for shared links | ✅ |
-| 15 | Alerts when a page breaks (every 3 hours), second backup outside Supabase with a restore test (`scripts/backup-content.mjs`, `scripts/backup-restore-test.mjs`) | 🟡 |
+| 15 | Alerts when a page breaks (every 3 hours), second backup outside Supabase with a restore test (`scripts/backup-content.mjs`, `scripts/backup-restore-test.mjs`) | ✅ |
 
 ## C. Tools
 | # | What | Status |
 |---|---|---|
-| 16 | Rebuild tax refund and net salary | ⬜ |
-| 17 | Translate 11 tools: tr, then fa, ru, es | ⬜ |
-| 18 | Measure tool use, one clear next step | ⬜ |
+| 16 | Rebuild tax refund and net salary | 🟡 |
+| 17 | Translate 11 tools: tr, then fa, ru, es | 🟡 |
+| 18 | Measure tool use, one clear next step | 🟡 |
 | 19 | CV PDF from real text | ⬜ |
 | 20 | Merge city comparison + living cost, eligibility + timeline | ⬜ |
 | 21 | Blue Card salary check | ⬜ |

@@ -1,10 +1,12 @@
 import type { Metadata } from 'next'
 import type { AppLocale } from '@/i18n/routing'
 import { buildLocaleMetadata } from '@/lib/seo/buildLocaleMetadata'
-import { pick3, TOOL_INDEX_LOCALES, type L3 } from '@/lib/toolStrings'
+import { pick3, type L3 } from '@/lib/toolStrings'
+import { toolLocales } from '@/lib/toolTexts'
 import RelatedTools from '@/components/seo/RelatedTools'
 import Tool3Seo from '@/components/seo/Tool3Seo'
 import InsuranceChooser from './InsuranceChooser'
+import ToolTexts from '@/components/tools/ToolTexts'
 
 type Props = { params: Promise<{ locale: AppLocale }> }
 
@@ -22,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     path: '/tools/health-insurance-germany',
     title: m.t,
     description: m.d,
-    indexLocales: [...TOOL_INDEX_LOCALES] as AppLocale[],
+    indexLocales: toolLocales('health-insurance-germany'),
   })
 }
 
@@ -50,7 +52,7 @@ export default async function HealthInsurancePage({ params }: Props) {
   const { locale } = await params
   return (
     <>
-      <InsuranceChooser locale={locale} />
+      <ToolTexts locale={locale} tool="health-insurance-germany"><InsuranceChooser locale={locale} /></ToolTexts>
       <Tool3Seo locale={locale} heading={SEO.heading} paragraphs={SEO.paragraphs} />
       <RelatedTools locale={locale} current="healthInsurance" />
     </>

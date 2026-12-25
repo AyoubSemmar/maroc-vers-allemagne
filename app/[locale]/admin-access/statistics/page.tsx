@@ -31,7 +31,7 @@ export default async function StatisticsPage({ searchParams }: { searchParams: P
   const db = adminDb()
   const head = (table: string) => db.from(table).select('*', { count: 'exact', head: true })
 
-  const [students, learning, byDay, docs, daily, pages, terms, languages, sources, articles, jobs, unis, newsletter] = await Promise.all([
+  const [students, learning, byDay, docs, daily, pages, terms, languages, sources, articles, jobs, unis, newsletter, toolRes] = await Promise.all([
     loadStudents(), loadLearning(), learnersByDay(),
     readAll<{ doc_type: string; created_at: string }>('user_documents', 'doc_type,created_at', 'created_at,id'),
     db.rpc('analytics_daily', { p_days: n * 2 }),
@@ -40,6 +40,7 @@ export default async function StatisticsPage({ searchParams }: { searchParams: P
     db.rpc('analytics_top_dim', { p_dim: 'locale', p_days: n, p_limit: 15 }),
     db.rpc('analytics_top_dim', { p_dim: 'ref', p_days: n, p_limit: 40 }),
     head('articles'), head('ausbildung_jobs'), head('universities'), head('newsletter_subscribers'),
+    db.rpc('analytics_tools', { p_days: n }),
   ])
 
   const days = lastDays(n), inRange = new Set(days), earlier = new Set(daysBefore(n))
@@ -88,7 +89,19 @@ export default async function StatisticsPage({ searchParams }: { searchParams: P
     ['Finished 3 lessons or more', newcomers.filter((s) => s.lessonsDone >= 3).length],
     ['Handed in an exercise', newcomers.filter((s) => submitted.has(s.id)).length],
   ] as const
-  const errors = [daily, pages, terms, languages, sources].map((r) => r.error?.message).filter(Boolean)
+  // Tools: page views, first uses, followed links, partner clicks.
+  const events = (toolRes.data ?? []) as { kind: string; page: string; target: string | null; events: number }[]
+  const byKind = (kind: string, key: (e: (typeof events)[number]) => string) => {
+    const m = new Map<string, number>()
+    for (const e of events) if (e.kind === kind) m.set(key(e), (m.get(key(e)) ?? 0) + Number(e.events))
+    return m
+  }
+  const toolOf = (path: string) => nameOf(path.split('/')[2] ?? path)
+  const toolViews = byKind('pageview', (e) => toolOf(e.page))
+  const toolUses = byKind('tool_use', (e) => toolOf(e.page))
+  const nextSteps = byKind('next_step', (e) => `${toolOf(e.page)} → ${e.target}`)
+  const partnerClicks = byKind('partner_click', (e) => `${(e.target ?? '').replace(/^www\./, '')} (${e.page})`)
+  const errors = [daily, pages, terms, languages, sources, toolRes].map((r) => r.error?.message).filter(Boolean)
 
   return (
     <>
@@ -133,6 +146,14 @@ export default async function StatisticsPage({ searchParams }: { searchParams: P
           <Card title="Where visitors come from" note="Direct also covers clicks between pages of the site."><BarList rows={ranked(sourceNames).slice(0, 12)} /></Card>
           <Card title="Searches on the site"><BarList empty="No searches in this period." rows={((terms.data ?? []) as { term: string; searches: number }[]).map((t) => ({ key: t.term, label: t.term, value: Number(t.searches) }))} /></Card>
           <Card title="Documents saved"><BarList rows={count(made, (d) => DOCS[d.doc_type] ?? d.doc_type)} /></Card>
+        </div>
+
+        <div className="adm-grid-2">
+          <Card title="Tools used" note="Counted once per visit, when somebody first types or chooses something. The share compares it with the views of that tool.">
+            <BarList empty="No tool use counted in this period." rows={ranked(toolUses).map((r) => ({ ...r, label: toolViews.get(r.key) ? `${r.label} (${Math.min(100, Math.round((r.value / toolViews.get(r.key)!) * 100))}% of views)` : r.label }))} />
+          </Card>
+          <Card title="Clicks to partners" note="Links marked as sponsored, with the page they were on."><BarList empty="No partner clicks in this period." rows={ranked(partnerClicks).slice(0, 15)} /></Card>
+          <Card title="Next step after a tool"><BarList empty="No clicks counted in this period." rows={ranked(nextSteps).slice(0, 15)} /></Card>
         </div>
 
         <Card title="Content online">

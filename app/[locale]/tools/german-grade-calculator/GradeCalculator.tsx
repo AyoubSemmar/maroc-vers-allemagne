@@ -175,8 +175,8 @@ export default function GradeCalculator({ locale }: { locale: AppLocale }) {
         </div>
 
         <div className="flex gap-2 flex-wrap mt-6">
-          <Link href="/tools/anerkennung-wizard" className="rounded-lg bg-green-600 hover:bg-green-700 text-white text-xs font-bold px-4 py-2">{t(S.ctaAnerkennung)}</Link>
-          <Link href="/universities" className="rounded-lg border border-green-600 text-green-700 hover:bg-green-50 text-xs font-semibold px-4 py-2 bg-white">{t(S.ctaUnis)}</Link>
+          <Link href="/universities" className="rounded-lg bg-green-600 hover:bg-green-700 text-white text-xs font-bold px-4 py-2">{t(S.ctaUnis)}</Link>
+          <Link href="/tools/anerkennung-wizard" className="rounded-lg border border-green-600 text-green-700 hover:bg-green-50 text-xs font-semibold px-4 py-2 bg-white">{t(S.ctaAnerkennung)}</Link>
           <Link href="/tools/document-checklist" className="rounded-lg border border-green-600 text-green-700 hover:bg-green-50 text-xs font-semibold px-4 py-2 bg-white">{t(S.ctaChecklist)}</Link>
         </div>
         <p className="text-xs text-gray-400 mt-6">{t(S.disclaimer)}</p>

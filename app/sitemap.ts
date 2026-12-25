@@ -1,3 +1,4 @@
+import { toolLocales } from '@/lib/toolTexts'
 import type { MetadataRoute } from 'next'
 import { routing } from '@/i18n/routing'
 import { supabase } from '@/lib/supabase'
@@ -74,8 +75,8 @@ const STATIC_PATHS = [
   // and a 404 straight from the sitemap.
 ]
 
-// The 2026-07 tools carry en/fr/ar UI strings and are indexed only in those
-// locales (indexLocales on their pages) — the sitemap mirrors that exactly.
+// These tools are listed only in the languages they are really translated into
+// (lib/tool-i18n), the same as indexLocales on their pages.
 const TOOLS3_PATHS = [
   '/tools/chancenkarte-calculator',
   '/tools/sperrkonto-calculator',
@@ -89,7 +90,6 @@ const TOOLS3_PATHS = [
   '/tools/tax-refund-calculator',
   '/tools/furnished-housing',
 ]
-const TOOLS3_LOCALES = routing.locales.filter((l) => ['en', 'fr', 'ar'].includes(l))
 
 // Metadata routes are cached at build time by default, so articles added
 // straight to the database stayed out of the sitemap until the next deploy.
@@ -172,15 +172,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ),
   )
 
-  const tools3Entries: MetadataRoute.Sitemap = TOOLS3_PATHS.flatMap((path) =>
-    TOOLS3_LOCALES.map((loc) => ({
+  const tools3Entries: MetadataRoute.Sitemap = TOOLS3_PATHS.flatMap((path) => {
+    const locales = toolLocales(path.replace('/tools/', ''))
+    return locales.map((loc) => ({
       url: `${SITE}/${loc}${path}`,
       lastModified: yesterday,
       changeFrequency: 'monthly' as const,
       priority: 0.7,
-      alternates: langAlternates(TOOLS3_LOCALES, (l) => `${SITE}/${l}${path}`),
-    })),
-  )
+      alternates: langAlternates(locales, (l) => `${SITE}/${l}${path}`),
+    }))
+  })
 
   // Grammar reference: one indexable page per grammar topic, in every locale
   // (genuinely translated deep content — see grammar-topics.ts). hreflang groups

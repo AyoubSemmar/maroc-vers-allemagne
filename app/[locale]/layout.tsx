@@ -14,6 +14,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { routing, dirFor, type AppLocale } from "@/i18n/routing";
 import JsonLd from "@/components/seo/JsonLd";
 import AnalyticsBeacon from "@/components/analytics/AnalyticsBeacon";
+import ActionBeacon from "@/components/analytics/ActionBeacon";
 import MetaPixel from "@/components/analytics/MetaPixel";
 import MicrosoftClarity from "@/components/analytics/MicrosoftClarity";
 import { omitNamespaces, HEAVY_NAMESPACES } from "@/lib/i18n-heavy";
@@ -202,7 +203,7 @@ export default async function LocaleLayout({
           {/* Tracking — `deferred` so it never fires on the tracker host. */}
           <NonTrackerHost deferred><CookieConsent /></NonTrackerHost>
           <Analytics />
-          <NonTrackerHost deferred><AnalyticsBeacon /></NonTrackerHost>
+          <NonTrackerHost deferred><AnalyticsBeacon /><ActionBeacon /></NonTrackerHost>
           {/* Meta Pixel — self-gates on cookie consent; off on the tracker host
               and outside production. */}
           {process.env.NODE_ENV === "production" && (

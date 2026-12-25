@@ -1,10 +1,12 @@
 import type { Metadata } from 'next'
 import type { AppLocale } from '@/i18n/routing'
 import { buildLocaleMetadata } from '@/lib/seo/buildLocaleMetadata'
-import { pick3, TOOL_INDEX_LOCALES, type L3 } from '@/lib/toolStrings'
+import { pick3, type L3 } from '@/lib/toolStrings'
+import { toolLocales } from '@/lib/toolTexts'
 import RelatedTools from '@/components/seo/RelatedTools'
 import Tool3Seo from '@/components/seo/Tool3Seo'
 import BruttoNetto from './BruttoNetto'
+import ToolTexts from '@/components/tools/ToolTexts'
 
 type Props = { params: Promise<{ locale: AppLocale }> }
 
@@ -22,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     path: '/tools/brutto-netto-rechner',
     title: m.t,
     description: m.d,
-    indexLocales: [...TOOL_INDEX_LOCALES] as AppLocale[],
+    indexLocales: toolLocales('brutto-netto-rechner'),
   })
 }
 
@@ -39,9 +41,9 @@ export const SEO = {
       ar: 'يفقد الراتب الإجمالي الألماني نحو 30–40% قبل وصوله إلى حسابك: ضريبة دخل تصاعدية حسب فئتك الضريبية، إضافة إلى حصتك من التأمينات الاجتماعية — التقاعد (9.3%) والصحة (~8.5%) والرعاية والبطالة. تطبق هذه الحاسبة معادلة الضريبة الرسمية §32a ومعدلات الاشتراك الحالية لتقدير راتبك الصافي الحقيقي.',
     } as L3,
     {
-      en: 'Compare tax classes I–V (married couples often save with the III/V combination), toggle church tax, and see exactly where every euro goes. Whether you are weighing a job offer, an Ausbildung salary or a Blue Card threshold, always negotiate in Brutto and judge in Netto — against the living costs of your target city.',
-      fr: 'Comparez les classes d’impôt I à V (les couples mariés gagnent souvent avec la combinaison III/V), activez l’impôt d’église et voyez où part chaque euro. Offre d’emploi, salaire d’Ausbildung ou seuil de Carte bleue : négociez toujours en brut et jugez en net — face au coût de la vie de votre ville cible.',
-      ar: 'قارن بين الفئات الضريبية I–V (غالباً ما يوفر المتزوجون بتركيبة III/V)، وفعّل ضريبة الكنيسة، وشاهد أين يذهب كل يورو. سواء كنت تقيّم عرض عمل أو راتب أوسبيلدونغ أو عتبة البطاقة الزرقاء: فاوض دائماً بالإجمالي واحكم بالصافي — مقارنةً بتكاليف مدينتك المستهدفة.',
+      en: 'Compare tax classes I–VI (married couples often save with the III/V combination), toggle church tax, and see exactly where every euro goes. Whether you are weighing a job offer, an Ausbildung salary or a Blue Card threshold, always negotiate in Brutto and judge in Netto — against the living costs of your target city.',
+      fr: 'Comparez les classes d’impôt I à VI (les couples mariés gagnent souvent avec la combinaison III/V), activez l’impôt d’église et voyez où part chaque euro. Offre d’emploi, salaire d’Ausbildung ou seuil de Carte bleue : négociez toujours en brut et jugez en net — face au coût de la vie de votre ville cible.',
+      ar: 'قارن بين الفئات الضريبية I–VI (غالباً ما يوفر المتزوجون بتركيبة III/V)، وفعّل ضريبة الكنيسة، وشاهد أين يذهب كل يورو. سواء كنت تقيّم عرض عمل أو راتب أوسبيلدونغ أو عتبة البطاقة الزرقاء: فاوض دائماً بالإجمالي واحكم بالصافي — مقارنةً بتكاليف مدينتك المستهدفة.',
     } as L3,
   ],
 }
@@ -50,7 +52,7 @@ export default async function BruttoNettoPage({ params }: Props) {
   const { locale } = await params
   return (
     <>
-      <BruttoNetto locale={locale} />
+      <ToolTexts locale={locale} tool="brutto-netto-rechner"><BruttoNetto locale={locale} /></ToolTexts>
       <Tool3Seo locale={locale} heading={SEO.heading} paragraphs={SEO.paragraphs} />
       <RelatedTools locale={locale} current="bruttoNetto" />
     </>

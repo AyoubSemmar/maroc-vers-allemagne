@@ -1,15 +1,41 @@
-// Lightweight i18n for the 2026-07 tool additions (Chancenkarte, Sperrkonto,
-// Brutto-Netto, Anerkennung, city comparator). Unlike the original tools these
-// don't add namespaces to all 12 message files: they carry full strings for
-// the audience's query languages (en/fr/ar) and fall back to English
-// elsewhere — matching their SEO policy (indexLocales: en/fr/ar).
+// Texts of the calculators and wizards. English, French and Arabic are written
+// in the tool files. Other languages live in lib/tool-i18n/<locale>.json, one
+// block per tool, with the ENGLISH TEXT AS THE KEY: after changing an English
+// text run `node scripts/content/tool-i18n/check.mjs` to see what needs a new
+// translation. Without one the reader gets English.
 export type L3<T = string> = { en: T; fr: T; ar: T }
 
-export function pick3<T>(locale: string, v: L3<T>): T {
-  return (v as Record<string, T>)[locale] ?? v.en
+const added: Record<string, Record<string, string>> = {}
+
+/** Makes translations known to pick3 (see components/tools/ToolTexts.tsx). */
+export function addToolTexts(locale: string, texts: Record<string, string>) {
+  added[locale] = { ...added[locale], ...texts }
 }
 
-export const TOOL_INDEX_LOCALES = ['en', 'fr', 'ar'] as const
+function translate<T>(value: T, texts: Record<string, string>): T {
+  if (typeof value === 'string') return (texts[value] ?? value) as T
+  if (Array.isArray(value)) return value.map((v) => translate(v, texts)) as T
+  if (value && typeof value === 'object') {
+    return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, translate(v, texts)])) as T
+  }
+  return value
+}
+
+export function pick3<T>(locale: string, v: L3<T>): T {
+  const own = (v as Record<string, T>)[locale]
+  if (own !== undefined) return own
+  return added[locale] ? translate(v.en, added[locale]) : v.en
+}
+
+/** Puts values into a text: fill('Up to {limit}', { limit: 633 }). */
+export function fill(text: string, values: Record<string, string | number>): string {
+  return text.replace(/\{(\w+)\}/g, (all, key) => String(values[key] ?? all))
+}
+
+/** Number and date format of a locale; Arabic with Latin digits. */
+export function toolIntl(locale: string): string {
+  return ({ ar: 'ar-MA', fa: 'fa-IR-u-nu-latn', en: 'en-GB', fr: 'fr-FR' } as Record<string, string>)[locale] ?? locale
+}
 
 /** Sperrkonto / blocked-account providers. Swap the URLs for referral links
  *  via env once affiliate accounts are approved — no code change needed. */

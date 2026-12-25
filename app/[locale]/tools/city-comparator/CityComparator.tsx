@@ -4,7 +4,7 @@ import { useMemo, useState } from 'react'
 import { Link } from '@/i18n/navigation'
 import { dirFor, type AppLocale } from '@/i18n/routing'
 import ToolHero from '@/components/tools/ToolHero'
-import { pick3, type L3 } from '@/lib/toolStrings'
+import { pick3, fill, toolIntl, type L3 } from '@/lib/toolStrings'
 import { calculate, type AccommodationKey, type CityKey, type LifestyleKey } from '@/lib/livingCostData'
 
 const CITY_LABEL: Record<CityKey, string> = {
@@ -44,11 +44,11 @@ const S = {
   insurance: { en: 'Health insurance', fr: 'Assurance santé', ar: 'التأمين الصحي' } as L3,
   fun: { en: 'Leisure', fr: 'Loisirs', ar: 'الترفيه' } as L3,
   total: { en: 'Total / month', fr: 'Total / mois', ar: 'المجموع / شهر' } as L3,
-  verdict: (city: string, monthly: string, yearly: string): L3 => ({
-    en: `${city} is cheaper: you save ~${monthly} €/month — that’s ~${yearly} € per year.`,
-    fr: `${city} est moins chère : ~${monthly} €/mois d’économie — soit ~${yearly} € par an.`,
-    ar: `${city} أرخص: توفر نحو ${monthly} € شهرياً — أي نحو ${yearly} € سنوياً.`,
-  }),
+  verdict: {
+    en: '{city} is cheaper: you save ~{monthly} €/month — that’s ~{yearly} € per year.',
+    fr: '{city} est moins chère : ~{monthly} €/mois d’économie — soit ~{yearly} € par an.',
+    ar: '{city} أرخص: توفر نحو {monthly} € شهرياً — أي نحو {yearly} € سنوياً.',
+  } as L3,
   same: { en: 'Both cities cost about the same for this profile.', fr: 'Les deux villes coûtent à peu près pareil pour ce profil.', ar: 'تكلفة المدينتين متقاربة لهذا النمط.' } as L3,
   ctaLcc: { en: 'Full living-cost calculator →', fr: 'Calculateur complet du coût de la vie →', ar: 'الحاسبة الكاملة لتكلفة المعيشة ←' } as L3,
   ctaNet: { en: 'What salary do you need? Brutto→Netto →', fr: 'Quel salaire vous faut-il ? Brut→Net →', ar: 'ما الراتب الذي تحتاجه؟ إجمالي←صافي ←' } as L3,
@@ -58,7 +58,7 @@ const S = {
 export default function CityComparator({ locale }: { locale: AppLocale }) {
   const t = <T,>(v: L3<T>) => pick3(locale, v)
   const dir = dirFor(locale)
-  const fmt = useMemo(() => new Intl.NumberFormat(locale === 'ar' ? 'ar-MA' : locale === 'fr' ? 'fr-FR' : 'en-GB', { maximumFractionDigits: 0 }), [locale])
+  const fmt = useMemo(() => new Intl.NumberFormat(toolIntl(locale), { maximumFractionDigits: 0 }), [locale])
 
   const [a, setA] = useState<CityKey>('munich')
   const [b, setB] = useState<CityKey>('leipzig')
@@ -143,7 +143,7 @@ export default function CityComparator({ locale }: { locale: AppLocale }) {
         <div className="mt-4 rounded-2xl border-2 border-green-300 bg-green-50 p-5 text-sm font-semibold text-green-900">
           {Math.abs(diff) < 30
             ? t(S.same)
-            : '💡 ' + t(S.verdict(cheaper.split(' ·')[0], fmt.format(Math.round(Math.abs(diff))), fmt.format(Math.round(Math.abs(diff) * 12))))}
+            : '💡 ' + fill(t(S.verdict), { city: cheaper.split(' ·')[0], monthly: fmt.format(Math.round(Math.abs(diff))), yearly: fmt.format(Math.round(Math.abs(diff) * 12)) })}
         </div>
 
         <div className="flex gap-2 flex-wrap mt-6">

@@ -4,7 +4,8 @@ import { getTranslations } from 'next-intl/server'
 import { Link } from '@/i18n/navigation'
 import { dirFor, type AppLocale } from '@/i18n/routing'
 import { buildLocaleMetadata } from '@/lib/seo/buildLocaleMetadata'
-import { pick3, TOOL_INDEX_LOCALES, type L3 } from '@/lib/toolStrings'
+import { pick3, type L3 } from '@/lib/toolStrings'
+import { toolLocales } from '@/lib/toolTexts'
 import AdSlot from '@/components/ads/AdSlot'
 
 type Props = { params: Promise<{ locale: AppLocale }> }
@@ -58,7 +59,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     path: '/tools',
     title: m.t,
     description: m.d,
-    indexLocales: [...TOOL_INDEX_LOCALES] as AppLocale[],
+    indexLocales: toolLocales('hub'),
   })
 }
 

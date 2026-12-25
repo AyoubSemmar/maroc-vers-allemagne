@@ -1,10 +1,12 @@
 import type { Metadata } from 'next'
 import type { AppLocale } from '@/i18n/routing'
 import { buildLocaleMetadata } from '@/lib/seo/buildLocaleMetadata'
-import { pick3, TOOL_INDEX_LOCALES, type L3 } from '@/lib/toolStrings'
+import { pick3, type L3 } from '@/lib/toolStrings'
+import { toolLocales } from '@/lib/toolTexts'
 import RelatedTools from '@/components/seo/RelatedTools'
 import Tool3Seo from '@/components/seo/Tool3Seo'
 import ChancenkarteCalculator from './ChancenkarteCalculator'
+import ToolTexts from '@/components/tools/ToolTexts'
 
 type Props = { params: Promise<{ locale: AppLocale }> }
 
@@ -22,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     path: '/tools/chancenkarte-calculator',
     title: m.t,
     description: m.d,
-    indexLocales: [...TOOL_INDEX_LOCALES] as AppLocale[],
+    indexLocales: toolLocales('chancenkarte-calculator'),
   })
 }
 
@@ -39,9 +41,9 @@ export const SEO = {
       ar: 'بطاقة الفرص (Chancenkarte) هي تأشيرة البحث عن عمل الألمانية بنظام النقاط منذ يونيو 2024: بست نقاط يمكنك الانتقال إلى ألمانيا لمدة 12 شهراً للبحث عن عمل — دون عرض مسبق. تطبق هذه الحاسبة المجانية المعايير الرسمية للمادة §20a: المؤهل والاعتراف الجزئي، مهن النقص، الخبرة المهنية، مستوى الألمانية (A2–B2) والإنجليزية، العمر، الإقامات السابقة في ألمانيا والزوج المرافق.',
     } as L3,
     {
-      en: 'Enter your profile and see your score instantly, with concrete tips to close the gap — reaching German A2 adds a point, partial recognition of your qualification adds four. The calculator also shows the money requirement (about 1,027 € per month, usually via a blocked account) so you know the full picture before applying at the German embassy.',
-      fr: 'Renseignez votre profil et voyez votre score instantanément, avec des conseils concrets pour combler l’écart — l’allemand A2 ajoute un point, la reconnaissance partielle du diplôme en ajoute quatre. Le calculateur affiche aussi l’exigence financière (environ 1 027 € par mois, en général via un compte bloqué) pour une vision complète avant le dépôt à l’ambassade.',
-      ar: 'أدخل بياناتك وشاهد نقاطك فوراً مع نصائح عملية لسد الفجوة — فالوصول إلى A2 بالألمانية يضيف نقطة، والاعتراف الجزئي بالمؤهل يضيف أربع نقاط. كما تعرض الحاسبة الشرط المالي (نحو 1,027 € شهرياً عبر حساب مجمّد عادةً) لتعرف الصورة الكاملة قبل التقديم لدى السفارة الألمانية.',
+      en: 'Enter your profile and see your score instantly, with concrete tips to close the gap — reaching German A2 adds a point, partial recognition of your qualification adds four. The calculator also shows the money requirement (about 1,091 € per month, usually via a blocked account) so you know the full picture before applying at the German embassy.',
+      fr: 'Renseignez votre profil et voyez votre score instantanément, avec des conseils concrets pour combler l’écart — l’allemand A2 ajoute un point, la reconnaissance partielle du diplôme en ajoute quatre. Le calculateur affiche aussi l’exigence financière (environ 1 091 € par mois, en général via un compte bloqué) pour une vision complète avant le dépôt à l’ambassade.',
+      ar: 'أدخل بياناتك وشاهد نقاطك فوراً مع نصائح عملية لسد الفجوة — فالوصول إلى A2 بالألمانية يضيف نقطة، والاعتراف الجزئي بالمؤهل يضيف أربع نقاط. كما تعرض الحاسبة الشرط المالي (نحو 1,091 € شهرياً عبر حساب مجمّد عادةً) لتعرف الصورة الكاملة قبل التقديم لدى السفارة الألمانية.',
     } as L3,
   ],
 }
@@ -50,7 +52,7 @@ export default async function ChancenkartePage({ params }: Props) {
   const { locale } = await params
   return (
     <>
-      <ChancenkarteCalculator locale={locale} />
+      <ToolTexts locale={locale} tool="chancenkarte-calculator"><ChancenkarteCalculator locale={locale} /></ToolTexts>
       <Tool3Seo locale={locale} heading={SEO.heading} paragraphs={SEO.paragraphs} />
       <RelatedTools locale={locale} current="chancenkarte" />
     </>

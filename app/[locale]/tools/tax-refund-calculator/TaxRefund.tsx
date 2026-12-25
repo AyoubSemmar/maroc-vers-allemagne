@@ -1,8 +1,10 @@
 'use client'
 
 import { useState } from 'react'
+import { Link } from '@/i18n/navigation'
 import { dirFor, type AppLocale } from '@/i18n/routing'
-import { pick3, type L3 } from '@/lib/toolStrings'
+import { pick3, toolIntl, type L3 } from '@/lib/toolStrings'
+import { refund2026, EMPLOYEE_ALLOWANCE } from '@/lib/germanPayroll'
 import ToolHero from '@/components/tools/ToolHero'
 
 // Partner links — env-swappable once affiliate accounts are approved.
@@ -11,71 +13,97 @@ const APPS = [
   { name: 'Wundertax', url: process.env.NEXT_PUBLIC_AFF_WUNDERTAX_URL || 'https://wundertax.de/' },
 ]
 
-// §32a EStG income tax 2026 final tariff (zvE = taxable income, annual).
-function incomeTax(zvE: number): number {
-  const x = Math.floor(zvE)
-  if (x <= 12348) return 0
-  if (x <= 17799) { const y = (x - 12348) / 10000; return Math.floor((914.51 * y + 1400) * y) }
-  if (x <= 69878) { const z = (x - 17799) / 10000; return Math.floor((173.10 * z + 2397) * z + 1034.87) }
-  if (x <= 277825) return Math.floor(0.42 * x - 11135.63)
-  return Math.floor(0.45 * x - 19470.38)
-}
-
-function taxByClass(zvE: number, cls: '1' | '2' | '3' | '4'): number {
-  if (cls === '3') return 2 * incomeTax(zvE / 2) // splitting
-  if (cls === '2') return incomeTax(Math.max(0, zvE - 4260)) // single-parent relief
-  return incomeTax(zvE)
-}
-
-const PAUSCHALE = 1230 // Werbungskosten flat allowance
+// Job costs 2026: €0.38 per km one way from the first km (since 1 January
+// 2026), €6 per home-office day up to €1,260, flat rate for a move €964.
+const PER_KM = 0.38
+const HOME_OFFICE_DAY = 6
+const HOME_OFFICE_MAX = 1260
+const MOVING = 964
 
 const T = {
   eyebrow: { en: 'Tax refund', fr: 'Remboursement d’impôts', ar: 'استرجاع الضرائب' } as L3,
-  title: { en: 'German Tax Refund Estimator', fr: 'Estimateur de remboursement d’impôts allemand', ar: 'حاسبة استرجاع الضرائب في ألمانيا' } as L3,
-  sub: { en: 'The average German tax return brings back ~€1,100. Enter your numbers and see what a Steuererklärung would likely return to you.', fr: 'La déclaration d’impôts allemande rapporte en moyenne ~1 100 €. Entrez vos chiffres et estimez ce qu’une Steuererklärung vous rendrait.', ar: 'يعيد التصريح الضريبي الألماني في المتوسط نحو 1100 €. أدخل أرقامك وقدّر ما قد تسترجعه من Steuererklärung.' } as L3,
-  gross: { en: 'Gross annual salary (€)', fr: 'Salaire brut annuel (€)', ar: 'الراتب الإجمالي السنوي (€)' } as L3,
+  title: { en: 'German Tax Refund Estimator 2026', fr: 'Estimateur de remboursement d’impôts allemand 2026', ar: 'حاسبة استرجاع الضرائب في ألمانيا 2026' } as L3,
+  sub: {
+    en: 'Did you start working in Germany during the year? Then a large part of your wage tax may come back. Enter your numbers for 2026.',
+    fr: 'Vous avez commencé à travailler en Allemagne en cours d’année ? Une grande partie de l’impôt retenu peut vous revenir. Entrez vos chiffres de 2026.',
+    ar: 'هل بدأت العمل في ألمانيا خلال السنة؟ قد يعود إليك جزء كبير من ضريبة الأجر. أدخل أرقامك لسنة 2026.',
+  } as L3,
+  start: { en: 'When did you start working in Germany?', fr: 'Quand avez-vous commencé à travailler en Allemagne ?', ar: 'متى بدأت العمل في ألمانيا؟' } as L3,
+  before: { en: 'Before 2026 (worked all year)', fr: 'Avant 2026 (toute l’année)', ar: 'قبل 2026 (عملت السنة كلها)' } as L3,
+  gross: { en: 'Gross salary per month (€)', fr: 'Salaire brut par mois (€)', ar: 'الراتب الإجمالي الشهري (€)' } as L3,
   cls: { en: 'Tax class', fr: 'Classe d’impôt', ar: 'الفئة الضريبية' } as L3,
-  commute: { en: 'Commute one-way (km)', fr: 'Trajet domicile-travail aller (km)', ar: 'مسافة الذهاب للعمل (كلم)' } as L3,
-  days: { en: 'Office days / year', fr: 'Jours au bureau / an', ar: 'أيام العمل الحضوري سنوياً' } as L3,
-  homeoffice: { en: 'Home-office days / year', fr: 'Jours de télétravail / an', ar: 'أيام العمل من المنزل سنوياً' } as L3,
-  equipment: { en: 'Work equipment bought (€) — laptop, desk, phone…', fr: 'Matériel de travail acheté (€) — ordinateur, bureau, téléphone…', ar: 'معدات عمل اشتريتها (€) — حاسوب، مكتب، هاتف…' } as L3,
-  education: { en: 'Job-related courses / German classes (€)', fr: 'Formations / cours d’allemand liés au travail (€)', ar: 'دورات مهنية / دروس ألمانية (€)' } as L3,
-  moved: { en: 'I moved to Germany (or moved cities) for this job', fr: 'J’ai déménagé en Allemagne (ou changé de ville) pour ce travail', ar: 'انتقلت إلى ألمانيا (أو غيّرت المدينة) من أجل هذا العمل' } as L3,
-  result: { en: 'Estimated refund', fr: 'Remboursement estimé', ar: 'الاسترجاع المقدَّر' } as L3,
-  deductions: { en: 'Your deductible job costs', fr: 'Vos frais professionnels déductibles', ar: 'مصاريفك المهنية القابلة للخصم' } as L3,
-  aboveFlat: { en: 'above the €1,230 flat allowance', fr: 'au-dessus du forfait de 1 230 €', ar: 'فوق المبلغ الجزافي 1230 €' } as L3,
-  flatNote: { en: 'Your costs stay under the €1,230 flat allowance every employee gets automatically — a refund is still common through over-withheld wage tax, church tax or insurance items.', fr: 'Vos frais restent sous le forfait de 1 230 € accordé automatiquement — un remboursement reste fréquent via l’impôt retenu en trop, la taxe d’église ou les assurances.', ar: 'مصاريفك تبقى تحت المبلغ الجزافي 1230 € الممنوح تلقائياً — ومع ذلك يشيع الاسترجاع عبر الضريبة المقتطعة الزائدة أو ضريبة الكنيسة أو التأمينات.' } as L3,
-  cta: { en: 'File in ~30 minutes with an English-friendly tax app', fr: 'Déclarez en ~30 minutes avec une appli fiscale', ar: 'قدّم تصريحك في نحو 30 دقيقة عبر تطبيق ضريبي' } as L3,
-  disclaimer: { en: 'Simplified estimate (2026 tax formula, employee deductions only) — not tax advice. The actual refund depends on your full situation; four years back can still be filed voluntarily.', fr: 'Estimation simplifiée (formule 2026, frais salariés uniquement) — pas un conseil fiscal. Le montant réel dépend de votre situation complète ; une déclaration volontaire reste possible 4 ans en arrière.', ar: 'تقدير مبسّط (معادلة 2026، خصومات الموظفين فقط) — ليس نصيحة ضريبية. يعتمد المبلغ الفعلي على وضعك الكامل؛ ويمكن التقديم طوعاً عن أربع سنوات سابقة.' } as L3,
+  c1: { en: 'I: single', fr: 'I : célibataire', ar: 'I: أعزب' } as L3,
+  c2: { en: 'II: single parent', fr: 'II : parent isolé', ar: 'II: والد وحيد' } as L3,
+  c3: { en: 'III: married, spouse without income', fr: 'III : marié·e, conjoint sans revenu', ar: 'III: متزوج والزوج دون دخل' } as L3,
+  c4: { en: 'IV: married, similar incomes', fr: 'IV : marié·e, revenus proches', ar: 'IV: متزوج بدخلين متقاربين' } as L3,
+  foreign: { en: 'Income abroad in 2026 before you came (€)', fr: 'Revenus à l’étranger en 2026 avant votre arrivée (€)', ar: 'دخلك خارج ألمانيا في 2026 قبل قدومك (€)' } as L3,
+  foreignHint: { en: 'Not taxed again, but it raises your tax rate.', fr: 'Pas imposés une seconde fois, mais ils augmentent votre taux.', ar: 'لا تُفرض عليه ضريبة ثانية، لكنه يرفع نسبة ضريبتك.' } as L3,
+  costs: { en: 'Your job costs in 2026', fr: 'Vos frais professionnels en 2026', ar: 'مصاريفك المهنية في 2026' } as L3,
+  commute: { en: 'Way to work, one way (km)', fr: 'Trajet vers le travail, aller (km)', ar: 'المسافة إلى العمل، ذهاباً فقط (كلم)' } as L3,
+  days: { en: 'Days you travelled to work', fr: 'Jours de déplacement au travail', ar: 'عدد أيام الذهاب إلى العمل' } as L3,
+  homeoffice: { en: 'Home-office days', fr: 'Jours de télétravail', ar: 'أيام العمل من المنزل' } as L3,
+  equipment: { en: 'Work equipment (€): laptop, tools, work clothes', fr: 'Matériel de travail (€) : ordinateur, outils, vêtements de travail', ar: 'معدات العمل (€): حاسوب، أدوات، ملابس عمل' } as L3,
+  education: { en: 'Job training you paid for (€)', fr: 'Formations professionnelles payées (€)', ar: 'دورات مهنية دفعت ثمنها (€)' } as L3,
+  educationHint: { en: 'General German classes usually do not count.', fr: 'Les cours d’allemand généraux ne comptent en principe pas.', ar: 'دروس الألمانية العامة لا تُحتسب عادةً.' } as L3,
+  moved: { en: 'I moved home for this job (flat rate €964)', fr: 'J’ai déménagé pour ce travail (forfait 964 €)', ar: 'انتقلت إلى سكن جديد من أجل هذا العمل (مبلغ جزافي 964 €)' } as L3,
+  result: { en: 'Estimated refund for 2026', fr: 'Remboursement estimé pour 2026', ar: 'الاسترجاع المقدَّر لسنة 2026' } as L3,
+  withheld: { en: 'Wage tax taken from your pay', fr: 'Impôt retenu sur vos salaires', ar: 'ضريبة الأجر المقتطعة من راتبك' } as L3,
+  due: { en: 'Tax you really owe', fr: 'Impôt réellement dû', ar: 'الضريبة المستحقة فعلاً' } as L3,
+  jobCosts: { en: 'Job costs counted', fr: 'Frais professionnels pris en compte', ar: 'المصاريف المهنية المحتسبة' } as L3,
+  flat: { en: 'flat allowance', fr: 'forfait', ar: 'مبلغ جزافي' } as L3,
+  whyPart: {
+    en: 'Your employer took tax every month as if you earned this salary for twelve months. You did not, so the difference comes back.',
+    fr: 'Votre employeur a retenu l’impôt chaque mois comme si vous touchiez ce salaire douze mois. Ce n’est pas le cas : la différence vous revient.',
+    ar: 'اقتطع صاحب العمل الضريبة كل شهر كأنك تتقاضى هذا الراتب اثني عشر شهراً. وبما أن ذلك لم يحدث، يعود الفرق إليك.',
+  } as L3,
+  whyNone: {
+    en: 'Your costs are below the €1,230 every employee gets automatically. More can still come back, for example with church tax, a job change, bonuses or insurance.',
+    fr: 'Vos frais sont inférieurs aux 1 230 € accordés à chaque salarié. Un remboursement reste possible, par exemple avec l’impôt d’église, un changement d’emploi, des primes ou des assurances.',
+    ar: 'مصاريفك أقل من 1230 € التي يحصل عليها كل موظف تلقائياً. ومع ذلك قد تسترجع مبلغاً، مثلاً بسبب ضريبة الكنيسة أو تغيير العمل أو المكافآت أو التأمينات.',
+  } as L3,
+  owe: { en: 'With these numbers you may have to pay about', fr: 'Avec ces chiffres, vous pourriez devoir payer environ', ar: 'بهذه الأرقام قد يتوجب عليك دفع نحو' } as L3,
+  must: {
+    en: 'In your case filing is usually compulsory. The date for 2026 is 2 August 2027.',
+    fr: 'Dans votre cas, la déclaration est en général obligatoire. Date limite pour 2026 : le 2 août 2027.',
+    ar: 'في حالتك يكون تقديم التصريح إلزامياً عادةً. الموعد الأخير لسنة 2026 هو 2 أغسطس 2027.',
+  } as L3,
+  cta: { en: 'File your tax return with an app', fr: 'Déclarez vos impôts avec une application', ar: 'قدّم تصريحك الضريبي عبر تطبيق' } as L3,
+  net: { en: 'Check your net salary →', fr: 'Calculez votre salaire net →', ar: 'احسب راتبك الصافي ←' } as L3,
+  disclaimer: {
+    en: 'Estimate for employees with the official 2026 tax formula, without church tax. Not tax advice. If filing is voluntary, you have four years: until 31 December 2030 for 2026.',
+    fr: 'Estimation pour salariés avec la formule fiscale officielle 2026, hors impôt d’église. Pas un conseil fiscal. Si la déclaration est facultative, vous avez quatre ans : jusqu’au 31 décembre 2030 pour 2026.',
+    ar: 'تقدير للموظفين وفق معادلة الضريبة الرسمية لسنة 2026، دون ضريبة الكنيسة. ليس استشارة ضريبية. إذا كان التصريح اختيارياً فلديك أربع سنوات: حتى 31 ديسمبر 2030 لسنة 2026.',
+  } as L3,
 }
+
+const FIELD = 'w-full mt-1 border border-gray-300 rounded-xl px-4 py-3 text-sm bg-white text-gray-900'
+const LABEL = 'text-xs font-semibold text-gray-500'
 
 export default function TaxRefund({ locale }: { locale: AppLocale }) {
   const t = <V,>(v: L3<V>) => pick3(locale, v)
-  const nf = new Intl.NumberFormat(locale, { maximumFractionDigits: 0 })
+  const nf = new Intl.NumberFormat(toolIntl(locale), { maximumFractionDigits: 0 })
+  const monthName = new Intl.DateTimeFormat(toolIntl(locale), { month: 'long', year: 'numeric', timeZone: 'UTC' })
 
-  const [gross, setGross] = useState(42000)
-  const [cls, setCls] = useState<'1' | '2' | '3' | '4'>('1')
-  const [km, setKm] = useState(15)
-  const [days, setDays] = useState(200)
+  const [start, setStart] = useState(7) // 1 = worked the whole year
+  const [gross, setGross] = useState(3000)
+  const [cls, setCls] = useState<1 | 2 | 3 | 4>(1)
+  const [foreign, setForeign] = useState(0)
+  const [km, setKm] = useState(10)
+  const [ownDays, setOwnDays] = useState<number | null>(null)
   const [ho, setHo] = useState(0)
-  const [equipment, setEquipment] = useState(300)
+  const [equipment, setEquipment] = useState(0)
   const [education, setEducation] = useState(0)
   const [moved, setMoved] = useState(false)
 
-  // Werbungskosten: commute €0.30/km (€0.38 from km 21), home office €6/day
-  // (max €1,260), equipment, education, moving flat rate €964.
-  const commuteCost = Math.min(km, 20) * 0.3 * days + Math.max(0, km - 20) * 0.38 * days
-  const hoCost = Math.min(ho * 6, 1260)
-  const totalCosts = Math.round(commuteCost + hoCost + equipment + education + (moved ? 964 : 0))
-  const extra = Math.max(0, totalCosts - PAUSCHALE)
+  const months = 13 - start
+  const days = ownDays ?? Math.round((210 / 12) * months)
+  const costs = Math.round(km * PER_KM * days + Math.min(ho * HOME_OFFICE_DAY, HOME_OFFICE_MAX) + equipment + education + (moved ? MOVING : 0))
+  const abroad = start > 1 ? foreign : 0
+  const r = refund2026({ grossMonth: gross, months, cls, children: cls === 2 ? 1 : 0, costs, foreignIncome: abroad })
+  const compulsory = abroad > 410 || cls === 3
 
-  // zvE approximation: gross minus flat allowance minus ~12% social security
-  // deduction (Vorsorgepauschale, simplified).
-  const zvE = Math.max(0, gross - PAUSCHALE - gross * 0.12)
-  const refund = Math.max(0, taxByClass(zvE, cls) - taxByClass(Math.max(0, zvE - extra), cls))
-
-  const num = (v: number, set: (n: number) => void, min = 0) => (
-    (e: React.ChangeEvent<HTMLInputElement>) => set(Math.max(min, Number(e.target.value) || 0))
+  const num = (set: (n: number) => void, max = 1e6) => (
+    (e: React.ChangeEvent<HTMLInputElement>) => set(Math.min(max, Math.max(0, Number(e.target.value) || 0)))
   )
 
   return (
@@ -84,50 +112,76 @@ export default function TaxRefund({ locale }: { locale: AppLocale }) {
       <div className="max-w-2xl mx-auto px-4 py-8">
 
         <div className="bg-white rounded-2xl border border-gray-200 shadow-sm p-6 mt-6 grid sm:grid-cols-2 gap-4">
-          <label className="block">
-            <span className="text-xs font-bold uppercase tracking-wider text-gray-400">{t(T.gross)}</span>
-            <input type="number" value={gross} onChange={num(gross, setGross)} className="w-full mt-1 border border-gray-300 rounded-xl px-4 py-3 text-sm" />
-          </label>
-          <label className="block">
-            <span className="text-xs font-bold uppercase tracking-wider text-gray-400">{t(T.cls)}</span>
-            <select value={cls} onChange={(e) => setCls(e.target.value as any)} className="w-full mt-1 border border-gray-300 rounded-xl px-4 py-3 text-sm bg-white">
-              <option value="1">I</option><option value="2">II</option><option value="3">III</option><option value="4">IV</option>
+          <label className="block sm:col-span-2">
+            <span className={LABEL}>{t(T.start)}</span>
+            <select value={start} onChange={(e) => setStart(Number(e.target.value))} className={FIELD}>
+              <option value={1}>{t(T.before)}</option>
+              {Array.from({ length: 11 }, (_, i) => i + 2).map((m) => (
+                <option key={m} value={m}>{monthName.format(new Date(Date.UTC(2026, m - 1, 1)))}</option>
+              ))}
             </select>
           </label>
           <label className="block">
-            <span className="text-xs font-bold uppercase tracking-wider text-gray-400">{t(T.commute)}</span>
-            <input type="number" value={km} onChange={num(km, setKm)} className="w-full mt-1 border border-gray-300 rounded-xl px-4 py-3 text-sm" />
+            <span className={LABEL}>{t(T.gross)}</span>
+            <input type="number" inputMode="numeric" min={0} value={gross} onChange={num(setGross)} className={FIELD} />
           </label>
           <label className="block">
-            <span className="text-xs font-bold uppercase tracking-wider text-gray-400">{t(T.days)}</span>
-            <input type="number" value={days} onChange={num(days, setDays)} className="w-full mt-1 border border-gray-300 rounded-xl px-4 py-3 text-sm" />
+            <span className={LABEL}>{t(T.cls)}</span>
+            <select value={cls} onChange={(e) => setCls(Number(e.target.value) as 1 | 2 | 3 | 4)} className={FIELD}>
+              <option value={1}>{t(T.c1)}</option><option value={2}>{t(T.c2)}</option><option value={3}>{t(T.c3)}</option><option value={4}>{t(T.c4)}</option>
+            </select>
+          </label>
+          {start > 1 && (
+            <label className="block sm:col-span-2">
+              <span className={LABEL}>{t(T.foreign)}</span>
+              <input type="number" inputMode="numeric" min={0} value={foreign} onChange={num(setForeign)} className={FIELD} />
+              <span className="block text-xs text-gray-500 mt-1">{t(T.foreignHint)}</span>
+            </label>
+          )}
+        </div>
+
+        <div className="bg-white rounded-2xl border border-gray-200 shadow-sm p-6 mt-4 grid sm:grid-cols-2 gap-4">
+          <h2 className="sm:col-span-2 text-sm font-bold text-gray-900">{t(T.costs)}</h2>
+          <label className="block">
+            <span className={LABEL}>{t(T.commute)}</span>
+            <input type="number" inputMode="numeric" min={0} value={km} onChange={num(setKm, 1000)} className={FIELD} />
           </label>
           <label className="block">
-            <span className="text-xs font-bold uppercase tracking-wider text-gray-400">{t(T.homeoffice)}</span>
-            <input type="number" value={ho} onChange={num(ho, setHo)} className="w-full mt-1 border border-gray-300 rounded-xl px-4 py-3 text-sm" />
+            <span className={LABEL}>{t(T.days)}</span>
+            <input type="number" inputMode="numeric" min={0} value={days} onChange={num(setOwnDays, 366)} className={FIELD} />
           </label>
           <label className="block">
-            <span className="text-xs font-bold uppercase tracking-wider text-gray-400">{t(T.equipment)}</span>
-            <input type="number" value={equipment} onChange={num(equipment, setEquipment)} className="w-full mt-1 border border-gray-300 rounded-xl px-4 py-3 text-sm" />
+            <span className={LABEL}>{t(T.homeoffice)}</span>
+            <input type="number" inputMode="numeric" min={0} value={ho} onChange={num(setHo, 366)} className={FIELD} />
           </label>
           <label className="block">
-            <span className="text-xs font-bold uppercase tracking-wider text-gray-400">{t(T.education)}</span>
-            <input type="number" value={education} onChange={num(education, setEducation)} className="w-full mt-1 border border-gray-300 rounded-xl px-4 py-3 text-sm" />
+            <span className={LABEL}>{t(T.equipment)}</span>
+            <input type="number" inputMode="numeric" min={0} value={equipment} onChange={num(setEquipment)} className={FIELD} />
           </label>
-          <label className="flex items-center gap-2 text-sm text-gray-600 cursor-pointer sm:col-span-2">
+          <label className="block sm:col-span-2">
+            <span className={LABEL}>{t(T.education)}</span>
+            <input type="number" inputMode="numeric" min={0} value={education} onChange={num(setEducation)} className={FIELD} />
+            <span className="block text-xs text-gray-500 mt-1">{t(T.educationHint)}</span>
+          </label>
+          <label className="flex items-center gap-2 text-sm text-gray-700 cursor-pointer sm:col-span-2">
             <input type="checkbox" checked={moved} onChange={(e) => setMoved(e.target.checked)} className="w-4 h-4 accent-green-700" />
             {t(T.moved)}
           </label>
         </div>
 
-        <div className="bg-gradient-to-br from-green-700 to-emerald-800 rounded-2xl p-6 mt-4 text-white">
-          <p className="text-xs font-bold uppercase tracking-wider text-green-200">{t(T.result)}</p>
-          <p className="text-4xl font-black mt-1">≈ {nf.format(refund)} €</p>
-          <p className="text-sm text-green-100 mt-2">
-            {t(T.deductions)}: {nf.format(totalCosts)} € {extra > 0 ? `(+${nf.format(extra)} € ${t(T.aboveFlat)})` : ''}
-          </p>
-          {extra === 0 && <p className="text-xs text-green-100 mt-2 leading-relaxed">{t(T.flatNote)}</p>}
-          <p className="text-xs font-bold text-green-200 mt-4">{t(T.cta)}</p>
+        <div className="bg-gradient-to-br from-green-700 to-emerald-800 rounded-2xl p-6 mt-4 text-white" aria-live="polite">
+          <p className="text-sm font-semibold text-green-100">{t(T.result)}</p>
+          <p className="text-4xl font-black mt-1" data-testid="refund">≈ <span dir="ltr">{nf.format(Math.max(0, r.refund))} €</span></p>
+          {r.refund < -20 && <p className="text-sm font-semibold mt-2">{t(T.owe)} <span dir="ltr">{nf.format(-r.refund)} €</span>.</p>}
+          <dl className="text-sm text-green-50 mt-4 grid grid-cols-[1fr_auto] gap-x-4 gap-y-1">
+            <dt>{t(T.withheld)}</dt><dd dir="ltr">{nf.format(r.withheld)} €</dd>
+            <dt>{t(T.due)}</dt><dd dir="ltr">{nf.format(r.due)} €</dd>
+            <dt>{t(T.jobCosts)}{costs < EMPLOYEE_ALLOWANCE ? ` (${t(T.flat)})` : ''}</dt><dd dir="ltr">{nf.format(Math.max(EMPLOYEE_ALLOWANCE, costs))} €</dd>
+          </dl>
+          {start > 1 && r.refund > 0 && <p className="text-sm text-green-50 mt-3 leading-relaxed">{t(T.whyPart)}</p>}
+          {start === 1 && costs <= EMPLOYEE_ALLOWANCE && <p className="text-sm text-green-50 mt-3 leading-relaxed">{t(T.whyNone)}</p>}
+          {compulsory && <p className="text-sm font-semibold mt-3 leading-relaxed">{t(T.must)}</p>}
+          <p className="text-sm font-bold mt-5">{t(T.cta)}</p>
           <div className="flex flex-wrap gap-2 mt-2">
             {APPS.map((a) => (
               <a key={a.name} href={a.url} target="_blank" rel="noopener sponsored"
@@ -138,7 +192,8 @@ export default function TaxRefund({ locale }: { locale: AppLocale }) {
           </div>
         </div>
 
-        <p className="text-xs text-gray-400 mt-4 leading-relaxed">{t(T.disclaimer)}</p>
+        <Link href="/tools/brutto-netto-rechner" className="inline-block mt-4 rounded-lg border border-green-600 text-green-700 hover:bg-green-50 text-xs font-semibold px-4 py-2 bg-white">{t(T.net)}</Link>
+        <p className="text-xs text-gray-500 mt-4 leading-relaxed">{t(T.disclaimer)}</p>
       </div>
     </div>
   )

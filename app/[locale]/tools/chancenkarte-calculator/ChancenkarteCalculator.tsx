@@ -110,6 +110,15 @@ export default function ChancenkarteCalculator({ locale }: { locale: AppLocale }
     </label>
   )
 
+  // First button = what helps this person most: the money once the points are
+  // enough, otherwise the cheapest missing points.
+  const money = ['/tools/sperrkonto-calculator', S.ctaSperr] as const
+  const course = ['/learn-german', S.ctaLearn] as const
+  const recognition = ['/tools/anerkennung-wizard', S.ctaAnerkennung] as const
+  const steps = fullRec || eligible ? [money, course, recognition]
+    : german === 'none' ? [course, recognition, money]
+    : [recognition, course, money]
+
   return (
     <div className="min-h-screen bg-[var(--bg)]" dir={dir}>
       <ToolHero eyebrow={t(S.eyebrow)} title={t(S.title)} subtitle={t(S.sub)} />
@@ -189,9 +198,11 @@ export default function ChancenkarteCalculator({ locale }: { locale: AppLocale }
             <p className="text-sm text-gray-700 mt-4 pt-4 border-t border-gray-200/70">💶 {t(S.money)}</p>
           )}
           <div className="flex gap-2 flex-wrap mt-4">
-            <Link href="/tools/sperrkonto-calculator" className="rounded-lg bg-green-600 hover:bg-green-700 text-white text-xs font-bold px-4 py-2">{t(S.ctaSperr)}</Link>
-            <Link href="/learn-german" className="rounded-lg border border-green-600 text-green-700 hover:bg-green-50 text-xs font-semibold px-4 py-2 bg-white">{t(S.ctaLearn)}</Link>
-            <Link href="/tools/anerkennung-wizard" className="rounded-lg border border-green-600 text-green-700 hover:bg-green-50 text-xs font-semibold px-4 py-2 bg-white">{t(S.ctaAnerkennung)}</Link>
+            {steps.map(([href, label], i) => (
+              <Link key={href} href={href} className={i === 0
+                ? 'rounded-lg bg-green-600 hover:bg-green-700 text-white text-xs font-bold px-4 py-2'
+                : 'rounded-lg border border-green-600 text-green-700 hover:bg-green-50 text-xs font-semibold px-4 py-2 bg-white'}>{t(label)}</Link>
+            ))}
           </div>
         </div>
 

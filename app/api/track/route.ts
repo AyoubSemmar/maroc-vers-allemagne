@@ -13,19 +13,21 @@ const sbAdmin = createClient(
   { auth: { persistSession: false, autoRefreshToken: false } },
 )
 
+const TYPES = ['pageview', 'search', 'tool_use', 'next_step', 'partner_click']
+
 const clean = (v: unknown, max: number) =>
   typeof v === 'string' && v.trim() ? v.trim().slice(0, max) : null
 
 export async function POST(req: NextRequest) {
   try {
     const b = await req.json().catch(() => ({}))
-    const type = b?.type === 'search' ? 'search' : b?.type === 'pageview' ? 'pageview' : null
+    const type = TYPES.includes(b?.type) ? (b.type as string) : null
     if (!type) return new NextResponse(null, { status: 204 })
 
     const row = {
       type,
-      path: type === 'pageview' ? clean(b.path, 300) : null,
-      term: type === 'search' ? clean(b.term, 120) : null,
+      path: type === 'search' ? null : clean(b.path, 300),
+      term: type === 'pageview' ? null : clean(b.term, 120),
       locale: clean(b.locale, 8),
       ref: clean(b.ref, 120),
     }

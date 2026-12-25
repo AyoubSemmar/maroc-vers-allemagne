@@ -4,7 +4,7 @@ import { useMemo, useState } from 'react'
 import { Link } from '@/i18n/navigation'
 import { dirFor, type AppLocale } from '@/i18n/routing'
 import ToolHero from '@/components/tools/ToolHero'
-import { pick3, SPERRKONTO_PROVIDERS, type L3 } from '@/lib/toolStrings'
+import { pick3, toolIntl, SPERRKONTO_PROVIDERS, type L3 } from '@/lib/toolStrings'
 
 // 2027 monthly requirement (BAnz/BAMF): students 992 €/mo (confirmed unchanged
 // for 2027, Federal Gazette Aug 2026); Chancenkarte / job seekers ~1,091 €/mo.
@@ -69,7 +69,7 @@ type Purpose = keyof typeof MONTHLY
 export default function SperrkontoCalculator({ locale }: { locale: AppLocale }) {
   const t = <T,>(v: L3<T>) => pick3(locale, v)
   const dir = dirFor(locale)
-  const fmt = useMemo(() => new Intl.NumberFormat(locale === 'ar' ? 'ar-MA' : locale === 'fr' ? 'fr-FR' : 'en-GB', { maximumFractionDigits: 0 }), [locale])
+  const fmt = useMemo(() => new Intl.NumberFormat(toolIntl(locale), { maximumFractionDigits: 0 }), [locale])
 
   const [purpose, setPurpose] = useState<Purpose>('student')
   const [months, setMonths] = useState(12)
