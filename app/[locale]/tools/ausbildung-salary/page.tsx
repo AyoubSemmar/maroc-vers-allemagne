@@ -12,8 +12,8 @@ type Props = { params: Promise<{ locale: AppLocale }> }
 
 const META: L3<{ t: string; d: string }> = {
   en: { t: 'Ausbildung Salary 2027 — What Every Apprenticeship Pays | GoGermany', d: 'Training pay for 24 professions per Lehrjahr — nursing, KFZ, electronics, IT, driving, construction and more — plus net estimate and starting salary after graduation.' },
-  fr: { t: 'Salaire Ausbildung 2027 — combien paie chaque formation | GoGermany', d: 'Rémunération de 24 métiers par année de formation — soins, KFZ, électricité, informatique, conduite, bâtiment… — avec estimation du net et salaire de départ.' },
-  ar: { t: 'راتب الأوسبيلدونغ 2027 — كم تدفع كل مهنة | GoGermany', d: 'أجور التكوين في 24 مهنة حسب سنة التكوين — التمريض والسيارات والكهرباء والمعلوميات والسياقة والبناء — مع تقدير الصافي وراتب البداية.' },
+  fr: { t: 'Les Ausbildung les mieux payées en Allemagne 2027 : salaire par métier | GoGermany', d: 'Rémunération de 24 métiers par année de formation — soins, KFZ, électricité, informatique, conduite, bâtiment… — avec estimation du net et salaire de départ.' },
+  ar: { t: 'راتب الأوسبيلدونغ في ألمانيا 2027: كم تدفع كل مهنة شهريًا | GoGermany', d: 'أجور التكوين في 24 مهنة حسب سنة التكوين — التمريض والسيارات والكهرباء والمعلوميات والسياقة والبناء — مع تقدير الصافي وراتب البداية.' },
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
