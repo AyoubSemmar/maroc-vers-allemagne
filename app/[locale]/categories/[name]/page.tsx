@@ -4,7 +4,7 @@ import { supabase } from '@/lib/supabase'
 import { Link } from '@/i18n/navigation'
 import { dirFor, type AppLocale } from '@/i18n/routing'
 import { localizeRows } from '@/lib/i18n-content'
-import { articleListFields, applyLocaleAvailability, rehydrateTranslationsList } from '@/lib/article-list-select'
+import { articleListFields, applyLocaleAvailability, loadArticleRows, rehydrateTranslationsList } from '@/lib/article-list-select'
 import { catLabelFrom } from '@/lib/article-cat'
 import Breadcrumbs from '@/components/seo/Breadcrumbs'
 import type { Metadata } from 'next'
@@ -49,14 +49,14 @@ export default async function CategoryPage({ params }: { params: Promise<{ name:
 
   // Lightweight select with per-locale title/summary — see
   // lib/article-list-select.ts for the egress story.
-  const { data: rawArticles } = await applyLocaleAvailability(
+  const rawArticles = await loadArticleRows(() => applyLocaleAvailability(
     supabase
       .from('articles')
       .select(articleListFields(locale))
       .eq('category', categoryName)
       .order('date', { ascending: false }),
     locale,
-  )
+  ))
   const articles = localizeRows(rehydrateTranslationsList(rawArticles as any, locale), locale) as any[]
 
   const catLabel: string = catLabelFrom(t as any, categoryName)

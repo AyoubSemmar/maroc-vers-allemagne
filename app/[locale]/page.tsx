@@ -3,7 +3,7 @@ import { getTranslations } from 'next-intl/server'
 import { supabase } from '@/lib/supabase'
 import RihlaLanding from '@/components/landing/RihlaLanding'
 import { localizeRows } from '@/lib/i18n-content'
-import { articleListFieldsWithReadTime, applyLocaleAvailability, rehydrateTranslationsList } from '@/lib/article-list-select'
+import { articleListFieldsWithReadTime, applyLocaleAvailability, loadArticleRows, rehydrateTranslationsList } from '@/lib/article-list-select'
 import type { AppLocale } from '@/i18n/routing'
 import { buildLocaleMetadata } from '@/lib/seo/buildLocaleMetadata'
 
@@ -38,14 +38,14 @@ export default async function Home({
   const { locale } = await params
   // Lightweight select: title/summary per locale via JSONB selectors
   // (not the full translations blob). See lib/article-list-select.ts.
-  const { data: rawArticles } = await applyLocaleAvailability(
+  const rawArticles = await loadArticleRows(() => applyLocaleAvailability(
     supabase
       .from('articles')
       .select(articleListFieldsWithReadTime(locale))
       .order('date', { ascending: false })
       .limit(20),
     locale,
-  )
+  ))
 
   const localized = localizeRows(rehydrateTranslationsList(rawArticles as any, locale), locale) as any[]
   const featured = localized.filter((a) => a.featured)

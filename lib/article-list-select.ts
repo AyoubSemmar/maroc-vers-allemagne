@@ -31,17 +31,39 @@ function localeFields(loc: string): string {
 }
 
 /**
- * Build the lightweight list projection for a given locale. Always pulls
- * fr/en/de (cheap fallbacks) plus the requested locale. Pulling only the
- * needed JSON paths keeps Supabase egress tiny — see the egress note below.
+ * Build the lightweight list projection for a given locale: only that
+ * locale's title and summary. Postgres unpacks the whole translations blob
+ * once per extracted path, so asking for fr/en/de as well made the list
+ * query run past the statement timeout in most languages (found 2026-12-25:
+ * /articles was empty in 8 of 15). applyLocaleAvailability() already
+ * guarantees that the locale exists, and Arabic lives in the row itself.
  */
 export function articleListFields(locale?: string): string {
-  const locs = new Set<string>(BASE_JSON_LOCALES as readonly string[])
-  if (locale && locale !== 'ar') locs.add(locale)
+  const locs = new Set<string>(
+    locale ? (locale === 'ar' ? [] : [locale]) : (BASE_JSON_LOCALES as readonly string[]),
+  )
   return (
     'id, title, summary, category, date, image_url, featured, ' +
     [...locs].map(localeFields).join(', ')
-  )
+  ).replace(/, $/, '')
+}
+
+/**
+ * Run a list query, retry it, and throw when it keeps failing. List pages are
+ * cached for a day, so rendering an ignored error as "0 articles" would store
+ * an empty page. Throwing keeps the last good copy (and stops a bad deploy).
+ */
+export async function loadArticleRows(
+  run: () => PromiseLike<{ data: unknown; error: { message: string } | null }>,
+): Promise<any[]> {
+  let message = ''
+  for (let attempt = 0; attempt < 3; attempt++) {
+    if (attempt) await new Promise((r) => setTimeout(r, 1500 * attempt))
+    const { data, error } = await run()
+    if (!error) return (data as any[] | null) ?? []
+    message = error.message
+  }
+  throw new Error(`Article list query failed: ${message}`)
 }
 
 // NOTE: there is no `read_time` column on `articles` — selecting it made the

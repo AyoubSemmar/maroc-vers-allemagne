@@ -2,7 +2,7 @@ import { getTranslations } from 'next-intl/server'
 import { supabase } from '@/lib/supabase'
 import { dirFor, type AppLocale } from '@/i18n/routing'
 import { localizeRows } from '@/lib/i18n-content'
-import { articleListFields, applyLocaleAvailability, rehydrateTranslationsList } from '@/lib/article-list-select'
+import { articleListFields, applyLocaleAvailability, loadArticleRows, rehydrateTranslationsList } from '@/lib/article-list-select'
 import { buildLocaleMetadata } from '@/lib/seo/buildLocaleMetadata'
 import ArticlesClient from './ArticlesClient'
 
@@ -32,14 +32,14 @@ export default async function ArticlesPage({ params }: Props) {
   // Featured articles first, then by date descending. Lightweight select
   // grabs only title/summary per locale (not the full translations JSONB)
   // — see lib/article-list-select.ts for the egress story.
-  const { data: rawArticles } = await applyLocaleAvailability(
+  const rawArticles = await loadArticleRows(() => applyLocaleAvailability(
     supabase
       .from('articles')
       .select(articleListFields(locale))
       .order('featured', { ascending: false })
       .order('date',     { ascending: false }),
     locale,
-  )
+  ))
 
   const localized = localizeRows(rehydrateTranslationsList(rawArticles as any, locale), locale) as any[]
   const articles = localized.map(({ translations, ...rest }) => rest)
