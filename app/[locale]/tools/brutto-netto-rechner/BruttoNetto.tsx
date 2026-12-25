@@ -1,6 +1,6 @@
 'use client'
 
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Link } from '@/i18n/navigation'
 import { dirFor, type AppLocale } from '@/i18n/routing'
 import ToolHero from '@/components/tools/ToolHero'
@@ -74,6 +74,12 @@ export default function BruttoNetto({ locale }: { locale: AppLocale }) {
   const fmt = useMemo(() => new Intl.NumberFormat(toolIntl(locale), { maximumFractionDigits: 0 }), [locale])
 
   const [grossMonth, setGrossMonth] = useState(3200)
+  // Salary articles open this page with their amount: …#gross=4587
+  useEffect(() => {
+    const n = Number(/^#gross=(\d{3,5})$/.exec(window.location.hash)?.[1])
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- the address is only known in the browser
+    if (n) setGrossMonth(n)
+  }, [])
   const [period, setPeriod] = useState<'month' | 'year'>('month')
   const [cls, setCls] = useState<TaxClass>(1)
   const [church, setChurch] = useState(false)

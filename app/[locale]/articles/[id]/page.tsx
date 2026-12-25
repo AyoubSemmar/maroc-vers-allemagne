@@ -218,10 +218,12 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
 
   // One in-content ad, at the section break nearest 40% of the text. The
   // second ad of the page is in the layout, above the footer.
+  // The matching tool comes after the first full section, where readers still are.
   function renderBody(md: string) {
+    const tool = <RelevantToolCta locale={locale} id={article.id} category={article.category} title={article.title} />
     const sections = (md ?? '').split(/(?=\n## )/g) // keep each "## …" with its section
     if (sections.length < 2) {
-      return <><ArticleContent content={md} /><AdSlot placement="mid" /></>
+      return <><ArticleContent content={md} />{tool}<AdSlot placement="mid" /></>
     }
     const target = md.length * 0.4
     let breakAt = 1
@@ -235,9 +237,13 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
         breakAt = i
       }
     }
+    // Never directly above the ad if there is another place.
+    const toolAt = Math.max(1, Math.min(2, breakAt - 1))
     return (
       <>
-        <ArticleContent content={sections.slice(0, breakAt).join('')} />
+        <ArticleContent content={sections.slice(0, toolAt).join('')} />
+        {tool}
+        {toolAt < breakAt && <ArticleContent content={sections.slice(toolAt, breakAt).join('')} />}
         <AdSlot placement="mid" />
         <ArticleContent content={sections.slice(breakAt).join('')} />
       </>
@@ -326,10 +332,6 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
         </p>
 
         {renderBody(article.content)}
-
-        {/* Topic-cluster internal link: send the reader to the tool that
-            matches this article's category (SEO internal links + conversion). */}
-        <RelevantToolCta locale={locale} category={article.category} />
 
         <FAQAccordion faqs={article.faqs || []} />
 

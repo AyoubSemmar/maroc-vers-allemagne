@@ -1,0 +1,4 @@
+// node scripts/content/errata/pull.cjs 579 551 ...   one article at a time into src/<id>.json
+const fs=require('fs');const env=Object.fromEntries(fs.readFileSync('.env.local','utf8').split(/\r?\n/).filter(l=>l.includes('=')).map(l=>{const i=l.indexOf('=');return[l.slice(0,i).trim(),l.slice(i+1).trim().replace(/^["']|["']$/g,'')]}));
+const sb=require('@supabase/supabase-js').createClient(env.NEXT_PUBLIC_SUPABASE_URL,env.SUPABASE_SERVICE_ROLE_KEY,{auth:{persistSession:false}});
+(async()=>{for(const id of process.argv.slice(2)){const{data:r,error}=await sb.from('articles').select('id,title,summary,content,faqs,translations').eq('id',id).single();if(error)throw error;fs.writeFileSync(`scripts/content/errata/src/${id}.json`,JSON.stringify(r));console.log(id,Object.keys(r.translations||{}).length,r.title.slice(0,60));await new Promise(s=>setTimeout(s,250))}})()

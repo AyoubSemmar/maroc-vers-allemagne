@@ -1,58 +1,91 @@
 import { getTranslations } from 'next-intl/server'
 import { Link } from '@/i18n/navigation'
 import type { AppLocale } from '@/i18n/routing'
+import articleTools from '@/lib/articleTools.json'
 
-// Article category → the single most relevant free tool. This turns the
-// article corpus into topic clusters that link *into* the interactive tools
-// (internal-link equity + conversions). Categories with no natural tool are
-// omitted → no CTA renders. `key` maps to landing.tools.<key>.{name,desc}.
-const CAT_TOOL: Record<string, { href: string; key: string; icon: string }> = {
-  visa:                { href: '/tools/eligibility-checker',     key: 'eligibilityChecker', icon: '✅' },
-  jobs:                { href: '/tools/ausbildung-salary',       key: 'ausbSalary',         icon: '💶' },
-  work:                { href: '/tools/brutto-netto-rechner',    key: 'bruttoNetto',        icon: '🧮' },
-  ausbildung:          { href: '/tools/ausbildung-salary',       key: 'ausbSalary',         icon: '💶' },
-  studium:             { href: '/tools/sperrkonto-calculator',   key: 'sperrkonto',         icon: '🔒' },
-  universities:        { href: '/tools/german-grade-calculator', key: 'gradeConverter',     icon: '🎓' },
-  housing:             { href: '/tools/furnished-housing',       key: 'furnishedHousing',   icon: '🏠' },
-  banking:             { href: '/tools/sperrkonto-calculator',   key: 'sperrkonto',         icon: '🔒' },
-  money:               { href: '/tools/brutto-netto-rechner',    key: 'bruttoNetto',        icon: '🧮' },
-  taxes:               { href: '/tools/tax-refund-calculator',   key: 'taxRefund',          icon: '💰' },
-  healthcare:          { href: '/tools/health-insurance-germany', key: 'healthInsurance',   icon: '🏥' },
-  bureaucracy:         { href: '/tools/document-checklist',      key: 'documentChecklist',  icon: '📋' },
-  'driving-transport': { href: '/tools/driving-license-germany', key: 'license',            icon: '🚗' },
-  'career-growth':     { href: '/tools/anerkennung-wizard',      key: 'anerkennung',        icon: '📜' },
-  'daily-life':        { href: '/tools/living-cost-calculator',  key: 'livingCost',         icon: '💶' },
-  family:              { href: '/tools/living-cost-calculator',  key: 'livingCost',         icon: '💶' },
-  integration:         { href: '/tools/eligibility-checker',     key: 'eligibilityChecker', icon: '✅' },
+// Which free tool fits which article: lib/articleTools.json names one per
+// article (made by scripts/content/article-tools.py); newer articles use their
+// category. The names and texts are landing.tools.<key>.{name,desc}.
+const TOOLS = {
+  anerkennung: ['/tools/anerkennung-wizard', '📜'],
+  anschreiben: ['/anschreiben-generator', '✍️'],
+  ausbSalary: ['/tools/ausbildung-salary', '💶'],
+  blueCard: ['/tools/blue-card-salary-check', '💼'],
+  bruttoNetto: ['/tools/brutto-netto-rechner', '🧮'],
+  chancenkarte: ['/tools/chancenkarte-calculator', '🃏'],
+  cv: ['/cv-builder', '📄'],
+  documentChecklist: ['/tools/document-checklist', '📋'],
+  eligibilityChecker: ['/tools/eligibility-checker', '✅'],
+  furnishedHousing: ['/tools/furnished-housing', '🏠'],
+  germanLetters: ['/tools/german-letters', '✉️'],
+  gradeConverter: ['/tools/german-grade-calculator', '🎓'],
+  healthInsurance: ['/tools/health-insurance-germany', '🏥'],
+  interviewPrep: ['/interview-prep', '🎤'],
+  learnGerman: ['/learn-german', '🇩🇪'],
+  license: ['/tools/driving-license-germany', '🚗'],
+  livingCost: ['/tools/living-cost-calculator', '💶'],
+  residenceDates: ['/tools/residence-date-calculator', '🗓️'],
+  sperrkonto: ['/tools/sperrkonto-calculator', '🔒'],
+  taxRefund: ['/tools/tax-refund-calculator', '💰'],
+  visaInterview: ['/tools/visa-interview-practice', '🎙️'],
+} as const
+type Tool = keyof typeof TOOLS
+
+const BY_CATEGORY: Record<string, Tool> = {
+  visa: 'eligibilityChecker',
+  jobs: 'bruttoNetto',
+  work: 'bruttoNetto',
+  ausbildung: 'ausbSalary',
+  studium: 'sperrkonto',
+  universities: 'gradeConverter',
+  housing: 'furnishedHousing',
+  banking: 'sperrkonto',
+  money: 'bruttoNetto',
+  taxes: 'taxRefund',
+  healthcare: 'healthInsurance',
+  bureaucracy: 'documentChecklist',
+  'driving-transport': 'license',
+  'career-growth': 'residenceDates',
+  'work-culture': 'ausbSalary',
 }
+
+const westernDigits = (s: string) => s.replace(/[۰-۹٠-٩०-९]/g, (d) => String('۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩०१२३४५६७८९'.indexOf(d) % 10))
 
 export default async function RelevantToolCta({
   locale,
+  id,
   category,
+  title,
 }: {
   locale: AppLocale
+  id: string | number
   category: string
+  title: string
 }) {
-  const tool = CAT_TOOL[category]
-  if (!tool) return null
+  const key = (articleTools as Record<string, string>)[id] as Tool | undefined ?? BY_CATEGORY[category] ?? 'livingCost'
+  const [path, icon] = TOOLS[key]
+  // "Nurse Salary in Germany 2027: €4,587 Median": the salary tool opens with
+  // that amount. It travels behind a #, so no second address is created.
+  const amount = key === 'bruttoNetto' ? westernDigits(title).match(/\d[.,\u00a0\u202f ٬]?\d{3}(?!\d)/g)?.map((n) => Number(n.replace(/\D/g, ''))).find((n) => n > 2100 && n < 10000) : undefined
+  const href = amount ? `${path}#gross=${amount}` : path
 
   const tA = await getTranslations({ locale, namespace: 'articles' })
   const tT = await getTranslations({ locale, namespace: 'landing.tools' })
 
   return (
     <Link
-      href={tool.href as any}
+      href={href}
       className="not-prose flex items-center gap-4 my-8 p-5 rounded-2xl border border-green-200 bg-green-50 hover:bg-green-100 transition-colors no-underline"
     >
       <div className="flex-none w-12 h-12 rounded-xl bg-white grid place-items-center text-2xl" aria-hidden>
-        {tool.icon}
+        {icon}
       </div>
       <div className="min-w-0 flex-1">
         <p className="text-[11px] font-extrabold uppercase tracking-wider text-green-700">
           {tA('tryTool')}
         </p>
-        <p className="font-bold text-gray-900">{tT(`${tool.key}.name`)}</p>
-        <p className="text-sm text-gray-600 line-clamp-1">{tT(`${tool.key}.desc`)}</p>
+        <p className="font-bold text-gray-900">{tT(`${key}.name`)}</p>
+        <p className="text-sm text-gray-600 line-clamp-1">{tT(`${key}.desc`)}</p>
       </div>
       <span className="flex-none text-green-700 font-bold text-lg" aria-hidden>→</span>
     </Link>

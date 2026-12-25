@@ -43,8 +43,8 @@ Status: ✅ live · 🟡 done, not live · ⬜ open · 👤 needs the owner
 ## D. Articles
 | # | What | Status |
 |---|---|---|
-| 26 | Right tool in every article, salary first | ⬜ |
-| 27 | Correct 16 errors | ⬜ |
+| 26 | Right tool in every article, salary first | 🟡 |
+| 27 | Correct 16 errors | ✅ |
 | 28 | Link to 99 orphan articles | ⬜ |
 | 29 | Merge 8 overlapping, shorten 44 Chancenkarte pages | ⬜ |
 | 30 | Fill a few gaps, then stop general articles | ⬜ |

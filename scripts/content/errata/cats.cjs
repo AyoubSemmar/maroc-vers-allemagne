@@ -1,0 +1,3 @@
+const fs=require('fs');const env=Object.fromEntries(fs.readFileSync('.env.local','utf8').split(/\r?\n/).filter(l=>l.includes('=')).map(l=>{const i=l.indexOf('=');return[l.slice(0,i).trim(),l.slice(i+1).trim().replace(/^["']|["']$/g,'')]}));
+const sb=require('@supabase/supabase-js').createClient(env.NEXT_PUBLIC_SUPABASE_URL,env.SUPABASE_SERVICE_ROLE_KEY,{auth:{persistSession:false}});
+(async()=>{let out=[];for(let a=0;a<700;a+=100){const{data,error}=await sb.from('articles').select('id,category,title').order('id').range(a,a+99);if(error)throw error;out.push(...data);await new Promise(s=>setTimeout(s,250))}fs.writeFileSync(process.argv[2],JSON.stringify(out));const c={};out.forEach(r=>c[r.category]=(c[r.category]||0)+1);console.log(out.length,c)})()
