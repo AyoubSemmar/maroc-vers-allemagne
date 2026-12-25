@@ -80,6 +80,9 @@ Status: ✅ live · 🟡 done, not live · ⬜ open · 👤 needs the owner
 | 44 | Collect emails in tools and top articles | ⬜ |
 | 45 | Sell exam practice (after course repairs) | ⬜ 👤 teacher's check |
 
+## Checked
+- 2026-12-25: users cannot make themselves admin or premium. A database trigger keeps those fields, and every account gets its profile at sign-up.
+
 ## To raise with the owner
 - Any signed-in user can overwrite any profile picture (storage rule "avatars update own").
 - Deleting an account keeps the user's uploaded files. The privacy policy must say so, or the files must go too.
