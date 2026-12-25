@@ -23,6 +23,7 @@ export const MISSIONS: Record<string, string[]> = {
   ET: ['Addis Ababa'],
   GE: ['Tbilisi'],
   GH: ['Accra'],
+  GN: ['Conakry'],
   ID: ['Jakarta'],
   IN: ['Bengaluru', 'Chennai', 'Kolkata', 'Mumbai', 'New Delhi'],
   IQ: ['Baghdad', 'Erbil'],
@@ -47,14 +48,65 @@ export const MISSIONS: Record<string, string[]> = {
   SA: ['Jeddah', 'Riyadh'],
   SN: ['Dakar'],
   TH: ['Bangkok'],
+  TG: ['Lomé'],
+  TJ: ['Dushanbe'],
+  TM: ['Ashgabat'],
   TN: ['Tunis'],
   TR: ['Ankara', 'Istanbul', 'Izmir'],
   UA: ['Kyiv'],
+  UG: ['Kampala'],
   UZ: ['Tashkent'],
   VN: ['Hanoi', 'Ho Chi Minh City'],
   XK: ['Pristina'],
   ZA: ['Cape Town', 'Pretoria'],
 }
+
+export type Official = { country: string; mission: string; weeks: number; asOf: string; kind?: 'spouse' | 'child' | 'refugee' }
+/**
+ * Weeks until the appointment for a family visa, from the government's answers
+ * to parliament. 53 means "more than 52 weeks". The November table names only
+ * the longest waits; the other embassies keep their number of May.
+ */
+export const OFFICIAL: Official[] = [
+  { country: 'GN', mission: 'Conakry', weeks: 53, asOf: '2026-11' },
+  { country: 'SN', mission: 'Dakar', weeks: 53, asOf: '2026-11' },
+  { country: 'BD', mission: 'Dhaka', weeks: 53, asOf: '2026-11' },
+  { country: 'TJ', mission: 'Dushanbe', weeks: 53, asOf: '2026-11' },
+  { country: 'IQ', mission: 'Erbil', weeks: 53, asOf: '2026-11' },
+  { country: 'PK', mission: 'Islamabad', weeks: 53, asOf: '2026-11' },
+  { country: 'UG', mission: 'Kampala', weeks: 53, asOf: '2026-11' },
+  { country: 'NG', mission: 'Lagos', weeks: 53, asOf: '2026-11' },
+  { country: 'MA', mission: 'Rabat', weeks: 53, asOf: '2026-11' },
+  { country: 'IR', mission: 'Tehran', weeks: 53, asOf: '2026-11' },
+  { country: 'UZ', mission: 'Tashkent', weeks: 50, asOf: '2026-11' },
+  { country: 'TM', mission: 'Ashgabat', weeks: 48, asOf: '2026-11' },
+  { country: 'GH', mission: 'Accra', weeks: 44, asOf: '2026-11' },
+  { country: 'IQ', mission: 'Baghdad', weeks: 43, asOf: '2026-11' },
+  { country: 'DZ', mission: 'Algiers', weeks: 40, asOf: '2026-11' },
+  { country: 'CM', mission: 'Yaoundé', weeks: 30, asOf: '2026-11' },
+  { country: 'JO', mission: 'Amman', weeks: 26, asOf: '2026-11' },
+  { country: 'PT', mission: 'Lisbon', weeks: 24, asOf: '2026-11' },
+  { country: 'FR', mission: 'Paris', weeks: 16, asOf: '2026-11' },
+  { country: 'ET', mission: 'Addis Ababa', weeks: 32, asOf: '2026-05' },
+  { country: 'TR', mission: 'Ankara', weeks: 53, asOf: '2026-05', kind: 'spouse' },
+  { country: 'TR', mission: 'Ankara', weeks: 12, asOf: '2026-05', kind: 'child' },
+  { country: 'AM', mission: 'Yerevan', weeks: 10, asOf: '2026-05' },
+  { country: 'VN', mission: 'Hanoi', weeks: 7, asOf: '2026-05' },
+  { country: 'TR', mission: 'Istanbul', weeks: 11, asOf: '2026-05' },
+  { country: 'TR', mission: 'Izmir', weeks: 28, asOf: '2026-05' },
+  { country: 'EG', mission: 'Cairo', weeks: 40, asOf: '2026-05' },
+  { country: 'TG', mission: 'Lomé', weeks: 14, asOf: '2026-05' },
+  { country: 'KE', mission: 'Nairobi', weeks: 2, asOf: '2026-05' },
+  { country: 'KE', mission: 'Nairobi', weeks: 12, asOf: '2026-05', kind: 'refugee' },
+  { country: 'SA', mission: 'Riyadh', weeks: 26, asOf: '2026-05' },
+  { country: 'TN', mission: 'Tunis', weeks: 52, asOf: '2026-05' },
+  { country: 'LB', mission: 'Beirut (SYR)', weeks: 14, asOf: '2026-05', kind: 'refugee' },
+]
+export const OFFICIAL_SOURCES = [
+  ['21/9188', 'https://dserver.bundestag.de/btd/21/091/2109188.pdf'],
+  ['21/5984', 'https://dserver.bundestag.de/btd/21/059/2105984.pdf'],
+  ['21/6457', 'https://dserver.bundestag.de/btd/21/064/2106457.pdf'],
+] as const
 
 /** Fewer reports than this say nothing about an embassy, so no number is shown. */
 export const MIN_REPORTS = 3

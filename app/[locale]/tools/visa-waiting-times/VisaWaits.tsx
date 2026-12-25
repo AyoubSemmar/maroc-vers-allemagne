@@ -3,10 +3,11 @@
 import { useState } from 'react'
 import { Link } from '@/i18n/navigation'
 import { dirFor, type AppLocale } from '@/i18n/routing'
-import { fill, pick3, toolIntl, type L3 } from '@/lib/toolStrings'
-import { MIN_REPORTS, MISSIONS, VISAS, type Visa, type Wait } from '@/lib/visaWaits'
+import { fill, pick3, type L3 } from '@/lib/toolStrings'
+import { MIN_REPORTS, MISSIONS, OFFICIAL, VISAS, type Visa, type Wait } from '@/lib/visaWaits'
 import ToolHero from '@/components/tools/ToolHero'
 import { TextField } from '@/components/tools/fields'
+import { officialDate, officialKind, officialWait, regionNames } from './official'
 
 const S = {
   eyebrow: { en: 'Visa for Germany' } as L3,
@@ -22,6 +23,7 @@ const S = {
   family: { en: 'Family reunification' } as L3,
   chancenkarte: { en: 'Chancenkarte (Opportunity Card)' } as L3,
   other: { en: 'Other national visa' } as L3,
+  official: { en: 'Official number for a family visa' } as L3,
   waits: { en: 'Reported by applicants in {country}' } as L3,
   toAppointment: { en: 'Until the appointment' } as L3,
   toDecision: { en: 'From the appointment to the decision' } as L3,
@@ -45,7 +47,7 @@ const S = {
   privacy: { en: 'We store only the embassy, the visa type, the month and the number of weeks. No name, no e-mail and no exact dates.' } as L3,
   docs: { en: 'Which documents do I need? →' } as L3,
   practice: { en: 'Practise the visa interview →' } as L3,
-  disclaimer: { en: 'These numbers come from visitors of this page, not from the embassies. We check them only roughly. The embassy’s own website and your appointment confirmation are what counts.' } as L3,
+  disclaimer: { en: 'The reports come from visitors of this page, not from the embassies. We check them only roughly. The embassy’s own website and your appointment confirmation are what counts.' } as L3,
 }
 const VISA_NAMES: Record<Visa, L3> = { work: S.work, ausbildung: S.ausbildung, study: S.study, family: S.family, chancenkarte: S.chancenkarte, other: S.other }
 
@@ -55,8 +57,7 @@ const select = 'w-full border-2 border-gray-200 rounded-xl px-3 py-2.5 text-base
 
 export default function VisaWaits({ locale, waits }: { locale: AppLocale; waits: Wait[] }) {
   const t = (v: L3, values: Record<string, string | number> = {}) => fill(pick3(locale, v), values)
-  const names = new Intl.DisplayNames([toolIntl(locale)], { type: 'region' })
-  const nameOf = (c: string) => names.of(c) ?? c
+  const nameOf = regionNames(locale)
   const [country, setCountry] = useState(HOME[locale] ?? 'IN')
   const [mission, setMission] = useState('')
   const [visa, setVisa] = useState<Visa | ''>('')
@@ -67,7 +68,7 @@ export default function VisaWaits({ locale, waits }: { locale: AppLocale; waits:
   const [status, setStatus] = useState<'' | 'sending' | 'thanks' | 'invalid' | 'limit' | 'failed'>('')
 
   const cities = MISSIONS[country], place = cities.length === 1 ? cities[0] : mission
-  const here = waits.filter((w) => w.country === country)
+  const here = waits.filter((w) => w.country === country), official = OFFICIAL.filter((o) => o.country === country)
 
   async function send(e: React.FormEvent) {
     e.preventDefault()
@@ -105,6 +106,16 @@ export default function VisaWaits({ locale, waits }: { locale: AppLocale; waits:
         </label>
 
         <section className="mt-6" aria-live="polite">
+          {official.length > 0 && (
+            <div className="mb-6 rounded-2xl border border-gray-200 bg-white p-5">
+              <h2 className="text-lg font-bold text-gray-900">{t(S.official)}</h2>
+              <ul className="grid gap-2 mt-2 text-sm text-gray-700">
+                {official.map((o) => (
+                  <li key={o.mission + o.weeks}><bdi>{o.mission}</bdi>{o.kind && ` (${officialKind(locale, o)})`}: <strong className="text-gray-900">{officialWait(locale, o)}</strong> <span className="text-xs text-gray-500">({officialDate(locale, o)})</span></li>
+                ))}
+              </ul>
+            </div>
+          )}
           <h2 className="text-lg font-bold text-gray-900">{t(S.waits, { country: nameOf(country) })}</h2>
           {here.length === 0 && <p className="mt-2 rounded-2xl border border-gray-200 bg-white p-5 text-sm text-gray-700">{t(S.none, { country: nameOf(country) })}</p>}
           <div className="grid gap-3 mt-3">

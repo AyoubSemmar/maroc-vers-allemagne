@@ -8,6 +8,7 @@ import { summarise, type Report, type Wait } from '@/lib/visaWaits'
 import RelatedTools from '@/components/seo/RelatedTools'
 import Tool3Seo from '@/components/seo/Tool3Seo'
 import ToolTexts from '@/components/tools/ToolTexts'
+import OfficialWaits from './official'
 import VisaWaits from './VisaWaits'
 
 // New reports are counted within an hour.
@@ -16,7 +17,7 @@ export const revalidate = 3600
 type Props = { params: Promise<{ locale: AppLocale }> }
 
 const META: L3<{ t: string; d: string }> = {
-  en: { t: 'German Embassy Visa Appointment Waiting Times 2027 | GoGermany', d: 'How long do people wait for a visa appointment at the German embassy? Waiting times reported by applicants for each embassy and visa type. Add yours.' },
+  en: { t: 'German Embassy Visa Appointment Waiting Times 2027 | GoGermany', d: 'Official waiting times for a visa appointment at German embassies in 2026, and what applicants report for each embassy and visa type. Add yours.' },
 }
 
 const SEO = {
@@ -59,6 +60,7 @@ export default async function VisaWaitingTimesPage({ params }: Props) {
   return (
     <>
       <ToolTexts locale={locale} tool="visa-waiting-times"><VisaWaits locale={locale} waits={await loadWaits()} /></ToolTexts>
+      <OfficialWaits locale={locale} />
       <Tool3Seo locale={locale} heading={SEO.heading} paragraphs={SEO.paragraphs} />
       <RelatedTools locale={locale} current="visaWaits" />
     </>
