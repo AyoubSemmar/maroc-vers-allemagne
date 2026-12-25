@@ -1,67 +1,119 @@
 'use client'
 
-import { useEffect, useRef } from 'react'
-import { type AdFormat, ADSENSE_SLOT } from './config'
+import { useEffect, useRef, useState } from 'react'
+import { usePathname } from 'next/navigation'
+import { useLocale } from 'next-intl'
+import { AD_LABEL, ADSENSE_CLIENT, ADSENSE_SLOT, adsAllowed, type AdPlacement } from './config'
 
-// AdSense drives every slot (Adsterra was removed). The client id is public —
-// it's in page source for every visitor — so baking it in is safe; a slot only
-// renders once its ad-unit id is set via env.
-const CLIENT = process.env.NEXT_PUBLIC_ADSENSE_CLIENT || 'ca-pub-4265650830157827'
+type AdsWindow = Window & { adsbygoogle?: { loaded?: boolean; push: (o: object) => unknown } }
 
-type Props = {
-  /** AdSense ad-unit id. Falls back to the env var for this format. */
-  slot?: string
-  format?: AdFormat
-  className?: string
-  /**
-   * Accepted for call-site compatibility (callers used it to force the fixed
-   * banner over the old Adsterra native unit). Now a no-op — AdSense serves
-   * every slot the same way.
-   */
-  forceBanner?: boolean
+/** Embedded in our own classroom iframe, or the installed course app. */
+function isAppOrEmbedded(): boolean {
+  try {
+    if (window.self !== window.top) return true
+  } catch {
+    return true
+  }
+  const nav = window.navigator as Navigator & { standalone?: boolean }
+  return nav.standalone === true || !!window.matchMedia?.('(display-mode: standalone)').matches
 }
 
-export default function AdSlot({ slot, format = 'in-article', className = '' }: Props) {
-  const slotId = slot || ADSENSE_SLOT[format]
-  const adsenseConfigured = Boolean(CLIENT && slotId)
-  const pushed = useRef(false)
+/**
+ * One AdSense unit. Renders nothing on pages where ads are not allowed (see
+ * ./config). Space is reserved up front so the text doesn't jump, the ad is
+ * requested only when the reader gets near it, and the space closes again if
+ * no ad arrives (none available, or an ad blocker).
+ */
+export default function AdSlot({ placement, className = '' }: { placement: AdPlacement; className?: string }) {
+  const pathname = usePathname()
+  const locale = useLocale()
+  if (!adsAllowed(pathname, locale)) return null
 
-  useEffect(() => {
-    if (!adsenseConfigured || pushed.current) return
-    try {
-      // The loader script (in the locale layout) defines window.adsbygoogle.
-      ;((window as unknown as { adsbygoogle: unknown[] }).adsbygoogle ||= []).push({})
-      pushed.current = true
-    } catch {
-      /* AdSense not loaded (blocked / offline) — fail silently. */
-    }
-  }, [adsenseConfigured])
-
-  // Not configured yet (no slot id): show a labelled placeholder while
-  // developing so the slot is visible, but render nothing in production so the
-  // live site never shows empty ad boxes before approval.
-  if (!adsenseConfigured) {
+  const slot = ADSENSE_SLOT[placement]
+  if (!slot) {
     if (process.env.NODE_ENV === 'production') return null
     return (
-      <div
-        aria-hidden
-        className={`flex items-center justify-center rounded-lg border border-dashed border-gray-300 bg-gray-50 text-[11px] uppercase tracking-wide text-gray-400 ${
-          format === 'vertical' ? 'min-h-[600px] w-full' : 'min-h-[250px] w-full'
-        } ${className}`}
-      >
-        Ad&nbsp;·&nbsp;{format === 'vertical' ? '300×600' : 'responsive'}
+      <div aria-hidden data-ad-placement={placement} className={`ad-slot ad-slot--placeholder ${className}`}>
+        Ad · {placement}
       </div>
     )
   }
+  // Keyed by path: after an in-app navigation the ad must be a fresh element.
+  return <LiveAd key={pathname} slot={slot} placement={placement} label={AD_LABEL[locale] ?? AD_LABEL.en} className={className} />
+}
 
+function LiveAd({ slot, placement, label, className }: { slot: string; placement: AdPlacement; label: string; className: string }) {
+  const box = useRef<HTMLDivElement>(null)
+  const ins = useRef<HTMLModElement>(null)
+  const requested = useRef(false)
+  const [state, setState] = useState<'waiting' | 'requested' | 'closed'>('waiting')
+
+  // Wait until the reader is close, then mount the <ins>. The end ad also
+  // waits a moment: while the page text is still arriving, the footer sits at
+  // the top of the screen and would load its ad much too early.
+  useEffect(() => {
+    const el = box.current
+    if (!el) return
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (!entries.some((e) => e.isIntersecting)) return
+        observer.disconnect()
+        const blocked = isAppOrEmbedded() || document.querySelector('[data-no-ads]') !== null
+        setState(blocked ? 'closed' : 'requested')
+      },
+      { rootMargin: '600px 0px' },
+    )
+    const start = window.setTimeout(() => observer.observe(el), placement === 'end' ? 1500 : 0)
+    return () => {
+      window.clearTimeout(start)
+      observer.disconnect()
+    }
+  }, [placement])
+
+  // Ask AdSense to fill it; close the space if nothing comes.
+  useEffect(() => {
+    const el = ins.current
+    if (state !== 'requested' || !el) return
+    if (!requested.current) {
+      requested.current = true
+      try {
+        const w = window as unknown as AdsWindow
+        ;(w.adsbygoogle ||= [] as unknown as NonNullable<AdsWindow['adsbygoogle']>).push({})
+      } catch {
+        /* AdSense refused the request — the timer below closes the space. */
+      }
+    }
+    const closeIfEmpty = () => {
+      if (el.getAttribute('data-ad-status') === 'unfilled') setState('closed')
+    }
+    const status = new MutationObserver(closeIfEmpty)
+    status.observe(el, { attributes: true, attributeFilter: ['data-ad-status'] })
+    closeIfEmpty()
+    // Blocked script: AdSense never touches the element.
+    const timer = window.setTimeout(() => {
+      if (!el.getAttribute('data-adsbygoogle-status')) setState('closed')
+    }, 6000)
+    return () => {
+      status.disconnect()
+      window.clearTimeout(timer)
+    }
+  }, [state])
+
+  if (state === 'closed') return null
   return (
-    <ins
-      className={`adsbygoogle block ${className}`}
-      style={{ display: 'block' }}
-      data-ad-client={CLIENT}
-      data-ad-slot={slotId}
-      data-ad-format={format === 'vertical' ? 'vertical' : 'auto'}
-      data-full-width-responsive="true"
-    />
+    <div ref={box} data-ad-placement={placement} className={`ad-slot ${className}`}>
+      <span className="ad-slot-label">{label}</span>
+      {state === 'requested' && (
+        <ins
+          ref={ins}
+          className="adsbygoogle"
+          style={{ display: 'block' }}
+          data-ad-client={ADSENSE_CLIENT}
+          data-ad-slot={slot}
+          data-ad-format="auto"
+          data-full-width-responsive="true"
+        />
+      )}
+    </div>
   )
 }

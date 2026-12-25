@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useMemo, useState } from 'react'
+import { Fragment, useEffect, useMemo, useState } from 'react'
 import { useTranslations } from 'next-intl'
 import { dirFor, type AppLocale } from '@/i18n/routing'
 import UniModal from '@/components/universities/UniModal'
@@ -21,6 +21,7 @@ export type UniversityRow = {
 import UniLogo from '@/components/universities/UniLogo'
 import SaveButton from '@/components/SaveButton'
 import ApplyForYouCta from '@/components/ApplyForYouCta'
+import AdSlot from '@/components/ads/AdSlot'
 
 const TYPE_LABEL_KEYS: Record<string, string> = {
   university:        'typeUniversity',
@@ -135,10 +136,11 @@ export default function UniversitiesClient({
               <p>{t('noResults')}</p>
             </div>
           ) : (
-            <div className="unis-grid">
-              {pageItems.map((u) => (
+            <div className="unis-grid" style={{ gridAutoFlow: 'dense' }}>
+              {pageItems.map((u, i) => (
+                <Fragment key={u.id}>
+                {i === 6 && <div style={{ gridColumn: '1 / -1' }}><AdSlot placement="mid" /></div>}
                 <div
-                  key={u.id}
                   role="button"
                   tabIndex={0}
                   className="unis-card"
@@ -168,6 +170,7 @@ export default function UniversitiesClient({
                     <SaveButton itemType="university" itemId={u.id} size="compact" />
                   </div>
                 </div>
+                </Fragment>
               ))}
             </div>
           )}

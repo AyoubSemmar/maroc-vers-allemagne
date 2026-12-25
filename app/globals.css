@@ -5390,3 +5390,31 @@ body { line-height: 1.65; }
 }
 @media (max-width: 880px) { .related-tools-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 580px) { .related-tools-grid { grid-template-columns: 1fr; } }
+
+/* ── Ads (components/ads) ─────────────────────────────────────
+   Two per page. Generous margins keep them away from buttons and links, which
+   AdSense requires, and the reserved height stops the text from jumping. */
+.ad-slot {
+  width: 100%;
+  max-width: 970px;
+  min-width: 0;
+  min-height: 300px;
+  margin: 48px auto;
+  text-align: center;
+  clear: both;
+}
+.ad-slot-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+.ad-slot--placeholder {
+  display: grid;
+  place-items: center;
+  border: 1px dashed var(--line);
+  color: var(--ink-soft);
+  font-size: 12px;
+}
+.ad-slot--end { padding-inline: 16px; margin-block: 64px; }

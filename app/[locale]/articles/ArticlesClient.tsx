@@ -6,6 +6,7 @@ import { dirFor, type AppLocale } from '@/i18n/routing'
 import { Link } from '@/i18n/navigation'
 import Pager, { usePageSize } from '@/components/Pager'
 import { catLabelFrom } from '@/lib/article-cat'
+import AdSlot from '@/components/ads/AdSlot'
 
 type Article = {
   id: number
@@ -140,6 +141,8 @@ export default function ArticlesClient({ articles }: { articles: Article[] }) {
             </div>
           </section>
         )}
+
+        <AdSlot placement="mid" />
 
         {/* All other articles (paginated: 10 mobile / 20 desktop) */}
         {rest.length > 0 && (

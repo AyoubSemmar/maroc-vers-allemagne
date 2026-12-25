@@ -5,6 +5,7 @@ import PathConsultCta from './PathConsultCta'
 import { CONSULTATIONS_ENABLED } from '@/lib/featureFlags'
 import { catLabelFrom } from '@/lib/article-cat'
 import PathHubReveal from './PathHubReveal'
+import AdSlot from '@/components/ads/AdSlot'
 
 export type PathTool = {
   key: string
@@ -137,6 +138,8 @@ export default async function PathHub({ config }: { config: PathHubConfig }) {
           </div>
         </div>
       </section>
+
+      <div className="wrap"><AdSlot placement="mid" /></div>
 
       {/* TOOLS */}
       <section id="tools" style={{ background: 'var(--bg-warm)' }}>

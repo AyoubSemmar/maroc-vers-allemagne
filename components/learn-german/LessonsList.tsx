@@ -1,5 +1,6 @@
 'use client'
 
+import { Fragment } from 'react'
 import { useTranslations } from 'next-intl'
 import { Link } from '@/i18n/navigation'
 import Icon from '@/components/ui/Icon'
@@ -10,6 +11,7 @@ import ReadingExercise from './ReadingExercise'
 import LevelVideos from './LevelVideos'
 import type { WritingLevel } from '@/lib/writingExerciseData'
 import type { ReadingLevel } from '@/lib/readingExerciseData'
+import AdSlot from '@/components/ads/AdSlot'
 
 export default function LessonsList({ level }: { level: Level }) {
   const t = useTranslations('learnGerman.level')
@@ -73,12 +75,14 @@ export default function LessonsList({ level }: { level: Level }) {
 
       {/* Lessons — every lesson is open, in any order. */}
       <ul className="lg-lessons-list" data-level={level.id}>
-        {level.lessons.map((lesson) => {
+        {level.lessons.map((lesson, index) => {
           const completed = isLessonCompleted(lesson.id)
           const isCurrent = resumeLesson?.id === lesson.id && completedCount > 0
 
           return (
-            <li key={lesson.id}>
+            <Fragment key={lesson.id}>
+            {index === Math.floor(level.lessons.length / 2) && <li><AdSlot placement="mid" /></li>}
+            <li>
               <Link
                 href={`/learn-german/${level.id.toLowerCase()}/${lesson.id}`}
                 className={`lg-lesson-row${isCurrent ? ' is-current' : ''}${completed ? ' is-completed' : ''}`}
@@ -99,6 +103,7 @@ export default function LessonsList({ level }: { level: Level }) {
                 </span>
               </Link>
             </li>
+            </Fragment>
           )
         })}
       </ul>

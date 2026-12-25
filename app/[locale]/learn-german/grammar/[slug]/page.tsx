@@ -8,6 +8,7 @@ import JsonLd from '@/components/seo/JsonLd'
 import ArticleContent from '@/components/ArticleContent'
 import Icon from '@/components/ui/Icon'
 import { grammarTopics, localizedTopic, plainDescription } from '@/lib/german-data/grammar-topics'
+import AdSlot from '@/components/ads/AdSlot'
 import '../../learn-german.css'
 import '../grammar.css'
 
@@ -91,6 +92,8 @@ export default async function GrammarTopicPage({
         <article className="gs-content">
           <ArticleContent content={g.content} />
         </article>
+
+        <AdSlot placement="mid" />
 
         {Array.isArray(g.tables) && g.tables.length > 0 && (
           <section className="gs-section">

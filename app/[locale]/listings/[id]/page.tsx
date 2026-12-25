@@ -47,7 +47,7 @@ export default async function ListingPage({ params }: { params: Promise<{ id: st
   const { data: listing } = await supabase.from('listings').select('*').eq('id', id).single()
 
   if (!listing) return (
-    <div className="min-h-screen bg-gray-50 flex items-center justify-center" dir={dirFor(locale)}>
+    <div data-no-ads className="min-h-screen bg-gray-50 flex items-center justify-center" dir={dirFor(locale)}>
       <p className="text-gray-500">{t('notFound')}</p>
     </div>
   )

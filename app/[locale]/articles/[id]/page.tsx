@@ -1,5 +1,4 @@
 import type { Metadata } from 'next'
-import type { ReactNode } from 'react'
 import { getTranslations } from 'next-intl/server'
 import { supabase } from '@/lib/supabase'
 import { Link } from '@/i18n/navigation'
@@ -9,7 +8,6 @@ import { articleListFields, applyLocaleAvailability, rehydrateTranslationsList }
 import { catLabelFrom } from '@/lib/article-cat'
 import Breadcrumbs from '@/components/seo/Breadcrumbs'
 import RelevantToolCta from '@/components/articles/RelevantToolCta'
-import AdRail from '@/components/ads/AdRail'
 import AdSlot from '@/components/ads/AdSlot'
 import ArticleContent from '@/components/ArticleContent'
 import ArticleComments from '@/components/ArticleComments'
@@ -137,7 +135,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
 
   if (!article) {
     return (
-      <div className="min-h-screen bg-gray-50 flex items-center justify-center" dir={dirFor(locale)}>
+      <div data-no-ads className="min-h-screen bg-gray-50 flex items-center justify-center" dir={dirFor(locale)}>
         <p className="text-gray-500">{t('notFound')}</p>
       </div>
     )
@@ -217,35 +215,32 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
     return catLabelFrom(t as any, cat)
   }
 
-  // Render the body split at H2 section breaks, dropping an in-content ad after
-  // the intro and then every few sections — so a long article carries several
-  // impressions as the reader scrolls, not just one. The first unit is the
-  // Native Banner (blends best); the rest are duplicable 300×250 banners.
+  // One in-content ad, at the section break nearest 40% of the text. The
+  // second ad of the page is in the layout, above the footer.
   function renderBody(md: string) {
-    if (!md || md.length < 900) return <ArticleContent content={md} />
-    const sections = md.split(/(?=\n## )/g) // keep each "## …" with its section
-    if (sections.length < 2) return <ArticleContent content={md} />
-
-    const out: ReactNode[] = []
-    let ads = 0
-    sections.forEach((seg, i) => {
-      out.push(<ArticleContent key={`sec-${i}`} content={seg} />)
-      const isLast = i === sections.length - 1
-      // After the intro (i===0), then every 3rd section; never after the last.
-      const due = i === 0 || i % 3 === 0
-      if (!isLast && due) {
-        out.push(
-          <AdSlot
-            key={`ad-${i}`}
-            format="in-article"
-            forceBanner={ads > 0}
-            className="my-8"
-          />,
-        )
-        ads++
+    const sections = (md ?? '').split(/(?=\n## )/g) // keep each "## …" with its section
+    if (sections.length < 2) {
+      return <><ArticleContent content={md} /><AdSlot placement="mid" /></>
+    }
+    const target = md.length * 0.4
+    let breakAt = 1
+    let best = Infinity
+    let length = 0
+    for (let i = 1; i < sections.length; i++) {
+      length += sections[i - 1].length
+      const distance = Math.abs(length - target)
+      if (distance < best) {
+        best = distance
+        breakAt = i
       }
-    })
-    return <>{out}</>
+    }
+    return (
+      <>
+        <ArticleContent content={sections.slice(0, breakAt).join('')} />
+        <AdSlot placement="mid" />
+        <ArticleContent content={sections.slice(breakAt).join('')} />
+      </>
+    )
   }
 
   // ── JSON-LD: Article + FAQPage rich-result schema ────────────
@@ -288,7 +283,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd) }}
       />
-      <AdRail className="py-12">
+      <div className="mx-auto max-w-5xl px-4 py-12">
         <div className="max-w-3xl mx-auto">
         <div className="mb-6">
           <Breadcrumbs
@@ -374,7 +369,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
           </div>
         )}
         </div>
-      </AdRail>
+      </div>
     </div>
   )
 }

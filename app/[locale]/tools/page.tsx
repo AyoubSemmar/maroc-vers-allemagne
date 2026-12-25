@@ -1,9 +1,11 @@
+import { Fragment } from 'react'
 import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 import { Link } from '@/i18n/navigation'
 import { dirFor, type AppLocale } from '@/i18n/routing'
 import { buildLocaleMetadata } from '@/lib/seo/buildLocaleMetadata'
 import { pick3, TOOL_INDEX_LOCALES, type L3 } from '@/lib/toolStrings'
+import AdSlot from '@/components/ads/AdSlot'
 
 type Props = { params: Promise<{ locale: AppLocale }> }
 
@@ -72,8 +74,10 @@ export default async function ToolsHubPage({ params }: Props) {
         <p className="mt-2 text-gray-600 max-w-2xl">{h.sub}</p>
 
         <div className="grid sm:grid-cols-2 gap-3 mt-8">
-          {TOOLS.map((tool) => (
-            <Link key={tool.key} href={tool.href}
+          {TOOLS.map((tool, i) => (
+            <Fragment key={tool.key}>
+            {i === 8 && <div className="sm:col-span-2"><AdSlot placement="mid" /></div>}
+            <Link href={tool.href}
               className="bg-white rounded-2xl border border-gray-200 p-5 hover:border-green-400 hover:shadow-md transition-all flex gap-4 items-start">
               <span className="text-2xl shrink-0" aria-hidden>{tool.icon}</span>
               <span className="min-w-0">
@@ -88,6 +92,7 @@ export default async function ToolsHubPage({ params }: Props) {
                 <span className="block text-sm text-gray-500 mt-0.5 leading-relaxed">{t(`${tool.key}.desc`)}</span>
               </span>
             </Link>
+            </Fragment>
           ))}
         </div>
       </div>

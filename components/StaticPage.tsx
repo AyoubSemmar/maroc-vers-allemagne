@@ -1,6 +1,7 @@
 import React from 'react'
 import { useLocale } from 'next-intl'
 import { dirFor, type AppLocale } from '@/i18n/routing'
+import AdSlot from '@/components/ads/AdSlot'
 
 interface StaticPageProps {
   title: string
@@ -19,6 +20,9 @@ interface StaticPageProps {
  */
 export default function StaticPage({ title, subtitle, children }: StaticPageProps) {
   const locale = useLocale() as AppLocale
+  // The in-content ad goes halfway between the sections.
+  const parts = React.Children.toArray(children)
+  const half = Math.ceil(parts.length / 2)
   return (
     // NOT inside the .rihla scope — the landing's `.rihla section` (112px
     // padding) and `.rihla h2` (58px, margin:0 auto) rules were leaking in
@@ -31,7 +35,11 @@ export default function StaticPage({ title, subtitle, children }: StaticPageProp
         </div>
       </header>
       <div className="rihla-static-body">
-        <div className="wrap">{children}</div>
+        <div className="wrap">
+          {parts.slice(0, half)}
+          <AdSlot placement="mid" />
+          {parts.slice(half)}
+        </div>
       </div>
     </div>
   )

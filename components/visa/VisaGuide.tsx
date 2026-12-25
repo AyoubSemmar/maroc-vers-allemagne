@@ -6,6 +6,7 @@ import { dirFor, type AppLocale } from '@/i18n/routing'
 import BookConsultationButton, { type ConsultTopic } from '@/components/BookConsultationButton'
 import { CONSULTATIONS_ENABLED } from '@/lib/featureFlags'
 import { VISA_DATA, totalCost, costEur, type VisaFlow } from '@/lib/visaData'
+import AdSlot from '@/components/ads/AdSlot'
 import './visa-guide.css'
 
 export default function VisaGuide({
@@ -106,6 +107,8 @@ export default function VisaGuide({
             ))}
           </ul>
         </section>
+
+        <AdSlot placement="mid" />
 
         {/* Costs */}
         <section className="vg-section">

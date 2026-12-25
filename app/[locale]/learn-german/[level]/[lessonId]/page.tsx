@@ -4,7 +4,6 @@ import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import type { AppLocale } from '@/i18n/routing'
 import { buildLocaleMetadata } from '@/lib/seo/buildLocaleMetadata'
-import AdRail from '@/components/ads/AdRail'
 import LessonClient from './LessonClient'
 
 // Every lesson × locale used to render with the site-default <title> and
@@ -53,16 +52,15 @@ export default async function LessonPage({
   const rawNext = level.lessons[currentIndex + 1] ?? null
   const nextLesson = rawNext ?? null
 
-  // Shared bg so the ad rail blends with the lesson's own bg-gray-50 column.
   return (
     <div className="bg-gray-50">
-      <AdRail>
+      <div className="mx-auto max-w-5xl px-4">
         <LessonClient
           lesson={lesson}
           level={level}
           nextLesson={nextLesson}
         />
-      </AdRail>
+      </div>
     </div>
   )
 }

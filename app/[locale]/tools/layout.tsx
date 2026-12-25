@@ -1,9 +1,8 @@
-import AdRail from '@/components/ads/AdRail'
 import { getTranslations } from 'next-intl/server'
 import { Link } from '@/i18n/navigation'
 
-// Wraps every /tools/* page in the shared ad rail (desktop sidebar +
-// in-content unit on mobile) plus a visible Home / Tools breadcrumb bar.
+// Wraps every /tools/* page in a centred column plus a visible Home / Tools
+// breadcrumb bar.
 // The full 3-level BreadcrumbList JSON-LD is emitted per-tool by RelatedTools;
 // this adds the on-page trail (the leaf is the tool's own <h1> right below).
 export default async function ToolsLayout({
@@ -28,7 +27,7 @@ export default async function ToolsLayout({
           </li>
         </ol>
       </nav>
-      <AdRail className="py-6">{children}</AdRail>
+      <div className="mx-auto max-w-5xl px-4 py-6">{children}</div>
     </>
   )
 }

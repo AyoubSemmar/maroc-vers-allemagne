@@ -30,6 +30,7 @@ export default function LocaleNotFound() {
 
   return (
     <div
+      data-no-ads
       dir={dirFor(locale)}
       style={{
         minHeight: '70vh',

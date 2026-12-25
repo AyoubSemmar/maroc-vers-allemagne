@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import { getTranslations } from 'next-intl/server'
 import { supabase } from '@/lib/supabase'
 import { Link } from '@/i18n/navigation'
@@ -8,6 +9,7 @@ import { catLabelFrom } from '@/lib/article-cat'
 import Breadcrumbs from '@/components/seo/Breadcrumbs'
 import type { Metadata } from 'next'
 import { buildLocaleMetadata } from '@/lib/seo/buildLocaleMetadata'
+import AdSlot from '@/components/ads/AdSlot'
 
 // 1 day (was 10 min, 2026-10-31): new and edited articles refresh these
 // lists on demand (revalidateArticleLists), so the timer is only a backstop.
@@ -79,9 +81,10 @@ export default async function CategoryPage({ params }: { params: Promise<{ name:
         )}
 
         <div className="flex flex-col gap-4">
-          {articles && articles.map((article) => (
+          {articles && articles.map((article, i) => (
+            <Fragment key={article.id}>
+            {i === 4 && <AdSlot placement="mid" />}
             <Link
-              key={article.id}
               href={`/articles/${article.id}`}
               className="bg-white rounded-xl border border-gray-200 hover:shadow-md transition-shadow flex items-center gap-4 p-4 overflow-hidden"
             >
@@ -95,6 +98,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ name:
                 <img src={article.image_url} alt={article.title} loading="lazy" decoding="async" width={144} height={96} className="w-36 h-24 object-cover rounded-lg flex-shrink-0" />
               )}
             </Link>
+            </Fragment>
           ))}
         </div>
       </div>

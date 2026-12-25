@@ -1,20 +1,49 @@
-// Central ad configuration, shared by AdSlot (renders units) and AdRail
-// (decides whether to show the rail) so the two never disagree.
+// Central ad configuration. The rule for the whole site: TWO ads per page.
+//   'mid' — inside the content, placed by each page template
+//   'end' — above the footer, placed once in app/[locale]/layout.tsx
+// Never add a second 'mid' to a template: it breaks the two-ad limit.
 //
-// AdSense ONLY. Adsterra was removed — its ad quality was too low and a clean
-// site (no third-party/pop-under networks) reviews far better for AdSense
-// approval. The AdSense client id is hardcoded in AdSlot (it's public page
-// source for every visitor); per-placement slot ids come from env.
-export type AdFormat = 'vertical' | 'in-article'
+// AdSense ids are public (they are in the page source), so they live here.
+export type AdPlacement = 'mid' | 'end'
 
-// AdSense per-placement slot ids (used once the account is approved). No
-// baked-in default — AdSense only drives a slot when its id is set.
-export const ADSENSE_SLOT: Record<AdFormat, string | undefined> = {
-  vertical: process.env.NEXT_PUBLIC_ADSENSE_SLOT_SIDEBAR,
-  'in-article': process.env.NEXT_PUBLIC_ADSENSE_SLOT_INARTICLE,
+export const ADSENSE_CLIENT =
+  process.env.NEXT_PUBLIC_ADSENSE_CLIENT || 'ca-pub-4265650830157827'
+
+// Ad-unit ids from AdSense → Annonces → Par bloc d'annonces.
+// While an id is empty, that ad renders nothing in production.
+export const ADSENSE_SLOT: Record<AdPlacement, string> = {
+  mid: process.env.NEXT_PUBLIC_ADSENSE_SLOT_MID || '',
+  end: process.env.NEXT_PUBLIC_ADSENSE_SLOT_END || '',
 }
 
-/** The rail has something to show when any placement has an ad unit configured. */
-export const ADS_CONFIGURED = Boolean(
-  ADSENSE_SLOT.vertical || ADSENSE_SLOT['in-article'],
-)
+// Pages that must stay ad-free. AdSense forbids ads on screens without real
+// content (login, search, forms, near-empty pages) and cannot review private
+// ones. Error pages opt out with a `data-no-ads` attribute instead, because a
+// 404 can happen on any path. Paths are tested without the locale prefix.
+const NO_ADS: RegExp[] = [
+  /^\/admin-access(\/|$)/,
+  /^\/dashboard(\/|$)/,
+  /^\/profile(\/|$)/,
+  /^\/studybuddy(\/|$)/,
+  /^\/(login|signup|forgot-password|reset-password|set-password)(\/|$)/,
+  /^\/search(\/|$)/,
+  /^\/contact(\/|$)/,
+  /^\/learn-german\/(classes|classroom|my-course|results)(\/|$)/,
+  /^\/listings\/(new|[^/]+\/edit)(\/|$)/,
+  /^\/universities\/[^/]+/,
+]
+
+/** `pathname` comes from next/navigation, so it may start with the locale. */
+export function adsAllowed(pathname: string | null, locale: string): boolean {
+  if (!pathname) return false
+  const path = pathname.replace(new RegExp(`^/${locale}(?=/|$)`), '') || '/'
+  return !NO_ADS.some((re) => re.test(path))
+}
+
+// AdSense only permits the label "Advertisements" or "Sponsored links".
+export const AD_LABEL: Record<string, string> = {
+  en: 'Advertisements', de: 'Anzeigen', fr: 'Annonces', ar: 'إعلانات',
+  es: 'Anuncios', pt: 'Anúncios', tr: 'Reklamlar', ru: 'Реклама',
+  uk: 'Реклама', sq: 'Reklama', id: 'Iklan', hi: 'विज्ञापन',
+  ur: 'اشتہارات', fa: 'تبلیغات', zh: '广告',
+}

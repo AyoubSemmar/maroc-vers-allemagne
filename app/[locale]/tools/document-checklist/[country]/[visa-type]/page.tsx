@@ -17,6 +17,7 @@ import {
   type PathKey,
   type CategoryKey,
 } from '@/lib/documentChecklistData'
+import AdSlot from '@/components/ads/AdSlot'
 import './country-visa.css'
 
 const VISA_TYPE_MAP: Record<string, PathKey> = {
@@ -182,6 +183,8 @@ export default async function CountryVisaPage({ params }: Props) {
             })}
           </section>
         )}
+
+        <AdSlot placement="mid" />
 
         {/* ── INTERACTIVE TOOL ──────────────────────────────────────── */}
         <section className="cvp-interactive">

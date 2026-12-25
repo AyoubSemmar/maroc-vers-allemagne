@@ -1,6 +1,8 @@
+import { Fragment } from 'react'
 import type { ReactNode } from 'react'
 import { getTranslations } from 'next-intl/server'
 import { dirFor, type AppLocale } from '@/i18n/routing'
+import AdSlot from '@/components/ads/AdSlot'
 
 export type HubItem = {
   num: number
@@ -49,6 +51,9 @@ export default async function ContentHub({
     tipLabel = t(key as any)
   } catch {}
 
+  // Halfway down the list, on an even index so the two-column grid stays full.
+  const adBefore = Math.max(2, Math.floor(data.items.length / 4) * 2)
+
   return (
     <div dir={dirFor(locale)} className="rihla-hub">
       <header className="rihla-hub-head">
@@ -61,11 +66,13 @@ export default async function ContentHub({
       </header>
 
       <div className="wrap rihla-hub-grid">
-        {data.items.map((item) => {
+        {data.items.map((item, index) => {
           const id = `article-${item.num}`
           const paragraphs = item.paragraphs ?? (item.paragraph ? [item.paragraph] : [])
           return (
-            <article key={item.num} id={id} className="rihla-article-card">
+            <Fragment key={item.num}>
+            {index === adBefore && <div style={{ gridColumn: '1 / -1' }}><AdSlot placement="mid" /></div>}
+            <article id={id} className="rihla-article-card">
               <div className="rihla-article-top">
                 <span className="rihla-article-num">{item.num.toString().padStart(2, '0')}</span>
                 {item.tag && <span className="rihla-article-tag">{item.tag}</span>}
@@ -93,6 +100,7 @@ export default async function ContentHub({
                 )}
               </div>
             </article>
+            </Fragment>
           )
         })}
       </div>

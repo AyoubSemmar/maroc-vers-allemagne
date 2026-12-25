@@ -7,6 +7,7 @@ import { Link } from '@/i18n/navigation'
 import { dirFor, type AppLocale } from '@/i18n/routing'
 import { useCatLabel } from '@/lib/article-cat'
 import JsonLd from '@/components/seo/JsonLd'
+import AdSlot from '@/components/ads/AdSlot'
 
 type Article = {
   id: string
@@ -414,6 +415,8 @@ export default function RihlaLanding({ articles }: { articles: Article[] }) {
           </div>
         </div>
       </section>
+
+      <div className="wrap"><AdSlot placement="mid" /></div>
 
       {/* ============ HOUSING ============ */}
       <section id="housing" style={{ background: 'var(--bg-warm)' }}>

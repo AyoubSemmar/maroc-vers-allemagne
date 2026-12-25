@@ -2,6 +2,7 @@ import type { AppLocale } from '@/i18n/routing'
 import { dirFor } from '@/i18n/routing'
 import { pick3, type L3 } from '@/lib/toolStrings'
 import ToolByline from '@/components/seo/ToolByline'
+import AdSlot from '@/components/ads/AdSlot'
 
 /**
  * SEO description section for the 2026-07 tools. The original tools render
@@ -28,6 +29,7 @@ export default function Tool3Seo({
           </p>
         ))}
         <ToolByline locale={locale} />
+        <AdSlot placement="mid" />
       </div>
     </section>
   )

@@ -2,6 +2,7 @@ import { getTranslations } from 'next-intl/server'
 import JsonLd from '@/components/seo/JsonLd'
 import ToolByline from '@/components/seo/ToolByline'
 import type { AppLocale } from '@/i18n/routing'
+import AdSlot from '@/components/ads/AdSlot'
 
 /**
  * Long-form SEO copy block shown at the bottom of every tool page.
@@ -58,6 +59,8 @@ export default async function ToolSeoSection({
         </div>
 
         <ToolByline locale={locale} />
+
+        <AdSlot placement="mid" />
 
         {faqs.length > 0 && (
           <div className="tool-seo-faq">

@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 import { Link } from '@/i18n/navigation'
@@ -6,6 +7,7 @@ import { buildLocaleMetadata } from '@/lib/seo/buildLocaleMetadata'
 import JsonLd from '@/components/seo/JsonLd'
 import Icon from '@/components/ui/Icon'
 import { grammarTopicsByLevel } from '@/lib/german-data/grammar-topics'
+import AdSlot from '@/components/ads/AdSlot'
 import '../learn-german.css'
 import './grammar.css'
 
@@ -57,8 +59,10 @@ export default async function GrammarHubPage({
       </header>
 
       <div className="gs-wrap">
-        {groups.map(({ level, topics }) => (
-          <section key={level.id} className="gs-level-group">
+        {groups.map(({ level, topics }, i) => (
+          <Fragment key={level.id}>
+          {i === 2 && <AdSlot placement="mid" />}
+          <section className="gs-level-group">
             <h2 className="gs-level-heading">
               <span className="gs-level-badge">{level.id}</span>
               <span>{level.title}</span>
@@ -75,6 +79,7 @@ export default async function GrammarHubPage({
               ))}
             </ul>
           </section>
+          </Fragment>
         ))}
       </div>
     </div>

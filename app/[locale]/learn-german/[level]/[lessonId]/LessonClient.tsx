@@ -13,6 +13,7 @@ import SpeakingExercise from '@/components/learn-german/SpeakingExercise'
 import LessonSkills, { useLessonDevoirs } from '@/components/learn-german/LessonSkills'
 import LiveClassesCta from '@/components/classes/LiveClassesCta'
 import Icon, { type IconName } from '@/components/ui/Icon'
+import AdSlot from '@/components/ads/AdSlot'
 
 type Tab = 'grammar' | 'vocab' | 'exercise' | 'skills'
 
@@ -449,6 +450,8 @@ export default function LessonClient({
                 ))}
               </div>
             )}
+
+            <AdSlot placement="mid" />
 
             {lesson.grammar.rules && lesson.grammar.rules.length > 0 && (
               <div className="flex flex-col gap-3">

@@ -18,12 +18,9 @@ import AnalyticsBeacon from "@/components/analytics/AnalyticsBeacon";
 import MetaPixel from "@/components/analytics/MetaPixel";
 import MicrosoftClarity from "@/components/analytics/MicrosoftClarity";
 import { omitNamespaces, HEAVY_NAMESPACES } from "@/lib/i18n-heavy";
+import AdSlot from "@/components/ads/AdSlot";
+import { ADSENSE_CLIENT } from "@/components/ads/config";
 
-// Public AdSense publisher id (permanent, safe to commit — it's in the page
-// source for every visitor). The loader script below makes the site verifiable
-// and review-ready; actual ad units only render once their slot ids are set
-// (see AdSlot). Overridable via env if the account ever changes.
-const ADSENSE_CLIENT = process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "ca-pub-4265650830157827";
 
 const geist = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 
@@ -204,6 +201,9 @@ export default async function LocaleLayout({
             <HideOnDashboard><RihlaNav /></HideOnDashboard>
           </NonTrackerHost>
           <main className="flex-1">{children}</main>
+          {/* Second of the two ads per page; the first sits in the content.
+              AdSlot itself skips login, admin, dashboard, search and 404. */}
+          <NonTrackerHost deferred><AdSlot placement="end" className="ad-slot--end" /></NonTrackerHost>
           <NonTrackerHost>
             <HideOnDashboard><RihlaFooter /></HideOnDashboard>
           </NonTrackerHost>
