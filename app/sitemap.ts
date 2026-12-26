@@ -6,6 +6,8 @@ import { COUNTRIES, COUNTRY_ORDER, type CountryKey } from '@/lib/documentCheckli
 import { levels } from '@/lib/german-data'
 import { grammarTopics } from '@/lib/german-data/grammar-topics'
 import { STATES } from '@/lib/citizenship/test'
+import { PRAYER_CITIES } from '@/lib/prayerCities'
+import { STATE_CODES } from '@/lib/holidays'
 
 const VISA_SLUGS = ['ausbildung', 'studium', 'tourist', 'family-reunification'] as const
 
@@ -94,6 +96,16 @@ const TOOLS3_PATHS = [
   '/tools/citizenship-test/questions',
   ...Object.keys(STATES).map((slug) => `/tools/citizenship-test/${slug}`),
   '/tools/visa-waiting-times',
+  '/tools/minimum-wage-calculator',
+  '/tools/prayer-times',
+  ...Object.keys(PRAYER_CITIES).map((slug) => `/tools/prayer-times/${slug}`),
+  '/tools/ramadan-calendar',
+  '/tools/kindergeld-dates',
+  '/tools/holidays-germany',
+  ...Object.keys(STATE_CODES).map((slug) => `/tools/holidays-germany/${slug}`),
+  '/tools/time-in-germany',
+  '/tools/gold-price-germany',
+  '/tools/wohngeld-calculator',
   '/tools/tax-refund-calculator',
   '/tools/furnished-housing',
 ]

@@ -35,6 +35,14 @@ type ToolKey =
   | 'visaInterview'
   | 'citizenshipTest'
   | 'visaWaits'
+  | 'minimumWage'
+  | 'prayerTimes'
+  | 'ramadanCalendar'
+  | 'kindergeldDates'
+  | 'holidays'
+  | 'timeInGermany'
+  | 'goldPrice'
+  | 'wohngeld'
   | 'germanLetters'
 
 const HREF: Record<ToolKey, string> = {
@@ -58,6 +66,14 @@ const HREF: Record<ToolKey, string> = {
   visaInterview: '/tools/visa-interview-practice',
   citizenshipTest: '/tools/citizenship-test',
   visaWaits: '/tools/visa-waiting-times',
+  minimumWage: '/tools/minimum-wage-calculator',
+  prayerTimes: '/tools/prayer-times',
+  ramadanCalendar: '/tools/ramadan-calendar',
+  kindergeldDates: '/tools/kindergeld-dates',
+  holidays: '/tools/holidays-germany',
+  timeInGermany: '/tools/time-in-germany',
+  goldPrice: '/tools/gold-price-germany',
+  wohngeld: '/tools/wohngeld-calculator',
   germanLetters: '/tools/german-letters',
 }
 
@@ -82,6 +98,14 @@ const ICON: Record<ToolKey, string> = {
   visaInterview: '🎙️',
   citizenshipTest: '📝',
   visaWaits: '⏳',
+  minimumWage: '⏱️',
+  prayerTimes: '🕌',
+  ramadanCalendar: '🌙',
+  kindergeldDates: '👶',
+  holidays: '📅',
+  timeInGermany: '🕒',
+  goldPrice: '🪙',
+  wohngeld: '🏘️',
   germanLetters: '✉️',
 }
 
@@ -94,7 +118,7 @@ const RELATIONS: Record<ToolKey, [ToolKey, ToolKey, ToolKey]> = {
   livingCost:         ['furnishedHousing', 'bruttoNetto', 'sperrkonto'],
   chancenkarte:       ['sperrkonto', 'anerkennung', 'bruttoNetto'],
   sperrkonto:         ['healthInsurance', 'documentChecklist', 'chancenkarte'],
-  bruttoNetto:        ['taxRefund', 'livingCost', 'healthInsurance'],
+  bruttoNetto:        ['minimumWage', 'taxRefund', 'livingCost'],
   anerkennung:        ['gradeConverter', 'blueCard', 'chancenkarte'],
   gradeConverter:     ['anerkennung', 'documentChecklist', 'eligibilityChecker'],
   ausbSalary:         ['bruttoNetto', 'healthInsurance', 'eligibilityChecker'],
@@ -107,6 +131,14 @@ const RELATIONS: Record<ToolKey, [ToolKey, ToolKey, ToolKey]> = {
   visaInterview:      ['visaWaits', 'documentChecklist', 'sperrkonto'],
   citizenshipTest:    ['residenceDates', 'germanLetters', 'taxRefund'],
   visaWaits:          ['documentChecklist', 'visaInterview', 'sperrkonto'],
+  minimumWage:        ['bruttoNetto', 'taxRefund', 'livingCost'],
+  prayerTimes:        ['ramadanCalendar', 'citizenshipTest', 'minimumWage'],
+  ramadanCalendar:    ['prayerTimes', 'holidays', 'citizenshipTest'],
+  kindergeldDates:    ['wohngeld', 'holidays', 'taxRefund'],
+  holidays:           ['timeInGermany', 'kindergeldDates', 'minimumWage'],
+  timeInGermany:      ['holidays', 'visaWaits', 'prayerTimes'],
+  goldPrice:          ['minimumWage', 'prayerTimes', 'taxRefund'],
+  wohngeld:           ['livingCost', 'bruttoNetto', 'kindergeldDates'],
   germanLetters:      ['residenceDates', 'furnishedHousing', 'anschreiben'],
 }
 

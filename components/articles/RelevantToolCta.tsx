@@ -29,6 +29,14 @@ const TOOLS = {
   sperrkonto: ['/tools/sperrkonto-calculator', '🔒'],
   taxRefund: ['/tools/tax-refund-calculator', '💰'],
   visaWaits: ['/tools/visa-waiting-times', '⏳'],
+  minimumWage: ['/tools/minimum-wage-calculator', '⏱️'],
+  prayerTimes: ['/tools/prayer-times', '🕌'],
+  ramadanCalendar: ['/tools/ramadan-calendar', '🌙'],
+  kindergeldDates: ['/tools/kindergeld-dates', '👶'],
+  holidays: ['/tools/holidays-germany', '📅'],
+  timeInGermany: ['/tools/time-in-germany', '🕒'],
+  goldPrice: ['/tools/gold-price-germany', '🪙'],
+  wohngeld: ['/tools/wohngeld-calculator', '🏘️'],
   visaInterview: ['/tools/visa-interview-practice', '🎙️'],
 } as const
 type Tool = keyof typeof TOOLS

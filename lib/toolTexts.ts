@@ -5,13 +5,18 @@ import de from './tool-i18n/de.json'
 import es from './tool-i18n/es.json'
 import fa from './tool-i18n/fa.json'
 import fr from './tool-i18n/fr.json'
+import id from './tool-i18n/id.json'
+import pt from './tool-i18n/pt.json'
 import ru from './tool-i18n/ru.json'
+import sq from './tool-i18n/sq.json'
 import tr from './tool-i18n/tr.json'
+import uk from './tool-i18n/uk.json'
+import ur from './tool-i18n/ur.json'
 import { addToolTexts } from './toolStrings'
 import type { AppLocale } from '@/i18n/routing'
 
 type Book = Record<string, Record<string, string>>
-const BOOKS: Partial<Record<AppLocale, Book>> = { fr, ar, tr, fa, ru, es, de }
+const BOOKS: Partial<Record<AppLocale, Book>> = { fr, ar, tr, fa, ru, es, de, pt, uk, ur, sq, id }
 
 for (const [locale, book] of Object.entries(BOOKS)) {
   for (const texts of Object.values(book)) addToolTexts(locale, texts)
