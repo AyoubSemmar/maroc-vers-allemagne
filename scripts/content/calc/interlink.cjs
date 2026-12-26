@@ -18,6 +18,8 @@ const PLAN = {
   572: [['noticePeriod'], [680]], 568: [['noticePeriod'], [680, 681]], 566: [[], [680]], 580: [[], [681]], 574: [[], [681]], 404: [[], [681, 680]],
   419: [[], [679]], 149: [[], [679]], 147: [[], [679]], 157: [[], [679]], 131: [[], [688, 689, 690]], 609: [[], [688]], 611: [[], [689]], 613: [[], [690]],
 }
+const ONLY = process.argv.find((a) => a.startsWith('--only='))?.slice(7).split(',')
+const MORE = { en: 'Calculators and guides that help here:', de: 'Passende Rechner und Ratgeber:', fr: 'Calculateurs et guides utiles :', ar: 'حاسبات وأدلة مفيدة:', es: 'Calculadoras y guías útiles:', tr: 'Yararlı hesaplayıcılar ve rehberler:', fa: 'ماشین‌حساب‌ها و راهنماهای مفید:', pt: 'Calculadoras e guias úteis:', ru: 'Полезные калькуляторы и статьи:', hi: 'काम के कैलकुलेटर और गाइड:', ur: 'مفید کیلکولیٹر اور گائیڈز:', zh: '相关计算器和指南：', uk: 'Корисні калькулятори та статті:', sq: 'Llogaritës dhe udhëzues të dobishëm:', id: 'Kalkulator dan panduan yang membantu:' }
 const messages = {}
 const tools = (l) => (messages[l] ??= JSON.parse(fs.readFileSync(`messages/${l}.json`, 'utf8')).landing.tools)
 const wait = () => new Promise((r) => setTimeout(r, 220))
@@ -31,19 +33,20 @@ const wait = () => new Promise((r) => setTimeout(r, 220))
   }
   let n = 0
   for (const [id, [calcs, guides]] of Object.entries(PLAN)) {
+    if (ONLY && !ONLY.includes(id)) continue
     const { data: r, error } = await sb.from('articles').select('id,content,translations').eq('id', id).single()
     if (error) { console.log(id, error.message); continue }
     const locales = r.translations?._meta?.locales ?? [], base = locales.find((l) => !r.translations[l]?.content)
     const done = []
     const put = (text, l) => {
       const lines = [
-        ...calcs.filter((k) => !text.includes(`/tools/${HREF[k]})`)).map((k) => `- [${tools(l)[k].name}](/tools/${HREF[k]}): ${tools(l)[k].desc}`),
+        ...calcs.filter((k) => !text.includes(`/tools/${HREF[k]})`)).map((k) => `- [${tools(l)[k].name}](/tools/${HREF[k]})${l === 'de' ? '' : `: ${tools(l)[k].desc}`}`),
         ...guides.filter((g) => titles[g]?.[l] && !text.includes(`/articles/${g})`)).map((g) => `- [${titles[g][l].replace(/[[\]]/g, '')}](/articles/${g})`),
       ]
       const at = text.search(/\n## /)
       if (!lines.length || at < 0) return text
       done.push(l)
-      return `${text.slice(0, at).trimEnd()}\n\n${lines.join('\n')}\n${text.slice(at)}`
+      return `${text.slice(0, at).trimEnd()}\n\n**${MORE[l]}**\n\n${lines.join('\n')}\n${text.slice(at)}`
     }
     const patch = { content: base ? put(r.content, base) : r.content, translations: { ...r.translations } }
     for (const l of locales) if (r.translations[l]?.content) patch.translations[l] = { ...r.translations[l], content: put(r.translations[l].content, l) }
