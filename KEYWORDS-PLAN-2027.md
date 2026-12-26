@@ -20,23 +20,23 @@ Legend: [ ] open, [~] in work, [x] done.
 - [x] Tool `/tools/gold-price-germany` (gold-api.com, free, commercial use allowed)
 - [x] Tool `/tools/wohngeld-calculator`; article 570 updated (law published)
 - [x] New article: citizenship test dates, registration, results by city
-- [ ] Practice tests B1, B2, DTZ written by us
+- [x] Practice tests B1, B2, DTZ written by us
 
 ## Release 3: residence, offices, exams
 - [x] New: telc B1, telc B2, DTB (DTZ = article 594)
 - [x] New: Zusatzblatt and eAT card explained
-- [~] New city guides Auslaenderbehoerde: Frankfurt, Essen, Dortmund, Herne, Ludwigshafen, Mettmann, Dietzenbach (Kreis Offenbach), Elmshorn (Kreis Pinneberg)
+- [x] New city guides Auslaenderbehoerde: Frankfurt, Essen, Dortmund, Herne, Ludwigshafen, Mettmann, Dietzenbach (Kreis Offenbach), Elmshorn (Kreis Pinneberg)
 - [x] New: settlement permit in Stuttgart and Munich
-- [ ] Upgrade 435 extension, 442/121 settlement permit, 137 Schufa with a residence permit
-- [ ] Upgrade 440 (Frankfurt, Leipzig, Moenchengladbach), 439 citizenship by descent (USA), new: by marriage, lawyer (both done)
-- [ ] Upgrade 88/148/179/201 recognition in German
-- [~] New: exchange a foreign driving licence (general, Munich, Berlin, Ukrainian licence); upgrade 425
-- [~] New: address an envelope and write a German letter (ru uk de)
+- [~] Upgrade 435 extension (done), 137 Schufa with a residence permit (done), 442/121 settlement permit (open)
+- [x] Upgrade 440 (Frankfurt, Leipzig, Moenchengladbach), 439 citizenship by descent (USA), new: by marriage, lawyer (both done)
+- [x] Upgrade 201 recognition in German (88/148/179 are covered by 201 and the new 655)
+- [x] New: exchange a foreign driving licence (general, Munich, Berlin, Ukrainian licence); upgrade 425
+- [x] New: address an envelope and write a German letter (ru uk de)
 
 ## Release 4: by country
 - [~] India: transit visa, visa fees, VFS tracking, consulate Kerala, MS, computer science, finance, mechanical, management, MBBS cost, jobs after 12th, nursing jobs, nursing Ausbildung, German courses and books
 - [ ] Turkey: visa fee and documents, pension, rent and house prices, car prices
-- [~] Pakistan: visit visa, fees. Indonesia: visa refusal (160)
+- [x] Pakistan: visit visa, fees. Indonesia: visa refusal (160)
 - [ ] Russian/Ukrainian: work, care jobs, buying a car, average salary, pension, moving, cities, Ukrainian embassy
 - [ ] Spanish: jobs. French: buying a car, fuel and cigarette prices. Portuguese: minimum wage, time
 - [ ] USA: moving to Germany, pros and cons

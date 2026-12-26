@@ -5,6 +5,7 @@ import remarkGfm from 'remark-gfm'
 import { useLocale } from 'next-intl'
 import { routing } from '@/i18n/routing'
 import mergedArticles from '@/lib/merged-articles.json'
+import { ltrRuns } from '@/lib/ltrRuns'
 
 export default function ArticleContent({ content }: { content: string }) {
   const locale = useLocale()
@@ -60,6 +61,13 @@ export default function ArticleContent({ content }: { content: string }) {
             className="w-full rounded-xl my-6 object-cover max-h-96"
           />
         ),
+        // Sample letters, envelopes and addresses: always German or English text,
+        // so left to right on every page, and scrolling inside their own box.
+        pre: ({ children }) => (
+          <pre dir="ltr" className="overflow-x-auto my-6 rounded-xl border border-gray-200 p-4 text-sm leading-6 text-left text-gray-700">
+            {children}
+          </pre>
+        ),
         p: ({ children }) => (
           <p className="text-gray-700 leading-8 mb-4">{children}</p>
         ),
@@ -77,7 +85,7 @@ export default function ArticleContent({ content }: { content: string }) {
         ),
       }}
     >
-      {content}
+      {ltrRuns(content, locale)}
     </ReactMarkdown>
   )
 }

@@ -1,13 +1,15 @@
 'use client'
 
 import { useState } from 'react'
-import { useTranslations } from 'next-intl'
+import { useLocale, useTranslations } from 'next-intl'
 import JsonLd from '@/components/seo/JsonLd'
+import { ltrRuns } from '@/lib/ltrRuns'
 
 type FAQ = { q: string; a: string }
 
 export default function FAQAccordion({ faqs }: { faqs: FAQ[] }) {
   const t = useTranslations('articles.faq')
+  const locale = useLocale()
   const [open, setOpen] = useState<number | null>(null)
 
   if (!faqs || faqs.length === 0) return null
@@ -35,14 +37,14 @@ export default function FAQAccordion({ faqs }: { faqs: FAQ[] }) {
             <button
               onClick={() => setOpen(open === i ? null : i)}
               aria-expanded={open === i}
-              className="w-full flex items-center justify-between px-5 py-4 text-right bg-white hover:bg-gray-50 transition-colors"
+              className="w-full flex items-center justify-between px-5 py-4 text-start bg-white hover:bg-gray-50 transition-colors"
             >
-              <span className="font-medium text-gray-900">{faq.q}</span>
-              <span className="text-green-700 text-lg mr-3">{open === i ? '−' : '+'}</span>
+              <span className="font-medium text-gray-900">{ltrRuns(faq.q, locale)}</span>
+              <span className="text-green-700 text-lg ms-3">{open === i ? '−' : '+'}</span>
             </button>
             {/* Closed answers stay in the HTML so search engines can read them. */}
               <div hidden={open !== i} className="px-5 py-4 bg-gray-50 text-gray-600 text-sm leading-relaxed border-t border-gray-200">
-                {faq.a}
+                {ltrRuns(faq.a, locale)}
               </div>
           </div>
         ))}

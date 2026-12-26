@@ -13,6 +13,7 @@ import relatedArticles from '@/lib/relatedArticles.json'
 import RelevantToolCta from '@/components/articles/RelevantToolCta'
 import AdSlot from '@/components/ads/AdSlot'
 import ArticleContent from '@/components/ArticleContent'
+import { ltrRuns } from '@/lib/ltrRuns'
 import ArticleComments from '@/components/ArticleComments'
 import HelpfulButton from '@/components/HelpfulButton'
 import FAQAccordion from '@/components/FAQAccordion'
@@ -272,8 +273,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
           {' · '}{article.date}
         </p>
 
-        <p className="text-lg text-gray-600 mb-8 border-r-4 border-green-500 pr-4">
-          {article.summary}
+        <p className="text-lg text-gray-600 mb-8 border-s-4 border-green-500 ps-4">
+          {ltrRuns(article.summary, locale)}
         </p>
 
         {renderBody(article.content)}
