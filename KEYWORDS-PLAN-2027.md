@@ -27,24 +27,25 @@ Legend: [ ] open, [~] in work, [x] done.
 - [x] New: Zusatzblatt and eAT card explained
 - [x] New city guides Auslaenderbehoerde: Frankfurt, Essen, Dortmund, Herne, Ludwigshafen, Mettmann, Dietzenbach (Kreis Offenbach), Elmshorn (Kreis Pinneberg)
 - [x] New: settlement permit in Stuttgart and Munich
-- [~] Upgrade 435 extension (done), 137 Schufa with a residence permit (done), 442/121 settlement permit (open)
+- [x] Upgrade 435 extension, 137 Schufa with a residence permit, 442 settlement permit (city offices, application form)
 - [x] Upgrade 440 (Frankfurt, Leipzig, Moenchengladbach), 439 citizenship by descent (USA), new: by marriage, lawyer (both done)
 - [x] Upgrade 201 recognition in German (88/148/179 are covered by 201 and the new 655)
 - [x] New: exchange a foreign driving licence (general, Munich, Berlin, Ukrainian licence); upgrade 425
 - [x] New: address an envelope and write a German letter (ru uk de)
 
 ## Release 4: by country
-- [~] India: transit visa, visa fees, VFS tracking, consulate Kerala, MS, computer science, finance, mechanical, management, MBBS cost, jobs after 12th, nursing jobs, nursing Ausbildung, German courses and books
-- [ ] Turkey: visa fee and documents, pension, rent and house prices, car prices
+- [~] India: transit visa, visa fees, VFS tracking, consulate Kerala, MS, computer science, finance, mechanical, management, MBBS cost, jobs after 12th, nursing jobs, nursing Ausbildung (all done); German courses and books (open, optional)
+- [x] Turkey: visa fee and documents, pension, rent and house prices, car prices
 - [x] Pakistan: visit visa, fees. Indonesia: visa refusal (160)
-- [ ] Russian/Ukrainian: work, care jobs, buying a car, average salary, pension, moving, cities, Ukrainian embassy
-- [ ] Spanish: jobs. French: buying a car, fuel and cigarette prices. Portuguese: minimum wage, time
-- [ ] USA: moving to Germany, pros and cons
+- [x] Russian/Ukrainian: work, care jobs, buying a car, average salary, pension, moving, cities, Ukrainian embassy
+- [x] Spanish: jobs. French: buying a car, fuel and cigarette prices. Portuguese: minimum wage, time
+- [x] USA: moving to Germany, pros and cons
 - [~] German: Ausbildung pay per job (52 pages under `/tools/ausbildung-salary/`) (Elektroniker, Friseur, Kfz, Tischler, Automobilkaufmann, MFA, Fluglotse, Immobilien-, Industriekaufmann), teacher net pay
-- [ ] Albanian: work contract
+- [x] Albanian: work contract
 
 ## Notes
 - Difficulty 25 and more is left out on purpose.
 - Office guides: only facts checked on the city's own website, no private addresses or guessed phone numbers.
-- Article files: `scripts/out/map/k1/` (Release 1 and 2), `scripts/out/map/k2/` (Release 3 and 4).
+- Article files: `scripts/out/map/k1/` (Release 1 and 2), `scripts/out/map/k2/` and `k3/` (Release 3 and 4).
+- After 19 January 2027: reword the 2002-2004 licence deadline in article 425 as over.
 - To check later: Wohngeld against the ministry's calculator in January 2027; gold page when the EU cash limit starts on 10 July 2027; school holidays and clock changes for 2028/29 in autumn 2027.
