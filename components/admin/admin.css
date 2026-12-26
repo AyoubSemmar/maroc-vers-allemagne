@@ -531,6 +531,7 @@
 .adm-feed time { color: var(--adm-ink-mute); font-size: 12.5px; white-space: nowrap; }
 .adm-form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; align-items: end; }
 .adm-form-grid .is-wide { grid-column: span 2; }
+@media (max-width: 520px) { .adm-form-grid { grid-template-columns: minmax(0, 1fr); } .adm-form-grid .is-wide { grid-column: auto; } }
 .adm-text { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--adm-bg-elev); border-radius: 8px; padding: 12px 14px; font-size: 13.5px; line-height: 1.55; margin: 6px 0 12px; }
 .adm-manage { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 12px 0; border-top: 1px solid var(--adm-line); }
 .adm-manage:first-of-type { border-top: 0; }

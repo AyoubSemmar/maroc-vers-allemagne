@@ -97,11 +97,11 @@ export function Score({ value }: { value: number | null }) {
   return <span className={`adm-pill adm-pill--${tone}`}>{value}%</span>
 }
 
-/** Shown while a table from db/migrations/2026-12-24_admin_panel.sql is missing. */
-export function SetupNotice({ children }: { children: React.ReactNode }) {
+/** Shown while a table from a file in db/migrations is missing. */
+export function SetupNotice({ children, file = '2026-12-24_admin_panel.sql' }: { children: React.ReactNode; file?: string }) {
   return (
     <div className="adm-banner adm-banner--warn">
-      <div><strong>One setup step left.</strong> {children} Run <code>db/migrations/2026-12-24_admin_panel.sql</code> once in the Supabase SQL editor.</div>
+      <div><strong>One setup step left.</strong> {children} Run <code>db/migrations/{file}</code> once in the Supabase SQL editor.</div>
     </div>
   )
 }

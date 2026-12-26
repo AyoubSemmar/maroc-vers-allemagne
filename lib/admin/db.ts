@@ -32,8 +32,8 @@ export async function readAll<T>(
     for (const col of order.split(',')) q = q.order(col, { ascending: false })
     const { data, error } = await q.range(from, from + PAGE - 1)
     if (error) {
-      // 42P01 / PGRST205: the table is not there.
-      if (error.code === '42P01' || error.code === 'PGRST205') return { rows: [], missing: true }
+      // 42P01 / PGRST205: the table is not there. 42703: a column is not there yet.
+      if (['42P01', 'PGRST205', '42703'].includes(error.code)) return { rows: [], missing: true }
       throw new Error(`${table}: ${error.message}`)
     }
     rows.push(...(data as unknown as T[]))
