@@ -8,6 +8,7 @@ import { grammarTopics } from '@/lib/german-data/grammar-topics'
 import { STATES } from '@/lib/citizenship/test'
 import { PRAYER_CITIES } from '@/lib/prayerCities'
 import { STATE_CODES } from '@/lib/holidays'
+import { TRAININGS } from '@/lib/trainingPay'
 
 const VISA_SLUGS = ['ausbildung', 'studium', 'tourist', 'family-reunification'] as const
 
@@ -86,6 +87,9 @@ const TOOLS3_PATHS = [
   '/tools/anerkennung-wizard',
   '/tools/german-grade-calculator',
   '/tools/ausbildung-salary',
+  ...TRAININGS.map((x) => `/tools/ausbildung-salary/${x.slug}`),
+  '/tools/german-practice-test',
+  ...['b1', 'b2', 'dtz'].map((x) => `/tools/german-practice-test/${x}`),
   '/tools/driving-license-germany',
   '/tools/health-insurance-germany',
   '/tools/blue-card-salary-check',

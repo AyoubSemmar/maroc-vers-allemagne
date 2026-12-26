@@ -37,6 +37,7 @@ const TOOLS = {
   timeInGermany: ['/tools/time-in-germany', '🕒'],
   goldPrice: ['/tools/gold-price-germany', '🪙'],
   wohngeld: ['/tools/wohngeld-calculator', '🏘️'],
+  practiceTest: ['/tools/german-practice-test', '🎧'],
   visaInterview: ['/tools/visa-interview-practice', '🎙️'],
 } as const
 type Tool = keyof typeof TOOLS

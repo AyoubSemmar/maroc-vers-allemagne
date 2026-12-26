@@ -43,6 +43,7 @@ type ToolKey =
   | 'timeInGermany'
   | 'goldPrice'
   | 'wohngeld'
+  | 'practiceTest'
   | 'germanLetters'
 
 const HREF: Record<ToolKey, string> = {
@@ -74,6 +75,7 @@ const HREF: Record<ToolKey, string> = {
   timeInGermany: '/tools/time-in-germany',
   goldPrice: '/tools/gold-price-germany',
   wohngeld: '/tools/wohngeld-calculator',
+  practiceTest: '/tools/german-practice-test',
   germanLetters: '/tools/german-letters',
 }
 
@@ -106,6 +108,7 @@ const ICON: Record<ToolKey, string> = {
   timeInGermany: '🕒',
   goldPrice: '🪙',
   wohngeld: '🏘️',
+  practiceTest: '🎧',
   germanLetters: '✉️',
 }
 
@@ -129,7 +132,7 @@ const RELATIONS: Record<ToolKey, [ToolKey, ToolKey, ToolKey]> = {
   blueCard:           ['bruttoNetto', 'residenceDates', 'anerkennung'],
   residenceDates:     ['citizenshipTest', 'blueCard', 'germanLetters'],
   visaInterview:      ['visaWaits', 'documentChecklist', 'sperrkonto'],
-  citizenshipTest:    ['residenceDates', 'germanLetters', 'taxRefund'],
+  citizenshipTest:    ['practiceTest', 'residenceDates', 'germanLetters'],
   visaWaits:          ['documentChecklist', 'visaInterview', 'sperrkonto'],
   minimumWage:        ['bruttoNetto', 'taxRefund', 'livingCost'],
   prayerTimes:        ['ramadanCalendar', 'citizenshipTest', 'minimumWage'],
@@ -139,6 +142,7 @@ const RELATIONS: Record<ToolKey, [ToolKey, ToolKey, ToolKey]> = {
   timeInGermany:      ['holidays', 'visaWaits', 'prayerTimes'],
   goldPrice:          ['minimumWage', 'prayerTimes', 'taxRefund'],
   wohngeld:           ['livingCost', 'bruttoNetto', 'kindergeldDates'],
+  practiceTest:       ['citizenshipTest', 'residenceDates', 'ausbSalary'],
   germanLetters:      ['residenceDates', 'furnishedHousing', 'anschreiben'],
 }
 
