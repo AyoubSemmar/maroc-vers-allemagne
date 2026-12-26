@@ -23,6 +23,12 @@ for (const [gross, row] of Object.entries(TABLE)) row.forEach((want, i) => {
 const NET = [[600, 1, 0, 578], [1000, 1, 0, 879], [1500, 1, 0, 1210], [2500, 1, 0, 1761], [3200, 1, 0, 2157], [3200, 3, 1, 2457], [3200, 5, 0, 1809], [4500, 1, 0, 2858], [6500, 1, 0, 3833], [8500, 1, 0, 4830]]
 for (const [gross, cls, children, want] of NET) { n++; check(`net ${gross} class ${cls}`, Math.round(payroll2027({ gross, cls, children }).net), want, 1) }
 
+// Care contribution 2027, worked out by hand: 1.8% plus 0.9% without children
+// (§ 55 SGB XI as passed on 11 December 2026), 0.25% less from the 2nd child,
+// ceiling €6,375, factor F 0.7683 below €2,000.
+const CARE = [[1500, 0, 35.85], [1500, 1, 22.83], [3000, 0, 81], [3000, 1, 54], [3000, 2, 46.5], [6375, 0, 172.13], [8000, 0, 172.13]]
+for (const [gross, children, want] of CARE) { n++; check(`care ${gross} children ${children}`, payroll2027({ gross, cls: 1, children }).care, want, 0.006) }
+
 // Net pay may never fall when the gross rises, except at the mini-job limit.
 for (const cls of [1, 2, 3, 4, 5, 6]) for (let g = 640; g < 15000; g += 10) {
   const a = payroll2027({ gross: g, cls, church: 0.09 }).net, b = payroll2027({ gross: g + 10, cls, church: 0.09 }).net

@@ -20,11 +20,12 @@ type Rates = {
   extraHealth: number // average extra rate of the insurers, employee's half
   childless: number // care surcharge without children from age 23
   miniJob: number // mini-job limit per month
+  midiFactor: number // factor F for jobs up to €2,000, published by the labour ministry
 }
 
 export const RATES: Record<2026 | 2027, Rates> = {
-  2026: { pensionLimit: 8450, healthLimit: 5812.5, extraHealth: 0.0145, childless: 0.006, miniJob: 603 },
-  2027: { pensionLimit: 8850, healthLimit: 6375, extraHealth: 0.0145, childless: 0.009, miniJob: 633 },
+  2026: { pensionLimit: 8450, healthLimit: 5812.5, extraHealth: 0.0145, childless: 0.006, miniJob: 603, midiFactor: 0.6619 },
+  2027: { pensionLimit: 8850, healthLimit: 6375, extraHealth: 0.0145, childless: 0.009, miniJob: 633, midiFactor: 0.7683 },
 }
 /** Year of the wage tax plan that payroll uses at the moment. */
 const TAX_PLAN = 2026
@@ -124,7 +125,7 @@ export function payroll2027(p: PayrollInput) {
   if (midi) {
     // Reduced contributions between the mini-job limit and €2,000 (§ 20 SGB IV).
     const G = r.miniJob
-    const factor = 0.28 / (2 * (PENSION + UNEMPLOYMENT + HEALTH + r.extraHealth + CARE))
+    const factor = r.midiFactor
     pensionBase = healthBase = (MIDI_LIMIT / (MIDI_LIMIT - G)) * (gross - G)
     surchargeBase = factor * G + (MIDI_LIMIT / (MIDI_LIMIT - G) - (G / (MIDI_LIMIT - G)) * factor) * (gross - G)
   }
