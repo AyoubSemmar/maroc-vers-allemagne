@@ -45,7 +45,7 @@ for (const d of readdirSync(TOOLS, { withFileTypes: true })) {
   files.forEach((f) => scan(d.name, f))
 }
 out.shared = []
-for (const f of ['lib/toolStrings.ts', 'components/tools/ToolHero.tsx', 'components/seo/Tool3Seo.tsx']) if (existsSync(f)) scan('shared', f)
+for (const f of ['lib/toolStrings.ts', 'components/tools/ToolHero.tsx', 'components/seo/Tool3Seo.tsx', 'components/tools/CalcPage.tsx', 'components/tools/calc/YearTable.tsx']) if (existsSync(f)) scan('shared', f)
 out.hub = []
 scan('hub', join(TOOLS, 'page.tsx'))
 export { out, onlyEn, problems }

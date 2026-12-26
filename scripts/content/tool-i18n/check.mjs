@@ -11,7 +11,7 @@ for (const f of readdirSync('lib/tool-i18n')) {
   const book = JSON.parse(readFileSync(`lib/tool-i18n/${f}`, 'utf8'))
   for (const [tool, list] of Object.entries(/^(fr|ar)/.test(f) ? onlyEn : out)) {
     // These languages only have some of the tools, mainly for people who already live in Germany.
-    if (/^(de|pt|uk|ur|sq|id)\./.test(f) && !book[tool]) continue
+    if (/^(de|pt|uk|ur|sq|id|hi|zh)\./.test(f) && !book[tool]) continue
     if (!book[tool]) { console.log(`${f} ${tool}: not translated (${list.length} texts)`); bad++; continue }
     for (const s of list) {
       const t = book[tool][s]

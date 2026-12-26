@@ -16,9 +16,9 @@ type Props = { params: Promise<{ locale: AppLocale }> }
 // crawlable index page. Labels come from landing.tools.* (all 12 locales).
 
 const META: L3<{ t: string; d: string }> = {
-  en: { t: 'Free Tools for Moving to Germany — Calculators & Checklists | GoGermany', d: '19 free interactive tools: Chancenkarte points, Sperrkonto, salary & tax refund, health insurance, driving licence conversion, grade conversion and more.' },
-  fr: { t: 'Outils gratuits pour partir en Allemagne — Calculateurs & checklists | GoGermany', d: '19 outils interactifs gratuits : points Chancenkarte, Sperrkonto, salaire & remboursement d’impôts, assurance santé, échange de permis, conversion de notes…' },
-  ar: { t: 'أدوات مجانية للانتقال إلى ألمانيا — حاسبات وقوائم | GoGermany', d: '19 أداة تفاعلية مجانية: نقاط بطاقة الفرص، الحساب المجمّد، الراتب واسترجاع الضرائب، التأمين الصحي، تبديل رخصة السياقة، تحويل المعدل وغيرها.' },
+  en: { t: 'Free Tools for Moving to Germany — Calculators & Checklists | GoGermany', d: 'Free interactive tools: Chancenkarte points, Sperrkonto, salary & tax refund, health insurance, driving licence conversion, grade conversion and more.' },
+  fr: { t: 'Outils gratuits pour partir en Allemagne — Calculateurs & checklists | GoGermany', d: 'Outils interactifs gratuits : points Chancenkarte, Sperrkonto, salaire & remboursement d’impôts, assurance santé, échange de permis, conversion de notes…' },
+  ar: { t: 'أدوات مجانية للانتقال إلى ألمانيا — حاسبات وقوائم | GoGermany', d: 'أدوات تفاعلية مجانية: نقاط بطاقة الفرص، الحساب المجمّد، الراتب واسترجاع الضرائب، التأمين الصحي، تبديل رخصة السياقة، تحويل المعدل وغيرها.' },
 }
 
 const HEAD: L3<{ h1: string; sub: string }> = {

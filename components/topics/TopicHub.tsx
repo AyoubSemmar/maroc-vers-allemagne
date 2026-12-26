@@ -17,7 +17,7 @@ import '@/components/landing/home.css'
 // What belongs to a topic page. Tools: landing.tools.<key>. Categories: articles.category.
 const TOPICS = {
   jobs: {
-    tools: [['bruttoNetto', '/tools/brutto-netto-rechner'], ['blueCard', '/tools/blue-card-salary-check'], ['anerkennung', '/tools/anerkennung-wizard'], ['cv', '/cv-builder']],
+    tools: [['bruttoNetto', '/tools/brutto-netto-rechner'], ['blueCard', '/tools/blue-card-salary-check'], ['anerkennung', '/tools/anerkennung-wizard'], ['cv', '/cv-builder'], ['hourlyWage', '/tools/stundenlohnrechner'], ['workingHours', '/tools/arbeitszeitrechner'], ['vacationDays', '/tools/urlaubsanspruch-rechner'], ['sickPay', '/tools/krankengeld-rechner'], ['noticePeriod', '/tools/kuendigungsfrist-rechner'], ['severance', '/tools/abfindungsrechner']],
     categories: ['jobs', 'work', 'career-growth'],
   },
   visa: {
@@ -25,7 +25,7 @@ const TOPICS = {
     categories: ['visa', 'bureaucracy', 'family'],
   },
   banking: {
-    tools: [['bruttoNetto', '/tools/brutto-netto-rechner'], ['taxRefund', '/tools/tax-refund-calculator'], ['healthInsurance', '/tools/health-insurance-germany'], ['sperrkonto', '/tools/sperrkonto-calculator']],
+    tools: [['bruttoNetto', '/tools/brutto-netto-rechner'], ['taxRefund', '/tools/tax-refund-calculator'], ['healthInsurance', '/tools/health-insurance-germany'], ['sperrkonto', '/tools/sperrkonto-calculator'], ['vat', '/tools/mwst-rechner'], ['compoundInterest', '/tools/zinseszinsrechner'], ['etfPlan', '/tools/etf-sparplan-rechner'], ['fuelCost', '/tools/spritrechner']],
     categories: ['banking', 'money', 'taxes'],
   },
   simcards: { tools: [], categories: ['simcards'] },

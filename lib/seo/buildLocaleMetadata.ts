@@ -43,6 +43,8 @@ export type LocaleMetaInput = {
    * Omit for genuinely-translated pages (default: all locales indexable).
    */
   indexLocales?: AppLocale[]
+  /** Version for readers whose language we don't have (x-default). Default: French, then English. */
+  fallback?: AppLocale
 }
 
 export function buildLocaleMetadata({
@@ -52,6 +54,7 @@ export function buildLocaleMetadata({
   description,
   ogImage = `${SITE}/og-default.png`,
   indexLocales,
+  fallback,
 }: LocaleMetaInput): Metadata {
   const cleanPath = path.startsWith('/') || path === '' ? path : `/${path}`
   const indexable = indexLocales?.length
@@ -69,7 +72,7 @@ export function buildLocaleMetadata({
   // Page-level default for x-default hreflang: fr (main audience), else en,
   // else the first indexable locale. Same target for every locale variant of
   // the page so Google has a single "no language match" fallback.
-  const defaultLoc = indexable.includes('fr' as AppLocale) ? ('fr' as AppLocale)
+  const defaultLoc = fallback && indexable.includes(fallback) ? fallback : indexable.includes('fr' as AppLocale) ? ('fr' as AppLocale)
     : indexable.includes('en' as AppLocale) ? ('en' as AppLocale)
     : indexable[0] ?? locale
   const languages: Record<string, string> = Object.fromEntries(

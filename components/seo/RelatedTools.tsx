@@ -14,7 +14,7 @@ import Breadcrumbs from '@/components/seo/Breadcrumbs'
  * All labels come from the landing.tools.* message keys
  * (the 2026-07 tools were injected into all 12 files).
  */
-type ToolKey =
+export type ToolKey =
   | 'cv'
   | 'anschreiben'
   | 'eligibilityChecker'
@@ -45,6 +45,16 @@ type ToolKey =
   | 'wohngeld'
   | 'practiceTest'
   | 'germanLetters'
+  | 'workingHours'
+  | 'hourlyWage'
+  | 'vacationDays'
+  | 'sickPay'
+  | 'noticePeriod'
+  | 'severance'
+  | 'vat'
+  | 'compoundInterest'
+  | 'etfPlan'
+  | 'fuelCost'
 
 const HREF: Record<ToolKey, string> = {
   cv: '/cv-builder',
@@ -77,6 +87,16 @@ const HREF: Record<ToolKey, string> = {
   wohngeld: '/tools/wohngeld-calculator',
   practiceTest: '/tools/german-practice-test',
   germanLetters: '/tools/german-letters',
+  workingHours: '/tools/arbeitszeitrechner',
+  hourlyWage: '/tools/stundenlohnrechner',
+  vacationDays: '/tools/urlaubsanspruch-rechner',
+  sickPay: '/tools/krankengeld-rechner',
+  noticePeriod: '/tools/kuendigungsfrist-rechner',
+  severance: '/tools/abfindungsrechner',
+  vat: '/tools/mwst-rechner',
+  compoundInterest: '/tools/zinseszinsrechner',
+  etfPlan: '/tools/etf-sparplan-rechner',
+  fuelCost: '/tools/spritrechner',
 }
 
 const ICON: Record<ToolKey, string> = {
@@ -110,6 +130,16 @@ const ICON: Record<ToolKey, string> = {
   wohngeld: '🏘️',
   practiceTest: '🎧',
   germanLetters: '✉️',
+  workingHours: '⏰',
+  hourlyWage: '💵',
+  vacationDays: '🏖️',
+  sickPay: '🤒',
+  noticePeriod: '📆',
+  severance: '🤝',
+  vat: '🧾',
+  compoundInterest: '📈',
+  etfPlan: '📊',
+  fuelCost: '⛽',
 }
 
 // Each tool's three most logical follow-up tools.
@@ -121,7 +151,7 @@ const RELATIONS: Record<ToolKey, [ToolKey, ToolKey, ToolKey]> = {
   livingCost:         ['furnishedHousing', 'bruttoNetto', 'sperrkonto'],
   chancenkarte:       ['sperrkonto', 'anerkennung', 'bruttoNetto'],
   sperrkonto:         ['healthInsurance', 'documentChecklist', 'chancenkarte'],
-  bruttoNetto:        ['minimumWage', 'taxRefund', 'livingCost'],
+  bruttoNetto:        ['hourlyWage', 'minimumWage', 'taxRefund'],
   anerkennung:        ['gradeConverter', 'blueCard', 'chancenkarte'],
   gradeConverter:     ['anerkennung', 'documentChecklist', 'eligibilityChecker'],
   ausbSalary:         ['bruttoNetto', 'healthInsurance', 'eligibilityChecker'],
@@ -134,7 +164,7 @@ const RELATIONS: Record<ToolKey, [ToolKey, ToolKey, ToolKey]> = {
   visaInterview:      ['visaWaits', 'documentChecklist', 'sperrkonto'],
   citizenshipTest:    ['practiceTest', 'residenceDates', 'germanLetters'],
   visaWaits:          ['documentChecklist', 'visaInterview', 'sperrkonto'],
-  minimumWage:        ['bruttoNetto', 'taxRefund', 'livingCost'],
+  minimumWage:        ['hourlyWage', 'workingHours', 'bruttoNetto'],
   prayerTimes:        ['ramadanCalendar', 'citizenshipTest', 'minimumWage'],
   ramadanCalendar:    ['prayerTimes', 'holidays', 'citizenshipTest'],
   kindergeldDates:    ['wohngeld', 'holidays', 'taxRefund'],
@@ -144,6 +174,16 @@ const RELATIONS: Record<ToolKey, [ToolKey, ToolKey, ToolKey]> = {
   wohngeld:           ['livingCost', 'bruttoNetto', 'kindergeldDates'],
   practiceTest:       ['citizenshipTest', 'residenceDates', 'ausbSalary'],
   germanLetters:      ['residenceDates', 'furnishedHousing', 'anschreiben'],
+  workingHours:       ['hourlyWage', 'vacationDays', 'minimumWage'],
+  hourlyWage:         ['workingHours', 'bruttoNetto', 'minimumWage'],
+  vacationDays:       ['holidays', 'noticePeriod', 'workingHours'],
+  sickPay:            ['healthInsurance', 'bruttoNetto', 'vacationDays'],
+  noticePeriod:       ['severance', 'germanLetters', 'vacationDays'],
+  severance:          ['noticePeriod', 'taxRefund', 'bruttoNetto'],
+  vat:                ['bruttoNetto', 'fuelCost', 'taxRefund'],
+  compoundInterest:   ['etfPlan', 'goldPrice', 'bruttoNetto'],
+  etfPlan:            ['compoundInterest', 'taxRefund', 'bruttoNetto'],
+  fuelCost:           ['license', 'livingCost', 'taxRefund'],
 }
 
 export default async function RelatedTools({

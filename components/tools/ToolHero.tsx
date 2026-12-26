@@ -28,7 +28,7 @@ export default function ToolHero({
           <span className="w-1.5 h-1.5 rounded-full" style={{ background: 'var(--brand)' }} aria-hidden />
           {eyebrow}
         </span>
-        <h1 className="text-3xl font-bold mt-2" style={{ color: 'var(--ink)' }}>{title}</h1>
+        <h1 className="text-[26px] leading-tight sm:text-3xl font-bold mt-2 [overflow-wrap:anywhere]" style={{ color: 'var(--ink)' }}>{title}</h1>
         {subtitle && (
           <p className="mt-2 max-w-2xl leading-relaxed" style={{ color: 'var(--ink-soft)' }}>{subtitle}</p>
         )}
