@@ -3,6 +3,7 @@ import { getTranslations } from 'next-intl/server'
 import { dirFor, type AppLocale } from '@/i18n/routing'
 import { Link } from '@/i18n/navigation'
 import LevelsGrid from '@/components/learn-german/LevelsGrid'
+import { levelCards } from '@/lib/learn-german/levelCards'
 import MyCourseEntry from '@/components/learn-german/MyCourseEntry'
 import LiveClassesCta from '@/components/classes/LiveClassesCta'
 import ExamPrepCTA from '@/components/learn-german/ExamPrepCTA'
@@ -120,10 +121,10 @@ export default async function LearnGermanPage({ params }: { params: Promise<{ lo
           <h1 className="lg-title">{t('pageTitle')}</h1>
           <p className="lg-subtitle">{t('pageSubtitle')}</p>
           <div className="lg-hero-badges">
-            <span className="lg-hero-badge"><Icon name="book" size={14} /> {t('badgeGrammar') ?? 'Grammar'}</span>
-            <span className="lg-hero-badge"><Icon name="message" size={14} /> {t('badgeVocab') ?? 'Vocabulary'}</span>
-            <span className="lg-hero-badge"><Icon name="check-square" size={14} /> {t('badgeExercises') ?? 'Exercises'}</span>
-            <span className="lg-hero-badge"><Icon name="check" size={14} /> {t('badgeFree') ?? '100% free'}</span>
+            <Link href="/learn-german/grammar" className="lg-hero-badge"><Icon name="book" size={14} /> {t('badgeGrammar')}</Link>
+            <Link href="/learn-german/a1/a1-01#vocab" className="lg-hero-badge"><Icon name="message" size={14} /> {t('badgeVocab')}</Link>
+            <Link href="/learn-german/a1/a1-01#exercise" className="lg-hero-badge"><Icon name="check-square" size={14} /> {t('badgeExercises')}</Link>
+            <a href="#levels" className="lg-hero-badge"><Icon name="check" size={14} /> {t('badgeFree')}</a>
           </div>
         </div>
       </header>
@@ -137,8 +138,8 @@ export default async function LearnGermanPage({ params }: { params: Promise<{ lo
             preview); the public only sees it after launch + in Morocco. */}
         <LiveClassesCta locale={locale} />
 
-        <h2 className="lg-section-title">{t('chooseLevel')}</h2>
-        <LevelsGrid />
+        <h2 id="levels" className="lg-section-title">{t('chooseLevel')}</h2>
+        <LevelsGrid levels={levelCards()} />
 
         {/* Grammar reference hub — deep, server-rendered grammar explanations
             per topic (SEO surface + free reference for learners). */}

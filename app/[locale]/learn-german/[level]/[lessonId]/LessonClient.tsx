@@ -200,6 +200,9 @@ export default function LessonClient({
   const [fromCourse, setFromCourse] = useState(false)
   useEffect(() => {
     try { setFromCourse(new URLSearchParams(window.location.search).get('from') === 'course') } catch { /* noop */ }
+    // Links such as …/a1-01#vocab open that tab.
+    const wanted = window.location.hash.slice(1)
+    if (wanted === 'vocab' || wanted === 'exercise') setTab(wanted)
   }, [])
   const levelHome = `/learn-german/${level.id.toLowerCase()}`
   const backHref = fromCourse ? '/learn-german/my-course' : levelHome
@@ -258,7 +261,9 @@ export default function LessonClient({
     { id: 'grammar', labelKey: 'grammar', icon: 'book' },
     { id: 'vocab', labelKey: 'vocab', icon: 'message' },
     { id: 'exercise', labelKey: 'exercise', icon: 'check-square' },
-    ...(devoirsState.devoirs.length > 0
+    // Nearly every lesson has them: the tab is there while they load, so the
+    // row of tabs does not grow a second line later.
+    ...(!devoirsState.loaded || devoirsState.devoirs.length > 0
       ? [{ id: 'skills' as Tab, labelKey: 'skills', icon: 'target' as IconName }]
       : []),
   ]
@@ -402,7 +407,7 @@ export default function LessonClient({
                 <Icon name={tb.icon} size={15} /> {t(`tabs.${tb.labelKey}` as any)}
                 {tb.id === 'vocab' && <span className="text-xs opacity-70">({lesson.vocabulary.length})</span>}
                 {tb.id === 'exercise' && <span className="text-xs opacity-70">({questions.length})</span>}
-                {tb.id === 'skills' && <span className="text-xs opacity-70">({devoirsState.devoirs.length})</span>}
+                {tb.id === 'skills' && <span className="text-xs opacity-70">({devoirsState.devoirs.length || '…'})</span>}
               </button>
             ))}
           </div>

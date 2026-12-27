@@ -92,12 +92,12 @@ export default async function RelevantToolCta({
 
   const tA = await getTranslations({ locale, namespace: 'articles' })
   const tT = await getTranslations({ locale, namespace: 'landing.tools' })
+  const tG = await getTranslations({ locale, namespace: 'learnGerman' })
+  const row = 'flex items-center gap-4 px-5 hover:bg-green-100 transition-colors no-underline'
 
   return (
-    <Link
-      href={href}
-      className="not-prose flex items-center gap-4 my-8 p-5 rounded-2xl border border-green-200 bg-green-50 hover:bg-green-100 transition-colors no-underline"
-    >
+    <div className="not-prose my-8 rounded-2xl border border-green-200 bg-green-50 overflow-hidden divide-y divide-green-200">
+    <Link href={href} className={`${row} py-5`}>
       <div className="flex-none w-12 h-12 rounded-xl bg-white grid place-items-center text-2xl" aria-hidden>
         {icon}
       </div>
@@ -108,7 +108,19 @@ export default async function RelevantToolCta({
         <p className="font-bold text-gray-900">{tT(`${key}.name`)}</p>
         <p className="text-sm text-gray-600 line-clamp-1">{tT(`${key}.desc`)}</p>
       </div>
-      <span className="flex-none text-green-700 font-bold text-lg" aria-hidden>→</span>
+      <span className="flex-none text-green-700 font-bold text-lg rtl:-scale-x-100" aria-hidden>→</span>
     </Link>
+    {/* The free course keeps readers best (Clarity, December 2026). */}
+    {key !== 'learnGerman' && (
+      <Link href="/learn-german" className={`${row} py-3`}>
+        <div className="flex-none w-12 text-center text-2xl" aria-hidden>🇩🇪</div>
+        <p className="min-w-0 flex-1 text-sm text-gray-600">
+          <span className="font-bold text-gray-900">{tT('learnGerman.name')}</span>
+          {' · '}{tT('learnGerman.desc')}{' · '}{tG('badgeFree')}
+        </p>
+        <span className="flex-none text-green-700 font-bold text-lg rtl:-scale-x-100" aria-hidden>→</span>
+      </Link>
+    )}
+    </div>
   )
 }

@@ -361,6 +361,9 @@ html[data-theme="dark"] .shadow-lg { box-shadow: 0 8px 24px -12px rgba(0,0,0,0.6
   max-width: 1240px; margin: 0 auto; padding: 0;
   pointer-events: auto;
 }
+/* The phone menu and the search window sit inside the bar and would inherit
+   "none": every tap in them would fall through. */
+.rihla-nav dialog { pointer-events: auto; }
 .rihla-nav-inner {
   display: flex; align-items: center; justify-content: space-between;
   padding: 8px 14px 8px 18px; gap: 18px;
@@ -2427,12 +2430,14 @@ html[data-theme="dark"] .rihla-article-card-link { background: var(--bg-elev); b
   min-height: 40px;
 }
 html[dir="rtl"] .announce-inner { padding: 9px 18px 9px 44px; }
-.announce-msg {
-  flex: 1;
-  text-align: center;
-  animation: announce-fade 0.35s ease;
-  line-height: 1.3;
-}
+html[data-nobanner] .announce-banner { display: none; }
+/* lib/pageMarks.ts: known before the first paint */
+html[data-member] .only-guest { display: none !important; }
+html:not([data-member]) .only-member { display: none !important; }
+.announce-msgs { flex: 1; display: grid; align-items: center; }
+.announce-msg { grid-area: 1 / 1; text-align: center; line-height: 1.3; visibility: hidden; }
+.announce-msg.on { visibility: visible; }
+.announce-msg.on.turn { animation: announce-fade 0.35s ease; }
 @keyframes announce-fade {
   from { opacity: 0; transform: translateY(-4px); }
   to { opacity: 1; transform: translateY(0); }
@@ -5108,3 +5113,16 @@ body { line-height: 1.65; }
 }
 .ad-side--left { left: 16px; }
 .ad-side--right { right: 16px; }
+
+/* ===== Article photo, enlarged (components/articles/ZoomPhoto.tsx) ===== */
+.zoom-photo {
+  margin: auto; padding: 0; border: 0; background: transparent; cursor: zoom-out;
+  max-width: 96vw; max-height: 92vh; overflow: visible;
+}
+.zoom-photo::backdrop { background: rgba(0, 0, 0, 0.85); }
+.zoom-photo img { display: block; max-width: 96vw; max-height: 92vh; width: auto; height: auto; border-radius: 12px; }
+.zoom-photo button {
+  position: absolute; top: 10px; inset-inline-end: 10px;
+  width: 44px; height: 44px; border: 0; border-radius: 50%;
+  background: rgba(0, 0, 0, 0.6); color: #fff; font-size: 26px; line-height: 1; cursor: pointer;
+}

@@ -1,15 +1,15 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { useTranslations } from 'next-intl'
+import { useLocale, useTranslations } from 'next-intl'
 import { Link } from '@/i18n/navigation'
-import { levels } from '@/lib/german-data'
-import { createClient } from '@/lib/supabase-browser'
+import { bare, onward } from '@/lib/learn-german/arrow'
+import type { LevelCard } from '@/lib/learn-german/levelCards'
 import Icon from '@/components/ui/Icon'
 
 type ProgressMap = Record<string, number>
 
-function readAllProgress(): ProgressMap {
+function readAllProgress(levels: LevelCard[]): ProgressMap {
   const map: ProgressMap = {}
   for (const level of levels) {
     try {
@@ -31,30 +31,21 @@ const LEVEL_BG: Record<string, string> = {
   C1: 'lg-level--c1',
 }
 
-export default function LevelsGrid() {
+/** Drawn on the server, so nothing moves; only the progress is filled in later. */
+export default function LevelsGrid({ levels }: { levels: LevelCard[] }) {
+  const locale = useLocale()
   const t = useTranslations('learnGerman.levels')
   const tData = useTranslations('learnGerman.data')
   const [progressMap, setProgressMap] = useState<ProgressMap>({})
-  const [loaded, setLoaded] = useState(false)
-  const [isAuthed, setIsAuthed] = useState(false)
 
-  useEffect(() => {
-    setProgressMap(readAllProgress())
-    const supabase = createClient()
-    supabase.auth.getUser().then(({ data: { user } }) => {
-      setIsAuthed(!!user)
-      setLoaded(true)
-    })
-  }, [])
-
-  if (!loaded) return null
+  useEffect(() => { setProgressMap(readAllProgress(levels)) }, [levels])
 
   return (
     <div className="lg-levels-grid">
       {levels.map((level) => {
-        const isAvailable = level.lessons.length > 0
+        const isAvailable = level.total > 0
         const completedCount = progressMap[level.id] ?? 0
-        const total = level.lessons.length
+        const total = level.total
         const pct = isAvailable ? Math.round((completedCount / total) * 100) : 0
         const allDone = isAvailable && completedCount >= total
 
@@ -98,7 +89,7 @@ export default function LevelsGrid() {
                 <div className="lg-level-foot">
                   <span className="lg-level-meta">{t('lessonsCount', { n: total })}</span>
                   <span className="lg-level-cta">
-                    {pct > 0 ? t('resume') : t('start')} →
+                    {bare(pct > 0 ? t('resume') : t('start'))} {onward(locale)}
                   </span>
                 </div>
               </>
@@ -107,12 +98,10 @@ export default function LevelsGrid() {
         )
       })}
 
-      {!isAuthed && (
-        <div className="lg-levels-tip">
-          <span className="lg-levels-tip-icon" aria-hidden><Icon name="lightbulb" size={20} /></span>
-          <p>{t('tipNotAuthed') ?? 'All German lessons are free. Sign in to save your progress across devices and continue from where you left off.'}</p>
-        </div>
-      )}
+      <div className="lg-levels-tip only-guest">
+        <span className="lg-levels-tip-icon" aria-hidden><Icon name="lightbulb" size={20} /></span>
+        <p>{t('tipNotAuthed')}</p>
+      </div>
     </div>
   )
 }

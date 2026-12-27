@@ -1,7 +1,9 @@
 'use client'
 
-import { Fragment } from 'react'
-import { useTranslations } from 'next-intl'
+import { Fragment, useEffect } from 'react'
+import { useLocale, useTranslations } from 'next-intl'
+import { bare, onward } from '@/lib/learn-german/arrow'
+import { setMark } from '@/lib/pageMarks'
 import { Link } from '@/i18n/navigation'
 import Icon from '@/components/ui/Icon'
 import { useProgress } from '@/lib/useProgress'
@@ -19,8 +21,13 @@ export type LessonRow = { id: string; order: number; title: string; words: numbe
 
 export default function LessonsList({ level }: { level: { id: Level['id']; lessons: LessonRow[] } }) {
   const t = useTranslations('learnGerman.level')
+  const tLevels = useTranslations('learnGerman.levels')
+  const locale = useLocale()
   const tData = useTranslations('learnGerman.data')
   const { isLessonCompleted, completedCount, loaded, isAuthed } = useProgress(level.id)
+
+  // The sign-in cookie may be too old: correct the mark once we know.
+  useEffect(() => { if (loaded) setMark('member', isAuthed) }, [loaded, isAuthed])
 
   // next-intl returns the raw key (not a throw) when a title is missing, so a
   // try/catch never triggers the fallback — check existence explicitly and
@@ -47,35 +54,34 @@ export default function LessonsList({ level }: { level: { id: Level['id']; lesso
           <div className="lg-lessons-progress-fill" style={{ width: `${pct}%` }} />
         </div>
 
-        {resumeLesson && completedCount > 0 && (
+        {/* Always there, so the list below never moves: start, later resume. */}
+        {resumeLesson && (
           <Link
             href={`/learn-german/${level.id.toLowerCase()}/${resumeLesson.id}`}
             className="lg-resume-cta"
           >
-            <Icon name="play" size={13} /> {t('resumeHere', { title: lessonTitle(resumeLesson.id, resumeLesson.title) })}
+            <Icon name="play" size={13} /> {completedCount > 0
+              ? bare(t('resumeHere', { title: lessonTitle(resumeLesson.id, resumeLesson.title) }))
+              : `${bare(tLevels('start'))}: ${lessonTitle(resumeLesson.id, resumeLesson.title)}`}
           </Link>
         )}
 
-        {isAuthed && (
-          <Link href="/learn-german/results" className="lg-results-link">
-            <Icon name="bar-chart" size={15} /> {t('resultsCta')}
-          </Link>
-        )}
+        <Link href="/learn-german/results" className="lg-results-link only-member">
+          <Icon name="bar-chart" size={15} /> {t('resultsCta')}
+        </Link>
       </div>
 
       {/* Auth nudge — only for unauthed users */}
-      {loaded && !isAuthed && (
-        <div className="lg-auth-nudge">
+        <div className="lg-auth-nudge only-guest">
           <span aria-hidden><Icon name="lock" size={26} /></span>
           <div>
             <h3>{t('authNudgeTitle') ?? 'Sign in to save your progress'}</h3>
             <p>{t('authNudgeBody') ?? 'All German lessons are 100% free. Create a free account so we can save where you left off and sync across your devices.'}</p>
           </div>
-          <Link href={`/login?next=${typeof window !== 'undefined' ? encodeURIComponent(window.location.pathname) : ''}`} className="lg-auth-nudge-btn">
+          <Link href={`/login?next=${encodeURIComponent(`/${locale}/learn-german/${level.id.toLowerCase()}`)}`} className="lg-auth-nudge-btn">
             {t('authNudgeCta') ?? 'Sign in'}
           </Link>
         </div>
-      )}
 
       {/* Lessons — every lesson is open, in any order. */}
       <ul className="lg-lessons-list" data-level={level.id}>
@@ -103,7 +109,7 @@ export default function LessonsList({ level }: { level: { id: Level['id']; lesso
                   </div>
                 </div>
                 <span className="lg-lesson-arrow">
-                  {completed ? '✓' : '→'}
+                  {completed ? '✓' : onward(locale)}
                 </span>
               </Link>
             </li>

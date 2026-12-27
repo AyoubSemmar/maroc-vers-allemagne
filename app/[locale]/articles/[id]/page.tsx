@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation'
 import { articlePhoto } from '@/lib/articleImage'
+import ZoomPhoto from '@/components/articles/ZoomPhoto'
 import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 import { supabase } from '@/lib/supabase'
@@ -250,12 +251,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
         </div>
 
         {article.image_url && (
-          <img
-            {...articlePhoto(article.image_url, 'hero')}
-            alt={article.title}
-            fetchPriority="high"
-            className="w-full h-72 object-cover rounded-xl mb-6"
-          />
+          <ZoomPhoto photo={articlePhoto(article.image_url, 'hero')} alt={article.title} />
         )}
 
         <span className="text-xs font-medium text-green-700 bg-green-50 px-2 py-1 rounded-full">

@@ -356,3 +356,16 @@
   .lg-drill-card-text strong { font-size: 15px; }
   .lg-drill-card-cta { font-size: 13px; }
 }
+
+/* Labels under the course title are links */
+a.lg-hero-badge { text-decoration: none; transition: border-color .15s ease, color .15s ease; }
+a.lg-hero-badge:hover, a.lg-hero-badge:focus-visible { border-color: var(--brand); color: var(--brand); }
+#levels { scroll-margin-top: 110px; }
+
+/* Room for the daily words while they load, only for people who will get them */
+.lg-words-wait { display: none; }
+html[data-learner] .lg-words-wait { display: block; height: 194px; margin-bottom: 32px; border-radius: 16px; background: var(--line-soft); }
+@media (max-width: 600px) {
+  html[data-learner] .lg-words-wait { height: 238px; }
+  .lg-hero-badge { min-height: 34px; padding-inline: 12px; }
+}

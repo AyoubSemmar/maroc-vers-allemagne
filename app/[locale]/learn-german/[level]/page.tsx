@@ -7,6 +7,7 @@ import { dirFor, type AppLocale } from '@/i18n/routing'
 import { buildLocaleMetadata } from '@/lib/seo/buildLocaleMetadata'
 import LessonsList from '@/components/learn-german/LessonsList'
 import ExamPrepCTA from '@/components/learn-german/ExamPrepCTA'
+import { backward, bare } from '@/lib/learn-german/arrow'
 import DailyWords from '@/components/learn-german/DailyWords'
 import LiveClassesCta from '@/components/classes/LiveClassesCta'
 import Icon from '@/components/ui/Icon'
@@ -50,7 +51,7 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
     <div className="lg-root" dir={dirFor(locale)}>
       <header className="lg-level-hero">
         <div className="wrap">
-          <Link href="/learn-german" className="lg-back">← {t('backToLevels')}</Link>
+          <Link href="/learn-german" className="lg-back">{backward(locale)} {bare(t('backToLevels'))}</Link>
           <div className="lg-level-hero-row">
             <div className={`lg-level-badge lg-level--${level.id.toLowerCase()}`}>
               <span className="lg-level-badge-id">{level.id}</span>

@@ -14,18 +14,19 @@ export default function DailyWords() {
   const [items, setItems] = useState<QuickItem[]>([])
   const [stage, setStage] = useState<'intro' | 'quiz' | 'done'>('intro')
   const [streak, setStreak] = useState(0)
+  const [none, setNone] = useState(false)
 
   useEffect(() => {
     let on = true
     const lessons = knownLessons()
-    if (!lessons.length) return
+    if (!lessons.length) { setNone(true); return }
     const box = readBox()
     if (box.doneOn === today()) { setStreak(box.streak); setStage('done') }
     const levels = [...new Set(lessons.map((id) => id.slice(0, 2)))]
     Promise.all(levels.map((lv) => fetch(`/api/learn-german/words/${lv}/${locale}`).then((r) => (r.ok ? r.json() : [])).catch(() => []))).then((lists: Word[][]) => {
       if (!on) return
       const all = lists.flat().filter((w) => lessons.includes(w.lesson))
-      if (all.length < 4) return
+      if (all.length < 4) { setNone(true); return }
       setItems(pickWords(all, box).map((w, i) => {
         const german = i % 2 === 1
         const others = shuffle(all.filter((o) => o.de !== w.de && o.tr !== w.tr))
@@ -46,7 +47,8 @@ export default function DailyWords() {
     return () => { on = false }
   }, [locale, t])
 
-  if (!items.length) return null
+  // html[data-learner] (lib/pageMarks.ts) shows this empty box from the start.
+  if (!items.length) return none ? null : <div className="lg-words-wait" aria-hidden />
   return (
     <section id="words" className="bg-white rounded-2xl border-2 border-green-200 p-6 mb-8 scroll-mt-24">
       <div className="flex items-baseline justify-between gap-3 flex-wrap">

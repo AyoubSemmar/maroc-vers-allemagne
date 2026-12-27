@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from 'react'
 import { useTranslations } from 'next-intl'
+import { BANNER_KEY, setMark } from '@/lib/pageMarks'
 
-const DISMISS_KEY = 'rihla_banner_dismissed_v1'
 const ROTATE_MS = 5000
 
 export default function AnnouncementBanner() {
@@ -12,21 +12,23 @@ export default function AnnouncementBanner() {
   const raw = useTranslations('landing.banner')
   const messages = (raw.raw('messages') as string[]) ?? []
 
-  const [visible, setVisible] = useState(false)
+  // Drawn on the server too. Whoever closed it has data-nobanner on <html>
+  // before the first paint (lib/pageMarks.ts), so the page never jumps.
+  const [visible, setVisible] = useState(true)
   const [idx, setIdx] = useState(0)
+  const [turned, setTurned] = useState(false) // the first message stands still
 
   useEffect(() => {
     try {
-      if (localStorage.getItem(DISMISS_KEY) !== '1') setVisible(true)
-    } catch {
-      setVisible(true)
-    }
+      if (localStorage.getItem(BANNER_KEY) === '1') setVisible(false)
+    } catch { /* private mode: keep it */ }
   }, [])
 
   useEffect(() => {
     if (!visible || messages.length < 2) return
     const id = window.setInterval(() => {
       setIdx((i) => (i + 1) % messages.length)
+      setTurned(true)
     }, ROTATE_MS)
     return () => window.clearInterval(id)
   }, [visible, messages.length])
@@ -35,16 +37,20 @@ export default function AnnouncementBanner() {
 
   function dismiss() {
     try {
-      localStorage.setItem(DISMISS_KEY, '1')
+      localStorage.setItem(BANNER_KEY, '1')
     } catch {}
+    setMark('nobanner', true)
     setVisible(false)
   }
 
   return (
-    <div className="announce-banner" role="region" aria-label="Announcements">
+    <div className="announce-banner" role="region" aria-label="Announcements" data-nosnippet>
       <div className="announce-inner">
-        <span className="announce-msg" key={idx}>
-          {messages[idx]}
+        {/* All messages share one cell: the bar is always as high as the longest. */}
+        <span className="announce-msgs">
+          {messages.map((m, i) => (
+            <span key={i} className={`announce-msg${i === idx ? ' on' : ''}${turned ? ' turn' : ''}`} aria-hidden={i !== idx}>{m}</span>
+          ))}
         </span>
         <div className="announce-dots" aria-hidden>
           {messages.map((_, i) => (

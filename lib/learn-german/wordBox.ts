@@ -1,8 +1,10 @@
+import { setMark, WORDS_KEY } from '@/lib/pageMarks'
+
 /**
  * The learner's word box, kept in the browser: no account needed.
  * A known word comes back after 1, 2, 4, 8, 16 and 35 days, a missed one tomorrow.
  */
-const KEY = 'gg-words'
+const KEY = WORDS_KEY
 const WAIT = [1, 2, 4, 8, 16, 35]
 export const DAILY = 8
 
@@ -38,6 +40,7 @@ function save(box: Box) {
 export function addLesson(id: string) {
   const box = readBox()
   if (!box.lessons.includes(id)) save({ ...box, lessons: [...box.lessons, id] })
+  setMark('learner', true)
 }
 
 export function answerWord(de: string, right: boolean) {

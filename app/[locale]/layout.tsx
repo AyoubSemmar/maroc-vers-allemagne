@@ -57,6 +57,7 @@ export async function generateMetadata({
   };
 }
 
+import { pageMarksScript } from "@/lib/pageMarks";
 const themeInitScript = `
 (function(){try{
   var t = localStorage.getItem('theme');
@@ -134,7 +135,7 @@ export default async function LocaleLayout({
       suppressHydrationWarning
     >
       <head>
-        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript + pageMarksScript }} />
         <script dangerouslySetInnerHTML={{ __html: consentInitScript }} />
         {/* Tells AdSense whose site this is. The ad code itself (about 370 KB
             with Google's consent window) is loaded by AdSlot, when a reader gets
