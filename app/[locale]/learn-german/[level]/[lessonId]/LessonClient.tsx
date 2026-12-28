@@ -10,6 +10,7 @@ import BidiText from '@/components/learn-german/BidiText'
 import AudioButton from '@/components/learn-german/AudioButton'
 import { mixOptions } from '@/lib/learn-german/mixOptions'
 import { isRight } from '@/lib/learn-german/checkAnswer'
+import DeepLesson from '@/components/learn-german/DeepLesson'
 import DragDropExercise from '@/components/learn-german/DragDropExercise'
 import MatchingExercise from '@/components/learn-german/MatchingExercise'
 import SpeakingExercise from '@/components/learn-german/SpeakingExercise'
@@ -64,7 +65,7 @@ function GrammarTableRenderer({ table, sound }: { table: GrammarTable; sound?: (
               {table.headers.map((h, i) => (
                 <th
                   key={i}
-                  className={`px-4 py-2.5 font-semibold text-center border-b border-white/20
+                  className={`px-2 sm:px-4 py-2.5 font-semibold text-center border-b border-white/20
                     ${TABLE_HEADER_COLORS[h] ?? 'bg-gray-700 text-white'}`}
                 >
                   {h}
@@ -82,7 +83,7 @@ function GrammarTableRenderer({ table, sound }: { table: GrammarTable; sound?: (
                 {row.cells.map((cell, ci) => (
                   <td
                     key={ci}
-                    className={`px-4 py-2.5 text-center border-b border-gray-100 text-gray-800
+                    className={`px-2 sm:px-4 py-2.5 text-center border-b border-gray-100 text-gray-800
                       ${ci === 0 ? 'font-semibold text-gray-600 bg-gray-50' : ''}
                       ${row.highlight ? 'text-gray-900' : ''}`}
                   >
@@ -123,6 +124,7 @@ function VocabCard({ item, typeLabel }: { item: VocabItem; typeLabel: (t: string
             {item.plural && (
               <span className="text-xs text-gray-400" dir="ltr">· {item.plural}</span>
             )}
+            {item.forms && <span className="text-xs text-gray-600" dir="ltr">· {item.forms}</span>}
             <AudioButton text={item.german} size="sm" />
           </div>
 
@@ -438,6 +440,7 @@ export default function LessonClient({
               </div>
             </div>
 
+            {lesson.deep ? <><DeepLesson id={lesson.id} deep={lesson.deep} table={(tb) => <GrammarTableRenderer table={tb} />} /><AdSlot placement="mid" /></> : <>
             <div className="bg-white rounded-2xl border border-gray-200 p-6">
               <div className="text-gray-700 leading-relaxed text-sm whitespace-pre-line">
                 <BidiText text={lesson.grammar.content} />
@@ -510,6 +513,7 @@ export default function LessonClient({
                 ))}
               </div>
             </div>
+            </>}
 
             <button
               onClick={() => setTab('vocab')}
@@ -645,6 +649,7 @@ export default function LessonClient({
                       <p className="font-semibold text-gray-900 mt-1.5 text-sm leading-relaxed">
                         <BidiText text={q.question} />
                       </p>
+                      {q.german && <p className="mt-2 text-base text-gray-900 text-start" dir="ltr">{q.german}</p>}
                       {q.hint && !submitted && (
                         <p className="text-xs text-gray-400 mt-1"><BidiText text={q.hint} /></p>
                       )}
@@ -652,7 +657,7 @@ export default function LessonClient({
                   </div>
 
                   {q.type === 'multiple-choice' && (
-                    <div className="flex flex-col gap-2 mr-10">
+                    <div className="flex flex-col gap-2 ms-10">
                       {q.options && mixOptions(q.options, q.id).map((opt) => {
                         const isSel = selected === opt
                         const isAns = opt === q.answer
@@ -664,7 +669,7 @@ export default function LessonClient({
                           <button
                             key={opt}
                             onClick={() => handleAnswer(q.id, opt)}
-                            className={`w-full text-right border-2 rounded-xl px-4 py-3 text-sm transition-all ${cls}`}
+                            className={`w-full text-start border-2 rounded-xl px-4 py-3 text-sm transition-all ${cls}`}
                           >
                             {submitted && isAns && <span className="ml-2">✓</span>}
                             {submitted && isSel && !isAns && <span className="ml-2">✗</span>}
@@ -676,7 +681,7 @@ export default function LessonClient({
                   )}
 
                   {q.type === 'fill-blank' && (
-                    <div className="mr-10">
+                    <div className="ms-10">
                       <input
                         type="text"
                         value={selected}
@@ -701,7 +706,7 @@ export default function LessonClient({
                   )}
 
                   {q.type === 'drag-drop' && q.words && (
-                    <div className="mr-10">
+                    <div className="ms-10">
                       <DragDropExercise
                         words={q.words}
                         question={q}
@@ -722,8 +727,12 @@ export default function LessonClient({
                     </div>
                   )}
 
+                  {submitted && q.why && (
+                    <p className="ms-10 mt-3 text-sm leading-relaxed text-gray-700"><BidiText text={q.why} /></p>
+                  )}
+
                   {q.type === 'speaking' && (
-                    <div className="mr-10">
+                    <div className="ms-10">
                       <SpeakingExercise
                         target={q.answer}
                         hint={q.hint}

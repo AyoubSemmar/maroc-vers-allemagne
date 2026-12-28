@@ -11,6 +11,8 @@ export type VocabItem = {
   exampleArabic?: string
   gender?: Gender
   plural?: string
+  /** Case and past forms: "+ Dativ; rät, hat geraten". */
+  forms?: string
   type?: VocabType
 }
 
@@ -48,6 +50,34 @@ export type Question = {
   hint?: string
   // for listening exercises: text to speak before user answers
   audioPrompt?: string
+  /** German text that belongs to the task, shown on its own line. */
+  german?: string
+  /** Why the answer is right, shown after the correction. */
+  why?: string
+  /** Other answers that count as right. */
+  also?: string[]
+}
+
+/** One question inside a step: `why` explains the right answer, `no` each wrong one. */
+export type StepCheck = { key: string; task: string; show?: string; options: string[]; answer: string; why: string; no: Record<string, string> }
+
+/** A lesson in the detailed format: small steps with a check after each. */
+export type DeepLesson = {
+  intro: string
+  goals: string[]
+  dialogue: { titleDe: string; scene: string; lines: { who: string; de: string; text: string }[]; checks: StepCheck[] }
+  steps: {
+    title: string
+    text: string
+    /** Comparison with the reader's own language. */
+    note?: string
+    table?: GrammarTable
+    examples: { de: string; text: string }[]
+    checks: StepCheck[]
+  }[]
+  mistakes: { wrong: string; right: string; why: string }[]
+  cloze?: { task: string; text: string; gaps: { options: string[]; answer: string; why: string }[] }
+  produce?: { startsTask?: string; starts: { de: string; sample: string; text: string }[]; task: string; points: string[]; check: string[]; model: string; min: number; max: number }
 }
 
 export type Exercise = {
@@ -69,6 +99,7 @@ export type Lesson = {
   }
   vocabulary: VocabItem[]
   exercise: Exercise
+  deep?: DeepLesson
 }
 
 export type Level = {

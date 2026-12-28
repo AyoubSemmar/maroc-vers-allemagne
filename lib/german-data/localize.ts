@@ -1,6 +1,7 @@
 import type { Level, Lesson } from './types'
 import type { AppLocale } from '@/i18n/routing'
 import { extraVocabFor } from './extra-vocab'
+import { deepLesson } from './deep'
 
 import a1_fr from './translations/a1.fr.json'
 import a1_en from './translations/a1.en.json'
@@ -98,6 +99,7 @@ function getOverlay(levelId: string, locale: AppLocale): LevelOverlay | undefine
 }
 
 export function localizeLesson(lesson: Lesson, levelId: string, locale: AppLocale): Lesson {
+  if (lesson.deep) return { ...(deepLesson(lesson.id, locale) ?? lesson), order: lesson.order }
   // ar already carries the top-up (appended to the base in index.ts).
   if (locale === 'ar') return lesson
   const ov = getOverlay(levelId, locale)?.lessons?.[lesson.id]

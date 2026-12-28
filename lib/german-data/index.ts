@@ -5,6 +5,7 @@ import { B1 } from './b1'
 import { B2 } from './b2'
 import { C1 } from './c1'
 import extraLessons from './extra-lessons.json'
+import { deepLessons } from './deep'
 import { extraVocabFor } from './extra-vocab'
 
 // Goethe gap-fill lessons added after review. Each is placed right after an
@@ -15,7 +16,7 @@ import { extraVocabFor } from './extra-vocab'
 type Extra = { level: string; insertAfter: number; lesson: Lesson }
 
 function withExtras(level: Level): Level {
-  const extras = (extraLessons as Extra[]).filter(e => e.level === level.id)
+  const extras = [...(extraLessons as Extra[]), ...deepLessons].filter(e => e.level === level.id)
   if (extras.length === 0) return level
   const keyed = [
     ...level.lessons.map(l => ({ l, key: l.order })),

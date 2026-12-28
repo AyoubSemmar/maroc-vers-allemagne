@@ -7,7 +7,7 @@ import alsoRight from './alsoRight.json' with { type: 'json' }
  */
 const ALSO_RIGHT: Record<string, string[]> = alsoRight
 
-type Checkable = { id: string; type?: string; answer: string }
+type Checkable = { id: string; type?: string; answer: string; also?: string[] }
 
 /**
  * Two answers are the same when only capitals, punctuation, spaces or the way
@@ -36,5 +36,5 @@ export function isRight(given: string, q: Checkable): boolean {
   // Choices are compared as written first: two options may differ only in a comma or an umlaut.
   if (q.type === 'multiple-choice') return given === q.answer
   const g = norm(given)
-  return g === norm(q.answer) || (ALSO_RIGHT[q.id] ?? []).some((a) => norm(a) === g)
+  return g === norm(q.answer) || [...(ALSO_RIGHT[q.id] ?? []), ...(q.also ?? [])].some((a) => norm(a) === g)
 }
