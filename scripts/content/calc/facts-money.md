@@ -157,7 +157,7 @@ A2 = Anlage 2 to § 12 Abs. 2 Nr. 1 UStG, https://www.gesetze-im-internet.de/ust
 
 ### Prices
 - Super E10 1.842 EUR, Diesel 2.056 EUR per litre, average Germany | ADAC, 16 December 2026 | https://presse.adac.de/meldungen/adac-ev/verkehr/diesel-weiterhin-zu-teuer.html
-- Super E10 1.822 EUR, Diesel 2.061 EUR | ADAC page, dated 16 December 2026 on the page, but the weekly changes given (-2.0 / +0.5 ct) fit one week later, so probably 23 December. Date UNCONFIRMED | https://www.adac.de/news/aktueller-spritpreis/
+- NEWEST: Super E10 1.822 EUR, Diesel 2.061 EUR per litre | ADAC, about 23 December 2026: the page still shows 16 December, but its weekly changes (-2.0 / +0.5 ct) follow exactly on the 16 December press release, and our guide 673 also dates these prices to 23 December | https://www.adac.de/news/aktueller-spritpreis/
 - Super E5 1.904 EUR, Diesel 2.078 EUR per litre | EU Weekly Oil Bulletin, week of 21 December 2026 | https://www.fuel-prices.eu/germany/ (republished; another method than ADAC)
 
 ### Rules from January 2027

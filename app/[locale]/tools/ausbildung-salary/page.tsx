@@ -11,7 +11,7 @@ import ToolTexts from '@/components/tools/ToolTexts'
 type Props = { params: Promise<{ locale: AppLocale }> }
 
 const META: L3<{ t: string; d: string }> = {
-  en: { t: 'Ausbildung Salary 2027: Pay for 52 Jobs, Year by Year | GoGermany', d: 'Which Ausbildung pays best in Germany? Monthly pay in year 1, 2 and 3 for 52 jobs, net pay, and what you earn after the training.' },
+  en: { t: 'Ausbildung Salary in Germany per Month 2027: 52 Jobs Compared | GoGermany', d: 'Which Ausbildung pays best in Germany? Monthly pay in year 1, 2 and 3 for 52 jobs, net pay, and what you earn after the training.' },
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

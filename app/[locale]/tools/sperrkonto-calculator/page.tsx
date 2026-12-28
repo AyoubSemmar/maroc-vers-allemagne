@@ -11,7 +11,7 @@ import ToolTexts from '@/components/tools/ToolTexts'
 type Props = { params: Promise<{ locale: AppLocale }> }
 
 const META: L3<{ t: string; d: string }> = {
-  en: { t: 'Sperrkonto Calculator 2027 — Blocked Account Amount for Germany | GoGermany', d: 'How much money do you need for your German visa? 2027 blocked-account calculator: 992 €/month for students, plus visa, insurance and one-time costs.' },
+  en: { t: 'Blocked Account Germany Amount 2027: €11,904 + Calculator | GoGermany', d: 'Students need €11,904 in a blocked account (Sperrkonto) for Germany in 2027: €992 a month for a year. Work out your own amount, plus visa and insurance.' },
   fr: { t: 'Calculateur Sperrkonto 2027 — Montant du compte bloqué Allemagne | GoGermany', d: 'De combien avez-vous besoin pour votre visa allemand ? Calculateur 2027 du compte bloqué : 992 €/mois pour étudiants + frais uniques.' },
   ar: { t: 'حاسبة الحساب المجمّد 2027 — المبلغ المطلوب لتأشيرة ألمانيا | GoGermany', d: 'كم تحتاج من المال لتأشيرة ألمانيا؟ حاسبة الحساب المجمّد 2027: 992 € شهرياً للطلبة + التكاليف لمرة واحدة.' },
 }

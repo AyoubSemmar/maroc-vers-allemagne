@@ -8,6 +8,7 @@ import JsonLd from '@/components/seo/JsonLd'
 import ArticleContent from '@/components/ArticleContent'
 import Icon from '@/components/ui/Icon'
 import { grammarTopics, localizedTopic, plainDescription } from '@/lib/german-data/grammar-topics'
+import { GRAMMAR_META } from '@/lib/german-data/grammar-meta'
 import AdSlot from '@/components/ads/AdSlot'
 import BidiText from '@/components/learn-german/BidiText'
 import AudioButton from '@/components/learn-german/AudioButton'
@@ -30,8 +31,9 @@ export async function generateMetadata({
   const data = localizedTopic(slug, locale)
   if (!data) return {}
   const t = await getTranslations({ locale, namespace: 'grammarSeo' })
-  const title = `${data.lesson.grammar.title} — ${t('metaTitleSuffix', { level: data.topic.levelId })} | GoGermany`
-  const description = plainDescription(data.lesson.grammar.content)
+  const own = GRAMMAR_META[`${locale}/${slug}`]
+  const title = own ? `${own.t} | GoGermany` : `${data.lesson.grammar.title} — ${t('metaTitleSuffix', { level: data.topic.levelId })} | GoGermany`
+  const description = own?.d ?? plainDescription(data.lesson.grammar.content)
   return buildLocaleMetadata({ locale, path: `/learn-german/grammar/${slug}`, title, description })
 }
 

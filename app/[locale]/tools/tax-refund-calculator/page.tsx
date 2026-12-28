@@ -11,7 +11,7 @@ import ToolTexts from '@/components/tools/ToolTexts'
 type Props = { params: Promise<{ locale: AppLocale }> }
 
 const META: L3<{ t: string; d: string }> = {
-  en: { t: 'German Tax Refund Calculator 2026: How Much Comes Back? | GoGermany', d: 'Started working in Germany during the year? See how much wage tax you get back for 2026, with the official tax formula. Free, no sign-up.' },
+  en: { t: 'Germany Tax Refund Calculator 2026: How Much Comes Back? | GoGermany', d: 'Started working in Germany during the year? See how much wage tax you get back for 2026, with the official tax formula. Free, no sign-up.' },
   fr: { t: 'Remboursement d’impôts Allemagne 2026 : calculateur gratuit | GoGermany', d: 'Arrivé·e en Allemagne en cours d’année ? Calculez l’impôt qui vous revient pour 2026 avec la formule officielle. Gratuit, sans inscription.' },
   ar: { t: 'حاسبة استرجاع الضرائب في ألمانيا 2026 | GoGermany', d: 'بدأت العمل في ألمانيا خلال السنة؟ احسب كم تسترجع من ضريبة الأجر لسنة 2026 وفق المعادلة الرسمية. مجاناً ودون تسجيل.' },
 }
