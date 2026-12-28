@@ -5,7 +5,7 @@ import { B1 } from './b1'
 import { B2 } from './b2'
 import { C1 } from './c1'
 import extraLessons from './extra-lessons.json'
-import { deepLessons } from './deep'
+import { deepLesson, deepOrder } from './deep'
 import { extraVocabFor } from './extra-vocab'
 
 // Goethe gap-fill lessons added after review. Each is placed right after an
@@ -16,7 +16,7 @@ import { extraVocabFor } from './extra-vocab'
 type Extra = { level: string; insertAfter: number; lesson: Lesson }
 
 function withExtras(level: Level): Level {
-  const extras = [...(extraLessons as Extra[]), ...deepLessons].filter(e => e.level === level.id)
+  const extras = (extraLessons as Extra[]).filter(e => e.level === level.id)
   if (extras.length === 0) return level
   const keyed = [
     ...level.lessons.map(l => ({ l, key: l.order })),
@@ -39,7 +39,16 @@ function withExtraVocab(level: Level): Level {
   }
 }
 
-export const levels = [A1, A2, B1, B2, C1].map(l => withExtraVocab(withExtras(l)))
+// Levels rewritten in the detailed format have their own order. A lesson keeps
+// its old id when it teaches the same topic, so links and progress stay valid.
+function withDeep(level: Level): Level {
+  const ids = deepOrder(level.id)
+  if (!ids) return level
+  const lessons = ids.flatMap((id) => deepLesson(id, 'ar') ?? level.lessons.find((l) => l.id === id) ?? [])
+  return { ...level, lessons: lessons.map((l, i) => ({ ...l, order: i + 1 })) }
+}
+
+export const levels = [A1, A2, B1, B2, C1].map(l => withDeep(withExtraVocab(withExtras(l))))
 
 export function getLevel(id: string): Level | undefined {
   return levels.find((l) => l.id.toLowerCase() === id.toLowerCase())

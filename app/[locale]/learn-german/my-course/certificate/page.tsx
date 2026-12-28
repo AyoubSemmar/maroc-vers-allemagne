@@ -5,6 +5,7 @@ import { supabase } from '@/lib/supabase'
 import { createClient as createServerSupabase } from '@/lib/supabase-server'
 import { dirFor, type AppLocale } from '@/i18n/routing'
 import { isAccessActive } from '@/lib/courseAccess'
+import { getLevel } from '@/lib/german-data'
 import CertificateClient from './CertificateClient'
 
 export const dynamic = 'force-dynamic'
@@ -57,9 +58,11 @@ export default async function CertificatePage({
     user.email?.split('@')[0] ||
     t('defaultDisplayName')
 
+  const full = getLevel(level)
+
   return (
     <div className="min-h-screen bg-gray-50" dir={dirFor(locale)}>
-      <CertificateClient levelId={level} displayName={displayName} groupLabel={groupLabel} />
+      <CertificateClient level={full && { id: full.id, lessons: full.lessons.map((l) => ({ id: l.id, order: l.order })) }} displayName={displayName} groupLabel={groupLabel} />
     </div>
   )
 }

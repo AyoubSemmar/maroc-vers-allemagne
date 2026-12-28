@@ -17,7 +17,7 @@ import AdSlot from '@/components/ads/AdSlot'
 
 /** Only what a row needs: the full level (every text of every lesson) would
  *  otherwise be sent to the browser with the page. */
-export type LessonRow = { id: string; order: number; title: string; words: number; questions: number }
+export type LessonRow = { id: string; order: number; title: string; words: number; questions: number; deep?: boolean }
 
 export default function LessonsList({ level }: { level: { id: Level['id']; lessons: LessonRow[] } }) {
   const t = useTranslations('learnGerman.level')
@@ -34,7 +34,7 @@ export default function LessonsList({ level }: { level: { id: Level['id']; lesso
   // fall back to the lesson's own title from the data, so a not-yet-translated
   // lesson never shows a raw "learnGerman.data.lessons.x" key.
   const lessonTitle = (id: string, fallback: string) =>
-    tData.has(`lessons.${id}` as any) ? tData(`lessons.${id}` as any) : fallback
+    !level.lessons.find((l) => l.id === id)?.deep && tData.has(`lessons.${id}` as any) ? tData(`lessons.${id}` as any) : fallback
 
   const total = level.lessons.length
   const pct = total > 0 ? Math.round((completedCount / total) * 100) : 0

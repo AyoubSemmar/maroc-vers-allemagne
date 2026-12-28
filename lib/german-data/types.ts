@@ -72,9 +72,12 @@ export type DeepLesson = {
     /** Comparison with the reader's own language. */
     note?: string
     table?: GrammarTable
+    /** What to read aloud for each row of the table. */
+    sound?: string[]
     examples: { de: string; text: string }[]
     checks: StepCheck[]
   }[]
+  reading?: { kind: string; titleDe?: string; de: string; task: string; checks: StepCheck[] }[]
   mistakes: { wrong: string; right: string; why: string }[]
   cloze?: { task: string; text: string; gaps: { options: string[]; answer: string; why: string }[] }
   produce?: { startsTask?: string; starts: { de: string; sample: string; text: string }[]; task: string; points: string[]; check: string[]; model: string; min: number; max: number }

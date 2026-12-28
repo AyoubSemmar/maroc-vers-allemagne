@@ -2,6 +2,10 @@ import { levels, getLevel } from './index'
 import { localizeLesson } from './localize'
 import type { AppLocale } from '@/i18n/routing'
 import type { Lesson, Level } from './types'
+import frozen from './grammar-slugs.json'
+
+/** Addresses that Google already knows; new lesson titles must not change them. */
+const FROZEN = frozen as Record<string, string>
 
 // SEO grammar reference: one indexable topic per course lesson's grammar point.
 // The deep grammar explanations already exist per-lesson in 15 languages but
@@ -41,7 +45,7 @@ export const grammarTopics: GrammarTopic[] = (() => {
       const en = localizeLesson(lesson, level.id, 'en' as AppLocale)
       const enTitle = (en.grammar?.title || lesson.grammar.title || lesson.title || lesson.id).trim()
       const base = `${level.id.toLowerCase()}-${slugify(enTitle)}` || level.id.toLowerCase() + '-' + lesson.id
-      let slug = base
+      let slug = FROZEN[lesson.id] ?? base
       let n = 2
       while (seen.has(slug)) slug = `${base}-${n++}`
       seen.add(slug)

@@ -24,6 +24,7 @@ export async function generateMetadata({
 
   const lesson = localizeLesson(rawLesson, rawLevel.id, locale)
   const description = (lesson.grammar?.content || lesson.grammar?.title || lesson.title)
+    .replace(/\*\*/g, '')
     .replace(/\s+/g, ' ')
     .trim()
     .slice(0, 158)
@@ -60,7 +61,7 @@ export default async function LessonPage({
         <LessonClient
           lesson={lesson}
           level={{ id: level.id, color: level.color }}
-          nextLesson={nextLesson && { id: nextLesson.id, title: nextLesson.title, questions: nextLesson.exercise.questions.length }}
+          nextLesson={nextLesson && { id: nextLesson.id, title: nextLesson.title, questions: nextLesson.exercise.questions.length, deep: !!nextLesson.deep }}
           warmUp={warmUpFor(lessonId, locale)}
           tableSound={(tableSound as Record<string, (string | null)[][]>)[lessonId]}
         />

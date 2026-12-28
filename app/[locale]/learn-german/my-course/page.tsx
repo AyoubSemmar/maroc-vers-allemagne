@@ -9,6 +9,8 @@ import { buildCallUrl } from '@/lib/jitsi'
 import { isAccessActive, formatAccessDate } from '@/lib/courseAccess'
 import type { Metadata } from 'next'
 import MyCourseClient from './MyCourseClient'
+import { getLevel } from '@/lib/german-data'
+import { localizeLevel } from '@/lib/german-data/localize'
 
 // Personal course dashboard — always reflect the latest grades.
 export const dynamic = 'force-dynamic'
@@ -94,11 +96,13 @@ export default async function MyCoursePage({
     }
   }
 
+  const rawLevel = getLevel(level)
+
   return (
     <div className="min-h-screen bg-gray-50" dir={dirFor(locale)}>
       <MyCourseClient
         locale={locale}
-        levelId={level}
+        level={rawLevel && localizeLevel(rawLevel, locale)}
         groupId={groupId}
         groupLabel={groupLabel}
         displayName={displayName}

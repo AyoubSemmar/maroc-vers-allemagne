@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react'
 import type { AppLocale } from '@/i18n/routing'
-import { closed, type Audio, type Exam, type Part } from '@/lib/exams/types'
+import { closed, correct, type Audio, type Exam, type Part } from '@/lib/exams/types'
 import { fill, pick3, type L3 } from '@/lib/toolStrings'
 
 const S = {
@@ -87,7 +87,7 @@ export default function ExamPlayer({ locale, exam }: { locale: AppLocale; exam: 
   const points = exam.parts.reduce((s, p, i) => {
     if (!checked.includes(i)) return s
     const list = closed(p)
-    return { x: s.x + list.filter((c) => answers[c.n] === c.right).length * (p.points ?? 1), y: s.y + list.length * (p.points ?? 1) }
+    return { x: s.x + list.filter((c) => correct(p, c.n, answers[c.n])).length * (p.points ?? 1), y: s.y + list.length * (p.points ?? 1) }
   }, { x: 0, y: 0 })
   const set = (n: number, v: string) => setAnswers((a) => ({ ...a, [n]: v }))
   const nf = (x: number) => String(Math.round(x * 10) / 10).replace('.', ',')
@@ -95,8 +95,7 @@ export default function ExamPlayer({ locale, exam }: { locale: AppLocale; exam: 
   const mark = (part: number, n: number) => {
     if (!checked.includes(part)) return null
     const c = closed(exam.parts[part]).find((x) => x.n === n)!
-    const ok = answers[n] === c.right
-    const p = exam.parts[part], shown = p.kind === 'choice' || p.kind === 'gap' ? p.items.find((i) => i.n === n)!.options[c.right as unknown as number] : c.right
+    const p = exam.parts[part], ok = correct(p, n, answers[n]), shown = p.kind === 'choice' || p.kind === 'gap' ? p.items.find((i) => i.n === n)!.options[c.right as unknown as number] : c.right
     return <span className={`block text-sm mt-1 ${ok ? 'text-green-700' : 'text-red-700'}`}>{ok ? '✓' : '✗'} <b lang="de">{shown}</b> <span lang="de" className="text-gray-600">{c.why}</span></span>
   }
   const select = (part: number, n: number, options: { k: string; label: string }[]) => (
@@ -132,6 +131,23 @@ export default function ExamPlayer({ locale, exam }: { locale: AppLocale; exam: 
       )
       case 'gap': return <>{gapText(i, p.text, (n) => p.items.find((x) => x.n === n)!.options.map((o, k) => ({ k: String(k), label: o })))}<ul className="hidden print:block mt-3 text-sm">{p.items.map((x) => <li key={x.n}>{x.n}: {x.options.map((o, k) => `${letter(k)} ${o}`).join('   ')}</li>)}</ul>{done && <ol className="mt-3">{p.items.map((x) => <li key={x.n}><b>{x.n}.</b>{mark(i, x.n)}</li>)}</ol>}</>
       case 'bank': return <><p className="mt-3 rounded-xl border border-gray-200 bg-gray-50 p-3 text-sm">{p.options.map((o) => <span key={o.k} className="inline-block me-4"><b>{o.k}</b> {o.text}</span>)}</p>{gapText(i, p.text, () => p.options.map((o) => ({ k: o.k, label: `${o.k} ${o.text}` })))}{done && <ol className="mt-3">{closed(p).map((x) => <li key={x.n}><b>{x.n}.</b>{mark(i, x.n)}</li>)}</ol>}</>
+      case 'form': return (
+        <>
+          <p className="mt-3 whitespace-pre-line rounded-xl border border-gray-200 bg-gray-50 p-4">{p.task}</p>
+          <div className="mt-4 rounded-xl border-2 border-gray-300 bg-white p-4">
+            <p className="font-bold">{p.formTitle}</p>
+            {p.fields.map((f, k) => (
+              <div key={k} className="mt-3 grid gap-1 sm:grid-cols-[11rem_1fr] sm:items-center">
+                <label htmlFor={f.n ? `f${f.n}` : undefined} className="text-sm">{f.n && <b>{f.n}. </b>}{f.label}</label>
+                {f.n
+                  ? <input id={`f${f.n}`} type="text" autoComplete="off" value={answers[f.n] ?? ''} disabled={done} onChange={(e) => set(f.n!, e.target.value)} className="min-h-11 w-full rounded-lg border-2 border-gray-300 bg-white px-3 text-base text-gray-900" />
+                  : <span className="font-semibold">{f.value}</span>}
+                {f.n && <span className="sm:col-start-2">{mark(i, f.n)}</span>}
+              </div>
+            ))}
+          </div>
+        </>
+      )
       default: return (
         <>
           <p className="mt-3 whitespace-pre-line rounded-xl border border-gray-200 bg-gray-50 p-4">{p.task}</p>
@@ -164,7 +180,7 @@ export default function ExamPlayer({ locale, exam }: { locale: AppLocale; exam: 
             {list.length > 0 && (
               <div className="mt-5 print:hidden" aria-live="polite">
                 {done
-                  ? <p className="font-bold text-gray-900">{t(S.result, { x: list.filter((c) => answers[c.n] === c.right).length, y: list.length })}<span className="block text-sm font-normal text-gray-600">{t(S.total, { x: nf(points.x), y: nf(points.y) })}</span></p>
+                  ? <p className="font-bold text-gray-900">{t(S.result, { x: list.filter((c) => correct(p, c.n, answers[c.n])).length, y: list.length })}<span className="block text-sm font-normal text-gray-600">{t(S.total, { x: nf(points.x), y: nf(points.y) })}</span></p>
                   : <><button type="button" onClick={() => setChecked((c) => [...c, i])} className="rounded-xl bg-green-700 text-white font-bold px-5 py-3 text-sm">{t(S.check)}</button>{open > 0 && open < list.length && <span className="ms-3 text-sm text-gray-600">{t(S.open, { n: open })}</span>}</>}
               </div>
             )}

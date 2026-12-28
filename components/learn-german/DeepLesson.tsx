@@ -159,7 +159,7 @@ function Produce({ data, id }: { data: NonNullable<Deep['produce']>; id: string 
   )
 }
 
-export default function DeepLesson({ id, deep, table }: { id: string; deep: Deep; table: (t: GrammarTable) => ReactNode }) {
+export default function DeepLesson({ id, deep, table }: { id: string; deep: Deep; table: (t: GrammarTable, sound?: string[]) => ReactNode }) {
   const t = useTranslations('learnGerman')
   const [translated, setTranslated] = useState(false)
   const [read, setRead] = useState(false)
@@ -212,12 +212,24 @@ export default function DeepLesson({ id, deep, table }: { id: string; deep: Deep
           <h2 className="mt-0.5 text-lg font-bold text-gray-900"><BidiText text={s.title} /></h2>
           <div className="mt-3 whitespace-pre-line leading-relaxed text-gray-800"><BidiText text={s.text} /></div>
           {s.note && <p className="mt-4 rounded-xl bg-green-50 px-4 py-3 text-sm leading-relaxed text-gray-800"><BidiText text={s.note} /></p>}
-          {s.table && table(s.table)}
+          {s.table && table(s.table, s.sound)}
           <ul className="mt-4 flex flex-col gap-3">{s.examples.map((e) => <li key={e.de}><Example {...e} /></li>)}</ul>
           <div className="mt-6 flex flex-col gap-6 rounded-2xl bg-gray-50 p-4 sm:p-5">
             <h3 className="font-bold text-gray-900">{t('deep.yourTurn')}</h3>
             {s.checks.map((c) => <Check key={c.key} c={c} />)}
           </div>
+        </section>
+      ))}
+
+      {deep.reading?.map((r, i) => (
+        <section key={i} className={card}>
+          <h2 className="text-lg font-bold text-gray-900">{t('deep.reading')}</h2>
+          <p className="mt-1 text-gray-700"><BidiText text={r.task} /></p>
+          <div dir="ltr" lang="de" className={`mt-4 whitespace-pre-line rounded-xl border-2 border-gray-200 bg-gray-50 p-4 text-gray-900 ${r.kind === 'sign' ? 'text-center text-lg font-semibold' : 'text-start leading-relaxed'}`}>
+            {r.titleDe && <p className="mb-2 font-bold">{r.titleDe}</p>}
+            {r.de}
+          </div>
+          <div className="mt-5 flex flex-col gap-6">{r.checks.map((c) => <Check key={c.key} c={c} />)}</div>
         </section>
       ))}
 

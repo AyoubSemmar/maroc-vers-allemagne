@@ -1,6 +1,5 @@
 import type { Lesson, Question, VocabItem, VocabType, Gender, DeepLesson, StepCheck } from '../types'
-import b1_19 from './b1-19.json'
-import b1_19_en from './b1-19.en.json'
+import order from './order.json'
 
 /**
  * Lessons in the detailed format. The German is stored once (<id>.json); each
@@ -9,6 +8,7 @@ import b1_19_en from './b1-19.en.json'
  */
 type Practice =
   | ['choice', string[], string]
+  | ['hear', string, string[], string]
   | ['gap' | 'rewrite', string, string]
   | ['match', [string, string][]]
   | ['order' | 'speak', string]
@@ -20,7 +20,9 @@ export type DeepBase = {
   draft?: boolean
   titleDe: string
   dialogue: { titleDe: string; lines: string[][]; checks: Check[] }
-  steps: { table?: { rows: string[][] }; examples: string[]; checks: Check[] }[]
+  /** say: number of the column with a sound button, or one German text per row. */
+  steps: { table?: { rows: string[][]; say?: number | string[] }; examples: string[]; checks: Check[] }[]
+  reading?: { kind: string; titleDe?: string; de: string; checks: Check[] }[]
   mistakes: string[][]
   cloze?: { text: string; gaps: [string[], string][] }
   produce?: { min: number; max: number; model: string; starts?: string[][] }
@@ -34,7 +36,9 @@ export type DeepText = {
   title: string; intro: string; goals: string[]
   /** Checks: task, why it is right, then one reason per wrong option in their order. */
   dialogue: { scene: string; lines: string[]; checks: string[][] }
-  steps: { title: string; text: string; note?: string; head?: string[]; tableCells?: (string[] | null)[]; examples: string[]; checks: string[][] }[]
+  steps: { title: string; text: string; note?: string; head?: string[]; /** Per column: null or one text per row, put after what stands in the cell. */
+    tableCells?: (string[] | null)[]; examples: string[]; checks: string[][] }[]
+  reading?: { task: string; checks: string[][] }[]
   mistakes: string[]
   cloze?: { task: string; why: string[] }
   produce?: { startsTask?: string; startsText?: string[]; task: string; points: string[]; check: string[] }
@@ -42,10 +46,22 @@ export type DeepText = {
   practice: string[][]
 }
 
-const ALL: { base: DeepBase; text: Record<string, DeepText> }[] = [
-  { base: b1_19 as unknown as DeepBase, text: { en: b1_19_en } },
-]
-const LESSONS = ALL.filter((l) => !l.base.draft || process.env.NODE_ENV === 'development')
+/** Read when needed: a page only opens the files of its own lesson and language. */
+function base(id: string): DeepBase | undefined {
+  try { return require(`./${id}.json`) } catch { return undefined }
+}
+function text(id: string, locale: string): DeepText | undefined {
+  try { return require(`./${id}.${locale}.json`) } catch { return undefined }
+}
+
+/** A level that is not live yet is only shown by the development server. */
+const visible = (live: boolean) => live || process.env.NODE_ENV === 'development'
+
+/** The lessons of a level in their new order; undefined = the level keeps its old lessons. */
+export function deepOrder(level: string): string[] | undefined {
+  const o = (order as Record<string, { live: boolean; ids: string[] } | undefined>)[level]
+  return o && visible(o.live) ? o.ids : undefined
+}
 
 /** Words of a sentence in a fixed mixed order, never the right one. */
 function scramble(sentence: string): string[] {
@@ -57,6 +73,7 @@ function scramble(sentence: string): string[] {
 function question(p: Practice, id: string, task: string, why: string): Question {
   const q = { id, why: why || undefined }
   if (p[0] === 'choice') return { ...q, type: 'multiple-choice', question: task, options: p[1], answer: p[2] }
+  if (p[0] === 'hear') return { ...q, type: 'multiple-choice', question: task, audioPrompt: p[1], options: p[2], answer: p[3] }
   if (p[0] === 'gap') return { ...q, type: 'fill-blank', question: task, german: p[1], answer: p[2] }
   if (p[0] === 'rewrite') {
     // "Ich habe vor, …": the whole sentence is right, and so is only the missing part.
@@ -87,11 +104,13 @@ function compose(base: DeepBase, text: DeepText): Lesson {
       const t = text.steps[i]
       return {
         title: t.title, text: t.text, note: t.note,
-        table: s.table && { headers: t.head ?? [], rows: s.table.rows.map((r, ri) => ({ cells: t.tableCells?.[1] ? [...r.slice(0, -1), `${r[r.length - 1]} ${t.tableCells[1][ri]}`] : r })) },
+        table: s.table && { headers: t.head ?? [], rows: s.table.rows.map((r, ri) => ({ cells: r.map((cell, ci) => [cell, t.tableCells?.[ci]?.[ri]].filter(Boolean).join(' ')) })) },
+        sound: s.table?.say === undefined ? undefined : Array.isArray(s.table.say) ? s.table.say : s.table.rows.map((r) => r[s.table!.say as number]),
         examples: s.examples.map((de, ei) => ({ de, text: t.examples[ei] })),
         checks: checks(s.checks, t.checks, `${base.id}-s${i + 1}`),
       }
     }),
+    reading: base.reading?.map((r, i) => ({ kind: r.kind, titleDe: r.titleDe, de: r.de, task: text.reading![i].task, checks: checks(r.checks, text.reading![i].checks, `${base.id}-r${i + 1}`) })),
     mistakes: base.mistakes.map(([wrong, right], i) => ({ wrong, right, why: text.mistakes[i] })),
     cloze: base.cloze && text.cloze && { text: base.cloze.text, task: text.cloze.task, gaps: base.cloze.gaps.map(([options, answer], i) => ({ options, answer, why: text.cloze!.why[i] })) },
     produce: base.produce && text.produce && {
@@ -124,11 +143,8 @@ function compose(base: DeepBase, text: DeepText): Lesson {
   }
 }
 
-const inLanguage = (l: (typeof LESSONS)[number], locale: string) => compose(l.base, l.text[locale] ?? l.text.en)
-
-export const deepLessons = LESSONS.map((l) => ({ level: l.base.level, insertAfter: l.base.insertAfter, lesson: inLanguage(l, 'ar') }))
-
 export function deepLesson(id: string, locale: string): Lesson | undefined {
-  const l = LESSONS.find((x) => x.base.id === id)
-  return l && inLanguage(l, locale)
+  const b = base(id)
+  const t = b && (text(id, locale) ?? text(id, 'en'))
+  return b && t && compose(b, t)
 }

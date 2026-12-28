@@ -1,5 +1,6 @@
 import { getTranslations } from 'next-intl/server'
 import { getLevel } from '@/lib/german-data'
+import { localizeLesson } from '@/lib/german-data/localize'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { Link } from '@/i18n/navigation'
@@ -78,7 +79,7 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
           level={{
             id: level.id,
             lessons: level.lessons.map((l) => ({
-              id: l.id, order: l.order, title: l.title,
+              id: l.id, order: l.order, title: l.deep ? localizeLesson(l, level.id, locale).title : l.title, deep: !!l.deep,
               words: l.vocabulary.length, questions: l.exercise.questions.length,
             })),
           }}

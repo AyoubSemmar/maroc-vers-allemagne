@@ -164,7 +164,7 @@ export default function LessonClient({
   lesson: Lesson
   /** Only these fields: the full level would send every lesson with the page. */
   level: Pick<Level, 'id' | 'color'>
-  nextLesson: (Pick<Lesson, 'id' | 'title'> & { questions: number }) | null
+  nextLesson: (Pick<Lesson, 'id' | 'title'> & { questions: number; deep?: boolean }) | null
   warmUp: WarmUpQuestion[]
   /** What to read aloud for each row of each grammar table. */
   tableSound?: (string | null)[][]
@@ -172,8 +172,8 @@ export default function LessonClient({
   const t = useTranslations('learnGerman.lesson')
   const tl = useTranslations('learnGerman')
   const tData = useTranslations('learnGerman.data')
-  const lessonTitle = (() => { try { return tData(`lessons.${lesson.id}` as any) } catch { return lesson.title } })()
-  const nextLessonTitle = nextLesson ? (() => { try { return tData(`lessons.${nextLesson.id}` as any) } catch { return nextLesson.title } })() : ''
+  const lessonTitle = lesson.deep ? lesson.title : (() => { try { return tData(`lessons.${lesson.id}` as any) } catch { return lesson.title } })()
+  const nextLessonTitle = nextLesson?.deep ? nextLesson.title : nextLesson ? (() => { try { return tData(`lessons.${nextLesson.id}` as any) } catch { return nextLesson.title } })() : ''
   const locale = useLocale() as AppLocale
   const [tab, setTab] = useState<Tab>('grammar')
   const [answers, setAnswers] = useState<Record<string, string>>({})
@@ -440,7 +440,7 @@ export default function LessonClient({
               </div>
             </div>
 
-            {lesson.deep ? <><DeepLesson id={lesson.id} deep={lesson.deep} table={(tb) => <GrammarTableRenderer table={tb} />} /><AdSlot placement="mid" /></> : <>
+            {lesson.deep ? <><DeepLesson id={lesson.id} deep={lesson.deep} table={(tb, sound) => <GrammarTableRenderer table={tb} sound={sound} />} /><AdSlot placement="mid" /></> : <>
             <div className="bg-white rounded-2xl border border-gray-200 p-6">
               <div className="text-gray-700 leading-relaxed text-sm whitespace-pre-line">
                 <BidiText text={lesson.grammar.content} />

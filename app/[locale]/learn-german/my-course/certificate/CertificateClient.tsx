@@ -3,7 +3,7 @@
 import { useTranslations, useLocale } from 'next-intl'
 import { Link } from '@/i18n/navigation'
 import Icon from '@/components/ui/Icon'
-import { getLevel } from '@/lib/german-data'
+import type { Level } from '@/lib/german-data/types'
 import { useProgress } from '@/lib/useProgress'
 
 // Qualitative label key + German school note for the final average, mirroring
@@ -23,18 +23,18 @@ function noteInfo(g: number): { note: string; key: string } {
  * so the saved PDF contains nothing else.
  */
 export default function CertificateClient({
-  levelId,
+  level,
   displayName,
   groupLabel,
 }: {
-  levelId: string
+  /** Only what the certificate counts. */
+  level: { id: Level['id']; lessons: { id: string; order: number }[] } | undefined
   displayName: string
   groupLabel: string | null
 }) {
   const t = useTranslations('learnGerman.certificate')
   const tGrade = useTranslations('learnGerman.myCourse.gradeLevels')
   const locale = useLocale()
-  const level = getLevel(levelId)
   const { scores, progress } = useProgress((level?.id ?? 'A1') as any)
 
   if (!level) {

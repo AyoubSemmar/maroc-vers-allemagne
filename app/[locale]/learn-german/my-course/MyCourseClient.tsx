@@ -4,9 +4,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { useTranslations } from 'next-intl'
 import { Link } from '@/i18n/navigation'
 import { createClient } from '@/lib/supabase-browser'
-import { getLevel } from '@/lib/german-data'
-import { localizeLevel } from '@/lib/german-data/localize'
-import type { AppLocale } from '@/i18n/routing'
+import type { Level } from '@/lib/german-data/types'
 import { collectLevelVocab } from '@/lib/learn-german/vocab'
 import { SKILL_LABELS } from '@/lib/learn-german/assignmentAI'
 import { accessDaysLeft, formatAccessDate } from '@/lib/courseAccess'
@@ -50,7 +48,7 @@ function Bar({ label, value, sub, icon }: { label: string; value: number | null;
 
 export default function MyCourseClient({
   locale,
-  levelId,
+  level,
   groupId,
   groupLabel,
   displayName,
@@ -60,7 +58,7 @@ export default function MyCourseClient({
   groupStartDate,
 }: {
   locale: string
-  levelId: string
+  level: Level | undefined
   groupId: string | null
   groupLabel: string | null
   displayName: string
@@ -70,8 +68,6 @@ export default function MyCourseClient({
   groupStartDate: string | null
 }) {
   const t = useTranslations('learnGerman.myCourse')
-  const rawLevel = getLevel(levelId)
-  const level = rawLevel ? localizeLevel(rawLevel, locale as AppLocale) : rawLevel
   const { scores, progress } = useProgress((level?.id ?? 'A1') as any)
   const vocab = useVocabProgress((level?.id ?? 'A1') as any)
 

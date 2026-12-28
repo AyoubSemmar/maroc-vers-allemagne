@@ -21,6 +21,7 @@ part = {
 - choice: optional "text" (long text, paragraphs separated by \n\n), "items": [{"n": 6, "q": "...", "options": ["...", "...", "..."], "answer": 1, "why": "..."}] (answer = index from 0; for true/false the options are ["richtig", "falsch"])
 - gap: "text" with markers [[21]], "items": [{"n": 21, "options": ["...", "...", "..."], "answer": 0, "why": "..."}]
 - bank: "text" with markers [[31]], "options": [{"k": "a", "text": "WEIL"}], "answers": {"31": {"k": "d", "why": "..."}}
+- form (A1): "task": the situation with all facts, "formTitle", "fields": [{"label": "Familienname", "value": "Nair"} for lines already filled in, {"label": "Beruf", "n": 31, "answers": ["Krankenschwester", ...every accepted spelling], "why": "..."} for gaps the learner types]
 - write: "task": "...", "points4": ["...", "...", "..."], "sample": "<full model answer>", "tips": ["...", ...]
 - speak: "task": "...", "cards": ["...", "..."], "sample": "<short model dialogue>", "tips": [...]
 Listening parts have in addition "audio": [{"n": "41" or "41-45", "twice": true|false, "lines": [{"s": "f1", "text": "..."}]}] where s is f1, f2, m1 or m2 (different voices). The lines are read aloud by the browser: write numbers, times and abbreviations the way they are spoken ("acht Uhr dreißig", "zum Beispiel"), no stage directions.

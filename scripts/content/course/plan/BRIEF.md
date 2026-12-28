@@ -1,0 +1,49 @@
+# How to write a lesson (read completely before writing)
+
+The course: German for people who come to Germany (partners, trainees, nurses, workers, students) from Morocco, Ukraine, India, Turkey, Iran, Latin America and many other countries. Adults. Many learned little grammar at school. They learn alone, on a phone. The course must be so complete that nobody needs a second book, and good enough that people would pay for it.
+
+## Files
+Each lesson has two files in `lib/german-data/deep/`:
+- `<id>.json`: ALL German and nothing else. It is stored once for 15 languages.
+- `<id>.en.json`: all explanations and translations in English, in exactly the same order.
+Model to copy in structure and quality: `lib/german-data/deep/b1-19.json` and `b1-19.en.json`. Read both first. The frame for your level is `scripts/content/course/plan/<LEVEL>.txt`: your lesson must teach everything in its G line, prepare its E line and give a card to every word in its W and X lines. Also read the part about your topic in `scripts/content/course/audit/audit-<LEVEL>.md` (gaps and real errors of the old lesson; never repeat an old error).
+
+Check with `node scripts/content/course/plan/check-lesson.mjs <id> [<id> ...]`. Zero ERRORs before you finish; look at each WARN.
+
+## Base file (`<id>.json`)
+- `id, level, titleDe`, `"draft": true`
+- `dialogue`: `titleDe`, `lines` [[speaker, German]] 6 to 10 short lines, `checks` 3 questions `{options: 3 German options, answer}`
+- `steps`: 5 to 8. Each: `table` (optional) `{rows, say}`, `examples` 3 to 5 sentences, `checks` 2 or 3 `{show?, options (3), answer}`. `say` = number of the column that gets a sound button per row (0 = first), or a list with one German text per row, or leave it out.
+- `reading` (optional, use it whenever the E line names reading or writing): 1 to 3 short real-life texts: `{kind: "sign"|"ad"|"mail"|"chat"|"note"|"form", titleDe?, de, checks}`
+- `mistakes`: 5 to 7 `[wrong, right]`: mistakes real learners make
+- `cloze`: text with `{0} {1} ...` and `gaps` [[options], answer], 5 to 7 gaps, a real message or story
+- `produce`: `starts` 4 to 6 [[German beginning or question/card, a sample answer]], `min`, `max` (words), `model`
+- `words`: [German with article, kind (noun/verb/adjective/adverb/phrase/expression), example sentence, plural or "", forms or ""]. Verbs that are irregular: forms like "fährt, ist gefahren" (at A1 give the er-form if it changes, and the past form only from lesson a1-26 on); case like "+ Dativ". Countable nouns always with plural "die Tische".
+- `also`: other right answers for exercises, key = number of the exercise (from 1)
+- `practice`: 26 to 32 items, see below
+
+## Text file (`<id>.en.json`)
+Same order, same number. `title` ("English — Deutsch"), `intro` (2 to 4 sentences, why this matters), `goals` (4 to 5, "say ...", "ask ..."), `dialogue {scene, lines, checks}`, `steps [{title, text, note?, head?, tableCells?, examples, checks}]`, `reading [{task, checks}]`, `mistakes [why]`, `cloze {task, why[]}`, `produce {startsTask, startsText[], task, points[], check[]}`, `words [[meaning, example translated]]`, `practice [[task, why]]`.
+- Every check is `[task, why it is right, why wrong option 1, why wrong option 2]`, wrong options in the order of the base file.
+- `tableCells`: one entry per column, `null` or a list with one text per row; the text is added after what stands in the base cell. A column with only translations has "" in the base. `head`: one header per column.
+- `note`: ONLY place for a comparison with English. The rest must work when translated into Arabic, Turkish, Hindi or Chinese: no "as in English", no English word play, no idioms.
+
+## Exercise kinds (`practice`)
+["choice",[3 options],answer] · ["hear",audio text,[3 options],answer] (listens, then chooses: sounds, numbers, times, meaning) · ["gap","sentence with ___ . (base word)","answer"] · ["listen",audio,"sentence with ___",missing word] · ["match",[[left,right] x4 or 5]] each left has exactly one possible right · ["order","words in the right order, with commas, without full stop"] 4 to 8 words, only one correct order or the others in `also` · ["rewrite","prompt … ","whole right sentence"] · ["speak","sentence"]
+Mix: at least 3 hear/listen, 3 order/rewrite, 2 speak, at most 10 choice. Order: first recognise, then form, then whole sentences; the last 6 mix the lesson with earlier lessons of the level. At least 80 % train the grammar or phrases of this lesson, the rest its words.
+
+## Rules that decide about quality
+1. **Only known German.** Sentences use words and grammar of this lesson and earlier ones in the frame (order of the file). Something unavoidable gets a word card or stands in the dialogue with translation. No subordinate clauses, past tense, dative etc. before the lesson that teaches them, except fixed phrases that the frame allows.
+2. **One small idea per step.** Example first, then the rule, then the table. Short sentences. Explain each grammar word at its first use in simple words. A1/A2: 60 to 160 words per step; B1 and up: 90 to 220.
+3. **True rules.** No "always/never" that is false. Name the exceptions a learner meets at this level. The lesson must not break its own rule.
+4. **One right answer.** The other two options must be wrong for a reason you can state, plausible, and typical learner mistakes. Two options must not both be possible. The answer must not be visible in the task, and a practice sentence must not already stand word for word in the lesson (dialogue, table, examples, word cards).
+5. **Typed answers:** think of every other correct answer and put it into `also` (capitals, punctuation and ae/oe/ue/ss are ignored automatically).
+6. **Natural German** as people really speak and write it in Germany today. Correct spelling and commas (rules of 2024/2025). „Quotation marks" German style inside German, “English” in English.
+7. **Real life.** Adults in Germany: work, office, course, neighbours, doctor, shop, children. No school children as main persons. Respectful; no clichés about countries or religions. No real companies, no real phone numbers (use 0221 000000-style numbers), no real addresses.
+8. **The people of the course** (use them, keep the facts): **Amina** Haddad, 27, from Morocco, trains as a nurse in Cologne, speaks Arabic and French. **Oleh** Koval, 34, from Ukraine, driver, married to **Iryna**, daughter **Sofia** (6). **Priya** Nair, 29, from India, came to her husband **Arjun** (software developer), looks for work, vegetarian. **Diego** Rojas, 22, from Colombia, trainee cook. **Frau Berger**, teacher of the German course. **Herr Keller**, landlord. **Jonas** Weber, 30, from Cologne, Amina's colleague. New persons are allowed where needed.
+9. Never put an answer key or explanation that gives away the answer in `show`.
+10. Explanations sound like a friendly teacher: plain, concrete, no filler, no praise, no exclamation chains, no "Let's dive in". Never call something easy.
+11. Bold with **...** only for the German form or word that matters. New paragraph = \n\n, list lines start with "• " or "1. ".
+12. JSON must be valid UTF-8; no BOM. Write files with the Write tool or a Python heredoc; use „ “ inside German strings, not straight quotes.
+
+Before you hand in: read every German sentence once more as a native speaker, solve every exercise yourself from the text, and compare each answer with the explanation.
