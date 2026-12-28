@@ -1,0 +1,1235 @@
+{
+ "id": "a1-26",
+ "level": "A1",
+ "draft": true,
+ "titleDe": "Wie war dein Urlaub?",
+ "dialogue": {
+  "titleDe": "Wie war Hamburg?",
+  "lines": [
+   [
+    "Jonas",
+    "Hallo Amina! Wie war dein Wochenende?"
+   ],
+   [
+    "Amina",
+    "Wunderbar! Ich war in Hamburg."
+   ],
+   [
+    "Jonas",
+    "Schön! Bist du mit dem Zug gefahren?"
+   ],
+   [
+    "Amina",
+    "Ja. Der Zug hatte eine Stunde Verspätung, aber das war kein Problem."
+   ],
+   [
+    "Jonas",
+    "Und was hast du dort gemacht?"
+   ],
+   [
+    "Amina",
+    "Ich habe eine Führung gemacht. Am Abend habe ich Fisch gegessen."
+   ],
+   [
+    "Jonas",
+    "Wie war das Hotel?"
+   ],
+   [
+    "Amina",
+    "Das Zimmer war klein, aber sehr ruhig."
+   ],
+   [
+    "Jonas",
+    "Hattest du Glück mit dem Wetter?"
+   ],
+   [
+    "Amina",
+    "Leider nicht. Es war kalt, und ich hatte keinen Regenschirm!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "mit dem Auto",
+     "mit dem Flugzeug",
+     "mit dem Zug"
+    ],
+    "answer": "mit dem Zug"
+   },
+   {
+    "options": [
+     "groß und laut",
+     "klein und ruhig",
+     "schön, aber kalt"
+    ],
+    "answer": "klein und ruhig"
+   },
+   {
+    "options": [
+     "das Wetter",
+     "das Essen",
+     "das Hotel"
+    ],
+    "answer": "das Wetter"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "ich",
+      "bin",
+      "war"
+     ],
+     [
+      "du",
+      "bist",
+      "warst"
+     ],
+     [
+      "er, sie, es",
+      "ist",
+      "war"
+     ],
+     [
+      "wir",
+      "sind",
+      "waren"
+     ],
+     [
+      "ihr",
+      "seid",
+      "wart"
+     ],
+     [
+      "sie, Sie",
+      "sind",
+      "waren"
+     ]
+    ],
+    "say": [
+     "ich bin, ich war",
+     "du bist, du warst",
+     "er ist, er war",
+     "wir sind, wir waren",
+     "ihr seid, ihr wart",
+     "Sie sind, Sie waren"
+    ]
+   },
+   "examples": [
+    "Ich war am Samstag im Kino.",
+    "Wart ihr letztes Jahr in Berlin?",
+    "Der Film war sehr interessant.",
+    "Wo waren Sie gestern?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "wart",
+      "war",
+      "warst"
+     ],
+     "show": "Meine Schwester ___ gestern krank.",
+     "answer": "war"
+    },
+    {
+     "options": [
+      "Wo warst du am Sonntag?",
+      "Wo du warst am Sonntag?",
+      "Wo war du am Sonntag?"
+     ],
+     "answer": "Wo warst du am Sonntag?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ich",
+      "habe",
+      "hatte"
+     ],
+     [
+      "du",
+      "hast",
+      "hattest"
+     ],
+     [
+      "er, sie, es",
+      "hat",
+      "hatte"
+     ],
+     [
+      "wir",
+      "haben",
+      "hatten"
+     ],
+     [
+      "ihr",
+      "habt",
+      "hattet"
+     ],
+     [
+      "sie, Sie",
+      "haben",
+      "hatten"
+     ]
+    ],
+    "say": [
+     "ich habe, ich hatte",
+     "du hast, du hattest",
+     "er hat, er hatte",
+     "wir haben, wir hatten",
+     "ihr habt, ihr hattet",
+     "Sie haben, Sie hatten"
+    ]
+   },
+   "examples": [
+    "Gestern hatte ich keine Zeit.",
+    "Hattest du Fieber?",
+    "Wir hatten ein Zimmer mit Balkon.",
+    "Der Bus hatte zehn Minuten Verspätung."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich war gestern Hunger.",
+      "Ich hatte gestern Hunger.",
+      "Ich habte gestern Hunger."
+     ],
+     "answer": "Ich hatte gestern Hunger."
+    },
+    {
+     "options": [
+      "wart",
+      "hattet",
+      "waren"
+     ],
+     "show": "Warum ___ ihr gestern so müde?",
+     "answer": "wart"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "machen",
+      "ich habe gemacht",
+      "Was hast du gestern gemacht?"
+     ],
+     [
+      "arbeiten",
+      "ich habe gearbeitet",
+      "Er hat bis acht gearbeitet."
+     ],
+     [
+      "lernen",
+      "ich habe gelernt",
+      "Wir haben Deutsch gelernt."
+     ],
+     [
+      "kaufen",
+      "ich habe gekauft",
+      "Ich habe Brot gekauft."
+     ],
+     [
+      "essen",
+      "ich habe gegessen",
+      "Habt ihr zusammen gegessen?"
+     ],
+     [
+      "trinken",
+      "ich habe getrunken",
+      "Sie hat Tee getrunken."
+     ],
+     [
+      "sehen",
+      "ich habe gesehen",
+      "Ich habe den Film gesehen."
+     ],
+     [
+      "lesen",
+      "ich habe gelesen",
+      "Hast du die E-Mail gelesen?"
+     ],
+     [
+      "schlafen",
+      "ich habe geschlafen",
+      "Ich habe gut geschlafen."
+     ],
+     [
+      "verstehen",
+      "ich habe verstanden",
+      "Ich habe das nicht verstanden."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Ich habe am Samstag eine Jacke gekauft.",
+    "Haben Sie gut geschlafen?",
+    "Am Abend haben wir einen Film gesehen.",
+    "Entschuldigung, ich habe die Frage nicht verstanden."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich habe gekauft gestern ein Buch.",
+      "Ich gestern habe ein Buch gekauft.",
+      "Ich habe gestern ein Buch gekauft."
+     ],
+     "answer": "Ich habe gestern ein Buch gekauft."
+    },
+    {
+     "options": [
+      "getrunken",
+      "getrinkt",
+      "trinken"
+     ],
+     "show": "Wir haben gestern Tee ___ .",
+     "answer": "getrunken"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "fahren",
+      "ich bin gefahren",
+      "Wir sind mit dem Bus gefahren."
+     ],
+     [
+      "gehen",
+      "ich bin gegangen",
+      "Ich bin zu Fuß gegangen."
+     ],
+     [
+      "kommen",
+      "ich bin gekommen",
+      "Sie ist um acht gekommen."
+     ],
+     [
+      "fliegen",
+      "ich bin geflogen",
+      "Er ist nach Wien geflogen."
+     ],
+     [
+      "bleiben",
+      "ich bin geblieben",
+      "Ich bin drei Tage geblieben."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Am Freitag bin ich nach Berlin gefahren.",
+    "Bist du zu Fuß gekommen?",
+    "Meine Eltern sind eine Woche geblieben.",
+    "Wir sind um zehn nach Hause gegangen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich bin nach Rom geflogen.",
+      "Ich habe nach Rom geflogen.",
+      "Ich bin geflogen nach Rom."
+     ],
+     "answer": "Ich bin nach Rom geflogen."
+    },
+    {
+     "options": [
+      "bin",
+      "habe",
+      "war"
+     ],
+     "show": "Ich ___ im Restaurant gegessen.",
+     "answer": "habe"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "gestern",
+      "Gestern war ich im Büro."
+     ],
+     [
+      "letzte Woche",
+      "Letzte Woche hatten wir viel Arbeit."
+     ],
+     [
+      "letzten Monat",
+      "Letzten Monat war Oleh in Berlin."
+     ],
+     [
+      "letztes Jahr",
+      "Letztes Jahr war ich noch in Indien."
+     ],
+     [
+      "vor drei Tagen",
+      "Vor drei Tagen war das Auto kaputt."
+     ],
+     [
+      "vor einem Jahr",
+      "Vor einem Jahr bin ich nach Köln gekommen."
+     ],
+     [
+      "früher",
+      "Früher war hier ein Kino."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Vor zwei Jahren war ich in Spanien.",
+    "Letzte Woche habe ich einen Kurs gemacht.",
+    "Am Wochenende sind wir zu Hause geblieben."
+   ],
+   "checks": [
+    {
+     "options": [
+      "vor zwei Jahren",
+      "vor zwei Jahre",
+      "zwei Jahre vor"
+     ],
+     "answer": "vor zwei Jahren"
+    },
+    {
+     "options": [
+      "Gestern ich war im Kurs.",
+      "Gestern im Kurs ich war.",
+      "Gestern war ich im Kurs."
+     ],
+     "answer": "Gestern war ich im Kurs."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Haben Sie noch ein Zimmer frei?",
+      "Ja. Für wie viele Personen?"
+     ],
+     [
+      "Was kostet eine Nacht mit Frühstück?",
+      "Das Doppelzimmer kostet 95 Euro."
+     ],
+     [
+      "Guten Abend, ich habe ein Zimmer gebucht.",
+      "Wie ist Ihr Name, bitte?"
+     ],
+     [
+      "Wann gibt es Frühstück?",
+      "Von sieben bis zehn Uhr."
+     ]
+    ],
+    "say": [
+     "Haben Sie noch ein Zimmer frei? Ja. Für wie viele Personen?",
+     "Was kostet eine Nacht mit Frühstück? Das Doppelzimmer kostet 95 Euro.",
+     "Guten Abend, ich habe ein Zimmer gebucht. Wie ist Ihr Name, bitte?",
+     "Wann gibt es Frühstück? Von sieben bis zehn Uhr."
+    ]
+   },
+   "examples": [
+    "Ich möchte bitte ein Einzelzimmer für zwei Nächte.",
+    "Ist der Preis mit Frühstück?",
+    "Hier ist Ihr Schlüssel. Ihr Zimmer ist im dritten Stock."
+   ],
+   "checks": [
+    {
+     "options": [
+      "ein Einzelzimmer",
+      "ein Doppelzimmer",
+      "ein Wohnzimmer"
+     ],
+     "answer": "ein Doppelzimmer"
+    },
+    {
+     "options": [
+      "Haben Sie noch ein Zimmer frei?",
+      "Wie ist Ihr Name, bitte?",
+      "Ich habe ein Zimmer gebucht."
+     ],
+     "answer": "Ich habe ein Zimmer gebucht."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Das Licht im Bad geht nicht.",
+      "Können Sie das bitte reparieren?"
+     ],
+     [
+      "Mein Zimmer ist sehr laut.",
+      "Haben Sie ein anderes Zimmer?"
+     ],
+     [
+      "Es gibt kein warmes Wasser.",
+      "Können Sie bitte kommen?"
+     ]
+    ],
+    "say": [
+     "Das Licht im Bad geht nicht. Können Sie das bitte reparieren?",
+     "Mein Zimmer ist sehr laut. Haben Sie ein anderes Zimmer?",
+     "Es gibt kein warmes Wasser. Können Sie bitte kommen?"
+    ]
+   },
+   "examples": [
+    "Entschuldigung, die Dusche ist kaputt.",
+    "Das Internet geht im Zimmer nicht.",
+    "Können Sie mir bitte ein Taxi rufen?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Die Heizung geht nicht.",
+      "Die Heizung geht weg.",
+      "Die Heizung darf nicht."
+     ],
+     "answer": "Die Heizung geht nicht."
+    },
+    {
+     "options": [
+      "Mein Zimmer ist schlecht!",
+      "Haben Sie bitte ein anderes Zimmer für mich?",
+      "Geben Sie mir ein Zimmer!"
+     ],
+     "answer": "Haben Sie bitte ein anderes Zimmer für mich?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Montag geschlossen",
+      ""
+     ],
+     [
+      "Eintritt frei",
+      ""
+     ],
+     [
+      "Zimmer frei",
+      ""
+     ],
+     [
+      "Rezeption ab 14 Uhr",
+      ""
+     ],
+     [
+      "Frühstück nur bis 10 Uhr",
+      ""
+     ],
+     [
+      "Parken nur für Gäste",
+      ""
+     ],
+     [
+      "Außer Betrieb",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Das Schwimmbad ist am Montag geschlossen.",
+    "Der Aufzug ist außer Betrieb.",
+    "Der Eintritt ist für Kinder frei."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Schild: „Kiosk: Montag bis Freitag 6 bis 18 Uhr, Samstag 8 bis 12 Uhr“\n\nSatz: Am Samstagnachmittag kann man hier eine Zeitung kaufen.",
+     "answer": "Falsch"
+    },
+    {
+     "options": [
+      "Die Rezeption ist jetzt geöffnet.",
+      "Die Rezeption ist um 14 Uhr zu Ende.",
+      "Sie müssen noch drei Stunden warten."
+     ],
+     "answer": "Sie müssen noch drei Stunden warten."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "ad",
+   "titleDe": "Zwei Hotels in Bonn",
+   "de": "A\nHotel Sonne\nNur 3 Minuten zu Fuß vom Bahnhof! Einzelzimmer 60 Euro, Doppelzimmer 85 Euro. Alle Zimmer mit Bad und Frühstück. Kein Parkplatz.\n\nB\nHotel im Park\nRuhige Zimmer im Süden von Bonn. Doppelzimmer 70 Euro, Frühstück 12 Euro. Mit dem Auto 10 Minuten zum Bahnhof. Hunde sind willkommen!",
+   "checks": [
+    {
+     "options": [
+      "Anzeige A",
+      "Anzeige B"
+     ],
+     "answer": "Anzeige A"
+    },
+    {
+     "options": [
+      "Anzeige A",
+      "Anzeige B"
+     ],
+     "answer": "Anzeige B"
+    },
+    {
+     "options": [
+      "Anzeige A",
+      "Anzeige B"
+     ],
+     "answer": "Anzeige A"
+    }
+   ]
+  },
+  {
+   "kind": "sign",
+   "titleDe": "Informationen für unsere Gäste",
+   "de": "Liebe Gäste,\nFrühstück gibt es von 7 bis 10 Uhr, am Sonntag bis 11 Uhr.\nUnser Restaurant ist heute leider geschlossen.\nDie Rezeption ist von 23 bis 6 Uhr geschlossen. Bitte nehmen Sie Ihren Schlüssel mit!",
+   "checks": [
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Am Sonntag kann man um halb elf frühstücken.",
+     "answer": "Richtig"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Heute Abend kann man im Hotel essen.",
+     "answer": "Falsch"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Um ein Uhr in der Nacht ist jemand an der Rezeption.",
+     "answer": "Falsch"
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Eine Woche am Meer",
+   "de": "Liebe Amina,\nwie geht es dir? Arjun und ich waren letzte Woche am Meer. Wir sind mit dem Zug gefahren und fünf Tage geblieben. Wir hatten ein Doppelzimmer mit Balkon. Am Montag und Dienstag war das Wetter schlecht. Da haben wir lange geschlafen und viel gelesen. Aber dann war es warm! Am Mittwoch haben wir ein Schiff gesehen, es war sehr groß. Und du? Was hast du gemacht?\nLiebe Grüße\nPriya",
+   "checks": [
+    {
+     "options": [
+      "zwei Tage",
+      "fünf Tage",
+      "zwei Wochen"
+     ],
+     "answer": "fünf Tage"
+    },
+    {
+     "options": [
+      "Sie sind nach Hause gefahren.",
+      "Sie haben ein Schiff gesehen.",
+      "Sie haben gelesen."
+     ],
+     "answer": "Sie haben gelesen."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich war keine Zeit.",
+   "Ich hatte keine Zeit."
+  ],
+  [
+   "Er wart gestern krank.",
+   "Er war gestern krank."
+  ],
+  [
+   "Gestern ich war im Kurs.",
+   "Gestern war ich im Kurs."
+  ],
+  [
+   "Ich habe nach Köln gefahren.",
+   "Ich bin nach Köln gefahren."
+  ],
+  [
+   "Ich bin gestern lange gearbeitet.",
+   "Ich habe gestern lange gearbeitet."
+  ],
+  [
+   "Ich habe gegessen einen Salat.",
+   "Ich habe einen Salat gegessen."
+  ],
+  [
+   "Vor zwei Jahre war ich in Berlin.",
+   "Vor zwei Jahren war ich in Berlin."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo Jonas,\nletzte Woche {0} ich in Berlin. Ich {1} mit dem Bus gefahren, weil der Zug sehr teuer war. Mein Hotel war klein, aber ich {2} ein Zimmer mit Balkon. Am Freitag habe ich eine Führung {3}. Am Abend {4} ich im Restaurant gegessen. Und du? Was hast du {5} Wochenende gemacht?\nViele Grüße\nDiego",
+  "gaps": [
+   [
+    [
+     "hatte",
+     "war",
+     "bin"
+    ],
+    "war"
+   ],
+   [
+    [
+     "bin",
+     "habe",
+     "hatte"
+    ],
+    "bin"
+   ],
+   [
+    [
+     "war",
+     "hat",
+     "hatte"
+    ],
+    "hatte"
+   ],
+   [
+    [
+     "machen",
+     "gemacht",
+     "gemachen"
+    ],
+    "gemacht"
+   ],
+   [
+    [
+     "habe",
+     "bin",
+     "war"
+    ],
+    "habe"
+   ],
+   [
+    [
+     "im",
+     "um",
+     "am"
+    ],
+    "am"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 30,
+  "max": 50,
+  "starts": [
+   [
+    "Karte: „Urlaub“",
+    "Wo warst du im Urlaub?"
+   ],
+   [
+    "Karte: „Zug“",
+    "Fährst du oft mit dem Zug?"
+   ],
+   [
+    "Karte: „Hotel“",
+    "Schläfst du gern im Hotel?"
+   ],
+   [
+    "Am Wochenende bin ich …",
+    "Am Wochenende bin ich zu Hause geblieben."
+   ],
+   [
+    "Vor einem Jahr …",
+    "Vor einem Jahr war ich noch in meiner Heimat."
+   ]
+  ],
+  "model": "Liebe Amina,\nletzte Woche waren wir drei Tage am Meer. Wir sind mit dem Auto gefahren. Das Wetter war schön und Sofia war sehr glücklich. Am Samstag haben wir Fisch gegessen. Das Hotel war ruhig und nicht teuer. Wie war dein Wochenende?\nViele Grüße\nIryna"
+ },
+ "words": [
+  [
+   "das Reisebüro",
+   "noun",
+   "Das Reisebüro ist neben der Post.",
+   "die Reisebüros",
+   ""
+  ],
+  [
+   "der Prospekt",
+   "noun",
+   "Haben Sie einen Prospekt vom Hotel?",
+   "die Prospekte",
+   ""
+  ],
+  [
+   "der Reiseführer",
+   "noun",
+   "Der Reiseführer kostet 15 Euro.",
+   "die Reiseführer",
+   ""
+  ],
+  [
+   "die Führung",
+   "noun",
+   "Die Führung dauert eine Stunde.",
+   "die Führungen",
+   ""
+  ],
+  [
+   "die Sehenswürdigkeit",
+   "noun",
+   "Köln hat viele Sehenswürdigkeiten.",
+   "die Sehenswürdigkeiten",
+   ""
+  ],
+  [
+   "besichtigen",
+   "verb",
+   "Wir möchten die Stadt besichtigen.",
+   "",
+   "hat besichtigt"
+  ],
+  [
+   "buchen",
+   "verb",
+   "Ich möchte ein Zimmer buchen.",
+   "",
+   "hat gebucht"
+  ],
+  [
+   "reservieren",
+   "verb",
+   "Kann ich einen Tisch reservieren?",
+   "",
+   "hat reserviert"
+  ],
+  [
+   "übernachten",
+   "verb",
+   "Wir übernachten bei Freunden.",
+   "",
+   "hat übernachtet"
+  ],
+  [
+   "die Übernachtung",
+   "noun",
+   "Eine Übernachtung kostet 60 Euro.",
+   "die Übernachtungen",
+   ""
+  ],
+  [
+   "das Einzelzimmer",
+   "noun",
+   "Ein Einzelzimmer, bitte.",
+   "die Einzelzimmer",
+   ""
+  ],
+  [
+   "das Doppelzimmer",
+   "noun",
+   "Das Doppelzimmer hat einen Balkon.",
+   "die Doppelzimmer",
+   ""
+  ],
+  [
+   "die Halbpension",
+   "noun",
+   "Das Hotel bietet Halbpension an.",
+   "",
+   ""
+  ],
+  [
+   "die Rezeption",
+   "noun",
+   "Bitte fragen Sie an der Rezeption.",
+   "die Rezeptionen",
+   ""
+  ],
+  [
+   "die Jugendherberge",
+   "noun",
+   "Die Jugendherberge ist billig.",
+   "die Jugendherbergen",
+   ""
+  ],
+  [
+   "das Gepäck",
+   "noun",
+   "Wo ist Ihr Gepäck?",
+   "",
+   ""
+  ],
+  [
+   "der Flughafen",
+   "noun",
+   "Wie komme ich zum Flughafen?",
+   "die Flughäfen",
+   ""
+  ],
+  [
+   "das Flugzeug",
+   "noun",
+   "Das Flugzeug ist pünktlich.",
+   "die Flugzeuge",
+   ""
+  ],
+  [
+   "fliegen",
+   "verb",
+   "Ich fliege nach Marokko.",
+   "",
+   "ist geflogen"
+  ],
+  [
+   "abfliegen",
+   "verb",
+   "Wann fliegen Sie ab?",
+   "",
+   "fliegt ab, ist abgeflogen"
+  ],
+  [
+   "der Abflug",
+   "noun",
+   "Der Abflug ist um neun Uhr.",
+   "die Abflüge",
+   ""
+  ],
+  [
+   "der Zoll",
+   "noun",
+   "Am Zoll muss man oft warten.",
+   "",
+   ""
+  ],
+  [
+   "die Halle",
+   "noun",
+   "Wir warten in der Halle.",
+   "die Hallen",
+   ""
+  ],
+  [
+   "der Kiosk",
+   "noun",
+   "Am Kiosk gibt es Zeitungen.",
+   "die Kioske",
+   ""
+  ],
+  [
+   "das Schiff",
+   "noun",
+   "Das Schiff fährt um zwei Uhr ab.",
+   "die Schiffe",
+   ""
+  ],
+  [
+   "interessant",
+   "adjective",
+   "Das Buch ist interessant.",
+   "",
+   ""
+  ],
+  [
+   "langweilig",
+   "adjective",
+   "Der Film war langweilig.",
+   "",
+   ""
+  ],
+  [
+   "der Norden",
+   "noun",
+   "Hamburg liegt im Norden.",
+   "",
+   ""
+  ],
+  [
+   "der Süden",
+   "noun",
+   "München liegt im Süden.",
+   "",
+   ""
+  ],
+  [
+   "der Westen",
+   "noun",
+   "Köln liegt im Westen.",
+   "",
+   ""
+  ],
+  [
+   "der Osten",
+   "noun",
+   "Dresden liegt im Osten.",
+   "",
+   ""
+  ],
+  [
+   "der Kilometer",
+   "noun",
+   "Es sind noch zehn Kilometer.",
+   "die Kilometer",
+   ""
+  ],
+  [
+   "der Meter",
+   "noun",
+   "Bis zur Haltestelle sind es 200 Meter.",
+   "die Meter",
+   ""
+  ],
+  [
+   "der Zentimeter",
+   "noun",
+   "Der Tisch ist 80 Zentimeter breit.",
+   "die Zentimeter",
+   ""
+  ],
+  [
+   "werden",
+   "verb",
+   "Diego möchte Koch werden.",
+   "",
+   "wird, ist geworden"
+  ],
+  [
+   "außer Betrieb",
+   "expression",
+   "Der Automat ist außer Betrieb.",
+   "",
+   ""
+  ]
+ ],
+ "also": {
+  "15": [
+   "Gestern habe ich viel im Kurs gelernt",
+   "Gestern habe ich viel gelernt im Kurs"
+  ],
+  "16": [
+   "Mit dem Zug sind wir nach Bonn gefahren",
+   "Nach Bonn sind wir mit dem Zug gefahren",
+   "Wir sind nach Bonn mit dem Zug gefahren"
+  ],
+  "25": [
+   "Weil ich krank war, war ich zu Hause"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Gestern war ich im Büro, aber heute bin ich zu Hause.",
+   [
+    "zu Hause",
+    "im Büro",
+    "im Hotel"
+   ],
+   "im Büro"
+  ],
+  [
+   "choice",
+   [
+    "Wir hatten letzte Woche keinen Urlaub.",
+    "Wir waren letzte Woche keinen Urlaub.",
+    "Wir habten letzte Woche keinen Urlaub."
+   ],
+   "Wir hatten letzte Woche keinen Urlaub."
+  ],
+  [
+   "choice",
+   [
+    "Meine Kollegen war sehr nett.",
+    "Meine Kollegen wart sehr nett.",
+    "Meine Kollegen waren sehr nett."
+   ],
+   "Meine Kollegen waren sehr nett."
+  ],
+  [
+   "match",
+   [
+    [
+     "essen",
+     "ich habe gegessen"
+    ],
+    [
+     "sehen",
+     "ich habe gesehen"
+    ],
+    [
+     "trinken",
+     "ich habe getrunken"
+    ],
+    [
+     "gehen",
+     "ich bin gegangen"
+    ],
+    [
+     "bleiben",
+     "ich bin geblieben"
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Wo ___ du gestern Abend? (sein)",
+   "warst"
+  ],
+  [
+   "gap",
+   "Das Wetter ___ letzte Woche schlecht. (sein)",
+   "war"
+  ],
+  [
+   "gap",
+   "Ich ___ gestern leider keine Zeit. (haben)",
+   "hatte"
+  ],
+  [
+   "gap",
+   "Wie lange ___ ihr letztes Jahr Urlaub? (haben)",
+   "hattet"
+  ],
+  [
+   "choice",
+   [
+    "Oleh hat gestern nach Berlin gefahren.",
+    "Oleh ist gestern nach Berlin gefahren.",
+    "Oleh ist gefahren gestern nach Berlin."
+   ],
+   "Oleh ist gestern nach Berlin gefahren."
+  ],
+  [
+   "gap",
+   "Wir ___ am Sonntag lange geschlafen.",
+   "haben"
+  ],
+  [
+   "gap",
+   "Priya ___ letztes Jahr nach Deutschland gekommen.",
+   "ist"
+  ],
+  [
+   "gap",
+   "Was habt ihr in Hamburg ___ ? (machen)",
+   "gemacht"
+  ],
+  [
+   "gap",
+   "Ich habe heute noch kein Wasser ___ . (trinken)",
+   "getrunken"
+  ],
+  [
+   "listen",
+   "Vor drei Jahren sind wir nach Köln gekommen.",
+   "Vor drei Jahren sind wir nach Köln ___ .",
+   "gekommen"
+  ],
+  [
+   "order",
+   "Gestern habe ich im Kurs viel gelernt"
+  ],
+  [
+   "order",
+   "Wir sind mit dem Zug nach Bonn gefahren"
+  ],
+  [
+   "rewrite",
+   "Heute bin ich müde. → Gestern …",
+   "Gestern war ich müde."
+  ],
+  [
+   "rewrite",
+   "Heute kaufe ich Obst. → Gestern …",
+   "Gestern habe ich Obst gekauft."
+  ],
+  [
+   "choice",
+   [
+    "Ich war vor eine Woche beim Arzt.",
+    "Ich war eine Woche vor beim Arzt.",
+    "Ich war vor einer Woche beim Arzt."
+   ],
+   "Ich war vor einer Woche beim Arzt."
+  ],
+  [
+   "hear",
+   "Ein Doppelzimmer kostet 85 Euro und ein Einzelzimmer 58 Euro. Der Preis ist mit Frühstück.",
+   [
+    "85 Euro",
+    "58 Euro",
+    "50 Euro"
+   ],
+   "58 Euro"
+  ],
+  [
+   "hear",
+   "Achtung, eine Durchsage! Der Abflug nach Wien ist heute nicht um 14 Uhr, sondern um 16 Uhr 30.",
+   [
+    "um 14 Uhr",
+    "um 14 Uhr 30",
+    "um 16 Uhr 30"
+   ],
+   "um 16 Uhr 30"
+  ],
+  [
+   "listen",
+   "Haben Sie noch ein Einzelzimmer frei?",
+   "Haben Sie noch ein ___ frei?",
+   "Einzelzimmer"
+  ],
+  [
+   "choice",
+   [
+    "Kein Eingang",
+    "Eintritt frei",
+    "Heute geschlossen"
+   ],
+   "Eintritt frei"
+  ],
+  [
+   "gap",
+   "Entschuldigung, das Licht ___ nicht. (gehen)",
+   "geht"
+  ],
+  [
+   "order",
+   "Ich war zu Hause, weil ich krank war"
+  ],
+  [
+   "gap",
+   "Unser Zimmer ist ___ dritten Stock.",
+   "im"
+  ],
+  [
+   "gap",
+   "Ich brauche bitte ___ Schlüssel für Zimmer 12. (der)",
+   "den"
+  ],
+  [
+   "rewrite",
+   "Das Flugzeug fliegt um neun Uhr ab. → Wann …",
+   "Wann fliegt das Flugzeug ab?"
+  ],
+  [
+   "speak",
+   "Ich war letzte Woche in Hamburg."
+  ],
+  [
+   "speak",
+   "Wir haben gut gegessen und gut geschlafen."
+  ]
+ ]
+}

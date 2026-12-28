@@ -62,6 +62,8 @@ function GrammarTableRenderer({ table, sound }: { table: GrammarTable; sound?: (
         <table className="w-full text-sm border-collapse" dir="ltr">
           <thead>
             <tr>
+              {/* First column, so that it is never scrolled out of sight. */}
+              {sound && <th className="bg-gray-700 border-b border-white/20" />}
               {table.headers.map((h, i) => (
                 <th
                   key={i}
@@ -71,7 +73,6 @@ function GrammarTableRenderer({ table, sound }: { table: GrammarTable; sound?: (
                   {h}
                 </th>
               ))}
-              {sound && <th className="bg-gray-700 border-b border-white/20" />}
             </tr>
           </thead>
           <tbody>
@@ -80,17 +81,19 @@ function GrammarTableRenderer({ table, sound }: { table: GrammarTable; sound?: (
                 key={ri}
                 className={`${ri % 2 === 0 ? 'bg-white' : 'bg-gray-50'} ${row.highlight ? 'font-semibold bg-yellow-50' : ''}`}
               >
+                {sound && <td className="ps-2 py-1.5 border-b border-gray-100">{sound[ri] && <AudioButton text={sound[ri]!} size="sm" whole />}</td>}
                 {row.cells.map((cell, ci) => (
                   <td
                     key={ci}
                     className={`px-2 sm:px-4 py-2.5 text-center border-b border-gray-100 text-gray-800
                       ${ci === 0 ? 'font-semibold text-gray-600 bg-gray-50' : ''}
-                      ${row.highlight ? 'text-gray-900' : ''}`}
+                      ${row.highlight ? 'text-gray-900' : ''}
+                      ${/\p{L}{19}/u.test(cell) ? 'hyphens-auto [overflow-wrap:anywhere] min-w-24' : ''}`}
+                    lang={/\p{L}{19}/u.test(cell) ? 'de' : undefined}
                   >
                     <BidiText text={cell} />
                   </td>
                 ))}
-                {sound && <td className="px-2 py-1.5 border-b border-gray-100">{sound[ri] && <AudioButton text={sound[ri]!} size="sm" whole />}</td>}
               </tr>
             ))}
           </tbody>
@@ -649,7 +652,7 @@ export default function LessonClient({
                       <p className="font-semibold text-gray-900 mt-1.5 text-sm leading-relaxed">
                         <BidiText text={q.question} />
                       </p>
-                      {q.german && <p className="mt-2 text-base text-gray-900 text-start" dir="ltr">{q.german}</p>}
+                      {q.german && <p className="mt-2 text-base text-gray-900 text-start whitespace-pre-line" dir="ltr">{q.german}</p>}
                       {q.hint && !submitted && (
                         <p className="text-xs text-gray-400 mt-1"><BidiText text={q.hint} /></p>
                       )}
@@ -673,7 +676,7 @@ export default function LessonClient({
                           >
                             {submitted && isAns && <span className="ml-2">✓</span>}
                             {submitted && isSel && !isAns && <span className="ml-2">✗</span>}
-                            <span dir="ltr">{opt}</span>
+                            <span dir="ltr" className="whitespace-pre-line">{opt}</span>
                           </button>
                         )
                       })}
@@ -735,6 +738,7 @@ export default function LessonClient({
                     <div className="ms-10">
                       <SpeakingExercise
                         target={q.answer}
+                        also={q.also}
                         hint={q.hint}
                         onResult={(ok) => { if (!submitted) setSpoken((prev) => ({ ...prev, [q.id]: ok })) }}
                       />

@@ -89,7 +89,7 @@ const TOOLS3_PATHS = [
   '/tools/ausbildung-salary',
   ...TRAININGS.map((x) => `/tools/ausbildung-salary/${x.slug}`),
   '/tools/german-practice-test',
-  ...['b1', 'b2', 'dtz'].map((x) => `/tools/german-practice-test/${x}`),
+  ...['a1', 'a1-2', 'a1-3', 'b1', 'b2', 'dtz'].map((x) => `/tools/german-practice-test/${x}`),
   '/tools/driving-license-germany',
   '/tools/health-insurance-germany',
   '/tools/blue-card-salary-check',

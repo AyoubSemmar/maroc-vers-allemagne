@@ -12,12 +12,12 @@ import { EXAMS } from './exams'
 type Props = { params: Promise<{ locale: AppLocale }> }
 
 const META: L3<{ t: string; d: string }> = {
-  en: { t: 'Free German Practice Tests B1, B2, DTZ with Answers | GoGermany', d: 'Full German practice tests for B1, B2 and the DTZ with answers, reasons, listening and model letters. Free, online or as PDF, no sign-up.' },
+  en: { t: 'Free German Practice Tests A1, B1, B2, DTZ with Answers | GoGermany', d: 'Full German practice tests for A1, B1, B2 and the DTZ with answers, reasons, listening and model letters. Free, online or as PDF, no sign-up.' },
 }
 const S = {
   eyebrow: { en: 'German exams' } as L3,
   title: { en: 'German Practice Tests with Answers' } as L3,
-  sub: { en: 'Full tests in the format of the telc B1, telc B2 and DTZ exams. Free, without an account.' } as L3,
+  sub: { en: 'Full tests in the format of the A1 (Goethe, telc), telc B1, telc B2 and DTZ exams. Free, without an account.' } as L3,
 }
 const SEO = {
   heading: { en: 'How to use a practice test' } as L3,

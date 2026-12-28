@@ -1,0 +1,1100 @@
+{
+ "id": "a1-12",
+ "level": "A1",
+ "draft": true,
+ "titleDe": "Alles noch einmal: Wiederholung A1",
+ "dialogue": {
+  "titleDe": "Heute wiederholen wir",
+  "lines": [
+   [
+    "Frau Berger",
+    "Guten Morgen! Heute wiederholen wir alles. Was ist für Sie noch schwierig?"
+   ],
+   [
+    "Diego",
+    "Die Artikel. Heißt es „der Konto“ oder „das Konto“?"
+   ],
+   [
+    "Frau Berger",
+    "Das Konto. Und im Akkusativ?"
+   ],
+   [
+    "Diego",
+    "Auch „das Konto“. Nur „der“ ändert sich: „den“."
+   ],
+   [
+    "Frau Berger",
+    "Richtig! Und Sie, Herr Koval?"
+   ],
+   [
+    "Oleh",
+    "Die Verben mit zwei Teilen waren schwierig. Aber jetzt verstehe ich sie schon gut."
+   ],
+   [
+    "Priya",
+    "Wann bekommen wir das Ergebnis vom Test?"
+   ],
+   [
+    "Frau Berger",
+    "Am Freitag. Und zum Schluss spielen wir heute etwas. Eine Gruppe kann einen Kuchen gewinnen!"
+   ],
+   [
+    "Priya",
+    "Sehr gut, ich habe schon Hunger!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "die Artikel",
+     "die Verben",
+     "die Zahlen"
+    ],
+    "answer": "die Artikel"
+   },
+   {
+    "options": [
+     "heute",
+     "morgen",
+     "am Freitag"
+    ],
+    "answer": "am Freitag"
+   },
+   {
+    "options": [
+     "ein Buch",
+     "einen Kuchen",
+     "einen Kaffee"
+    ],
+    "answer": "einen Kuchen"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Wie heißen Sie?",
+      "Ich heiße Amina Haddad."
+     ],
+     [
+      "Woher kommen Sie?",
+      "Ich komme aus Marokko."
+     ],
+     [
+      "Wo wohnen Sie?",
+      "Ich wohne in Köln."
+     ],
+     [
+      "Wie alt sind Sie?",
+      "Ich bin 27 Jahre alt."
+     ],
+     [
+      "Welche Sprachen sprechen Sie?",
+      "Arabisch, Französisch und Deutsch."
+     ],
+     [
+      "Was sind Sie von Beruf?",
+      "Ich bin Azubi im Krankenhaus."
+     ],
+     [
+      "Sind Sie verheiratet?",
+      "Nein, ich bin ledig."
+     ]
+    ],
+    "say": [
+     "Wie heißen Sie? Ich heiße Amina Haddad.",
+     "Woher kommen Sie? Ich komme aus Marokko.",
+     "Wo wohnen Sie? Ich wohne in Köln.",
+     "Wie alt sind Sie? Ich bin 27 Jahre alt.",
+     "Welche Sprachen sprechen Sie? Arabisch, Französisch und Deutsch.",
+     "Was sind Sie von Beruf? Ich bin Azubi im Krankenhaus.",
+     "Sind Sie verheiratet? Nein, ich bin ledig."
+    ]
+   },
+   "examples": [
+    "Das ist Priya. Sie kommt aus Indien.",
+    "Oleh ist verheiratet und hat eine Tochter.",
+    "Diego ist 22 und möchte Koch werden."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich habe 34 Jahre.",
+      "Ich bin 34 Jahre alt.",
+      "Ich bin 34 Jahre."
+     ],
+     "answer": "Ich bin 34 Jahre alt."
+    },
+    {
+     "options": [
+      "Er kommt aus der Türkei.",
+      "Er kommt aus Türkei.",
+      "Er kommt aus die Türkei."
+     ],
+     "answer": "Er kommt aus der Türkei."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der / ein Schlüssel",
+      "den / einen Schlüssel",
+      "mit dem / einem Schlüssel"
+     ],
+     [
+      "das / ein Auto",
+      "das / ein Auto",
+      "mit dem / einem Auto"
+     ],
+     [
+      "die / eine Karte",
+      "die / eine Karte",
+      "mit der / einer Karte"
+     ],
+     [
+      "die Karten / Karten",
+      "die Karten / Karten",
+      ""
+     ]
+    ],
+    "say": [
+     "Das ist der Schlüssel. Ich brauche den Schlüssel. mit dem Schlüssel",
+     "Das ist das Auto. Ich brauche das Auto. mit dem Auto",
+     "Das ist die Karte. Ich brauche die Karte. mit der Karte",
+     "Das sind die Karten. Ich brauche die Karten."
+    ]
+   },
+   "examples": [
+    "Ich habe morgen einen Termin.",
+    "Meine Jacke liegt auf dem Stuhl.",
+    "Wir fahren mit der U-Bahn zur Arbeit.",
+    "In meiner Wohnung gibt es keinen Balkon."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich suche einen Stuhl.",
+      "Ich suche ein Stuhl.",
+      "Ich suche einem Stuhl."
+     ],
+     "answer": "Ich suche einen Stuhl."
+    },
+    {
+     "options": [
+      "die",
+      "dem",
+      "der"
+     ],
+     "show": "Ich fahre mit ___ S-Bahn.",
+     "answer": "der"
+    },
+    {
+     "options": [
+      "Das Handy liegt in die Tasche.",
+      "Das Handy liegt in der Tasche.",
+      "Das Handy liegt in dem Tasche."
+     ],
+     "answer": "Das Handy liegt in der Tasche."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "lernen",
+      "er lernt",
+      "Er lernt jeden Abend."
+     ],
+     [
+      "arbeiten",
+      "er arbeitet",
+      "Er arbeitet im Büro."
+     ],
+     [
+      "fahren",
+      "er fährt",
+      "Er fährt nach Bonn."
+     ],
+     [
+      "lesen",
+      "er liest",
+      "Er liest eine E-Mail."
+     ],
+     [
+      "aufstehen",
+      "er steht auf",
+      "Er steht um sechs auf."
+     ],
+     [
+      "müssen",
+      "er muss",
+      "Er muss heute arbeiten."
+     ],
+     [
+      "sein",
+      "er ist, er war",
+      "Gestern war er krank."
+     ],
+     [
+      "haben",
+      "er hat, er hatte",
+      "Er hatte keine Zeit."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Am Morgen nimmt Amina den Bus.",
+    "Sofia schläft noch.",
+    "Wir möchten am Samstag einkaufen.",
+    "Ruf mich bitte heute Abend an!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "sprecht",
+      "sprichst",
+      "spricht"
+     ],
+     "show": "Mein Bruder ___ drei Sprachen.",
+     "answer": "spricht"
+    },
+    {
+     "options": [
+      "Ich kann heute nicht mitkommen.",
+      "Ich kann heute nicht komme mit.",
+      "Ich kann nicht mitkommen heute."
+     ],
+     "answer": "Ich kann heute nicht mitkommen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Wann beginnt der Film?"
+     ],
+     [
+      "",
+      "Kommst du mit?"
+     ],
+     [
+      "",
+      "Kommst du nicht mit? – Doch!"
+     ],
+     [
+      "",
+      "Ich habe keinen Hunger."
+     ],
+     [
+      "",
+      "Ich arbeite heute nicht."
+     ],
+     [
+      "",
+      "Ich komme nicht heute, sondern morgen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Warum kommst du nicht?",
+    "Sprechen Sie Englisch?",
+    "Wir haben leider kein Zimmer frei.",
+    "Die Wohnung ist nicht teuer."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ja, zwei.",
+      "Doch, zwei.",
+      "Nein, zwei."
+     ],
+     "answer": "Doch, zwei."
+    },
+    {
+     "options": [
+      "Ich trinke nicht Kaffee.",
+      "Ich trinke keine Kaffee.",
+      "Ich trinke keinen Kaffee."
+     ],
+     "answer": "Ich trinke keinen Kaffee."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "um",
+      "",
+      "um halb neun"
+     ],
+     [
+      "am",
+      "",
+      "am Montag, am dritten Mai, am Abend"
+     ],
+     [
+      "im",
+      "",
+      "im Juli, im Winter"
+     ],
+     [
+      "seit",
+      "",
+      "seit einem Jahr"
+     ],
+     [
+      "vor",
+      "",
+      "vor einem Jahr"
+     ],
+     [
+      "aus",
+      "",
+      "aus Spanien, aus der Ukraine"
+     ],
+     [
+      "nach",
+      "",
+      "nach Berlin, nach Hause"
+     ],
+     [
+      "zu",
+      "",
+      "zum Arzt, zur Post"
+     ],
+     [
+      "in, an, auf",
+      "",
+      "im Büro, an der Tür, auf dem Tisch"
+     ],
+     [
+      "mit",
+      "",
+      "mit meiner Frau, mit dem Bus"
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Der Termin ist am Dienstag um zehn Uhr.",
+    "Im August fliegen wir nach Marokko.",
+    "Ich arbeite seit drei Monaten hier.",
+    "Ist Herr Keller zu Hause?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "am",
+      "im",
+      "um"
+     ],
+     "show": "Der Kurs beginnt ___ Viertel nach acht.",
+     "answer": "um"
+    },
+    {
+     "options": [
+      "Ich wohne seit zwei Jahren in Köln.",
+      "Ich wohne vor zwei Jahren in Köln.",
+      "Ich wohne ab zwei Jahren in Köln."
+     ],
+     "answer": "Ich wohne seit zwei Jahren in Köln."
+    },
+    {
+     "options": [
+      "nach Post",
+      "zur Post",
+      "zum Post"
+     ],
+     "answer": "zur Post"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Mach bitte das Licht an!"
+     ],
+     [
+      "",
+      "Machen Sie bitte das Licht an!"
+     ],
+     [
+      "",
+      "Können Sie bitte das Licht anmachen?"
+     ],
+     [
+      "",
+      "Ja, natürlich."
+     ],
+     [
+      "",
+      "Tut mir leid, das Licht ist kaputt."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Sprechen Sie bitte langsam!",
+    "Bring bitte Brot mit!",
+    "Kannst du mir kurz helfen?",
+    "Seien Sie bitte leise!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Mach das Fenster zu!",
+      "Sie machen das Fenster zu.",
+      "Können Sie bitte das Fenster zumachen?"
+     ],
+     "answer": "Können Sie bitte das Fenster zumachen?"
+    },
+    {
+     "options": [
+      "Lies bitte meine E-Mail!",
+      "Lese bitte meine E-Mail!",
+      "Liest bitte meine E-Mail!"
+     ],
+     "answer": "Lies bitte meine E-Mail!"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "aber",
+      "Ich bin müde, aber ich arbeite noch.",
+      ""
+     ],
+     [
+      "denn",
+      "Ich gehe schlafen, denn ich bin müde.",
+      ""
+     ],
+     [
+      "deshalb",
+      "Ich bin müde. Deshalb gehe ich schlafen.",
+      ""
+     ],
+     [
+      "weil",
+      "Ich gehe schlafen, weil ich müde bin.",
+      ""
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich kann nicht kommen, weil ich arbeiten muss.",
+    "Es regnet, deshalb bleiben wir hier.",
+    "Lieber Jonas, vielen Dank für deine Hilfe!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich nehme den Bus, weil mein Auto ist kaputt.",
+      "Ich nehme den Bus, weil mein Auto kaputt ist.",
+      "Ich nehme den Bus, weil ist mein Auto kaputt."
+     ],
+     "answer": "Ich nehme den Bus, weil mein Auto kaputt ist."
+    },
+    {
+     "options": [
+      "Deshalb",
+      "Weil",
+      "Denn"
+     ],
+     "show": "Mein Kind hat Fieber. ___ rufe ich den Arzt an.",
+     "answer": "Deshalb"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "mail",
+   "titleDe": "Eine E-Mail von der Versicherung",
+   "de": "Sehr geehrter Herr Koval,\nvielen Dank für Ihre Anmeldung. Sie bekommen Ihre Karte in zwei Wochen mit der Post. Bitte überweisen Sie 45,50 Euro bis zum 31. März auf unser Konto.\nHaben Sie Fragen? Dann rufen Sie uns von Montag bis Freitag von 8 bis 16 Uhr an. Am Wochenende können Sie auf den Anrufbeantworter sprechen.\nMit freundlichen Grüßen\nIhre Versicherung",
+   "checks": [
+    {
+     "options": [
+      "Geld überweisen",
+      "die Karte abholen",
+      "ein Formular schicken"
+     ],
+     "answer": "Geld überweisen"
+    },
+    {
+     "options": [
+      "zwei Wochen",
+      "bis Freitag",
+      "bis zum 31. März"
+     ],
+     "answer": "bis zum 31. März"
+    },
+    {
+     "options": [
+      "Er kann im Büro anrufen.",
+      "Er kann auf den Anrufbeantworter sprechen.",
+      "Er kann ins Büro kommen."
+     ],
+     "answer": "Er kann auf den Anrufbeantworter sprechen."
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Ein Zettel in der Küche",
+   "de": "Lieber Oleh,\nich bin mit Sofia beim Arzt, weil sie heute Morgen Fieber hatte. Um eins sind wir zurück. Kannst du bitte Brot und sechs Eier kaufen? Wir haben auch kein Obst mehr. Das Auto steht hinter dem Haus. Der Schlüssel liegt auf dem Kühlschrank.\nBis später!\nIryna",
+   "checks": [
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Um ein Uhr sind Iryna und Sofia zu Hause.",
+     "answer": "Richtig"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Es gibt noch Obst.",
+     "answer": "Falsch"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Der Schlüssel liegt im Kühlschrank.",
+     "answer": "Falsch"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich bin 30 Jahre.",
+   "Ich bin 30 Jahre alt."
+  ],
+  [
+   "Ich habe morgen ein Termin.",
+   "Ich habe morgen einen Termin."
+  ],
+  [
+   "Er fahrt mit dem Bus.",
+   "Er fährt mit dem Bus."
+  ],
+  [
+   "Ich aufstehe um sechs.",
+   "Ich stehe um sechs auf."
+  ],
+  [
+   "Ich habe nicht Zeit.",
+   "Ich habe keine Zeit."
+  ],
+  [
+   "Ich fahre zu Berlin.",
+   "Ich fahre nach Berlin."
+  ],
+  [
+   "Können Sie helfen mir?",
+   "Können Sie mir helfen?"
+  ]
+ ],
+ "cloze": {
+  "text": "Ich heiße Priya und komme {0} Indien. Seit einem Jahr wohne ich mit {1} Mann in Köln. Unsere Wohnung liegt {2} dritten Stock. Am Morgen {3} ich um sieben Uhr auf. Dann fahre ich {4} dem Bus zum Kurs. Ich lerne viel, {5} ich hier arbeiten möchte. Gestern {6} ich leider krank. Aber heute geht es mir schon besser.",
+  "gaps": [
+   [
+    [
+     "von",
+     "aus",
+     "in"
+    ],
+    "aus"
+   ],
+   [
+    [
+     "mein",
+     "meinen",
+     "meinem"
+    ],
+    "meinem"
+   ],
+   [
+    [
+     "im",
+     "am",
+     "um"
+    ],
+    "im"
+   ],
+   [
+    [
+     "aufstehe",
+     "steht",
+     "stehe"
+    ],
+    "stehe"
+   ],
+   [
+    [
+     "mit",
+     "bei",
+     "zu"
+    ],
+    "mit"
+   ],
+   [
+    [
+     "denn",
+     "weil",
+     "deshalb"
+    ],
+    "weil"
+   ],
+   [
+    [
+     "bin",
+     "hatte",
+     "war"
+    ],
+    "war"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 35,
+  "max": 55,
+  "starts": [
+   [
+    "Woher kommen Sie und wo wohnen Sie?",
+    "Ich komme aus Kolumbien und wohne in Köln."
+   ],
+   [
+    "Was essen und trinken Sie zum Frühstück?",
+    "Ich esse ein Brötchen mit Käse und trinke einen Tee."
+   ],
+   [
+    "Wie kommen Sie zum Kurs?",
+    "Ich fahre mit der Straßenbahn."
+   ],
+   [
+    "Was müssen Sie heute noch machen?",
+    "Ich muss einkaufen und meine Mutter anrufen."
+   ],
+   [
+    "Wo waren Sie am Wochenende?",
+    "Ich war zu Hause, weil ich müde war."
+   ]
+  ],
+  "model": "Sehr geehrter Herr Brandt,\nmein Name ist Diego Rojas. Ich komme aus Kolumbien und wohne seit einem Jahr in Köln. Ich lerne Deutsch, weil ich Koch werden möchte. Im Mai möchte ich den A2-Kurs machen. Wann beginnt der Kurs? Brauche ich ein Buch?\nMit freundlichen Grüßen\nDiego Rojas"
+ },
+ "words": [
+  [
+   "schon",
+   "adverb",
+   "Es ist schon spät.",
+   "",
+   ""
+  ],
+  [
+   "schwierig",
+   "adjective",
+   "Die Aufgabe ist schwierig.",
+   "",
+   ""
+  ],
+  [
+   "wahr",
+   "adjective",
+   "Das ist nicht wahr!",
+   "",
+   ""
+  ],
+  [
+   "der Schluss",
+   "noun",
+   "Zum Schluss lesen wir den Text noch einmal.",
+   "die Schlüsse",
+   ""
+  ],
+  [
+   "das Ergebnis",
+   "noun",
+   "Das Ergebnis kommt in zwei Wochen.",
+   "die Ergebnisse",
+   ""
+  ],
+  [
+   "gewinnen",
+   "verb",
+   "Unsere Gruppe möchte gewinnen.",
+   "",
+   "hat gewonnen"
+  ],
+  [
+   "(sich) ändern",
+   "verb",
+   "Die Adresse ändert sich im Mai.",
+   "",
+   "hat sich geändert"
+  ],
+  [
+   "das Konto",
+   "noun",
+   "Ich habe ein Konto bei der Bank.",
+   "die Konten",
+   ""
+  ],
+  [
+   "überweisen",
+   "verb",
+   "Wir überweisen die Miete am ersten Mai.",
+   "",
+   "hat überwiesen"
+  ],
+  [
+   "die Versicherung",
+   "noun",
+   "Haben Sie eine Versicherung für das Auto?",
+   "die Versicherungen",
+   ""
+  ],
+  [
+   "der Anrufbeantworter",
+   "noun",
+   "Sprechen Sie bitte auf den Anrufbeantworter.",
+   "die Anrufbeantworter",
+   ""
+  ],
+  [
+   "das Gewicht",
+   "noun",
+   "Wie viel Kilo sind es? Ich brauche das Gewicht.",
+   "",
+   ""
+  ],
+  [
+   "die Wiederholung",
+   "noun",
+   "Eine Wiederholung hilft vor der Prüfung.",
+   "die Wiederholungen",
+   ""
+  ]
+ ],
+ "also": {
+  "28": [
+   "Warten Sie bitte hier",
+   "Warten Sie, bitte!"
+  ],
+  "32": [
+   "Haben Sie noch heute einen Termin frei",
+   "Haben Sie noch einen Termin frei heute"
+  ],
+  "33": [
+   "Weil ich keine Zeit habe, kann ich nicht mitkommen"
+  ],
+  "34": [
+   "Bitte wie komme ich zum Bahnhof",
+   "Wie komme ich zum Bahnhof bitte"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Ich wohne in der Gartenstraße siebenundsechzig.",
+   [
+    "67",
+    "76",
+    "60"
+   ],
+   "67"
+  ],
+  [
+   "hear",
+   "Der Deutschkurs beginnt um halb neun.",
+   [
+    "9:30",
+    "8:30",
+    "9:00"
+   ],
+   "8:30"
+  ],
+  [
+   "hear",
+   "Das macht zusammen dreizehn Euro fünfzig, bitte.",
+   [
+    "30,50 €",
+    "15,30 €",
+    "13,50 €"
+   ],
+   "13,50 €"
+  ],
+  [
+   "choice",
+   [
+    "Meine Frau kommt aus der Ukraine.",
+    "Meine Frau kommt aus Ukraine.",
+    "Meine Frau kommt aus die Ukraine."
+   ],
+   "Meine Frau kommt aus der Ukraine."
+  ],
+  [
+   "choice",
+   [
+    "Im Kurs sind acht Mannen und zwölf Frauen.",
+    "Im Kurs sind acht Männer und zwölf Frauen.",
+    "Im Kurs sind acht Männer und zwölf Fraue."
+   ],
+   "Im Kurs sind acht Männer und zwölf Frauen."
+  ],
+  [
+   "choice",
+   [
+    "Die Brille liegt unter die Zeitung.",
+    "Die Brille liegt unter dem Zeitung.",
+    "Die Brille liegt unter der Zeitung."
+   ],
+   "Die Brille liegt unter der Zeitung."
+  ],
+  [
+   "match",
+   [
+    [
+     "um",
+     "halb acht"
+    ],
+    [
+     "am",
+     "Dienstag"
+    ],
+    [
+     "im",
+     "Winter"
+    ],
+    [
+     "aus",
+     "der Türkei"
+    ],
+    [
+     "zum",
+     "Arzt"
+    ]
+   ]
+  ],
+  [
+   "match",
+   [
+    [
+     "Wie geht es Ihnen?",
+     "Danke, gut. Und Ihnen?"
+    ],
+    [
+     "Wie spät ist es?",
+     "Halb drei."
+    ],
+    [
+     "Wo wohnen Sie?",
+     "In Bonn."
+    ],
+    [
+     "Haben Sie keine Kinder?",
+     "Doch, einen Sohn."
+    ],
+    [
+     "Was kostet das?",
+     "12 Euro 50."
+    ]
+   ]
+  ],
+  [
+   "match",
+   [
+    [
+     "schwierig",
+     "einfach"
+    ],
+    [
+     "wahr",
+     "falsch"
+    ],
+    [
+     "der Anfang",
+     "der Schluss"
+    ],
+    [
+     "teuer",
+     "billig"
+    ],
+    [
+     "früh",
+     "spät"
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Ich suche ___ Kugelschreiber. (ein)",
+   "einen"
+  ],
+  [
+   "gap",
+   "Wir fahren mit ___ Straßenbahn. (die)",
+   "der"
+  ],
+  [
+   "gap",
+   "Oleh und ___ Frau haben eine Tochter. (sein)",
+   "seine"
+  ],
+  [
+   "gap",
+   "Priya ___ gern Bücher. (lesen)",
+   "liest"
+  ],
+  [
+   "gap",
+   "Der Film ___ um acht Uhr an. (anfangen)",
+   "fängt"
+  ],
+  [
+   "gap",
+   "Man ___ hier nicht rauchen. Das ist verboten. (dürfen)",
+   "darf"
+  ],
+  [
+   "gap",
+   "Priya ist Vegetarierin. Sie isst ___ Fleisch.",
+   "kein"
+  ],
+  [
+   "gap",
+   "Heute ist der ___ Juni. (3.)",
+   "dritte"
+  ],
+  [
+   "gap",
+   "Die Blumen sind für ___ . (du)",
+   "dich"
+  ],
+  [
+   "gap",
+   "___ tut der Bauch weh. (ich)",
+   "Mir"
+  ],
+  [
+   "hear",
+   "Trinkst du keinen Kaffee?",
+   [
+    "Ja, gern!",
+    "Doch, gern!",
+    "Nein, gern!"
+   ],
+   "Doch, gern!"
+  ],
+  [
+   "listen",
+   "Können Sie das bitte buchstabieren?",
+   "Können Sie das bitte ___ ?",
+   "buchstabieren"
+  ],
+  [
+   "listen",
+   "Bitte überweisen Sie das Geld auf mein Konto.",
+   "Bitte überweisen Sie das Geld auf mein ___ .",
+   "Konto"
+  ],
+  [
+   "choice",
+   [
+    "Kannst du bitte die Heizung anmachen?",
+    "Kannst du bitte anmachen die Heizung?",
+    "Kannst du bitte die Heizung anmachst?"
+   ],
+   "Kannst du bitte die Heizung anmachen?"
+  ],
+  [
+   "choice",
+   [
+    "Ich habe Fieber, deshalb ich gehe zum Arzt.",
+    "Ich habe Fieber, deshalb gehe ich zum Arzt.",
+    "Ich habe Fieber, deshalb zum Arzt gehe ich."
+   ],
+   "Ich habe Fieber, deshalb gehe ich zum Arzt."
+  ],
+  [
+   "rewrite",
+   "Ich stehe um sechs Uhr auf. → Amina …",
+   "Amina steht um sechs Uhr auf."
+  ],
+  [
+   "rewrite",
+   "Ich nehme den Bus. → Heute …",
+   "Heute nehme ich den Bus."
+  ],
+  [
+   "rewrite",
+   "Sie kommt aus Indien. → Woher …",
+   "Woher kommt sie?"
+  ],
+  [
+   "rewrite",
+   "Können Sie bitte warten? → Warten …",
+   "Warten Sie bitte!"
+  ],
+  [
+   "rewrite",
+   "Heute habe ich keine Zeit. → Gestern …",
+   "Gestern hatte ich keine Zeit."
+  ],
+  [
+   "hear",
+   "Guten Tag, hier ist der Anrufbeantworter von Doktor Klein. Die Praxis ist heute geschlossen. Bitte rufen Sie morgen ab acht Uhr an.",
+   [
+    "Sie rufen heute um acht Uhr an.",
+    "Sie gehen jetzt zur Praxis.",
+    "Sie rufen morgen an."
+   ],
+   "Sie rufen morgen an."
+  ],
+  [
+   "order",
+   "Am Montag muss ich früh aufstehen"
+  ],
+  [
+   "order",
+   "Haben Sie heute noch einen Termin frei"
+  ],
+  [
+   "order",
+   "Ich kann nicht mitkommen, weil ich keine Zeit habe"
+  ],
+  [
+   "order",
+   "Wie komme ich bitte zum Bahnhof"
+  ],
+  [
+   "speak",
+   "Ich möchte bitte einen Termin machen."
+  ],
+  [
+   "speak",
+   "Entschuldigung, können Sie das bitte noch einmal sagen?"
+  ]
+ ]
+}

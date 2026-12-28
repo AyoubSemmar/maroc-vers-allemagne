@@ -8,6 +8,8 @@ import Icon from '@/components/ui/Icon'
 
 interface Props {
   target: string
+  /** Also right, for example "26" when the phone writes digits. */
+  also?: string[]
   hint?: string
   onResult?: (success: boolean) => void
 }
@@ -23,7 +25,7 @@ type State =
   | 'no-mic'          // permission denied or no microphone
   | 'no-speech'       // user stayed silent
 
-export default function SpeakingExercise({ target, hint, onResult }: Props) {
+export default function SpeakingExercise({ target, also = [], hint, onResult }: Props) {
   const t = useTranslations('learnGerman.speaking')
   const [state, setState] = useState<State>('idle')
   const stateRef = useRef<State>('idle')               // ← read inside async callbacks
@@ -85,14 +87,13 @@ export default function SpeakingExercise({ target, hint, onResult }: Props) {
           alts.push(String(resultSet[i].transcript || '').toLowerCase().trim())
         }
       }
-      const tgt = norm(target)
-      const matched = alts.map(norm).some(r => {
+      const matched = [target, ...also].map(norm).some(tgt => alts.map(norm).some(r => {
         if (!r) return false
         // One word out of a long sentence is not enough.
         if (r.includes(tgt) || (tgt.includes(r) && r.length >= tgt.length * 0.7)) return true
         // Allow up to 25% Levenshtein distance for forgiving comparison.
         return levenshtein(r, tgt) <= Math.floor(tgt.length * 0.25)
-      })
+      }))
       setTranscript(alts[0] || '')
       setState(matched ? 'success' : 'retry')
       onResult?.(matched)

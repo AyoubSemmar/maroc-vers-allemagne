@@ -1,0 +1,1124 @@
+{
+ "id": "a1-17",
+ "level": "A1",
+ "draft": true,
+ "titleDe": "und, aber, weil: Nachrichten schreiben",
+ "dialogue": {
+  "titleDe": "Eine Nachricht an Frau Berger",
+  "lines": [
+   [
+    "Oleh",
+    "Priya, kannst du mir kurz helfen? Ich schreibe eine Nachricht an Frau Berger."
+   ],
+   [
+    "Priya",
+    "Ja, gern. Was möchtest du schreiben?"
+   ],
+   [
+    "Oleh",
+    "Ich kann morgen nicht kommen, weil Sofia krank ist."
+   ],
+   [
+    "Priya",
+    "Dann schreib zuerst „Liebe Frau Berger“ und danach ein Komma."
+   ],
+   [
+    "Oleh",
+    "Ich möchte zu Hause lernen, aber ich habe die Hausaufgaben nicht."
+   ],
+   [
+    "Priya",
+    "Kein Problem. Frag sie einfach: Können Sie mir bitte die Hausaufgaben schicken?"
+   ],
+   [
+    "Oleh",
+    "Gut. Und was schreibe ich am Ende?"
+   ],
+   [
+    "Priya",
+    "„Viele Grüße“ und dann deinen Namen."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Er ist krank.",
+     "Seine Tochter ist krank.",
+     "Er muss arbeiten."
+    ],
+    "answer": "Seine Tochter ist krank."
+   },
+   {
+    "options": [
+     "die Hausaufgaben",
+     "einen Termin",
+     "ihren Namen"
+    ],
+    "answer": "die Hausaufgaben"
+   },
+   {
+    "options": [
+     "Liebe Frau Berger",
+     "Kein Problem",
+     "Viele Grüße"
+    ],
+    "answer": "Viele Grüße"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich koche",
+      "und",
+      "mein Mann",
+      "putzt",
+      "das Bad"
+     ],
+     [
+      "Ich habe Hunger,",
+      "aber",
+      "ich",
+      "habe",
+      "keine Zeit"
+     ],
+     [
+      "Wir kochen heute",
+      "oder",
+      "wir",
+      "bestellen",
+      "etwas"
+     ]
+    ]
+   },
+   "examples": [
+    "Ich wohne in Köln und arbeite im Krankenhaus.",
+    "Die Wohnung ist klein, aber sie ist sehr hell.",
+    "Trinkst du Tee oder möchtest du Kaffee?",
+    "Ich fahre nach Berlin und meine Frau bleibt zu Hause."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich lerne viel, aber lerne ich langsam.",
+      "Ich lerne viel, aber langsam ich lerne.",
+      "Ich lerne viel, aber ich lerne langsam."
+     ],
+     "answer": "Ich lerne viel, aber ich lerne langsam."
+    },
+    {
+     "options": [
+      "Das Zimmer ist schön, aber teuer.",
+      "Das Zimmer ist schön, und groß.",
+      "Möchtest du Tee, oder Kaffee?"
+     ],
+     "answer": "Das Zimmer ist schön, aber teuer."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich bleibe zu Hause,",
+      "denn",
+      "ich bin krank"
+     ],
+     [
+      "Ich komme nicht am Montag,",
+      "sondern",
+      "am Dienstag"
+     ],
+     [
+      "Die Wohnung ist nicht groß,",
+      "aber",
+      "schön"
+     ]
+    ]
+   },
+   "examples": [
+    "Ich lerne Deutsch, denn ich möchte hier arbeiten.",
+    "Wir fahren nicht mit dem Auto, sondern mit dem Zug.",
+    "Er ist kein Lehrer, sondern Arzt.",
+    "Der Kurs ist nicht billig, aber sehr gut."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Oleh ist kein Koch, aber Fahrer.",
+      "Oleh ist kein Koch, sondern Fahrer.",
+      "Oleh ist kein Koch, denn Fahrer."
+     ],
+     "answer": "Oleh ist kein Koch, sondern Fahrer."
+    },
+    {
+     "options": [
+      "denn",
+      "oder",
+      "sondern"
+     ],
+     "show": "Ich gehe zum Arzt, ___ ich habe Fieber.",
+     "answer": "denn"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Sofia ist krank.",
+      "Deshalb",
+      "bleibe",
+      "ich",
+      "zu Hause"
+     ],
+     [
+      "Zuerst koche ich.",
+      "Dann",
+      "essen",
+      "wir",
+      "zusammen"
+     ],
+     [
+      "Ich arbeite bis vier.",
+      "Danach",
+      "kaufe",
+      "ich",
+      "ein"
+     ]
+    ]
+   },
+   "examples": [
+    "Der Zug hat Verspätung. Deshalb komme ich später.",
+    "Ich rufe zuerst an, dann schreibe ich eine E-Mail.",
+    "Wir gehen zum Arzt. Danach gehen wir zur Apotheke."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Es ist kalt. Deshalb ich mache die Heizung an.",
+      "Es ist kalt. Deshalb mache die Heizung ich an.",
+      "Es ist kalt. Deshalb mache ich die Heizung an."
+     ],
+     "answer": "Es ist kalt. Deshalb mache ich die Heizung an."
+    },
+    {
+     "options": [
+      "Danach trinke ich Kaffee.",
+      "Danach ich trinke Kaffee.",
+      "Danach ich Kaffee trinke."
+     ],
+     "show": "Ich dusche zuerst. ___",
+     "answer": "Danach trinke ich Kaffee."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich komme nicht,",
+      "weil",
+      "ich",
+      "krank",
+      "bin"
+     ],
+     [
+      "Sie lernt Deutsch,",
+      "weil",
+      "sie",
+      "in Köln",
+      "wohnt"
+     ],
+     [
+      "Er hat keine Zeit,",
+      "weil",
+      "er",
+      "heute arbeiten",
+      "muss"
+     ],
+     [
+      "Wir gehen jetzt,",
+      "weil",
+      "der Zug",
+      "um acht",
+      "abfährt"
+     ]
+    ]
+   },
+   "examples": [
+    "Ich rufe an, weil ich einen Termin brauche.",
+    "Sie ist müde, weil sie immer sehr früh aufsteht.",
+    "Wir können nicht kommen, weil wir arbeiten müssen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich trinke Wasser, weil ich Durst habe.",
+      "Ich trinke Wasser, weil ich habe Durst.",
+      "Ich trinke Wasser, weil habe ich Durst."
+     ],
+     "answer": "Ich trinke Wasser, weil ich Durst habe."
+    },
+    {
+     "options": [
+      "muss lernen",
+      "lernen muss",
+      "muss zu lernen"
+     ],
+     "show": "Ich bleibe hier, weil ich ___ .",
+     "answer": "lernen muss"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Hallo Jonas, / Liebe Amina, / Lieber Jonas,",
+      "Viele Grüße / Liebe Grüße"
+     ],
+     [
+      "",
+      "Liebe Frau Berger, / Lieber Herr Keller,",
+      "Viele Grüße"
+     ],
+     [
+      "",
+      "Sehr geehrte Frau Weiß, / Sehr geehrter Herr Keller,",
+      "Mit freundlichen Grüßen"
+     ],
+     [
+      "",
+      "Sehr geehrte Damen und Herren,",
+      "Mit freundlichen Grüßen"
+     ]
+    ],
+    "say": [
+     "Hallo Jonas! Liebe Amina! Lieber Jonas! Viele Grüße! Liebe Grüße!",
+     "Liebe Frau Berger! Lieber Herr Keller! Viele Grüße!",
+     "Sehr geehrte Frau Weiß! Sehr geehrter Herr Keller! Mit freundlichen Grüßen!",
+     "Sehr geehrte Damen und Herren! Mit freundlichen Grüßen!"
+    ]
+   },
+   "examples": [
+    "Lieber Jonas, vielen Dank für deine Nachricht!",
+    "Sehr geehrte Frau Weiß, ich habe eine Frage.",
+    "Sehr geehrte Damen und Herren, mein Name ist Amina Haddad."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Liebe Frau und Herr,",
+      "Sehr geehrte Damen und Herren,",
+      "Hallo Schule,"
+     ],
+     "answer": "Sehr geehrte Damen und Herren,"
+    },
+    {
+     "options": [
+      "Lieber Herr Keller,\nMeine Heizung ist kaputt.",
+      "Liebe Herr Keller,\nmeine Heizung ist kaputt.",
+      "Lieber Herr Keller,\nmeine Heizung ist kaputt."
+     ],
+     "answer": "Lieber Herr Keller,\nmeine Heizung ist kaputt."
+    },
+    {
+     "options": [
+      "Mit freundlichen Grüßen",
+      "Tschüss und bis bald",
+      "Mit freundliche Grüße"
+     ],
+     "answer": "Mit freundlichen Grüßen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Ich schreibe Ihnen, weil ich eine Frage habe."
+     ],
+     [
+      "",
+      "Leider muss ich den Termin absagen."
+     ],
+     [
+      "",
+      "Wann beginnt der Kurs und was kostet er?"
+     ],
+     [
+      "",
+      "Können Sie mir bitte die Rechnung schicken?"
+     ],
+     [
+      "",
+      "Geht es auch am Freitag um zehn Uhr?"
+     ],
+     [
+      "",
+      "Vielen Dank für Ihre Hilfe!"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich kann am Dienstag leider nicht kommen.",
+    "Kannst du mir bitte die Adresse schicken?",
+    "Hast du am Samstag Zeit?",
+    "Bitte antworten Sie mir bis Montag."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Kannst du mir einen Termin geben?",
+      "Können Sie mir bitte einen Termin geben?",
+      "Du gibst mir bitte einen Termin."
+     ],
+     "answer": "Können Sie mir bitte einen Termin geben?"
+    },
+    {
+     "options": [
+      "Geht es auch am Mittwoch?",
+      "Leider muss ich den Termin absagen.",
+      "Vielen Dank für die Einladung!"
+     ],
+     "answer": "Geht es auch am Mittwoch?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "☀️",
+      "Die Sonne scheint. Es ist warm."
+     ],
+     [
+      "🌧️",
+      "Es regnet. Der Regen ist kalt."
+     ],
+     [
+      "❄️",
+      "Es schneit. Der Schnee ist schön."
+     ],
+     [
+      "🌡️ 25 °C",
+      "Es sind 25 Grad."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Wie ist das Wetter in Hamburg?",
+    "Heute regnet es, aber morgen scheint die Sonne.",
+    "Viele Grüße aus dem Urlaub! Es sind 30 Grad."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Er ist 18 Grad.",
+      "Ich bin 18 Grad.",
+      "Es sind 18 Grad."
+     ],
+     "answer": "Es sind 18 Grad."
+    },
+    {
+     "options": [
+      "Es regnet.",
+      "Der Regen regnet.",
+      "Er regnet."
+     ],
+     "answer": "Es regnet."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "mail",
+   "titleDe": "Antwort auf eine Einladung",
+   "de": "Lieber Jonas,\nvielen Dank für deine Einladung! Ich komme gern mit zum See, aber ich kann nicht um neun Uhr da sein, weil ich bis zehn arbeite. Geht es auch um elf? Ich bringe einen Salat und Wasser mit.\nViele Grüße\nAmina",
+   "checks": [
+    {
+     "options": [
+      "Nein, sie hat keine Zeit.",
+      "Ja, aber nicht um neun Uhr.",
+      "Ja, sie kommt um neun Uhr."
+     ],
+     "answer": "Ja, aber nicht um neun Uhr."
+    },
+    {
+     "options": [
+      "Es steht nach dem Komma.",
+      "Es ist ein Name.",
+      "Es ist ein Fehler."
+     ],
+     "answer": "Es steht nach dem Komma."
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Frage an die Sprachschule",
+   "de": "Sehr geehrte Damen und Herren,\nich möchte im August einen Deutschkurs machen. Ich arbeite am Vormittag, deshalb suche ich einen Kurs am Abend. Wann beginnt der Kurs und was kostet er? Können Sie mir bitte auch das Formular für die Anmeldung schicken?\nVielen Dank für Ihre Hilfe!\nMit freundlichen Grüßen\nDiego Rojas",
+   "checks": [
+    {
+     "options": [
+      "Er arbeitet am Vormittag.",
+      "Der Kurs am Abend ist billig.",
+      "Er arbeitet am Abend."
+     ],
+     "answer": "Er arbeitet am Vormittag."
+    },
+    {
+     "options": [
+      "ein Buch",
+      "die Rechnung",
+      "ein Formular"
+     ],
+     "answer": "ein Formular"
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Eine Nachricht mit Fehlern",
+   "de": "Liebe Herr Keller,\nIch wohne im zweiten Stock. Ich schreibe Ihnen, weil meine Heizung ist kaputt. Deshalb es ist in der Küche sehr kalt. Kannst du bitte am Freitag kommen?\nMit freundliche Grüße\nOmar Said",
+   "checks": [
+    {
+     "options": [
+      "Lieber Herr Keller,\nIch wohne im zweiten Stock.",
+      "Lieber Herr Keller,\nich wohne im zweiten Stock.",
+      "Liebe Herr Keller,\nich wohne im zweiten Stock."
+     ],
+     "answer": "Lieber Herr Keller,\nich wohne im zweiten Stock."
+    },
+    {
+     "options": [
+      "…, weil ist meine Heizung kaputt.",
+      "…, weil kaputt meine Heizung ist.",
+      "…, weil meine Heizung kaputt ist."
+     ],
+     "answer": "…, weil meine Heizung kaputt ist."
+    },
+    {
+     "options": [
+      "Deshalb ist es in der Küche sehr kalt.",
+      "Deshalb in der Küche ist es sehr kalt.",
+      "Deshalb es in der Küche sehr kalt ist."
+     ],
+     "answer": "Deshalb ist es in der Küche sehr kalt."
+    },
+    {
+     "options": [
+      "Kannst Sie bitte am Freitag kommen?",
+      "Können Sie bitte am Freitag kommen?",
+      "Können du bitte am Freitag kommen?"
+     ],
+     "answer": "Können Sie bitte am Freitag kommen?"
+    },
+    {
+     "options": [
+      "Mit freundlichen Grüßen",
+      "Mit freundlichen Grüße",
+      "Freundliche Grüßen"
+     ],
+     "answer": "Mit freundlichen Grüßen"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich komme nicht, weil ich bin krank.",
+   "Ich komme nicht, weil ich krank bin."
+  ],
+  [
+   "Deshalb ich bleibe zu Hause.",
+   "Deshalb bleibe ich zu Hause."
+  ],
+  [
+   "Ich komme nicht am Montag, aber am Dienstag.",
+   "Ich komme nicht am Montag, sondern am Dienstag."
+  ],
+  [
+   "Liebe Herr Keller, …",
+   "Lieber Herr Keller, …"
+  ],
+  [
+   "Liebe Amina, Ich habe eine Frage.",
+   "Liebe Amina, ich habe eine Frage."
+  ],
+  [
+   "Mit freundliche Grüße",
+   "Mit freundlichen Grüßen"
+  ],
+  [
+   "Sehr geehrte Frau Weiß, kannst du mir helfen?",
+   "Sehr geehrte Frau Weiß, können Sie mir helfen?"
+  ]
+ ],
+ "cloze": {
+  "text": "Sehr {0} Frau Lang,\nSofia kann heute nicht zur Schule kommen, {1} sie Fieber hat. Wir gehen um elf Uhr zum Arzt. {2} rufe ich Sie an. Sofia möchte zu Hause lernen, {3} sie hat ihr Buch nicht hier. Es ist nicht in ihrer Tasche, {4} in der Klasse. Kann ich es heute Nachmittag abholen?\nMit freundlichen {5}\nIryna Koval",
+  "gaps": [
+   [
+    [
+     "geehrter",
+     "geehrte",
+     "geehrten"
+    ],
+    "geehrte"
+   ],
+   [
+    [
+     "denn",
+     "deshalb",
+     "weil"
+    ],
+    "weil"
+   ],
+   [
+    [
+     "Danach",
+     "Weil",
+     "Denn"
+    ],
+    "Danach"
+   ],
+   [
+    [
+     "sondern",
+     "aber",
+     "weil"
+    ],
+    "aber"
+   ],
+   [
+    [
+     "sondern",
+     "denn",
+     "deshalb"
+    ],
+    "sondern"
+   ],
+   [
+    [
+     "Grüße",
+     "Gruß",
+     "Grüßen"
+    ],
+    "Grüßen"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 45,
+  "starts": [
+   [
+    "Ich lerne Deutsch, weil …",
+    "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte."
+   ],
+   [
+    "Ich möchte mitkommen, aber …",
+    "Ich möchte mitkommen, aber ich habe heute keine Zeit."
+   ],
+   [
+    "Ich bin sehr müde. Deshalb …",
+    "Ich bin sehr müde. Deshalb gehe ich jetzt schlafen."
+   ],
+   [
+    "Ich mache nicht im Sommer Urlaub, sondern …",
+    "Ich mache nicht im Sommer Urlaub, sondern im Herbst."
+   ],
+   [
+    "Sehr geehrte Damen und Herren, …",
+    "Sehr geehrte Damen und Herren, ich brauche bitte Informationen über den Kurs."
+   ]
+  ],
+  "model": "Sehr geehrte Damen und Herren,\nich habe am Dienstag um 9 Uhr einen Termin. Leider muss ich den Termin absagen, weil ich arbeiten muss. Haben Sie am Mittwoch oder am Donnerstag einen Termin frei?\nMit freundlichen Grüßen\nPriya Nair"
+ },
+ "words": [
+  [
+   "die Nachricht",
+   "noun",
+   "Ich schicke dir eine Nachricht.",
+   "die Nachrichten",
+   ""
+  ],
+  [
+   "der Brief",
+   "noun",
+   "Der Brief ist von der Bank.",
+   "die Briefe",
+   ""
+  ],
+  [
+   "die Briefmarke",
+   "noun",
+   "Ich brauche eine Briefmarke für den Brief.",
+   "die Briefmarken",
+   ""
+  ],
+  [
+   "der Absender",
+   "noun",
+   "Wer ist der Absender?",
+   "die Absender",
+   ""
+  ],
+  [
+   "der Empfänger",
+   "noun",
+   "Der Empfänger wohnt in Bonn.",
+   "die Empfänger",
+   ""
+  ],
+  [
+   "die Ansichtskarte",
+   "noun",
+   "Meine Oma bekommt eine Ansichtskarte.",
+   "die Ansichtskarten",
+   ""
+  ],
+  [
+   "schicken",
+   "verb",
+   "Können Sie mir die Rechnung schicken?",
+   "",
+   ""
+  ],
+  [
+   "abgeben",
+   "verb",
+   "Wo kann ich das Formular abgeben?",
+   "",
+   "gibt ab"
+  ],
+  [
+   "absagen",
+   "verb",
+   "Er muss den Termin absagen.",
+   "",
+   "sagt ab"
+  ],
+  [
+   "die Anzeige",
+   "noun",
+   "Ich lese die Anzeige in der Zeitung.",
+   "die Anzeigen",
+   ""
+  ],
+  [
+   "der Bogen",
+   "noun",
+   "Der Bogen hat zwei Seiten.",
+   "die Bogen",
+   ""
+  ],
+  [
+   "das Komma",
+   "noun",
+   "Vor „aber“ steht ein Komma.",
+   "die Kommas",
+   ""
+  ],
+  [
+   "freundlich",
+   "adjective",
+   "Die Kollegen sind sehr freundlich.",
+   "",
+   ""
+  ],
+  [
+   "Viele Grüße",
+   "expression",
+   "Viele Grüße aus Köln!",
+   "",
+   ""
+  ],
+  [
+   "Mit freundlichen Grüßen",
+   "expression",
+   "Mit freundlichen Grüßen, Amina Haddad",
+   "",
+   ""
+  ],
+  [
+   "Sehr geehrte Damen und Herren",
+   "expression",
+   "Sehr geehrte Damen und Herren, ich suche eine Wohnung.",
+   "",
+   ""
+  ],
+  [
+   "sondern",
+   "expression",
+   "Das ist nicht mein Mann, sondern mein Bruder.",
+   "",
+   ""
+  ],
+  [
+   "deshalb",
+   "adverb",
+   "Es regnet, deshalb nehme ich den Bus.",
+   "",
+   ""
+  ],
+  [
+   "die Schule",
+   "noun",
+   "Meine Tochter geht gern zur Schule.",
+   "die Schulen",
+   ""
+  ],
+  [
+   "der Kindergarten",
+   "noun",
+   "Der Kindergarten öffnet um sieben Uhr.",
+   "die Kindergärten",
+   ""
+  ],
+  [
+   "der Urlaub",
+   "noun",
+   "Wir haben im Juli Urlaub.",
+   "die Urlaube",
+   ""
+  ],
+  [
+   "die Reise",
+   "noun",
+   "Die Reise nach Indien ist lang.",
+   "die Reisen",
+   ""
+  ],
+  [
+   "der Ausflug",
+   "noun",
+   "Am Sonntag machen wir einen Ausflug.",
+   "die Ausflüge",
+   ""
+  ],
+  [
+   "der See",
+   "noun",
+   "Der See ist sehr groß.",
+   "die Seen",
+   ""
+  ],
+  [
+   "das Meer",
+   "noun",
+   "Ich schwimme gern im Meer.",
+   "die Meere",
+   ""
+  ],
+  [
+   "das Wetter",
+   "noun",
+   "Das Wetter ist heute gut.",
+   "",
+   ""
+  ],
+  [
+   "die Sonne",
+   "noun",
+   "Heute scheint die Sonne.",
+   "",
+   ""
+  ],
+  [
+   "der Regen",
+   "noun",
+   "Ich mag den Regen nicht.",
+   "",
+   ""
+  ],
+  [
+   "regnen",
+   "verb",
+   "In Hamburg regnet es oft.",
+   "",
+   "es regnet"
+  ],
+  [
+   "der Schnee",
+   "noun",
+   "Die Kinder spielen gern im Schnee.",
+   "",
+   ""
+  ],
+  [
+   "der Wind",
+   "noun",
+   "Der Wind ist heute sehr kalt.",
+   "die Winde",
+   ""
+  ],
+  [
+   "warm",
+   "adjective",
+   "Der Tee ist noch warm.",
+   "",
+   ""
+  ],
+  [
+   "kalt",
+   "adjective",
+   "Mein Kaffee ist kalt.",
+   "",
+   ""
+  ],
+  [
+   "der Grad",
+   "noun",
+   "Heute sind es nur drei Grad.",
+   "",
+   "no plural after numbers: 20 Grad"
+  ],
+  [
+   "Grad Celsius",
+   "expression",
+   "Im Büro sind es 21 Grad Celsius.",
+   "",
+   ""
+  ]
+ ],
+ "also": {
+  "8": [
+   "da"
+  ],
+  "11": [
+   "doch"
+  ],
+  "14": [
+   "Der Bus kommt nicht. Deshalb gehe ich zu Fuß.",
+   "Der Bus kommt nicht, deshalb gehe ich zu Fuß."
+  ],
+  "15": [
+   "Weil meine Dusche kaputt ist, rufe ich Sie an"
+  ],
+  "23": [
+   "Ich wohne in Bonn und ich arbeite in Köln.",
+   "Ich wohne in Bonn, und ich arbeite in Köln.",
+   "wohne in Bonn und ich arbeite in Köln"
+  ],
+  "25": [
+   "Können Sie mir bitte am Nachmittag einen Termin geben",
+   "Können Sie mir einen Termin am Nachmittag geben bitte",
+   "Können Sie mir am Nachmittag bitte einen Termin geben"
+  ],
+  "28": [
+   "Am Samstag hole ich um neun dich ab"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Ich komme heute nicht mit, weil ich sehr müde bin.",
+   [
+    "Die Person ist krank.",
+    "Die Person ist müde.",
+    "Die Person muss arbeiten."
+   ],
+   "Die Person ist müde."
+  ],
+  [
+   "choice",
+   [
+    "Sie hat viel Arbeit, aber hat sie Zeit.",
+    "Sie hat viel Arbeit, aber sie hat Zeit.",
+    "Sie hat viel Arbeit, aber Zeit sie hat."
+   ],
+   "Sie hat viel Arbeit, aber sie hat Zeit."
+  ],
+  [
+   "choice",
+   [
+    "Das ist nicht mein Schlüssel, sondern dein Schlüssel.",
+    "Das ist nicht mein Schlüssel, aber dein Schlüssel.",
+    "Das ist nicht mein Schlüssel, denn dein Schlüssel."
+   ],
+   "Das ist nicht mein Schlüssel, sondern dein Schlüssel."
+  ],
+  [
+   "match",
+   [
+    [
+     "Diego lernt Deutsch,",
+     "weil er in Köln arbeitet."
+    ],
+    [
+     "Ich trinke keinen Kaffee,",
+     "sondern Tee."
+    ],
+    [
+     "Das Sofa ist schön,",
+     "aber zu teuer."
+    ],
+    [
+     "Es regnet.",
+     "Deshalb nehme ich den Regenschirm mit."
+    ],
+    [
+     "Kommst du mit",
+     "oder bleibst du hier?"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Sehr geehrte Frau Berger,\nIch habe eine Bitte.",
+    "Sehr geehrter Frau Berger,\nich habe eine Bitte.",
+    "Sehr geehrte Frau Berger,\nich habe eine Bitte."
+   ],
+   "Sehr geehrte Frau Berger,\nich habe eine Bitte."
+  ],
+  [
+   "gap",
+   "___ Herr Keller, vielen Dank für Ihre Nachricht. (lieb)",
+   "Lieber"
+  ],
+  [
+   "gap",
+   "Mit ___ Grüßen (freundlich)",
+   "freundlichen"
+  ],
+  [
+   "gap",
+   "Amina bleibt im Bett, ___ sie Fieber hat.",
+   "weil"
+  ],
+  [
+   "gap",
+   "Amina bleibt im Bett, ___ sie hat Fieber.",
+   "denn"
+  ],
+  [
+   "gap",
+   "Wir fahren nicht im Juli, ___ im August.",
+   "sondern"
+  ],
+  [
+   "gap",
+   "Das Auto ist alt, ___ es fährt sehr gut.",
+   "aber"
+  ],
+  [
+   "listen",
+   "Ich kann leider nicht kommen, weil mein Kind krank ist.",
+   "Ich kann leider nicht kommen, ___ mein Kind krank ist.",
+   "weil"
+  ],
+  [
+   "rewrite",
+   "Priya kommt nicht. Sie muss arbeiten. (weil) → Priya kommt nicht, …",
+   "Priya kommt nicht, weil sie arbeiten muss."
+  ],
+  [
+   "rewrite",
+   "Der Bus kommt nicht. Ich gehe zu Fuß. (deshalb) → Der Bus kommt nicht. Deshalb …",
+   "Deshalb gehe ich zu Fuß."
+  ],
+  [
+   "order",
+   "Ich rufe Sie an, weil meine Dusche kaputt ist"
+  ],
+  [
+   "order",
+   "Danach kaufe ich im Supermarkt ein"
+  ],
+  [
+   "choice",
+   [
+    "Ich muss den Termin leider absagen.",
+    "Ich muss leider absagen den Termin.",
+    "Ich absage den Termin leider muss."
+   ],
+   "Ich muss den Termin leider absagen."
+  ],
+  [
+   "hear",
+   "Hier ist die Praxis Doktor Klein. Ihr Termin ist nicht am Donnerstag, sondern am Freitag um neun Uhr.",
+   [
+    "am Donnerstag",
+    "am Montag",
+    "am Freitag"
+   ],
+   "am Freitag"
+  ],
+  [
+   "hear",
+   "Heute scheint die Sonne, aber es ist kalt. Es sind nur vier Grad.",
+   [
+    "4 °C",
+    "14 °C",
+    "40 °C"
+   ],
+   "4 °C"
+  ],
+  [
+   "gap",
+   "Heute ___ es 22 Grad.",
+   "sind"
+  ],
+  [
+   "rewrite",
+   "Kannst du mir bitte helfen? (Sie) → Können …",
+   "Können Sie mir bitte helfen?"
+  ],
+  [
+   "choice",
+   [
+    "Hallo Amina, … Mit freundlichen Grüßen",
+    "Sehr geehrter Herr Lang, … Mit freundlichen Grüßen",
+    "Sehr geehrter Herr Lang, … Liebe Grüße"
+   ],
+   "Sehr geehrter Herr Lang, … Mit freundlichen Grüßen"
+  ],
+  [
+   "rewrite",
+   "Ich wohne in Bonn. Ich arbeite in Köln. (und) → Ich wohne …",
+   "Ich wohne in Bonn und arbeite in Köln."
+  ],
+  [
+   "listen",
+   "Bitte schicken Sie mir das Formular bis Montag.",
+   "Bitte ___ Sie mir das Formular bis Montag.",
+   "schicken"
+  ],
+  [
+   "order",
+   "Können Sie mir bitte einen Termin am Nachmittag geben"
+  ],
+  [
+   "gap",
+   "Um wie viel Uhr ___ der Kurs an? (anfangen)",
+   "fängt"
+  ],
+  [
+   "gap",
+   "Ich habe leider ___ Zeit. (kein)",
+   "keine"
+  ],
+  [
+   "order",
+   "Am Samstag hole ich dich um neun ab"
+  ],
+  [
+   "speak",
+   "Ich kann nicht kommen, weil ich arbeiten muss."
+  ],
+  [
+   "speak",
+   "Vielen Dank für Ihre Nachricht!"
+  ]
+ ]
+}

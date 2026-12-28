@@ -123,7 +123,7 @@ export default function ExamPlayer({ locale, exam }: { locale: AppLocale; exam: 
         <>
           {p.text && <div className="mt-3 rounded-xl border border-gray-200 bg-gray-50 p-4">{p.text.split('\n\n').map((x, j) => <p key={j} className="mt-2 first:mt-0 whitespace-pre-line">{x}</p>)}</div>}
           <ol className="grid gap-4 mt-4">{p.items.map((x) => (
-            <li key={x.n}><fieldset disabled={done}><legend className="font-medium"><b>{x.n}.</b> {x.q}</legend>
+            <li key={x.n}><fieldset disabled={done}><legend className="font-medium whitespace-pre-line"><b>{x.n}.</b> {x.q}</legend>
               <div className={x.options.length === 2 ? 'flex gap-5 mt-1' : 'grid gap-1 mt-1'}>{x.options.map((o, k) => <label key={k} className="flex gap-2 items-start text-sm cursor-pointer"><input type="radio" name={`q${x.n}`} checked={answers[x.n] === String(k)} onChange={() => set(x.n, String(k))} className="mt-1" /><span>{x.options.length > 2 && <b>{letter(k)} </b>}{o}</span></label>)}</div>
             </fieldset>{mark(i, x.n)}</li>
           ))}</ol>

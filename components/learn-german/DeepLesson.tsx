@@ -17,12 +17,13 @@ function Check({ c }: { c: StepCheck }) {
   return (
     <div>
       <p className="font-semibold text-gray-900"><BidiText text={c.task} /></p>
-      {c.show && <p className="mt-1 text-lg text-gray-900 text-start" dir="ltr">{c.show}</p>}
+      {c.say && <p className="mt-2"><AudioButton text={c.say} whole /></p>}
+      {c.show && <p className="mt-1 text-lg text-gray-900 text-start whitespace-pre-line" dir="ltr">{c.show}</p>}
       <div className="mt-3 flex flex-col gap-2">
         {mixOptions(c.options, c.key).map((o) => (
           <button
             key={o} type="button" dir="ltr" disabled={ok} onClick={() => setPicked(o)}
-            className={`min-h-12 rounded-xl border-2 bg-white px-4 py-2.5 text-start transition-colors ${
+            className={`min-h-12 rounded-xl border-2 bg-white px-4 py-2.5 text-start whitespace-pre-line transition-colors ${
               picked !== o ? 'border-gray-200 text-gray-800 enabled:hover:border-green-400'
               : ok ? 'border-green-500 bg-green-50 text-green-800 font-semibold' : 'border-red-400 bg-red-50 text-red-700'}`}
           >

@@ -1,0 +1,832 @@
+{
+ "id": "a1",
+ "level": "A1",
+ "title": "Übungstest Deutsch A1, Test 1",
+ "pass": "In der echten Prüfung brauchen Sie 60 von 100 Punkten.",
+ "parts": [
+  {
+   "skill": "hoeren",
+   "nr": 1,
+   "title": "Hören, Teil 1",
+   "minutes": 8,
+   "points": 1,
+   "kind": "choice",
+   "instruction": "Sie hören sechs Gespräche. Sie hören jedes Gespräch zweimal. Zu jedem Gespräch gibt es eine Aufgabe. Was ist richtig: a, b oder c?",
+   "audio": [
+    {
+     "n": "1",
+     "twice": true,
+     "lines": [
+      {
+       "s": "f1",
+       "text": "Entschuldigung, ich suche Frau Weber. Ist ihr Büro in Zimmer zwölf?"
+      },
+      {
+       "s": "m1",
+       "text": "Nein, in Zimmer zwölf arbeitet Herr Beck."
+      },
+      {
+       "s": "f1",
+       "text": "Und wo finde ich Frau Weber?"
+      },
+      {
+       "s": "m1",
+       "text": "Oben im zweiten Stock, in Zimmer einundzwanzig."
+      },
+      {
+       "s": "f1",
+       "text": "Zimmer einundzwanzig. Vielen Dank!"
+      }
+     ]
+    },
+    {
+     "n": "2",
+     "twice": true,
+     "lines": [
+      {
+       "s": "m1",
+       "text": "Guten Tag. Was kostet die Jacke in Blau?"
+      },
+      {
+       "s": "f1",
+       "text": "Die kostet neunundachtzig Euro."
+      },
+      {
+       "s": "m1",
+       "text": "Oh, das ist zu teuer. Und die Jacke in Grau?"
+      },
+      {
+       "s": "f1",
+       "text": "Die ist heute im Angebot. Sie kostet nicht siebzig, sondern nur fünfzig Euro."
+      },
+      {
+       "s": "m1",
+       "text": "Nur fünfzig Euro? Gut, dann nehme ich die Jacke in Grau."
+      }
+     ]
+    },
+    {
+     "n": "3",
+     "twice": true,
+     "lines": [
+      {
+       "s": "f1",
+       "text": "Tarek, kommst du heute Abend mit ins Kino?"
+      },
+      {
+       "s": "m1",
+       "text": "Ja, gern! Wann fängt der Film an? Um acht?"
+      },
+      {
+       "s": "f1",
+       "text": "Nein, schon um halb acht."
+      },
+      {
+       "s": "m1",
+       "text": "Und wann treffen wir uns?"
+      },
+      {
+       "s": "f1",
+       "text": "Um sieben, vor dem Kino."
+      }
+     ]
+    },
+    {
+     "n": "4",
+     "twice": true,
+     "lines": [
+      {
+       "s": "m1",
+       "text": "Guten Tag. Was möchten Sie essen?"
+      },
+      {
+       "s": "f1",
+       "text": "Haben Sie heute Hähnchen mit Reis?"
+      },
+      {
+       "s": "m1",
+       "text": "Tut mir leid, Hähnchen haben wir nicht mehr. Aber es gibt Fisch mit Kartoffeln."
+      },
+      {
+       "s": "f1",
+       "text": "Fisch mag ich nicht. Dann nehme ich einen Salat mit Ei, bitte."
+      },
+      {
+       "s": "m1",
+       "text": "Sehr gern."
+      }
+     ]
+    },
+    {
+     "n": "5",
+     "twice": true,
+     "lines": [
+      {
+       "s": "f1",
+       "text": "Guten Morgen, Herr Kaya! Fahren Sie heute nicht mit dem Bus zur Arbeit?"
+      },
+      {
+       "s": "m1",
+       "text": "Nein, der Bus fährt heute nicht."
+      },
+      {
+       "s": "f1",
+       "text": "Und Ihr Fahrrad?"
+      },
+      {
+       "s": "m1",
+       "text": "Das ist leider kaputt. Ich gehe heute zu Fuß. Es sind nur zwanzig Minuten."
+      }
+     ]
+    },
+    {
+     "n": "6",
+     "twice": true,
+     "lines": [
+      {
+       "s": "m1",
+       "text": "Guten Tag, Frau Silva. Was fehlt Ihnen?"
+      },
+      {
+       "s": "f1",
+       "text": "Mir tut der Bauch weh."
+      },
+      {
+       "s": "m1",
+       "text": "Tut Ihnen auch der Kopf weh?"
+      },
+      {
+       "s": "f1",
+       "text": "Gestern ja, aber heute nicht mehr."
+      },
+      {
+       "s": "m1",
+       "text": "Und die Beine?"
+      },
+      {
+       "s": "f1",
+       "text": "Nein, die Beine sind in Ordnung."
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "n": 1,
+     "q": "Wo ist das Büro von Frau Weber?",
+     "options": [
+      "In Zimmer 12.",
+      "In Zimmer 21.",
+      "In Zimmer 22."
+     ],
+     "answer": 1,
+     "why": "Der Mann sagt: im zweiten Stock, in Zimmer einundzwanzig."
+    },
+    {
+     "n": 2,
+     "q": "Was bezahlt der Mann für die Jacke?",
+     "options": [
+      "50 Euro.",
+      "70 Euro.",
+      "89 Euro."
+     ],
+     "answer": 0,
+     "why": "Er nimmt die Jacke in Grau. Sie kostet heute nur fünfzig Euro."
+    },
+    {
+     "n": 3,
+     "q": "Wann fängt der Film an?",
+     "options": [
+      "Um 19.00 Uhr.",
+      "Um 19.30 Uhr.",
+      "Um 20.00 Uhr."
+     ],
+     "answer": 1,
+     "why": "Die Frau sagt: schon um halb acht. Um sieben treffen sie sich."
+    },
+    {
+     "n": 4,
+     "q": "Was isst die Frau?",
+     "options": [
+      "Fisch mit Kartoffeln.",
+      "Hähnchen mit Reis.",
+      "Salat mit Ei."
+     ],
+     "answer": 2,
+     "why": "Die Frau sagt: Dann nehme ich einen Salat mit Ei."
+    },
+    {
+     "n": 5,
+     "q": "Wie kommt Herr Kaya heute zur Arbeit?",
+     "options": [
+      "Mit dem Bus.",
+      "Mit dem Fahrrad.",
+      "Zu Fuß."
+     ],
+     "answer": 2,
+     "why": "Herr Kaya sagt: Ich gehe heute zu Fuß."
+    },
+    {
+     "n": 6,
+     "q": "Was tut Frau Silva heute weh?",
+     "options": [
+      "Der Bauch.",
+      "Der Kopf.",
+      "Die Beine."
+     ],
+     "answer": 0,
+     "why": "Frau Silva sagt: Mir tut der Bauch weh. Der Kopf tut heute nicht mehr weh."
+    }
+   ]
+  },
+  {
+   "skill": "hoeren",
+   "nr": 2,
+   "title": "Hören, Teil 2",
+   "minutes": 4,
+   "points": 1,
+   "kind": "choice",
+   "instruction": "Sie hören vier Durchsagen. Sie hören jede Durchsage nur einmal. Ist der Satz richtig oder falsch?",
+   "audio": [
+    {
+     "n": "7",
+     "twice": false,
+     "lines": [
+      {
+       "s": "f2",
+       "text": "Achtung an Gleis vier! Der Zug nach Hamburg fährt heute nicht von Gleis vier, sondern von Gleis sieben ab. Die Abfahrt ist um zehn Uhr zwanzig. Bitte gehen Sie jetzt zu Gleis sieben."
+      }
+     ]
+    },
+    {
+     "n": "8",
+     "twice": false,
+     "lines": [
+      {
+       "s": "m1",
+       "text": "Liebe Kunden, heute sind Tomaten im Angebot. Ein Kilo kostet nur einen Euro neunzig. Auch Brot und Kuchen sind heute billig. Wir haben heute bis zwanzig Uhr für Sie geöffnet."
+      }
+     ]
+    },
+    {
+     "n": "9",
+     "twice": false,
+     "lines": [
+      {
+       "s": "f1",
+       "text": "Eine Information für Frau Amina Diallo. Frau Diallo, Ihr Flugzeug nach Lissabon fliegt gleich ab. Bitte kommen Sie sofort zum Ausgang B zwölf."
+      }
+     ]
+    },
+    {
+     "n": "10",
+     "twice": false,
+     "lines": [
+      {
+       "s": "m2",
+       "text": "Liebe Gäste, es ist jetzt halb neun. Unser Schwimmbad schließt in dreißig Minuten. Bitte gehen Sie jetzt duschen und vergessen Sie Ihre Sachen nicht. Morgen ist das Schwimmbad ab zehn Uhr geöffnet. Auf Wiedersehen!"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "n": 7,
+     "q": "Der Zug nach Hamburg fährt heute von Gleis 4 ab.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": 1,
+     "why": "Der Zug fährt heute von Gleis sieben ab."
+    },
+    {
+     "n": 8,
+     "q": "Man kann hier heute um 19 Uhr noch einkaufen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": 0,
+     "why": "Das Geschäft ist bis zwanzig Uhr geöffnet."
+    },
+    {
+     "n": 9,
+     "q": "Frau Diallo soll jetzt zum Ausgang B 12 gehen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": 0,
+     "why": "In der Durchsage hören Sie: Bitte kommen Sie sofort zum Ausgang B zwölf."
+    },
+    {
+     "n": 10,
+     "q": "Das Schwimmbad ist morgen geschlossen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": 1,
+     "why": "Morgen ist das Schwimmbad ab zehn Uhr geöffnet."
+    }
+   ]
+  },
+  {
+   "skill": "hoeren",
+   "nr": 3,
+   "title": "Hören, Teil 3",
+   "minutes": 8,
+   "points": 1,
+   "kind": "choice",
+   "instruction": "Sie hören fünf Nachrichten am Telefon. Sie hören jede Nachricht zweimal. Was ist richtig: a, b oder c?",
+   "audio": [
+    {
+     "n": "11",
+     "twice": true,
+     "lines": [
+      {
+       "s": "f2",
+       "text": "Guten Tag, Herr Popescu, hier ist die Praxis Doktor Lang. Sie haben am Dienstag um neun Uhr einen Termin. Aber am Dienstag ist unsere Praxis leider geschlossen. Am Mittwoch ist kein Termin mehr frei. Können Sie am Donnerstag um neun Uhr kommen? Bitte rufen Sie uns an. Auf Wiederhören."
+      }
+     ]
+    },
+    {
+     "n": "12",
+     "twice": true,
+     "lines": [
+      {
+       "s": "m1",
+       "text": "Hallo Lucía, hier ist Jonas. Ich bin im Supermarkt und kaufe für heute Abend ein. Kartoffeln habe ich schon. Kannst du bitte Getränke mitbringen? Einen Kuchen brauchen wir nicht, den macht meine Mutter. Danke und bis heute Abend!"
+      }
+     ]
+    },
+    {
+     "n": "13",
+     "twice": true,
+     "lines": [
+      {
+       "s": "m2",
+       "text": "Guten Tag, Frau Yılmaz, hier ist Peter Krause, Ihr Vermieter. Ich möchte morgen Ihre Dusche reparieren. Sind Sie um zehn Uhr zu Hause? Bitte rufen Sie mich an. Meine Nummer ist null eins zwei drei, vier fünf sechs, sieben sieben acht. Noch einmal: null eins zwei drei, vier fünf sechs, sieben sieben acht. Danke!"
+      }
+     ]
+    },
+    {
+     "n": "14",
+     "twice": true,
+     "lines": [
+      {
+       "s": "f1",
+       "text": "Hallo Omar, hier ist Nina. Wir gehen heute nicht ins Café, das ist am Montag geschlossen. Aber das Wetter ist so schön! Wir treffen uns am See. Komm bitte nicht zu mir nach Hause, ich bin ab vier Uhr am See. Bis dann!"
+      }
+     ]
+    },
+    {
+     "n": "15",
+     "twice": true,
+     "lines": [
+      {
+       "s": "f2",
+       "text": "Guten Tag, Frau Tran, hier ist Sabine Vogel vom Kindergarten. Ihr Sohn Minh hat Fieber. Können Sie ihn bitte gleich abholen? Ein Medikament müssen Sie nicht mitbringen. Und Sie müssen auch nicht anrufen, wir sind bis siebzehn Uhr hier. Danke und bis gleich!"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "n": 11,
+     "q": "Wann kann Herr Popescu zum Arzt gehen?",
+     "options": [
+      "Am Dienstag.",
+      "Am Mittwoch.",
+      "Am Donnerstag."
+     ],
+     "answer": 2,
+     "why": "Am Dienstag ist geschlossen, am Mittwoch ist nichts frei. Der neue Termin ist am Donnerstag."
+    },
+    {
+     "n": 12,
+     "q": "Was soll Lucía mitbringen?",
+     "options": [
+      "Getränke.",
+      "Kartoffeln.",
+      "Einen Kuchen."
+     ],
+     "answer": 0,
+     "why": "Jonas fragt: Kannst du bitte Getränke mitbringen?"
+    },
+    {
+     "n": 13,
+     "q": "Wie ist die Telefonnummer von Herrn Krause?",
+     "options": [
+      "0123 456 787",
+      "0123 456 778",
+      "0123 465 778"
+     ],
+     "answer": 1,
+     "why": "Am Ende hören Sie: vier fünf sechs, sieben sieben acht."
+    },
+    {
+     "n": 14,
+     "q": "Wo treffen sich Nina und Omar?",
+     "options": [
+      "Im Café.",
+      "Bei Nina zu Hause.",
+      "Am See."
+     ],
+     "answer": 2,
+     "why": "Nina sagt: Wir treffen uns am See."
+    },
+    {
+     "n": 15,
+     "q": "Was soll Frau Tran tun?",
+     "options": [
+      "Ihren Sohn abholen.",
+      "Ein Medikament bringen.",
+      "Den Kindergarten anrufen."
+     ],
+     "answer": 0,
+     "why": "Frau Vogel fragt: Können Sie ihn bitte gleich abholen?"
+    }
+   ]
+  },
+  {
+   "skill": "lesen",
+   "nr": 1,
+   "title": "Lesen, Teil 1",
+   "minutes": 8,
+   "points": 1,
+   "kind": "choice",
+   "instruction": "Lesen Sie die zwei Texte und die Aufgaben 16 bis 20. Ist der Satz richtig oder falsch?",
+   "text": "Text 1\n\nHallo Samuel,\nwie geht es dir? Meine Frau und ich haben eine neue Wohnung! Sie ist im dritten Stock und hat drei Zimmer und einen Balkon. Leider gibt es im Haus keinen Aufzug. Am Samstag ziehen wir um. Kannst du uns helfen? Wir fangen um 9 Uhr an. Mein Bruder kommt auch und bringt sein Auto mit. Um 13 Uhr essen wir alle zusammen.\nBitte ruf mich heute Abend an.\nViele Grüße\nAndrej\n\nText 2\n\nSehr geehrte Frau Mensah,\nvielen Dank für Ihre Anmeldung. Ihr Deutschkurs A2 beginnt am 3. März. Der Unterricht ist von Montag bis Donnerstag, immer von 18 bis 20 Uhr. Am Freitag ist kein Unterricht. Das Buch für den Kurs können Sie in unserem Büro kaufen. Es kostet 19 Euro. Bitte bringen Sie am ersten Tag Ihren Ausweis mit.\nMit freundlichen Grüßen\nMaria Schulte\nSprachschule Kolibri",
+   "items": [
+    {
+     "n": 16,
+     "q": "Andrej braucht am Samstag Hilfe.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": 0,
+     "why": "Text 1: Am Samstag ziehen wir um. Kannst du uns helfen?"
+    },
+    {
+     "n": 17,
+     "q": "Im Haus von Andrej gibt es einen Aufzug.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": 1,
+     "why": "Text 1: Leider gibt es im Haus keinen Aufzug."
+    },
+    {
+     "n": 18,
+     "q": "Samuel soll Andrej heute anrufen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": 0,
+     "why": "Text 1: Bitte ruf mich heute Abend an."
+    },
+    {
+     "n": 19,
+     "q": "Der Deutschkurs von Frau Mensah ist am Abend.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": 0,
+     "why": "Text 2: Der Unterricht ist immer von 18 bis 20 Uhr."
+    },
+    {
+     "n": 20,
+     "q": "Frau Mensah muss für das Buch nichts bezahlen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": 1,
+     "why": "Text 2: Das Buch kostet 19 Euro."
+    }
+   ]
+  },
+  {
+   "skill": "lesen",
+   "nr": 2,
+   "title": "Lesen, Teil 2",
+   "minutes": 9,
+   "points": 1,
+   "kind": "choice",
+   "instruction": "Lesen Sie die Situationen 21 bis 25 und die Anzeigen. Welche Anzeige passt: a oder b?",
+   "items": [
+    {
+     "n": 21,
+     "q": "Sie arbeiten von Montag bis Freitag. Sie möchten am Wochenende Deutsch lernen.\na: „Sprachschule Berger“ – Deutsch A1 von Montag bis Donnerstag, 9 bis 12 Uhr. Am Wochenende ist die Schule geschlossen.\nb: „Deutsch mit Mirela“ – Kurs A1, immer Samstag und Sonntag, 10 bis 13 Uhr. Der Kurs beginnt am 5. Mai.",
+     "options": [
+      "a",
+      "b"
+     ],
+     "answer": 1,
+     "why": "Der Kurs von Mirela ist am Samstag und Sonntag. Die Sprachschule Berger ist am Wochenende geschlossen."
+    },
+    {
+     "n": 22,
+     "q": "Sie suchen eine Wohnung mit zwei Zimmern. Für Miete und Nebenkosten haben Sie zusammen 700 Euro.\na: „2 Zimmer, Küche, Bad“ – 48 qm, vierter Stock, kein Aufzug. Miete mit Nebenkosten: 680 Euro.\nb: „2 Zimmer, Küche, Bad“ – 55 qm, erster Stock, Balkon. Miete: 690 Euro und 150 Euro Nebenkosten.",
+     "options": [
+      "a",
+      "b"
+     ],
+     "answer": 0,
+     "why": "Wohnung a kostet zusammen 680 Euro. Wohnung b kostet zusammen 840 Euro."
+    },
+    {
+     "n": 23,
+     "q": "Ihr Fahrrad ist kaputt. Sie brauchen Hilfe.\na: „Fahrrad Novak“ – Wir reparieren alle Fahrräder. Montag bis Samstag von 9 bis 18 Uhr. Sie brauchen keinen Termin.\nb: „Rad und Spaß“ – Neue Fahrräder für Erwachsene und Kinder! Jetzt sehr günstig. Leider keine Reparaturen.",
+     "options": [
+      "a",
+      "b"
+     ],
+     "answer": 0,
+     "why": "Fahrrad Novak repariert alle Fahrräder. Rad und Spaß macht keine Reparaturen."
+    },
+    {
+     "n": 24,
+     "q": "Sie suchen eine Arbeit. Sie haben nur am Abend Zeit.\na: „Bäckerei Sommer“ sucht einen Verkäufer oder eine Verkäuferin. Arbeitszeit: Montag bis Freitag, 6 bis 12 Uhr.\nb: „Restaurant Olive“ sucht Hilfe für die Küche. Arbeitszeit: Mittwoch bis Sonntag, 18 bis 22 Uhr.",
+     "options": [
+      "a",
+      "b"
+     ],
+     "answer": 1,
+     "why": "Im Restaurant Olive arbeitet man von 18 bis 22 Uhr. Das ist am Abend."
+    },
+    {
+     "n": 25,
+     "q": "Sie möchten am Sonntag mit Ihren Kindern schwimmen gehen. Die Kinder sind fünf und acht Jahre alt.\na: „Sportbad West“ – Für Sportler und Vereine. Jeden Tag von 7 bis 21 Uhr. Kinder ab 12 Jahren.\nb: „Familienbad Seestern“ – Samstag und Sonntag von 10 bis 18 Uhr. Kinder bis 6 Jahre bezahlen nichts.",
+     "options": [
+      "a",
+      "b"
+     ],
+     "answer": 1,
+     "why": "Ins Sportbad West dürfen Kinder erst ab 12 Jahren. Ins Familienbad dürfen auch kleine Kinder."
+    }
+   ]
+  },
+  {
+   "skill": "lesen",
+   "nr": 3,
+   "title": "Lesen, Teil 3",
+   "minutes": 8,
+   "points": 1,
+   "kind": "choice",
+   "instruction": "Lesen Sie die Schilder 26 bis 30. Ist der Satz richtig oder falsch?",
+   "items": [
+    {
+     "n": 26,
+     "q": "An der Tür von einem Geschäft: „Unser Geschäft ist vom 1. bis zum 14. August geschlossen.“\nSatz: Sie können hier am 10. August einkaufen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": 1,
+     "why": "Vom 1. bis zum 14. August ist das Geschäft geschlossen."
+    },
+    {
+     "n": 27,
+     "q": "Im Zug: „Hier bitte leise sprechen und nicht telefonieren!“\nSatz: Hier soll es ruhig sein.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": 0,
+     "why": "Man soll leise sprechen und nicht telefonieren."
+    },
+    {
+     "n": 28,
+     "q": "In einem Café: „Toilette kaputt! Bitte benutzen Sie die Toilette im ersten Stock.“\nSatz: Sie können diese Toilette heute benutzen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": 1,
+     "why": "Die Toilette ist kaputt. Man muss in den ersten Stock gehen."
+    },
+    {
+     "n": 29,
+     "q": "In einem Restaurant: „Liebe Gäste, bei uns können Sie nur bar bezahlen.“\nSatz: Sie können hier mit Kreditkarte bezahlen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": 1,
+     "why": "„Nur bar“ heißt: Hier kann man nicht mit Karte bezahlen."
+    },
+    {
+     "n": 30,
+     "q": "Am Bahnhof: „Der Schalter ist heute geschlossen. Fahrkarten bekommen Sie am Automaten.“\nSatz: Am Schalter können Sie heute keine Fahrkarte kaufen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": 0,
+     "why": "Der Schalter ist heute geschlossen. Fahrkarten gibt es am Automaten."
+    }
+   ]
+  },
+  {
+   "skill": "schreiben",
+   "nr": 1,
+   "title": "Schreiben, Teil 1",
+   "minutes": 7,
+   "points": 1,
+   "kind": "form",
+   "instruction": "In dem Formular fehlen fünf Informationen. Lesen Sie den Text und füllen Sie das Formular aus.",
+   "task": "Ihr Freund Daniel Okafor möchte im Sportverein Fußball spielen. Daniel kommt aus Nigeria. Er ist am 4. Juni 1997 geboren und arbeitet als Arzt. Er wohnt in der Gartenstraße 18 in Kassel. Daniel arbeitet am Montag, Dienstag, Donnerstag und Freitag am Abend. Nur am Mittwoch hat er Zeit für den Sport.\n\nHelfen Sie ihm und schreiben Sie die fünf Informationen in das Formular.",
+   "formTitle": "Sportverein Kassel – Anmeldung Fußball",
+   "fields": [
+    {
+     "label": "Familienname",
+     "value": "Okafor"
+    },
+    {
+     "label": "Vorname",
+     "value": "Daniel"
+    },
+    {
+     "label": "Geburtsdatum",
+     "n": 31,
+     "answers": [
+      "4. Juni 1997",
+      "4.6.1997",
+      "4.06.1997",
+      "4. Juni 97",
+      "4.6.97",
+      "4.06.97",
+      "04. Juni 1997",
+      "04.6.1997",
+      "04.06.1997",
+      "04. Juni 97",
+      "04.6.97",
+      "04.06.97",
+      "am 4. Juni 1997",
+      "am 4.6.1997",
+      "am 4.06.1997",
+      "am 4. Juni 97",
+      "am 4.6.97",
+      "am 4.06.97",
+      "am 04. Juni 1997",
+      "am 04.6.1997",
+      "am 04.06.1997",
+      "am 04. Juni 97",
+      "am 04.6.97",
+      "am 04.06.97"
+     ],
+     "why": "Im Text steht: Er ist am 4. Juni 1997 geboren."
+    },
+    {
+     "label": "Heimatland",
+     "n": 32,
+     "answers": [
+      "Nigeria",
+      "aus Nigeria"
+     ],
+     "why": "Im Text steht: Daniel kommt aus Nigeria."
+    },
+    {
+     "label": "Beruf",
+     "n": 33,
+     "answers": [
+      "Arzt",
+      "der Arzt",
+      "als Arzt",
+      "Er ist Arzt"
+     ],
+     "why": "Im Text steht: Er arbeitet als Arzt."
+    },
+    {
+     "label": "Straße, Hausnummer",
+     "value": "Gartenstraße 18"
+    },
+    {
+     "label": "Postleitzahl",
+     "value": "34117"
+    },
+    {
+     "label": "Wohnort",
+     "n": 34,
+     "answers": [
+      "Kassel",
+      "in Kassel"
+     ],
+     "why": "Im Text steht: Er wohnt in der Gartenstraße 18 in Kassel."
+    },
+    {
+     "label": "An welchem Tag möchten Sie spielen?",
+     "n": 35,
+     "answers": [
+      "Mittwoch",
+      "am Mittwoch",
+      "Mi",
+      "mittwochs",
+      "jeden Mittwoch",
+      "nur Mittwoch",
+      "nur am Mittwoch"
+     ],
+     "why": "Im Text steht: Nur am Mittwoch hat er Zeit für den Sport."
+    },
+    {
+     "label": "Unterschrift",
+     "value": "Daniel Okafor"
+    }
+   ]
+  },
+  {
+   "skill": "schreiben",
+   "nr": 2,
+   "title": "Schreiben, Teil 2",
+   "minutes": 13,
+   "points": 10,
+   "kind": "write",
+   "instruction": "Schreiben Sie eine Nachricht mit ungefähr 30 Wörtern. Schreiben Sie zu jedem Punkt ein bis zwei Sätze. Vergessen Sie die Anrede und den Gruß nicht.",
+   "task": "Ihre Freundin Carla hat am Samstag Geburtstag. Die Feier beginnt um 18 Uhr, und Sie haben eine Einladung bekommen. Schreiben Sie Carla eine Nachricht.",
+   "points4": [
+    "Danken Sie für die Einladung.",
+    "Sie kommen später. Warum?",
+    "Was bringen Sie mit?"
+   ],
+   "sample": "Liebe Carla,\nvielen Dank für deine Einladung! Ich komme gern. Leider komme ich erst um 20 Uhr, denn ich arbeite am Samstag bis 19 Uhr. Ich bringe einen Salat und Getränke mit.\nViele Grüße\nAyşe",
+   "tips": [
+    "Carla ist Ihre Freundin. Schreiben Sie „Liebe Carla“ und „du“.",
+    "Schreiben Sie etwas zu allen drei Punkten. Lesen Sie am Ende noch einmal: Fehlt etwas?",
+    "Schreiben Sie kurze Sätze. Das Verb steht auf Platz 2: „Leider komme ich später.“",
+    "Am Ende steht immer ein Gruß und Ihr Name."
+   ]
+  },
+  {
+   "skill": "sprechen",
+   "nr": 1,
+   "title": "Sprechen, Teil 1: Sich vorstellen",
+   "minutes": 3,
+   "points": 3,
+   "kind": "speak",
+   "instruction": "In der echten Prüfung sprechen Sie in einer Gruppe mit bis zu vier Personen. Sie bekommen vorher keine Zeit zum Üben. In Teil 1 stellen Sie sich vor.",
+   "task": "Stellen Sie sich bitte vor. Die Wörter auf der Karte helfen Ihnen. Danach buchstabieren Sie ein Wort und sagen eine Nummer.",
+   "cards": [
+    "Name?\nAlter?\nLand?\nWohnort?\nSprachen?\nBeruf?\nHobby?",
+    "Buchstabieren Sie bitte Ihren Familiennamen.",
+    "Wie ist Ihre Handynummer?"
+   ],
+   "sample": "Prüferin: Stellen Sie sich bitte vor.\nA: Guten Tag! Ich heiße Rahul Sharma. Ich bin 31 Jahre alt und komme aus Indien. Jetzt wohne ich in Dortmund. Ich spreche Hindi, Englisch und ein bisschen Deutsch. Ich bin Verkäufer von Beruf. Mein Hobby ist Musik, und ich koche gern.\nPrüferin: Vielen Dank. Buchstabieren Sie bitte Ihren Familiennamen.\nA: S – H – A – R – M – A.\nPrüferin: Und wie ist Ihre Handynummer?\nA: Null eins zwei drei, vier fünf sechs, drei eins neun.\nPrüferin: Danke schön.",
+   "tips": [
+    "Sagen Sie zu jedem Wort auf der Karte einen Satz.",
+    "Üben Sie zu Hause: Buchstabieren Sie Ihren Namen, Ihre Straße und Ihre Stadt.",
+    "Sprechen Sie langsam. Sie dürfen auch fragen: „Noch einmal, bitte.“"
+   ]
+  },
+  {
+   "skill": "sprechen",
+   "nr": 2,
+   "title": "Sprechen, Teil 2: Fragen und antworten",
+   "minutes": 6,
+   "points": 6,
+   "kind": "speak",
+   "instruction": "Sie nehmen eine Karte und fragen mit dem Wort auf der Karte. Ihre Partnerin oder Ihr Partner antwortet. Danach fragt sie oder er, und Sie antworten.",
+   "task": "Es gibt zwei Themen: „Wohnen“ und „Freizeit“. Zu jedem Thema gibt es sechs Wörter. Fragen Sie zu jedem Thema mit einem Wort und antworten Sie auf eine Frage.",
+   "cards": [
+    "Thema: Wohnen\nZimmer\nMiete\nKüche\nGarten\nBett\nStadt",
+    "Thema: Freizeit\nWochenende\nMusik\nSport\nKino\nFreunde\nBuch"
+   ],
+   "sample": "Thema: Wohnen\nA: Wie viele Zimmer hat Ihre Wohnung?\nB: Meine Wohnung hat zwei Zimmer. Haben Sie einen Garten?\nA: Nein, ich habe keinen Garten, aber ich habe einen Balkon.\n\nThema: Freizeit\nB: Was machen Sie am Wochenende?\nA: Am Samstag kaufe ich ein, und am Sonntag besuche ich meine Schwester. Hören Sie gern Musik?\nB: Ja, sehr gern. Ich höre jeden Abend Musik.",
+   "tips": [
+    "Fragen Sie mit einem W-Wort (Was? Wann? Wo? Wie viele?) oder mit dem Verb auf Platz 1: „Haben Sie …?“",
+    "Ihre Frage muss zu dem Thema und zu dem Wort auf der Karte passen.",
+    "Antworten Sie mit einem Satz, nicht nur mit „ja“ oder „nein“."
+   ]
+  },
+  {
+   "skill": "sprechen",
+   "nr": 3,
+   "title": "Sprechen, Teil 3: Um etwas bitten",
+   "minutes": 6,
+   "points": 6,
+   "kind": "speak",
+   "instruction": "In der echten Prüfung sehen Sie Bilder auf den Karten. Hier lesen Sie das Wort. Sie nehmen eine Karte und bitten um etwas. Ihre Partnerin oder Ihr Partner antwortet.",
+   "task": "Bitten Sie mit zwei Karten um etwas. Antworten Sie auch auf zwei Bitten.",
+   "cards": [
+    "der Kugelschreiber",
+    "die Flasche Wasser",
+    "das Fenster",
+    "das Buch",
+    "die Jacke",
+    "das Licht"
+   ],
+   "sample": "Karte: der Kugelschreiber\nA: Entschuldigung, haben Sie einen Kugelschreiber für mich?\nB: Ja, natürlich. Hier, bitte.\nA: Vielen Dank!\n\nKarte: das Fenster\nB: Mir ist kalt. Können Sie bitte das Fenster zumachen?\nA: Ja, gern.\n\nKarte: das Buch\nA: Geben Sie mir bitte das Buch!\nB: Tut mir leid, ich brauche es gerade.\n\nKarte: das Licht\nB: Machen Sie bitte das Licht an!\nA: Ja, sofort.",
+   "tips": [
+    "Diese Sätze passen fast immer: „Können Sie mir bitte … geben?“ und „Haben Sie …?“",
+    "Sagen Sie immer „bitte“. Das ist freundlich.",
+    "Antworten Sie kurz: „Ja, gern.“, „Hier, bitte.“ oder „Tut mir leid, das geht nicht.“"
+   ]
+  }
+ ]
+}

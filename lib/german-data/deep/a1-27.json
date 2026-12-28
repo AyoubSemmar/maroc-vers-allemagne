@@ -1,0 +1,1117 @@
+{
+ "id": "a1-27",
+ "level": "A1",
+ "draft": true,
+ "titleDe": "Die Prüfung A1: Start Deutsch 1",
+ "dialogue": {
+  "titleDe": "In der Prüfung: Sprechen",
+  "lines": [
+   [
+    "Prüferin",
+    "Guten Tag! Teil 1: Bitte stellen Sie sich vor."
+   ],
+   [
+    "Priya",
+    "Ich heiße Priya Nair. Ich bin 29 Jahre alt und komme aus Indien. Jetzt wohne ich in Köln."
+   ],
+   [
+    "Prüferin",
+    "Danke. Buchstabieren Sie bitte Ihren Familiennamen."
+   ],
+   [
+    "Priya",
+    "N – A – I – R."
+   ],
+   [
+    "Prüferin",
+    "Gut. Jetzt Teil 2. Das Thema ist Essen. Herr Rojas, bitte."
+   ],
+   [
+    "Diego",
+    "Meine Karte ist „Obst“. Frau Nair, essen Sie jeden Tag Obst?"
+   ],
+   [
+    "Priya",
+    "Ja, ich esse jeden Morgen einen Apfel oder eine Banane."
+   ],
+   [
+    "Prüferin",
+    "Und jetzt Teil 3. Hier ist Ihre Karte."
+   ],
+   [
+    "Diego",
+    "Können Sie mir bitte einen Kugelschreiber geben?"
+   ],
+   [
+    "Priya",
+    "Ja, natürlich. Hier, bitte."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "ihren Vornamen",
+     "ihre Straße",
+     "ihren Familiennamen"
+    ],
+    "answer": "ihren Familiennamen"
+   },
+   {
+    "options": [
+     "ein Wort",
+     "eine Frage",
+     "ein Bild von Priya"
+    ],
+    "answer": "ein Wort"
+   },
+   {
+    "options": [
+     "einen Apfel",
+     "einen Kugelschreiber",
+     "eine Karte"
+    ],
+    "answer": "einen Kugelschreiber"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Hören",
+      "etwa 20 Minuten",
+      "15 Punkte"
+     ],
+     [
+      "Lesen",
+      "25 Minuten",
+      "15 Punkte"
+     ],
+     [
+      "Schreiben",
+      "20 Minuten",
+      "15 Punkte"
+     ],
+     [
+      "Sprechen",
+      "etwa 15 Minuten",
+      "15 Punkte"
+     ]
+    ],
+    "say": [
+     "Hören, etwa zwanzig Minuten, fünfzehn Punkte",
+     "Lesen, fünfundzwanzig Minuten, fünfzehn Punkte",
+     "Schreiben, zwanzig Minuten, fünfzehn Punkte",
+     "Sprechen, etwa fünfzehn Minuten, fünfzehn Punkte"
+    ]
+   },
+   "examples": [
+    "Die Prüfung hat vier Teile.",
+    "Man braucht 60 von 100 Punkten.",
+    "Ich möchte die Prüfung im Mai machen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Er muss nur das Schreiben wiederholen.",
+      "Er hat zu wenig Punkte.",
+      "Er hat das Zertifikat."
+     ],
+     "answer": "Er hat das Zertifikat."
+    },
+    {
+     "options": [
+      "25 Minuten",
+      "20 Minuten",
+      "45 Minuten"
+     ],
+     "answer": "25 Minuten"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Teil 1",
+      "Gespräche",
+      "zweimal",
+      "a, b, c"
+     ],
+     [
+      "Teil 2",
+      "Durchsagen",
+      "einmal",
+      "richtig / falsch"
+     ],
+     [
+      "Teil 3",
+      "Nachrichten am Telefon",
+      "zweimal",
+      "a, b, c"
+     ]
+    ],
+    "say": [
+     "Teil 1: Gespräche, zweimal",
+     "Teil 2: Durchsagen, einmal",
+     "Teil 3: Nachrichten am Telefon, zweimal"
+    ]
+   },
+   "examples": [
+    "Achtung, der Bus nach Bonn hat heute zehn Minuten Verspätung.",
+    "Das Brot kostet nicht drei Euro, sondern zwei Euro achtzig.",
+    "Hier ist Jonas. Ich komme leider eine halbe Stunde später."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Durchsage: „Liebe Gäste, unser Schwimmbad schließt heute nicht um 20 Uhr, sondern um 18 Uhr.“\n\nSatz: Um 19 Uhr kann man heute noch schwimmen.",
+     "answer": "Falsch"
+    },
+    {
+     "options": [
+      "zweimal",
+      "einmal",
+      "dreimal"
+     ],
+     "answer": "einmal"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Teil 1",
+      "Notizen und E-Mails",
+      "richtig / falsch"
+     ],
+     [
+      "Teil 2",
+      "Anzeigen",
+      "a oder b"
+     ],
+     [
+      "Teil 3",
+      "Schilder",
+      "richtig / falsch"
+     ]
+    ],
+    "say": [
+     "Teil 1: Notizen und E-Mails",
+     "Teil 2: Anzeigen",
+     "Teil 3: Schilder"
+    ]
+   },
+   "examples": [
+    "Kinder bis sechs Jahre bezahlen keinen Eintritt.",
+    "Der Aufzug ist nur für Mitarbeiter.",
+    "Am Montag ist das Restaurant geschlossen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Schild: „Fahrkarten bekommen Sie heute nur am Automaten.“\n\nSatz: Heute kann man am Schalter Fahrkarten kaufen.",
+     "answer": "Falsch"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "E-Mail: „Ich komme am Samstag mit dem Zug. Er kommt um 14.10 Uhr an. Kannst du mich abholen?“\n\nSatz: Die Person fährt mit dem Zug.",
+     "answer": "Richtig"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Familienname",
+      "Nair"
+     ],
+     [
+      "Vorname",
+      "Priya"
+     ],
+     [
+      "Geburtsdatum",
+      "14.03.1997"
+     ],
+     [
+      "Geburtsort",
+      "Kochi"
+     ],
+     [
+      "Staatsangehörigkeit",
+      "indisch"
+     ],
+     [
+      "Familienstand",
+      "verheiratet"
+     ],
+     [
+      "Postleitzahl, Ort",
+      "50667 Köln"
+     ],
+     [
+      "Unterschrift",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Bitte füllen Sie das Formular aus.",
+    "Ich schreibe Ihnen, weil ich Informationen brauche.",
+    "Schreiben Sie zu jedem Punkt einen oder zwei Sätze."
+   ],
+   "checks": [
+    {
+     "options": [
+      "22",
+      "ledig",
+      "männlich"
+     ],
+     "answer": "ledig"
+    },
+    {
+     "options": [
+      "Ich schreibe noch einen Satz.",
+      "Ich schreibe die Anrede noch einmal.",
+      "Ich mache nichts."
+     ],
+     "answer": "Ich schreibe noch einen Satz."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Name?",
+      "Ich heiße Diego Rojas."
+     ],
+     [
+      "Alter?",
+      "Ich bin 22 Jahre alt."
+     ],
+     [
+      "Land?",
+      "Ich komme aus Kolumbien."
+     ],
+     [
+      "Wohnort?",
+      "Ich wohne in Köln."
+     ],
+     [
+      "Sprachen?",
+      "Ich spreche Spanisch, Englisch und ein bisschen Deutsch."
+     ],
+     [
+      "Beruf?",
+      "Ich bin Azubi. Ich möchte Koch werden."
+     ],
+     [
+      "Hobby?",
+      "Ich spiele gern Fußball."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Meine Telefonnummer ist null zwei zwei eins, null null null, drei fünf.",
+    "Ich buchstabiere: R – O – J – A – S.",
+    "Entschuldigung, ich habe die Frage nicht verstanden."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich komme aus der Türkei.",
+      "Ich wohne gern mit meiner Familie.",
+      "Ich wohne in Bonn."
+     ],
+     "answer": "Ich wohne in Bonn."
+    },
+    {
+     "options": [
+      "Können Sie das bitte wiederholen?",
+      "Was?",
+      "Ja, bitte."
+     ],
+     "answer": "Können Sie das bitte wiederholen?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Thema Arbeit: „Pause“",
+      "Wann machen Sie Pause?",
+      "Um zwölf. Dann esse ich mit meinen Kollegen."
+     ],
+     [
+      "Thema Arbeit: „Computer“",
+      "Arbeiten Sie viel am Computer?",
+      "Nein, ich arbeite in einer Küche."
+     ],
+     [
+      "Bitte: Wörterbuch",
+      "Kann ich bitte Ihr Wörterbuch haben?",
+      "Ja, gern. Hier, bitte."
+     ],
+     [
+      "Bitte: Regenschirm",
+      "Können Sie mir Ihren Regenschirm leihen?",
+      "Tut mir leid, ich habe keinen Regenschirm."
+     ]
+    ],
+    "say": [
+     "Wann machen Sie Pause? Um zwölf. Dann esse ich mit meinen Kollegen.",
+     "Arbeiten Sie viel am Computer? Nein, ich arbeite in einer Küche.",
+     "Kann ich bitte Ihr Wörterbuch haben? Ja, gern. Hier, bitte.",
+     "Können Sie mir Ihren Regenschirm leihen? Tut mir leid, ich habe keinen Regenschirm."
+    ]
+   },
+   "examples": [
+    "Wie viele Stunden arbeiten Sie am Tag?",
+    "Öffnen Sie bitte die Tür!",
+    "Ja, natürlich, kein Problem."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich habe einen Garten.",
+      "Haben Sie einen Garten?",
+      "Wo wohnen Sie?"
+     ],
+     "answer": "Haben Sie einen Garten?"
+    },
+    {
+     "options": [
+      "Ja, ich habe ein Handy.",
+      "Danke, sehr gern.",
+      "Tut mir leid, es ist kaputt."
+     ],
+     "answer": "Tut mir leid, es ist kaputt."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Lesen",
+      "25 Minuten",
+      ""
+     ],
+     [
+      "Hören",
+      "etwa 10 Minuten",
+      ""
+     ],
+     [
+      "Schreiben",
+      "20 Minuten",
+      ""
+     ],
+     [
+      "Sprechen",
+      "etwa 10 Minuten",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Auf dem Foto sehe ich eine Frau und ein Kind.",
+    "Sie sind in einem Park.",
+    "Die Frau trägt eine rote Jacke."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Auf dem Foto trinken zwei Männer Kaffee.",
+      "Bitte machen Sie ein Foto!",
+      "Mein Hobby ist Fotografieren."
+     ],
+     "answer": "Auf dem Foto trinken zwei Männer Kaffee."
+    },
+    {
+     "options": [
+      "60 von 100",
+      "12 von 25",
+      "36 von 60"
+     ],
+     "answer": "12 von 25"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Tag 1–2",
+      ""
+     ],
+     [
+      "Tag 3–4",
+      ""
+     ],
+     [
+      "Tag 5",
+      ""
+     ],
+     [
+      "Tag 6",
+      ""
+     ],
+     [
+      "Tag 7",
+      ""
+     ],
+     [
+      "Tag 8–9",
+      ""
+     ],
+     [
+      "Tag 10–11",
+      ""
+     ],
+     [
+      "Tag 12",
+      ""
+     ],
+     [
+      "Tag 13",
+      ""
+     ],
+     [
+      "Tag 14",
+      ""
+     ]
+    ]
+   },
+   "examples": [
+    "Ich lerne jeden Tag eine Stunde.",
+    "Morgen habe ich die Prüfung.",
+    "Ich wünsche Ihnen viel Glück!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich lerne hundert neue Wörter.",
+      "Ich schlafe früh und mache meine Tasche fertig.",
+      "Ich lerne bis zwei Uhr in der Nacht."
+     ],
+     "answer": "Ich schlafe früh und mache meine Tasche fertig."
+    },
+    {
+     "options": [
+      "Ich warte.",
+      "Ich gehe nach Hause.",
+      "Ich kreuze eine Antwort an und mache weiter."
+     ],
+     "answer": "Ich kreuze eine Antwort an und mache weiter."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "mail",
+   "titleDe": "Lesen, Teil 1",
+   "de": "Liebe Amina,\nam Samstag machen wir einen Ausflug zum See. Kommst du mit? Oleh und Sofia kommen auch, aber Iryna muss leider arbeiten. Wir fahren um 9.30 Uhr mit dem Bus ab. Die Haltestelle ist vor der Post. Bring bitte Brot und Obst mit, am See gibt es kein Restaurant.\nBis Samstag!\nPriya",
+   "checks": [
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Iryna kommt am Samstag mit.",
+     "answer": "Falsch"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Die Gruppe fährt mit dem Bus.",
+     "answer": "Richtig"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Amina soll Essen mitbringen.",
+     "answer": "Richtig"
+    }
+   ]
+  },
+  {
+   "kind": "ad",
+   "titleDe": "Lesen, Teil 2",
+   "de": "a\nDeutsch am Abend\nA2-Kurs, Dienstag und Donnerstag, 18 bis 20 Uhr. Kleine Gruppen. Beginn: 1. September. Anmeldung nur im Büro, Gartenstraße 12.\n\nb\nSprachschule Süd\nA2-Kurse von Montag bis Freitag, 9 bis 12 Uhr. Jeden Monat neue Kurse! Anmeldung auch im Internet. Mit Kinderbetreuung.",
+   "checks": [
+    {
+     "options": [
+      "Anzeige a",
+      "Anzeige b"
+     ],
+     "answer": "Anzeige a"
+    },
+    {
+     "options": [
+      "Anzeige a",
+      "Anzeige b"
+     ],
+     "answer": "Anzeige b"
+    }
+   ]
+  },
+  {
+   "kind": "sign",
+   "titleDe": "Lesen, Teil 3",
+   "de": "1 – An der Praxis\nDie Praxis ist vom 3. bis zum 14. August geschlossen. Ab dem 17. August sind wir gern für Sie da.\n\n2 – Im Supermarkt\nHeute im Angebot: 1 Kilo Äpfel nur 1,99 Euro!\n\n3 – Im Haus\nBitte Fahrräder nicht vor die Haustür stellen! Benutzen Sie den Fahrradkeller.",
+   "checks": [
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "1 – Am 10. August kann man zum Arzt in die Praxis gehen.",
+     "answer": "Falsch"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "2 – Heute kosten zwei Kilo Äpfel fast vier Euro.",
+     "answer": "Richtig"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "3 – Die Fahrräder sollen im Keller stehen.",
+     "answer": "Richtig"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Mein Alter ist 29 Jahre alt.",
+   "Ich bin 29 Jahre alt."
+  ],
+  [
+   "Ich komme aus Köln. (Wohnort)",
+   "Ich wohne in Köln."
+  ],
+  [
+   "Können Sie mich bitte ein Glas Wasser geben?",
+   "Können Sie mir bitte ein Glas Wasser geben?"
+  ],
+  [
+   "Frühstück? (nur ein Wort)",
+   "Was essen Sie zum Frühstück?"
+  ],
+  [
+   "Sehr geehrte Damen und Herren, Ich möchte …",
+   "Sehr geehrte Damen und Herren, ich möchte …"
+  ],
+  [
+   "Hallo Damen und Herren, … Tschüss!",
+   "Sehr geehrte Damen und Herren, … Mit freundlichen Grüßen"
+  ]
+ ],
+ "cloze": {
+  "text": "Elena Costa kommt aus Italien. Sie wohnt in der Gartenstraße 8 in Bonn und arbeitet am Vormittag als Verkäuferin. Elena ist nicht verheiratet. Sie möchte einen Deutschkurs machen, aber nur am Abend.\n\nANMELDUNG\nVorname: Elena\nFamilienname: {0}\nStraße, Hausnummer: {1}\nBeruf: {2}\nFamilienstand: {3}\nKurs am: {4}",
+  "gaps": [
+   [
+    [
+     "Elena",
+     "Costa",
+     "Italien"
+    ],
+    "Costa"
+   ],
+   [
+    [
+     "Gartenstraße 8",
+     "Bonn",
+     "Italien"
+    ],
+    "Gartenstraße 8"
+   ],
+   [
+    [
+     "Deutschkurs",
+     "Vormittag",
+     "Verkäuferin"
+    ],
+    "Verkäuferin"
+   ],
+   [
+    [
+     "ledig",
+     "verheiratet",
+     "weiblich"
+    ],
+    "ledig"
+   ],
+   [
+    [
+     "Vormittag",
+     "Montag",
+     "Abend"
+    ],
+    "Abend"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 45,
+  "starts": [
+   [
+    "Teil 1: Name? Alter? Land? Wohnort? Sprachen? Beruf? Hobby?",
+    "Ich heiße Amina Haddad. Ich bin 27 Jahre alt und komme aus Marokko. Ich wohne in Köln. Ich spreche Arabisch, Französisch und Deutsch. Ich arbeite im Krankenhaus. In meiner Freizeit koche ich gern."
+   ],
+   [
+    "Teil 2, Thema Einkaufen: „Kleidung“",
+    "Wo kaufen Sie Kleidung?"
+   ],
+   [
+    "Teil 2, Thema Einkaufen: „Samstag“",
+    "Kaufen Sie am Samstag ein?"
+   ],
+   [
+    "Teil 3, Karte: ein Glas Wasser",
+    "Kann ich bitte ein Glas Wasser haben?"
+   ],
+   [
+    "Teil 3, Karte: Fenster",
+    "Können Sie bitte das Fenster zumachen? Mir ist kalt."
+   ],
+   [
+    "Teil 3, Ihr Partner sagt: „Geben Sie mir bitte Ihren Bleistift!“",
+    "Tut mir leid, ich brauche ihn. Aber hier ist ein Kugelschreiber."
+   ]
+  ],
+  "model": "Sehr geehrte Damen und Herren,\nich möchte am 12. Juni bei Ihnen meinen Geburtstag feiern. Wir sind zehn Personen. Zwei Gäste essen kein Fleisch. Was können sie bei Ihnen essen? Bitte schicken Sie mir auch die Speisekarte.\nMit freundlichen Grüßen\nPriya Nair"
+ },
+ "words": [
+  [
+   "der Teil",
+   "noun",
+   "Der zweite Teil ist kurz.",
+   "die Teile",
+   ""
+  ],
+  [
+   "die Punkte",
+   "noun",
+   "Ich habe 45 Punkte.",
+   "die Punkte",
+   "one: der Punkt"
+  ],
+  [
+   "bestehen",
+   "verb",
+   "Diego möchte die Prüfung bestehen.",
+   "",
+   "hat bestanden"
+  ],
+  [
+   "das Zertifikat",
+   "noun",
+   "Für das Visum brauche ich ein Zertifikat.",
+   "die Zertifikate",
+   ""
+  ],
+  [
+   "der Prüfer",
+   "noun",
+   "Der Prüfer ist sehr freundlich.",
+   "die Prüfer",
+   ""
+  ],
+  [
+   "die Prüferin",
+   "noun",
+   "Die Prüferin gibt mir eine Karte.",
+   "die Prüferinnen",
+   ""
+  ],
+  [
+   "wählen",
+   "verb",
+   "Bitte wählen Sie eine Antwort.",
+   "",
+   "hat gewählt"
+  ],
+  [
+   "zweimal",
+   "adverb",
+   "Sie hören den Text zweimal.",
+   "",
+   ""
+  ],
+  [
+   "die Regel",
+   "noun",
+   "Die Regel ist einfach.",
+   "die Regeln",
+   ""
+  ],
+  [
+   "der Blick",
+   "noun",
+   "Ein Blick auf die Uhr hilft.",
+   "die Blicke",
+   ""
+  ],
+  [
+   "der Antwortbogen",
+   "noun",
+   "Schreiben Sie bitte auf den Antwortbogen.",
+   "die Antwortbogen",
+   ""
+  ],
+  [
+   "das Wörterbuch",
+   "noun",
+   "Ich habe ein Wörterbuch auf dem Handy.",
+   "die Wörterbücher",
+   ""
+  ],
+  [
+   "etwa",
+   "adverb",
+   "Der Weg dauert etwa zehn Minuten.",
+   "",
+   ""
+  ],
+  [
+   "fast",
+   "adverb",
+   "Ich bin fast fertig.",
+   "",
+   ""
+  ],
+  [
+   "der Keller",
+   "noun",
+   "Mein Fahrrad steht im Keller.",
+   "die Keller",
+   ""
+  ],
+  [
+   "die Kinderbetreuung",
+   "noun",
+   "Gibt es im Kurs eine Kinderbetreuung?",
+   "",
+   ""
+  ],
+  [
+   "Können Sie das bitte wiederholen?",
+   "phrase",
+   "Entschuldigung, können Sie das bitte wiederholen?",
+   "",
+   ""
+  ],
+  [
+   "Viel Glück!",
+   "expression",
+   "Viel Glück für die Prüfung!",
+   "",
+   ""
+  ]
+ ],
+ "also": {
+  "11": [
+   "Können Sie mir die Adresse bitte schicken"
+  ],
+  "13": [
+   "Ich bin 34",
+   "bin 34",
+   "Ich bin vierunddreißig Jahre alt",
+   "Ich bin vierunddreißig"
+  ],
+  "14": [
+   "Ich kann Türkisch und Deutsch",
+   "Ich spreche Deutsch und Türkisch"
+  ],
+  "15": [
+   "Ich gehe gern schwimmen",
+   "Ich schwimme sehr gern",
+   "Ich mag Schwimmen"
+  ],
+  "16": [
+   "Wann stehen Sie am Morgen auf",
+   "Wann stehen Sie morgens auf"
+  ],
+  "17": [
+   "Haben Sie auch Kinder"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Entschuldigung, wo sind hier die Toiletten? Im ersten Stock? – Nein, im ersten Stock ist das Café. Die Toiletten sind im zweiten Stock.",
+   [
+    "im ersten Stock",
+    "im zweiten Stock",
+    "im dritten Stock"
+   ],
+   "im zweiten Stock"
+  ],
+  [
+   "hear",
+   "Guten Tag, was möchten Sie trinken? Einen Kaffee? – Nein, danke. Kaffee trinke ich nur am Morgen. Einen Tee, bitte. Und ein Stück Kuchen.",
+   [
+    "einen Tee",
+    "einen Kaffee",
+    "ein Wasser"
+   ],
+   "einen Tee"
+  ],
+  [
+   "hear",
+   "Achtung, eine Durchsage! Der Zug nach Bonn fährt heute nicht von Gleis drei, sondern von Gleis dreizehn ab.",
+   [
+    "Gleis 3",
+    "Gleis 30",
+    "Gleis 13"
+   ],
+   "Gleis 13"
+  ],
+  [
+   "hear",
+   "Liebe Kundinnen und Kunden, unser Geschäft schließt in zehn Minuten. Bitte gehen Sie jetzt zur Kasse.",
+   [
+    "Das Geschäft öffnet um zehn Uhr.",
+    "Die Kunden sollen jetzt bezahlen.",
+    "Das Geschäft ist heute geschlossen."
+   ],
+   "Die Kunden sollen jetzt bezahlen."
+  ],
+  [
+   "hear",
+   "Hallo Priya, hier ist Amina. Um sechs kann ich leider nicht kommen, ich arbeite heute bis halb sieben. Geht es auch um sieben? Dann bis später!",
+   [
+    "um 18 Uhr",
+    "um 18.30 Uhr",
+    "um 19 Uhr"
+   ],
+   "um 19 Uhr"
+  ],
+  [
+   "hear",
+   "Guten Tag, Frau Nair, hier ist die Praxis Doktor Klein. Der Doktor ist am Montag leider krank. Bitte rufen Sie uns heute noch an. Wir finden einen anderen Termin.",
+   [
+    "Sie soll die Praxis anrufen.",
+    "Sie soll am Montag kommen.",
+    "Sie soll ein Medikament holen."
+   ],
+   "Sie soll die Praxis anrufen."
+  ],
+  [
+   "choice",
+   [
+    "Wiederholen Sie die Antwort.",
+    "Wählen Sie die richtige Antwort.",
+    "Schreiben Sie eine Antwort an Ihre Freundin."
+   ],
+   "Wählen Sie die richtige Antwort."
+  ],
+  [
+   "match",
+   [
+    [
+     "Familienname",
+     "Koval"
+    ],
+    [
+     "Geburtsjahr",
+     "1992"
+    ],
+    [
+     "Familienstand",
+     "verheiratet"
+    ],
+    [
+     "Beruf",
+     "Fahrer"
+    ],
+    [
+     "Hausnummer",
+     "14 b"
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Sehr ___ Damen und Herren, ich habe eine Bitte. (geehrt)",
+   "geehrte"
+  ],
+  [
+   "order",
+   "Leider kann ich am Freitag nicht kommen"
+  ],
+  [
+   "order",
+   "Können Sie mir bitte die Adresse schicken"
+  ],
+  [
+   "hear",
+   "Mein Name ist Lehner. Ich buchstabiere: L, E, H, N, E, R.",
+   [
+    "Lenner",
+    "Lehner",
+    "Lerner"
+   ],
+   "Lehner"
+  ],
+  [
+   "rewrite",
+   "Alter: 34 → Ich …",
+   "Ich bin 34 Jahre alt."
+  ],
+  [
+   "rewrite",
+   "Sprachen: Türkisch und Deutsch → Ich …",
+   "Ich spreche Türkisch und Deutsch."
+  ],
+  [
+   "rewrite",
+   "Hobby: schwimmen → Ich …",
+   "Ich schwimme gern."
+  ],
+  [
+   "rewrite",
+   "Thema Tagesablauf: „aufstehen“ (Sie) → Wann …",
+   "Wann stehen Sie auf?"
+  ],
+  [
+   "rewrite",
+   "Thema Familie: „Kinder“ (Sie) → Haben …",
+   "Haben Sie Kinder?"
+  ],
+  [
+   "match",
+   [
+    [
+     "Trinken Sie gern Kaffee?",
+     "Nein, ich trinke lieber Tee."
+    ],
+    [
+     "Wann beginnt Ihre Arbeit?",
+     "Um halb acht."
+    ],
+    [
+     "Wo kaufen Sie Gemüse?",
+     "Im Supermarkt."
+    ],
+    [
+     "Wie fahren Sie zum Kurs?",
+     "Mit der U-Bahn."
+    ],
+    [
+     "Haben Sie Geschwister?",
+     "Ja, zwei Brüder."
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Können Sie mich bitte den Bleistift geben?",
+    "Können Sie mir bitte der Bleistift geben?",
+    "Können Sie mir bitte den Bleistift geben?"
+   ],
+   "Können Sie mir bitte den Bleistift geben?"
+  ],
+  [
+   "hear",
+   "Entschuldigung, darf ich hier rauchen?",
+   [
+    "Nein, das ist hier leider verboten.",
+    "Nein, ich rauche nicht.",
+    "Ja, ich bin Raucher."
+   ],
+   "Nein, das ist hier leider verboten."
+  ],
+  [
+   "choice",
+   [
+    "Ja, ich esse gern Salz.",
+    "Vielen Dank für das Salz.",
+    "Ja, gern. Hier ist das Salz."
+   ],
+   "Ja, gern. Hier ist das Salz."
+  ],
+  [
+   "listen",
+   "Können Sie bitte langsam sprechen?",
+   "Können Sie bitte ___ sprechen?",
+   "langsam"
+  ],
+  [
+   "listen",
+   "Sie hören jeden Text zweimal.",
+   "Sie hören jeden Text ___ .",
+   "zweimal"
+  ],
+  [
+   "gap",
+   "Für die Reise nach Deutschland brauche ich das ___ A1.",
+   "Zertifikat"
+  ],
+  [
+   "gap",
+   "Ich bin am ___ Mai geboren. (5.)",
+   "fünften"
+  ],
+  [
+   "rewrite",
+   "Ich kann nicht kommen. Meine Tochter ist krank. (weil) → Ich kann nicht kommen, …",
+   "Ich kann nicht kommen, weil meine Tochter krank ist."
+  ],
+  [
+   "gap",
+   "Ich suche ___ Kurs am Abend. (ein)",
+   "einen"
+  ],
+  [
+   "order",
+   "Seit wann lernen Sie Deutsch"
+  ],
+  [
+   "gap",
+   "Letztes Jahr ___ ich noch in meiner Heimat. (sein)",
+   "war"
+  ],
+  [
+   "speak",
+   "Ich komme aus der Ukraine und wohne jetzt in Köln."
+  ],
+  [
+   "speak",
+   "Können Sie mir bitte Ihr Wörterbuch leihen?"
+  ]
+ ]
+}

@@ -7,6 +7,7 @@ import { Link } from '@/i18n/navigation'
 import { dirFor, type AppLocale } from '@/i18n/routing'
 import { buildLocaleMetadata } from '@/lib/seo/buildLocaleMetadata'
 import LessonsList from '@/components/learn-german/LessonsList'
+import PracticeExams from '@/components/learn-german/PracticeExams'
 import ExamPrepCTA from '@/components/learn-german/ExamPrepCTA'
 import { backward, bare } from '@/lib/learn-german/arrow'
 import DailyWords from '@/components/learn-german/DailyWords'
@@ -84,6 +85,7 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
             })),
           }}
         />
+        <PracticeExams level={level.id} locale={locale} />
       </div>
     </div>
   )

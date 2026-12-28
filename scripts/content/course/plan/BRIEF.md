@@ -13,7 +13,7 @@ Check with `node scripts/content/course/plan/check-lesson.mjs <id> [<id> ...]`. 
 ## Base file (`<id>.json`)
 - `id, level, titleDe`, `"draft": true`
 - `dialogue`: `titleDe`, `lines` [[speaker, German]] 6 to 10 short lines, `checks` 3 questions `{options: 3 German options, answer}`
-- `steps`: 5 to 8. Each: `table` (optional) `{rows, say}`, `examples` 3 to 5 sentences, `checks` 2 or 3 `{show?, options (3), answer}`. `say` = number of the column that gets a sound button per row (0 = first), or a list with one German text per row, or leave it out.
+- `steps`: 5 to 8. Each: `table` (optional) `{rows, say}`, `examples` 3 to 5 sentences, `checks` 2 or 3 `{show?, say?, options (3), answer}` (`say` = German that is heard, not shown: listening checks). `say` = number of the column that gets a sound button per row (0 = first), or a list with one German text per row, or leave it out.
 - `reading` (optional, use it whenever the E line names reading or writing): 1 to 3 short real-life texts: `{kind: "sign"|"ad"|"mail"|"chat"|"note"|"form", titleDe?, de, checks}`
 - `mistakes`: 5 to 7 `[wrong, right]`: mistakes real learners make
 - `cloze`: text with `{0} {1} ...` and `gaps` [[options], answer], 5 to 7 gaps, a real message or story

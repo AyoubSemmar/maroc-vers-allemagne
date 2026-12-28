@@ -59,7 +59,7 @@ export type Question = {
 }
 
 /** One question inside a step: `why` explains the right answer, `no` each wrong one. */
-export type StepCheck = { key: string; task: string; show?: string; options: string[]; answer: string; why: string; no: Record<string, string> }
+export type StepCheck = { key: string; task: string; show?: string; say?: string; options: string[]; answer: string; why: string; no: Record<string, string> }
 
 /** A lesson in the detailed format: small steps with a check after each. */
 export type DeepLesson = {

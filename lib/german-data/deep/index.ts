@@ -13,7 +13,8 @@ type Practice =
   | ['match', [string, string][]]
   | ['order' | 'speak', string]
   | ['listen', string, string, string]
-type Check = { options: string[]; show?: string; answer: string }
+/** say: German to be heard, not shown. */
+type Check = { options: string[]; show?: string; say?: string; answer: string }
 export type DeepBase = {
   id: string; level: string; insertAfter: number
   /** Not published yet: only shown by the development server. */
@@ -136,7 +137,7 @@ function compose(base: DeepBase, text: DeepText): Lesson {
       arabic: text.words[i][0], exampleArabic: text.words[i][1],
     })),
     exercise: { questions: base.practice.map((p, i) => {
-      const q = question(p, `${base.id}-q${i + 1}`, text.practice[i][0], text.practice[i][1])
+      const q = question(p, `${base.id}-x${i + 1}`, text.practice[i][0], text.practice[i][1])
       const also = base.also?.[i + 1]
       return also ? { ...q, also: [...(q.also ?? []), ...also] } : q
     }) },

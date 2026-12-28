@@ -1,12 +1,39 @@
 import type { Exam } from '@/lib/exams/types'
 import type { L3 } from '@/lib/toolStrings'
+import a1 from '@/lib/exams/a1.json'
+import a12 from '@/lib/exams/a1-2.json'
+import a13 from '@/lib/exams/a1-3.json'
 import b1 from '@/lib/exams/b1.json'
 import b2 from '@/lib/exams/b2.json'
 import dtz from '@/lib/exams/dtz.json'
 
 type Info = { exam: Exam; official: string; article: number; meta: L3; desc: L3; title: L3; sub: L3; pass: L3 }
 const TELC = { en: 'You need at least 135 of 225 points in the written part and 45 of 75 points in the oral part. That is 60 percent each.' } as L3
+const TELC_A1 = 'https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/start-deutsch-1-/-telc-deutsch-a1/'
+const START = { en: 'This test has 60 points, 15 for each part. In the real exam they are converted to 100 points: you pass with 60 of 100, that is with about 36 points here, and you must take all four parts.' } as L3
+const a1Info = (exam: unknown, n: 1 | 2 | 3): Info => ({
+  pass: START, exam: exam as Exam, official: TELC_A1, article: 599,
+  meta: [
+    { en: 'German A1 Practice Test with Answers (Goethe and telc Format) | GoGermany' } as L3,
+    { en: 'German A1 Practice Test 2 with Answers (Start Deutsch 1) | GoGermany' } as L3,
+    { en: 'German A1 Practice Test 3 with Answers (Start Deutsch 1) | GoGermany' } as L3,
+  ][n - 1],
+  desc: [
+    { en: 'Free A1 practice test in the format of Goethe and telc Start Deutsch 1: listening, reading, writing and speaking, with answers and reasons. Online or as PDF.' } as L3,
+    { en: 'Second free A1 practice test in the format of Start Deutsch 1: listening, reading, a form, a short message and speaking cards, with answers and reasons.' } as L3,
+    { en: 'Third free A1 practice test in the format of Start Deutsch 1: new listening and reading texts, form, message and speaking cards, with answers and reasons.' } as L3,
+  ][n - 1],
+  title: [
+    { en: 'German A1 Practice Test with Answers' } as L3,
+    { en: 'German A1 Practice Test 2' } as L3,
+    { en: 'German A1 Practice Test 3' } as L3,
+  ][n - 1],
+  sub: { en: 'A full test in the format of the Goethe and telc A1 exam (Start Deutsch 1). Do it online and see at once why an answer is right, or print it.' } as L3,
+})
 export const EXAMS: Record<string, Info> = {
+  a1: a1Info(a1, 1),
+  'a1-2': a1Info(a12, 2),
+  'a1-3': a1Info(a13, 3),
   b1: {
     pass: TELC,
     exam: b1 as unknown as Exam, official: 'https://www.telc.net/en/language-examinations/certificate-exams/german/certificate-german-telc-german-b1/', article: 636,

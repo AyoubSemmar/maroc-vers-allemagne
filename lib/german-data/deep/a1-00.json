@@ -1,0 +1,124 @@
+{
+"id":"a1-00",
+"level":"A1",
+"draft":true,
+"titleDe":"Das Alphabet",
+"dialogue":{
+"titleDe":"Im Büro der Sprachschule",
+"lines":[
+["Herr Lang","Guten Tag! Wie ist Ihr Familienname, bitte?"],
+["Priya","Nair."],
+["Herr Lang","Wie schreibt man das?"],
+["Priya","Ich buchstabiere: N, A, I, R."],
+["Herr Lang","Danke. Und Ihr Vorname?"],
+["Priya","Priya. P, R, I, Y, A."],
+["Herr Lang","Mit J oder mit Y?"],
+["Priya","Mit Y, bitte."],
+["Herr Lang","Danke, Frau Nair. Der Name ist jetzt richtig."]
+],
+"checks":[
+{"options":["Neir","Nair","Naier"],"answer":"Nair"},
+{"options":["Wie schreibt man das?","Was bedeutet das?","Danke. Und Ihr Vorname?"],"answer":"Wie schreibt man das?"},
+{"options":["J","A","Y"],"answer":"Y"}
+]
+},
+"steps":[
+{"table":{"rows":[["A a","der Apfel",""],["B b","das Baby",""],["C c","der Computer",""],["D d","Deutschland",""],["E e","der Elefant",""],["F f","das Foto",""],["G g","das Glas",""],["H h","das Hotel",""],["I i","das Internet",""],["J j","ja",""],["K k","der Kaffee",""],["L l","die Lampe",""],["M m","die Musik",""]],"say":["A, Apfel","B, Baby","C, Computer","D, Deutschland","E, Elefant","F, Foto","G, Glas","H, Hotel","I, Internet","J, ja","K, Kaffee","L, Lampe","M, Musik"]},"examples":["Das ist ein Hotel.","Das ist ein Glas.","Das ist das Alphabet."],"checks":[{"options":["q","g","j"],"answer":"g"},{"options":["das Hotel","das hotel","Das hoteL"],"answer":"das Hotel"},{"options":["Foto","Kaffee","Hotel"],"answer":"Hotel"}]},
+{"table":{"rows":[["N n","der Name",""],["O o","die Oma",""],["P p","das Papier",""],["Q q","das Quiz",""],["R r","das Radio",""],["S s","die Sonne",""],["T t","der Tee",""],["U u","die Uhr",""],["V v","der Vater",""],["W w","das Wasser",""],["X x","das Taxi",""],["Y y","das Handy",""],["Z z","die Zeit",""]],"say":["N, Name","O, Oma","P, Papier","Q, Quiz","R, Radio","S, Sonne","T, Tee","U, Uhr","V, Vater","W, Wasser","X, Taxi","Ypsilon, Handy","Z, Zeit"]},"examples":["Das ist das Radio.","Das ist das Taxi.","Das Wasser ist im Glas."],"checks":[{"options":["S","Z","X"],"answer":"Z"},{"options":["u","a","w"],"answer":"u"},{"options":["Foto","Vater","Wasser"],"answer":"Wasser"}]},
+{"table":{"rows":[["Ä ä","das Mädchen",""],["Ö ö","das Öl",""],["Ü ü","die Tür",""],["ß","die Straße",""]],"say":["Ä, Mädchen","Ö, Öl","Ü, Tür","Eszett, Straße"]},"examples":["Das ist die Tür.","Das ist das Öl.","Das ist die Straße."],"checks":[{"options":["ö","ü","ä"],"answer":"ü"},{"options":["Eszett","Ypsilon","B"],"answer":"Eszett"}]},
+{"table":{"rows":[["B C D E G P T W",""],["F L M N R S",""],["A H K",""],["Q U",""],["I O",""],["J V X Y Z",""]],"say":["B, C, D, E, G, P, T, W","F, L, M, N, R, S","A, H, K","Q, U","I, O","Jot, Vau, Ix, Ypsilon, Zett"]},"examples":["Wie schreibt man das?","Buchstabieren Sie bitte Ihren Namen.","Mein Familienname ist Haddad: H, A, Doppel-D, A, D.","Mein Vorname ist Jonas: J wie Jacke."],"checks":[{"options":["Beber","Wieber","Weber"],"answer":"Weber"},{"options":["Ane","Anne","Aanne"],"answer":"Anne"},{"options":[".","@","-"],"answer":"."}]},
+{"table":{"rows":[["ei","drei",""],["ie","vier",""],["eu","neun",""],["äu","die Häuser",""],["au","das Auto",""],["i-e","die Familie",""],["i-e","Italien",""]],"say":["drei","vier","neun","die Häuser","das Auto","die Familie","Italien"]},"examples":["Das ist ein Auto.","Das ist die Familie.","Das ist Aufgabe drei.","Die Häuser sind neu."],"checks":[{"options":["drei","Italien","vier"],"answer":"vier"},{"options":["Auto","neun","drei"],"answer":"neun"}]},
+{"table":{"rows":[["v","vier",""],["v","das Visum",""],["v","November",""],["w","das Wort",""],["s","sieben",""],["s","das Haus",""],["z","zehn",""],["j","das Jahr",""]],"say":["vier","das Visum","November","das Wort","sieben","das Haus","zehn","das Jahr"]},"examples":["Das ist das Visum.","Ich verstehe das Wort.","Das ist das Haus Nummer zehn."],"checks":[{"options":["Visum","Vater","Foto"],"answer":"Visum"},{"options":["w","b","f"],"answer":"f"},{"options":["Haus","sieben","Test"],"answer":"sieben"}]},
+{"table":{"rows":[["sch","die Schule",""],["sp","sprechen",""],["st","die Stadt",""],["st","der Test",""],["ch","ich",""],["ch","das Buch",""],["chs","sechs",""],["tsch","Deutsch",""]],"say":["die Schule","sprechen","die Stadt","der Test","ich","das Buch","sechs","Deutsch"]},"examples":["Ich spreche Deutsch.","Das ist die Schule.","Das Buch ist einfach."],"checks":[{"options":["Stadt","Test","Haus"],"answer":"Stadt"},{"options":["Buch","acht","ich"],"answer":"ich"},{"options":["sch","ks","chts"],"answer":"ks"}]},
+{"table":{"rows":[["qu","das Quiz",""],["ck","der Zucker",""],["tz","der Platz",""],["ng","lang",""],["pf","der Apfel",""],["ph","das Alphabet",""],["th","das Thema",""]],"say":["das Quiz","der Zucker","der Platz","lang","der Apfel","das Alphabet","das Thema"]},"examples":["Der Zucker ist hier.","Ich lese die E-Mail.","Das Baby ist sechs Monate alt."],"checks":[{"options":["Alphabet","Apfel","Platz"],"answer":"Alphabet"},{"options":["ts","ch","k"],"answer":"k"}]}
+],
+"reading":[
+{"kind":"form","titleDe":"Anmeldung zum Deutschkurs","de":"Bitte in GROSSBUCHSTABEN schreiben!\n\nFamilienname:  NAIR\nVorname:  PRIYA\nE-Mail:  priya.nair@example.com","checks":[{"options":["Vorname","Familienname","E-Mail"],"answer":"Familienname"},{"options":["DIEGO","diego","Diego"],"answer":"DIEGO"},{"options":["ät","Minus","Punkt"],"answer":"Punkt"}]}
+],
+"mistakes":[
+["Ich schpreche Deutsch.","Ich spreche Deutsch."],
+["Das ist drie.","Das ist drei."],
+["das Wisum","das Visum"],
+["die strasse","die Straße"],
+["Ich ferstehe nicht.","Ich verstehe nicht."],
+["Wie schreibt das?","Wie schreibt man das?"],
+["Mein Vorname ist Haddad.","Mein Familienname ist Haddad."]
+],
+"cloze":{
+"text":"Hallo! Ich {0} Oleh Koval.\nOleh ist der Vorname, Koval ist der {1}.\nIch buchstabiere: K, O, {2}, A, L.\nMeine Frau heißt Iryna: I, R, {3}, N, A.\nDas ist Sofia: mit F, nicht mit {4}.\nSofia lernt jetzt das {5}: A, B, C …",
+"gaps":[
+[["heiße","hieße","heise"],"heiße"],
+[["Familienname","Vorname","Buchstabe"],"Familienname"],
+[["V","W","F"],"V"],
+[["Y","I","J"],"Y"],
+[["PH","SCH","NG"],"PH"],
+[["Alphabet","Taxi","Hotel"],"Alphabet"]
+]
+},
+"produce":{
+"min":4,
+"max":15,
+"starts":[
+["Mein Vorname ist …","Mein Vorname ist Amina."],
+["Mein Familienname ist …","Mein Familienname ist Haddad."],
+["Ich buchstabiere: …","Ich buchstabiere: A, M, I, N, A."],
+["Meine E-Mail ist …","Meine E-Mail ist amina Punkt haddad ät example Punkt com."]
+],
+"model":"Mein Name ist Priya Nair.\nIch buchstabiere: N, A, I, R."
+},
+"words":[
+["das Alphabet","noun","Das Alphabet hat 26 Buchstaben.","die Alphabete"],
+["der Buchstabe","noun","B ist ein Buchstabe.","die Buchstaben"],
+["buchstabieren","verb","Ich buchstabiere den Namen."],
+["der Name","noun","Der Name ist Weber.","die Namen"],
+["der Vorname","noun","Ihr Vorname ist Iryna.","die Vornamen"],
+["der Familienname","noun","Wie ist Ihr Familienname?","die Familiennamen"],
+["großgeschrieben","adjective","Der Name ist großgeschrieben."],
+["das Bild","noun","Das Bild ist einfach.","die Bilder"],
+["hören","verb","Ich höre die Wörter."],
+["lesen","verb","Ich lese den Text.","","liest"],
+["schreiben","verb","Ich schreibe das Wort."],
+["sprechen","verb","Sprechen Sie langsam, bitte!","","spricht"],
+["sagen","verb","Was sagt Frau Berger?"],
+["das Baby","noun","Das Baby heißt Mia.","die Babys"],
+["das Taxi","noun","Hier ist ein Taxi.","die Taxis"],
+["das Radio","noun","Ich höre Radio.","die Radios"],
+["der Computer","noun","Das ist mein Computer.","die Computer"],
+["das Hotel","noun","Wo ist das Hotel?","die Hotels"],
+["das Internet","noun","Das Wort ist im Internet."],
+["die E-Mail","noun","Ich schreibe eine E-Mail.","die E-Mails"],
+["die CD","noun","Der Text ist auf CD.","die CDs"]
+],
+"also":{
+"14":["drei"],
+"15":["neun"],
+"16":["sprechen"],
+"17":["4"]
+},
+"practice":[
+["match",[["G","g"],["Q","q"],["R","r"],["D","d"],["B","b"]]],
+["hear","E",["I","E","A"],"E"],
+["hear","W",["W","V","F"],"W"],
+["hear","G",["J","K","G"],"G"],
+["hear","Zett",["S","Z","C"],"Z"],
+["hear","O, L, E, H",["OLHE","ALEH","OLEH"],"OLEH"],
+["hear","B, E, R, G, E, R",["BERGER","BURGER","BERGEN"],"BERGER"],
+["hear","Wein",["Wien","Wein","Wand"],"Wein"],
+["hear","zehn",["sehen","zehn","wen"],"zehn"],
+["hear","Tür",["Tür","Tier","Tor"],"Tür"],
+["match",[["das Baby","👶"],["das Taxi","🚕"],["das Radio","📻"],["der Computer","💻"],["das Hotel","🏨"]]],
+["choice",["viel","Video","wie"],"viel"],
+["choice",["sieben","vier","Familie"],"Familie"],
+["gap","dr___ (3)","ei"],
+["gap","n___n (9)","eu"],
+["gap","___rechen 🗣️","sp"],
+["listen","Bitte noch einmal: vier!","Bitte noch einmal: ___ !","vier"],
+["listen","Hier ist das Bild.","Hier ist das ___ .","Bild"],
+["rewrite","A, M, I, N, A. → Der Vorname ist …","Der Vorname ist Amina."],
+["rewrite","K, E, Doppel-L, E, R. → Der Familienname ist …","Der Familienname ist Keller."],
+["order","Wie schreibt man das auf Deutsch"],
+["choice",["Was bedeutet das?","Noch einmal langsam, bitte!","Das ist richtig."],"Noch einmal langsam, bitte!"],
+["speak","Wie schreibt man das?"],
+["speak","Ich lese und spreche Deutsch."]
+]
+}

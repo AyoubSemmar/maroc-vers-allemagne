@@ -6,6 +6,7 @@ import type { AppLocale } from '@/i18n/routing'
 import { buildLocaleMetadata } from '@/lib/seo/buildLocaleMetadata'
 import { warmUpFor } from '@/lib/learn-german/warmUp'
 import tableSound from '@/lib/german-data/table-sound.json'
+import PracticeExams from '@/components/learn-german/PracticeExams'
 import LessonClient from './LessonClient'
 
 // Every lesson × locale used to render with the site-default <title> and
@@ -65,6 +66,7 @@ export default async function LessonPage({
           warmUp={warmUpFor(lessonId, locale)}
           tableSound={(tableSound as Record<string, (string | null)[][]>)[lessonId]}
         />
+        {!nextLesson && <PracticeExams level={level.id} locale={locale} />}
       </div>
     </div>
   )
