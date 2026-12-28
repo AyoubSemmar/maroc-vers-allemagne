@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import { useTranslations } from 'next-intl'
 import { Link, usePathname } from '@/i18n/navigation'
+import { mixOrder } from '@/lib/learn-german/mixOptions'
 import AudioButton from '@/components/learn-german/AudioButton'
 import SkillIcon from '@/components/learn-german/SkillIcon'
 import { SKILL_LABELS, type Skill } from '@/lib/learn-german/assignmentAI'
@@ -161,7 +162,8 @@ export default function AssignmentRunner({
               <div key={qi} className="border border-gray-200 rounded-xl p-4">
                 <p className="font-semibold text-sm text-gray-900 mb-3" dir="ltr">{qi + 1}. {q.q}</p>
                 <div className="flex flex-col gap-2">
-                  {q.options.map((opt, oi) => {
+                  {mixOrder(q.options.length, `${assignment.id}-${qi}`).map((oi) => {
+                    const opt = q.options[oi]
                     const picked = choices[qi] === oi
                     let cls = 'border-gray-200 text-gray-700 hover:border-green-400'
                     if (!done && picked) cls = 'border-green-600 bg-green-50 text-green-800'

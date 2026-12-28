@@ -1,3 +1,4 @@
+import { mixOptions } from './mixOptions'
 import { levels } from '@/lib/german-data'
 import { localizeLesson } from '@/lib/german-data/localize'
 import type { AppLocale } from '@/i18n/routing'
@@ -12,7 +13,7 @@ export type WarmUpQuestion = { key: string; task: string; say?: string; options:
 export function tapQuestions(lesson: Lesson): WarmUpQuestion[] {
   return lesson.exercise.questions
     .filter((q) => q.type === 'multiple-choice' && q.options && new Set(q.options).size >= 3 && q.options.includes(q.answer))
-    .map((q) => ({ key: q.id, task: q.question, say: q.audioPrompt, options: q.options!, answer: q.answer }))
+    .map((q) => ({ key: q.id, task: q.question, say: q.audioPrompt, options: mixOptions(q.options!, q.id), answer: q.answer }))
 }
 
 /** One tap question each from up to six earlier lessons, also across the border between two levels. */

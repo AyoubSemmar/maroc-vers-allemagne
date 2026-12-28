@@ -8,6 +8,7 @@ import type { Lesson, Level, GrammarTable, VocabItem, Gender } from '@/lib/germa
 import { useProgress } from '@/lib/useProgress'
 import BidiText from '@/components/learn-german/BidiText'
 import AudioButton from '@/components/learn-german/AudioButton'
+import { mixOptions } from '@/lib/learn-german/mixOptions'
 import { isRight } from '@/lib/learn-german/checkAnswer'
 import DragDropExercise from '@/components/learn-german/DragDropExercise'
 import MatchingExercise from '@/components/learn-german/MatchingExercise'
@@ -652,7 +653,7 @@ export default function LessonClient({
 
                   {q.type === 'multiple-choice' && (
                     <div className="flex flex-col gap-2 mr-10">
-                      {q.options?.map((opt) => {
+                      {q.options && mixOptions(q.options, q.id).map((opt) => {
                         const isSel = selected === opt
                         const isAns = opt === q.answer
                         let cls = 'border-gray-200 text-gray-700 hover:border-green-400 hover:bg-green-50'
