@@ -20,6 +20,7 @@ export type DeepBase = {
   /** Not published yet: only shown by the development server. */
   draft?: boolean
   titleDe: string
+  /** Lines: speaker, German, and how to read it aloud when that differs (spelled names). */
   dialogue: { titleDe: string; lines: string[][]; checks: Check[] }
   /** say: number of the column with a sound button, or one German text per row. */
   steps: { table?: { rows: string[][]; say?: number | string[] }; examples: string[]; checks: Check[] }[]
@@ -100,7 +101,7 @@ function compose(base: DeepBase, text: DeepText): Lesson {
   const deep: DeepLesson = {
     intro: text.intro,
     goals: text.goals,
-    dialogue: { titleDe: base.dialogue.titleDe, scene: text.dialogue.scene, lines: base.dialogue.lines.map(([who, de], i) => ({ who, de, text: text.dialogue.lines[i] })), checks: checks(base.dialogue.checks, text.dialogue.checks, `${base.id}-d`) },
+    dialogue: { titleDe: base.dialogue.titleDe, scene: text.dialogue.scene, lines: base.dialogue.lines.map(([who, de, say], i) => ({ who, de, say, text: text.dialogue.lines[i] })), checks: checks(base.dialogue.checks, text.dialogue.checks, `${base.id}-d`) },
     steps: base.steps.map((s, i) => {
       const t = text.steps[i]
       return {

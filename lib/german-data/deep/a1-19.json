@@ -18,22 +18,22 @@
 ],
 "checks":[
 {"options":["Ja, das ist richtig!","Noch einmal, bitte!","Das Heft."],"answer":"Noch einmal, bitte!"},
-{"options":["✗","👂","🗣️"],"answer":"✗"},
+{"options":["☐","☒","○"],"answer":"☒"},
 {"options":["der","die","das"],"answer":"das"}
 ]
 },
 "steps":[
-{"table":{"rows":[["1 📖",""],["2 💬",""],["3 ✏️",""],["4 👂",""]]},"examples":["Das ist der Text.","Das ist die Aufgabe.","Das ist die Antwort.","Das ist die Lösung."],"checks":[{"options":["der Text","die Aufgabe","die Lösung"],"answer":"die Aufgabe"},{"options":["die Lösung","die Frage","der Text"],"answer":"die Lösung"}]},
+{"table":{"rows":[["1",""],["2",""],["3",""],["4",""]]},"examples":["Das ist der Text.","Das ist die Aufgabe.","Das ist die Antwort.","Das ist die Lösung."],"checks":[{"options":["der Text","die Aufgabe","die Lösung"],"answer":"die Aufgabe"},{"options":["die Lösung","die Frage","der Text"],"answer":"die Lösung"}]},
 {"table":{"rows":[["5 Min.",""],["15 Min.",""],["10 Min.",""]]},"examples":["Ich lerne Deutsch.","Ich wiederhole die Wörter.","Ich frage und ich antworte."],"checks":[{"options":["ankreuzen","fragen","wiederholen"],"answer":"wiederholen"},{"options":["15 Min.","5 Min.","30 Min."],"answer":"5 Min."}]},
 {"table":{"rows":[["Ich verstehe nicht.",""],["Noch einmal, bitte.",""],["Langsam, bitte.",""],["Was bedeutet das?",""],["Wie heißt das auf Deutsch?",""]],"say":0},"examples":["Ich verstehe das Wort nicht.","Was bedeutet „Seite“?","Noch einmal langsam, bitte.","Ich habe eine Frage."],"checks":[{"options":["Wie heißt das auf Deutsch?","Was bedeutet das?","Langsam, bitte."],"answer":"Wie heißt das auf Deutsch?"},{"options":["Wie heißt das auf Deutsch?","Noch einmal, bitte.","Was bedeutet das?"],"answer":"Was bedeutet das?"},{"options":["Das ist richtig.","Langsam, bitte.","Ich antworte."],"answer":"Langsam, bitte."}]},
 {"table":{"rows":[["ich","lern","e"],["du","lern","st"],["Sie","lern","en"]],"say":["ich lerne","du lernst","Sie lernen"]},"examples":["Ich lerne.","Du lernst.","Sie lernen.","Lernen Sie Deutsch?"],"checks":[{"options":["lerne","Ich","Deutsch"],"show":"Ich lerne Deutsch.","answer":"lerne"},{"options":["frage","fragst","fragen"],"answer":"fragen"},{"options":["noch einmal","Ich verstehe nicht.","das Wort und die Antwort"],"answer":"Ich verstehe nicht."}]},
 {"table":{"rows":[["Kurs",""],["der",""],["der Kurs",""],["die Kurse",""]],"say":0},"examples":["Das ist der Kurs.","Das ist die Frage.","Das ist das Wort.","Das sind die Wörter."],"checks":[{"options":["Wort","Ich","lerne"],"show":"Ich lerne das Wort.","answer":"Wort"},{"options":["das heft","Das heft","das Heft"],"answer":"das Heft"},{"options":["die Frage","die Fragen","der Kurs"],"answer":"die Fragen"}]},
-{"table":{"rows":[["der","Satz","die Sätze",""],["der","Fehler","die Fehler",""],["die","Aufgabe","die Aufgaben",""],["die","Antwort","die Antworten",""],["das","Heft","die Hefte",""]],"say":["der Satz, die Sätze","der Fehler, die Fehler","die Aufgabe, die Aufgaben","die Antwort, die Antworten","das Heft, die Hefte"]},"examples":["Der Satz ist richtig.","Die Antwort ist falsch.","Das Wort ist einfach."],"checks":[{"options":["die Seite, die Seiten","Seite","die Seite"],"answer":"die Seite, die Seiten"},{"options":["der Fehler","die Fehlers","die Fehler"],"answer":"die Fehler"}]},
+{"table":{"rows":[["der","Satz","die Sätze",""],["der","Fehler","die Fehler",""],["die","Aufgabe","die Aufgaben",""],["die","Antwort","die Antworten",""],["das","Heft","die Hefte",""]],"say":["der Satz, die Sätze","der Fehler, die Fehler","die Aufgabe, die Aufgaben","die Antwort, die Antworten","das Heft, die Hefte"]},"examples":["Der Satz ist richtig.","Die Antwort ist falsch.","Das Wort ist einfach."],"checks":[{"options":["die Seite, die Seiten","Seite, die Seiten","die Seite"],"answer":"die Seite, die Seiten"},{"options":["der Fehler","die Fehlers","die Fehler"],"answer":"die Fehler"}]},
 {"table":{"rows":[["ä","ae","die Sätze → die Saetze"],["ö","oe","die Lösung → die Loesung"],["ü","ue","fünf → fuenf"],["ß","ss","heißen → heissen"]],"say":["die Sätze","die Lösung","fünf","heißen"]},"examples":["Die Lösung ist falsch.","Die Sätze sind einfach.","Ich heiße Diego."],"checks":[{"options":["die Losung","die Loesung","die Lohsung"],"answer":"die Loesung"},{"options":["heissen","heiben","heizen"],"answer":"heissen"}]},
 {"table":{"rows":[["Hören","ca. 20 Min.",""],["Lesen","25 Min.",""],["Schreiben","20 Min.",""],["Sprechen","ca. 15 Min.",""]],"say":["Hören","Lesen","Schreiben","Sprechen"]},"examples":["Richtig oder falsch? Kreuzen Sie an.","Lesen Sie den Text und die Aufgabe.","Nur eine Antwort ist richtig.","Zum Beispiel: Das Wort „Kurs“ ist einfach."],"checks":[{"options":["Fehler","Frage","Beispiel"],"answer":"Beispiel"},{"options":["richtig","falsch","einfach"],"answer":"falsch"},{"options":["60","50","90"],"answer":"60"}]}
 ],
 "reading":[
-{"kind":"note","titleDe":"Test: Teil 1","de":"Richtig oder falsch? Kreuzen Sie an.\n\nBeispiel\n0. „Das Heft“ ist richtig.   ☒ richtig   ☐ falsch\n\nAufgaben\n1. „Lernen“ ist ein Verb.   ☐ richtig   ☐ falsch\n2. „Der Frage“ ist richtig.   ☐ richtig   ☐ falsch","checks":[{"options":["wiederholen","fragen","ankreuzen"],"answer":"ankreuzen"},{"options":["falsch","richtig"],"answer":"richtig"},{"options":["richtig","falsch"],"answer":"falsch"}]}
+{"kind":"note","titleDe":"Test: Teil 1","de":"Richtig oder falsch? Kreuzen Sie an.\n\nBeispiel\n0. „Das Heft“ ist richtig.   ☒ richtig   ☐ falsch\n\nAufgaben\n1. „Lernen“ ist ein Verb.   ☐ richtig   ☐ falsch\n2. „Der Frage“ ist richtig.   ☐ richtig   ☐ falsch","checks":[{"options":["wiederholen","fragen","ankreuzen"],"answer":"ankreuzen"},{"options":["richtig","falsch"],"answer":"richtig"},{"options":["richtig","falsch"],"answer":"falsch"}]}
 ],
 "mistakes":[
 ["Kurs","der Kurs, die Kurse"],
@@ -45,7 +45,7 @@
 ["heiben","heißen"]
 ],
 "cloze":{
-"text":"Frau Berger: Das ist {0} Aufgabe.\nOleh: Ich verstehe {1}. Noch {2}, bitte!\nFrau Berger: Gern. Das ist Aufgabe zwei: richtig oder {3}?\nOleh: Was {4} „Lösung“?\nFrau Berger: Die Lösung ist die richtige Antwort.\nOleh: Danke! Und wie heißt das {5} Deutsch? ✏️",
+"text":"Frau Berger: Das ist {0} Aufgabe.\nOleh: Ich verstehe {1}. Noch {2}, bitte!\nFrau Berger: Gern. Das ist Aufgabe zwei: richtig oder {3}?\nOleh: Was {4} „Lösung“?\nFrau Berger: Zum Beispiel: Aufgabe eins ist richtig. Das ist die Lösung.\nOleh: Danke! Und wie heißt das {5} Deutsch?",
 "gaps":[
 [["die","der","das"],"die"],
 [["nicht","richtig","einmal"],"nicht"],
@@ -89,7 +89,7 @@
 ["noch","adverb","Noch eine Frage, bitte!"],
 ["einfach","adjective","Der Test ist einfach."],
 ["das Beispiel","noun","Hier ist ein Beispiel.","die Beispiele"],
-["zum Beispiel","phrase","Ein Artikel ist zum Beispiel „der“.","","short: z. B."],
+["zum Beispiel","phrase","Ein Artikel ist zum Beispiel „der“.","","z. B."],
 ["der Test","noun","Das ist nur ein Test.","die Tests"],
 ["die Hausaufgabe","noun","Die Hausaufgabe ist auf Seite 7.","die Hausaufgaben"],
 ["die Seite","noun","Bitte Seite 5 lesen!","die Seiten"],
@@ -117,13 +117,15 @@
 ["gap","das Wort, die ___","Wörter"],
 ["listen","Die Frage noch einmal, bitte!","Die Frage noch ___ , bitte!","einmal"],
 ["listen","Das Beispiel ist falsch.","Das ___ ist falsch.","Beispiel"],
-["gap","Ich ___ den Satz. (wiederholen)","wiederhole"],
+["gap","Ich ___ die Frage. (wiederholen)","wiederhole"],
 ["gap","Du ___ und ich antworte. (fragen)","fragst"],
 ["match",[["Was bedeutet „falsch“?","nicht richtig"],["Wie heißt das auf Deutsch? 📓","das Heft"],["Ist der Satz richtig?","Ja, der Satz ist richtig."],["Noch einmal, bitte!","Gern, ich wiederhole."]]],
 ["order","Wie heißt das Wort auf Deutsch"],
 ["order","Ich verstehe die Aufgabe nicht"],
 ["order","Was bedeutet das Wort auf Seite 5"],
 ["rewrite","Das Beispiel ist richtig. → Das Beispiel ist …","Das Beispiel ist nicht richtig."],
+["rewrite","Ich lerne Deutsch. → Du …","Du lernst Deutsch."],
+["hear","die Fragen",["die Frage","die Fragen","ich frage"],"die Fragen"],
 ["speak","Ich verstehe nicht. Noch einmal, bitte!"],
 ["speak","Was bedeutet das Wort?"],
 ["speak","Wie heißt das auf Deutsch?"]

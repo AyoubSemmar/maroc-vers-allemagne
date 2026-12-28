@@ -19,6 +19,27 @@ for(const id of args){
     else if(x.head||x.tableCells)E(n+' head without table')})
   len('reading',b.reading,t.reading);(b.reading??[]).forEach((r,i)=>{checks('reading '+(i+1),r.checks,t.reading?.[i]?.checks);if(!['sign','ad','mail','chat','note','form'].includes(r.kind))E('reading kind '+r.kind)})
   len('mistakes',b.mistakes,t.mistakes)
+  if(loc!=='en'){
+    // Compared with the English file, place by place.
+    const e=JSON.parse(fs.readFileSync(`${D}${id}.en.json`,'utf8')),flat=(o,k='')=>typeof o==='string'?[[k,o]]:o&&typeof o==='object'?Object.entries(o).flatMap(([q,v])=>q==='note'?[]:flat(v,k+'/'+q)):[]
+    const T=new Map(flat(t)),german=JSON.stringify(b);let same=0,bold=0,num=0;const list=flat(e)
+    for(const [k,x] of list){const y=T.get(k);if(y===undefined){E('missing '+k);continue}
+      if(!y.trim()&&x.trim())E('empty '+k)
+      if(x===y&&/[a-z]{4,} [a-z]{3,}/i.test(x)&&!german.includes(x)){same++;if(same<4)W(`like English ${k}: ${x.slice(0,60)}`)}
+      const B=s=>(s.match(/\*\*[^*]+\*\*/g)??[]).length;if(B(x)!==B(y)&&++bold<4)W(`bold ${B(x)}/${B(y)} ${k}`)
+      if(/[٠-٩۰-۹०-९]/.test(y))E('digits '+k)
+      const N=s=>(s.match(/\d+/g)??[]).sort().join();if(N(x)!==N(y)&&++num<4)W(`numbers ${k}: ${N(x)} | ${N(y)}`)}
+    if(T.size>list.length)for(const k of T.keys())if(!list.some(q=>q[0]===k)){E('extra '+k);break}
+    if(same>3)W(`${same} texts like English`);if(bold>3)W(`${bold} texts with other bold parts`);if(num>3)W(`${num} texts with other numbers`)
+    const script={ar:/[\u0600-\u06ff]/,fa:/[\u0600-\u06ff]/,ur:/[\u0600-\u06ff]/,ru:/[\u0400-\u04ff]/,uk:/[\u0400-\u04ff]/,hi:/[\u0900-\u097f]/,zh:/[\u4e00-\u9fff]/}[loc]
+    if(script)for(const [k,y] of T)if(/\/(text|intro|goals|scene|task)/.test(k)&&!script.test(y))E('not translated '+k)
+  }
+  // Found by the reviewers of A1: internal names in texts, and gaps whose answer stands in the same text.
+  const inner=JSON.stringify(t).match(/\b[abc][12]-\d\d\b/g);if(inner&&loc==='en')E('internal lesson name in the text: '+[...new Set(inner)])
+  if(b.cloze)b.cloze.gaps.forEach(([,a],i)=>{const w=a.trim();if(w.length>4&&new RegExp(`(?<![\\p{L}])${w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}(?![\\p{L}])`,'u').test(b.cloze.text))W(`cloze gap ${i}: "${w}" stands in the text`)})
+  const two=[...b.steps.flatMap(x=>x.checks),...b.dialogue.checks,...(b.reading??[]).flatMap(x=>x.checks)].filter(c=>c.options.length===2)
+  if(two.some(c=>c.options.includes('falsch')&&c.options[0]!=='richtig'))E('two options are not mixed: always richtig first, falsch second')
+  if(two.length>2&&two.every(c=>c.answer===c.options[0]))W('all right/wrong questions have the first answer')
   if(b.cloze){len('cloze',b.cloze.gaps,t.cloze?.why);b.cloze.gaps.forEach(([o,a],i)=>{if(!o.includes(a))E('cloze '+i);if(!b.cloze.text.includes(`{${i}}`))E('cloze text has no {'+i+'}')});if((b.cloze.text.match(/\{\d+\}/g)??[]).length!==b.cloze.gaps.length)E('cloze gaps and text')}else W('no cloze')
   if(b.produce){len('starts',b.produce.starts,t.produce?.startsText);const n=b.produce.model.split(/\s+/).length;if(n<b.produce.min||n>b.produce.max)E(`model has ${n} words, range ${b.produce.min}-${b.produce.max}`);if(!t.produce?.points?.length||!t.produce?.check?.length)E('produce points/check')}else W('no produce')
   len('words',b.words,t.words);const seen=new Set

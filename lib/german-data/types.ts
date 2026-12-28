@@ -65,7 +65,7 @@ export type StepCheck = { key: string; task: string; show?: string; say?: string
 export type DeepLesson = {
   intro: string
   goals: string[]
-  dialogue: { titleDe: string; scene: string; lines: { who: string; de: string; text: string }[]; checks: StepCheck[] }
+  dialogue: { titleDe: string; scene: string; lines: { who: string; de: string; say?: string; text: string }[]; checks: StepCheck[] }
   steps: {
     title: string
     text: string

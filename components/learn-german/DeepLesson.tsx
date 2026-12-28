@@ -177,7 +177,7 @@ export default function DeepLesson({ id, deep, table }: { id: string; deep: Deep
       <section className={card}>
         <div className="flex items-center justify-between gap-3">
           <h2 className="text-lg font-bold text-gray-900"><bdi>{deep.dialogue.titleDe}</bdi></h2>
-          <AudioButton text={deep.dialogue.lines.map((l) => l.de).join(' ')} whole />
+          <AudioButton text={deep.dialogue.lines.map((l) => l.say ?? l.de).join(' ')} whole />
         </div>
         <p className="mt-1 text-gray-700"><BidiText text={deep.dialogue.scene} /></p>
         <div className="mt-5 flex flex-col gap-6 rounded-2xl bg-gray-50 p-4 sm:p-5">
@@ -192,7 +192,7 @@ export default function DeepLesson({ id, deep, table }: { id: string; deep: Deep
             const first = l.who === deep.dialogue.lines[0].who
             return (
               <li key={i} dir="ltr" className={`flex items-start gap-2 ${first ? '' : 'flex-row-reverse'}`}>
-                <AudioButton text={l.de} size="sm" whole />
+                <AudioButton text={l.say ?? l.de} size="sm" whole />
                 <div className={`max-w-[85%] rounded-2xl px-4 py-2.5 text-start ${first ? 'bg-gray-100' : 'bg-green-50'}`}>
                   <p className="text-xs font-semibold text-gray-600">{l.who}</p>
                   <p className="text-gray-900">{l.de}</p>

@@ -108,7 +108,7 @@
    },
    "examples": [
     "Die Prüfung hat vier Teile.",
-    "Man braucht 60 von 100 Punkten.",
+    "Beim Goethe-Institut braucht man 60 von 100 Punkten.",
     "Ich möchte die Prüfung im Mai machen."
    ],
    "checks": [
@@ -165,20 +165,31 @@
    ],
    "checks": [
     {
+     "say": "Entschuldigung, was kostet der Pullover? – Vierzig Euro. – Oh, das ist zu teuer. Und das Hemd? – Das Hemd kostet heute nur vierzehn Euro. – Gut, dann nehme ich das Hemd.",
+     "options": [
+      "14 Euro",
+      "40 Euro",
+      "54 Euro"
+     ],
+     "answer": "14 Euro"
+    },
+    {
+     "show": "Um 19 Uhr kann man heute noch schwimmen.",
+     "say": "Liebe Gäste, unser Schwimmbad schließt heute nicht um zwanzig Uhr, sondern um achtzehn Uhr.",
      "options": [
       "Richtig",
       "Falsch"
      ],
-     "show": "Durchsage: „Liebe Gäste, unser Schwimmbad schließt heute nicht um 20 Uhr, sondern um 18 Uhr.“\n\nSatz: Um 19 Uhr kann man heute noch schwimmen.",
      "answer": "Falsch"
     },
     {
+     "say": "Hallo Diego, hier ist Jonas. Ich kann dich morgen leider nicht abholen, mein Auto ist kaputt. Die S-Bahn fährt morgen auch nicht. Nimm bitte den Bus um acht Uhr. Ich warte dann an der Haltestelle. Bis morgen!",
      "options": [
-      "zweimal",
-      "einmal",
-      "dreimal"
+      "mit dem Auto",
+      "mit der S-Bahn",
+      "mit dem Bus"
      ],
-     "answer": "einmal"
+     "answer": "mit dem Bus"
     }
    ]
   },
@@ -226,7 +237,7 @@
       "Richtig",
       "Falsch"
      ],
-     "show": "E-Mail: „Ich komme am Samstag mit dem Zug. Er kommt um 14.10 Uhr an. Kannst du mich abholen?“\n\nSatz: Die Person fährt mit dem Zug.",
+     "show": "E-Mail: „Ich komme am Samstag mit dem Zug. Er kommt um 14.10 Uhr an. Kannst du mich abholen?“\n\nSatz: Der Zug kommt am Nachmittag an.",
      "answer": "Richtig"
     }
    ]
@@ -371,7 +382,7 @@
      ],
      [
       "Bitte: Regenschirm",
-      "Können Sie mir Ihren Regenschirm leihen?",
+      "Können Sie mir bitte Ihren Regenschirm leihen?",
       "Tut mir leid, ich habe keinen Regenschirm."
      ]
     ],
@@ -379,7 +390,7 @@
      "Wann machen Sie Pause? Um zwölf. Dann esse ich mit meinen Kollegen.",
      "Arbeiten Sie viel am Computer? Nein, ich arbeite in einer Küche.",
      "Kann ich bitte Ihr Wörterbuch haben? Ja, gern. Hier, bitte.",
-     "Können Sie mir Ihren Regenschirm leihen? Tut mir leid, ich habe keinen Regenschirm."
+     "Können Sie mir bitte Ihren Regenschirm leihen? Tut mir leid, ich habe keinen Regenschirm."
     ]
    },
    "examples": [
@@ -510,10 +521,10 @@
     {
      "options": [
       "Ich lerne hundert neue Wörter.",
-      "Ich schlafe früh und mache meine Tasche fertig.",
+      "Ich mache meine Tasche fertig und gehe früh schlafen.",
       "Ich lerne bis zwei Uhr in der Nacht."
      ],
-     "answer": "Ich schlafe früh und mache meine Tasche fertig."
+     "answer": "Ich mache meine Tasche fertig und gehe früh schlafen."
     },
     {
      "options": [
@@ -726,7 +737,7 @@
    "noun",
    "Ich habe 45 Punkte.",
    "die Punkte",
-   "one: der Punkt"
+   ""
   ],
   [
    "bestehen",
@@ -788,7 +799,7 @@
    "der Antwortbogen",
    "noun",
    "Schreiben Sie bitte auf den Antwortbogen.",
-   "die Antwortbogen",
+   "die Antwortbögen",
    ""
   ],
   [
@@ -862,10 +873,17 @@
   ],
   "16": [
    "Wann stehen Sie am Morgen auf",
-   "Wann stehen Sie morgens auf"
+   "Wann stehen Sie morgens auf",
+   "Wann stehen Sie jeden Tag auf"
   ],
   "17": [
    "Haben Sie auch Kinder"
+  ],
+  "24": [
+   "Goethe-Zertifikat"
+  ],
+  "26": [
+   "weil meine Tochter krank ist"
   ]
  },
  "practice": [

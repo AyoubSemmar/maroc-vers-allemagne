@@ -35,7 +35,7 @@
  "examples":["Was für eine Jacke suchen Sie? – Eine Jacke in Rot.","Was für einen Mantel haben Sie? – Einen Mantel in Schwarz.","Haben Sie auch eine andere Farbe?","Das ist heute das beste Angebot."],
  "checks":[{"options":["der Pullover","die Hose","die Schuhe"],"show":"Jonas trägt einen grünen Pullover, eine schwarze Hose und braune Schuhe.","answer":"der Pullover"},{"options":["Eine Bluse in Weiß.","Diese hier.","Die Bluse passt mir."],"show":"Was für eine Bluse suchen Sie?","answer":"Eine Bluse in Weiß."}]}],
 "reading":[
-{"kind":"ad","titleDe":"Kaufhaus am Bahnhof","de":"Unsere Angebote bis Samstag, 14. März\nDamen (1. Stock): Jacken ab 49 €\nHerren (2. Stock): Hemden, zwei Stück nur 30 €\nKinder (3. Stock): Schuhe ab 19 €\nGeöffnet: Montag bis Samstag von 10 bis 20 Uhr","checks":[{"options":["1. Stock","2. Stock","3. Stock"],"answer":"3. Stock"},{"options":["Zwei Hemden kosten 30 Euro.","Ein Hemd kostet 30 Euro.","Zwei Hemden kosten 60 Euro."],"answer":"Zwei Hemden kosten 30 Euro."}]},
+{"kind":"ad","titleDe":"Kaufhaus am Bahnhof","de":"Unsere Angebote bis Samstag, 13. März\nDamen (1. Stock): Jacken ab 49 €\nHerren (2. Stock): Hemden, zwei Stück nur 30 €\nKinder (3. Stock): Schuhe ab 19 €\nGeöffnet: Montag bis Samstag von 10 bis 20 Uhr","checks":[{"options":["1. Stock","2. Stock","3. Stock"],"answer":"3. Stock"},{"options":["Zwei Hemden kosten 30 Euro.","Ein Hemd kostet 30 Euro.","Zwei Hemden kosten 60 Euro."],"answer":"Zwei Hemden kosten 30 Euro."}]},
 {"kind":"sign","titleDe":"An der Kasse","de":"Umtausch: nur 14 Tage und nur mit Kassenbon.\nAngebote können wir leider nicht umtauschen.","checks":[{"options":["Nein, die Jacke ist ein Angebot.","Ja, sie hat den Kassenbon.","Nein, drei Tage sind zu lang."],"answer":"Nein, die Jacke ist ein Angebot."}]}],
 "mistakes":[["Die Hose ist blaue.","Die Hose ist blau."],["Ich nehme dieser Rock.","Ich nehme diesen Rock."],["Ich gefalle diese Jacke.","Diese Jacke gefällt mir."],["Die Schuhe gefällt mir.","Die Schuhe gefallen mir."],["Die Hose ist viel klein.","Die Hose ist zu klein."],["Welche Pullover ist das?","Welcher Pullover ist das?"],["Ich möchte bezahlen mit Karte.","Ich möchte mit Karte bezahlen."]],
 "cloze":{"text":"Hallo Priya,\nich bin im Kaufhaus und brauche Hilfe! Das Kleid in Grün {0} mir sehr, und die Größe {1} auch. Es kostet 120 Euro. Das ist leider {2} teuer. Das Kleid in Blau kostet nur 45 Euro. {3} Kleid findest du schön? Hier ist auch ein Mantel. Wie findest du {4} Mantel? Oleh braucht Schuhe. Diese Schuhe sind {5} und kosten 70 Euro.\nViele Grüße\nIryna","gaps":[[["gefällt","gefallen","finde"],"gefällt"],[["passt","passen","passe"],"passt"],[["zu","viel","zum"],"zu"],[["Welches","Welcher","Welche"],"Welches"],[["diesen","dieser","dieses"],"diesen"],[["braun","braune","braunen"],"braun"]]},
@@ -55,13 +55,13 @@
 ["die Farbe","noun","Welche Farbe möchten Sie?","die Farben"],
 ["schwarz","adjective","Mein Kaffee ist schwarz."],
 ["weiß","adjective","Das Papier ist weiß."],
-["grau","adjective","Die Haare von Herrn Keller sind grau."],
+["grau","adjective","Unser Sofa ist grau."],
 ["rot","adjective","Die Tomaten sind rot."],
 ["gelb","adjective","Die Bananen sind gelb."],
 ["grün","adjective","Der Salat ist grün."],
 ["blau","adjective","Olehs Auto ist blau."],
 ["braun","adjective","Mein Hund ist braun."],
-["die Größe","noun","Die Hose ist Größe 42.","die Größen"],
+["die Größe","noun","Die Hose hat Größe 42.","die Größen"],
 ["tragen","verb","Im Büro trägt er ein Hemd.","","trägt"],
 ["probieren","verb","Möchten Sie den Käse probieren?",""],
 ["anprobieren","verb","Ich probiere die Schuhe an.","","probiert an"],
@@ -83,7 +83,7 @@
 ["die Kreditkarte","noun","Nehmen Sie auch Kreditkarten?","die Kreditkarten"],
 ["der Kassenbon","noun","Der Kassenbon ist in der Tasche.","die Kassenbons"],
 ["umtauschen","verb","Diese Schuhe kann man nicht umtauschen.","","tauscht um"]],
-"also":{"13":["Mir gefällt der Rock","Der Rock gefällt mir gut","Der Rock gefällt mir sehr"],"14":["Gehört Ihnen die Tasche","Gehört diese Tasche Ihnen","Gehört Ihnen diese Tasche"],"16":["Haben Sie die Schuhe in Größe 41 auch","Haben Sie auch die Schuhe in Größe 41"]},
+"also":{"24":["Leider ist mir diese Hose zu lang","Mir ist diese Hose leider zu lang","Leider ist diese Hose mir zu lang"],"13":["Mir gefällt der Rock","Der Rock gefällt mir gut","Der Rock gefällt mir sehr"],"14":["Gehört Ihnen die Tasche","Gehört diese Tasche Ihnen","Gehört Ihnen diese Tasche"],"16":["Haben Sie die Schuhe in Größe 41 auch","Haben Sie auch die Schuhe in Größe 41"]},
 "practice":[
 ["hear","Der Rock ist braun.",["braun","blau","grau"],"braun"],
 ["choice",["Meine Hemden sind weiße.","Meine Hemden sind weiß.","Meine Hemden ist weiß."],"Meine Hemden sind weiß."],
@@ -114,5 +114,5 @@
 ["gap","Nein danke, ich brauche ___ Tasche. (nicht / kein)","keine"],
 ["gap","Diese Schuhe sind zu klein. Mir ___ die Füße weh. (weh tun)","tun"],
 ["gap","Das ist Jonas. ___ Pullover ist neu. (sein / ihr)","Sein"],
-["speak","Der Pullover gefällt mir, er ist nicht so teuer."]]
+["speak","Der Pullover gefällt mir. Er ist nicht so teuer."]]
 }

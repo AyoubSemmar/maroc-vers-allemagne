@@ -24,18 +24,18 @@
 ]
 },
 "steps":[
-{"table":{"rows":[["Guten Morgen!","ca. 5–10 Uhr"],["Guten Tag!","ca. 10–18 Uhr"],["Guten Abend!","ca. 18–23 Uhr"],["Gute Nacht!","🛏️"],["Hallo!","0–24 Uhr"]],"say":0},"examples":["Guten Morgen, Frau Berger!","Guten Tag, ich bin Oleh Koval.","Guten Abend, Herr Keller!","Gute Nacht, Sofia!"],"checks":[{"options":["Gute Nacht!","Guten Abend!","Guten Morgen!"],"answer":"Guten Abend!"},{"options":["Guten Tag!","Guten Abend!","Guten Morgen!"],"answer":"Guten Tag!"}]},
+{"table":{"rows":[["Guten Morgen!","ca. 5–10 Uhr"],["Guten Tag!","ca. 10–18 Uhr"],["Guten Abend!","ca. 18–23 Uhr"],["Gute Nacht!",""],["Hallo!","0–24 Uhr"]],"say":0},"examples":["Guten Morgen, Frau Berger!","Guten Tag, ich bin Oleh Koval.","Guten Abend, Herr Keller!","Gute Nacht, Sofia!"],"checks":[{"options":["Gute Nacht!","Guten Abend!","Guten Morgen!"],"answer":"Guten Abend!"},{"options":["Guten Tag!","Guten Abend!","Guten Morgen!"],"answer":"Guten Tag!"}]},
 {"table":{"rows":[["Hallo, Jonas!","Guten Tag, Herr Weber!"],["Wie heißt du?","Wie heißen Sie?"],["Wie geht es dir?","Wie geht es Ihnen?"],["Tschüss!","Auf Wiedersehen!"]],"say":["Hallo, Jonas! Guten Tag, Herr Weber!","Wie heißt du? Wie heißen Sie?","Wie geht es dir? Wie geht es Ihnen?","Tschüss! Auf Wiedersehen!"]},"examples":["Sind Sie Frau Nair?","Bist du Sofia?","Sagen wir du? Ich bin Jonas.","Meine Damen und Herren, guten Abend!"],"checks":[{"options":["Guten Tag, Herr Peter!","Guten Tag, Keller!","Guten Tag, Herr Keller!"],"answer":"Guten Tag, Herr Keller!"},{"options":["Wie heißt du?","Wie heißen Sie?","Wie heißen sie?"],"answer":"Wie heißen Sie?"}]},
-{"table":{"rows":[["😀","Sehr gut, danke!"],["🙂","Gut, danke."],["😐","Es geht."],["🙁","Nicht so gut."]],"say":1},"examples":["Mir geht es gut. Und Ihnen?","Danke, es geht. Und dir?","Ich bin sehr müde.","Sind Sie zufrieden?"],"checks":[{"options":["Danke, gut. Und Ihnen?","Danke, gut. Und dir?","Danke, gut. Und Sie?"],"answer":"Danke, gut. Und Ihnen?"},{"options":["Sehr gut!","Ich gehe.","Es geht."],"answer":"Es geht."}]},
+{"table":{"rows":[["","Sehr gut, danke!"],["","Gut, danke."],["","Es geht."],["","Nicht so gut."]],"say":1},"examples":["Mir geht es gut. Und Ihnen?","Danke, es geht. Und dir?","Ich bin sehr müde.","Sind Sie zufrieden?"],"checks":[{"options":["Danke, gut. Und Ihnen?","Danke, gut. Und dir?","Danke, gut. Und Sie?"],"answer":"Danke, gut. Und Ihnen?"},{"options":["Sehr gut!","Ich gehe.","Es geht."],"answer":"Es geht."}]},
 {"table":{"rows":[["Auf Wiedersehen!",""],["Auf Wiederhören!",""],["Tschüss!",""],["Bis bald!",""],["Schönen Tag noch!",""],["Danke, gleichfalls!",""]],"say":0},"examples":["Auf Wiedersehen, Herr Keller!","Tschüss, Priya! Bis morgen!","Vielen Dank und auf Wiederhören!","Schönen Abend noch! – Danke, gleichfalls!"],"checks":[{"options":["Auf Wiedersehen!","Auf Wiederhören!","Guten Tag!"],"answer":"Auf Wiederhören!"},{"options":["Danke, gleichfalls!","Bitte schön!","Es geht."],"answer":"Danke, gleichfalls!"}]},
 {"table":{"rows":[["Danke!","Bitte!"],["Danke schön!","Bitte schön!"],["Vielen Dank!","Gern geschehen!"],["Ein Tee?","Ja, bitte. / Nein, danke."]],"say":["Danke! Bitte!","Danke schön! Bitte schön!","Vielen Dank! Gern geschehen!","Ein Tee? Ja, bitte. Nein, danke."]},"examples":["Vielen Dank, Frau Nair!","Ich danke Ihnen.","Bitte schön, das Wasser!","Wie bitte? Noch einmal, bitte."],"checks":[{"options":["Danke, gut.","Ja, bitte.","Gern geschehen!"],"answer":"Gern geschehen!"},{"options":["Ja, bitte.","Nein, danke.","Bitte schön!"],"answer":"Nein, danke."}]},
 {"table":{"rows":[["Entschuldigung, …?",""],["Entschuldigung!",""],["Es tut mir leid.",""],["Wie bitte?",""]],"say":["Entschuldigung?","Entschuldigung!","Es tut mir leid.","Wie bitte?"]},"examples":["Entschuldigung, ist das der Bus nach Köln?","Oh, Entschuldigung! – Kein Problem!","Es tut mir leid, ich verstehe nicht.","Frau Berger ist leider nicht hier."],"checks":[{"options":["Entschuldigung, …","Es tut mir leid, …","Gern geschehen, …"],"answer":"Entschuldigung, …"},{"options":["Vielen Dank!","Wie bitte?","Macht nichts!"],"answer":"Macht nichts!"}]},
 {"table":{"rows":[["Das ist Frau Nair.",""],["Das ist Jonas, ein Freund.",""],["Darf ich vorstellen? Das ist Herr Keller.",""],["Freut mich!",""],["Willkommen!",""]],"say":0},"examples":["Das ist Diego. Er lernt auch Deutsch.","Das ist Iryna, eine Bekannte.","Willkommen im Kurs!"],"checks":[{"options":["Die ist Frau Nair.","Das ist Frau Nair.","Du bist Frau Nair."],"answer":"Das ist Frau Nair."},{"options":["Freut mich!","Macht nichts!","Bis bald!"],"answer":"Freut mich!"}]},
-{"table":{"rows":[["Guten Appetit!","🍽️"],["Mahlzeit!","🏢 12 Uhr"],["Viele Grüße","✉️"],["Moin!","Hamburg"],["Grüß Gott! Servus!","München, Wien"],["Grüezi!","Zürich"]],"say":0},"examples":["Guten Appetit! – Danke, gleichfalls!","Mahlzeit, Herr Weber!","Viele Grüße, Amina Haddad"],"checks":[{"options":["Gern geschehen!","Willkommen!","Guten Appetit!"],"answer":"Guten Appetit!"},{"options":["Guten Morgen!","Hallo!","Tschüss!"],"answer":"Hallo!"}]}
+{"table":{"rows":[["Guten Appetit!",""],["Mahlzeit!",""],["Viele Grüße",""],["Moin!","Hamburg"],["Grüß Gott! Servus!","München, Wien"],["Grüezi!","Zürich"]],"say":0},"examples":["Guten Appetit! – Danke, gleichfalls!","Mahlzeit, Herr Weber!","Viele Grüße aus Köln!"],"checks":[{"options":["Gern geschehen!","Willkommen!","Guten Appetit!"],"answer":"Guten Appetit!"},{"options":["Guten Morgen!","Hallo!","Tschüss!"],"answer":"Hallo!"}]}
 ],
 "reading":[
-{"kind":"chat","titleDe":"Oleh → Frau Berger","de":"Guten Morgen, Frau Berger!\nEs tut mir leid: Der Bus ist noch nicht hier. Ich komme leider zu spät.\nBis bald und viele Grüße\nOleh Koval","checks":[{"options":["Der Bus ist nicht hier.","Oleh ist müde.","Der Kurs ist gut."],"answer":"Der Bus ist nicht hier."},{"options":["🕒 15 Uhr","🕘 21 Uhr","🕗 8 Uhr"],"answer":"🕗 8 Uhr"},{"options":["Bis bald","Es tut mir leid","viele Grüße"],"answer":"Es tut mir leid"}]},
-{"kind":"sign","de":"Mahlzeit!\nHeute: Fisch, Brot und Salat\nGuten Appetit!","checks":[{"options":["🍽️","🚌","🛏️"],"answer":"🍽️"}]}
+{"kind":"chat","titleDe":"Oleh → Frau Berger","de":"Guten Morgen, Frau Berger!\nEs tut mir leid: Der Bus ist noch nicht hier. Ich komme leider zu spät.\nBis bald und viele Grüße\nOleh Koval","checks":[{"options":["Der Bus ist nicht hier.","Oleh ist müde.","Der Kurs ist gut."],"answer":"Der Bus ist nicht hier."},{"options":["15 Uhr","21 Uhr","8 Uhr"],"answer":"8 Uhr"},{"options":["Bis bald","Es tut mir leid","viele Grüße"],"answer":"Es tut mir leid"}]},
+{"kind":"sign","de":"Mahlzeit!\nHeute: Fisch, Brot und Salat\nGuten Appetit!","checks":[{"options":["im Restaurant","im Bus","im Zimmer"],"answer":"im Restaurant"}]}
 ],
 "mistakes":[
 ["Guten Nacht!","Gute Nacht!"],
@@ -43,11 +43,11 @@
 ["Wie geht es Sie?","Wie geht es Ihnen?"],
 ["Ich bin gut, danke.","Mir geht es gut, danke."],
 ["Gut, danke. Und du?","Gut, danke. Und dir?"],
-["☎️ Auf Wiedersehen!","☎️ Auf Wiederhören!"],
+["(am Telefon) Auf Wiedersehen!","(am Telefon) Auf Wiederhören!"],
 ["Danke! – Danke!","Danke! – Bitte!"]
 ],
 "cloze":{
-"text":"Herr Keller: Guten {0}, Frau Nair!\nPriya: Guten Abend, {1} Keller! Wie geht es {2}?\nHerr Keller: Danke, {3}. Und Ihnen?\nPriya: Auch gut, danke. {4} ist Arjun.\nHerr Keller: Freut {5}! Willkommen!\nArjun: Vielen Dank! Schönen Abend {6}!",
+"text":"Herr Keller: Guten {0}, Frau Nair!\nPriya: Hallo, {1} Keller! Wie geht es {2}?\nHerr Keller: Danke, {3}. Und selbst?\nPriya: Danke, es geht. {4} ist Arjun.\nHerr Keller: Freut {5}! Willkommen!\nArjun: Vielen Dank und bis {6}!",
 "gaps":[
 [["Abend","Nacht","Morgen"],"Abend"],
 [["Herr","Frau","Dame"],"Herr"],
@@ -55,7 +55,7 @@
 [["gut","leider","bitte"],"gut"],
 [["Das","Ich","Du"],"Das"],
 [["mich","mir","dir"],"mich"],
-[["noch","bis","nicht"],"noch"]
+[["bald","noch","leider"],"bald"]
 ]
 },
 "produce":{

@@ -7,32 +7,32 @@
 "titleDe":"Miete oder Mitte?",
 "lines":[
 ["Oleh","Frau Berger, ist das „Mitte“ oder „Miete“?"],
-["Frau Berger","Das ist „Miete“. Das I ist lang."],
+["Frau Berger","Das ist „Miete“. Das i ist lang."],
 ["Oleh","Und was bedeutet „Miete“?"],
 ["Frau Berger","Die Miete ist das Geld für die Wohnung."],
-["Oleh","Und wie ist das I in „Mitte“?"],
-["Frau Berger","Das I ist kurz: Mitte."],
+["Oleh","Und wie ist das i in „Mitte“?"],
+["Frau Berger","Das i ist kurz: Mitte."],
 ["Oleh","Miete, Mitte. Ist das so richtig?"],
 ["Frau Berger","Ja, sehr gut!"]
 ],
 "checks":[
 {"options":["Mitte","Miete","Mutter"],"answer":"Miete"},
 {"options":["Mitte","Miete","Tier"],"answer":"Mitte"},
-{"options":["⏰","👩","💶 → 🏠"],"answer":"💶 → 🏠"}
+{"options":["die Uhr in der Wohnung","die Frau in der Wohnung","das Geld für die Wohnung"],"answer":"das Geld für die Wohnung"}
 ]
 },
 "steps":[
-{"table":{"rows":[["die Miete","die Mitte"],["der Staat","die Stadt"],["das Beet","das Bett"],["der Ofen","offen"],["fühlen","füllen"]],"say":["die Miete, die Mitte","der Staat, die Stadt","das Beet, das Bett","der Ofen, offen","fühlen, füllen"]},"examples":["Die Stadt ist groß.","Das Bett ist klein.","Die Tür ist offen."],"checks":[{"options":["Stadt","Staat","Bett"],"answer":"Staat"},{"options":["offen","Ofen","Öfen"],"answer":"offen"}]},
-{"table":{"rows":[["aa, ee, oo","der Tee",""],["ah, eh, ih, oh, uh","die Uhr",""],["ie","die Miete",""],["","der Tag",""],["","die Nacht",""],["mm, tt, ss, ll …","das Zimmer",""]],"say":1},"examples":["Der Tag ist lang.","Die Nacht ist kurz.","Der Tee ist gut.","Das Wasser ist im Glas."],"checks":[{"options":["Tee","Uhr","Zimmer"],"answer":"Zimmer"},{"options":["Haus","zehn","Hotel"],"answer":"zehn"},{"options":["Bus","Brot","Tag"],"answer":"Bus"}]},
-{"table":{"rows":[["schon","schön"],["die Mutter","die Mütter"],["das Buch","die Bücher"],["der Vater","die Väter"],["zahlen","zählen"]],"say":["schon, schön","die Mutter, die Mütter","das Buch, die Bücher","der Vater, die Väter","zahlen, zählen"]},"examples":["Das Bild ist schön.","Die Bücher sind neu.","Die Tür ist grün."],"checks":[{"options":["schon","Schein","schön"],"answer":"schön"},{"options":["die Bucher","die Bücher","die Büche"],"answer":"die Bücher"}]},
-{"table":{"rows":[["h-","das Haus",""],["r-","das Radio",""],["-r","die Tür",""],["-er","die Mutter",""],["-e","der Käse",""]],"say":1},"examples":["Der Vater ist hier.","Ist die Mutter hier?","Der Käse ist im Zimmer.","Das Haus ist groß."],"checks":[{"options":["Haus","aus","Uhr"],"answer":"Haus"},{"options":["Käse","Brot","Zimmer"],"answer":"Zimmer"}]},
-{"table":{"rows":[["das Buch","die Bücher"],["die Nacht","die Nächte"],["die Tochter","die Töchter"],["auch","ich"]],"say":["das Buch, die Bücher","die Nacht, die Nächte","die Tochter, die Töchter","auch, ich"]},"examples":["Ich lese ein Buch.","Das ist nicht richtig.","Die Milch ist gut."],"checks":[{"options":["Buch","Bücher","Nacht"],"answer":"Bücher"},{"options":["ich","ach","itsch"],"answer":"ich"}]},
-{"table":{"rows":[["s – z","so","der Zoo"],["s – z","sehen","zehn"],["g","die Tage","der Tag"],["d","die Kinder","das Kind"],["b","halbe","halb"]],"say":["so, der Zoo","sehen, zehn","die Tage, der Tag","die Kinder, das Kind","halbe, halb"]},"examples":["Das Kind ist im Zoo.","Guten Tag!","Das Kind und der Vater sind hier."],"checks":[{"options":["Tage","gut","Tag"],"answer":"Tag"},{"options":["sehen","zehn","Tee"],"answer":"zehn"}]},
-{"table":{"rows":[["**Va**ter, **Was**ser, **Zim**mer",""],["**Haus**aufgabe",""],["ver**ste**hen, be**deu**ten",""],["Ho**tel**, Com**pu**ter",""],["buchsta**bie**ren",""]],"say":["Vater, Wasser, Zimmer","Hausaufgabe","verstehen, bedeuten","Hotel, Computer","buchstabieren"]},"examples":["Die Mutter ist im Hotel.","Verstehen Sie das?","Buchstabieren Sie bitte!"],"checks":[{"options":["Wasser","Hotel","verstehen"],"answer":"Wasser"},{"options":["buch","sta","bie"],"answer":"bie"}]},
-{"table":{"rows":[["Das ist der Bus.","↘"],["Wie heißen Sie?","↘"],["Ist das der Bus?","↗"],["Und Sie?","↗"]],"say":0},"examples":["Das Brot ist gut.","Ist das Brot gut?","Wo ist der Tisch?"],"checks":[{"options":["↘","↗"],"show":"Ist das die Mutter?","answer":"↗"},{"options":["Ist das der Bus?","ist das der Bus?","Ist das der bus?"],"answer":"Ist das der Bus?"}]}
+{"table":{"rows":[["die Miete","die Mitte"],["der Staat","die Stadt"],["das Beet","das Bett"],["der Ofen","offen"],["fühlen","füllen"]],"say":["die Miete, die Mitte","der Staat, die Stadt","das Beet, das Bett","der Ofen, offen","fühlen, füllen"]},"examples":["Die Stadt ist groß.","Das Bett ist klein.","Die Tür ist offen."],"checks":[{"options":["Stadt","Staat","Bett"],"answer":"Staat"},{"options":["offen","Ofen","Öfen"],"answer":"offen"},{"say":"fühlen","options":["füllen","fühlen","fehlen"],"answer":"fühlen"}]},
+{"table":{"rows":[["aa, ee, oo","der Tee",""],["ah, eh, ih, oh, uh","die Uhr",""],["ie","die Miete",""],["","der Tag",""],["","die Nacht",""],["mm, tt, ss, ll …","das Zimmer",""]],"say":1},"examples":["Der Tag ist lang.","Die Nacht ist kurz.","Der Tee ist gut.","Das Wasser ist im Glas."],"checks":[{"options":["Tee","Uhr","Zimmer"],"answer":"Zimmer"},{"say":"kam","options":["Kamm","kam","komm"],"answer":"kam"},{"options":["Bus","Brot","Tag"],"answer":"Bus"}]},
+{"table":{"rows":[["schon","schön"],["die Mutter","die Mütter"],["das Buch","die Bücher"],["der Vater","die Väter"],["zahlen","zählen"]],"say":["schon, schön","die Mutter, die Mütter","das Buch, die Bücher","der Vater, die Väter","zahlen, zählen"]},"examples":["Das Bild ist schön.","Die Bücher sind neu.","Die Tür ist grün."],"checks":[{"options":["schon","Schein","schön"],"answer":"schön"},{"options":["die Bucher","die Bücher","die Büche"],"answer":"die Bücher"},{"say":"zählen","options":["zahlen","zählen","zielen"],"answer":"zählen"}]},
+{"table":{"rows":[["h-","das Haus",""],["r-","das Radio",""],["-r","die Tür",""],["-er","die Mutter",""],["-e","der Käse",""]],"say":1},"examples":["Der Vater ist hier.","Ist die Mutter hier?","Der Käse ist gut.","Das Haus ist groß."],"checks":[{"say":"hier","options":["hier","ihr","vier"],"answer":"hier"},{"options":["Käse","Brot","Zimmer"],"answer":"Zimmer"}]},
+{"table":{"rows":[["das Buch","die Bücher"],["die Nacht","die Nächte"],["die Tochter","die Töchter"],["auch","ich"]],"say":["das Buch, die Bücher","die Nacht, die Nächte","die Tochter, die Töchter","auch, ich"]},"examples":["Ich lese ein Buch.","Das ist nicht richtig.","Die Milch ist gut."],"checks":[{"options":["Buch","Bücher","Nacht"],"answer":"Bücher"},{"options":["ich","auch","Tag"],"answer":"ich"},{"say":"dich","options":["Tisch","dicht","dich"],"answer":"dich"}]},
+{"table":{"rows":[["s – z","so","der Zoo"],["s – z","sehen","zehn"],["g","die Tage","der Tag"],["d","die Kinder","das Kind"],["b","halbe","halb"]],"say":["so, der Zoo","sehen, zehn","die Tage, der Tag","die Kinder, das Kind","halbe, halb"]},"examples":["Das Kind ist im Zoo.","Guten Tag!","Das Kind und der Vater sind hier."],"checks":[{"options":["Tage","gut","Tag"],"answer":"Tag"},{"say":"seit","options":["Zeit","seit","weit"],"answer":"seit"}]},
+{"table":{"rows":[["**Va**ter, **Was**ser, **Zim**mer",""],["**Haus**aufgabe",""],["ver**ste**hen, be**deu**ten",""],["Ho**tel**, Com**pu**ter",""],["buchsta**bie**ren",""]],"say":["Vater, Wasser, Zimmer","Hausaufgabe","verstehen, bedeuten","Hotel, Computer","buchstabieren"]},"examples":["Die Mutter ist im Hotel.","Verstehen Sie das?","Buchstabieren Sie bitte!"],"checks":[{"options":["Wasser","Hotel","verstehen"],"answer":"Wasser"},{"options":["buch","sta","bie"],"answer":"bie"},{"say":"Computer","options":["COM-pu-ter","com-PU-ter","com-pu-TER"],"answer":"com-PU-ter"}]},
+{"table":{"rows":[["Das ist der Bus.","↘"],["Wie heißen Sie?","↘"],["Ist das der Bus?","↗"],["Und Sie?","↗"]],"say":0},"examples":["Das Brot ist gut.","Ist das Brot gut?","Wo ist der Tisch?"],"checks":[{"options":["↘","↗"],"show":"Ist das die Mutter?","answer":"↗"},{"options":["Ist das der Bus?","ist das der Bus?","Ist das der bus?"],"answer":"Ist das der Bus?"},{"say":"Ist das Brot?","options":["Das ist Brot.","Ist das Brot?","Wo ist das Brot?"],"answer":"Ist das Brot?"}]}
 ],
 "reading":[
-{"kind":"chat","titleDe":"Diego → Amina","de":"Hallo Amina!\nDas Zimmer ist klein, aber schön.\nDas Bett ist gut. Der Tisch ist groß.\nBrot, Käse und Wasser sind schon hier.\nIst der Bus um zehn schon hier?","checks":[{"options":["groß und schön","klein und gut","klein und schön"],"answer":"klein und schön"},{"options":["Bett","Brot","Tisch"],"answer":"Brot"},{"options":["Ist der Bus um zehn schon hier?","Das Bett ist gut.","Der Tisch ist groß."],"answer":"Ist der Bus um zehn schon hier?"}]}
+{"kind":"chat","titleDe":"Diego → Amina","de":"Hallo Amina!\nDas Zimmer ist klein, aber schön.\nDas Bett ist gut. Der Tisch ist groß.\nBrot, Käse und Wasser sind schon hier.\nKommst du heute? Der Bus ist um zehn hier.","checks":[{"options":["groß und schön","klein und gut","klein und schön"],"answer":"klein und schön"},{"options":["Bett","Brot","Tisch"],"answer":"Brot"},{"options":["Kommst du heute?","Das Bett ist gut.","Der Tisch ist groß."],"answer":"Kommst du heute?"}]}
 ],
 "mistakes":[
 ["Das Zimer ist klein.","Das Zimmer ist klein."],
@@ -44,7 +44,7 @@
 ["Ist das der tisch.","Ist das der Tisch?"]
 ],
 "cloze":{
-"text":"Hallo!\nDas {0} ist klein, aber es ist {1}.\nDer {2} ist neu und die Lampe auch.\nHier sind Brot, {3} und Tee.\nWo ist die Uhr? Es ist schon {4}!\nGute {5}!\nPriya",
+"text":"Hallo!\nDas {0} ist klein, aber es ist {1}.\nDer {2} ist neu und die Lampe auch.\nHier sind Brot, {3} und Tee.\nEs ist schon {4} Uhr.\nGute {5}!\nPriya",
 "gaps":[
 [["Zimmer","Zimer","zimmer"],"Zimmer"],
 [["schön","schon","Schön"],"schön"],
@@ -109,12 +109,12 @@
 ["choice",["Käse","Student","Mutter"],"Student"],
 ["match",[["der Vater","die Väter"],["das Buch","die Bücher"],["die Nacht","die Nächte"],["der Tag","die Tage"],["die Mutter","die Mütter"]]],
 ["gap","das Zi___er","mm"],
-["gap","die U___ ⏰","hr"],
-["gap","der K___se 🧀","ä"],
+["gap","die U___","hr"],
+["gap","der K___se","ä"],
 ["listen","Der Fisch ist gut.","Der ___ ist gut.","Fisch"],
 ["listen","Die Straße ist schön.","Die ___ ist schön.","Straße"],
 ["listen","Wo ist das Brot?","Wo ist das ___ ?","Brot"],
-["hear","S, T, A, D, T",["STAAT","STADT","STATT"],"STADT"],
+["hear","S, T, A, De, T",["STAAT","STADT","STATT"],"STADT"],
 ["order","Das Buch ist gut und einfach"],
 ["order","Sind Brot und Käse schon hier"],
 ["rewrite","Das Wasser ist gut. → Ist …","Ist das Wasser gut?"],
