@@ -97,7 +97,7 @@ Neutral Latin American Spanish. Give the German term in brackets the first time 
 | n-Deklination; Buchstabe; Tierpark; füttern, fressen, stechen | declinación en -n (n-Deklination); letra; parque de animales / zoológico; dar de comer, comer (animales), picar | |
 | dessen, deren; Präposition mit Genitiv | cuyo (in German it follows the owner); preposiciones con genitivo | |
 | Stadtmauer, Fähre, Gebiet, Gegend, Umgebung, Ufer | muralla, ferri, zona / territorio, zona, alrededores, orilla | |
-| Führerschein, Vorfahrt, Gehweg, Kreisverkehr, Einbahnstraße, wenden, Einfahrt | licencia de manejo, preferencia de paso, banqueta (acera), glorieta (rotonda), calle de un solo sentido, dar vuelta, entrada para autos | |
+| Führerschein, Vorfahrt, Gehweg, Kreisverkehr, Einbahnstraße, wenden, Einfahrt | licencia de conducir, preferencia de paso, acera, rotonda, calle de un solo sentido, dar vuelta, entrada para autos | |
 | Konjunktiv II; real / nicht real; an deiner Stelle | Konjunktiv II (keep the German name); real / irreal; yo que tú, en tu lugar | |
 | Passiv, Aktiv (Vorgang / Zustandsresultat) | voz pasiva (Passiv), voz activa; acción / resultado | |
 | Amt, Bescheid, Frist, Widerspruch, Antrag, Unterlagen | oficina (pública), resolución, plazo, recurso (presentar un recurso), solicitud, documentos | |
@@ -128,3 +128,8 @@ Neutral Latin American Spanish. Give the German term in brackets the first time 
 | Sprachbausteine; Lücke, Wortbank; Überschrift, Anzeige, Abschnitt (exam) | Sprachbausteine (German kept); hueco, banco de palabras; titular, anuncio, párrafo | |
 | Integrationskurs, Orientierungskurs; Wegweiser, Ausweis; Sehr geehrte … | curso de integración, curso de orientación; directorio (letrero), identificación | |
 | Dolmetscher; Regal; „Wenn Sie unsicher sind“; indirekte Ja/Nein-Frage (ob) | intérprete; estante; si tienes dudas; pregunta indirecta de sí o no | traductor; repisa; si no estás seguro; pregunta abierta |
+| fahren (Auto), Fahrer; überholen; rückwärts fahren | conducir, conductor (chofer is fine); adelantar; ir marcha atrás | manejar; rebasar; ir en reversa |
+| kaputt (Gerät / Gegenstand); Kellner; Badewanne; Kleiderschrank; Kinderwagen; Anleitung | no funciona, averiado / roto; camarero; bañera; armario; cochecito de bebé; instrucciones | descompuesto; mesero; tina; ropero; carriola; instructivo |
+| peinlich; erst gestern / erst im März; ganz am Ende (Verb) | da vergüenza; ayer mismo / hace poco, en marzo; al final del todo | da pena; apenas ayer; al puro final |
+| morgens, nachts, am Vormittag; Bis wann …? (Frist) | por la mañana, por la noche; ¿para cuándo …? | en la mañana, en la noche; ¿hasta cuándo …? |
+| richtig / falsch (Aufgabe); irreal | ¿Correcto o incorrecto?; irreal | ¿Correcto o falso?; no real |
