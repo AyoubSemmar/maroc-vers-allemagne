@@ -1,0 +1,1292 @@
+{
+ "id": "b1-27",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Aus eins mach drei: Wörter bauen und erraten",
+ "dialogue": {
+  "titleDe": "Ein Wort mit 27 Buchstaben",
+  "lines": [
+   [
+    "Priya",
+    "Leila, hier steht ein Wort mit 27 Buchstaben: „Wohnungsbesichtigungstermin“!"
+   ],
+   [
+    "Leila",
+    "Keine Angst. Lies es von hinten. Was ist das letzte Wort?"
+   ],
+   [
+    "Priya",
+    "Termin. Also heißt es der Termin."
+   ],
+   [
+    "Leila",
+    "Genau. Und was für ein Termin ist das?"
+   ],
+   [
+    "Priya",
+    "Für die Besichtigung einer Wohnung! Das ist ja gar kein Geheimnis."
+   ],
+   [
+    "Leila",
+    "Siehst du! Früher habe ich jedes Wort im Lexikon nachgeschlagen. Meine Nachbarin hat mir diesen Trick gezeigt."
+   ],
+   [
+    "Priya",
+    "Und hier: „Die Bilder an der Wand sind unverkäuflich.“ Un- heißt nicht, und in der Mitte steckt verkaufen."
+   ],
+   [
+    "Leila",
+    "Richtig. Man kann sie also nur ansehen."
+   ],
+   [
+    "Priya",
+    "Dann kann ich jetzt selbst Wörter bauen!"
+   ],
+   [
+    "Leila",
+    "Vorsicht! Beim Lesen hilft der Trick fast immer, beim Schreiben nicht. Ich habe mal „unteuer“ geschrieben statt billig."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "ein Termin",
+     "eine Wohnung",
+     "eine Besichtigung"
+    ],
+    "answer": "ein Termin"
+   },
+   {
+    "options": [
+     "Sie sind sehr billig.",
+     "Sie wurden schon verkauft.",
+     "Man kann sie dort nicht kaufen."
+    ],
+    "answer": "Man kann sie dort nicht kaufen."
+   },
+   {
+    "options": [
+     "lange Wörter zu lesen",
+     "ein Lexikon zu benutzen",
+     "beim Schreiben Wörter zu erfinden"
+    ],
+    "answer": "beim Schreiben Wörter zu erfinden"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "die Wohnung + der Markt",
+      "der Wohnungsmarkt"
+     ],
+     [
+      "die Arbeit + der Platz",
+      "der Arbeitsplatz"
+     ],
+     [
+      "die Straße + die Bahn",
+      "die Straßenbahn"
+     ],
+     [
+      "das Haus + die Tür + der Schlüssel",
+      "der Haustürschlüssel"
+     ],
+     [
+      "kühl + der Schrank",
+      "der Kühlschrank"
+     ],
+     [
+      "Haupt + der Bahnhof",
+      "der Hauptbahnhof"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Die Haltestellenanzeige am Marktplatz ist kaputt.",
+    "Wegen des Fußballspiels fahren heute Sonderbusse.",
+    "Unser Haupteingang wird gerade renoviert."
+   ],
+   "checks": [
+    {
+     "options": [
+      "der",
+      "das",
+      "die"
+     ],
+     "show": "___ Monatsfahrkarte",
+     "answer": "die"
+    },
+    {
+     "options": [
+      "Wasser aus einem Rohr",
+      "ein Rohr für Wasser",
+      "ein Rohr unter Wasser"
+     ],
+     "answer": "ein Rohr für Wasser"
+    },
+    {
+     "options": [
+      "die Versicherungskarte",
+      "die Versicherungkarte",
+      "die Versicherungenkarte"
+     ],
+     "answer": "die Versicherungskarte"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "entscheiden",
+      "die Entscheidung"
+     ],
+     [
+      "verbinden",
+      "die Verbindung"
+     ],
+     [
+      "einkaufen",
+      "das Einkaufen, der Einkauf"
+     ],
+     [
+      "vergleichen",
+      "der Vergleich"
+     ],
+     [
+      "fahren",
+      "die Fahrt, der Fahrer"
+     ],
+     [
+      "kontrollieren",
+      "die Kontrolle"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Die Beschreibung des Weges war sehr genau.",
+    "Beim zweiten Versuch hat es geklappt.",
+    "Das Parken im Hof ist verboten."
+   ],
+   "checks": [
+    {
+     "options": [
+      "bewegen",
+      "sich bewerben",
+      "werden"
+     ],
+     "answer": "sich bewerben"
+    },
+    {
+     "options": [
+      "Er spült das Geschirr.",
+      "Er verkauft Geschirr.",
+      "Er stellt das Geschirr auf den Tisch."
+     ],
+     "answer": "Er spült das Geschirr."
+    },
+    {
+     "options": [
+      "Das",
+      "Der",
+      "Die"
+     ],
+     "show": "___ Rauchen auf der Terrasse ist erlaubt.",
+     "answer": "Das"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "gesund",
+      "die Gesundheit"
+     ],
+     [
+      "möglich",
+      "die Möglichkeit"
+     ],
+     [
+      "arbeitslos",
+      "die Arbeitslosigkeit"
+     ],
+     [
+      "warm",
+      "die Wärme"
+     ],
+     [
+      "kalt",
+      "die Kälte"
+     ],
+     [
+      "vernünftig",
+      "die Vernunft"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Bei dieser Kälte bleibe ich zu Hause.",
+    "Pünktlichkeit ist in dieser Firma sehr wichtig.",
+    "Die Freundlichkeit der Kollegen hat mich überrascht."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Die Warmheit",
+      "Das Warm",
+      "Die Wärme"
+     ],
+     "show": "___ im Zimmer ist angenehm.",
+     "answer": "Die Wärme"
+    },
+    {
+     "options": [
+      "eine schwere Tasche",
+      "ein schweres Problem",
+      "eine schwere Person"
+     ],
+     "answer": "ein schweres Problem"
+    },
+    {
+     "options": [
+      "Es heißt „die Vergesslichkeit“.",
+      "Es ist ein Adjektiv.",
+      "Es heißt „der Vergesslichkeit“."
+     ],
+     "answer": "Es heißt „die Vergesslichkeit“."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "-los",
+      "sinnlos, arbeitslos, kostenlos"
+     ],
+     [
+      "-voll",
+      "sinnvoll, wertvoll"
+     ],
+     [
+      "-bar",
+      "sichtbar, waschbar, essbar"
+     ],
+     [
+      "-reich",
+      "hilfreich"
+     ],
+     [
+      "-arm",
+      "fettarm"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ist das Wasser aus diesem Brunnen trinkbar?",
+    "Mit 80 noch Deutsch zu lernen, finde ich sehr sinnvoll.",
+    "Der Fleck ist kaum noch sichtbar."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Man bezahlt später.",
+      "Man bezahlt nichts.",
+      "Man bezahlt viel."
+     ],
+     "show": "Kostenloser Parkplatz für unsere Gäste!",
+     "answer": "Man bezahlt nichts."
+    },
+    {
+     "options": [
+      "Man hat es repariert.",
+      "Man muss es reparieren.",
+      "Man kann es reparieren."
+     ],
+     "answer": "Man kann es reparieren."
+    },
+    {
+     "options": [
+      "Es hat nichts gebracht.",
+      "Es war nützlich.",
+      "Es war zu kurz."
+     ],
+     "say": "Wir haben zwei Stunden geredet und nichts entschieden. Das war völlig sinnlos.",
+     "answer": "Es hat nichts gebracht."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Mensch",
+      "menschlich",
+      "unmenschlich"
+     ],
+     [
+      "die Vernunft",
+      "vernünftig",
+      "unvernünftig"
+     ],
+     [
+      "die Musik",
+      "musikalisch",
+      "unmusikalisch"
+     ],
+     [
+      "der Freund",
+      "freundlich",
+      "unfreundlich"
+     ],
+     [
+      "–",
+      "teuer",
+      "billig"
+     ],
+     [
+      "–",
+      "schwer",
+      "leicht"
+     ]
+    ],
+    "say": [
+     "menschlich, unmenschlich",
+     "vernünftig, unvernünftig",
+     "musikalisch, unmusikalisch",
+     "freundlich, unfreundlich",
+     "teuer, billig",
+     "schwer, leicht"
+    ]
+   },
+   "examples": [
+    "Diese Arbeit ist körperlich sehr anstrengend.",
+    "In unserer Familie sind alle musikalisch.",
+    "Er war unhöflich zu der Verkäuferin."
+   ],
+   "checks": [
+    {
+     "options": [
+      "unschnell",
+      "langsam",
+      "schnelllos"
+     ],
+     "answer": "langsam"
+    },
+    {
+     "options": [
+      "menschig",
+      "menschlich",
+      "menschisch"
+     ],
+     "show": "Fehler sind ___ . Jeder macht sie.",
+     "answer": "menschlich"
+    },
+    {
+     "options": [
+      "Er findet es sehr gemütlich.",
+      "Er tut etwas Geheimes.",
+      "Es macht ihm ein bisschen Angst."
+     ],
+     "answer": "Es macht ihm ein bisschen Angst."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "kaufen",
+      "verkaufen"
+     ],
+     [
+      "suchen",
+      "besuchen, versuchen"
+     ],
+     [
+      "besser",
+      "verbessern"
+     ],
+     [
+      "leicht",
+      "erleichtern"
+     ],
+     [
+      "die Sorge",
+      "entsorgen"
+     ],
+     [
+      "stören",
+      "zerstören"
+     ],
+     [
+      "verstehen",
+      "missverstehen"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Die Firma will die Halle vergrößern.",
+    "Entschuldigung, ich habe mich verschrieben.",
+    "Der neue Aufzug erleichtert uns die Arbeit sehr."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Er hat die Straße lange gesucht.",
+      "Er ist falsch gegangen.",
+      "Er ist sehr schnell gelaufen."
+     ],
+     "show": "Er hat sich in der Altstadt verlaufen.",
+     "answer": "Er ist falsch gegangen."
+    },
+    {
+     "options": [
+      "verschönern",
+      "schönern",
+      "zerschönern"
+     ],
+     "show": "Mit ein paar Pflanzen kann man das Büro ___ .",
+     "answer": "verschönern"
+    },
+    {
+     "options": [
+      "Er hat meine Frage geantwortet.",
+      "Er hat meine Frage beantwortet.",
+      "Er hat auf meine Frage beantwortet."
+     ],
+     "answer": "Er hat meine Frage beantwortet."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "sprechen",
+      "Sprechen Sie bitte langsam."
+     ],
+     [
+      "die Sprache",
+      "Wie viele Sprachen kannst du?"
+     ],
+     [
+      "das Gespräch",
+      "Das Gespräch dauert zehn Minuten."
+     ],
+     [
+      "besprechen",
+      "Das müssen wir mit dem Chef besprechen."
+     ],
+     [
+      "versprechen",
+      "Versprichst du mir das?"
+     ],
+     [
+      "der Lautsprecher",
+      "Der Lautsprecher ist zu laut."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Auf dem Tischchen steht ein Gläschen Honig.",
+    "Das Vorstellungsgespräch ist am Dienstag.",
+    "Die Besprechung wurde auf drei Uhr verschoben."
+   ],
+   "checks": [
+    {
+     "options": [
+      "das Kätzchen",
+      "die Kätzchen",
+      "der Kätzchen"
+     ],
+     "show": "Schau mal, ___ ist erst drei Wochen alt!",
+     "answer": "das Kätzchen"
+    },
+    {
+     "options": [
+      "die Farbe",
+      "die Fahrkarte",
+      "der Fahrer"
+     ],
+     "answer": "die Farbe"
+    },
+    {
+     "options": [
+      "ein Kurs, in dem man nicht sprechen darf",
+      "ein Kurs, in dem man eine Sprache lernt",
+      "ein Gespräch über einen Kurs"
+     ],
+     "answer": "ein Kurs, in dem man eine Sprache lernt"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Hauptbahnhof",
+      "HAUPT-bahn-hof"
+     ],
+     [
+      "die Beschreibung",
+      "be-SCHREI-bung"
+     ],
+     [
+      "verkaufen",
+      "ver-KAU-fen"
+     ],
+     [
+      "zerstören",
+      "zer-STÖ-ren"
+     ],
+     [
+      "unfreundlich",
+      "UN-freund-lich"
+     ],
+     [
+      "der Wohnungsmarkt",
+      "WOH-nungs-markt"
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Unglaublich, wie schnell sie Deutsch gelernt hat!",
+    "Der Vergleich der Preise lohnt sich.",
+    "Achtung: Sonderöffnungszeiten an den Feiertagen!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Verbindung",
+      "Erfindung",
+      "Bahnhofshalle"
+     ],
+     "say": "Verbindung. Bahnhofshalle. Erfindung.",
+     "answer": "Bahnhofshalle"
+    },
+    {
+     "options": [
+      "Es fehlen Ärzte auf dem Land.",
+      "Ärzte machen Urlaub auf dem Land.",
+      "Auf dem Land gibt es zu viele Ärzte."
+     ],
+     "show": "Ärztemangel auf dem Land wird größer (der Mangel = zu wenig)",
+     "answer": "Es fehlen Ärzte auf dem Land."
+    },
+    {
+     "options": [
+      "Ich übersetze immer nur den ersten Teil.",
+      "Ich höre sofort auf zu lesen.",
+      "Ich sehe mir die Teile an und lese den Satz zu Ende."
+     ],
+     "answer": "Ich sehe mir die Teile an und lese den Satz zu Ende."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Reparieren statt wegwerfen",
+   "de": "Jeden ersten Samstag im Monat wird das Gemeindehaus (1) in Altenfeld zur Werkstatt. Dann helfen zwölf ehrenamtliche (2) Fachleute Menschen, deren Geräte nicht mehr funktionieren. Die Hilfe ist kostenlos (3), nur die Ersatzteile (4) müssen bezahlt werden.\n„Viele Hersteller bauen heute Geräte, die fast unreparierbar (5) sind“, sagt Karin Wolf, die das Projekt organisiert. „Aber oft ist nur eine Kleinigkeit (6) kaputt, zum Beispiel ein Kabel.“ Im letzten Jahr wurden über 400 Dinge repariert, vom Wasserkocher (7) bis zum Kinderfahrrad. Nur bei Handys misslingt (8) die Reparatur häufig. Sie werden dann umweltfreundlich (9) entsorgt.\nAber es geht nicht ausschließlich um Technik. Wer warten muss, trinkt einen Kaffee und lernt die Nachbarn kennen. Viele kommen auch dann wieder, wenn bei ihnen zu Hause nichts kaputt ist.\nBald will das Projekt sein Angebot vergrößern (10) und auch Kleidung ändern. Dafür werden noch Näherinnen und Näher (11) gesucht. Vorkenntnisse (12) sind nützlich, aber nicht nötig.",
+   "checks": [
+    {
+     "options": [
+      "Die Fachleute verdienen gut, aber man bezahlt nur wenig.",
+      "Die Fachleute arbeiten ohne Geld, aber man muss die Hilfe bezahlen.",
+      "Die Fachleute arbeiten ohne Geld, und man bezahlt nichts für ihre Hilfe."
+     ],
+     "answer": "Die Fachleute arbeiten ohne Geld, und man bezahlt nichts für ihre Hilfe."
+    },
+    {
+     "options": [
+      "Man kann sie kaum reparieren.",
+      "Man bekommt keine Anleitung für sie.",
+      "Sie sind zu teuer."
+     ],
+     "answer": "Man kann sie kaum reparieren."
+    },
+    {
+     "options": [
+      "nichts",
+      "drei Euro",
+      "einen festen Preis für die Reparatur"
+     ],
+     "answer": "drei Euro"
+    },
+    {
+     "options": [
+      "nur Leute mit einer Ausbildung",
+      "Leute, die gern Kleidung reparieren",
+      "Leute, die Kleidung verkaufen"
+     ],
+     "answer": "Leute, die gern Kleidung reparieren"
+    },
+    {
+     "options": [
+      "Man trifft dort andere Leute.",
+      "Man kann dort alte Handys kaufen.",
+      "Man lernt dort einen Beruf."
+     ],
+     "answer": "Man trifft dort andere Leute."
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Fünf Überschriften",
+   "de": "A  Fahrgäste unzufrieden: Verspätungen und überfüllte Züge\nB  Arbeitslosigkeit sinkt weiter\nC  Unbezahlbar? Wohnungssuche in der Großstadt\nD  Sonderverkauf: Küchengeräte zum halben Preis\nE  Lebensmittelkontrolle: Zwei Restaurants geschlossen",
+   "checks": [
+    {
+     "options": [
+      "Überschrift A",
+      "Überschrift E",
+      "Überschrift C"
+     ],
+     "show": "Vierzig Bewerber für zwei Zimmer mit Küche: Das ist heute normal. Und wer den Vertrag bekommt, gibt oft die Hälfte des Gehalts für die Miete aus.",
+     "answer": "Überschrift C"
+    },
+    {
+     "options": [
+      "Überschrift B",
+      "Überschrift E",
+      "Überschrift D"
+     ],
+     "show": "Im Kühlschrank lag altes Fleisch, und auf dem Boden war Schmutz. Die Mitarbeiterin der Stadt musste nicht lange suchen.",
+     "answer": "Überschrift E"
+    },
+    {
+     "options": [
+      "Überschrift A",
+      "Überschrift D",
+      "Überschrift B"
+     ],
+     "show": "Im Mai haben wieder mehr Menschen in der Region eine Stelle gefunden. Vor allem in Krankenhäusern und im Handel werden Leute gesucht.",
+     "answer": "Überschrift B"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich suche das Haustürschlüssel.",
+   "Ich suche den Haustürschlüssel."
+  ],
+  [
+   "Wo ist meine Versicherungkarte?",
+   "Wo ist meine Versicherungskarte?"
+  ],
+  [
+   "Das Buch ist unteuer.",
+   "Das Buch ist billig."
+  ],
+  [
+   "Die Kaltheit ist schlimm.",
+   "Die Kälte ist schlimm."
+  ],
+  [
+   "Ich habe die Kollegin gestern begesucht.",
+   "Ich habe die Kollegin gestern besucht."
+  ],
+  [
+   "Die Häuschen ist sehr schön.",
+   "Das Häuschen ist sehr schön."
+  ],
+  [
+   "Ich beantworte auf Ihre Frage.",
+   "Ich beantworte Ihre Frage."
+  ]
+ ],
+ "cloze": {
+  "text": "Zeichnen lernen im Nachbarschaftshaus\nHaben Sie Lust auf eine neue {0}? Ab September treffen wir uns wieder jeden Mittwoch. Der Kurs ist {1}, Sie bezahlen nur das Papier. Sie müssen auch nicht besonders {2} sein, denn Ideen kommen beim Zeichnen von selbst. Eine genaue {3} des Kurses hängt an der Haustür.\nDen Raum haben wir im Sommer {4}, deshalb ist jetzt Platz für fünfzehn Personen. Vor der {5} im Winter braucht niemand Angst zu haben: Wir haben endlich eine neue Heizung! Bitte teilen Sie uns Ihre {6} bis zum 20. August mit.",
+  "gaps": [
+   [
+    [
+     "Beschäftigung",
+     "Beschäftigen",
+     "beschäftigt"
+    ],
+    "Beschäftigung"
+   ],
+   [
+    [
+     "wertlos",
+     "sinnlos",
+     "kostenlos"
+    ],
+    "kostenlos"
+   ],
+   [
+    [
+     "künstlich",
+     "kreativ",
+     "üblich"
+    ],
+    "kreativ"
+   ],
+   [
+    [
+     "Beschreibung",
+     "Schrift",
+     "Schreiben"
+    ],
+    "Beschreibung"
+   ],
+   [
+    [
+     "gegrößert",
+     "vergrößert",
+     "zergrößert"
+    ],
+    "vergrößert"
+   ],
+   [
+    [
+     "Kaltheit",
+     "Kalt",
+     "Kälte"
+    ],
+    "Kälte"
+   ],
+   [
+    [
+     "Entscheidung",
+     "Unterscheidung",
+     "Scheidung"
+    ],
+    "Entscheidung"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 55,
+  "max": 80,
+  "starts": [
+   [
+    "Was ist eine Arbeitszeitkontrolle?",
+    "Das ist eine Kontrolle. Man kontrolliert, wie lange die Mitarbeiter arbeiten."
+   ],
+   [
+    "Was ist ein Doppelzimmer?",
+    "Das ist ein Zimmer für zwei Personen, zum Beispiel in einem Hotel."
+   ],
+   [
+    "Was bedeutet „unleserlich“?",
+    "Un- heißt nicht, und lesen steckt darin. Man kann es also nicht lesen."
+   ],
+   [
+    "Ich finde es sinnvoll, …",
+    "Ich finde es sinnvoll, neue Wörter in Familien zu lernen."
+   ],
+   [
+    "In meiner Heimat ist es üblich, …",
+    "In meiner Heimat ist es üblich, Gästen sofort etwas zu trinken anzubieten."
+   ]
+  ],
+  "model": "Das Café Lindenhof liegt direkt am Stadtpark. Die Bedienung ist freundlich, und die Preise sind bezahlbar. Es gibt täglich frischen Kuchen und kostenloses WLAN. Auf der sonnigen Terrasse kann man stundenlang lesen, ohne gestört zu werden. Besonders für Studierende ist das ein guter Ort, weil es viele Steckdosen gibt. Nur das Licht im Nebenzimmer könnte besser sein. Und am Wochenende ist eine Reservierung sinnvoll!"
+ },
+ "words": [
+  [
+   "sinnlos",
+   "adjective",
+   "Es ist sinnlos, jetzt noch anzurufen.",
+   "",
+   ""
+  ],
+  [
+   "sinnvoll",
+   "adjective",
+   "Das ist ein sinnvolles Geschenk.",
+   "",
+   ""
+  ],
+  [
+   "der Sinn",
+   "noun",
+   "Was ist der Sinn dieser Regel?",
+   "die Sinne",
+   ""
+  ],
+  [
+   "sichtbar",
+   "adjective",
+   "Vom Fenster aus ist der Turm gut sichtbar.",
+   "",
+   ""
+  ],
+  [
+   "menschlich",
+   "adjective",
+   "Es ist menschlich, mal müde zu sein.",
+   "",
+   ""
+  ],
+  [
+   "alltäglich",
+   "adjective",
+   "Streit um den Müll ist hier alltäglich.",
+   "",
+   ""
+  ],
+  [
+   "musikalisch",
+   "adjective",
+   "Mein Bruder ist sehr musikalisch.",
+   "",
+   ""
+  ],
+  [
+   "kreativ",
+   "adjective",
+   "Für diesen Beruf muss man kreativ sein.",
+   "",
+   ""
+  ],
+  [
+   "körperlich",
+   "adjective",
+   "Körperliche Arbeit macht hungrig.",
+   "",
+   ""
+  ],
+  [
+   "vernünftig",
+   "adjective",
+   "Sei vernünftig und geh zum Arzt!",
+   "",
+   ""
+  ],
+  [
+   "die Vernunft",
+   "noun",
+   "Die Vernunft sagt nein, das Herz sagt ja.",
+   "",
+   ""
+  ],
+  [
+   "sparsam",
+   "adjective",
+   "Wir müssen sparsam mit dem Wasser sein.",
+   "",
+   ""
+  ],
+  [
+   "die Wärme",
+   "noun",
+   "Die Wärme tut meinem Rücken gut.",
+   "",
+   ""
+  ],
+  [
+   "die Kälte",
+   "noun",
+   "Bei der Kälte fährt mein Auto nicht los.",
+   "",
+   ""
+  ],
+  [
+   "unterschiedlich",
+   "adjective",
+   "Meine Töchter sind ganz unterschiedlich.",
+   "",
+   ""
+  ],
+  [
+   "nützen",
+   "verb",
+   "Der Regenschirm nützt mir bei diesem Wind nichts.",
+   "",
+   "+ Dativ; hat genützt; also: nutzen"
+  ],
+  [
+   "unheimlich",
+   "adjective",
+   "Das leere Haus ist mir unheimlich.",
+   "",
+   "also: sehr (unheimlich viel)"
+  ],
+  [
+   "selbstverständlich",
+   "adjective",
+   "Es ist selbstverständlich, dass ich dir helfe.",
+   "",
+   ""
+  ],
+  [
+   "individuell",
+   "adjective",
+   "Jeder bekommt einen individuellen Plan.",
+   "",
+   ""
+  ],
+  [
+   "üblich",
+   "adjective",
+   "Hier ist es üblich, pünktlich zu kommen.",
+   "",
+   ""
+  ],
+  [
+   "endgültig",
+   "adjective",
+   "Ist das deine endgültige Antwort?",
+   "",
+   ""
+  ],
+  [
+   "erleichtern",
+   "verb",
+   "Eine gute Vorbereitung erleichtert die Prüfung.",
+   "",
+   "hat erleichtert"
+  ],
+  [
+   "die Beschäftigung",
+   "noun",
+   "Sie sucht eine Beschäftigung für den Nachmittag.",
+   "die Beschäftigungen",
+   ""
+  ],
+  [
+   "die Entscheidung",
+   "noun",
+   "Das war eine gute Entscheidung.",
+   "die Entscheidungen",
+   "eine Entscheidung treffen"
+  ],
+  [
+   "die Beschreibung",
+   "noun",
+   "Die Beschreibung des Täters war ungenau.",
+   "die Beschreibungen",
+   ""
+  ],
+  [
+   "die Zeichnung",
+   "noun",
+   "An der Wand hängen Zeichnungen von Kindern.",
+   "die Zeichnungen",
+   ""
+  ],
+  [
+   "der Vergleich",
+   "noun",
+   "Im Vergleich zu Bonn ist Köln groß.",
+   "die Vergleiche",
+   ""
+  ],
+  [
+   "die Verbindung",
+   "noun",
+   "Die Verbindung ist schlecht, ich höre dich kaum.",
+   "die Verbindungen",
+   ""
+  ],
+  [
+   "eindeutig",
+   "adjective",
+   "Die Regel ist eindeutig: Hunde dürfen nicht hinein.",
+   "",
+   ""
+  ],
+  [
+   "einheitlich",
+   "adjective",
+   "Alle Filialen haben einheitliche Preise.",
+   "",
+   ""
+  ],
+  [
+   "ausschließlich",
+   "adjective",
+   "Der Aufzug ist ausschließlich für Patienten.",
+   "",
+   ""
+  ],
+  [
+   "tatsächlich",
+   "adjective",
+   "Er ist tatsächlich um sechs gekommen.",
+   "",
+   ""
+  ],
+  [
+   "die Eile",
+   "noun",
+   "In der Eile habe ich den Schlüssel vergessen.",
+   "",
+   "verb: sich beeilen"
+  ],
+  [
+   "die Kontrolle",
+   "noun",
+   "Heute gibt es im Zug viele Kontrollen.",
+   "die Kontrollen",
+   ""
+  ]
+ ],
+ "also": {
+  "7": [
+   "genießbar"
+  ],
+  "18": [
+   "Häuschen"
+  ],
+  "23": [
+   "Es ist nicht sinnvoll, in Eile die Entscheidung zu treffen"
+  ],
+  "25": [
+   "unleserlich"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "wertlos",
+     "Es hat keinen Wert."
+    ],
+    [
+     "wertvoll",
+     "Es hat einen hohen Wert."
+    ],
+    [
+     "bezahlbar",
+     "Es ist nicht zu teuer."
+    ],
+    [
+     "unbezahlt",
+     "Man bekommt kein Geld dafür."
+    ],
+    [
+     "fettarm",
+     "Es enthält wenig Fett."
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "der Kinderzimmerlampe",
+    "die Kinderzimmerlampe",
+    "das Kinderzimmerlampe"
+   ],
+   "die Kinderzimmerlampe"
+  ],
+  [
+   "choice",
+   [
+    "ein Garten mit Blumen",
+    "eine Vase im Garten",
+    "eine Blume aus dem Garten"
+   ],
+   "eine Blume aus dem Garten"
+  ],
+  [
+   "choice",
+   [
+    "die Freiheit, die Krankheit, die Ehrlichkeit",
+    "der Freiheit, die Krankheit, das Ehrlichkeit",
+    "die Freikeit, die Krankkeit, die Ehrlichheit"
+   ],
+   "die Freiheit, die Krankheit, die Ehrlichkeit"
+  ],
+  [
+   "gap",
+   "die Heizung + das Rohr = das ___",
+   "Heizungsrohr"
+  ],
+  [
+   "gap",
+   "Ich habe lange überlegt, aber jetzt steht meine ___ fest. (entscheiden)",
+   "Entscheidung"
+  ],
+  [
+   "gap",
+   "Diese Pilze sind nicht giftig. Sie sind ___ . (essen)",
+   "essbar"
+  ],
+  [
+   "gap",
+   "Seit März hat er keine Stelle mehr. Er ist ___ . (die Arbeit)",
+   "arbeitslos"
+  ],
+  [
+   "hear",
+   "Ich habe den Weg nicht gefunden, weil ich deine Nachricht missverstanden habe.",
+   [
+    "Sie hat die Nachricht nicht bekommen.",
+    "Sie hat die Nachricht vergessen.",
+    "Sie hat etwas falsch verstanden."
+   ],
+   "Sie hat etwas falsch verstanden."
+  ],
+  [
+   "gap",
+   "Der Chef war heute sehr ___ : Er hat nicht einmal gegrüßt. (freundlich)",
+   "unfreundlich"
+  ],
+  [
+   "choice",
+   [
+    "Der Tee ist unheiß.",
+    "Der Tee ist kalt.",
+    "Der Tee ist heißlos."
+   ],
+   "Der Tee ist kalt."
+  ],
+  [
+   "match",
+   [
+    [
+     "beschreiben",
+     "die Beschreibung"
+    ],
+    [
+     "vergleichen",
+     "der Vergleich"
+    ],
+    [
+     "schwimmen",
+     "das Schwimmen"
+    ],
+    [
+     "kontrollieren",
+     "die Kontrolle"
+    ],
+    [
+     "verkaufen",
+     "der Verkäufer"
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Wir möchten den Balkon ___ . Er ist uns zu klein. (größer)",
+   "vergrößern"
+  ],
+  [
+   "gap",
+   "Hast du die Mail von Frau Berger schon ___ ? (beantworten)",
+   "beantwortet"
+  ],
+  [
+   "hear",
+   "Sie sucht eine Wohnung, die groß, hell und vor allem bezahlbar ist.",
+   [
+    "Die Wohnung darf nicht zu viel kosten.",
+    "Die Wohnung ist schon bezahlt.",
+    "Der Preis ist ihr egal."
+   ],
+   "Die Wohnung darf nicht zu viel kosten."
+  ],
+  [
+   "listen",
+   "Die Kälte im Lager ist für uns alltäglich.",
+   "Die Kälte im Lager ist für uns ___ .",
+   "alltäglich"
+  ],
+  [
+   "listen",
+   "Im Vergleich zu früher ist die Verbindung viel besser.",
+   "Im ___ zu früher ist die Verbindung viel besser.",
+   "Vergleich"
+  ],
+  [
+   "rewrite",
+   "ein kleines Haus: ein H…chen",
+   "ein Häuschen"
+  ],
+  [
+   "rewrite",
+   "Diese Jacke kann man waschen. → Diese Jacke ist …",
+   "Diese Jacke ist waschbar."
+  ],
+  [
+   "rewrite",
+   "Der Eintritt kostet nichts. → Der Eintritt ist …",
+   "Der Eintritt ist kostenlos."
+  ],
+  [
+   "choice",
+   [
+    "Sie hat ihren Vater geversprochen, bald zu schreiben.",
+    "Sie hat ihren Vater zum Lachen gebracht.",
+    "Sie hat ihrem Vater versprechen, bald zu schreiben."
+   ],
+   "Sie hat ihren Vater zum Lachen gebracht."
+  ],
+  [
+   "order",
+   "Die neue Maschine erleichtert uns die körperliche Arbeit"
+  ],
+  [
+   "order",
+   "Es ist nicht sinnvoll, die Entscheidung in Eile zu treffen"
+  ],
+  [
+   "hear",
+   "Liebe Fahrgäste, wegen einer Kontrolle im Hauptbahnhof hält dieser Zug heute ausnahmsweise am Südbahnhof. Für die Weiterfahrt stehen dort Sonderbusse bereit.",
+   [
+    "Alle Busse fallen heute aus.",
+    "Der Zug fährt heute schneller.",
+    "Der Zug hält heute nicht am Hauptbahnhof."
+   ],
+   "Der Zug hält heute nicht am Hauptbahnhof."
+  ],
+  [
+   "gap",
+   "Ohne Brille kann ich seine Schrift nicht lesen. Sie ist für mich ___ . (un- + lesbar)",
+   "unlesbar"
+  ],
+  [
+   "gap",
+   "Das ist die Kollegin, mit ___ Beschreibung ich den Weg gefunden habe.",
+   "deren"
+  ],
+  [
+   "rewrite",
+   "Man hat den Preis mit anderen Angeboten verglichen. → Der Preis ist …",
+   "Der Preis ist mit anderen Angeboten verglichen worden."
+  ],
+  [
+   "gap",
+   "Wegen der ___ blieb das Schwimmbad geschlossen. (kalt)",
+   "Kälte"
+  ],
+  [
+   "choice",
+   [
+    "Wenn er sparsamer gewesen wäre, hätte er jetzt keine Schulden.",
+    "Wenn er sparsamer war, hätte er jetzt keine Schulden.",
+    "Wenn er sparsamer gewesen wäre, er hätte jetzt keine Schulden."
+   ],
+   "Wenn er sparsamer gewesen wäre, hätte er jetzt keine Schulden."
+  ],
+  [
+   "order",
+   "Obwohl die Regel eindeutig ist, wird sie oft missverstanden"
+  ],
+  [
+   "speak",
+   "Selbstverständlich helfe ich Ihnen bei der Entscheidung."
+  ],
+  [
+   "speak",
+   "Die Wohnungsbesichtigung ist am Hauptbahnhof."
+  ]
+ ]
+}

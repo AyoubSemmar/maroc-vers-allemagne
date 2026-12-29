@@ -1,0 +1,1265 @@
+{
+ "id": "b1-16",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Das muss gemacht werden: Passiv mit Modalverben",
+ "dialogue": {
+  "titleDe": "Die neue Kaffeemaschine",
+  "lines": [
+   [
+    "Nadja",
+    "Diego, hast du kurz Zeit? Ich zeige dir die neue Kaffeemaschine."
+   ],
+   [
+    "Diego",
+    "Gern. Muss ich vorher die ganze Anleitung lesen?"
+   ],
+   [
+    "Nadja",
+    "Nein, nur die erste Seite. Das Wichtigste: Die Maschine muss jeden Abend gereinigt werden."
+   ],
+   [
+    "Diego",
+    "Und was passiert, wenn das mal vergessen wird?"
+   ],
+   [
+    "Nadja",
+    "Dann stinkt sie am nächsten Morgen. Aber Achtung: Vor dem Reinigen muss sie ausgeschaltet werden!"
+   ],
+   [
+    "Diego",
+    "Können alle Teile in die Spülmaschine gestellt werden?"
+   ],
+   [
+    "Nadja",
+    "Nein, die schwarzen dürfen nur mit der Hand gespült werden, sonst werden sie beschädigt."
+   ],
+   [
+    "Diego",
+    "Und was mache ich, wenn etwas nicht funktioniert?"
+   ],
+   [
+    "Nadja",
+    "Dann ruf bitte den Hersteller an. Selbst öffnen darfst du sie nicht. Gestern musste sie schon einmal repariert werden."
+   ],
+   [
+    "Diego",
+    "Alles klar. Dann mache ich uns jetzt zwei Kaffee. Das muss auch geübt werden!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Die Maschine muss gereinigt werden.",
+     "Die Maschine muss geöffnet werden.",
+     "Der Hersteller muss angerufen werden."
+    ],
+    "answer": "Die Maschine muss gereinigt werden."
+   },
+   {
+    "options": [
+     "Er muss sie jeden Tag wechseln.",
+     "Er muss sie mit der Hand spülen.",
+     "Er muss sie in die Spülmaschine stellen."
+    ],
+    "answer": "Er muss sie mit der Hand spülen."
+   },
+   {
+    "options": [
+     "Die Maschine war kaputt.",
+     "Die Maschine wurde gekauft.",
+     "Diego hat die Maschine geöffnet."
+    ],
+    "answer": "Die Maschine war kaputt."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Man muss die Maschine reinigen.",
+      "Die Maschine muss gereinigt werden."
+     ],
+     [
+      "Man kann den Tisch reservieren.",
+      "Der Tisch kann reserviert werden."
+     ],
+     [
+      "Man darf die Bilder fotografieren.",
+      "Die Bilder dürfen fotografiert werden."
+     ],
+     [
+      "Man soll das Formular ausfüllen.",
+      "Das Formular soll ausgefüllt werden."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Der Antrag muss bis Freitag abgegeben werden.",
+    "Die Rechnung kann auch online bezahlt werden.",
+    "Diese Tabletten müssen mit viel Wasser genommen werden.",
+    "Können die Schuhe umgetauscht werden?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Das Paket muss heute abgeholt werden.",
+      "Das Paket muss heute abgeholt.",
+      "Das Paket muss heute werden abgeholt."
+     ],
+     "answer": "Das Paket muss heute abgeholt werden."
+    },
+    {
+     "options": [
+      "muss",
+      "müssen",
+      "musst"
+     ],
+     "show": "Die Fenster ___ dringend geputzt werden.",
+     "answer": "müssen"
+    },
+    {
+     "options": [
+      "kopieren",
+      "kopierte",
+      "kopiert"
+     ],
+     "show": "Der Vertrag kann im Büro ___ werden.",
+     "answer": "kopiert"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "kann",
+      "Die Rechnung kann online bezahlt werden."
+     ],
+     [
+      "darf",
+      "Hier darf geparkt werden."
+     ],
+     [
+      "darf nicht",
+      "Hier darf nicht geparkt werden."
+     ],
+     [
+      "muss",
+      "Das Formular muss unterschrieben werden."
+     ],
+     [
+      "muss nicht",
+      "Das Formular muss nicht unterschrieben werden."
+     ],
+     [
+      "soll",
+      "Die Halle soll renoviert werden."
+     ],
+     [
+      "sollte",
+      "Das Passwort sollte geändert werden."
+     ],
+     [
+      "könnte",
+      "Der Raum könnte heller gemacht werden."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Hier darf nur mit Karte bezahlt werden.",
+    "Kleine Kinder sollten nicht allein gelassen werden.",
+    "Das Geschenk muss nicht eingepackt werden.",
+    "Sie sind verpflichtet, diese Vorschrift zu beachten."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Der Teppich darf nicht noch einmal gereinigt werden.",
+      "Der Teppich muss noch einmal gereinigt werden.",
+      "Der Teppich muss nicht noch einmal gereinigt werden."
+     ],
+     "answer": "Der Teppich muss nicht noch einmal gereinigt werden."
+    },
+    {
+     "options": [
+      "Für Kinder ist das Medikament verboten.",
+      "Kinder brauchen das Medikament meistens nicht.",
+      "Kinder sollten das Medikament langsam nehmen."
+     ],
+     "show": "Dieses Medikament darf Kindern nicht gegeben werden.",
+     "answer": "Für Kinder ist das Medikament verboten."
+    },
+    {
+     "options": [
+      "Es ist Pflicht.",
+      "Es ist nur ein Rat.",
+      "Es ist erlaubt."
+     ],
+     "say": "Der Rechner sollte einmal pro Woche neu gestartet werden.",
+     "answer": "Es ist nur ein Rat."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ausschalten",
+      "Das Licht muss ausgeschaltet werden."
+     ],
+     [
+      "aufladen",
+      "Das Handy muss aufgeladen werden."
+     ],
+     [
+      "entsorgen",
+      "Der Müll muss entsorgt werden."
+     ],
+     [
+      "rauchen",
+      "Hier darf nicht geraucht werden."
+     ],
+     [
+      "helfen + Dativ",
+      "Den Gästen muss geholfen werden."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Der Akku muss vor dem ersten Gebrauch aufgeladen werden.",
+    "Im Krankenhaus darf nicht laut telefoniert werden.",
+    "Dem Nachbarn muss schnell geholfen werden.",
+    "Alte Medikamente müssen richtig entsorgt werden."
+   ],
+   "checks": [
+    {
+     "options": [
+      "eingeschaltet",
+      "geeinschaltet",
+      "eingeschalten"
+     ],
+     "show": "Zuerst muss der Strom ___ werden.",
+     "answer": "eingeschaltet"
+    },
+    {
+     "options": [
+      "Der Kunde muss geantwortet werden.",
+      "Dem Kunden muss antworten werden.",
+      "Dem Kunden muss geantwortet werden."
+     ],
+     "answer": "Dem Kunden muss geantwortet werden."
+    },
+    {
+     "options": [
+      "müssen",
+      "müsst",
+      "muss"
+     ],
+     "show": "Den alten Patienten ___ beim Aufstehen geholfen werden.",
+     "answer": "muss"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Das Rohr muss ersetzt werden.",
+      "Das Rohr musste ersetzt werden."
+     ],
+     [
+      "Der Fehler kann gefunden werden.",
+      "Der Fehler konnte gefunden werden."
+     ],
+     [
+      "Die Halle darf nicht benutzt werden.",
+      "Die Halle durfte nicht benutzt werden."
+     ],
+     [
+      "Die Fenster sollen geputzt werden.",
+      "Die Fenster sollten geputzt werden."
+     ]
+    ],
+    "say": [
+     "Heute muss das Rohr ersetzt werden. Gestern musste das Rohr ersetzt werden.",
+     "Heute kann der Fehler gefunden werden. Gestern konnte der Fehler gefunden werden.",
+     "Heute darf die Halle nicht benutzt werden. Gestern durfte die Halle nicht benutzt werden.",
+     "Heute sollen die Fenster geputzt werden. Gestern sollten die Fenster geputzt werden."
+    ]
+   },
+   "examples": [
+    "Wegen des Sturms mussten alle Flüge abgesagt werden.",
+    "Das Problem konnte schnell gelöst werden.",
+    "Früher durfte hier noch schneller gefahren werden.",
+    "Der Zug konnte nicht mehr erreicht werden."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Die Möbel müssen getragen wurden.",
+      "Die Möbel mussten getragen wurden.",
+      "Die Möbel mussten getragen werden."
+     ],
+     "answer": "Die Möbel mussten getragen werden."
+    },
+    {
+     "options": [
+      "Es ist noch kaputt.",
+      "Es ist wieder in Ordnung.",
+      "Es wurde verkauft."
+     ],
+     "say": "Zum Glück konnte das Fahrrad noch repariert werden.",
+     "answer": "Es ist wieder in Ordnung."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "weil",
+      "…, weil der Müll getrennt werden muss."
+     ],
+     [
+      "dass",
+      "…, dass hier nicht fotografiert werden darf."
+     ],
+     [
+      "ob",
+      "…, ob der Termin verschoben werden kann."
+     ],
+     [
+      "wenn",
+      "Wenn die Teile gereinigt werden sollen, …"
+     ],
+     [
+      "der, die, das",
+      "die Regeln, die beachtet werden müssen"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich rufe an, weil die Heizung repariert werden muss.",
+    "Weißt du, ob das hier kopiert werden darf?",
+    "Das sind die Kisten, die noch verpackt werden müssen.",
+    "Wenn etwas geändert werden soll, sagen Sie mir bitte Bescheid."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Er sagt, dass die Tür immer muss geschlossen werden.",
+      "Er sagt, dass die Tür immer geschlossen werden muss.",
+      "Er sagt, dass die Tür immer geschlossen muss werden."
+     ],
+     "answer": "Er sagt, dass die Tür immer geschlossen werden muss."
+    },
+    {
+     "options": [
+      "kann benutzt werden",
+      "benutzt werden kann",
+      "benutzt kann werden"
+     ],
+     "show": "Ich möchte wissen, ob der Aufzug wieder ___ .",
+     "answer": "benutzt werden kann"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "man",
+      "Man muss den Schlüssel abgeben."
+     ],
+     [
+      "Passiv",
+      "Der Schlüssel muss abgegeben werden."
+     ],
+     [
+      "direkte Bitte",
+      "Geben Sie bitte den Schlüssel ab."
+     ],
+     [
+      "nicht nötig",
+      "Der Schlüssel braucht nicht abgegeben zu werden."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Man kann diesen Fleck nicht entfernen.",
+    "Dieser Fleck kann nicht entfernt werden.",
+    "Der Ausweis braucht nicht kopiert zu werden.",
+    "Werfen Sie Glas bitte nicht in diesen Abfalleimer."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Man muss den Vertrag nicht verändern.",
+      "Man darf den Vertrag nicht verändern.",
+      "Man darf der Vertrag nicht verändern."
+     ],
+     "answer": "Man darf den Vertrag nicht verändern."
+    },
+    {
+     "options": [
+      "Die Kopie muss nicht unterschrieben werden.",
+      "Die Kopie darf nicht unterschrieben werden.",
+      "Die Kopie muss noch unterschrieben werden."
+     ],
+     "show": "Die Kopie braucht nicht unterschrieben zu werden.",
+     "answer": "Die Kopie muss nicht unterschrieben werden."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ist zu bezahlen",
+      "muss bezahlt werden"
+     ],
+     [
+      "ist leicht zu lesen",
+      "kann leicht gelesen werden"
+     ],
+     [
+      "lässt sich öffnen",
+      "kann geöffnet werden"
+     ],
+     [
+      "ist waschbar",
+      "kann gewaschen werden"
+     ],
+     [
+      "Nicht berühren!",
+      "darf nicht berührt werden"
+     ],
+     [
+      "ist untersagt",
+      "ist verboten"
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Der Schlüssel ist am Empfang abzugeben.",
+    "Die Tasche lässt sich leicht reinigen.",
+    "Vor dem Öffnen den Stecker ziehen!",
+    "Das Betreten der Halle ist untersagt."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Man kann das Formular lesen.",
+      "Man muss das Formular unterschreiben.",
+      "Das Formular ist schon unterschrieben."
+     ],
+     "show": "Das Formular ist auf Seite 3 zu unterschreiben.",
+     "answer": "Man muss das Formular unterschreiben."
+    },
+    {
+     "options": [
+      "Der Deckel darf nicht abgenommen werden.",
+      "Der Deckel muss nicht abgenommen werden.",
+      "Der Deckel kann nicht abgenommen werden."
+     ],
+     "show": "Der Deckel lässt sich nicht abnehmen.",
+     "answer": "Der Deckel kann nicht abgenommen werden."
+    },
+    {
+     "options": [
+      "Mit Wasser reinigen!",
+      "Vor Gebrauch schütteln!",
+      "Vor Wasser schützen!"
+     ],
+     "answer": "Vor Wasser schützen!"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "die Gebrauchsanweisung",
+      "der Gebrauch + die Anweisung",
+      "Ge-BRAUCHS-an-wei-sung"
+     ],
+     [
+      "die Bedienungsanleitung",
+      "die Bedienung + die Anleitung",
+      "Be-DIE-nungs-an-lei-tung"
+     ],
+     [
+      "die Sicherheitsvorschrift",
+      "die Sicherheit + die Vorschrift",
+      "SI-cher-heits-vor-schrift"
+     ],
+     [
+      "der Abfalleimer",
+      "der Abfall + der Eimer",
+      "AB-fall-ei-mer"
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Zuerst muss das Kabel angeschlossen werden.",
+    "Danach wird der Rechner eingeschaltet und ein Passwort eingetippt.",
+    "Wichtige Dateien sollten jede Woche gesichert werden.",
+    "Heben Sie die Rechnung zwei Jahre auf."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Der Rechner muss ausgeschaltet werden.",
+      "Das Passwort muss geändert werden.",
+      "Die Dateien müssen gesichert werden."
+     ],
+     "say": "Heute wird ein Update gemacht. Vorher müssen alle Dateien gesichert werden. Bitte schalten Sie den Rechner nicht aus.",
+     "answer": "Die Dateien müssen gesichert werden."
+    },
+    {
+     "options": [
+      "nicht wegwerfen",
+      "vom Boden nehmen",
+      "beenden"
+     ],
+     "show": "Heb die Anleitung auf. Vielleicht brauchen wir sie noch.",
+     "answer": "nicht wegwerfen"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Kurzanleitung: Staubsauger mit Akku",
+   "de": "1. Vor dem ersten Gebrauch muss der Akku vollständig aufgeladen werden. Das dauert ungefähr vier Stunden. Später reichen zwei Stunden.\n2. Zum Aufladen darf nur das Kabel des Herstellers verwendet werden. Andere Kabel können das Gerät beschädigen.\n3. Mit dem Gerät dürfen nur trockene Böden gereinigt werden. Flüssigkeiten dürfen nicht aufgesaugt werden.\n4. Der Behälter für den Staub sollte nach jedem Gebrauch geleert werden. Er kann mit warmem Wasser gewaschen werden, muss aber ganz trocken sein, bevor er wieder eingesetzt wird.\n5. Kindern unter acht Jahren ist das Gerät nicht zu geben.\n6. Das Gerät lässt sich nicht einschalten? Prüfen Sie zuerst den Akku. Das Gerät darf nur vom Kundendienst geöffnet werden.\n7. Alte Geräte und Akkus dürfen nicht im Hausmüll entsorgt werden. Bringen Sie sie zu einer Sammelstelle oder in ein Geschäft, das sie zurücknimmt.",
+   "checks": [
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Der Akku muss jedes Mal vier Stunden aufgeladen werden.",
+     "answer": "falsch"
+    },
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Wenn im Bad Wasser auf dem Boden steht, kann das Gerät benutzt werden.",
+     "answer": "falsch"
+    },
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Den Behälter darf man waschen, aber man muss dann warten.",
+     "answer": "richtig"
+    },
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Wenn das Gerät kaputt ist, darf man es nicht selbst öffnen.",
+     "answer": "richtig"
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Hausordnung: Müll und Keller",
+   "de": "Liebe Mieterinnen und Mieter,\nin letzter Zeit gab es viel Ärger wegen der Mülltonnen. Bitte beachten Sie deshalb diese Regeln:\n\nMüll: Papier, Glas, Bioabfall und Verpackungen müssen getrennt werden. Kartons müssen klein gemacht werden, damit die Tonnen nicht sofort voll sind. Batterien und alte Elektrogeräte dürfen nicht in die Tonnen geworfen werden, denn sie können giftige Stoffe enthalten. Große Möbel werden nach Anmeldung bei der Stadt abgeholt und dürfen erst am Abend vorher vor das Haus gestellt werden.\n\nKeller: Im Gang darf nichts abgestellt werden, auch keine Fahrräder. Der Weg nach draußen muss immer frei sein. Für Fahrräder und Kinderwagen gibt es einen Raum im Hof. Der Schlüssel kann beim Hausmeister abgeholt werden.\n\nWer sich nicht an die Regeln hält, muss die Kosten für das Aufräumen bezahlen.\nIhre Hausverwaltung",
+   "checks": [
+    {
+     "options": [
+      "Sie muss den Karton in den Keller stellen.",
+      "Sie muss den Karton bei der Stadt anmelden.",
+      "Sie muss den Karton klein machen."
+     ],
+     "answer": "Sie muss den Karton klein machen."
+    },
+    {
+     "options": [
+      "ab Montagabend",
+      "ab dem Wochenende",
+      "erst am Dienstagmittag"
+     ],
+     "answer": "ab Montagabend"
+    },
+    {
+     "options": [
+      "weil man schnell nach draußen kommen muss",
+      "weil dort die Mülltonnen stehen",
+      "weil der Hausmeister dort arbeitet"
+     ],
+     "answer": "weil man schnell nach draußen kommen muss"
+    },
+    {
+     "options": [
+      "im Gang im Keller",
+      "in einem Raum im Hof",
+      "vor dem Haus"
+     ],
+     "answer": "in einem Raum im Hof"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Die Tür muss geschlossen.",
+   "Die Tür muss geschlossen werden."
+  ],
+  [
+   "Das Formular muss werden ausgefüllt.",
+   "Das Formular muss ausgefüllt werden."
+  ],
+  [
+   "Das Gerät kann repariert worden.",
+   "Das Gerät kann repariert werden."
+  ],
+  [
+   "Der Müll muss nicht in den Fluss geworfen werden.",
+   "Der Müll darf nicht in den Fluss geworfen werden."
+  ],
+  [
+   "Gestern muss das Auto repariert wurden.",
+   "Gestern musste das Auto repariert werden."
+  ],
+  [
+   "…, weil das Zimmer muss geputzt werden.",
+   "…, weil das Zimmer geputzt werden muss."
+  ],
+  [
+   "Die Gäste müssen geholfen werden.",
+   "Den Gästen muss geholfen werden."
+  ]
+ ],
+ "cloze": {
+  "text": "Liebe Kolleginnen und Kollegen,\nam Freitag wird auf allen Rechnern ein neues System installiert. Bis dahin sollten Ihre Dateien {0} werden. Um 14 Uhr {1} dann alle Geräte ausgeschaltet werden. Am Wochenende {2} im Büro nicht gearbeitet werden, weil es keinen Zugang zum System gibt.\nAb Montag benötigen alle ein neues Passwort. Es sollte maximal drei Monate benutzt werden und {3} niemandem gezeigt werden. Bitte denken Sie daran, dass das alte Passwort dann nicht mehr verwendet {4}. Die Drucker {5} nicht neu angeschlossen zu werden.\nIm letzten Jahr {6} zwei Rechner repariert werden, weil Kaffee auf die Tastatur gekommen ist. Also bitte: keine Getränke am Schreibtisch!\nIhre Technik",
+  "gaps": [
+   [
+    [
+     "sichern",
+     "sicher",
+     "gesichert"
+    ],
+    "gesichert"
+   ],
+   [
+    [
+     "muss",
+     "müssen",
+     "musst"
+    ],
+    "müssen"
+   ],
+   [
+    [
+     "können",
+     "hat",
+     "kann"
+    ],
+    "kann"
+   ],
+   [
+    [
+     "braucht",
+     "darf",
+     "dürfen"
+    ],
+    "darf"
+   ],
+   [
+    [
+     "werden kann",
+     "kann werden",
+     "können werden"
+    ],
+    "werden kann"
+   ],
+   [
+    [
+     "brauchen",
+     "sollen",
+     "dürfen"
+    ],
+    "brauchen"
+   ],
+   [
+    [
+     "mussten",
+     "müssen",
+     "gemusst"
+    ],
+    "mussten"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 50,
+  "max": 75,
+  "starts": [
+   [
+    "Schild: „Nicht öffnen!“",
+    "Diese Tür darf nicht geöffnet werden."
+   ],
+   [
+    "Ihr Handy geht aus.",
+    "Mein Handy muss aufgeladen werden."
+   ],
+   [
+    "Bei mir zu Hause muss … werden.",
+    "Bei mir zu Hause muss das Bad geputzt werden."
+   ],
+   [
+    "In unserer Straße sollte … werden.",
+    "In unserer Straße sollte langsamer gefahren werden."
+   ],
+   [
+    "In meiner Schule durfte nicht … werden.",
+    "In meiner Schule durfte im Unterricht nicht gegessen werden."
+   ]
+  ],
+  "model": "Hallo Sara,\nheute arbeitest du zum ersten Mal am Abend. Um zehn müssen alle Geräte ausgeschaltet und gereinigt werden. Die Abfalleimer müssen auch noch in den Hof gebracht werden. Die Kühlschränke dürfen aber nicht ausgeschaltet werden, weil das Essen sonst schlecht wird! Die Fenster müssen nicht geputzt werden, das macht eine Firma. Wenn du Fragen hast, kannst du mich anrufen.\nViele Grüße\nDiego"
+ },
+ "words": [
+  [
+   "die Anleitung",
+   "noun",
+   "Hast du die Anleitung für den Fernseher noch?",
+   "die Anleitungen",
+   ""
+  ],
+  [
+   "die Bedienungsanleitung",
+   "noun",
+   "Lesen Sie zuerst die Bedienungsanleitung.",
+   "die Bedienungsanleitungen",
+   "also: die Gebrauchsanweisung"
+  ],
+  [
+   "die Vorschrift",
+   "noun",
+   "Bei uns gibt es strenge Vorschriften.",
+   "die Vorschriften",
+   ""
+  ],
+  [
+   "beachten",
+   "verb",
+   "Bitte beachten Sie das Schild am Eingang.",
+   "",
+   "beachtet, hat beachtet"
+  ],
+  [
+   "das Verbot",
+   "noun",
+   "Im Park gibt es ein Verbot für Hunde.",
+   "die Verbote",
+   ""
+  ],
+  [
+   "die Pflicht",
+   "noun",
+   "In Deutschland ist eine Krankenversicherung Pflicht.",
+   "die Pflichten",
+   ""
+  ],
+  [
+   "verpflichtet",
+   "adjective",
+   "Die Firma ist verpflichtet, das zu bezahlen.",
+   "",
+   "zu + Dativ"
+  ],
+  [
+   "entsorgen",
+   "verb",
+   "Wo kann ich alte Farbe entsorgen?",
+   "",
+   "hat entsorgt"
+  ],
+  [
+   "der Abfalleimer",
+   "noun",
+   "Der Abfalleimer steht neben der Tür.",
+   "die Abfalleimer",
+   ""
+  ],
+  [
+   "entfernen",
+   "verb",
+   "Mit Zitrone lässt sich der Fleck entfernen.",
+   "",
+   "hat entfernt"
+  ],
+  [
+   "der Dreck",
+   "noun",
+   "Nach der Party war überall Dreck.",
+   "",
+   "everyday word"
+  ],
+  [
+   "der Schmutz",
+   "noun",
+   "Der Schmutz geht nur mit heißem Wasser weg.",
+   "",
+   ""
+  ],
+  [
+   "der Staub",
+   "noun",
+   "Auf dem Regal liegt viel Staub.",
+   "",
+   ""
+  ],
+  [
+   "stinken",
+   "verb",
+   "Der Käse stinkt, schmeckt aber gut.",
+   "",
+   "stinkt, stank, hat gestunken"
+  ],
+  [
+   "giftig",
+   "adjective",
+   "Diese Pilze sind giftig.",
+   "",
+   ""
+  ],
+  [
+   "das Gift",
+   "noun",
+   "Für Hunde ist Schokolade Gift.",
+   "die Gifte",
+   ""
+  ],
+  [
+   "schütteln",
+   "verb",
+   "Den Saft muss man vor dem Trinken schütteln.",
+   "",
+   "hat geschüttelt"
+  ],
+  [
+   "schalten",
+   "verb",
+   "Schalte das Handy bitte auf leise.",
+   "",
+   "hat geschaltet"
+  ],
+  [
+   "ausschalten",
+   "verb",
+   "Wer hat das Licht ausgeschaltet?",
+   "",
+   "schaltet aus, hat ausgeschaltet; opposite: einschalten"
+  ],
+  [
+   "aufladen",
+   "verb",
+   "Kann ich hier mein Handy aufladen?",
+   "",
+   "lädt auf, lud auf, hat aufgeladen"
+  ],
+  [
+   "die Tastatur",
+   "noun",
+   "Die Tastatur hat keine deutschen Buchstaben.",
+   "die Tastaturen",
+   ""
+  ],
+  [
+   "die Taste",
+   "noun",
+   "Drücken Sie bitte die rote Taste.",
+   "die Tasten",
+   ""
+  ],
+  [
+   "die Festplatte",
+   "noun",
+   "Auf der Festplatte ist kein Platz mehr.",
+   "die Festplatten",
+   ""
+  ],
+  [
+   "klicken",
+   "verb",
+   "Klicken Sie auf das Bild.",
+   "",
+   "auf + Akkusativ; hat geklickt"
+  ],
+  [
+   "tippen",
+   "verb",
+   "Sie tippt sehr schnell.",
+   "",
+   "hat getippt"
+  ],
+  [
+   "der Rechner",
+   "noun",
+   "Mein Rechner ist schon acht Jahre alt.",
+   "die Rechner",
+   "= der Computer"
+  ],
+  [
+   "kopieren",
+   "verb",
+   "Können Sie mir diese Seite kopieren?",
+   "",
+   "hat kopiert; das Gerät: der Kopierer"
+  ],
+  [
+   "sichern",
+   "verb",
+   "Ich habe die Fotos leider nicht gesichert.",
+   "",
+   "hat gesichert"
+  ],
+  [
+   "die Sicherheit",
+   "noun",
+   "Der Helm ist für Ihre Sicherheit.",
+   "",
+   ""
+  ],
+  [
+   "schützen",
+   "verb",
+   "Die Creme schützt die Haut vor der Sonne.",
+   "",
+   "vor + Dativ; hat geschützt"
+  ],
+  [
+   "der Schutz",
+   "noun",
+   "Die Pflanzen brauchen Schutz vor dem Wind.",
+   "",
+   "vor + Dativ"
+  ],
+  [
+   "beschädigen",
+   "verb",
+   "Beim Umzug wurde der Schrank beschädigt.",
+   "",
+   "hat beschädigt"
+  ],
+  [
+   "benötigen",
+   "verb",
+   "Für den Antrag benötigen wir ein Foto.",
+   "",
+   "hat benötigt"
+  ],
+  [
+   "gebrauchen",
+   "verb",
+   "Das alte Handy kann ich noch gebrauchen.",
+   "",
+   "hat gebraucht"
+  ],
+  [
+   "anwenden",
+   "verb",
+   "Diese Regel wird oft falsch angewendet.",
+   "",
+   "wendet an, hat angewendet"
+  ],
+  [
+   "aufheben",
+   "verb",
+   "Heben Sie die Quittung bitte auf.",
+   "",
+   "hebt auf, hob auf, hat aufgehoben"
+  ],
+  [
+   "das System",
+   "noun",
+   "Das neue System ist einfacher als das alte.",
+   "die Systeme",
+   ""
+  ],
+  [
+   "nötig",
+   "adjective",
+   "Eine Anmeldung ist nicht nötig.",
+   "",
+   ""
+  ],
+  [
+   "der Zugang",
+   "noun",
+   "Haben alle Mitarbeiter Zugang zum Lager?",
+   "die Zugänge",
+   "zu + Dativ"
+  ],
+  [
+   "einhalten",
+   "verb",
+   "Halten Sie bitte die Pausen ein.",
+   "",
+   "hält ein, hielt ein, hat eingehalten"
+  ]
+ ],
+ "also": {
+  "20": [
+   "Wo darf in der Nähe hier geparkt werden"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "Es ist verboten.",
+     "Das darf nicht gemacht werden."
+    ],
+    [
+     "Es ist nicht nötig.",
+     "Das muss nicht gemacht werden."
+    ],
+    [
+     "Es ist Pflicht.",
+     "Das muss gemacht werden."
+    ],
+    [
+     "Es ist möglich.",
+     "Das kann gemacht werden."
+    ],
+    [
+     "Es wäre gut.",
+     "Das sollte gemacht werden."
+    ]
+   ]
+  ],
+  [
+   "hear",
+   "Der Saft muss vor dem Öffnen geschüttelt werden.",
+   [
+    "zuerst öffnen, dann schütteln",
+    "zuerst schütteln, dann öffnen",
+    "nicht schütteln"
+   ],
+   "zuerst schütteln, dann öffnen"
+  ],
+  [
+   "choice",
+   [
+    "Der Brief muss noch heute geschrieben werden.",
+    "Der Brief muss noch heute werden geschrieben.",
+    "Der Brief muss noch heute geschrieben."
+   ],
+   "Der Brief muss noch heute geschrieben werden."
+  ],
+  [
+   "choice",
+   [
+    "Hier darf gespielt werden.",
+    "Kinder dürfen hier spielen werden.",
+    "Hier darf gespielt worden."
+   ],
+   "Hier darf gespielt werden."
+  ],
+  [
+   "gap",
+   "Das Fleisch muss gut ___ werden. (braten)",
+   "gebraten"
+  ],
+  [
+   "gap",
+   "Die Regeln müssen ___ werden. (einhalten)",
+   "eingehalten"
+  ],
+  [
+   "gap",
+   "Unter der Straße ist ein Rohr kaputt. Es muss schnell ersetzt ___ .",
+   "werden"
+  ],
+  [
+   "hear",
+   "Der Fernseher könnte noch repariert werden.",
+   [
+    "Er wurde schon repariert.",
+    "Es ist nicht mehr möglich.",
+    "Es ist möglich, aber noch nicht gemacht."
+   ],
+   "Es ist möglich, aber noch nicht gemacht."
+  ],
+  [
+   "choice",
+   [
+    "Du brauchst keinen Helm, aber du kannst einen tragen.",
+    "Du darfst ohne Helm nicht hineingehen.",
+    "Du sollst zuerst den Helm ausziehen."
+   ],
+   "Du darfst ohne Helm nicht hineingehen."
+  ],
+  [
+   "gap",
+   "Das ist nur ein Rat: Die Batterie ___ einmal im Jahr geprüft werden. (sollen)",
+   "sollte"
+  ],
+  [
+   "gap",
+   "Gestern ___ der Aufzug nicht benutzt werden, weil er kaputt war. (können)",
+   "konnte"
+  ],
+  [
+   "choice",
+   [
+    "Letzte Woche müssen zwei Fenster ersetzt wurden.",
+    "Letzte Woche mussten zwei Fenster ersetzt wurden.",
+    "Letzte Woche mussten zwei Fenster ersetzt werden."
+   ],
+   "Letzte Woche mussten zwei Fenster ersetzt werden."
+  ],
+  [
+   "listen",
+   "Das Gerät darf nicht nass werden und muss vor Staub geschützt werden.",
+   "Das Gerät darf nicht nass werden und muss vor Staub ___ werden.",
+   "geschützt"
+  ],
+  [
+   "match",
+   [
+    [
+     "ist zu bezahlen",
+     "muss bezahlt werden"
+    ],
+    [
+     "lässt sich bezahlen",
+     "kann bezahlt werden"
+    ],
+    [
+     "Nicht bezahlen!",
+     "darf nicht bezahlt werden"
+    ],
+    [
+     "braucht nicht bezahlt zu werden",
+     "muss nicht bezahlt werden"
+    ]
+   ]
+  ],
+  [
+   "rewrite",
+   "Man muss den Müll trennen. → Der Müll …",
+   "Der Müll muss getrennt werden."
+  ],
+  [
+   "rewrite",
+   "Man darf die Blumen nicht pflücken. → Die Blumen …",
+   "Die Blumen dürfen nicht gepflückt werden."
+  ],
+  [
+   "rewrite",
+   "Die Datei kann nicht geöffnet werden. → Man …",
+   "Man kann die Datei nicht öffnen."
+  ],
+  [
+   "rewrite",
+   "Das Zimmer muss nicht aufgeräumt werden. → Das Zimmer braucht …",
+   "Das Zimmer braucht nicht aufgeräumt zu werden."
+  ],
+  [
+   "order",
+   "Vor dem Reinigen muss das Kabel entfernt werden"
+  ],
+  [
+   "order",
+   "Wo darf hier in der Nähe geparkt werden"
+  ],
+  [
+   "gap",
+   "Ich glaube nicht, dass der Fleck entfernt ___ . (können, werden)",
+   "werden kann"
+  ],
+  [
+   "order",
+   "Er fragt, ob die Bücher kopiert werden dürfen"
+  ],
+  [
+   "rewrite",
+   "Der Termin muss verschoben werden. Frau Berger ist krank. (weil) → Weil …",
+   "Weil Frau Berger krank ist, muss der Termin verschoben werden."
+  ],
+  [
+   "hear",
+   "Achtung, eine Durchsage: Im ganzen Haus wird heute der Strom für zwei Stunden ausgeschaltet. Bitte sichern Sie jetzt Ihre Dateien. Die Aufzüge dürfen bis 15 Uhr nicht benutzt werden.",
+   [
+    "Man soll die Dateien sichern und die Treppe nehmen.",
+    "Man soll das Haus sofort verlassen.",
+    "Man soll zwei Stunden im Aufzug warten."
+   ],
+   "Man soll die Dateien sichern und die Treppe nehmen."
+  ],
+  [
+   "listen",
+   "Batterien dürfen nicht in den Abfalleimer geworfen werden.",
+   "Batterien dürfen nicht in den ___ geworfen werden.",
+   "Abfalleimer"
+  ],
+  [
+   "gap",
+   "Den neuen Kollegen ___ alles genau erklärt werden. (müssen)",
+   "muss"
+  ],
+  [
+   "choice",
+   [
+    "Obwohl das Gerät neu ist, es muss repariert werden.",
+    "Obwohl das Gerät neu ist, muss es repariert werden.",
+    "Obwohl das Gerät ist neu, muss es repariert werden."
+   ],
+   "Obwohl das Gerät neu ist, muss es repariert werden."
+  ],
+  [
+   "gap",
+   "Die Festplatte, auf ___ die Fotos sind, darf nicht verloren gehen.",
+   "der"
+  ],
+  [
+   "gap",
+   "Trotz ___ Verbots wird hier jeden Tag geparkt. (das)",
+   "des"
+  ],
+  [
+   "rewrite",
+   "Der Rechner wurde nicht gesichert. Jetzt sind alle Daten weg. (wenn, hätte) → Wenn ich den Rechner …, wären die Daten jetzt noch da.",
+   "Wenn ich den Rechner gesichert hätte, wären die Daten jetzt noch da."
+  ],
+  [
+   "gap",
+   "Es hängt davon ab, ___ mit Gift gearbeitet wird oder nicht.",
+   "ob"
+  ],
+  [
+   "order",
+   "Nachdem alles gereinigt worden war, gingen wir nach Hause"
+  ],
+  [
+   "speak",
+   "Das Gerät muss vor dem Reinigen ausgeschaltet werden."
+  ],
+  [
+   "speak",
+   "Hier darf nicht geraucht werden."
+  ]
+ ]
+}

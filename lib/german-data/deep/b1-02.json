@@ -1,0 +1,1296 @@
+{
+ "id": "b1-02",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Hier wird gearbeitet: Das Passiv",
+ "dialogue": {
+  "titleDe": "Vom Baum in die Flasche",
+  "lines": [
+   [
+    "Frau Brandt",
+    "Willkommen in unserer Fabrik! Hier wird seit über siebzig Jahren Apfelsaft produziert."
+   ],
+   [
+    "Diego",
+    "Und woher kommen die Äpfel?"
+   ],
+   [
+    "Frau Brandt",
+    "Aus der Region. Nach der Ernte werden sie sofort zu uns gebracht."
+   ],
+   [
+    "Priya",
+    "Was passiert dann mit ihnen?"
+   ],
+   [
+    "Frau Brandt",
+    "Zuerst werden sie gewaschen, danach werden sie gepresst. Aus zehn Kilo Äpfeln entstehen ungefähr sieben Liter Saft."
+   ],
+   [
+    "Diego",
+    "Wird das alles von Maschinen gemacht?"
+   ],
+   [
+    "Frau Brandt",
+    "Heute ja. Früher wurde hier noch viel mit der Hand gearbeitet."
+   ],
+   [
+    "Priya",
+    "Kommt auch Zucker in den Saft?"
+   ],
+   [
+    "Frau Brandt",
+    "Nein, Zucker wird nicht verwendet. Der Saft wird nur kurz heiß gemacht, damit er länger haltbar ist."
+   ],
+   [
+    "Diego",
+    "Und warum ist es in der Halle nebenan so still?"
+   ],
+   [
+    "Frau Brandt",
+    "Dort wird heute nicht gearbeitet. Die neue Maschine ist erst gestern geliefert worden."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Sie werden gepresst.",
+     "Sie werden gewaschen.",
+     "Sie werden heiß gemacht."
+    ],
+    "answer": "Sie werden gewaschen."
+   },
+   {
+    "options": [
+     "Es wurde mehr mit der Hand gearbeitet.",
+     "Der Saft wurde mit Zucker gemacht.",
+     "Die Äpfel wurden aus dem Ausland gebracht."
+    ],
+    "answer": "Es wurde mehr mit der Hand gearbeitet."
+   },
+   {
+    "options": [
+     "Die Maschine ist kaputt.",
+     "Die Arbeiter machen Urlaub.",
+     "Die Maschine ist neu und läuft noch nicht."
+    ],
+    "answer": "Die Maschine ist neu und läuft noch nicht."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "ich",
+      "Ich werde morgen untersucht."
+     ],
+     [
+      "du",
+      "Du wirst gleich abgeholt."
+     ],
+     [
+      "er, sie, es",
+      "Das Auto wird heute repariert."
+     ],
+     [
+      "wir",
+      "Wir werden oft gefragt."
+     ],
+     [
+      "ihr",
+      "Ihr werdet eingeladen."
+     ],
+     [
+      "sie, Sie",
+      "Die Kisten werden ins Lager gebracht."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "In dieser Fabrik werden Fahrräder produziert.",
+    "Das Paket wird morgen geliefert.",
+    "Wird hier auch Käse verkauft?",
+    "Ihr werdet um acht am Bahnhof abgeholt."
+   ],
+   "checks": [
+    {
+     "options": [
+      "werden",
+      "wird",
+      "haben"
+     ],
+     "show": "In dieser Halle ___ Möbel produziert.",
+     "answer": "werden"
+    },
+    {
+     "options": [
+      "Das Fenster wird putzen.",
+      "Das Fenster hat geputzt.",
+      "Das Fenster wird geputzt."
+     ],
+     "answer": "Das Fenster wird geputzt."
+    },
+    {
+     "options": [
+      "Amina holt jemanden ab.",
+      "Jemand holt Amina ab.",
+      "Amina fährt allein."
+     ],
+     "say": "Frau Haddad, bitte warten Sie am Eingang. Sie werden um zehn abgeholt.",
+     "answer": "Jemand holt Amina ab."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Der Arbeiter verpackt den Käse.",
+      "Der Käse wird verpackt."
+     ],
+     [
+      "Man entwickelt ein neues Modell.",
+      "Ein neues Modell wird entwickelt."
+     ],
+     [
+      "Man gießt die Pflanzen jeden Tag.",
+      "Die Pflanzen werden jeden Tag gegossen."
+     ],
+     [
+      "Jemand holt mich ab.",
+      "Ich werde abgeholt."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Der Rasen wird im Sommer zweimal pro Woche gegossen.",
+    "In dieser Gegend werden viele Kartoffeln gepflanzt.",
+    "Alte Handys werden hier recycelt.",
+    "Heute werden drei neue Kollegen eingestellt."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Den Schrank wird in den dritten Stock gebracht.",
+      "Der Schrank wird in den dritten Stock gebracht.",
+      "Der Schrank wird in den dritten Stock bringen."
+     ],
+     "answer": "Der Schrank wird in den dritten Stock gebracht."
+    },
+    {
+     "options": [
+      "Viel Post wird montags bekommen.",
+      "Die Post wird um zehn gebracht.",
+      "Die Post wird im Büro verteilt."
+     ],
+     "answer": "Viel Post wird montags bekommen."
+    },
+    {
+     "options": [
+      "Man putzt die Treppe einmal pro Woche.",
+      "Die Treppe ist die ganze Woche sauber.",
+      "Man darf die Treppe nur einmal pro Woche benutzen."
+     ],
+     "show": "Die Treppe wird einmal pro Woche geputzt.",
+     "answer": "Man putzt die Treppe einmal pro Woche."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Man arbeitet hier auch nachts.",
+      "Hier wird auch nachts gearbeitet."
+     ],
+     [
+      "Man hilft den Kunden sofort.",
+      "Den Kunden wird sofort geholfen."
+     ],
+     [
+      "Man antwortet mir nicht.",
+      "Mir wird nicht geantwortet."
+     ],
+     [
+      "Man tanzt.",
+      "Es wird getanzt."
+     ],
+     [
+      "Man tanzt heute.",
+      "Heute wird getanzt."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "In unserem Team wird viel gelacht.",
+    "Am Sonntag wird nicht gearbeitet.",
+    "Mir wurde sofort geholfen.",
+    "Es wird noch gegessen, bitte warten Sie kurz."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Den Gästen wird gedankt.",
+      "Die Gäste werden gedankt.",
+      "Den Gästen werden gedankt."
+     ],
+     "answer": "Den Gästen wird gedankt."
+    },
+    {
+     "options": [
+      "Heute wird gegrillt.",
+      "Heute es wird gegrillt.",
+      "Heute werden gegrillt."
+     ],
+     "answer": "Heute wird gegrillt."
+    },
+    {
+     "options": [
+      "Sprechen Sie bitte lauter.",
+      "Hier arbeitet heute niemand.",
+      "Reden Sie hier bitte nicht laut."
+     ],
+     "show": "Hier wird leise gesprochen.",
+     "answer": "Reden Sie hier bitte nicht laut."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Das Haus wird gebaut."
+     ],
+     [
+      "",
+      "Das Haus wurde gebaut."
+     ],
+     [
+      "",
+      "Das Haus ist gebaut worden."
+     ],
+     [
+      "",
+      "Das Haus war gebaut worden."
+     ],
+     [
+      "",
+      "Das Haus wird gebaut werden."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Das Kraftwerk wurde 1998 geschlossen.",
+    "Mein Fahrrad ist gestern gestohlen worden.",
+    "Wann wurden Sie zum letzten Mal untersucht?",
+    "Die Rechnungen sind schon bezahlt worden."
+   ],
+   "checks": [
+    {
+     "options": [
+      "geworden",
+      "worden",
+      "werden"
+     ],
+     "show": "Die Lieferung ist gestern abgeholt ___ .",
+     "answer": "worden"
+    },
+    {
+     "options": [
+      "werden",
+      "wurden",
+      "wurde"
+     ],
+     "show": "1995 ___ die ersten Modelle verkauft.",
+     "answer": "wurden"
+    },
+    {
+     "options": [
+      "Dort hat man früher Papier produziert.",
+      "Dort wird heute noch Papier produziert.",
+      "Er möchte dort gern Papier produzieren."
+     ],
+     "say": "In dieser Fabrik wurde Papier produziert.",
+     "answer": "Dort hat man früher Papier produziert."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "von + Dativ",
+      "Der Saft wird von einer Firma in Köln produziert."
+     ],
+     [
+      "durch + Akkusativ",
+      "Die Halle wurde durch einen Brand zerstört."
+     ],
+     [
+      "mit + Dativ",
+      "Die Kiste wird mit einem Hammer geöffnet."
+     ],
+     [
+      "man",
+      "In dieser Halle produziert man Fahrräder."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Die Bäume wurden von den Nachbarn gepflanzt.",
+    "Durch das neue Gerät wird viel Wasser gespart.",
+    "Die Kisten werden mit einem elektrischen Wagen in die Halle gebracht.",
+    "Bei uns kauft man Obst auf dem Markt."
+   ],
+   "checks": [
+    {
+     "options": [
+      "durch",
+      "mit",
+      "von"
+     ],
+     "show": "Die Fenster werden ___ einer Firma aus Bonn geputzt.",
+     "answer": "von"
+    },
+    {
+     "options": [
+      "durch den Regen",
+      "durch dem Regen",
+      "mit dem Regen"
+     ],
+     "show": "Die Straße wurde ___ zerstört.",
+     "answer": "durch den Regen"
+    },
+    {
+     "options": [
+      "Bei uns wird von meinem Mann das Kochen gemacht.",
+      "Bei uns ist von meinem Mann gekocht.",
+      "Bei uns kocht mein Mann."
+     ],
+     "answer": "Bei uns kocht mein Mann."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Die Tür wird geschlossen.",
+      "Die Tür ist geschlossen."
+     ],
+     [
+      "Das Auto wird repariert.",
+      "Das Auto ist repariert."
+     ],
+     [
+      "Die Kisten werden verpackt.",
+      "Die Kisten sind verpackt."
+     ],
+     [
+      "Der Tisch wurde gerade gedeckt.",
+      "Der Tisch war schon gedeckt."
+     ]
+    ],
+    "say": [
+     "Die Tür wird geschlossen. Die Tür ist geschlossen.",
+     "Das Auto wird repariert. Das Auto ist repariert.",
+     "Die Kisten werden verpackt. Die Kisten sind verpackt.",
+     "Der Tisch wurde gerade gedeckt. Der Tisch war schon gedeckt."
+    ]
+   },
+   "examples": [
+    "Der Brief ist schon geschrieben, ich muss ihn nur noch zur Post bringen.",
+    "Das Museum ist montags geschlossen.",
+    "Die neue Brücke wird im Mai eröffnet.",
+    "Die Eier waren einzeln verpackt."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Oh, die Küche wird geputzt!",
+      "Oh, die Küche ist geputzt!",
+      "Oh, die Küche hat geputzt!"
+     ],
+     "answer": "Oh, die Küche ist geputzt!"
+    },
+    {
+     "options": [
+      "Das Geschäft wird um 20 Uhr geschlossen.",
+      "Das Geschäft ist bis Montag geschlossen.",
+      "Das Geschäft war gestern geschlossen."
+     ],
+     "answer": "Das Geschäft wird um 20 Uhr geschlossen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Es wird dunkel. Er wird Koch.",
+      ""
+     ],
+     [
+      "Ich werde dich morgen anrufen.",
+      ""
+     ],
+     [
+      "Ich werde morgen angerufen.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Meine Schwester wird Ärztin.",
+    "Nächstes Jahr werde ich mehr Sport machen.",
+    "Keine Sorge, Sie werden gleich bedient.",
+    "Im Herbst werden die Blätter gelb und fallen von den Bäumen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wir laden andere Leute ein.",
+      "Jemand lädt uns ein.",
+      "Wir wollen ein Fest planen."
+     ],
+     "show": "Wir werden jedes Jahr zum Sommerfest eingeladen.",
+     "answer": "Jemand lädt uns ein."
+    },
+    {
+     "options": [
+      "Frau Brandt",
+      "der Mann selbst",
+      "niemand"
+     ],
+     "say": "Nach der Pause werde ich Frau Brandt anrufen.",
+     "answer": "der Mann selbst"
+    },
+    {
+     "options": [
+      "würde",
+      "wurde",
+      "wird"
+     ],
+     "show": "Ich ___ diese Technik gern einmal sehen.",
+     "answer": "würde"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "im Frühling",
+      "Die Kartoffeln werden gepflanzt."
+     ],
+     [
+      "im Sommer",
+      "Bei trockenem Wetter wird das Feld gegossen."
+     ],
+     [
+      "im Herbst",
+      "Die Ernte wird ins Lager gebracht."
+     ],
+     [
+      "danach",
+      "Die Kartoffeln werden gewaschen und verpackt."
+     ],
+     [
+      "zum Schluss",
+      "Sie werden an die Geschäfte verteilt."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Zum Schluss werden die Flaschen in Kisten gestellt und verteilt.",
+    "Weißt du, wie Papier gemacht wird?",
+    "Ich glaube, dass die Halle erst 2015 gebaut wurde.",
+    "Aus altem Glas entstehen neue Flaschen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich habe gelesen, dass hier wird ein Kraftwerk gebaut.",
+      "Ich habe gelesen, dass hier ein Kraftwerk wird gebaut.",
+      "Ich habe gelesen, dass hier ein Kraftwerk gebaut wird."
+     ],
+     "answer": "Ich habe gelesen, dass hier ein Kraftwerk gebaut wird."
+    },
+    {
+     "options": [
+      "ernten – pflanzen – verpacken – waschen",
+      "pflanzen – ernten – waschen – verpacken",
+      "waschen – pflanzen – ernten – verpacken"
+     ],
+     "answer": "pflanzen – ernten – waschen – verpacken"
+    },
+    {
+     "options": [
+      "Danach sie werden gewaschen und verpackt.",
+      "Danach werden sie gewaschen und werden verpacken.",
+      "Danach werden sie gewaschen und verpackt."
+     ],
+     "show": "Die Äpfel werden geerntet. ___",
+     "answer": "Danach werden sie gewaschen und verpackt."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Aus einem Dorf wird eine Stadt",
+   "de": "Vor 150 Jahren lebten in Altenfeld nur 300 Menschen, und fast alle arbeiteten in der Landwirtschaft. Dann wurde 1889 am Kanal eine Papierfabrik gebaut. Plötzlich gab es Arbeit, und immer mehr Familien zogen in den Ort. Für sie wurden Wohnungen, eine Schule und ein Krankenhaus gebaut. 1924 wurde das erste Kraftwerk eröffnet, und die Straßen bekamen elektrisches Licht.\nIn den achtziger Jahren wurde das Papier aus dem Import immer billiger. 1987 wurde die Fabrik deshalb geschlossen. 800 Arbeiterinnen und Arbeiter verloren ihre Stelle, und viele junge Leute verließen die Stadt.\nZehn Jahre lang stand das Gebäude leer. Dann wurde es von der Stadt gekauft und renoviert. Heute wird dort nicht mehr produziert, sondern getanzt, gelernt und Theater gespielt. Und im früheren Lager ist eine Bibliothek entstanden.",
+   "checks": [
+    {
+     "options": [
+      "Das Land war gut für die Landwirtschaft.",
+      "Es gab dort ein modernes Krankenhaus.",
+      "Die Fabrik brauchte viele Leute."
+     ],
+     "answer": "Die Fabrik brauchte viele Leute."
+    },
+    {
+     "options": [
+      "Es gab nicht genug Arbeiter.",
+      "Papier aus anderen Ländern kostete weniger.",
+      "Das Gebäude war zu alt."
+     ],
+     "answer": "Papier aus anderen Ländern kostete weniger."
+    },
+    {
+     "options": [
+      "Bücher leihen und tanzen",
+      "Papier kaufen",
+      "eine Wohnung mieten"
+     ],
+     "answer": "Bücher leihen und tanzen"
+    },
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Die Stadt hat die Fabrik sofort nach 1987 gekauft.",
+     "answer": "falsch"
+    }
+   ]
+  },
+  {
+   "kind": "sign",
+   "titleDe": "Vier Schilder",
+   "de": "A  Am Eingang: Unser Geschäft wird vom 2. bis 14. August renoviert. In dieser Zeit wird im Lager verkauft (Eingang im Hof).\n\nB  In der Kantine: Heute wird nur bis 13 Uhr bedient. Danach wird hier die Eröffnung der neuen Halle gefeiert.\n\nC  Im Park: Bitte nicht auf den Rasen gehen! Er wurde gestern neu gelegt.\n\nD  Am Imbiss: Heute geschlossen. Der neue Herd wird angeschlossen.",
+   "checks": [
+    {
+     "options": [
+      "Sie muss bis zum 15. August warten.",
+      "Sie kann nur online kaufen.",
+      "Sie muss durch den Hof gehen."
+     ],
+     "show": "Schild A",
+     "answer": "Sie muss durch den Hof gehen."
+    },
+    {
+     "options": [
+      "Er muss beim Fest bedienen.",
+      "Er bekommt in der Kantine kein Mittagessen.",
+      "Er kann heute länger essen."
+     ],
+     "show": "Schild B",
+     "answer": "Er bekommt in der Kantine kein Mittagessen."
+    },
+    {
+     "options": [
+      "Der Rasen wird gerade geschnitten.",
+      "Der Rasen ist künstlich.",
+      "Der Rasen ist noch neu."
+     ],
+     "show": "Schild C",
+     "answer": "Der Rasen ist noch neu."
+    },
+    {
+     "options": [
+      "Der Imbiss wird verkauft.",
+      "Der Koch ist krank.",
+      "Die Küche bekommt ein neues Gerät."
+     ],
+     "show": "Schild D",
+     "answer": "Die Küche bekommt ein neues Gerät."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Das Auto wird reparieren.",
+   "Das Auto wird repariert."
+  ],
+  [
+   "Das Haus ist 1990 gebaut geworden.",
+   "Das Haus ist 1990 gebaut worden."
+  ],
+  [
+   "Den Brief wird heute geschrieben.",
+   "Der Brief wird heute geschrieben."
+  ],
+  [
+   "Die Kundin wird geholfen.",
+   "Der Kundin wird geholfen."
+  ],
+  [
+   "Hier es wird gearbeitet.",
+   "Hier wird gearbeitet."
+  ],
+  [
+   "Das Bild wurde durch meine Schwester gemalt.",
+   "Das Bild wurde von meiner Schwester gemalt."
+  ],
+  [
+   "Ich weiß, dass das Auto wird repariert.",
+   "Ich weiß, dass das Auto repariert wird."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo Marek,\ngestern habe ich die erste Lieferung zu der neuen Fabrik gebracht. Sie ist erst im März {0} worden. Dort {1} elektrische Fahrräder produziert. Früher {2} in diesen Hallen Möbel gebaut. Das erste Modell wurde {3} zwei Ingenieurinnen aus Köln entwickelt und ist sehr leicht. Nächste Woche musst du nicht hinfahren, denn dann {4} dort nicht gearbeitet. Ich glaube, dass das Lager renoviert {5}. Und noch ein Tipp: Vor sieben Uhr ist das Tor {6}. Man muss hinten durch den Hof fahren.\nBis Montag!\nOleh",
+  "gaps": [
+   [
+    [
+     "eröffnen",
+     "eröffnete",
+     "eröffnet"
+    ],
+    "eröffnet"
+   ],
+   [
+    [
+     "werden",
+     "wird",
+     "haben"
+    ],
+    "werden"
+   ],
+   [
+    [
+     "würden",
+     "worden",
+     "wurden"
+    ],
+    "wurden"
+   ],
+   [
+    [
+     "durch",
+     "von",
+     "mit"
+    ],
+    "von"
+   ],
+   [
+    [
+     "werden",
+     "wird",
+     "ist"
+    ],
+    "wird"
+   ],
+   [
+    [
+     "wird",
+     "werden",
+     "hat"
+    ],
+    "wird"
+   ],
+   [
+    [
+     "geschlossen",
+     "schließen",
+     "schließt"
+    ],
+    "geschlossen"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 50,
+  "max": 75,
+  "starts": [
+   [
+    "Was wird in Ihrer Heimat produziert?",
+    "Bei uns werden vor allem Autos und Kleidung produziert. In meiner Region wird auch viel Obst geerntet."
+   ],
+   [
+    "Das Haus, in dem ich wohne, wurde …",
+    "Das Haus, in dem ich wohne, wurde in den sechziger Jahren gebaut."
+   ],
+   [
+    "In unserem Deutschkurs wird viel …",
+    "In unserem Deutschkurs wird viel gesprochen und manchmal auch gelacht."
+   ],
+   [
+    "Mir ist einmal … worden.",
+    "Mir ist einmal im Zug der Rucksack gestohlen worden."
+   ],
+   [
+    "Karte: 🚭 – Was sagt das Schild?",
+    "Hier wird nicht geraucht."
+   ]
+  ],
+  "model": "In unserem Restaurant wird jeden Morgen Brot gebacken. Zuerst werden Mehl, Wasser, Salz und etwas Öl gemischt. Dann wird eine Stunde gewartet. Danach werden kleine Brote gemacht und zwanzig Minuten gebacken. Das alles wird bei uns mit der Hand gemacht, Maschinen haben wir dafür nicht. Künstliche Farben werden auch nicht verwendet. Um zwölf ist das Brot fertig, und zum Schluss wird es noch warm an die Gäste verteilt."
+ },
+ "words": [
+  [
+   "die Fabrik",
+   "noun",
+   "Mein Onkel arbeitet in einer Fabrik für Möbel.",
+   "die Fabriken",
+   ""
+  ],
+  [
+   "die Industrie",
+   "noun",
+   "In dieser Region gibt es viel Industrie.",
+   "die Industrien",
+   ""
+  ],
+  [
+   "der Hersteller",
+   "noun",
+   "Fragen Sie bitte direkt beim Hersteller.",
+   "die Hersteller",
+   ""
+  ],
+  [
+   "produzieren",
+   "verb",
+   "Die Firma produziert Lampen für Büros.",
+   "",
+   "hat produziert"
+  ],
+  [
+   "die Produktion",
+   "noun",
+   "Die Produktion beginnt im Mai.",
+   "die Produktionen",
+   "mostly singular"
+  ],
+  [
+   "der Arbeiter",
+   "noun",
+   "Die Arbeiter haben um zwei Uhr Pause.",
+   "die Arbeiter",
+   "die Arbeiterin"
+  ],
+  [
+   "das Lager",
+   "noun",
+   "Im Lager stehen noch zwanzig Kisten.",
+   "die Lager",
+   ""
+  ],
+  [
+   "der Transport",
+   "noun",
+   "Der Transport dauert drei Tage.",
+   "die Transporte",
+   ""
+  ],
+  [
+   "die Lieferung",
+   "noun",
+   "Die Lieferung kommt leider später.",
+   "die Lieferungen",
+   ""
+  ],
+  [
+   "verpacken",
+   "verb",
+   "Kannst du die Gläser gut verpacken?",
+   "",
+   "hat verpackt"
+  ],
+  [
+   "verwenden",
+   "verb",
+   "Für den Salat verwende ich nur Zitrone und Öl.",
+   "",
+   "hat verwendet"
+  ],
+  [
+   "verteilen",
+   "verb",
+   "Sie verteilt die Zettel an alle Teilnehmer.",
+   "",
+   "an + Akkusativ; hat verteilt"
+  ],
+  [
+   "entwickeln",
+   "verb",
+   "Arjun entwickelt Programme für Handys.",
+   "",
+   "hat entwickelt"
+  ],
+  [
+   "die Entwicklung",
+   "noun",
+   "Die Entwicklung hat fünf Jahre gedauert.",
+   "die Entwicklungen",
+   ""
+  ],
+  [
+   "entstehen",
+   "verb",
+   "Am Kanal entsteht ein neuer Park.",
+   "",
+   "entsteht, entstand, ist entstanden"
+  ],
+  [
+   "die Technik",
+   "noun",
+   "Oleh interessiert sich für Technik.",
+   "die Techniken",
+   ""
+  ],
+  [
+   "technisch",
+   "adjective",
+   "Wir haben gerade ein technisches Problem.",
+   "",
+   ""
+  ],
+  [
+   "die Technologie",
+   "noun",
+   "Diese Technologie ist noch ganz neu.",
+   "die Technologien",
+   ""
+  ],
+  [
+   "elektrisch",
+   "adjective",
+   "Das Tor hat einen elektrischen Motor.",
+   "",
+   ""
+  ],
+  [
+   "die Energie",
+   "noun",
+   "Alte Kühlschränke brauchen viel Energie.",
+   "die Energien",
+   ""
+  ],
+  [
+   "das Kraftwerk",
+   "noun",
+   "Das Kraftwerk liegt außerhalb der Stadt.",
+   "die Kraftwerke",
+   ""
+  ],
+  [
+   "eröffnen",
+   "verb",
+   "Sie möchte ein kleines Café eröffnen.",
+   "",
+   "hat eröffnet"
+  ],
+  [
+   "die Eröffnung",
+   "noun",
+   "Zur Eröffnung gab es Kaffee und Kuchen.",
+   "die Eröffnungen",
+   ""
+  ],
+  [
+   "der Import",
+   "noun",
+   "Der Import von Kaffee wird teurer.",
+   "die Importe",
+   "opposite: der Export"
+  ],
+  [
+   "die Landwirtschaft",
+   "noun",
+   "Seine Eltern leben von der Landwirtschaft.",
+   "",
+   ""
+  ],
+  [
+   "die Ernte",
+   "noun",
+   "Wegen des Regens war die Ernte schlecht.",
+   "die Ernten",
+   "verb: ernten"
+  ],
+  [
+   "pflanzen",
+   "verb",
+   "Im Hof haben wir einen Baum gepflanzt.",
+   "",
+   "hat gepflanzt"
+  ],
+  [
+   "gießen",
+   "verb",
+   "Könntest du im Urlaub meine Blumen gießen?",
+   "",
+   "goss, hat gegossen"
+  ],
+  [
+   "das Gras",
+   "noun",
+   "Das Gras ist noch nass.",
+   "die Gräser",
+   ""
+  ],
+  [
+   "der Rasen",
+   "noun",
+   "Die Kinder spielen auf dem Rasen.",
+   "die Rasen",
+   ""
+  ],
+  [
+   "reduzieren",
+   "verb",
+   "Der Händler hat den Preis noch einmal reduziert.",
+   "",
+   "hat reduziert"
+  ],
+  [
+   "verbrauchen",
+   "verb",
+   "Das neue Auto verbraucht weniger Benzin.",
+   "",
+   "hat verbraucht"
+  ],
+  [
+   "künstlich",
+   "adjective",
+   "Das sind künstliche Blumen.",
+   "",
+   ""
+  ],
+  [
+   "haltbar",
+   "adjective",
+   "Diese Milch ist bis Freitag haltbar.",
+   "",
+   ""
+  ],
+  [
+   "der Imbiss",
+   "noun",
+   "Am Bahnhof gibt es einen guten Imbiss.",
+   "die Imbisse",
+   ""
+  ],
+  [
+   "bedienen",
+   "verb",
+   "Der Kellner bedient zuerst den Tisch am Fenster.",
+   "",
+   "hat bedient"
+  ],
+  [
+   "einführen",
+   "verb",
+   "Die Firma führt neue Arbeitszeiten ein.",
+   "",
+   "führt ein, hat eingeführt; noun: die Einführung"
+  ],
+  [
+   "die Nachfrage",
+   "noun",
+   "Die Nachfrage nach Wohnungen ist groß.",
+   "die Nachfragen",
+   "nach + Dativ"
+  ],
+  [
+   "das Modell",
+   "noun",
+   "Dieses Modell gibt es nur in Blau.",
+   "die Modelle",
+   ""
+  ],
+  [
+   "das Rohr",
+   "noun",
+   "Im Keller ist ein Rohr kaputt.",
+   "die Rohre",
+   ""
+  ],
+  [
+   "recyceln",
+   "verb",
+   "Altes Papier kann man gut recyceln.",
+   "",
+   "hat recycelt"
+  ]
+ ],
+ "also": {
+  "20": [
+   "Das Museum wird um 10 Uhr geöffnet",
+   "Das Museum wird um zehn geöffnet"
+  ],
+  "23": [
+   "Seit gestern wird wieder in der Halle gearbeitet"
+  ],
+  "26": [
+   "Er sagt, dass morgen die Heizung repariert wird"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "Das Brot",
+     "wird frisch gebacken."
+    ],
+    [
+     "Die Blumen",
+     "werden gegossen."
+    ],
+    [
+     "Ich",
+     "werde oft gefragt."
+    ],
+    [
+     "Du",
+     "wirst am Telefon verlangt."
+    ],
+    [
+     "Ihr",
+     "werdet morgen besucht."
+    ]
+   ]
+  ],
+  [
+   "hear",
+   "Bitte setzen Sie sich, Sie werden gleich bedient.",
+   [
+    "in einem Café",
+    "in einem Lager",
+    "in einem Kraftwerk"
+   ],
+   "in einem Café"
+  ],
+  [
+   "choice",
+   [
+    "In dieser Straße werden Bäume pflanzen.",
+    "In dieser Straße werden Bäume gepflanzt.",
+    "In dieser Straße wird Bäume gepflanzt."
+   ],
+   "In dieser Straße werden Bäume gepflanzt."
+  ],
+  [
+   "choice",
+   [
+    "Die Lehrerin wird ein Buch gegeben.",
+    "Der Lehrerin wird einem Buch gegeben.",
+    "Der Lehrerin wird ein Buch gegeben."
+   ],
+   "Der Lehrerin wird ein Buch gegeben."
+  ],
+  [
+   "gap",
+   "Die Pakete ___ jeden Morgen verteilt.",
+   "werden"
+  ],
+  [
+   "gap",
+   "Hier ___ nicht telefoniert.",
+   "wird"
+  ],
+  [
+   "gap",
+   "Der Motor wird in Polen ___ . (produzieren)",
+   "produziert"
+  ],
+  [
+   "gap",
+   "Die Fenster werden im Winter nie ___ . (aufmachen)",
+   "aufgemacht"
+  ],
+  [
+   "hear",
+   "Die Fabrik wurde letztes Jahr verkauft.",
+   [
+    "Der Verkauf kommt noch.",
+    "Der Verkauf wäre schön.",
+    "Der Verkauf ist schon vorbei."
+   ],
+   "Der Verkauf ist schon vorbei."
+  ],
+  [
+   "gap",
+   "Früher ___ das Gras mit der Hand geschnitten.",
+   "wurde"
+  ],
+  [
+   "gap",
+   "Unsere Räder sind im Hof gestohlen ___ .",
+   "worden"
+  ],
+  [
+   "match",
+   [
+    [
+     "Man baut die Brücke.",
+     "Die Brücke wird gebaut."
+    ],
+    [
+     "Man baute die Brücke.",
+     "Die Brücke wurde gebaut."
+    ],
+    [
+     "Man hat die Brücke gebaut.",
+     "Die Brücke ist gebaut worden."
+    ],
+    [
+     "Die Brücke ist jetzt fertig.",
+     "Die Brücke ist gebaut."
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Das Bild wurde von einem Kind gemalt.",
+    "Das Bild wurde durch ein Kind gemalt worden.",
+    "Das Bild wurde von ein Kind gemalt."
+   ],
+   "Das Bild wurde von einem Kind gemalt."
+  ],
+  [
+   "gap",
+   "Die Stadt wurde ___ ein Feuer zerstört.",
+   "durch"
+  ],
+  [
+   "choice",
+   [
+    "Oh, der Tisch wird schon decken.",
+    "Oh, der Tisch hat schon gedeckt.",
+    "Oh, der Tisch ist schon gedeckt."
+   ],
+   "Oh, der Tisch ist schon gedeckt."
+  ],
+  [
+   "hear",
+   "Die Apotheke wird gerade geschlossen.",
+   [
+    "Die Apotheke ist seit gestern zu.",
+    "Jemand macht die Tür in diesem Moment zu.",
+    "Die Apotheke macht gleich auf."
+   ],
+   "Jemand macht die Tür in diesem Moment zu."
+  ],
+  [
+   "choice",
+   [
+    "Sie wird um zehn untersucht.",
+    "Sie wird Technikerin.",
+    "Sie wird bald umziehen."
+   ],
+   "Sie wird um zehn untersucht."
+  ],
+  [
+   "listen",
+   "Der Müll wird jeden Dienstag abgeholt.",
+   "Der Müll wird jeden Dienstag ___ .",
+   "abgeholt"
+  ],
+  [
+   "rewrite",
+   "Man verkauft hier frische Eier. → Hier …",
+   "Hier werden frische Eier verkauft."
+  ],
+  [
+   "rewrite",
+   "Man öffnet das Museum um zehn Uhr. → Das Museum …",
+   "Das Museum wird um zehn Uhr geöffnet."
+  ],
+  [
+   "rewrite",
+   "Hier wird Spanisch gesprochen. → Hier … man …",
+   "Hier spricht man Spanisch."
+  ],
+  [
+   "rewrite",
+   "Man hat dem alten Mann sofort geholfen. → Dem alten Mann …",
+   "Dem alten Mann ist sofort geholfen worden."
+  ],
+  [
+   "order",
+   "Seit gestern wird in der Halle wieder gearbeitet"
+  ],
+  [
+   "order",
+   "Die Kisten wurden von einem Kollegen abgeholt"
+  ],
+  [
+   "gap",
+   "Ich weiß nicht, wo diese Jacken produziert ___ .",
+   "werden"
+  ],
+  [
+   "order",
+   "Er sagt, dass die Heizung morgen repariert wird"
+  ],
+  [
+   "rewrite",
+   "Die Nachfrage ist groß. Neue Arbeiter werden gesucht. (weil) → Neue Arbeiter …",
+   "Neue Arbeiter werden gesucht, weil die Nachfrage groß ist."
+  ],
+  [
+   "gap",
+   "Das ist die Maschine, mit ___ die Flaschen verpackt werden.",
+   "der"
+  ],
+  [
+   "choice",
+   [
+    "Nachdem das Lager gebaut geworden war, begann die Produktion.",
+    "Nachdem das Lager gebaut worden war, begann die Produktion.",
+    "Nachdem das Lager wird gebaut, begann die Produktion."
+   ],
+   "Nachdem das Lager gebaut worden war, begann die Produktion."
+  ],
+  [
+   "gap",
+   "Wegen ___ Regens wurde das Fest abgesagt. (der)",
+   "des"
+  ],
+  [
+   "listen",
+   "Der Imbiss wurde von einem netten Ehepaar eröffnet.",
+   "Der Imbiss wurde von einem netten Ehepaar ___ .",
+   "eröffnet"
+  ],
+  [
+   "rewrite",
+   "Das Modell ist alt. Es wird noch oft gekauft. (obwohl) → Obwohl …",
+   "Obwohl das Modell alt ist, wird es noch oft gekauft."
+  ],
+  [
+   "speak",
+   "Mein Auto wird gerade repariert."
+  ],
+  [
+   "speak",
+   "Das Haus wurde vor hundert Jahren gebaut."
+  ]
+ ]
+}

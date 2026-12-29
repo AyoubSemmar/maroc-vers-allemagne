@@ -1,0 +1,1085 @@
+{
+ "id": "b1-26",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Halbzeit: Das kannst du schon",
+ "dialogue": {
+  "titleDe": "Gestern ist alles schiefgegangen",
+  "lines": [
+   [
+    "Amina",
+    "Jonas, du siehst müde aus. Was ist denn passiert?"
+   ],
+   [
+    "Jonas",
+    "Gestern ist alles schiefgegangen. Ich hatte meine Schwester zum Essen eingeladen."
+   ],
+   [
+    "Amina",
+    "Das klingt doch nett!"
+   ],
+   [
+    "Jonas",
+    "Während der Braten im Ofen war, habe ich mich kurz aufs Sofa gelegt. Als ich aufwachte, war die Küche voller Rauch."
+   ],
+   [
+    "Amina",
+    "Oh nein! Musste die Feuerwehr gerufen werden?"
+   ],
+   [
+    "Jonas",
+    "Zum Glück nicht. Aber der Ofen, den ich erst im März gekauft habe, ist kaputt."
+   ],
+   [
+    "Amina",
+    "Kann er noch repariert werden?"
+   ],
+   [
+    "Jonas",
+    "Das hängt davon ab, was der Techniker sagt. Er kommt am Montag."
+   ],
+   [
+    "Amina",
+    "Und was habt ihr dann gegessen?"
+   ],
+   [
+    "Jonas",
+    "Pizza. Meine Schwester hat nur gelacht: „Wenn du einen Wecker gestellt hättest, hätten wir jetzt einen Braten!“"
+   ],
+   [
+    "Amina",
+    "Du hättest mich anrufen sollen. Ich hatte Suppe für vier Personen gekocht."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Der Ofen war schon alt.",
+     "Jonas ist eingeschlafen.",
+     "Seine Schwester hat geraucht."
+    ],
+    "answer": "Jonas ist eingeschlafen."
+   },
+   {
+    "options": [
+     "Er ist schon repariert.",
+     "Jonas kauft am Montag einen neuen.",
+     "Man weiß noch nicht, ob er repariert werden kann."
+    ],
+    "answer": "Man weiß noch nicht, ob er repariert werden kann."
+   },
+   {
+    "options": [
+     "Ohne Wecker konnte es nicht klappen.",
+     "Jonas hat einen Wecker gestellt.",
+     "Jonas soll beim nächsten Mal Pizza machen."
+    ],
+    "answer": "Ohne Wecker konnte es nicht klappen."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Präteritum",
+      "Er öffnete die Tür und ging hinein."
+     ],
+     [
+      "Perfekt",
+      "Ich habe gestern lange gewartet."
+     ],
+     [
+      "Plusquamperfekt",
+      "Der Zug war schon abgefahren."
+     ],
+     [
+      "als, wenn",
+      "Als ich ankam, war niemand da."
+     ],
+     [
+      "während",
+      "Während ich kochte, kam mein Bruder an."
+     ],
+     [
+      "nachdem",
+      "Nachdem er bezahlt hatte, ging er."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Als sie den Brief gelesen hatte, rief sie sofort ihre Mutter an.",
+    "Während wir warteten, begann es zu regnen.",
+    "Bevor ich losfuhr, tankte ich noch."
+   ],
+   "checks": [
+    {
+     "options": [
+      "habe … verpasst",
+      "war … verpasst",
+      "hatte … verpasst"
+     ],
+     "show": "Nachdem sie den Bus ___ , kam sie zu spät zur Arbeit.",
+     "answer": "hatte … verpasst"
+    },
+    {
+     "options": [
+      "Wenn",
+      "Als",
+      "Wann"
+     ],
+     "show": "___ wir nach Bonn zogen, kannten wir niemanden.",
+     "answer": "Als"
+    },
+    {
+     "options": [
+      "Der Regen hat angefangen.",
+      "Die Gäste sind gegangen.",
+      "Beides gleichzeitig."
+     ],
+     "say": "Als der Regen anfing, waren die Gäste schon gegangen.",
+     "answer": "Die Gäste sind gegangen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "weil, da, obwohl, während, bis, sobald, sodass",
+      "…, weil es heute regnet."
+     ],
+     [
+      "deshalb, trotzdem, daher, danach",
+      "Deshalb bleibe ich hier."
+     ],
+     [
+      "und, aber, denn, oder, sondern",
+      "…, denn es regnet heute."
+     ],
+     [
+      "wegen, trotz, während",
+      "wegen des Regens"
+     ],
+     [
+      "je … desto",
+      "Je mehr es regnet, desto länger bleibe ich."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Je mehr ich übe, desto sicherer werde ich.",
+    "Er spricht weder Deutsch noch Englisch.",
+    "Der Kurs war schwer, trotzdem hat es Spaß gemacht."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Obwohl",
+      "Trotzdem",
+      "Trotz"
+     ],
+     "show": "___ der Kälte ging er ohne Jacke raus.",
+     "answer": "Trotz"
+    },
+    {
+     "options": [
+      "Deshalb ich muss früher gehen.",
+      "Deshalb muss ich früher gehen.",
+      "Deshalb ich früher gehen muss."
+     ],
+     "show": "Mein Kind ist krank. ___",
+     "answer": "Deshalb muss ich früher gehen."
+    },
+    {
+     "options": [
+      "oder",
+      "noch",
+      "und"
+     ],
+     "show": "Weder der Chef ___ seine Kollegin hatte Zeit.",
+     "answer": "noch"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Modalverb, lassen, gehen, hören",
+      "Ich höre sie singen."
+     ],
+     [
+      "versuchen, Zeit haben, es ist wichtig",
+      "Es ist wichtig, genug zu schlafen."
+     ],
+     [
+      "andere Person",
+      "Ich möchte, dass du mitkommst."
+     ],
+     [
+      "um … zu",
+      "Sie spart, um eine Reise zu machen."
+     ],
+     [
+      "ohne … zu",
+      "Er fuhr los, ohne zu bezahlen."
+     ],
+     [
+      "statt … zu",
+      "Statt zu kochen, bestellen wir Pizza."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Er ging nach Hause, ohne sich zu verabschieden.",
+    "Statt zu lernen, hat sie den ganzen Abend telefoniert.",
+    "Ich habe mir die Haare schneiden lassen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "aufzuräumen",
+      "zu aufräumen",
+      "aufräumen"
+     ],
+     "show": "Ich habe keine Lust, heute die Wohnung ___ .",
+     "answer": "aufzuräumen"
+    },
+    {
+     "options": [
+      "Ich lasse meine Hose kürzer zu machen.",
+      "Ich lasse meine Hose kürzer machen.",
+      "Ich mache meine Hose selbst kürzer."
+     ],
+     "answer": "Ich lasse meine Hose kürzer machen."
+    },
+    {
+     "options": [
+      "um ein Wort zu sagen",
+      "dass er kein Wort sagt",
+      "ohne ein Wort zu sagen"
+     ],
+     "show": "Er stand auf und ging, ___ .",
+     "answer": "ohne ein Wort zu sagen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Hammer",
+      "der Hammer, mit dem ich arbeite"
+     ],
+     [
+      "die Firma",
+      "die Firma, für die sie arbeitet"
+     ],
+     [
+      "das Haus",
+      "das Haus, in dem wir wohnen"
+     ],
+     [
+      "die Freunde",
+      "die Freunde, von denen ich erzählt habe"
+     ],
+     [
+      "die Frau",
+      "die Frau, deren Auto kaputt ist"
+     ],
+     [
+      "alles",
+      "alles, was ich brauche"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Das ist die Kollegin, mit der ich im Lager arbeite.",
+    "Er kommt nicht, was ich sehr schade finde.",
+    "Kennst du den Mann, dessen Hund immer bellt?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "auf den",
+      "auf dem",
+      "der"
+     ],
+     "show": "Endlich ist der Brief da, ___ ich so lange gewartet habe.",
+     "answer": "auf den"
+    },
+    {
+     "options": [
+      "was",
+      "das",
+      "die"
+     ],
+     "show": "Das ist alles, ___ ich darüber weiß.",
+     "answer": "was"
+    },
+    {
+     "options": [
+      "die",
+      "denen",
+      "den"
+     ],
+     "show": "Die Nachbarn, ___ wir beim Umzug geholfen haben, laden uns heute ein.",
+     "answer": "denen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Nominativ",
+      "der neue Kollege",
+      "ein Angestellter",
+      "frisches Brot"
+     ],
+     [
+      "Akkusativ",
+      "den neuen Kollegen",
+      "einen Angestellten",
+      "frisches Brot"
+     ],
+     [
+      "Dativ",
+      "dem neuen Kollegen",
+      "einem Angestellten",
+      "frischem Brot"
+     ],
+     [
+      "Genitiv",
+      "des neuen Kollegen",
+      "eines Angestellten",
+      "–"
+     ]
+    ],
+    "say": [
+     "der neue Kollege, ein Angestellter, frisches Brot",
+     "den neuen Kollegen, einen Angestellten, frisches Brot",
+     "dem neuen Kollegen, einem Angestellten, frischem Brot",
+     "des neuen Kollegen, eines Angestellten"
+    ]
+   },
+   "examples": [
+    "Frisches Obst kaufe ich bei einem alten Bauern im Dorf.",
+    "Ein Bekannter von mir ist Fotograf.",
+    "Die Tür des kleinen Zimmers ist kaputt."
+   ],
+   "checks": [
+    {
+     "options": [
+      "unseren neuen Praktikanten",
+      "unseren neuen Praktikant",
+      "unser neuer Praktikant"
+     ],
+     "show": "Fragen Sie bitte ___ .",
+     "answer": "unseren neuen Praktikanten"
+    },
+    {
+     "options": [
+      "Warme",
+      "Warmer",
+      "Warmes"
+     ],
+     "show": "___ Essen gibt es nur bis zwei Uhr.",
+     "answer": "Warmes"
+    },
+    {
+     "options": [
+      "Angestellte",
+      "Angestellter",
+      "Angestellten"
+     ],
+     "show": "Ein ___ der Bank hat mich angerufen.",
+     "answer": "Angestellter"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "jetzt",
+      "Wenn ich Zeit hätte, käme ich mit."
+     ],
+     [
+      "früher",
+      "Wenn ich Zeit gehabt hätte, wäre ich mitgekommen."
+     ],
+     [
+      "Rat",
+      "Du solltest zum Arzt gehen."
+     ],
+     [
+      "Rat (zu spät)",
+      "Du hättest zum Arzt gehen sollen."
+     ],
+     [
+      "Wunsch",
+      "Wäre es doch schon Sommer!"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "An deiner Stelle würde ich noch einmal anrufen.",
+    "Wenn wir früher losgefahren wären, hätten wir den Zug bekommen.",
+    "Hätte ich doch den Schirm mitgenommen!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wenn ich das gewusst hätte, hätte ich angerufen.",
+      "Wenn ich das wusste, hätte ich angerufen.",
+      "Wenn ich das gewusst hätte, ich hätte angerufen."
+     ],
+     "answer": "Wenn ich das gewusst hätte, hätte ich angerufen."
+    },
+    {
+     "options": [
+      "Ja.",
+      "Nein.",
+      "Das wissen wir nicht."
+     ],
+     "say": "Marek hätte das Auto gern gekauft, wenn es nicht so teuer gewesen wäre.",
+     "answer": "Nein."
+    },
+    {
+     "options": [
+      "Du hättest mir Bescheid sagen sollen.",
+      "Du hast mir Bescheid gesagt.",
+      "Du würdest mir Bescheid sagen."
+     ],
+     "answer": "Du hättest mir Bescheid sagen sollen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "jetzt",
+      "Die Halle wird gebaut."
+     ],
+     [
+      "früher",
+      "Die Halle wurde gebaut."
+     ],
+     [
+      "Perfekt",
+      "Die Halle ist gebaut worden."
+     ],
+     [
+      "Modalverb",
+      "Die Halle muss gebaut werden."
+     ],
+     [
+      "Ergebnis",
+      "Die Halle ist gebaut."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Die Brücke wird seit Mai repariert.",
+    "Mir wurde im Fundbüro sofort geholfen.",
+    "Alle Fenster müssen heute Abend geschlossen werden."
+   ],
+   "checks": [
+    {
+     "options": [
+      "bezahlt",
+      "bezahlt worden",
+      "bezahlt werden"
+     ],
+     "show": "Die Rechnung muss bis Montag ___ .",
+     "answer": "bezahlt werden"
+    },
+    {
+     "options": [
+      "Es passiert jetzt.",
+      "Es wäre schön.",
+      "Es ist schon passiert."
+     ],
+     "say": "Die Straße vor unserem Haus wurde repariert.",
+     "answer": "Es ist schon passiert."
+    },
+    {
+     "options": [
+      "Dem Fahrer ist sofort geholfen worden.",
+      "Der Fahrer ist sofort geholfen worden.",
+      "Dem Fahrer ist sofort geholfen geworden."
+     ],
+     "answer": "Dem Fahrer ist sofort geholfen worden."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich kann erzählen, was passiert ist.",
+      ""
+     ],
+     [
+      "Ich kann Gründe nennen und Sätze verbinden.",
+      ""
+     ],
+     [
+      "Ich kann sagen, was ich vorhabe oder machen lasse.",
+      ""
+     ],
+     [
+      "Ich kann Personen und Dinge genau beschreiben.",
+      ""
+     ],
+     [
+      "Ich kann schriftlich auf die Endungen achten.",
+      ""
+     ],
+     [
+      "Ich kann über Wünsche und verpasste Chancen sprechen.",
+      ""
+     ],
+     [
+      "Ich kann Regeln und Schilder verstehen.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Welche Regeln verwechsle ich noch?",
+    "Heute wiederhole ich eine Station, morgen die nächste.",
+    "Diese Aufgabe konnte ich ohne Hilfe lösen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Der Mann, den ich geholfen habe, war ein Angestellter der Bahn.",
+      "Der Mann, dem ich geholfen habe, war ein Angestellte der Bahn.",
+      "Der Mann, dem ich geholfen habe, war ein Angestellter der Bahn."
+     ],
+     "answer": "Der Mann, dem ich geholfen habe, war ein Angestellter der Bahn."
+    },
+    {
+     "options": [
+      "Obwohl er krank war, er hat gearbeitet.",
+      "Trotzdem er krank war, hat er gearbeitet.",
+      "Obwohl er krank war, hat er gearbeitet."
+     ],
+     "answer": "Obwohl er krank war, hat er gearbeitet."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "mail",
+   "titleDe": "Eine Nachricht von Marek",
+   "de": "Hallo Oleh,\nstell dir vor, was mir am Mittwoch passiert ist! Ich sollte um neun Uhr zwanzig Kisten zu einem neuen Kunden nach Aachen bringen. Weil ich früh fertig werden wollte, bin ich schon um sieben losgefahren. Kurz vor Aachen rief mich der Kunde an, dessen Adresse ich von Frau Sommer bekommen hatte. Er wunderte sich, dass ich schon unterwegs war, denn er hatte die Lieferung erst für Donnerstag bestellt.\nAlso bin ich zurückgefahren, statt einen Tag im Auto zu warten. Aber es wurde noch schlimmer: Als ich im Lager die Tür des Wagens öffnete, war er leer! Die Kisten waren gar nicht eingeladen worden. Hätte ich vorher nur einmal nachgesehen!\nFrau Sommer musste am Ende lachen. Sie meinte: „Wenn der Kunde nicht angerufen hätte, wären Sie mit einem leeren Wagen bei ihm angekommen.“ Seitdem wird bei uns jede Lieferung von zwei Personen kontrolliert.\nBis Montag!\nMarek",
+   "checks": [
+    {
+     "options": [
+      "Sie kam zu spät.",
+      "Sie kam am falschen Tag.",
+      "Es fehlten zwanzig Kisten."
+     ],
+     "answer": "Sie kam am falschen Tag."
+    },
+    {
+     "options": [
+      "Er hatte keine Kisten dabei.",
+      "Eine Kiste war beschädigt.",
+      "Der Wagen war kaputt."
+     ],
+     "answer": "Er hatte keine Kisten dabei."
+    },
+    {
+     "options": [
+      "Er bekam die richtige Adresse.",
+      "Er kam nicht ohne Ware beim Kunden an.",
+      "Er konnte einen Tag Urlaub nehmen."
+     ],
+     "answer": "Er kam nicht ohne Ware beim Kunden an."
+    },
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "In der Firma wurde danach etwas geändert.",
+     "answer": "richtig"
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Frau Berger: So geht es weiter",
+   "de": "Liebe Teilnehmerinnen und Teilnehmer,\ndie erste Hälfte ist geschafft! Bevor wir weitermachen, wiederholen wir am Montag noch einmal alles in kleinen Gruppen. Jede Gruppe beginnt an einer anderen Station, die Reihenfolge ist egal. Nach zwanzig Minuten wird gewechselt.\nAb Dienstag geht es um den Alltag: Wir lesen Briefe von Ämtern, sprechen über Miete und Nachbarn, üben Bewerbungsgespräche und lernen, wie man sich höflich beschwert. Bitte bringen Sie dafür echte Texte mit, zum Beispiel eine Anzeige oder einen Brief, den Sie nicht ganz verstanden haben. Namen und Adressen können Sie vorher mit einem Stift schwarz machen.\nWer am Montag nicht kommen kann, bekommt die Aufgaben von mir per E-Mail.\nHerzliche Grüße\nIhre Kursleiterin",
+   "checks": [
+    {
+     "options": [
+      "Es wird ein Test geschrieben.",
+      "Es wird über Bewerbungen gesprochen.",
+      "Der Stoff wird wiederholt."
+     ],
+     "answer": "Der Stoff wird wiederholt."
+    },
+    {
+     "options": [
+      "einen eigenen Text aus dem Alltag",
+      "ein neues Lehrbuch",
+      "die Namen ihrer Nachbarn"
+     ],
+     "answer": "einen eigenen Text aus dem Alltag"
+    },
+    {
+     "options": [
+      "weil sie privat sind",
+      "weil sie falsch geschrieben sind",
+      "weil man sie lernen muss"
+     ],
+     "answer": "weil sie privat sind"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Wenn ich gestern nach Hause kam, war die Tür offen.",
+   "Als ich gestern nach Hause kam, war die Tür offen."
+  ],
+  [
+   "Trotzdem es kalt war, sind wir schwimmen gegangen.",
+   "Obwohl es kalt war, sind wir schwimmen gegangen."
+  ],
+  [
+   "Ich habe vergessen, dich zu anrufen.",
+   "Ich habe vergessen, dich anzurufen."
+  ],
+  [
+   "Das ist der Kollege, mit den ich arbeite.",
+   "Das ist der Kollege, mit dem ich arbeite."
+  ],
+  [
+   "Ich habe mit einem netter Kunde gesprochen.",
+   "Ich habe mit einem netten Kunden gesprochen."
+  ],
+  [
+   "Wenn ich mehr Geld hatte, würde ich reisen.",
+   "Wenn ich mehr Geld hätte, würde ich reisen."
+  ],
+  [
+   "Das Fahrrad muss repariert.",
+   "Das Fahrrad muss repariert werden."
+  ]
+ ],
+ "cloze": {
+  "text": "Liebe Amina,\nvielen Dank für deine Nachricht! Entschuldige bitte, {0} ich erst heute antworte. Bei uns ist viel passiert. Am Montag wurde nämlich unser Auto {1}. Oleh {2} es am Abend vorher wie immer vor dem Haus geparkt. Er ging sofort zur Polizei, {3} den Diebstahl anzuzeigen. Dort hat er mit einem sehr netten {4} gesprochen. {5} wir kein Auto hatten, mussten wir die ganze Woche mit dem Rad fahren. Am Freitag rief dann eine Frau an, {6} Garage zwei Straßen weiter liegt. Unser Auto stand seit Montag vor ihrer Tür! Der Schlüssel war noch drin. Wie kann man vergessen, ihn {7}? Wenn Oleh besser aufgepasst {8}, wäre das alles nicht passiert. {9} des ganzen Ärgers haben wir am Ende gelacht.\nLiebe Grüße\nIryna",
+  "gaps": [
+   [
+    [
+     "ob",
+     "wenn",
+     "dass"
+    ],
+    "dass"
+   ],
+   [
+    [
+     "stehlen",
+     "gestohlen",
+     "gestohlen worden"
+    ],
+    "gestohlen"
+   ],
+   [
+    [
+     "war",
+     "wurde",
+     "hatte"
+    ],
+    "hatte"
+   ],
+   [
+    [
+     "um",
+     "für",
+     "damit"
+    ],
+    "um"
+   ],
+   [
+    [
+     "Beamter",
+     "Beamten",
+     "Beamte"
+    ],
+    "Beamten"
+   ],
+   [
+    [
+     "Da",
+     "Denn",
+     "Deshalb"
+    ],
+    "Da"
+   ],
+   [
+    [
+     "deren",
+     "die",
+     "dessen"
+    ],
+    "deren"
+   ],
+   [
+    [
+     "zu mitnehmen",
+     "mitnehmen",
+     "mitzunehmen"
+    ],
+    "mitzunehmen"
+   ],
+   [
+    [
+     "hätte",
+     "hatte",
+     "würde"
+    ],
+    "hätte"
+   ],
+   [
+    [
+     "Obwohl",
+     "Trotz",
+     "Trotzdem"
+    ],
+    "Trotz"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 70,
+  "max": 95,
+  "starts": [
+   [
+    "Eine Minute sprechen: Etwas ist schiefgegangen (Wann? Wo? Was war geplant? Was ist passiert? Und dann?)",
+    "Im letzten Sommer wollte ich mit meinem Mann ans Meer fahren. Wir hatten alles genau geplant: Der Zug sollte um acht Uhr abfahren. Als wir am Bahnhof ankamen, war der Zug aber schon weg. Ich hatte auf dem Ticket die falsche Zeit gelesen! Weil es an diesem Tag keinen anderen Zug mehr gab, sind wir wieder nach Hause gegangen. Trotzdem war es ein schöner Tag. Statt am Strand zu liegen, haben wir im Park ein Picknick gemacht. Wenn ich genauer gelesen hätte, wären wir ans Meer gekommen. Seitdem kontrolliere ich jede Zeit zweimal."
+   ],
+   [
+    "Ein Freund hat eine Prüfung nicht bestanden. Was raten Sie ihm?",
+    "An deiner Stelle würde ich mit der Lehrerin sprechen und es noch einmal versuchen."
+   ],
+   [
+    "Beschreiben Sie einen Gegenstand, ohne das Wort zu sagen.",
+    "Das ist ein Ding, mit dem man eine Tür öffnet. Es ist klein und meistens aus Metall."
+   ],
+   [
+    "Was muss in Ihrer Wohnung gemacht werden?",
+    "Das Bad muss renoviert werden, und ich muss endlich die Lampe reparieren lassen."
+   ]
+  ],
+  "model": "Lieber Diego,\nes tut mir sehr leid, dass ich dir am Samstag absagen musste! Nachdem ich eingekauft hatte, ging im Keller ein Rohr kaputt, und überall stand Wasser. Obwohl zwei Nachbarn mir halfen, hat das Aufräumen bis zum Abend gedauert. Ich hätte dich gern früher angerufen, aber mein Handy lag im Wasser und musste erst repariert werden.\nHast du nächsten Sonntag Zeit? Wir könnten zusammen das Gericht kochen, von dem du mir erzählt hast. Ich freue mich darauf, dich zu sehen!\nLiebe Grüße\nJonas"
+ },
+ "words": [
+  [
+   "der Schritt",
+   "noun",
+   "Der erste Schritt ist oft der schwerste.",
+   "die Schritte",
+   ""
+  ],
+  [
+   "die Runde",
+   "noun",
+   "In der zweiten Runde haben wir gewonnen.",
+   "die Runden",
+   ""
+  ],
+  [
+   "die Reihenfolge",
+   "noun",
+   "Bringen Sie die Sätze in die richtige Reihenfolge.",
+   "die Reihenfolgen",
+   ""
+  ],
+  [
+   "knapp",
+   "adjective",
+   "Die Zeit war knapp, aber ich habe es geschafft.",
+   "",
+   ""
+  ],
+  [
+   "unterscheiden",
+   "verb",
+   "Ich kann die zwei Brüder nicht unterscheiden.",
+   "",
+   "von + Dativ; unterschied, hat unterschieden"
+  ],
+  [
+   "erkennen",
+   "verb",
+   "Mit der neuen Brille habe ich dich nicht erkannt.",
+   "",
+   "erkannte, hat erkannt"
+  ],
+  [
+   "lösen",
+   "verb",
+   "Das Problem haben wir zusammen gelöst.",
+   "",
+   "hat gelöst"
+  ],
+  [
+   "das Symbol",
+   "noun",
+   "Was bedeutet dieses Symbol auf dem Bildschirm?",
+   "die Symbole",
+   ""
+  ],
+  [
+   "der Kreis",
+   "noun",
+   "Wir sitzen im Kurs oft im Kreis.",
+   "die Kreise",
+   ""
+  ],
+  [
+   "das Kreuz",
+   "noun",
+   "Machen Sie ein Kreuz bei der richtigen Antwort.",
+   "die Kreuze",
+   ""
+  ]
+ ],
+ "also": {},
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "Ich habe gewartet,",
+     "bis der Regen vorbei war."
+    ],
+    [
+     "Es war kalt,",
+     "trotzdem haben wir draußen gegessen."
+    ],
+    [
+     "Das ist der Schlüssel,",
+     "mit dem man das Lager öffnet."
+    ],
+    [
+     "Sie ging weg,",
+     "ohne sich umzudrehen."
+    ],
+    [
+     "Wenn ich reich wäre,",
+     "würde ich weniger arbeiten."
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Als das Auto repariert worden war, holte ich es ab.",
+    "Wenn das Auto repariert worden war, holte ich es ab.",
+    "Als das Auto repariert geworden war, holte ich es ab."
+   ],
+   "Als das Auto repariert worden war, holte ich es ab."
+  ],
+  [
+   "choice",
+   [
+    "Das ist etwas, was nicht vergessen werden darf.",
+    "Das ist etwas, die nicht vergessen werden darf.",
+    "Das ist etwas, was darf nicht vergessen werden."
+   ],
+   "Das ist etwas, was nicht vergessen werden darf."
+  ],
+  [
+   "hear",
+   "Hätte ich den Kollegen doch früher gefragt!",
+   [
+    "Er hat ihn zu spät gefragt.",
+    "Er hat ihn früh gefragt.",
+    "Er will ihn morgen fragen."
+   ],
+   "Er hat ihn zu spät gefragt."
+  ],
+  [
+   "hear",
+   "Die Wohnung, die wir gestern angesehen haben, wurde leider schon vermietet.",
+   [
+    "Sie ziehen bald in die Wohnung ein.",
+    "Sie sehen die Wohnung morgen an.",
+    "Jemand anders hat die Wohnung bekommen."
+   ],
+   "Jemand anders hat die Wohnung bekommen."
+  ],
+  [
+   "gap",
+   "Der Kunde, ___ ich gestern angerufen habe, möchte mit dem neuen Praktikanten sprechen.",
+   "den"
+  ],
+  [
+   "gap",
+   "Er lässt sich von ___ Bekannten die Haare schneiden. (ein)",
+   "einem"
+  ],
+  [
+   "gap",
+   "Nachdem alle Gäste gegangen ___ , wurde aufgeräumt.",
+   "waren"
+  ],
+  [
+   "gap",
+   "Wegen ___ alten Heizung musste ein Techniker gerufen werden. (die)",
+   "der"
+  ],
+  [
+   "gap",
+   "Statt den Kollegen ___ , hat sie ihm eine Nachricht geschrieben. (anrufen)",
+   "anzurufen"
+  ],
+  [
+   "choice",
+   [
+    "Er tut es, obwohl es ist verboten.",
+    "Es ist verboten, trotzdem tut er es.",
+    "Es ist verboten, trotzdem er tut es."
+   ],
+   "Es ist verboten, trotzdem tut er es."
+  ],
+  [
+   "choice",
+   [
+    "Je größer ist die Wohnung, desto höher die Miete ist.",
+    "Je größer die Wohnung ist, desto höher die Miete ist.",
+    "Je größer die Wohnung ist, desto höher ist die Miete."
+   ],
+   "Je größer die Wohnung ist, desto höher ist die Miete."
+  ],
+  [
+   "listen",
+   "Der Zeuge erkannte den Mann, dessen Fahrrad gestohlen worden war.",
+   "Der Zeuge erkannte den Mann, ___ Fahrrad gestohlen worden war.",
+   "dessen"
+  ],
+  [
+   "listen",
+   "Wenn ich könnte, würde ich sofort umziehen.",
+   "Wenn ich ___ , würde ich sofort umziehen.",
+   "könnte"
+  ],
+  [
+   "rewrite",
+   "Obwohl das Wetter schlecht war, wurde gegrillt. (trotz) → Trotz …",
+   "Trotz des schlechten Wetters wurde gegrillt."
+  ],
+  [
+   "rewrite",
+   "Man muss die Kisten tragen, weil der Aufzug kaputt ist. → Die Kisten …",
+   "Die Kisten müssen getragen werden, weil der Aufzug kaputt ist."
+  ],
+  [
+   "rewrite",
+   "Ich habe nicht aufgepasst. Deshalb bin ich gefallen. → Wenn ich aufgepasst …",
+   "Wenn ich aufgepasst hätte, wäre ich nicht gefallen."
+  ],
+  [
+   "rewrite",
+   "Das ist der Nachbar. Ich habe mit ihm über den Lärm gesprochen. → Das ist der Nachbar, …",
+   "Das ist der Nachbar, mit dem ich über den Lärm gesprochen habe."
+  ],
+  [
+   "order",
+   "Obwohl die Zeit knapp war, wurden alle Aufgaben gelöst"
+  ],
+  [
+   "order",
+   "Ich lasse das Auto reparieren, bevor wir losfahren"
+  ],
+  [
+   "order",
+   "Die Frau, deren Hund wegläuft, schreit laut"
+  ],
+  [
+   "gap",
+   "Das neue Modell wird von ___ jungen Architektin entwickelt. (ein)",
+   "einer"
+  ],
+  [
+   "choice",
+   [
+    "Ich freue mich darauf, etwas neues lernen.",
+    "Ich freue mich darauf, etwas Neues zu lernen.",
+    "Ich freue mich auf, etwas Neues zu lernen."
+   ],
+   "Ich freue mich darauf, etwas Neues zu lernen."
+  ],
+  [
+   "gap",
+   "Hier darf nichts verändert ___ , ohne den Chef zu fragen.",
+   "werden"
+  ],
+  [
+   "hear",
+   "Guten Tag, hier ist die Werkstatt. Ihr Wagen ist leider noch nicht fertig, weil ein Teil aus dem Ausland geliefert werden muss. Wenn es morgen kommt, können Sie den Wagen am Freitag abholen. Rufen Sie bitte vorher an.",
+   [
+    "Der Wagen kann heute abgeholt werden.",
+    "Der Wagen ist vielleicht am Freitag fertig.",
+    "Der Wagen ist am Freitag sicher fertig."
+   ],
+   "Der Wagen ist vielleicht am Freitag fertig."
+  ],
+  [
+   "gap",
+   "Du ___ dem Kunden sofort antworten sollen. Jetzt ist er sauer.",
+   "hättest"
+  ],
+  [
+   "rewrite",
+   "Der Patient wurde untersucht. Dann durfte er nach Hause gehen. (nachdem) → Nachdem der Patient …",
+   "Nachdem der Patient untersucht worden war, durfte er nach Hause gehen."
+  ],
+  [
+   "order",
+   "Er kam herein, ohne den Kollegen zu begrüßen"
+  ],
+  [
+   "choice",
+   [
+    "Weder der Arzt noch der Angestellter konnte mir helfen.",
+    "Weder der Arzt oder die Angestellte konnte mir helfen.",
+    "Weder der Arzt noch die Angestellte konnte mir helfen."
+   ],
+   "Weder der Arzt noch die Angestellte konnte mir helfen."
+  ],
+  [
+   "gap",
+   "Seitdem die Straße ___ wird, brauche ich länger zur Arbeit. (reparieren)",
+   "repariert"
+  ],
+  [
+   "speak",
+   "Wenn ich das gewusst hätte, wäre ich zu Hause geblieben."
+  ],
+  [
+   "speak",
+   "Der Brief, auf den ich warte, ist noch nicht angekommen."
+  ]
+ ]
+}
