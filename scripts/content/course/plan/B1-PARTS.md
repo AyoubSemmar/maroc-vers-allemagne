@@ -25,3 +25,8 @@ Mistakes that were found again and again in other languages:
 - The German sentence decides, not the English one.
 
 Read every lesson completely once more after writing it. Checker: `node scripts/content/course/plan/check-lesson.mjs --loc=<loc> <ids>` = no errors. Final message max 6 lines.
+
+# B1: strict check of finished parts
+
+Read CHECK-LANG.md first and do the same task for level B1 and only your language. You are a native speaker who teaches German. Read the lessons completely, `<id>.<loc>.json` next to `<id>.json` and `<id>.en.json`, and correct directly. Look for all the mistakes listed above, and for: a "why wrong" text on the wrong option, tasks that can be misunderstood or give the answer away, word-for-word sentences, wrong agreement of gender, number or case, table heads left in English, notes about your language that are not true, exam rules and numbers that differ from the original, thousands and decimals as in your language, German quotes in „…“.
+Colleagues may be translating or checking other parts at the same time: a term that must change in all lessons goes as one line into terms-<loc>.md. Don't change A1 or A2 files; report what should change there. No git commands, no other agents, no paid APIs, helper files only in `tmp-check-<loc>-b1-<part>/`, deleted at the end. Checker = no errors. Final message max 10 lines, with the number of real mistakes per lesson.
