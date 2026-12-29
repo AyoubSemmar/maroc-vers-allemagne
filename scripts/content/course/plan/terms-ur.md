@@ -71,3 +71,8 @@ Urdu vocabulary, not Hindi in Arabic letters. Give the German term in brackets t
 | passive (Passiv) | مجہول (Passiv) | |
 | Kaltmiete, Warmmiete | کرایہ اضافی خرچوں کے بغیر / سمیت (German word in brackets) | |
 | Besichtigung | فلیٹ دیکھنا، فلیٹ دیکھنے کی ملاقات | |
+| indirect question (indirekte Frage) | بالواسطہ سوال (indirekte Frage) | |
+| reflexive verb | انعکاسی فعل (reflexives Verb) | |
+| comparative, superlative | تفضیلِ بعض (Komparativ)، تفضیلِ کل (Superlativ) | |
+| umlaut (ä, ö, ü) | املاؤٹ (Umlaut); explain once: حرف کے اوپر دو نقطے | only “دو نقطے” |
+| Quittung, umtauschen, zurückgeben, kündigen | رسید، بدلوانا، واپس کرنا، (معاہدہ) ختم کرنا | |
