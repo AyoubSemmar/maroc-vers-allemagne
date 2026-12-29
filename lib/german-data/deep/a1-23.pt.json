@@ -9,7 +9,7 @@
   "preencher um formulário e assinar"
  ],
  "dialogue": {
-  "scene": "Priya está numa escola de idiomas em Colônia. Ela quer se inscrever num curso de alemão. O senhor Brandt trabalha na secretaria. Primeiro ouça e responda às perguntas. Depois leia o texto.",
+  "scene": "Priya está numa escola de idiomas em Colônia. Ela quer se inscrever num curso de alemão. O senhor Brandt trabalha na secretaria. Primeiro escute e responda às perguntas. Depois leia o texto.",
   "lines": [
    "Bom dia! A senhora gostaria de fazer um curso de alemão?",
    "Sim, eu quero me inscrever. Meu nome é Priya Nair.",
@@ -26,7 +26,7 @@
    [
     "Quando é o aniversário de Priya?",
     "Ela diz: „Am vierzehnten März“, e o senhor Brandt diz que é hoje.",
-    "vierten é dia 4. Ouça a parte **-zehn-** em vierzehnten.",
+    "vierten é dia 4. Escute a parte **-zehn-** em vierzehnten.",
     "No dia primeiro de abril começa o curso."
    ],
    [
@@ -66,7 +66,7 @@
      "Isso é 134 euros."
     ],
     [
-     "Ouça. Qual preço você ouve?",
+     "Escute. Qual preço você ouve?",
      "hundert + siebzehn = 117.",
      "170 é hundertsieb**zig**. Você ouve siebzehn.",
      "Para 1.700 se diz tausendsiebenhundert ou siebzehnhundert. Aqui hundert vem primeiro."
@@ -89,7 +89,7 @@
    ],
    "checks": [
     [
-     "Ouça. Em que ano o pai nasceu?",
+     "Escute. Em que ano o pai nasceu?",
      "neunzehnhundert + achtundsiebzig: você ouve primeiro acht, mas escreve 78.",
      "1987 é neunzehnhundertsiebenundachtzig. Ali você ouve primeiro sieben, depois achtzig.",
      "68 é achtund**sechzig**. Você ouve achtund**siebzig**."
@@ -138,7 +138,7 @@
   },
   {
    "title": "der dritte ou am dritten?",
-   "text": "Há duas perguntas, e a terminação muda.\n\n**1. Que dia é?**\nHeute ist **der** dritt**e** Mai.\n\n**2. Quando algo acontece?**\nDer Test ist **am** dritt**en** Mai.\n\nOu seja: depois de **der** se ouve **-e**, e depois de **am** se ouve **-en**. Isso vale para todos os dias do mês: der erste – am ersten, der zwanzigste – am zwanzigsten.\n\nVocê conhece **am** dos dias da semana: am Montag. Com a data é a mesma palavra. Para um mês sozinho se diz **im**: im Mai.\n\nTambém se pergunta **Der Wievielte ist heute?** Quer dizer: que dia é hoje?\n\nDiga a data de hoje em voz alta toda manhã. Depois de quatro semanas, você saberá quase todos os números.",
+   "text": "Há duas perguntas, e a terminação muda.\n\n**1. Que dia é?**\nHeute ist **der** dritt**e** Mai.\n\n**2. Quando algo acontece?**\nDer Test ist **am** dritt**en** Mai.\n\nOu seja: depois de **der** se ouve **-e**, e depois de **am** se ouve **-en**. Isso vale para todos os dias do mês: der erste – am ersten, der zwanzigste – am zwanzigsten.\n\nVocê conhece **am** dos dias da semana: am Montag. Com a data é a mesma palavra. Para um mês sem dia se diz **im**: im Mai.\n\nTambém se pergunta **Der Wievielte ist heute?** Quer dizer: que dia é hoje?\n\nDiga a data de hoje em voz alta toda manhã. Depois de quatro semanas, você saberá quase todos os números.",
    "head": [
     "pergunta",
     "resposta",
@@ -161,11 +161,11 @@
      "Quais palavras completam a frase?",
      "A pergunta é “quando?”: am + -en.",
      "der fünfte diz que dia é, não quando algo começa.",
-     "im é para um mês sozinho. Aqui há um dia."
+     "im é para um mês sem dia. Aqui há um dia."
     ],
     [
      "Qual palavra completa a frase?",
-     "Um mês sozinho: im August.",
+     "Um mês sem dia: im August.",
      "am precisa de um dia: am ersten August.",
      "um é para a hora do relógio: um acht Uhr."
     ]
@@ -186,7 +186,7 @@
    ],
    "checks": [
     [
-     "Ouça. Quando é a consulta?",
+     "Escute. Quando é a consulta?",
      "Primeiro o dia: am siebten = 7. Depois o mês: der Zwölfte = 12, Dezember.",
      "Isso seria am zwölften Siebten. O dia sempre vem primeiro.",
      "O dia 17 é am sieb**zehn**ten. Você ouve am siebten."
@@ -222,8 +222,8 @@
     [
      "Qual frase está certa?",
      "ist na posição 2, primeiro quando, depois onde, geboren no fim.",
-     "O verbo ist tem de estar na posição 2, e geboren vai para o fim.",
-     "„am zweiten Juni“ está entre sie e ist. O verbo tem de estar na posição 2."
+     "O verbo ist tem que estar na posição 2, e geboren vai para o fim.",
+     "„am zweiten Juni“ está entre sie e ist. O verbo tem que estar na posição 2."
     ]
    ]
   },
@@ -276,7 +276,8 @@
      "Anrede é Frau ou Herr.",
      "Vorname é só Oleh."
     ]
-   ]
+   ],
+   "note": "Se você tem mais de um sobrenome, escreva todos em Familienname, igual ao passaporte."
   }
  ],
  "reading": [
@@ -307,7 +308,7 @@
  "mistakes": [
   "Depois de „Heute ist“ você precisa de der + -e. am responde à pergunta “quando?”.",
   "Não se põe in antes do ano.",
-  "Um dia precisa de am. im é só para um mês sozinho: im Juni.",
+  "Um dia precisa de am. im é só para um mês sem dia: im Juni.",
   "geboren vai com sein. Com haben quer dizer “dar à luz”.",
   "drei muda: der dritte.",
   "Primeiro o dia, depois o mês.",
@@ -330,7 +331,7 @@
    "Hoje é dia oito de fevereiro.",
    "Meu aniversário é no dia onze de outubro.",
    "Nasci em Cluj no dia onze de outubro de 1992.",
-   "Sou casado.",
+   "Sou casada.",
    "Meu documento de identidade é válido até o dia três de julho de 2031."
   ],
   "task": "Agora escreva para uma escola de idiomas. Você quer se inscrever num curso (25 a 45 palavras). Você pode usar datas inventadas.",
@@ -561,10 +562,10 @@
   ],
   [
    "Qual frase está certa?",
-   "Um mês sozinho precisa de im."
+   "Um mês sem dia precisa de im."
   ],
   [
-   "Ouça e escreva a palavra que falta.",
+   "Escute e escreva a palavra que falta.",
    "7. = siebte, depois de am: siebten."
   ],
   [
@@ -581,7 +582,7 @@
   ],
   [
    "Preencha o formulário com a informação entre parênteses.",
-   "Familienname é o segundo nome aqui: Ruiz. Carlos é o primeiro nome."
+   "Familienname é aqui a segunda palavra: Ruiz. Carlos é o primeiro nome."
   ],
   [
    "Preencha o formulário com a informação entre parênteses. Escreva só algarismos.",

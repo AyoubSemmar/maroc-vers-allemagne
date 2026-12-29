@@ -1,0 +1,53 @@
+# Spanish terms for the course (settled with the A1 lessons, use them in every level)
+
+Neutral Latin American Spanish. Give the German term in brackets the first time a lesson uses it: dativo (Dativ).
+
+| Idea | Spanish | Not |
+|---|---|---|
+| noun, article (Nomen, Artikel) | sustantivo, artículo; in explanations: palabras con der / die / das | nombre |
+| singular, plural; gender | singular, plural; masculino, femenino, neutro | |
+| Nominativ, Akkusativ, Dativ | nominativo, acusativo, dativo; "helfen pide dativo" | helfen necesita dativo |
+| subject, object | sujeto, objeto | |
+| infinitive, stem, ending | infinitivo, raíz, terminación | radical, base |
+| modal verb (Modalverb) | verbo modal | verbo auxiliar |
+| separable verb | verbo de dos partes, verbo que se separa; from A2: verbo separable (trennbares Verb) | |
+| imperative (Imperativ) | imperativo | |
+| question word (W-Wort) | palabra interrogativa | palabra de pregunta |
+| pronoun, adjective | pronombre, adjetivo | |
+| ordinal number | número ordinal | |
+| position 2, end of the sentence | la posición 2, el final; a word "va" there | la palabra está parada |
+| sentence (Satz) | oración | frase |
+| fixed phrase | frase (frase fija) | oración |
+| polite form (Sie) | forma de cortesía, tratar de Sie | |
+| first name, family name | nombre de pila, apellido | segundo nombre (= middle name) |
+| exam, speaking exam | examen, examen oral, parte 1 / 2 / 3 | prueba |
+| exam parts | Escuchar, Lectura, Escritura, examen oral | |
+| take an exam, pass it | presentar un examen, aprobar | pasar |
+| richtig / falsch | correcto / incorrecto, verdadero / falso | |
+| ankreuzen | marcar con una cruz | tachar |
+| Aufgabe, Beispiel | ejercicio, tarea; ejemplo | |
+| Lehrerin, Chef, Vermieter | profesora, jefe, casero | maestra |
+| Wohnung, Schlafzimmer, Miete | departamento, dormitorio, alquiler | piso, recámara, renta |
+| Praxis, Termin, Krankmeldung | consultorio, cita, constancia de incapacidad | |
+
+## Writing
+
+- Address: always tú, never vos, vosotros or usted for the learner. German Sie in a translated sentence = usted, ihr and plural Sie = ustedes.
+- Herr / Frau in a Spanish sentence: el señor Keller, la señora Berger, del señor, al señor; when speaking to her: señora Berger. Keep Herr / Frau only inside German words.
+- Quotation marks: “…” around Spanish and around sounds, „…“ around German. Never «…».
+- Floors: das Erdgeschoss = planta baja, erster Stock = primer piso. Never piso for a flat.
+- Verb cards: infinitive (ayudar). Nouns without article. Second meaning after a comma.
+- Köln = Colonia in Spanish sentences. Times in running text as in the German task.
+
+## The ten worst traps
+
+1. nicht müssen = no tener que, no hace falta. nicht dürfen = está prohibido, no se puede. Never "no debes" for both.
+2. "Solo mañana está geöffnet" for "not until tomorrow": wrong. Right: "No está geöffnet hoy, sino mañana."
+3. "wir necesita sollen", "una persona necesita zu": wrong. Right: "con wir la forma es sollen", "con una persona se usa zu".
+4. Speaker or person is a woman: "Estoy casado" (Elena), "el jefe" (die Chefin). Right: casada, la jefa.
+5. "¿Cuál es tu profesión?" for a question with Sie. Right: su profesión.
+6. A task that says «él» o «ella» when one answer is right. Say which thing is meant: “la” (la ventana).
+7. "Este idioma no tiene artículos" and other sentences for speakers of any language. Spanish has el / la: compare with that.
+8. Sounds: German w is not Spanish w. qu = kv. Spanish b/v, h (silent) and z are different.
+9. noch ein = otro más; noch = todavía; schon = ya; seit = desde / desde hace (with the present).
+10. Regional words: seguido (oft), alberca, bocina, café (braun), tardecita. Right: a menudo, piscina, altavoz, marrón, noche.
