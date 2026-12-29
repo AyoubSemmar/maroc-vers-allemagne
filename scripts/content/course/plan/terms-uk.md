@@ -74,3 +74,14 @@ Give the German term in brackets the first time a lesson uses it. After that onl
 - Maschine (factory) = верстат, "машина" reads as a car. the same meaning: "означає те саме", not "каже те саме".
 - du solltest / Sie sollten = варто, слід, not "треба" (that is müssen). Past forms for both genders: "міг (могла)", "був (була)", "зберіг (зберегла)", never "міг(-ла)".
 - a verb or preposition "потребує" / "вживають із" / "після нього стоїть", never "бере auf / haben". Zug = потяг, not "поїзд". After "Скажіть:" and "Почніть із …:" the sentence starts with a capital letter.
+
+## B1
+- B1: clause word (weil, dass, wenn ...) = підрядний сполучник; the verb of the main clause = дієслово головного речення.
+- B1: Hochdeutsch = the word stays (first use: літературна німецька); word family = сім'я слів; mother tongue = рідна мова; duzen / siezen = звертатися на «ти» / «ви».
+- B1: regular / irregular verb = правильне / неправильне дієслово; mixed verb (brachte) = мішане дієслово; Präteritum = претерит (simple past); Märchen opening Es war einmal = жили-були / жив собі; lesson "step" = крок.
+- B1: time clause = підрядне речення часу; bevor = перш ніж; nachdem = після того як; seitdem = відколи; sobald = щойно; solange = поки; obwohl = хоча; adverb = прислівник; Waschsalon = пральня самообслуговування; sich trennen = розійтися, sich scheiden lassen = розлучатися.
+- B1: Plusquamperfekt = плюсквамперфект (Plusquamperfekt); Einbrecher = грабіжник / злодій; Täter = злочинець; Zeuge = свідок; anzeigen = заявити в поліцію; Spur = слід.
+- B1: reason / result / contrast = причина / наслідок / протиставлення; joining words = сполучні слова; da = оскільки; nämlich = адже; Vegetarier etc. normal.
+- B1: two-part joining words = слова з двох частин / пара; je … desto = що …, то …; Verein = клуб; Probetraining = пробне тренування / заняття; Gegner = суперник; Sieger = переможець.
+- B1: Infinitiv mit zu = інфінітив із zu; Ausbildung context: Trainerin (at work) = наставниця; Bescheid geben = дати відповідь / повідомити.
+- B1: lassen + Infinitiv = зробити чужими руками (віддати в ремонт тощо); Kostenvoranschlag = кошторис; Werkstatt = майстерня; Änderungsschneiderei = ательє; Panne = поломка.
