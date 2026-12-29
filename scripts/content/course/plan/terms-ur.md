@@ -88,3 +88,4 @@ Urdu vocabulary, not Hindi in Arabic letters. Give the German term in brackets t
 | Backofen; Apotheke; Keller | اوون؛ دوا خانہ؛ تہ خانہ | تندور؛ میڈیکل اسٹور؛ تہہ خانہ |
 | wahrscheinlich | غالباً | شاید (= vielleicht) |
 | second meaning on a word card | دوسرا مطلب: … | “… بھی” |
+| exam words: Prüfungsteil, Antwortbogen, Notizzettel, Anzeige, Durchsage | امتحان کا حصہ، جوابی پرچہ، نوٹ کی پرچی، اشتہار، اعلان | |
