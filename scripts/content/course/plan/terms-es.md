@@ -105,3 +105,16 @@ Neutral Latin American Spanish. Give the German term in brackets the first time 
 | Mieter, Vermieter, Hausmeister, Nebenkosten, Abrechnung, Kündigungsfrist, Übergabe, Schimmel | inquilino, casero, encargado del edificio, gastos adicionales, cuenta anual de gastos, plazo de preaviso, entrega (del departamento), moho | arrendador, conserje |
 | Treppenhaus, Hof, Flur, Klingel, Müllabfuhr, Hausordnung | escalera del edificio, patio, pasillo, timbre, servicio de basura, reglamento de la casa | |
 | Bewerbung, Anschreiben, Lebenslauf, Stelle, Ausbildung, Probezeit, Zeugnis, Stellenanzeige | solicitud de empleo, carta de presentación, currículum, puesto, formación profesional, periodo de prueba, certificado, anuncio de empleo | |
+| Dienstplan, Dienst, Frühdienst / Spätdienst / Nachtdienst | horario de turnos, turno, turno de la mañana / de la tarde / de la noche | guardia |
+| Übergabe (work), Besprechung, Versammlung | entrega de turno, reunión, asamblea | |
+| Betriebsrat, Gewerkschaft, Lohnabrechnung, Zuschlag, brutto / netto | comité de empresa, sindicato, recibo de nómina, pago extra (recargo), bruto / neto | |
+| vertreten, übernehmen (a shift), einspringen | sustituir (a alguien), hacerse cargo de, entrar a cubrir | representar (a colleague) |
+| Notaufnahme, Notfall, Hausarztpraxis, Überweisung, Facharzt | urgencias, emergencia, consultorio del médico de cabecera, referencia (Überweisung), especialista | |
+| Krankenkasse, gesetzlich / privat versichert, dazuzahlen | seguro médico, con seguro público / privado, pagar una parte | |
+| Pfleger, Packungsbeilage, Nebenwirkung, Aufklärungsgespräch | enfermero, prospecto, efecto secundario, charla informativa antes de la operación | |
+| Krippe, Grundschule, Abitur, Ausbildung, Umschulung, Fortbildung | guardería, primaria (Grundschule), Abitur (examen final del bachillerato), formación profesional, reconversión profesional, curso de perfeccionamiento | |
+| Anerkennung, Bescheid (degree), Abschluss, Note, Klassenarbeit, Nachhilfe, Förderung | reconocimiento, resolución, título / certificado escolar, calificación (nota), examen escrito, clases de apoyo particulares, apoyo (programa de apoyo) | |
+| Anrede, Grußformel, Betreff; privat / halbformell / formell | saludo, despedida, asunto; privado / semiformal / formal | |
+| Widerruf, Reklamation, Mangel, Garantie, Kulanz | desistimiento (Widerruf), reclamación, defecto, garantía, cortesía comercial | |
+| Mahnung, Kündigung (contract), Mindestlaufzeit, Rate, Zinsen, Verbraucherzentrale | recordatorio de pago (Mahnung), cancelación del contrato, duración mínima, cuota (plazo), intereses, centro de atención al consumidor | |
+| Modalpartikel (mal, doch, denn, ja, halt, eben, wohl) | partícula modal; "palabra pequeña" | |
