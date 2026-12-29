@@ -1,0 +1,696 @@
+{
+ "title": "Bir işi yaptırmak: lassen, bir şeyi yapmadan, bir şeyi yapmak yerine — Ich lasse das reparieren",
+ "intro": "Arabanız bozulur, paltonuzda leke vardır, saçınız fazla uzamıştır. İşi kendiniz yapmazsınız, sizin için başkası yapar. Almanca bunu küçük bir fiille söyler: **lassen**. Bu derste onun üç anlamını ve geçmiş zaman biçimlerini öğreniyorsunuz. Sonra um … zu'ya benzeyen iki kalıp geliyor: **ohne … zu** ve **statt … zu**. Sonunda bir arızayı anlatabiliyor, iş başlamadan önce fiyatı sorabiliyor ve ek bir hizmete kibarca hayır diyebiliyorsunuz.",
+ "goals": [
+  "bir işi sizin için başkasının yaptığını söylemek: **Ich lasse mein Auto reparieren**",
+  "lassen'i “izin vermek” ve “bırakmak” anlamında da kullanmak",
+  "bunu geçmişte anlatmak: **Ich habe es reparieren lassen**",
+  "**ohne … zu** ile neyin olmadığını, **statt … zu** ile onun yerine neyin olduğunu söylemek",
+  "tamirhanede, terzide ya da kuaförde bir sorunu anlatmak ve fiyatı sormak"
+ ],
+ "dialogue": {
+  "scene": "Oleh'in kendi arabasında bir sorun var. Arabayı tamirhaneye götürüyor ve ustayla konuşuyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve **lassen**'i arayın.",
+  "lines": [
+   "İyi günler! Size nasıl yardımcı olabilirim?",
+   "İyi günler! Arabamı kontrol ettirmek istiyorum. Yolda sürekli duruyor.",
+   "Bunu ne zamandan beri yapıyor?",
+   "Pazartesiden beri. Bu sabah da motor ancak üçüncü denemede çalıştı.",
+   "Belki aküdendir. Arabayı burada bırakın, bir bakalım.",
+   "Tamam. Ama lütfen beni önceden aramadan hiçbir şeyi tamir etmeyin.",
+   "Tabii. Önce size bir masraf tahmini veririz. Hazır buradayken yağı da değiştirelim mi?",
+   "Hayır, teşekkürler, onu daha ocakta yaptırdım.",
+   "Tamam. Burada beklemek yerine eve gidebilirsiniz. Öğleden sonra sizi ararım."
+  ],
+  "checks": [
+   [
+    "Arabanın nesi var?",
+    "„Es bleibt immer wieder stehen“: yolda giderken duruyor.",
+    "Hızla ilgili bir şey söylemiyor.",
+    "Usta yağı soruyor, ama sorun o değil."
+   ],
+   [
+    "Tamirhane tamirden önce ne yapmalı?",
+    "Şöyle diyor: „bitte reparieren Sie nichts, ohne mich vorher anzurufen“.",
+    "Bunu istemiyor. Ocakta yaptırmış.",
+    "Lastiklerden kimse söz etmiyor."
+   ],
+   [
+    "Oleh şimdi ne yapıyor?",
+    "Araba orada kalıyor, öğleden sonra da onu arayacaklar.",
+    "Usta, orada beklemek zorunda olmadığını söylüyor.",
+    "Araba tamirhanede kalmalı."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "İşi başkası yapıyor: Ich lasse mein Auto reparieren",
+   "text": "İki cümleyi karşılaştırın:\n\nIch **repariere** mein Auto. = İşi kendi ellerimle yapıyorum.\nIch **lasse** mein Auto **reparieren**. = Arabayı tamirhaneye götürüyorum. İşi başkası yapıyor, ama bunu isteyen ve işi veren benim.\n\n**lassen**'in en önemli anlamı budur. Kalıbı kip fiillerinden tanıyorsunuz: **lassen** 2. konumda durur, ikinci fiil mastar olarak sondadır ve **zu yoktur**.\n\nIch **lasse** morgen die Waschmaschine **anschließen**.\n\nİşi kimin yaptığını çoğu zaman söylemezsiniz, çünkü önemli değildir. Söylemek isterseniz **von** + yönelme hâli (Dativ) kullanın: Ich lasse das Auto **von einem Freund** reparieren.\n\nKendiniz yapıyorsanız **selbst** ekleyebilirsiniz. Konuşurken çoğu zaman **selber** denir: Das mache ich selber.\n\nlassen'i atarsanız cümle yine doğru Almancadır, ama başka bir şey söyler. „Ich schneide meine Haare“, makası kendiniz tutuyorsunuz demektir.",
+   "note": "Türkçe bunu fiile gelen bir ekle söyler: tamir ediyorum → tamir ettiriyorum, boyuyorum → boyatıyorum. Almancada böyle bir ek yoktur, ayrı bir fiil gerekir: lassen.",
+   "head": [
+    "kendim yapıyorum",
+    "benim için başkası yapıyor"
+   ],
+   "examples": [
+    "Yılda bir kez kaloriferi kontrol ettiriyorum.",
+    "Annemle babam şu sıralar evi yeniletiyor.",
+    "Paltoyu temizletiyor musun, yoksa kendin mi yıkıyorsun?"
+   ],
+   "checks": [
+    [
+     "İşi kim yapıyor?",
+     "Er lässt … renovieren: işi o veriyor, başkası yapıyor.",
+     "O zaman cümle şöyle olurdu: Er renoviert die Wohnung.",
+     "Cümle kiracılar hakkında bir şey söylemiyor."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "lassen 2. konumda, ikinci fiil sonda, zu yok.",
+     "lassen'den sonra zu gelmez.",
+     "reparieren sonda durmalıdır."
+    ]
+   ]
+  },
+  {
+   "title": "Biçimler: du lässt, ihr lasst, er ließ",
+   "text": "**lassen**, schlafen gibi, du ve er ile ünlüsünü değiştirir: du l**ä**sst, er l**ä**sst. Präteritum (basit geçmiş zaman) biçimi **ließ**'tir.\n\n**Dinleyin ve yazın.** Kısa ünlüden sonra **ss** yazarsınız: lassen, lässt, lasst. Uzun ünlüden sonra **ß** yazarsınız: ließ, ließen. Yani yazım, kelimeyi nasıl söyleyeceğinizi gösterir. **lässt**'te kısa ve açık bir e, **lasst**'ta kısa bir a, **ließ**'te uzun bir i duyulur. du ve ihr ile geçmiş zaman biçimleri (du ließt, ihr ließt) az kullanılır: o zaman Perfekt tercih edilir.\n\n**Emir ve ricalar:**\n\n• du: **Lass** das Auto hier!\n• ihr: **Lasst** die Schuhe draußen!\n• Sie: **Lassen Sie** den Wagen hier.\n\n**Bir kip fiiliyle** üç fiil bir araya gelir. Kip fiili 2. konumda durur, lassen ise en son kelimedir:\n\nIch **muss** das Auto **reparieren lassen**.\nIch **möchte** den Mantel **reinigen lassen**.\n\nzu isteyen kelimelerden sonra da aynıdır. O zaman zu, lassen'in önünde durur: Ich habe vor, das Auto reparieren **zu lassen**.",
+   "head": [
+    "kişi",
+    "şimdi",
+    "Präteritum"
+   ],
+   "examples": [
+    "Aküyü değiştirtsen iyi olur.",
+    "Kral yeni bir kale yaptırdı.",
+    "Lütfen kapıyı açık bırakın!"
+   ],
+   "checks": [
+    [
+     "Dinleyin. Hangi biçimi duyuyorsunuz?",
+     "Uzun bir i: ließ. Cümle geçmişi anlatıyor.",
+     "lässt'te kısa ve açık bir e vardır.",
+     "lasst'ta kısa bir a vardır."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "Kip fiiliyle sondaki sıralama şöyledir: reparieren lassen.",
+     "lassen en sona gider.",
+     "müssen bir kip fiilidir: zu yok."
+    ]
+   ]
+  },
+  {
+   "title": "Ich lasse mir die Haare schneiden",
+   "text": "İş çoğu zaman bir kişi **için** ya da bir kişinin **üzerinde** yapılır: saç, diş, takım elbise, eve teslimat. O zaman bunun kimin için olduğunu söylersiniz. Bu kişi **yönelme hâlinde** (Dativ) durur.\n\nIch lasse **mir** die Haare schneiden.\n\nSaç nesnedir (belirtme hâli, Akkusativ), **mir** de kimin saçı olduğunu söyler. Bu yüzden mir'den sonra meine Haare değil, die Haare dersiniz. (mir olmadan „Ich lasse meine Haare schneiden“ da doğrudur, ama daha az kullanılır.)\n\nBu biçimleri „Ich wasche mir die Hände“ cümlesinden biliyorsunuz. er, sie, es ve çoğul sie ile kelime **sich** olur: Sie lässt **sich** die Haare schneiden.\n\nBu kalıpla söyleyebileceğiniz bazı şeyler:\n\n• **mir** einen Anzug nähen lassen\n• **mir** das Essen nach Hause bringen lassen\n• **mir** den Weg erklären lassen\n\nBaşka bir nesne yoksa ve iş sizin üzerinizde yapılıyorsa mich, dich, sich kullanın: Ich lasse **mich** untersuchen. Er lässt **sich** beraten.\n\nDikkat: **Ich schneide mir die Haare**, saçınızı evde kendiniz kesiyorsunuz demektir.",
+   "note": "Türkçede “saçımı kestirdim” derken -ım eki saçın kimin olduğunu söyler. Almancada bunu mir söyler: mir die Haare. Saçınızı kuaför kestiyse lassen'i unutmayın.",
+   "head": [
+    "kişi",
+    "cümle"
+   ],
+   "examples": [
+    "Düğün için kendime bir elbise diktiriyorum.",
+    "Her şeyi ayrıntılı olarak açıklatın!",
+    "Dedem her sonbaharda aile hekimine muayene oluyor."
+   ],
+   "checks": [
+    [
+     "Diego'nun saçı çok uzun, kuaföre gidiyor. Hangi cümle doğru?",
+     "Kendi saçı, bu yüzden kelime sich olur. schneiden sonda durur.",
+     "ihm, başka bir adamın saçı olurdu.",
+     "sich fiilin hemen ardında durur, schneiden ise sona gider."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "den Weg belirtme hâlindeki nesnedir, bu yüzden kişi yönelme hâlindedir: mir.",
+     "mich belirtme hâlidir, ama belirtme hâlindeki nesne zaten var: den Weg.",
+     "sich, ich ile kullanılmaz."
+    ]
+   ]
+  },
+  {
+   "title": "İki anlam daha: izin vermek ve bırakmak",
+   "text": "**2. anlam: izin vermek.** Birinin bir şey yapmasına izin vardır. İzin alan kişi **belirtme hâlinde** (Akkusativ) durur ve yine zu yoktur:\n\nMeine Chefin lässt **mich** früher gehen. = Daha erken çıkmama izin var.\n**Lass mich** bitte ausreden! = Lütfen sözümü bitirmeme izin ver.\n\nHangi anlam olduğunu nereden bilirsiniz? Duruma bakın. „Ich lasse meine Tochter fernsehen“: izin veriyorum. „Ich lasse das Auto waschen“: bir iş veriyorum.\n\n**3. anlam: bırakmak.** Bir şey olduğu yerde ya da olduğu gibi kalır. Şimdi lassen **tek başınadır**, ikinci bir fiil yoktur:\n\nIch **lasse** die Jacke **hier**. Er **lässt** das Licht **an**.\n\nDuyacağınız sabit kalıplar:\n\n• **Lass das!** = Yapma şunu!\n• **Lass mich in Ruhe!** = Beni rahat bırak! (kibar değil)\n• **den Tee fünf Minuten ziehen lassen** = çayı beş dakika demlenmeye bırakmak\n• **Das lasse ich mir nicht gefallen.** = Bunu kabul etmem.\n\nA2'den **Lass uns gehen!** cümlesini de biliyorsunuz: bu bir öneridir.",
+   "head": [
+    "anlam",
+    "örnek"
+   ],
+   "tableCells": [
+    [
+     "1. benim için başkası yapıyor",
+     "2. izin veriyorum",
+     "3. orada kalıyor"
+    ],
+    null
+   ],
+   "examples": [
+    "Bir de ben deneyeyim mi, izin verir misin?",
+    "Ev sahibi bahçede mangal yapmamıza izin veriyor.",
+    "Eski lastikleri burada bırakabilirsiniz, sorun değil."
+   ],
+   "checks": [
+    [
+     "Bu cümle ne demek?",
+     "Biri bir şey yapmama izin veriyor = onu yapabilirim.",
+     "Çalışıyorum, ama evde.",
+     "mich, evde kimin çalıştığını gösterir: ben."
+    ],
+    [
+     "Hangi cümlede bir şey olduğu yerde kalıyor?",
+     "lassen tek başına ve ardından bir yer geliyor: bavul arabada kalıyor.",
+     "Burada bavulu onun için başkası tamir ediyor.",
+     "Burada erkek kardeşi bir şey yapıyor."
+    ]
+   ]
+  },
+  {
+   "title": "Geçmiş: hat … reparieren lassen mi, hat … gelassen mi?",
+   "text": "Perfekt'te iki biçim vardır. Soru şudur: **İkinci bir fiil var mı?**\n\n**İkinci bir fiil varsa** ortaç (Partizip II) kullanmazsınız. Sonda iki mastar durur:\n\nIch habe das Auto **reparieren lassen**. (reparieren gelassen değil)\n\n**İkinci bir fiil yoksa** normal ortaç gelir:\n\nIch habe das Handy zu Hause **gelassen**.\n\nYardımcı fiil her zaman **haben**'dir. stehen ve liegen ile iki biçim de doğrudur: Ich habe den Schirm im Bus liegen **lassen** (= onu orada unuttum). liegen **gelassen** daha az kullanılır.\n\nYazarken Präteritum da kullanabilirsiniz: Ich **ließ** das Auto reparieren.\n\n**weil ya da dass'lı bir bölümde** lassen, şimdiki zamanda her zamanki gibi sona gider: …, weil ich das Auto **reparieren lasse**. Bölüm geçmişi anlatıyorsa Präteritum kullanın: …, weil ich das Auto **reparieren ließ**.\n\nTanımanız için: Perfekt'te haben sonda değil, iki mastarın **önünde** durur: …, weil ich das Auto **habe** reparieren lassen. Bu özel bir kuraldır. B1'de bunu kurmanız gerekmez. Präteritum ile hep güvendesiniz.",
+   "head": [
+    "",
+    "ikinci bir fiille",
+    "lassen tek başına"
+   ],
+   "tableCells": [
+    [
+     "şimdi",
+     "Präteritum",
+     "Perfekt"
+    ],
+    [
+     "(= anahtarın kopyasını yaptırıyorum)",
+     "",
+     ""
+    ],
+    null
+   ],
+   "examples": [
+    "Ceketi nerede diktirdin?",
+    "Köpeği bütün gün yalnız mı bıraktın?",
+    "Otobüsle geliyorum, çünkü arabayı temizletiyorum."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "İkinci bir fiil var: sonda iki mastar durur, lassen en sondadır.",
+     "gelassen yalnızca ikinci bir fiil yoksa mümkündür.",
+     "lassen öteki mastarın ardında durur."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "İkinci bir fiil yok: şemsiyeyi iş yerinde bırakmış.",
+     "İkinci bir fiil yoksa ortaç gerekir.",
+     "bleiben nesne alamaz (ihren Schirm), ayrıca sein ister."
+    ]
+   ]
+  },
+  {
+   "title": "ohne … zu: bir şey olmuyor",
+   "text": "İki hareket beklersiniz, ama yalnızca biri olur. Bunun için **ohne … zu** + mastar vardır.\n\nEr ging aus dem Restaurant. Er bezahlte **nicht**. → Er ging aus dem Restaurant, **ohne zu bezahlen**.\n\nKalıp, um … zu'nun kalıbıyla aynıdır:\n\n1. virgül, sonra **ohne**\n2. geri kalan her şey (den Vertrag, vorher, mich …)\n3. sonda **zu + mastar**; iki parçalı fiillerde zu ortada durur: ohne an**zu**rufen\n\nohne zaten bunun olmadığını söyler. Bu yüzden bu bölümde nicht de kein da yoktur.\n\nohne'li bölüm başta da durabilir. O zaman ana cümlenin fiili virgülden hemen sonra gelir: **Ohne zu fragen, nahm** er mein Fahrrad.\n\nİki bölümde de **aynı kişi** olmalıdır. Başka bir kişi varsa **ohne dass** okur ya da duyarsınız: Er nahm mein Fahrrad, ohne dass **ich** es bemerkte. Bunu yalnızca tanımanız yeter.\n\nohne + ismi zaten biliyorsunuz: **ohne Termin**, **ohne Geld**. Orada virgül de zu da yoktur.",
+   "note": "Türkçede ohne … zu'nun karşılığı -meden / -madan ekidir: ohne zu bezahlen = ödemeden. Bu ek de zaten olumsuzdur, “değil” eklemezsiniz.",
+   "head": [
+    "olan şey",
+    "olmayan şey"
+   ],
+   "examples": [
+    "Benzin almadan yola çıkmayın.",
+    "Hiç çaba harcamadan sınavı geçti.",
+    "Burada hiçbir şey ödemeden park edebilirsiniz."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "zu + mastar sonda, die Chefin de onun önünde durur.",
+     "zu eksik.",
+     "zu ismin önünde değil, mastarın hemen önünde durur."
+    ],
+    [
+     "Bu cümle ne demek?",
+     "ohne ein Wort zu sagen: konuşmadı.",
+     "Odadan çıktı.",
+     "sich verabschieden = vedalaşmak. O hiçbir şey söylemedi."
+    ]
+   ]
+  },
+  {
+   "title": "statt … zu: onun yerine başka bir şey oluyor",
+   "text": "**statt … zu** ile şunu söylersiniz: bir şey beklenir, ama başka bir şey olur.\n\n**Statt** das alte Handy **wegzuwerfen**, lässt sie es reparieren.\n= Eski telefonu atmıyor. Onu tamir ettiriyor.\n\nYani statt'lı hareket, **olmayan** harekettir. Gerçekte ne olduğunu ana cümle söyler. **anstatt** aynı anlama gelir ve biraz daha resmîdir.\n\nKalıp yine aynıdır: virgül, aynı kişi, sonda zu + mastar. statt'lı bölüm çoğu zaman başta durur, o zaman ana cümlenin fiili virgülden hemen sonra gelir.\n\nÜç kalıp birbirine benzer, bu yüzden anlamlarını karşılaştırın:\n\n• **um … zu**: Ne için? Bir amaç.\n• **ohne … zu**: Öteki hareket eksik.\n• **statt … zu**: Bir hareket ötekinin yerini alır.\n\nstatt bir ismin önünde de durabilir: **Statt Kaffee** trinke ich Tee.\n\nBaşka bir kişi varsa **statt dass** ya da **anstatt dass** görürsünüz. Bunu yalnızca tanımanız yeter.",
+   "head": [
+    "kalıp",
+    "örnek",
+    "anlam"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "çalışmak istiyor",
+     "orada oturuyor, ama çalışmıyor",
+     "çalışması gerekirken başka bir şey yapıyor"
+    ]
+   ],
+   "examples": [
+    "Şikâyet etmek yerine bir çözüm arasak iyi olur.",
+    "Bir uzman çağırmak yerine her şeyi kendisi tamir ediyor.",
+    "Yeni mobilya almak yerine ikinci el mobilya bulduk."
+   ],
+   "checks": [
+    [
+     "O ne yapıyor?",
+     "statt'lı bölüm olmuyor. Ne yaptığını ana cümle söylüyor.",
+     "Yapmadığı şey tam da bu.",
+     "Oraya hiç gitmiyor."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "statt'lı bölüm 1. konumdur, bu yüzden ana cümlenin fiili hemen ardından gelir.",
+     "Virgülden sonra önce fiil gelir: bestellen wir.",
+     "statt bir fiille zu ister."
+    ]
+   ]
+  },
+  {
+   "title": "Arızayı anlatmak, fiyatı sormak, hayır demek",
+   "text": "Tamirhanede, terzide ya da eve bir teknisyen geldiğinde dört şey işe yarar:\n\n1. **Tam olarak ne olduğunu söyleyin**, yalnızca „kaputt“ demeyin: Die Waschmaschine geht an, bleibt aber nach fünf Minuten stehen.\n2. **İş başlamadan önce fiyatı sorun.** Bir **Kostenvoranschlag** isteyin: bu, yazılı bir masraf tahminidir. Normalde ücretsizdir, ama firma bunun için sizinle bir ücret kararlaştırabilir, o yüzden önce sorun. Kesin fiyat değildir. Tamir çok daha pahalıya gelecekse firma bunu size hemen bildirmek zorundadır.\n3. **Kararı sizin vereceğinizi söyleyin**: Bitte rufen Sie mich an, bevor Sie etwas ersetzen.\n4. **Ek hizmetlere dostça hayır deyin**: Nein danke, im Moment brauche ich das nicht. Gerekçe göstermeniz gerekmez.\n\n**Tanımanız için:** **Das lässt sich reparieren**, “bu tamir edilebilir” demektir. **Der Fleck lässt sich nicht entfernen**, lekeyi kimsenin çıkaramayacağı anlamına gelir.\n\nTamir, eşyanın kendisinden daha pahalıysa şunu duyarsınız: **Das lohnt sich nicht.**\n\nBelgelerde arabaya **das Fahrzeug** ya da **das Kfz** (= Kraftfahrzeug) denir. Size yardım eden kişiler: der Mechaniker, **die Mechanikerin**, der Handwerker, **die Handwerkerin**, der Friseur, **die Friseurin**.",
+   "head": [
+    "ne istiyorsunuz",
+    "kalıp"
+   ],
+   "tableCells": [
+    [
+     "arızayı anlatmak",
+     "fiyatı sormak",
+     "zamanı sormak",
+     "ek hizmete hayır demek",
+     "bir şeyi teslim almak"
+    ],
+    null
+   ],
+   "examples": [
+    "Kuaför soruyor: Yeni bir saç modeli mi istiyorsunuz, yoksa yalnızca uçlarını mı keseyim?",
+    "Tamir artık değmez, cihaz çok eski.",
+    "Neyse ki motor tamir edilebiliyor."
+   ],
+   "checks": [
+    [
+     "Usta, 25 euroya arabanızı da yıkamak istiyor. Siz bunu istemiyorsunuz. Ne dersiniz?",
+     "Kısa ve dostça. **nicht nötig** = gerekli değil.",
+     "Bu bir suçlamadır.",
+     "Bu, buraya göre çok sert."
+    ],
+    [
+     "Dinleyin. Teknisyen bulaşık makinesi hakkında ne düşünüyor?",
+     "„Es lohnt sich nicht“: bu kadar eski bir makine için tamir çok pahalı.",
+     "Tamir edilebilir, ama çok pahalı.",
+     "Makine bozuk: bir tamirden söz ediyor."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Bir terzide bu tabelayı okuyorsunuz. **die Änderungsschneiderei** = giysilerin daraltıldığı, kısaltıldığı ve onarıldığı terzi.",
+   "checks": [
+    [
+     "Bir düğme diktirmeniz gerekiyor. Hangisi doğru?",
+     "Düğme küçük bir iştir: „sofort, ohne Termin“.",
+     "Küçük işler randevusuz yapılır.",
+     "Üç ila beş gün, daha büyük işler içindir."
+    ],
+    [
+     "Deri bir ceketi temizletmek istiyorsunuz. Fiyat hakkında ne biliyorsunuz?",
+     "Deri ve yün için sormanız gerekir.",
+     "„ab 18 €“, normal ceketler için en düşük fiyattır.",
+     "4 euro bir düğme içindir."
+    ],
+    [
+     "Giysilerinizi teslim alırken neye ihtiyacınız var?",
+     "„nur mit Zettel“ ve „bar“.",
+     "Tabelada kimlikten söz edilmiyor, ödeme de nakit yapılıyor.",
+     "Fiş de gerekiyor."
+    ]
+   ]
+  },
+  {
+   "task": "Tamirhane Oleh'e yazıyor. E-postayı okuyun ve soruları cevaplayın.",
+   "checks": [
+    [
+     "Tamirhane şimdiye kadar ne yaptı?",
+     "Arabayı kontrol ettiler. İşe ancak Oleh onay verince başlıyorlar.",
+     "Akünün değişmesi gerekiyor, ama cevabını bekliyorlar.",
+     "Ona yalnızca lastiklerin fiyatını söylüyorlar."
+    ],
+    [
+     "Tamirhane lastikler hakkında ne diyor?",
+     "Şehir içinde sonbahara kadar idare eder, ama uzun bir yolculuk için uygun değil.",
+     "Yalnızca şehir içinde sürerse sonbahara kadar vakti var.",
+     "„nicht mehr gut“: iyi durumda değiller."
+    ],
+    [
+     "Oleh arabayı bugün geri almak istiyorsa ne yapmalı?",
+     "Cevabın saat ikiden önce e-postayla gelmesi gerekiyor.",
+     "Araba en erken saat altıda hazır.",
+     "Telefon bugün çalışmıyor."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "lassen'den sonra zu gelmez.",
+  "Bunu kuaför yapıyor, bu yüzden lassen gerekir.",
+  "İkinci bir fiil varsa sonda iki mastar durur.",
+  "Kendi saçı için kelime sich olur. ihr başka bir kadındır.",
+  "ohne zaten bunun olmadığını söyler.",
+  "abschließen iki parçalıdır: zu ortaya girer.",
+  "statt'lı bölüm 1. konumdur. Ana cümlenin fiili virgülden hemen sonra gelir."
+ ],
+ "cloze": {
+  "task": "Priya, Iryna'ya gününü anlatıyor. Her boşluk için doğru kelimeyi ya da kelime grubunu seçin.",
+  "why": [
+   "wollte bir kip fiilidir. Sonda önce ikinci fiil, sonra lassen durur.",
+   "Arızayı açıklaması beklenir, ama açıklamıyor: ohne … zu.",
+   "die Spitzen belirtme hâlindeki nesnedir, bu yüzden kişi yönelme hâlindedir: mir.",
+   "Otobüse binmiyor. Yürüyor: statt … zu.",
+   "İkinci bir fiil yok, bu yüzden ortaç gerekir.",
+   "er – lässt, ä ile. Cümle şimdiyi anlatıyor: er lacht."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce kendinizle ilgili: cümleleri yüksek sesle tamamlayın. Sonra örnek cevaba bakın.",
+  "startsText": [
+   "Küçük tamirleri kendim yaparım, ama arabayı tamirhanede tamir ettiririm.",
+   "En son bir anahtarın kopyasını yaptırdım.",
+   "Çocukken annemle babam şehre yalnız gitmeme izin vermezdi.",
+   "Kahvaltı etmeden hiç evden çıkmam.",
+   "Akşamları televizyon izlemek yerine kitap okumayı severim."
+  ],
+  "task": "Bir eşyanız bozuldu: bir bisiklet, bir telefon, bir dizüstü bilgisayar. Bir tamirciye e-posta yazın. DTZ sınavında dört maddeli buna benzer bir mesaj yazarsınız.",
+  "points": [
+   "Ne bozuk ve ne zamandan beri?",
+   "İş başlamadan önce fiyatı sorun.",
+   "Tamirin ne kadar süreceğini sorun.",
+   "Eşyaya neden çabuk ihtiyacınız olduğunu söyleyin."
+  ],
+  "check": [
+   "Dört maddenin hepsi için bir şey yazdım.",
+   "lassen'i en az bir kez, ohne … zu ya da statt … zu'yu da en az bir kez kullandım.",
+   "Baştan sona Sie kullanıyorum.",
+   "Bir selamlama ve bir kapanış var."
+  ]
+ },
+ "words": [
+  [
+   "(bir şeyi) yapmadan",
+   "Bizi beklemeden yola çıktı."
+  ],
+  [
+   "yerine",
+   "Bugün et yerine balık alıyorum."
+  ],
+  [
+   "kendisi, kendin … (konuşma dilinde, = selbst)",
+   "Pastayı kendin mi yaptın?"
+  ],
+  [
+   "(yolda) arıza, arabanın bozulması",
+   "Otoyolda arabamız bozuldu."
+  ],
+  [
+   "durmak, hareket etmez olmak",
+   "Saatim durdu."
+  ],
+  [
+   "benzin almak, depoyu doldurmak",
+   "Daha benzin almamız gerekiyor."
+  ],
+  [
+   "benzin",
+   "Benzin yine pahalandı."
+  ],
+  [
+   "pil; akü",
+   "Radyoya yeni pil gerekiyor."
+  ],
+  [
+   "araç, taşıt",
+   "Girişin önünde araç bulunması yasaktır."
+  ],
+  [
+   "plaka; plaka numarası",
+   "Arabanın Bonn plakası vardı."
+  ],
+  [
+   "kontrol etmek",
+   "Lütfen adresinizi kontrol edin."
+  ],
+  [
+   "(yenisiyle) değiştirmek",
+   "Kırık pencereyi değiştirmemiz gerekiyor."
+  ],
+  [
+   "yedek, yerine geçecek kişi ya da eşya",
+   "Aşçı hasta ve yerine geçecek kimsemiz yok."
+  ],
+  [
+   "ayarlamak; (birini) işe almak",
+   "Saati doğru ayarlayabilir misin?"
+  ],
+  [
+   "bağlamak (cihazı)",
+   "Yeni ocağı bize kim bağlayacak?"
+  ],
+  [
+   "uzman (kadın: die Fachfrau)",
+   "Elektrik işi için bir uzman gerekir."
+  ],
+  [
+   "sipariş, iş (bir firmaya verilen)",
+   "Firmanın şu anda çok işi var."
+  ],
+  [
+   "masraf tahmini",
+   "Masraf tahmininde 300 euro yazıyor."
+  ],
+  [
+   "halletmek",
+   "Bugün daha çok iş halletmem gerekiyor."
+  ],
+  [
+   "alıp getirmek, bulmak",
+   "Çabucak biraz ekmek alıp geleyim."
+  ],
+  [
+   "değmek",
+   "Gezi buna değdi."
+  ],
+  [
+   "terzi (giysi tadilatı yapan)",
+   "Pantolon çok uzun. Onu terziye götürüyorum."
+  ],
+  [
+   "(dikiş) dikmek",
+   "Büyükannem bütün elbiseleri kendisi dikti."
+  ],
+  [
+   "iğne",
+   "Bana bir iğnen var mı?"
+  ],
+  [
+   "düğme",
+   "Lütfen kırmızı düğmeye basın."
+  ],
+  [
+   "kumaş",
+   "Bu kumaş çok yumuşak."
+  ],
+  [
+   "deri",
+   "Ayakkabılar deriden."
+  ],
+  [
+   "yün",
+   "Yün kazak sıcak tutar."
+  ],
+  [
+   "leke",
+   "Gömlekte bir leke var."
+  ],
+  [
+   "temizlemek",
+   "Takım elbise yalnızca kuru temizlemeyle temizlenebilir."
+  ],
+  [
+   "kurumak; kurutmak",
+   "Çamaşırlar balkonda kuruyor."
+  ],
+  [
+   "saç modeli",
+   "Yeni saç modelin sana yakışıyor."
+  ],
+  [
+   "çaba harcamak, gayret etmek",
+   "Daha çok gayret etmelisin."
+  ],
+  [
+   "çabalamak, uğraşmak",
+   "Her şeyi doğru yapmaya çabaladım."
+  ],
+  [
+   "zahmet, emek",
+   "Zahmetiniz için çok teşekkürler!"
+  ],
+  [
+   "zorlamak; sich zwingen = kendini zorlamak",
+   "Kimse seni bunu almaya zorlayamaz."
+  ],
+  [
+   "ikna etmek, razı etmek",
+   "Beni birlikte gelmeye ikna etti."
+  ],
+  [
+   "reddetmek, yapmamakta direnmek",
+   "Faturayı ödemeyi reddediyor."
+  ],
+  [
+   "istemek, talep etmek",
+   "Tamirhane 300 euro istiyor."
+  ],
+  [
+   "önlemek, engellemek",
+   "Kazayı önleyemedik."
+  ],
+  [
+   "yapmamak, kaçınmak (tabelalarda)",
+   "Lütfen sigara içmeyiniz!"
+  ]
+ ],
+ "practice": [
+  [
+   "„Ich lasse meine Hose kürzer machen.“ Bu ne demek?",
+   "lassen + fiil: işi benim için başkası yapıyor."
+  ],
+  [
+   "Dinleyin. Hangi biçimi duyuyorsunuz?",
+   "Kısa bir a: ihr lasst. lässt kısa ve açık bir e gibi duyulur, ließ'te uzun bir i vardır."
+  ],
+  [
+   "lassen'i doğru biçimde yazın (şimdi).",
+   "sie – lässt, ä ve ss ile."
+  ],
+  [
+   "Ricayı iki arkadaşa yazın.",
+   "ihr: lasst, ä olmadan."
+  ],
+  [
+   "Kendi saçı. Eksik kelimeyi yazın.",
+   "sie – sich."
+  ],
+  [
+   "Eksik kelimeyi yazın.",
+   "wir – uns: pizza bize geliyor."
+  ],
+  [
+   "Aynı anlama gelen cümleleri eşleştirin.",
+   "İkinci bir fiil ve bir eşya: benim için başkası yapıyor. İkinci bir fiil ve onu yapan bir kişi: izin veriyorum. İkinci fiil yok: orada kalıyor."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "İkinci bir fiil varsa sonda iki mastar durur, lassen de en sondadır."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "İkinci bir fiil yok, bu yüzden ortaç gerekir."
+  ],
+  [
+   "lassen ile söyleyin.",
+   "lassen 2. konumda, reparieren sonda. Kimin yaptığını söylemeniz gerekmez."
+  ],
+  [
+   "Perfekt ile söyleyin.",
+   "Sonda iki mastar: überprüfen lassen."
+  ],
+  [
+   "müssen ile söyleyin.",
+   "Kip fiili 2. konuma gelir. lassen en sona gider."
+  ],
+  [
+   "İki cümleyi birleştirin.",
+   "weil'den sonra kişiye göre değişen fiil en sonda durur: lasse."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Wir“ ile başlayın: Mobilyaları eve getirtiyoruz.",
+   "uns, lassen'in hemen ardında, bringen ise sonda durur."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "es, zu + mastarın önünde durur, ohne da nicht istemez."
+  ],
+  [
+   "Fiili zu ile yazın.",
+   "ausmachen iki parçalıdır: auszumachen, tek kelime."
+  ],
+  [
+   "ohne … zu ile tek cümle kurun.",
+   "nicht kaybolur, mitnehmen de mitzunehmen olur."
+  ],
+  [
+   "statt … zu ile tek cümle kurun.",
+   "Olmayan hareket statt ile söylenir. Virgülden sonra önce ana cümlenin fiili gelir."
+  ],
+  [
+   "Cümlelerin yarılarını her cümle anlamlı olacak biçimde eşleştirin.",
+   "um: bir amaç. ohne: bir hareket eksik. statt: bir hareket ötekinin yerini alıyor. hoffen'den sonra yeni bir özne varsa dass gelir."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "ohne … zu fragen."
+  ],
+  [
+   "Kelimeleri anlamlarıyla eşleştirin.",
+   "das Kennzeichen'da harfler ve rakamlar vardır, örneğin Köln için K."
+  ],
+  [
+   "Arabada bir şey bozuldu. Kelime P ile başlıyor.",
+   "die Panne = bir araba arıza yüzünden yolda kalıyor."
+  ],
+  [
+   "Mesajı dinleyin. Ne hazır? DTZ sınavında (dinleme, 1. bölüm) buna benzer mesajlar vardır.",
+   "Bluzun kumaşı henüz gelmedi."
+  ],
+  [
+   "Dinleyin. Tamirhane neyi değiştirdi?",
+   "Motor iyi durumda, lastikler de sonbahara kadar idare eder. „Es war nur die Batterie.“"
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "sich lohnen = değmek."
+  ],
+  [
+   "Kuaför yeni bir saç rengi de isteyip istemediğinizi soruyor. Kibarca hayır deyin.",
+   "Teşekkür edin, sonra ne istediğinizi söyleyin. „Lassen Sie das!“, “Yapmayın şunu!” demektir."
+  ],
+  [
+   "İki parçalı bağlaçlar dersinden: eksik yarıyı yazın.",
+   "je … desto ya da umso."
+  ],
+  [
+   "obwohl ile söyleyin.",
+   "Fiil ilk bölümün sonunda, ardından virgül ve fiil."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "„Es ist wichtig“ten sonra zu gerekir ve son fiilin önünde durur: zu lassen."
+  ],
+  [
+   "Ortacı yazın.",
+   "er- ile başlayan fiiller ge- almaz: ersetzt."
+  ],
+  [
+   "Almanca söyleyin: Saçımı kestirmek istiyorum.",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Lütfen bir şeyi tamir etmeden önce beni arayın.",
+   ""
+  ]
+ ]
+}
