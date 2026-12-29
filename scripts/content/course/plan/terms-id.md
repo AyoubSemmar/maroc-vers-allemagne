@@ -30,6 +30,8 @@ Give the German term in brackets the first time a lesson uses it.
 
 Proposed for A2 and B1 (not yet used in A1): Perfekt = bentuk lampau dengan haben / sein (Perfekt); Präteritum = bentuk lampau (Präteritum); Partizip II = partisip II; Hilfsverb = kata kerja bantu; Hauptsatz / Nebensatz = induk kalimat / anak kalimat; Konjunktion = kata hubung; Präposition = kata depan; reflexives Verb = kata kerja refleksif; Komparativ / Superlativ = komparatif / superlatif; Genitiv = genitif; Relativsatz = anak kalimat relatif; Passiv = bentuk pasif; Konjunktiv II = Konjunktiv II (bentuk pengandaian).
 
+Added with A2: der Fall (case) = kasus; Wechselpräpositionen = kata depan dua kasus; possessive / short words for people = kata ganti; Präposition = kata depan; bis + day as a deadline = paling lambat (hari Jumat), not sebelum; erst um zehn = baru jam sepuluh.
+
 ## Address, names, writing
 
 - The learner is always Anda. In translated German sentences: Sie = Anda, du = kamu / -mu, ihr = kalian. ich = aku next to kamu, saya next to Anda.
@@ -52,3 +54,5 @@ Proposed for A2 and B1 (not yet used in A1): Perfekt = bentuk lampau dengan habe
 8. noch: masih (still), lagi (another): noch ein Kaffee = satu kopi lagi. noch nicht = belum, nicht mehr = tidak lagi.
 9. Subject dropped until the sentence is unclear: say who does it (Anda, orang itu, bendanya).
 10. Notes must be true for Indonesian: no articles, no cases, verbs do not change with the person, tidak / bukan. Wrong: "hampir sama" where only one word is alike.
+
+Also used in A2: indirekte Frage = pertanyaan tidak langsung (indirect question); Hauptverb = kata kerja utama; Bedingung = syarat; Aufforderung = permintaan / perintah; Anrede, Gruß = salam pembuka, salam penutup; Krankmeldung = surat keterangan sakit; Meldebescheinigung = surat keterangan pendaftaran alamat; Aufenthaltstitel = izin tinggal.

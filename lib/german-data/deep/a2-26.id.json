@@ -1,0 +1,596 @@
+{
+ "title": "Setengah jalan: ini sudah Anda kuasai — Halbzeit: Das kannst du schon",
+ "intro": "Setengah dari A2 sudah Anda lalui. Pelajaran ini tidak membawa tata bahasa baru. Semua yang dari paruh pertama disusun dalam enam pos. Di setiap pos Anda menemukan satu tabel dan tiga soal tes, dan Anda melihat pelajaran mana yang harus diulang kalau jawaban Anda salah. Latihan di akhir mencampur topik-topiknya, karena percakapan nyata juga begitu.",
+ "goals": [
+  "menceritakan apa yang terjadi, dengan bentuk lampau yang benar",
+  "memakai datif dan kasus yang benar sesudah **in**, **an**, **auf**",
+  "menaruh kata kerja di tempat yang benar sesudah **weil**, **ob**, **als**, **deshalb**, dan lainnya",
+  "mengurus telepon atau pesan tentang tempat tinggal, kantor pemerintah, atau pekerjaan",
+  "melihat apa yang harus Anda ulang sebelum paruh kedua"
+ ],
+ "dialogue": {
+  "scene": "Priya tinggal di salah satu tempat tinggal milik Pak Keller. Rumahnya dingin, jadi ia meneleponnya. Dengarkan dulu dan jawab pertanyaannya. Lalu baca teksnya. Berapa banyak topik dari pelajaran-pelajaran terakhir yang bisa Anda temukan?",
+  "lines": [
+   "Keller, selamat siang!",
+   "Selamat siang, Pak Keller, ini Priya Nair dari lantai 4. Pemanas kami rusak lagi.",
+   "Oh, maaf sekali! Sejak kapan tidak berfungsi?",
+   "Sejak kemarin. Ketika saya pulang, sudah dingin.",
+   "Apakah Anda sudah mematikan lalu menyalakan lagi pemanasnya?",
+   "Ya, tiga kali, tetapi sayangnya tidak membantu.",
+   "Kalau begitu saya kirim teknisi. Apakah besok jam sembilan cocok untuk Anda?",
+   "Saat itu saya ada di kursus. Apakah Anda tahu apakah dia juga bisa datang sore hari?",
+   "Saya akan tanyakan. Kalau dia punya waktu, dia datang jam tiga. Saya akan segera menelepon Anda kembali.",
+   "Baik, jam tiga saya pasti ada di rumah. Terima kasih banyak!"
+  ],
+  "checks": [
+   [
+    "Apa masalahnya?",
+    "Pemanasnya rusak: „Unsere Heizung ist schon wieder kaputt.“",
+    "Ia bicara tentang pemanas, bukan tentang air.",
+    "Tidak ada yang bicara tentang kebisingan."
+   ],
+   [
+    "Apa yang sudah dicoba Priya?",
+    "Ia melakukannya tiga kali, tetapi tidak membantu.",
+    "Pak Keller ingin mengirim teknisi.",
+    "Pemanasnya masih tidak berfungsi."
+   ],
+   [
+    "Mengapa jam sembilan tidak cocok?",
+    "„Da bin ich im Kurs.“",
+    "Pak Keller harus menanyakan dulu kepadanya.",
+    "Pak Keller tidak mengatakan ini. Yang tidak bisa adalah Priya."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Pos 1: apa yang terjadi?",
+   "text": "Untuk bicara tentang masa lampau Anda memerlukan dua bagian: **haben atau sein** di posisi 2 dan **partisip** di akhir.\n\n**haben atau sein?** sein dipakai untuk perpindahan dari A ke B (fahren, gehen, kommen) dan untuk perubahan (aufstehen, einschlafen). Hafalkan juga sein, bleiben, dan passieren: ketiganya juga memakai sein. Hampir semua kata kerja lain memakai haben.\n\n**Partisip:** lihat jenisnya di tabel. Sesudah be-, ver-, er- dan pada -ieren tidak ada ge-.\n\nUntuk sein, haben, dan kata kerja modal, orang biasanya memakai bentuk lampau pendek: **war, hatte, konnte, musste, durfte, wollte**. Bentuk ini tanpa umlaut: konnte, bukan könnte.\n\nApakah Anda salah pada tiga soal di bawah? Kembalilah ke pelajaran ini:\n\n• partisip: „Was hast du gemacht?“\n• haben atau sein: „Wohin bist du gefahren?“\n• war, hatte: „Früher war alles anders“\n• konnte, musste: „Ich wollte Arzt werden“",
+   "head": [
+    "kata kerja",
+    "bentuk lampau",
+    "jenis"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "beraturan: ge…t atau ge…et",
+     "tidak beraturan: hafalkan",
+     "dua bagian: ge di tengah",
+     "tanpa ge-",
+     "dengan sein",
+     "bentuk lampau pendek"
+    ]
+   ],
+   "examples": [
+    "Kemarin kami tertidur larut.",
+    "Saya menelepon tiga kali, tetapi tidak ada orang.",
+    "Kami ingin memasak, tetapi kami tidak punya kentang."
+   ],
+   "checks": [
+    [
+     "haben atau sein? Bentuk mana yang cocok?",
+     "aufwachen adalah perubahan: saya tidur, lalu saya terjaga. Jadi memakai sein.",
+     "haben dipakai untuk kata kerja tanpa gerak dari A ke B dan tanpa perubahan.",
+     "aufwachen memakai sein, dan hat tidak cocok dengan ich."
+    ],
+    [
+     "Bentuk mana yang benar?",
+     "Kata kerja dengan be- tanpa ge-: bezahlt.",
+     "Sesudah be- tidak ada ge-.",
+     "Sesudah hat Anda memerlukan partisip, bukan infinitif."
+    ],
+    [
+     "Kata mana yang cocok?",
+     "Kemarin: konnte, tanpa dua titik.",
+     "könnte adalah bentuk sopan, seperti dalam: Könnten Sie …?",
+     "kann adalah bentuk sekarang, padahal itu kemarin."
+    ]
+   ]
+  },
+  {
+   "title": "Pos 2: wem? Datif",
+   "text": "Datif punya tiga tugas di paruh pertama A2.\n\n1. **Sesudah kata depan ini:** aus, bei, mit, nach, seit, von, zu, gegenüber, außer. Misalnya mit **dem** Bus, bei **der** Post, mit mein**en** Kinder**n**.\n2. **Sesudah kata kerja ini:** helfen, danken, gefallen, gehören, schmecken, passen, fehlen. Pada gefallen, schmecken, dan fehlen, bendanya adalah subjek: Die Schuhe gefallen **mir**.\n3. **Untuk orangnya** ketika Anda memberi, mengirim, menunjukkan, atau menjelaskan sesuatu: Ich schicke **meiner Mutter** ein Foto.\n\nKata gantinya: ich – **mir**, du – **dir**, er dan es – **ihm**, sie (satu perempuan) – **ihr**, wir – **uns**, ihr – **euch**, sie (lebih dari satu orang) – **ihnen**, Sie – **Ihnen**.\n\n**Dua objek:** biasanya orangnya datang dulu: Ich gebe **ihr** das Buch. Apakah bendanya hanya kata kecil seperti es, ihn, atau sie? Maka bendanya datang dulu: Ich gebe **es ihr**.\n\nSalah di sini? Kembalilah ke „Mit wem? Von wem?“ untuk kata depan dan ke „Das gefällt mir!“ untuk kata kerja.",
+   "head": [
+    "kapan",
+    "contoh"
+   ],
+   "tableCells": [
+    [
+     "",
+     "",
+     "",
+     "benda = es, ihn, sie: datang dulu"
+    ],
+    null
+   ],
+   "examples": [
+    "Oleh membantu tetangganya (laki-laki) pindahan.",
+    "Apakah kunci ini milikmu?",
+    "Kami menunjukkan kota kepada tamu kami."
+   ],
+   "checks": [
+    [
+     "Bentuk mana yang cocok?",
+     "mit + datif jamak: meinen, dan kata bendanya mendapat -n: Kindern.",
+     "meine adalah nominatif atau akusatif. Sesudah mit Anda memerlukan datif.",
+     "meiner untuk satu perempuan atau kata die: mit meiner Tochter."
+    ],
+    [
+     "Teman Anda memakai gaun baru. Kalimat mana yang benar?",
+     "stehen dalam arti ini memerlukan datif: dir.",
+     "dich adalah akusatif.",
+     "du adalah bentuk subjek, padahal di sini das Kleid yang menjadi subjek."
+    ],
+    [
+     "Hast du Amina das Foto geschickt? Jawaban mana yang benar?",
+     "Bendanya kata kecil (es), jadi ada sebelum orangnya: es ihr.",
+     "es harus ada sebelum ihr.",
+     "Amina menerima sesuatu, jadi Anda memerlukan datif: ihr."
+    ]
+   ]
+  },
+  {
+   "title": "Pos 3: wo atau wohin?",
+   "text": "Sembilan kata depan **an, auf, hinter, in, neben, über, unter, vor, zwischen** bisa memakai dua kasus.\n\n• **Wohin?** Sesuatu atau seseorang pindah ke tempat baru → **akusatif**: Ich stelle den Topf auf **den** Herd.\n• **Wo?** Sudah ada di sana, atau hanya bergerak di dalam tempat itu → **datif**: Der Topf steht auf **dem** Herd.\n\nAda pasangan kata kerja. Kata kerja pertama dalam setiap pasangan mengatakan apa yang Anda lakukan. Dalam Perfekt ia beraturan: gestell**t**, geleg**t**, gesetz**t**, gehäng**t**. Yang kedua mengatakan di mana sesuatu berada: gest**anden**, gel**egen**, ges**essen**, geh**angen**.\n\nBentuk pendek: in das = **ins**, in dem = **im**, an das = **ans**, an dem = **am**.\n\nJangan hanya bertanya apakah ada gerakan. Tanyakan apakah tempatnya baru. Ich jogge im Park: saya berlari, tetapi saya tetap di taman.\n\nSalah di sini? Kembalilah ke „Wo steht es? Wohin stellst du es?“.",
+   "head": [
+    "kata kerja",
+    "wohin? akusatif",
+    "wo? datif"
+   ],
+   "examples": [
+    "Kamu taruh di mana kacamata saya?",
+    "Handuknya tergantung di belakang pintu.",
+    "Tolong taruh sepedanya di depan garasi!"
+   ],
+   "checks": [
+    [
+     "Kalimat mana yang benar?",
+     "Wo? → datif: der Schrank → in dem = im Schrank.",
+     "der adalah datif untuk kata die. Yang ini der Schrank.",
+     "den adalah akusatif, padahal cangkirnya sudah ada di sana."
+    ],
+    [
+     "Bentuk mana yang cocok?",
+     "Wohin? Sofia pergi ke tempat baru: das Bett → in das = ins.",
+     "im menjawab pertanyaan wo.",
+     "Ini das Bett, dan Anda memerlukan akusatif."
+    ],
+    [
+     "Kata mana yang cocok?",
+     "Seseorang melakukan sesuatu dengan lampunya: stellen → gestellt.",
+     "liegen → gelegen mengatakan di mana sesuatu berada, dan posisinya mendatar.",
+     "stehen → gestanden mengatakan di mana sesuatu berada. Padahal di sini seseorang menaruhnya di sana."
+    ]
+   ]
+  },
+  {
+   "title": "Pos 4: ke mana kata kerjanya?",
+   "text": "Kata kecil di awal menentukan tempat kata kerja. Ada tiga kelompok.\n\n**Kata kerja di akhir:** weil (alasan), dass (sesudah ich glaube, ich hoffe, es ist gut), ob (pertanyaan ya/tidak di dalam kalimat), wenn (syarat, setiap kali), als (satu kali di masa lampau), dan kata tanya dalam pertanyaan tidak langsung: Ich weiß nicht, **wo** er **ist**.\n\n**Kata kerja langsung sesudah katanya:** deshalb (akibat), trotzdem (bukan yang diharapkan), sonst (kalau tidak), außerdem, dann, danach.\n\n**Tidak berubah:** und, aber, oder, denn, sondern.\n\nDan kalau bagian dengan weil, wenn, atau als datang **dulu**, kata kerja utama datang langsung sesudah koma: Weil ich krank war, **bin ich** zu Hause geblieben.\n\nSalah di sini? Kembalilah ke „Ich glaube, dass …“, „Auf dem Amt“, „Wenn ich krank bin, rufe ich an“, atau „Sehr geehrte Frau Berger“.",
+   "head": [
+    "kata",
+    "contoh",
+    "tempat kata kerja"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "di akhir",
+     "langsung sesudah katanya",
+     "posisi 2, katanya tidak dihitung"
+    ]
+   ],
+   "examples": [
+    "Saya harap Anda sudah sehat kembali.",
+    "Ketika kami menikah, kami berdua berumur 26 tahun.",
+    "Busnya sudah berangkat, jadi kami berjalan kaki."
+   ],
+   "checks": [
+    [
+     "Kata mana yang cocok?",
+     "Pertanyaan ya/tidak di dalam kalimat: Hat er morgen Zeit? → ob.",
+     "wenn adalah syarat. Di sini Anda menginginkan ya atau tidak.",
+     "Ich weiß nicht memerlukan ob, karena Anda belum punya jawabannya."
+    ],
+    [
+     "Kata mana yang cocok?",
+     "Kalau demam orang biasanya tinggal di rumah, tetapi ia pergi bekerja.",
+     "Demam bukan alasan untuk pergi bekerja.",
+     "Sesudah weil kata kerja ist akan ada di akhir."
+    ],
+    [
+     "Kata mana yang cocok?",
+     "Orang mulai bekerja di sebuah perusahaan satu kali: als.",
+     "wenn di masa lampau berarti berulang-ulang.",
+     "wann menanyakan waktu."
+    ]
+   ]
+  },
+  {
+   "title": "Pos 5: mich, dich, sich",
+   "text": "Beberapa kata kerja punya kata kecil untuk orang yang sama: ich **mich**, du **dich**, er/sie **sich**, wir **uns**, ihr **euch**, sie/Sie **sich**.\n\nYang sulit adalah tempatnya. Tabel menunjukkan enam kalimat yang Anda perlukan. Aturan di baliknya: kata kecil ini berdiri sedepan mungkin, tetapi tidak sebelum kata kerja di posisi 2, dan **kata subjek pendek seperti ich, du, atau er datang sebelumnya**.\n\nDalam Perfekt kata kerja ini memakai **haben**: Ich **habe** mich beeilt.\n\nHati-hati dengan kata kerja yang berubah artinya:\n\n• Ich ziehe **um**: saya pindah ke tempat tinggal lain. (ist umgezogen)\n• Ich ziehe **mich um**: saya berganti pakaian. (hat sich umgezogen)\n\nDan beberapa kata kerja tidak memakai mich dalam bahasa Jerman, misalnya aufstehen, einschlafen, dan aufwachen.\n\nSalah di sini? Kembalilah ke „Ich freue mich“.",
+   "head": [
+    "kalimat",
+    "tempat"
+   ],
+   "tableCells": [
+    null,
+    [
+     "langsung sesudah kata kerja",
+     "sesudah ich, kalau ich mengikuti kata kerja",
+     "sesudah du, dalam pertanyaan",
+     "sesudah kata kerja modal",
+     "sesudah permintaan",
+     "sesudah orangnya"
+    ]
+   ],
+   "examples": [
+    "Akhir pekan ini akhirnya dia beristirahat.",
+    "Apakah obrolan kalian menyenangkan?",
+    "Silakan duduk, Pak Yilmaz!"
+   ],
+   "checks": [
+    [
+     "Kalimat mana yang benar?",
+     "treffen di posisi 2, lalu wir, lalu uns.",
+     "wir datang sebelum uns.",
+     "Kata kerja harus di posisi 2, langsung sesudah morgen."
+    ],
+    [
+     "Bagian mana yang cocok?",
+     "du … dich.",
+     "dir adalah datif. beeilen memerlukan dich.",
+     "sich untuk er, sie, dan Sie, tetapi kalimat ini memakai du."
+    ],
+    [
+     "Kalimat mana yang benar?",
+     "weil mendorong habe ke akhir, dan mich ada sesudah ich.",
+     "Sesudah weil kata kerja habe harus menjadi kata terakhir.",
+     "Kata kerja dengan mich, dich, sich memakai haben."
+    ]
+   ]
+  },
+  {
+   "title": "Pos 6: tempat tinggal, kantor pemerintah, pekerjaan",
+   "text": "Tata bahasa baru berguna kalau Anda bisa menjalani sehari dengannya. Ini enam kalimat untuk situasi nyata. Bisakah Anda mengucapkannya tanpa melihat? Tutup sisi kanan dan coba.\n\nUntuk setiap telepon atau pesan Anda memerlukan empat langkah yang sama:\n\n1. **Siapa Anda?** Nama, dan nomor tempat tinggal atau nomor pelanggan.\n2. **Ada apa?** Satu kalimat: Die Heizung funktioniert nicht.\n3. **Apa yang Anda inginkan?** Pertanyaan dengan Können Sie …?\n4. **Kapan?** Tawarkan waktu, dan ulangi waktunya di akhir.\n\nDalam pengumuman Anda sering membaca **wird** atau **werden** dengan partisip: Der Aufzug **wird** am Montag **repariert**. Anda hanya perlu memahaminya: seseorang melakukannya, dan tidak penting siapa.\n\nSalah di sini? Kembalilah ke „Eine Wohnung finden“, „Auf dem Amt“, atau „Wenn ich krank bin, rufe ich an“.",
+   "head": [
+    "situasi",
+    "kalimat"
+   ],
+   "tableCells": [
+    [
+     "tempat tinggal: sebelum menandatangani",
+     "tempat tinggal: ada yang rusak",
+     "kantor: janji temu",
+     "kantor: Anda tidak mengerti",
+     "pekerjaan: Anda sakit",
+     "pekerjaan: Anda perlu giliran lain"
+    ],
+    null
+   ],
+   "examples": [
+    "Saya tinggal di lantai dasar, di sebelah kiri.",
+    "Ruang bawah tanahnya akan direnovasi minggu depan.",
+    "Maaf, siapa tadi namanya?"
+   ],
+   "checks": [
+    [
+     "Dengarkan. Apa yang diinginkan perempuan itu?",
+     "die Besichtigung = kunjungan untuk melihat tempat tinggal.",
+     "kündigen mengakhiri kontrak, padahal ia belum punya tempat di sana.",
+     "Ia tidak bicara tentang kunci."
+    ],
+    [
+     "Apa arti pengumuman ini?",
+     "werden … geputzt: seseorang melakukannya, di sini sebuah perusahaan.",
+     "Tidak dikatakan bahwa Anda harus melakukan sesuatu.",
+     "Tidak ada yang dilarang di sini."
+    ],
+    [
+     "Anda ada di kantor pemerintah dan tidak mengerti sebuah kata di formulir. Apa yang Anda tanyakan?",
+     "Anda ingin tahu artinya: was … bedeutet.",
+     "Di sini Anda menanyakan waktu.",
+     "Di sini Anda menanyakan tempat di kertas."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Anda mencari tempat tinggal dan menemukan iklan ini. Baca dan jawab pertanyaannya.",
+   "checks": [
+    [
+     "Berapa total yang Anda bayar setiap bulan?",
+     "Kaltmiete 720 + Nebenkosten 190 = 910 euro, yaitu Warmmiete.",
+     "Ini hanya sewa pokok.",
+     "Ini uang jaminan. Anda membayarnya hanya sekali di awal."
+    ],
+    [
+     "Untuk siapa tempat tinggal ini tidak cocok?",
+     "„Keine Haustiere“: tanpa hewan.",
+     "Iklan tidak mengatakan apa-apa tentang mobil.",
+     "Pemiliknya hanya ingin tahu siapa yang pindah ke sana."
+    ],
+    [
+     "Apa yang harus Anda lakukan sebelum bisa melihat tempatnya?",
+     "„nur mit Termin“",
+     "Jangan bayar uang jaminan sebelum Anda melihat tempatnya dan menandatangani kontrak.",
+     "Anda menandatangani sesudah melihatnya."
+    ]
+   ]
+  },
+  {
+   "task": "Pengumuman ini tergantung di rumah tempat Priya tinggal. Baca kalimat-kalimat di bawah dan putuskan.",
+   "checks": [
+    [
+     "Benar atau salah?",
+     "wird … renoviert: tukang yang melakukannya, bukan penyewa.",
+     "Lihat „Die Handwerker arbeiten täglich“: merekalah yang bekerja."
+    ],
+    [
+     "Benar atau salah?",
+     "„Bitte stellen Sie … nichts auf die Treppe, auch keine Schuhe.“",
+     "Pengumuman itu berbunyi: auch keine Schuhe."
+    ],
+    [
+     "Benar atau salah?",
+     "„Er kann Ihnen auch sagen, wann die Handwerker in Ihrem Stock sind.“",
+     "Ia mengetahuinya untuk setiap lantai. Baca lagi kalimat tentang dia."
+    ]
+   ]
+  },
+  {
+   "task": "Pada pelajaran terakhir sebelum istirahat, Bu Berger membawa teka-teki. Bisakah Anda memecahkannya?",
+   "checks": [
+    [
+     "Apa pekerjaan orang itu sekarang?",
+     "Ia duduk sepanjang hari, selalu di jalan, dan mengantarkan mebel kepada orang.",
+     "Ia juru masak waktu masih muda.",
+     "Ia mengantar mebel. Ia tidak memperbaiki atau membuatnya."
+    ],
+    [
+     "Mengapa para tetangga kadang-kadang kesal?",
+     "„… weil mein Wagen vor ihrer Garage steht.“",
+     "Teks tidak mengatakan apa-apa tentang kebisingan.",
+     "Orang-orang senang ketika ia datang."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Dari A ke B: sein.",
+  "helfen memerlukan datif: meiner Freundin.",
+  "Wohin? Bukunya pindah ke tempat baru: akusatif.",
+  "Sesudah koma kata kerja utama datang dulu, lalu ich.",
+  "Anda bisa menjawab ya atau tidak, jadi ob.",
+  "uns ada sesudah haben, dan partisip di akhir.",
+  "gestern adalah posisi 1, jadi kata kerja datang berikutnya."
+ ],
+ "cloze": {
+  "task": "Diego menulis tentang hari pertamanya bekerja. Setiap celah berasal dari pos yang berbeda. Pilih kata yang tepat.",
+  "why": [
+   "aufstehen memakai sein: ich bin aufgestanden.",
+   "Kata kerja wollte ada di akhir, jadi weil.",
+   "Satu kali di masa lampau: als.",
+   "zeigen: orangnya dalam datif.",
+   "Itu kemarin, dan itu tugasnya: musste.",
+   "Wohin? der Boden → auf den Boden.",
+   "sich ärgern: er … sich."
+  ]
+ },
+ "produce": {
+  "startsTask": "Pertama berbicaralah: jawab pertanyaan-pertanyaan ini tentang diri Anda. Setiap kali ucapkan dua atau tiga kalimat. Lalu lihat contoh jawabannya.",
+  "startsText": [
+   "Hari Sabtu saya membersihkan tempat tinggal saya. Hari Minggu kami pergi ke danau.",
+   "Saya belajar bahasa Jerman karena saya ingin mengikuti pendidikan kejuruan.",
+   "Kalau saya stres, saya pergi berjalan-jalan. Sesudah itu saya merasa baik lagi.",
+   "Waktu kecil saya ingin menjadi pemusik, tetapi saya tidak bisa menyanyi dengan baik.",
+   "Sofanya ada di samping jendela dan TV-nya tergantung di dinding."
+  ],
+  "task": "Sekarang tulis pesan 35 sampai 45 kata kepada pemilik rumah sewa Anda, Pak Keller. Ada sesuatu di tempat tinggal Anda yang tidak berfungsi.",
+  "points": [
+   "Apa masalahnya, dan sejak kapan?",
+   "Apa yang sudah Anda lakukan?",
+   "Apa yang harus dilakukan Pak Keller?",
+   "Kapan Anda ada di rumah?"
+  ],
+  "check": [
+   "Saya sudah menulis sesuatu tentang keempat poin.",
+   "Salam pembuka dan penutupnya resmi, dan saya memakai Sie.",
+   "haben atau sein: saya sudah memeriksa setiap bentuk lampau.",
+   "Sesudah wenn dan weil kata kerja ada di akhir.",
+   "Saya sudah memeriksa kasus sesudah in, an, auf, mit, dan seit."
+  ]
+ },
+ "words": [
+  [
+   "kali (seberapa sering sesuatu terjadi)",
+   "Ini sudah ketiga kalinya!"
+  ],
+  [
+   "lagi, kembali",
+   "Saya sudah sehat lagi."
+  ],
+  [
+   "sendiri (tanpa bantuan)",
+   "Saya membuat kuenya sendiri."
+  ],
+  [
+   "menelepon kembali",
+   "Bisakah saya menelepon Anda kembali nanti?"
+  ],
+  [
+   "kuis",
+   "Kuis kami punya sepuluh pertanyaan."
+  ],
+  [
+   "teka-teki",
+   "Saya tahu jawaban teka-teki itu."
+  ],
+  [
+   "menebak",
+   "Tebak siapa yang tadi ke sini!"
+  ],
+  [
+   "waktu jeda (di tengah pertandingan)",
+   "Saat jeda semua orang pergi ke kios."
+  ],
+  [
+   "pengulangan",
+   "Hari ini kami melakukan pengulangan."
+  ],
+  [
+   "kemajuan",
+   "Bu Berger melihat bahwa saya mengalami kemajuan."
+  ]
+ ],
+ "practice": [
+  [
+   "Berapa sewa dengan semua biaya tambahan? Dengarkan dan pilih.",
+   "warm = dengan biaya tambahan: achthundertzwanzig."
+  ],
+  [
+   "Apa yang akhirnya dilakukan laki-laki itu? Dengarkan dan pilih.",
+   "niemand war da, dan deshalb membawa akibatnya: e-mail."
+  ],
+  [
+   "Kalimat mana yang benar?",
+   "kommen memakai sein, dan sesudah weil habe adalah kata terakhir."
+  ],
+  [
+   "Kalimat mana yang benar?",
+   "schenken memakai haben, dan orangnya dalam datif: ihrem Sohn."
+  ],
+  [
+   "Anda menulis catatan untuk suami atau istri Anda. Kalimat mana yang benar?",
+   "dir: orangnya dalam datif. wohin? → auf den Tisch."
+  ],
+  [
+   "Kalimat mana yang benar?",
+   "Sesudah koma datang kata kerja ruhe, lalu ich, lalu mich."
+  ],
+  [
+   "Pasangkan kedua bagiannya.",
+   "deshalb memerlukan kata kerja berikutnya, aber tidak mengubah apa-apa, ob dan als mendorong kata kerja ke akhir."
+  ],
+  [
+   "Pasangkan kedua bagiannya.",
+   "Wohin? → in den, ins. Wo? → im."
+  ],
+  [
+   "Tulis artikel dalam bentuk yang benar.",
+   "nach + datif (Dativ): die Arbeit → der Arbeit."
+  ],
+  [
+   "Tulis kata kerja dalam Perfekt.",
+   "helfen → geholfen. Orangnya, unserer Nachbarin, dalam datif."
+  ],
+  [
+   "Tulis kata kerja dalam Perfekt.",
+   "gehen → ist gegangen."
+  ],
+  [
+   "Tulis kata kerja dalam bentuk lampau.",
+   "Dalam bentuk lampau: ich musste, tanpa dua titik."
+  ],
+  [
+   "Tulis katanya dalam bentuk yang benar.",
+   "bei + datif: seine → seiner."
+  ],
+  [
+   "Tulis katanya dalam bentuk yang benar.",
+   "gefallen + datif: uns."
+  ],
+  [
+   "Tulis sich dalam bentuk yang benar.",
+   "du … dich. Ia ada langsung sesudah du."
+  ],
+  [
+   "ob, dass, atau wenn? Tulis kata yang benar.",
+   "Pertanyaan ya/tidak di dalam kalimat: ob."
+  ],
+  [
+   "Tulis kata kerja dalam Perfekt.",
+   "Wo? Sudah ada di sana: gehangen. gehängt dipakai untuk: seseorang menggantungnya."
+  ],
+  [
+   "Dengarkan pesannya. Apa yang terjadi hari Rabu?",
+   "wird kontrolliert: seseorang memeriksanya. kontrollieren dan prüfen di sini artinya sama."
+  ],
+  [
+   "Dengarkan dan tulis kata yang kurang.",
+   "schon wieder = lagi, dan Anda tidak senang karenanya."
+  ],
+  [
+   "Dengarkan dan tulis kata yang kurang.",
+   "selbst = tanpa bantuan orang lain."
+  ],
+  [
+   "Ada dua kesalahan dalam kalimat ini. Tulis dengan benar.",
+   "fahren di sini memakai sein, dan itu der Bus → mit dem Bus."
+  ],
+  [
+   "Ada dua kesalahan dalam urutan katanya. Tulis kalimatnya dengan benar.",
+   "war pindah ke akhir bagian weil, dan habe datang langsung sesudah koma."
+  ],
+  [
+   "Ada dua kesalahan dalam kalimat ini. Tulis dengan benar.",
+   "danken + datif: dir. Sesudah weil kata kerja hast di akhir."
+  ],
+  [
+   "Ada dua kesalahan dalam kalimat ini. Tulis dengan benar.",
+   "Kata kerja datang langsung sesudah gestern, dan streiten tidak beraturan: gestritten."
+  ],
+  [
+   "Pakai kata kecil untuk benda dan orangnya.",
+   "das Buch → es, meinem Bruder → ihm. Bendanya datang dulu: es ihm."
+  ],
+  [
+   "Gabungkan kedua kalimat dengan trotzdem.",
+   "trotzdem adalah posisi 1, jadi sind datang berikutnya."
+  ],
+  [
+   "Tanyakan dengan lebih sopan memakai pertanyaan tidak langsung.",
+   "wann tetap, dan kommt pindah ke akhir."
+  ],
+  [
+   "Tulis kalimat tentang kemarin.",
+   "muss → musste, dan mich ada sesudah ich."
+  ],
+  [
+   "Anda menelepon atasan Anda. Kalimat mana yang benar?",
+   "sich krankmelden: ich … mich. Sesudah weil habe di akhir."
+  ],
+  [
+   "Anda ada di balai kota. Pertanyaan mana yang benar?",
+   "sagen + datif: mir. Dalam pertanyaan tidak langsung kata kerja muss di akhir."
+  ],
+  [
+   "Teka-teki. Dengarkan dan tebak.",
+   "Dingin di dalam, ada susu, mentega, dan keju: kulkas."
+  ],
+  [
+   "Susun kata-katanya. Mulai dengan ich: Saya harap kamu menyukai hadiahnya.",
+   "dass, dan gefällt di akhir. dir adalah orang yang menyukainya."
+  ],
+  [
+   "Susun kata-katanya. Mulai dengan wenn: Kalau saya bergegas, saya akan tepat waktu.",
+   "beeile ada di akhir bagian pertama, dan komme datang langsung sesudah koma."
+  ],
+  [
+   "Susun kata-katanya. Mulai dengan wir: Kami menggelar karpet di ruang tamu.",
+   "haben di posisi 2, gelegt di akhir. Wohin? → ins Wohnzimmer."
+  ],
+  [
+   "Ucapkan: Ketika saya datang ke Köln, saya belum bisa bahasa Jerman sama sekali.",
+   ""
+  ],
+  [
+   "Ucapkan: Aku senang bahwa kamu menyukai tempat tinggalnya.",
+   ""
+  ]
+ ]
+}
