@@ -57,3 +57,4 @@ Neutral Latin American Spanish. Give the German term in brackets the first time 
 | Relativsatz, Relativpronomen | oración de relativo (Relativsatz), pronombre relativo | |
 | Genitiv | genitivo (Genitiv) | |
 | Präposition, Wechselpräposition | preposición; preposiciones de dos casos (Wechselpräpositionen) | |
+| comparative, superlative (Komparativ, Superlativ) | comparativo, superlativo | |

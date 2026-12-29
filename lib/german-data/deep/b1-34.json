@@ -288,7 +288,7 @@
      "answer": "Er schreibt der Firma und schickt den Beleg mit."
     },
     {
-     "say": "Guten Tag, hier ist Lindner. Ich habe heute eine Mahnung über 180 Euro von Ihnen bekommen. Die Rechnung ist richtig, aber ich kann im Moment nicht alles auf einmal bezahlen. Wäre es möglich, jeden Monat 60 Euro zu überweisen? Bitte rufen Sie mich zurück.",
+     "say": "Guten Tag, hier ist Seidel. Ich habe heute eine Mahnung über 180 Euro von Ihnen bekommen. Die Rechnung ist richtig, aber ich kann im Moment nicht alles auf einmal bezahlen. Wäre es möglich, jeden Monat 60 Euro zu überweisen? Bitte rufen Sie mich zurück.",
      "options": [
       "in Raten zahlen",
       "weniger bezahlen",
@@ -565,12 +565,12 @@
   {
    "kind": "mail",
    "titleDe": "Eine freundliche Erinnerung",
-   "de": "Rechnung Nr. 2027-0618 vom 3. Mai\n\nSehr geehrter Herr Koval,\nsicher haben Sie es nur vergessen: Für die Reparatur Ihrer Heizung ist noch ein Betrag von 146,50 Euro offen. Bitte überweisen Sie die Summe bis zum 18. Juni auf unser Konto und geben Sie dabei die Nummer der Rechnung an.\nFalls Sie in den letzten Tagen bereits gezahlt haben, betrachten Sie dieses Schreiben bitte als erledigt. Haben Sie Fragen zur Rechnung, oder möchten Sie in Raten zahlen? Rufen Sie uns einfach an: 0221 000063.\nMit freundlichen Grüßen\nHeizungsbau Brandt",
+   "de": "Rechnung Nr. 2027-0618 vom 3. Mai\n\nSehr geehrter Herr Koval,\nsicher haben Sie es nur vergessen: Für die Reparatur Ihrer Waschmaschine ist noch ein Betrag von 146,50 Euro offen. Bitte überweisen Sie die Summe bis zum 18. Juni auf unser Konto und geben Sie dabei die Nummer der Rechnung an.\nFalls Sie in den letzten Tagen bereits gezahlt haben, betrachten Sie dieses Schreiben bitte als erledigt. Haben Sie Fragen zur Rechnung, oder möchten Sie in Raten zahlen? Rufen Sie uns einfach an: 0221 000063.\nMit freundlichen Grüßen\nKundendienst Brandt",
    "checks": [
     {
      "options": [
       "noch einmal zahlen",
-      "die Heizung prüfen lassen",
+      "die Waschmaschine prüfen lassen",
       "nichts"
      ],
      "answer": "nichts"
@@ -628,7 +628,7 @@
   ]
  ],
  "cloze": {
-  "text": "Betreff: Rechnung vom 2. Juni\nSehr geehrte Damen und Herren,\nin der Rechnung, {0} ich gestern erhalten habe, stimmt etwas nicht. Sie berechnen mir 59,80 Euro, {1} in meinem Vertrag nur 29,90 Euro stehen. Vielleicht ist es {2} Versehens doppelt berechnet worden. Ich bitte Sie, die Rechnung {3} prüfen und mir {4} von zwei Wochen eine neue zu schicken. Den richtigen {5} überweise ich dann sofort. Eine Kopie des Vertrags {6} ich bei.\nMit freundlichen Grüßen\nMarek Nowak",
+  "text": "Betreff: Rechnung vom 2. Juni\nSehr geehrte Damen und Herren,\nin der Rechnung, {0} ich gestern erhalten habe, stimmt etwas nicht. Sie berechnen mir 59,80 Euro, {1} in meinem Vertrag nur 29,90 Euro stehen. Vielleicht ist der Monat {2} Fehlers doppelt berechnet worden. Ich bitte Sie, die Rechnung {3} prüfen und mir {4} von zwei Wochen eine neue zu schicken. Den richtigen {5} überweise ich dann sofort. Eine Kopie des Vertrags {6} ich bei.\nMit freundlichen Grüßen\nMarek Nowak",
   "gaps": [
    [
     [
@@ -1020,7 +1020,14 @@
    "Ich möchte mein Geld zurückbekommen.",
    "Ich möchte bitte mein Geld zurückhaben.",
    "Ich möchte bitte mein Geld zurück.",
-   "Ich möchte bitte mein Geld zurückbekommen."
+   "Ich möchte bitte mein Geld zurückbekommen.",
+   "Ich möchte gern mein Geld zurückhaben.",
+   "Ich möchte mein Geld gern zurückhaben.",
+   "Ich möchte Sie bitten, mir mein Geld zurückzugeben.",
+   "Ich möchte, dass Sie mir mein Geld zurückgeben."
+  ],
+  "24": [
+   "binnen"
   ],
   "28": [
    "Ich lasse meinen Computer von einem Techniker reparieren."
@@ -1193,7 +1200,7 @@
   ],
   [
    "hear",
-   "Der Tisch hat einen Kratzer, sonst ist er in Ordnung. – Das tut mir leid. Wir könnten ihn abholen, oder Sie behalten ihn und zahlen 40 Euro weniger. – Dann behalte ich ihn. Den Kratzer sieht man fast nicht.",
+   "Der Tisch hat einen Fleck, sonst ist er in Ordnung. – Das tut mir leid. Wir könnten ihn abholen, oder Sie behalten ihn und zahlen 40 Euro weniger. – Dann behalte ich ihn. Den Fleck sieht man fast nicht.",
    [
     "Er zahlt weniger.",
     "Er bekommt einen neuen Tisch.",

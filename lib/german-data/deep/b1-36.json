@@ -88,7 +88,7 @@
     "rows": [
      [
       "der Bund",
-      "Außenpolitik, Pässe, Autobahnen"
+      "Außenpolitik, Armee, Autobahnen"
      ],
      [
       "das Bundesland",
@@ -149,7 +149,7 @@
      ],
      [
       "die Richter",
-      "sprechen Urteile, nur nach dem Gesetz."
+      "sprechen Urteile nur nach dem Gesetz."
      ]
     ],
     "say": [
@@ -157,7 +157,7 @@
      "Der Bundestag wählt den Bundeskanzler und beschließt Gesetze.",
      "Der Bundeskanzler leitet die Regierung.",
      "Die Bundesversammlung wählt den Bundespräsidenten.",
-     "Die Richter sprechen Urteile, nur nach dem Gesetz."
+     "Die Richter sprechen Urteile nur nach dem Gesetz."
     ]
    },
    "examples": [
@@ -184,7 +184,7 @@
      "answer": "der"
     },
     {
-     "say": "Die Regierung hat heute über eine Reform des Mietgesetzes gesprochen.",
+     "say": "Die Regierung hat heute über eine Reform des Mietrechts gesprochen.",
      "options": [
       "Ein Gesetz soll geändert werden.",
       "Bald wird ein neues Parlament gewählt.",
@@ -245,13 +245,13 @@
      "answer": "Das ist verboten, Frauen sind gleichberechtigt."
     },
     {
-     "show": "Kinder ___ in Deutschland zur Schule gehen.",
+     "show": "Im Grundgesetz steht, dass niemand wegen seiner Herkunft schlechter behandelt ___ .",
      "options": [
-      "müssen",
-      "dürfen",
-      "wollen"
+      "darf werden",
+      "werden darf",
+      "worden darf"
      ],
-     "answer": "müssen"
+     "answer": "werden darf"
     }
    ]
   },
@@ -367,7 +367,7 @@
      "answer": "Es kann für einen Anspruch zu spät sein."
     },
     {
-     "show": "In diesem Büro kann man sich kostenlos ___ .",
+     "show": "Ich möchte mich von einer Anwältin ___ .",
      "options": [
       "beraten",
       "beraten lassen",
@@ -434,7 +434,7 @@
      "answer": "Ich möchte mich einbürgern lassen."
     },
     {
-     "say": "Endlich ist meine Niederlassungserlaubnis da! Ich bin so froh, dass ich nicht jedes zweite Jahr zum Amt muss.",
+     "say": "Endlich ist meine Niederlassungserlaubnis da! Ich bin so froh, dass ich nicht mehr alle zwei Jahre zum Amt muss.",
      "options": [
       "Sie hat jetzt zwei Pässe.",
       "Sie muss ihre Erlaubnis nicht mehr verlängern.",
@@ -473,7 +473,7 @@
    ],
    "checks": [
     {
-     "say": "Rosa hatte 18 Antworten richtig und 15 falsch.",
+     "say": "Dana hatte 18 Antworten richtig und 15 falsch.",
      "options": [
       "Sie hat bestanden.",
       "Sie muss den Test wiederholen.",
@@ -528,7 +528,7 @@
   {
    "kind": "chat",
    "titleDe": "Sitzungen des Stadtrats live im Internet?",
-   "de": "Birgit, 58: Ich arbeite abends und würde gern wissen, warum unser Schwimmbad geschlossen wird. In der Zeitung standen dazu nur drei Sätze. Wenn ich mir die Sitzung am Wochenende ansehen könnte, müsste ich andere nicht danach fragen.\n\nTarek, 31: Die meisten Stadträte machen das neben ihrem Beruf. Vor einer Kamera spricht man anders, und jeder kleine Fehler bleibt für immer im Netz. Die Sitzungen sind doch öffentlich. Wer sich dafür interessiert, kann einfach hingehen.\n\nOlga, 45: Früher habe ich gedacht: Wozu denn das? Dann saß ich selbst ein halbes Jahr im Rollstuhl und konnte zu keiner Versammlung gehen. Was alle betrifft, sollte man auch vom Sofa aus ansehen können.\n\nStefan, 39: Kameras, Technik, Personal: Das kostet jedes Jahr eine große Summe, und am Ende sehen vielleicht zwanzig Leute zu. Mit diesem Geld könnte die Bibliothek auch samstags öffnen.",
+   "de": "Birgit, 58: Ich arbeite abends und würde gern wissen, warum unser Schwimmbad geschlossen wird. In der Zeitung standen dazu nur drei Sätze. Wenn ich mir die Sitzung am Wochenende ansehen könnte, müsste ich andere nicht danach fragen.\n\nTarek, 31: Die meisten Stadträte machen das neben ihrem Beruf. Vor einer Kamera spricht man anders, und jeder kleine Fehler bleibt für immer im Netz. Die Sitzungen sind doch öffentlich. Wer sich dafür interessiert, kann einfach hingehen.\n\nHelga, 45: Früher habe ich gedacht: Wozu denn das? Dann saß ich selbst ein halbes Jahr im Rollstuhl und konnte zu keiner Versammlung gehen. Was alle betrifft, sollte man auch vom Sofa aus ansehen können.\n\nStefan, 39: Kameras, Technik, Personal: Das kostet jedes Jahr eine große Summe, und am Ende sehen vielleicht zwanzig Leute zu. Mit diesem Geld könnte die Bibliothek auch samstags öffnen.",
    "checks": [
     {
      "show": "Birgit",
@@ -547,7 +547,7 @@
      "answer": "nein"
     },
     {
-     "show": "Olga",
+     "show": "Helga",
      "options": [
       "ja",
       "nein"
@@ -624,7 +624,7 @@
      "options": [
       "Das dürfen die Eltern allein entscheiden.",
       "Das geht, wenn das Kind schon lesen kann.",
-      "Das geht, wenn es den Nachbarn nicht stört.",
+      "Das geht, wenn ein Elternteil Lehrer ist.",
       "Das ist normalerweise nicht erlaubt."
      ],
      "answer": "Das ist normalerweise nicht erlaubt."

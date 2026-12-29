@@ -95,7 +95,7 @@
      ],
      [
       "ein Kollege, den man siezt",
-      "Guten Tag, Herr Vogt,",
+      "Guten Tag, Herr Sander,",
       "Viele Grüße / Beste Grüße"
      ],
      [
@@ -109,7 +109,7 @@
    "examples": [
     "Lieber Herr Schmitt, vielen Dank für Ihre schnelle Antwort.",
     "Grüß bitte deine Eltern von mir!",
-    "Liebe Tante Olga, wir haben dein Paket erhalten."
+    "Liebe Tante Vera, wir haben dein Paket erhalten."
    ],
    "checks": [
     {
@@ -233,14 +233,15 @@
     },
     {
      "options": [
-      "behalten",
-      "bekommen",
-      "geschickt"
+      "Schicken Sie bitte einige Papiere so bald wie möglich.",
+      "Schicken Sie bitte alle Papiere noch einmal.",
+      "Geben Sie bitte alle Papiere zurück, die Sie erhalten haben."
      ],
-     "answer": "bekommen"
+     "answer": "Schicken Sie bitte alle Papiere noch einmal.",
+     "show": "Senden Sie uns bitte nochmals sämtliche Unterlagen."
     },
     {
-     "say": "Guten Tag, Frau Nair, hier Vogt. Ich rufe wegen der Broschüre an. Ihre E-Mail ist angekommen, aber der Anhang fehlt. Könnten Sie mir die Datei nochmals senden? Am besten noch vor Mittag. Danke!",
+     "say": "Guten Tag, Frau Nair, hier Sander. Ich rufe wegen der Broschüre an. Ihre E-Mail ist angekommen, aber der Anhang fehlt. Könnten Sie mir die Datei nochmals senden? Am besten noch vor Mittag. Danke!",
      "options": [
       "Sie soll die Broschüre abholen.",
       "Sie soll mittags zurückrufen.",
@@ -628,7 +629,7 @@
   ]
  ],
  "cloze": {
-  "text": "Liebe Frau Aksoy,\nvielen Dank für {0} Karte! Ich habe mich sehr darüber gefreut, {1} Sie an mich gedacht haben. Die Prüfung ist gut gelaufen, und nächste Woche {2} ich das Zeugnis. {3} haben Sie mir im Winter so viel geholfen, dass ich mich gern bei Ihnen bedanken würde. Haben Sie Lust, am Sonntag zum Kaffee zu kommen? Ich könnte meinen besten Kuchen backen, {4} Sie noch gar nicht kennen. {5} habe ich noch Ihr Wörterbuch. Das gebe ich Ihnen dann zurück. Falls Sie am Sonntag schon eine {6} haben, passt es mir auch am Samstag.\nHerzliche Grüße\nAmina Haddad",
+  "text": "Liebe Frau Stein,\nvielen Dank für {0} Karte! Ich habe mich sehr darüber gefreut, {1} Sie an mich gedacht haben. Die Prüfung ist gut gelaufen, und nächste Woche {2} ich das Zeugnis. {3} haben Sie mir im Winter so viel geholfen, dass ich mich gern bei Ihnen bedanken würde. Haben Sie Lust, am Sonntag zum Kaffee zu kommen? Ich könnte meinen besten Kuchen backen, {4} Sie noch gar nicht kennen. {5} habe ich noch Ihr Wörterbuch. Das gebe ich Ihnen dann zurück. Falls Sie am Sonntag schon eine {6} haben, passt es mir auch am Samstag.\nHerzliche Grüße\nAmina Haddad",
   "gaps": [
    [
     [
@@ -713,7 +714,7 @@
     "Am Sonntag war ich in Bonn."
    ]
   ],
-  "model": "Liebe Leila,\nschade, dass du arbeiten musstest! Am Samstag sind Arjun und ich mit dem Zug nach Münster gefahren. Dort haben wir Fahrräder geliehen und die ganze Altstadt angesehen. Abends waren wir in einem kleinen Restaurant direkt am Kanal.\nAm besten hat mir der Markt gefallen, weil man dort so viele Sachen probieren konnte. Außerdem waren die Leute sehr freundlich. Nur das Wetter war leider nicht so toll.\nHast du am 20. Juni frei? Wir könnten zusammen nach Aachen fahren. Übrigens habe ich dir Käse mitgebracht!\nMelde dich bald!\nLiebe Grüße\nPriya"
+  "model": "Liebe Ines,\nschade, dass du arbeiten musstest! Am Samstag sind Arjun und ich mit dem Zug nach Münster gefahren. Dort haben wir Fahrräder geliehen und die ganze Altstadt angesehen. Abends waren wir in einem kleinen Restaurant direkt am Kanal.\nAm besten hat mir der Markt gefallen, weil man dort so viele Sachen probieren konnte. Außerdem waren die Leute sehr freundlich. Nur das Wetter war leider nicht so toll.\nHast du am 20. Juni frei? Wir könnten zusammen nach Aachen fahren. Übrigens habe ich dir Käse mitgebracht!\nMelde dich bald!\nLiebe Grüße\nPriya"
  },
  "words": [
   [
@@ -956,6 +957,9 @@
   ]
  ],
  "also": {
+  "8": [
+   "zu der"
+  ],
   "16": [
    "Könnten Sie mir die Broschüre bitte schicken?",
    "Könnten Sie mir die Broschüre schicken?",
