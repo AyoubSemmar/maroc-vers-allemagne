@@ -1,0 +1,701 @@
+{
+ "title": "Que horas são? — Wie spät ist es?",
+ "intro": "Consultas, turnos, ônibus e cursos: errar o horário custa mais caro do que errar uma terminação. O alemão tem dois jeitos de dizer o mesmo horário: um no rádio e na estação, outro entre as pessoas. Você aprende os dois lado a lado. Depois você marca um horário e remarca para outro dia.",
+ "goals": [
+  "perguntar e responder que horas são",
+  "entender 14:30 dos dois jeitos: **vierzehn Uhr dreißig** e **halb drei**",
+  "usar **um, am, im** e **in der Nacht**",
+  "dizer quanto tempo algo dura e quando começa",
+  "marcar um horário e remarcar"
+ ],
+ "dialogue": {
+  "scene": "Oleh liga para o consultório. Um consultório (Praxis) é o lugar onde um médico trabalha. Primeiro ouça e responda às perguntas. Depois leia o texto e procure os horários.",
+  "lines": [
+   "Consultório do doutor Lang, bom dia.",
+   "Bom dia, meu nome é Koval. Preciso marcar uma consulta.",
+   "Pode ser na segunda às oito e meia?",
+   "Não, infelizmente não. De manhã eu trabalho. Pode ser também à tarde?",
+   "Um momento, por favor. Sim, na quarta às três e quinze.",
+   "Na quarta às quinze e quinze. Sim, pode ser. Quanto tempo dura a consulta?",
+   "Mais ou menos vinte minutos. O senhor tem mais alguma pergunta?",
+   "Não, muito obrigado. Até logo!"
+  ],
+  "checks": [
+   [
+    "Quando é a consulta?",
+    "Viertel nach drei à tarde é 15:15. Oleh repete o horário do outro jeito.",
+    "Essa foi a primeira ideia, mas nessa hora Oleh está no trabalho.",
+    "14:45 é Viertel vor drei. A mulher diz Viertel nach drei."
+   ],
+   [
+    "Por que segunda às 8:30 não dá para Oleh?",
+    "Ele diz: „Am Vormittag arbeite ich.“",
+    "Ele pede um horário à tarde.",
+    "Ele não fala nada sobre outra cidade."
+   ],
+   [
+    "Quanto tempo dura a consulta?",
+    "Ela diz: „Circa zwanzig Minuten.“",
+    "15 é uma parte do horário 15:15.",
+    "zwölf e zwanzig começam com zw-, mas ela diz zwanzig."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Perguntar as horas",
+   "text": "Há duas perguntas, e as duas querem dizer a mesma coisa:\n\n• **Wie spät ist es?**\n• **Wie viel Uhr ist es?**\n\nA resposta começa com **Es ist** …, e na hora cheia você acrescenta **Uhr**: Es ist drei Uhr. Na conversa, você pode deixar Uhr de fora: Es ist drei.\n\nCuidado com o número um: **ein Uhr**, mas sem Uhr você diz **eins**.\n\nHá duas palavras que os alunos confundem:\n\n• **Uhr** é a hora no relógio: um acht **Uhr** = às 8:00. Aqui ela não tem plural.\n• **die Stunde** é o tempo de 60 minutos: Wir warten acht **Stunden**.\n\ndie Uhr também é o objeto na parede ou no seu braço (o relógio). Só esse tem plural: zwei Uhren.\n\nCom um desconhecido, comece com Entschuldigung.",
+   "note": "Em português, “hora” serve para o relógio (às 8 horas) e para a duração (8 horas de espera). O alemão usa duas palavras: **acht Uhr** e **acht Stunden**.",
+   "head": [
+    "relógio",
+    "com Uhr",
+    "sem Uhr"
+   ],
+   "examples": [
+    "Com licença, que horas são?",
+    "Que horas são?",
+    "Já são cinco horas.",
+    "Estamos esperando há uma hora."
+   ],
+   "checks": [
+    [
+     "Você quer saber as horas. Qual pergunta está certa?",
+     "Wie spät …? é a pergunta fixa.",
+     "A palavra da pergunta é wie, e não was.",
+     "A outra pergunta é Wie viel Uhr …? Stunde é o tempo de 60 minutos."
+    ],
+    [
+     "Como se diz este horário?",
+     "Antes de Uhr se usa ein.",
+     "eins aparece sozinho: Es ist eins.",
+     "eine Uhr é o relógio na parede."
+    ],
+    [
+     "Qual palavra completa a frase?",
+     "Você diz quanto tempo: acht Stunden.",
+     "acht Uhr é um horário no relógio: 8:00.",
+     "Uhren são os relógios, na parede ou no braço."
+    ]
+   ]
+  },
+  {
+   "title": "O horário oficial",
+   "text": "Você ouve este horário na estação e no rádio, e muitas vezes em repartições e no consultório. É só ler da esquerda para a direita:\n\n**hora + Uhr + minutos**\n\n8:05 → acht **Uhr** fünf\n10:30 → zehn **Uhr** dreißig\n\nVocê não diz a palavra Minuten.\n\nAqui o dia tem **24 horas**. Depois de zwölf vêm dreizehn, vierzehn, fünfzehn … até dreiundzwanzig. Se no seu país se conta só até doze, tire 12: 17 Uhr – 12 = 5 da tarde.\n\nDepois de 23:59 vem **null Uhr**.\n\nNum texto você vê 15:15 Uhr ou 15.15 Uhr. Na escrita, a palavra Uhr fica no fim, mas **na fala ela fica no meio**: fünfzehn Uhr fünfzehn.\n\nEste jeito é sempre claro. Se você não se sentir seguro ao telefone, use este.",
+   "head": [
+    "relógio",
+    "você diz"
+   ],
+   "examples": [
+    "São nove e quarenta.",
+    "O ônibus chega às 17:12.",
+    "O filme começa às 20:15."
+   ],
+   "checks": [
+    [
+     "Como se diz este horário no jeito oficial?",
+     "Hora, Uhr, minutos.",
+     "Uhr fica entre a hora e os minutos.",
+     "Primeiro vem a hora, depois os minutos."
+    ],
+    [
+     "Que horas são?",
+     "5 + 12 = 17.",
+     "15:00 são três horas da tarde.",
+     "19:00 são sete horas da noite."
+    ],
+    [
+     "Ouça. Qual horário você ouve?",
+     "achtzehn Uhr fünfzig: 18 e 50.",
+     "18:15 é achtzehn Uhr fünfzehn. Ouça até o fim: -zig é 50, -zehn é 15.",
+     "8:50 é acht Uhr fünfzig. Aqui você ouve achtzehn."
+    ]
+   ]
+  },
+  {
+   "title": "O horário do dia a dia: Viertel e halb",
+   "text": "Amigos, colegas e vizinhos geralmente dizem as horas de outro jeito. Aqui se conta só até doze, e há três palavras importantes:\n\n• **Viertel nach zehn** = 15 minutos depois das dez\n• **halb elf** = 10:30\n• **Viertel vor elf** = 15 minutos antes das onze\n\n**halb** pede atenção. O alemão olha para a hora que vem. Às 10:30, metade do caminho até as onze já passou, por isso é halb **elf**. Não diga a hora que já passou. Pense: qual é a próxima?\n\n1:30 → halb **zwei**\n7:30 → halb **acht**\n12:30 → halb **eins**\n\nCom Viertel e halb não se diz Uhr. Se não ficar claro em que parte do dia é, acrescente: um halb drei am Nachmittag.\n\nNo sul e no leste da Alemanha, você pode ouvir **viertel elf** para 10:15 e **drei viertel elf** para 10:45. Você não precisa falar assim. Se ouvir, pergunte de novo.",
+   "note": "Em português se diz “dez e meia”: a hora que passou mais a metade. **halb elf** também é 10:30, mas cita a hora que vem. Não entenda como 11:30.",
+   "head": [
+    "relógio",
+    "oficial",
+    "dia a dia"
+   ],
+   "examples": [
+    "São sete e quinze.",
+    "Comemos ao meio-dia e meia.",
+    "O curso termina às quinze para as quatro."
+   ],
+   "checks": [
+    [
+     "Como se diz este horário no dia a dia?",
+     "Metade do caminho até as três: halb drei.",
+     "O alemão diz a hora que vem. halb zwei é 1:30.",
+     "halb fica antes da hora."
+    ],
+    [
+     "Ouça. Qual horário você ouve?",
+     "halb acht: a próxima hora é oito, então é 7:30.",
+     "8:30 é halb neun.",
+     "8:15 é Viertel nach acht."
+    ],
+    [
+     "Como se diz este horário no dia a dia?",
+     "15 minutos antes das seis.",
+     "Viertel nach fünf é 5:15.",
+     "Viertel vor fünf é 4:45."
+    ]
+   ]
+  },
+  {
+   "title": "Cinco, dez e vinte minutos",
+   "text": "Para os outros minutos, use as mesmas palavrinhas: **nach** (depois) e **vor** (antes).\n\n• 10:05, 10:10, 10:20 → fünf, zehn, zwanzig **nach** zehn\n• 10:40, 10:50, 10:55 → zwanzig, zehn, fünf **vor** elf\n\nPerto da meia hora, as pessoas olham para **halb**:\n\n• 10:25 → fünf **vor halb** elf (cinco minutos antes de 10:30)\n• 10:35 → fünf **nach halb** elf (cinco minutos depois de 10:30)\n\nPara 10:20, algumas pessoas dizem zehn vor halb elf, e para 10:40, zehn nach halb elf. Os dois jeitos estão certos.\n\nPara entender um horário assim, faça em dois passos. Primeiro pegue o halb: halb elf = 10:30. Depois ande cinco minutos para trás ou para a frente.\n\nOuça cada linha da tabela. Primeiro vem o horário oficial, depois o do dia a dia.",
+   "head": [
+    "relógio",
+    "oficial",
+    "dia a dia"
+   ],
+   "examples": [
+    "São dez para as oito.",
+    "O ônibus chega às 8:35.",
+    "Às quatro e vinte eu tenho intervalo."
+   ],
+   "checks": [
+    [
+     "Ouça. Qual horário você ouve?",
+     "fünf vor halb drei: halb drei é 2:30. Cinco minutos antes disso é 2:25.",
+     "2:35 é fünf nach halb drei.",
+     "3:25 é fünf vor halb vier."
+    ],
+    [
+     "Como se diz este horário no dia a dia?",
+     "Dez minutos antes das sete.",
+     "zehn nach sieben é 7:10.",
+     "zehn vor sechs é 5:50."
+    ]
+   ]
+  },
+  {
+   "title": "um, am, im: quando?",
+   "text": "A pergunta é **Wann?** A palavrinha da resposta depende do que vem depois:\n\n• **um** + hora do relógio: um neun, um halb zehn\n• **am** + dia: am Montag, am Wochenende\n• **am** + parte do dia: am Morgen, am Abend\n• **im** + estação do ano: im Sommer\n\nUma parte do dia é diferente: **in der Nacht**. O motivo é o artigo: todos os dias e todas as outras partes do dia são palavras com der, mas é **die** Nacht.\n\nAntes de heute, morgen e gestern não vai nenhuma palavrinha: Heute lerne ich. Você pode acrescentar a parte do dia: **heute Abend**, **morgen Nachmittag**.\n\nDuas palavras que parecem iguais:\n• **der Morgen** (com letra maiúscula) é a primeira parte do dia: a manhã.\n• **morgen** (com letra minúscula) é o dia depois de hoje: amanhã.\n\nAmanhã de manhã é **morgen früh**.\n\n**Samstag** e **Sonnabend** são o mesmo dia. No norte e no leste, as pessoas dizem Sonnabend.",
+   "head": [
+    "palavra",
+    "com",
+    "usa-se para"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "a hora do relógio",
+     "um dia, o fim de semana",
+     "uma parte do dia",
+     "só a noite",
+     "uma estação do ano"
+    ]
+   ],
+   "examples": [
+    "Na segunda eu tenho um horário marcado.",
+    "O curso começa às nove.",
+    "Jonas trabalha à noite.",
+    "No verão fazemos muito churrasco."
+   ],
+   "checks": [
+    [
+     "Qual palavra completa a frase?",
+     "Freitag é um dia: am.",
+     "um é para a hora do relógio.",
+     "im é para uma estação do ano."
+    ],
+    [
+     "Quais palavras completam a frase?",
+     "die Nacht: in der Nacht.",
+     "am é para as outras partes do dia.",
+     "im é para uma estação do ano."
+    ],
+    [
+     "Qual palavra completa a frase?",
+     "der Herbst é uma estação do ano: im.",
+     "am é para um dia ou uma parte do dia.",
+     "um é para a hora do relógio."
+    ]
+   ]
+  },
+  {
+   "title": "De quando até quando? Quanto tempo?",
+   "text": "Com estas palavras você diz onde um período começa ou termina:\n\n• **von … bis**: começo e fim. von acht bis zwölf Uhr\n• **ab**: só o começo. Depois disso, continua.\n• **bis**: só o fim.\n• **gegen**: sem exatidão. gegen acht pode ser cinco para as oito ou oito e dez.\n\nElas servem para a hora do relógio e para os dias: **von** Montag **bis** Freitag, **ab** Dienstag. Na escrita, muitas vezes se vê um traço: 8–12 Uhr. Leia como **von acht bis zwölf Uhr**.\n\nPara a duração, pergunte **Wie lange …?** O verbo é **dauern**: Der Film dauert zwei Stunden.\n\nCom **beginnen** e **enden** você diz um momento, por exemplo uma hora ou um dia: Der Kurs beginnt um neun und endet um zwölf.\n\nOu seja: Wann? pergunta por um momento, e Wie lange? pergunta por horas ou minutos.",
+   "head": [
+    "palavra",
+    "exemplo",
+    "significado"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "começo e fim",
+     "primeiro e último dia",
+     "a partir desse momento",
+     "até esse momento, depois não",
+     "por volta desse horário"
+    ]
+   ],
+   "examples": [
+    "O intervalo dura dez minutos.",
+    "Quanto tempo dura o filme?",
+    "Tenho tempo da uma às duas.",
+    "A partir de segunda vou trabalhar num hotel."
+   ],
+   "checks": [
+    [
+     "Qual palavra completa a frase?",
+     "von … bis: começo e fim.",
+     "ab indica só o começo. Depois de von você precisa de bis.",
+     "um indica um único momento."
+    ],
+    [
+     "Você trabalha de manhã. Quando você está livre?",
+     "ab: a partir das 14:00.",
+     "Bis 14 Uhr quer dizer: você está livre antes das 14:00, mas nessa hora está no trabalho.",
+     "im é para uma estação do ano, não para a hora."
+    ],
+    [
+     "Qual resposta combina?",
+     "Wie lange? pergunta por horas ou minutos.",
+     "Isto responde à pergunta Wann?",
+     "Isto diz a partir de quando, não quanto tempo."
+    ]
+   ]
+  },
+  {
+   "title": "Primeiro o tempo, depois o verbo",
+   "text": "Você pode pôr o tempo no começo da frase. Soa natural, e os alemães fazem isso o tempo todo quando falam do seu dia.\n\nLembre-se da regra: **o verbo fica na posição 2**. O tempo é uma só posição, mesmo que tenha várias palavras. Por isso a pessoa passa para depois do verbo:\n\n• **Ich** habe am Montag einen Termin.\n• Am Montag habe **ich** einen Termin.\n\nAm Montag um neun também é uma só posição: Am Montag um neun **habe ich** einen Termin.\n\nDentro do tempo, a ordem normalmente vai do maior para o menor: primeiro o dia, depois a parte do dia, depois a hora: **am Montag um neun Uhr**, morgen Abend um acht.\n\nDepois do tempo no começo **não se põe vírgula**.\n\nUm dia e uma parte do dia podem formar uma só palavra: am Montagabend, am Samstagvormittag.",
+   "note": "Em português se diz “Amanhã eu trabalho”, com a pessoa antes do verbo. Em alemão o verbo tem de ficar em segundo lugar: **Morgen arbeite ich**.",
+   "head": [
+    "posição 1",
+    "verbo",
+    "o resto"
+   ],
+   "examples": [
+    "De manhã eu tomo café.",
+    "Às sete e meia chega o ônibus.",
+    "No sábado à noite vamos ao cinema.",
+    "Hoje à noite não tenho tempo."
+   ],
+   "checks": [
+    [
+     "Qual frase está certa?",
+     "O tempo é a posição 1, o verbo é a posição 2, depois vem a pessoa.",
+     "O verbo arbeitet tem de vir logo depois de Am Dienstag.",
+     "O verbo arbeitet tem de estar na posição 2."
+    ],
+    [
+     "Quais palavras completam a frase?",
+     "Primeiro o dia com am, depois a hora com um.",
+     "Um dia precisa de am, e o dia vem primeiro.",
+     "am e um estão no lugar errado: am Freitag, um zehn Uhr."
+    ]
+   ]
+  },
+  {
+   "title": "Marcar e remarcar um horário",
+   "text": "**Der Termin** é um horário marcado com um médico, numa repartição, com o dono do imóvel ou no trabalho. Com amigos, você pergunta simplesmente: Hast du am Samstag Zeit?\n\nA expressão mais útil é **Geht es …?** Ela pergunta se um horário é bom para a outra pessoa: Geht es am Dienstag um zehn? As respostas são **Ja, das geht** e **Nein, das geht leider nicht**.\n\nUma boa conversa tem quatro passos:\n\n1. Diga o que você precisa: Ich brauche einen Termin.\n2. Peça um dia e uma hora.\n3. Se não der, diga outro horário: Geht es **auch** am Mittwoch?\n4. Repita o dia e a hora. Assim os dois sabem que está certo.\n\nSe você precisar mudar um horário marcado, diga: Ich möchte den Termin **verschieben**.\n\n**pünktlich** quer dizer na hora certa. Num consultório, numa repartição e no trabalho, poucos minutos já são **zu spät**. Ligue e diga: Ich komme zehn Minuten später.",
+   "head": [
+    "frase",
+    "significado"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Preciso marcar um horário.",
+     "Você tem tempo na terça?",
+     "Pode ser na terça às dez?",
+     "Sim, pode ser.",
+     "Não, infelizmente não dá.",
+     "Pode ser também mais tarde?",
+     "Eu gostaria de remarcar o horário.",
+     "Desculpe, estou atrasado."
+    ]
+   ],
+   "examples": [
+    "Quinta também serve?",
+    "Infelizmente não tenho tempo na sexta.",
+    "Vou chegar dez minutos mais tarde.",
+    "A consulta é às nove. Por favor, seja pontual!"
+   ],
+   "checks": [
+    [
+     "Qual resposta combina?",
+     "Você diz não de forma educada e propõe outro dia.",
+     "Primeiro sim e depois falta de tempo: isso não combina.",
+     "pünktlich diz que você chega na hora certa. Aqui não serve como resposta."
+    ],
+    [
+     "Você tem um horário marcado, mas precisa de outro dia. O que você diz?",
+     "verschieben: o horário marcado muda para outra hora.",
+     "Isto quer dizer que você não quer horário nenhum.",
+     "Isto só diz quanto tempo dura."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Você vê esta placa na padaria. „geschlossen“ quer dizer que ninguém pode entrar para comprar nada. A frase está certa (richtig) ou errada (falsch)?",
+   "checks": [
+    [
+     "Certo ou errado?",
+     "No sábado a loja abre só até as 13:00.",
+     "Veja Samstag: 7:00–13:00 Uhr. 15 Uhr é mais tarde."
+    ],
+    [
+     "Certo ou errado?",
+     "A padaria abre às 6:30, e isso é halb sieben. halb sechs da manhã é 5:30.",
+     "halb sechs da manhã é 5:30. Nessa hora a padaria ainda não está aberta."
+    ]
+   ]
+  },
+  {
+   "task": "Jonas e Amina trocam mensagens. Leia o chat e responda às perguntas.",
+   "checks": [
+    [
+     "Quando começa o filme que eles vão ver juntos?",
+     "No sábado às Viertel vor acht, ou seja, 19:45.",
+     "20:15 é Viertel nach acht. Jonas escreve Viertel vor acht.",
+     "Na sexta Amina trabalha até as nove."
+    ],
+    [
+     "Quanto tempo antes do filme Amina chega ao cinema?",
+     "Ela chega às halb acht (19:30), e o filme começa às 19:45.",
+     "30 minutos é o tempo entre halb acht e acht, mas no sábado o filme começa antes.",
+     "De 19:30 a 19:45 não é tanto tempo."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "halb cita a hora que vem: 10:30 é halb **elf**.",
+  "Antes de Uhr se diz ein, não eins.",
+  "Um dia precisa de **am**. im é para uma estação do ano.",
+  "A hora do relógio precisa de **um**.",
+  "O verbo fica na posição 2, logo depois do tempo.",
+  "Quanto tempo? Em horas: **Stunden**. Uhr é só para o relógio.",
+  "die Nacht: **in der** Nacht."
+ ],
+ "cloze": {
+  "task": "Priya escreve para a amiga Maryna sobre o curso de alemão. Escolha as palavras certas.",
+  "why": [
+   "Montag é um dia: am.",
+   "neun Uhr é a hora do relógio: um.",
+   "von neun bis Viertel nach zwölf: começo e fim.",
+   "O tempo está na posição 1, então vem o verbo e depois wir.",
+   "Uma parte do dia: am.",
+   "Uma estação do ano: im."
+  ]
+ },
+ "produce": {
+  "startsTask": "Respostas curtas para a prova oral e para o telefone. Diga-as em voz alta com os seus próprios horários. Depois veja uma resposta possível.",
+  "startsText": [
+   "São quinze para as oito.",
+   "Meu curso começa às oito e meia.",
+   "Na quinta a partir das 3 da tarde.",
+   "No fim de semana eu gosto de cozinhar.",
+   "Não, infelizmente não dá. Pode ser na terça?"
+  ],
+  "task": "Você tem um horário marcado com o dono do seu apartamento, Herr Keller, na segunda às 10. Você não pode ir. Escreva uma mensagem para ele (30 a 45 palavras). Comece com „Guten Tag, Herr Keller,“ e termine com „Viele Grüße“ e o seu nome.",
+  "points": [
+   "Qual é o horário marcado, e que ele não dá",
+   "Por quê: o que você vai fazer nessa hora?",
+   "Dois outros horários que servem para você"
+  ],
+  "check": [
+   "Os dias levam am, a hora leva um.",
+   "Usei ab, bis ou von … bis.",
+   "Depois de um tempo no começo vem o verbo.",
+   "A mensagem tem começo e fim."
+  ]
+ },
+ "words": [
+  [
+   "tempo",
+   "Você tem tempo amanhã?"
+  ],
+  [
+   "hora (60 minutos)",
+   "Uma hora tem 60 minutos."
+  ],
+  [
+   "minuto",
+   "Preciso de mais cinco minutos."
+  ],
+  [
+   "segundo",
+   "Um minuto tem 60 segundos."
+  ],
+  [
+   "semana",
+   "Uma semana tem sete dias."
+  ],
+  [
+   "dia da semana",
+   "Segunda-feira é um dia da semana."
+  ],
+  [
+   "segunda-feira",
+   "Na segunda estudamos alemão."
+  ],
+  [
+   "terça-feira",
+   "A consulta é na terça."
+  ],
+  [
+   "quarta-feira",
+   "Na quarta eu tenho tempo."
+  ],
+  [
+   "quinta-feira",
+   "Você vem na quinta?"
+  ],
+  [
+   "sexta-feira",
+   "Na sexta vamos ao cinema."
+  ],
+  [
+   "sábado",
+   "No sábado eu compro verduras."
+  ],
+  [
+   "sábado (no norte e no leste)",
+   "No sábado vamos dançar."
+  ],
+  [
+   "domingo",
+   "No domingo ficamos em casa."
+  ],
+  [
+   "manhã (até umas 10 horas)",
+   "De manhã eu leio o jornal."
+  ],
+  [
+   "manhã (das 9 às 12, mais ou menos)",
+   "De manhã estou no escritório."
+  ],
+  [
+   "meio-dia",
+   "Ao meio-dia comemos juntos."
+  ],
+  [
+   "tarde",
+   "À tarde as crianças brincam."
+  ],
+  [
+   "noite (começo da noite)",
+   "À noite eu gosto de ver filmes."
+  ],
+  [
+   "cedo",
+   "Ainda é muito cedo."
+  ],
+  [
+   "tarde (hora avançada)",
+   "É tarde, e estou cansado."
+  ],
+  [
+   "mais cedo",
+   "Amanhã o curso começa mais cedo."
+  ],
+  [
+   "mais tarde",
+   "Arjun vem mais tarde hoje."
+  ],
+  [
+   "pontual",
+   "O ônibus é pontual."
+  ],
+  [
+   "horário marcado, consulta",
+   "A consulta é às dez horas."
+  ],
+  [
+   "remarcar um horário",
+   "Eu gostaria de remarcar o meu horário."
+  ],
+  [
+   "durar",
+   "O filme dura duas horas."
+  ],
+  [
+   "começar",
+   "Quando começa o curso?"
+  ],
+  [
+   "terminar",
+   "O curso termina ao meio-dia."
+  ],
+  [
+   "fim",
+   "O fim é engraçado."
+  ],
+  [
+   "primavera",
+   "A primavera é bonita."
+  ],
+  [
+   "primavera (outra palavra)",
+   "Vamos nos casar na primavera."
+  ],
+  [
+   "verão",
+   "No verão eu gosto de nadar."
+  ],
+  [
+   "outono",
+   "No outono escurece cedo."
+  ],
+  [
+   "inverno",
+   "O inverno é longo."
+  ],
+  [
+   "ontem",
+   "O jornal é de ontem."
+  ],
+  [
+   "próximo",
+   "A próxima consulta é na segunda."
+  ],
+  [
+   "último",
+   "O último ônibus passa às onze."
+  ]
+ ],
+ "practice": [
+  [
+   "Ouça. Que horas são?",
+   "zehn Uhr dreißig: hora, Uhr, minutos."
+  ],
+  [
+   "Ouça. Que horas são?",
+   "halb sieben: a próxima hora é sete, então 6:30."
+  ],
+  [
+   "Ouça. Que horas são?",
+   "Viertel vor neun: 15 minutos antes das nove."
+  ],
+  [
+   "São 4:30. O que você diz?",
+   "A próxima hora é cinco: halb fünf."
+  ],
+  [
+   "Ligue os horários.",
+   "Para 7:25 e 7:35, parta de halb acht (7:30)."
+  ],
+  [
+   "Horário do dia a dia. Escreva a palavra que falta.",
+   "15 minutos antes das dez: vor."
+  ],
+  [
+   "Horário do dia a dia. Escreva a palavra que falta.",
+   "Dez minutos depois das quatro: nach."
+  ],
+  [
+   "Horário do dia a dia. Escreva a palavra que falta.",
+   "11:30 é halb zwölf. 11:25 é cinco minutos antes disso."
+  ],
+  [
+   "Diga a hora como os amigos dizem. Escreva a frase por extenso.",
+   "14:30 são 2:30 da tarde. A próxima hora é três."
+  ],
+  [
+   "Diga o horário oficial. Escreva a frase por extenso.",
+   "Hora, Uhr, minutos: zwanzig Uhr fünfzehn."
+  ],
+  [
+   "Ouça. Quando começa o filme?",
+   "20 minutos antes das oito da noite: 19:40."
+  ],
+  [
+   "Escreva um, am ou im.",
+   "A hora do relógio: um."
+  ],
+  [
+   "Escreva um, am ou im.",
+   "Um dia: am."
+  ],
+  [
+   "Escreva um, am ou im.",
+   "Uma estação do ano: im."
+  ],
+  [
+   "Escreva a palavra que falta.",
+   "die Nacht → in der Nacht."
+  ],
+  [
+   "Escreva a palavra que falta.",
+   "von … bis: começo e fim."
+  ],
+  [
+   "Qual frase está certa?",
+   "O verbo fica na posição 2, logo depois do tempo."
+  ],
+  [
+   "Coloque as palavras em ordem: Às sete horas começa o trabalho.",
+   "Tempo, verbo, pessoa ou coisa."
+  ],
+  [
+   "Coloque as palavras em ordem: Você (forma de cortesia: Sie) tem tempo na quinta às dez?",
+   "Primeiro o verbo. Depois o dia, depois a hora."
+  ],
+  [
+   "Ouça a mensagem. Quando é a sua consulta?",
+   "Donnerstag, e Viertel nach zwei é 14:15."
+  ],
+  [
+   "Ouça. Em qual destes horários você pode encontrar a pessoa?",
+   "ab sechzehn Uhr: a partir das 16:00. 17:00 é mais tarde que isso."
+  ],
+  [
+   "Sexta de manhã não dá. Você pede outro horário. Qual frase está certa?",
+   "Geht es …? e Freitagabend com am."
+  ],
+  [
+   "Você chega dez minutos depois do começo. O que você diz?",
+   "sein + zu spät."
+  ],
+  [
+   "Ouça e escreva a palavra que falta.",
+   "Quanto tempo? sechs Stunden."
+  ],
+  [
+   "Escreva a palavra que falta.",
+   "60 minutos são eine Stunde."
+  ],
+  [
+   "Comece com o tempo. Escreva a frase inteira.",
+   "A pessoa passa para depois do verbo."
+  ],
+  [
+   "Responda com o horário do dia a dia. Escreva a frase inteira por extenso.",
+   "12:30 é halb eins, e a hora precisa de um."
+  ],
+  [
+   "Coloque as palavras em ordem: Não gosto de trabalhar à noite.",
+   "nicht fica logo antes de gern. am Abend pode ficar antes de nicht ou no fim."
+  ],
+  [
+   "Escreva mein com a terminação certa.",
+   "treffen + der Bruder: meinen."
+  ],
+  [
+   "Escreva o verbo na forma certa.",
+   "essen muda: er isst."
+  ],
+  [
+   "Diga: Preciso de um horário à tarde.",
+   ""
+  ],
+  [
+   "Diga: Na segunda, infelizmente, não tenho tempo.",
+   ""
+  ]
+ ]
+}
