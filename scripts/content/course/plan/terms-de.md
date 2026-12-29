@@ -76,3 +76,4 @@ Beim ersten Mal steht der Name mit einer kurzen Erklärung in Klammern, danach n
 - two-way prepositions → „neun kleine Wörter, die zwei Fälle haben können“: Wohin? (neuer Ort) + Akkusativ, Wo? (schon dort) + Dativ; warten auf → „festes Wort dabei“ (a2-04)
 - passive → das Passiv („Der Satz sagt nicht, wer es macht“), nur verstehen; notice → der Zettel; house rules → die Hausordnung (die Regeln im Haus) (a2-22)
 - greeting, closing → die Anrede (der Gruß am Anfang), der Gruß am Ende; capital / small letter → groß / klein schreiben; result (deshalb) → das Ergebnis („das passiert darum“); formal → „sehr höflich“ (a2-25)
+- half-time → „die Hälfte“, station → die Station; A mistake here? Go back to … → „Hatten Sie hier einen Fehler? Machen Sie „…“ noch einmal.“; short past form → die kurze Form (war, hatte, konnte) (a2-26)
