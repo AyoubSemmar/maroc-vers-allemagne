@@ -37,7 +37,7 @@ export default function robots(): MetadataRoute.Robots {
       // the whole site for them to cut wasted crawl cost.
       { userAgent: BLOCKED_BOTS, disallow: '/' },
     ],
-    sitemap: 'https://www.gogermany.ma/sitemap.xml',
+    sitemap: ['https://www.gogermany.ma/sitemap.xml', 'https://www.gogermany.ma/learn-german/sitemap.xml'],
     host: 'https://www.gogermany.ma',
   }
 }

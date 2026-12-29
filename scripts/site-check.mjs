@@ -39,6 +39,7 @@ const FILES = [
   ['/api/gold-price', (t) => JSON.parse(t).gold > 20 || 'no gold price'],
   ['/ads.txt', (t) => t.includes('pub-4265650830157827') || 'publisher id missing'],
   ['/robots.txt', (t) => /sitemap/i.test(t) || 'no sitemap line'],
+  ['/learn-german/sitemap.xml', (t) => count(t, /<loc>[^<]*\/learn-german\/b1\/b1-\d+/g) >= 585 || 'lessons missing'],
   ['/sitemap.xml', (t) => count(t, /<loc>[^<]*\/articles\/\d+/g) > 1000 || 'articles missing'],
 ]
 

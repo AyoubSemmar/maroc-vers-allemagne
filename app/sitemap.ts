@@ -3,12 +3,11 @@ import type { MetadataRoute } from 'next'
 import { routing } from '@/i18n/routing'
 import { supabase } from '@/lib/supabase'
 import { COUNTRIES, COUNTRY_ORDER, type CountryKey } from '@/lib/documentChecklistData'
-import { levels } from '@/lib/german-data'
-import { grammarTopics } from '@/lib/german-data/grammar-topics'
 import { STATES } from '@/lib/citizenship/test'
 import { PRAYER_CITIES } from '@/lib/prayerCities'
 import { STATE_CODES } from '@/lib/holidays'
 import { TRAININGS } from '@/lib/trainingPay'
+import { SITE, langAlternates, yesterdayUtc } from '@/lib/sitemapUrls'
 
 const VISA_SLUGS = ['ausbildung', 'studium', 'tourist', 'family-reunification'] as const
 
@@ -23,22 +22,6 @@ function checklistIndexable(country: CountryKey, visaSlug: (typeof VISA_SLUGS)[n
   const rule = COUNTRIES[country]
   if (!rule) return false
   return visaSlug === 'tourist' ? rule.touristVisaRequired : rule.nationalDVisaRequired
-}
-
-// www is the canonical host — the bare domain 307-redirects to it, and a
-// sitemap full of redirecting URLs makes Google distrust the whole file.
-const SITE = 'https://www.gogermany.ma'
-
-// Build the hreflang alternates map for a URL, including an x-default that
-// points at the primary locale (fr, else en, else the first available) so
-// Google has a single fallback for unmatched languages.
-function langAlternates(locales: readonly string[], hrefFor: (l: string) => string) {
-  const languages: Record<string, string> = Object.fromEntries(
-    locales.map((l) => [l, hrefFor(l)]),
-  )
-  const def = locales.includes('fr') ? 'fr' : locales.includes('en') ? 'en' : locales[0]
-  if (def) languages['x-default'] = hrefFor(def)
-  return { languages }
 }
 
 // Static routes that exist in every locale. Auth pages intentionally
@@ -129,15 +112,10 @@ const TOOLS3_PATHS = [
 // Regenerate once a day instead.
 export const revalidate = 86400
 
+// The lessons and grammar pages are in app/learn-german/sitemap.ts: Vercel
+// refuses a build when one file is over 20 MB.
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  // Static pages don't have a natural lastModified, so use the deploy
-  // time. We pin it to midnight UTC of *yesterday* so it doesn't drift
-  // by milliseconds on every request and so Google doesn't see the
-  // sitemap claim "updated today" on every fetch — that signal makes
-  // Google deprioritise the URLs.
-  const yesterday = new Date()
-  yesterday.setUTCDate(yesterday.getUTCDate() - 1)
-  yesterday.setUTCHours(0, 0, 0, 0)
+  const yesterday = yesterdayUtc()
 
   // Build per-locale entries for static paths with hreflang alternates.
   const staticEntries: MetadataRoute.Sitemap = STATIC_PATHS.flatMap((path) =>
@@ -216,32 +194,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }))
   })
 
-  // Grammar reference: one indexable page per grammar topic, in every locale
-  // (genuinely translated deep content — see grammar-topics.ts). hreflang groups
-  // the 15 locale variants of each topic as translations of one another.
-  const grammarEntries: MetadataRoute.Sitemap = grammarTopics.flatMap((topic) =>
-    routing.locales.map((loc) => ({
-      url: `${SITE}/${loc}/learn-german/grammar/${topic.slug}`,
-      lastModified: yesterday,
-      changeFrequency: 'monthly' as const,
-      priority: 0.6,
-      alternates: langAlternates(routing.locales, (l) => `${SITE}/${l}/learn-german/grammar/${topic.slug}`),
-    })),
-  )
-
-  // The lessons themselves: explained in every language of the site.
-  const lessonEntries: MetadataRoute.Sitemap = levels.flatMap((level) =>
-    level.lessons.flatMap((lesson) => {
-      const path = `/learn-german/${level.id.toLowerCase()}/${lesson.id}`
-      return routing.locales.map((loc) => ({
-        url: `${SITE}/${loc}${path}`,
-        lastModified: yesterday,
-        changeFrequency: 'monthly' as const,
-        priority: 0.6,
-        alternates: langAlternates(routing.locales, (l) => `${SITE}/${l}${path}`),
-      }))
-    }),
-  )
-
-  return [...staticEntries, ...tools3Entries, ...checklistEntries, ...articleEntries, ...grammarEntries, ...lessonEntries]
+  return [...staticEntries, ...tools3Entries, ...checklistEntries, ...articleEntries]
 }
