@@ -81,3 +81,13 @@ Give the German term in brackets the first time a lesson uses it: कर्म �
 | "says no" | जवाब है „Nein“ / ना कहना | not "मना करता है" (forbids) |
 | erst um zehn | दस बजे से पहले नहीं | not "दस बजे ही" |
 | "a possible answer" | एक संभव जवाब | |
+
+## New in B1 (append only, one line per term)
+| clause word (weil, dass, wenn ...) | उपवाक्य जोड़ने वाला शब्द | |
+| stress (Betonung); "strong part" | ज़ोर; ज़ोर वाला हिस्सा | |
+| dialect, standard German | बोली (Dialekt), मानक जर्मन (Hochdeutsch) | |
+| origin (Herkunft) | मूल देश / कहाँ से हैं | |
+| time clause (Zeitsatz), adverb | समय वाला उपवाक्य, क्रियाविशेषण | |
+| Plusquamperfekt | Plusquamperfekt (German word stays), first time: बीते से भी पहले का काल | |
+| word pair (two-part connector) | जोड़ा (दो हिस्सों वाले जोड़ने वाले शब्द) | |
+| comparative (Komparativ) | तुलना वाला रूप (Komparativ) | |
