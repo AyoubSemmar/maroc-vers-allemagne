@@ -430,8 +430,7 @@ export default function LessonClient({
             {warmUp.length > 0 && <WarmUp items={warmUp} />}
             <span id="letters" className="scroll-mt-24 -mb-6" />
 
-            <div className={`rounded-2xl p-5 ${level.color} bg-opacity-10 border border-opacity-20`}
-              style={{ backgroundColor: 'var(--tw-bg-opacity)' }}>
+            <div className="rounded-2xl p-5 bg-white border border-gray-200">
               <div className="flex items-center gap-3">
                 <div className={`w-10 h-10 ${level.color} rounded-xl flex items-center justify-center text-white font-bold text-sm shrink-0`}>
                   {level.id}

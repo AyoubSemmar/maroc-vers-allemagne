@@ -17,7 +17,7 @@ const META: L3<{ t: string; d: string }> = {
 const S = {
   eyebrow: { en: 'German exams' } as L3,
   title: { en: 'German Practice Tests with Answers' } as L3,
-  sub: { en: 'Full tests in the format of the A1 and A2 (Goethe, telc), telc B1, telc B2 and DTZ exams. Free, without an account.' } as L3,
+  sub: { en: 'Full tests in the format of the A1, A2 and B1 (Goethe, telc), telc B2 and DTZ exams. Free, without an account.' } as L3,
 }
 const SEO = {
   heading: { en: 'How to use a practice test' } as L3,

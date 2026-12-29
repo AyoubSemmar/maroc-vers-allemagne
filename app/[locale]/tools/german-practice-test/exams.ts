@@ -6,6 +6,7 @@ import a13 from '@/lib/exams/a1-3.json'
 import a2 from '@/lib/exams/a2.json'
 import a22 from '@/lib/exams/a2-2.json'
 import b1 from '@/lib/exams/b1.json'
+import b12 from '@/lib/exams/b1-2.json'
 import b2 from '@/lib/exams/b2.json'
 import dtz from '@/lib/exams/dtz.json'
 
@@ -57,8 +58,16 @@ export const EXAMS: Record<string, Info> = {
     exam: b1 as unknown as Exam, official: 'https://www.telc.net/en/language-examinations/certificate-exams/german/certificate-german-telc-german-b1/', article: 636,
     meta: { en: 'B1 German Practice Test with Answers (telc B1 Format) | GoGermany' } as L3,
     desc: { en: 'Free B1 practice test in the format of the telc B1 exam: reading, grammar, listening, writing and speaking, with answers and reasons. Online or as PDF.' } as L3,
-    title: { en: 'German B1 Practice Test with Answers' } as L3,
+    title: { en: 'German B1 Practice Test with Answers (telc Format)' } as L3,
     sub: { en: 'A full test in the format of the telc B1 exam. Do it online and see at once why an answer is right, or print it.' } as L3,
+  },
+  'b1-2': {
+    pass: { en: 'Each part has 100 points and is passed with 60. In reading and in listening that is 18 of 30 right answers. You can also take the parts one by one.' } as L3,
+    exam: b12 as unknown as Exam, official: 'https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B1.pdf', article: 601,
+    meta: { en: 'German B1 Practice Test with Answers (Goethe B1 Format) | GoGermany' } as L3,
+    desc: { en: 'Free B1 practice test in the format of the Goethe-Zertifikat B1: reading, listening, writing and speaking, with answers and reasons. Online or as PDF.' } as L3,
+    title: { en: 'German B1 Practice Test with Answers (Goethe Format)' } as L3,
+    sub: { en: 'A full test in the format of the Goethe B1 exam. Do it online and see at once why an answer is right, or print it.' } as L3,
   },
   b2: {
     pass: TELC,
