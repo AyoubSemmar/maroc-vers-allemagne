@@ -63,3 +63,7 @@ Give the German term in brackets the first time a lesson uses it. After that onl
 | the future tense (A2) | будущее время (Futur): werden + инфинитив | "футурум" |
 | fixed preposition of a verb (A2); the small word in a Relativsatz | постоянный предлог (warten auf); маленькое слово (который) | "управление глагола", "относительное местоимение" |
 | infinitive with zu (um … zu) | zu + инфинитив |  |
+| die Miete (A2) | аренда, арендная плата | "квартплата" |
+| Umlaut (A2) | умлаут (Umlaut); при первом упоминании: две точки — умлаут | "с точками" |
+| richtig / falsch in reading tasks (A2) | Верно или неверно? | "Правильно или неправильно?" |
+| Liebe Grüße (translation of a letter) | Всего хорошего | "С приветом" |
