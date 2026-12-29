@@ -15,6 +15,7 @@ Give the German term in brackets the first time a lesson uses it: dativo (Dativ)
 | question word (W-Wort) | palavra interrogativa | palavra de pergunta |
 | pronoun, adjective | pronome, adjetivo | |
 | ordinal number | número ordinal | |
+| Perfekt, participle, Präteritum, passive, preposition | Perfekt, particípio, pretérito simples, voz passiva (Passiv), preposição | |
 | position 2, end of the sentence | a posição 2, o fim; a word "fica" / "vem" there | |
 | sentence (Satz), fixed phrase | frase; expressão | oração |
 | polite form (Sie) | forma de cortesia, tratar por Sie | |
@@ -30,6 +31,7 @@ Give the German term in brackets the first time a lesson uses it: dativo (Dativ)
 | Wohnung, Miete, Handy | apartamento, aluguel, celular | telemóvel |
 | Praxis, Termin, Krankmeldung | consultório, consulta / horário, atestado | |
 | Listen! (task) | Escute | Ouça |
+| Hauptsatz, Nebensatz; Perfekt, Partizip II; reflexive Verben; Umlaut dots | oração principal, oração subordinada (Nebensatz); passado com haben / sein (Perfekt), particípio (Partizip II); verbo reflexivo; “os dois pontos” | trema |
 
 ## Writing
 

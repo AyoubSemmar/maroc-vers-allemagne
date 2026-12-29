@@ -57,3 +57,11 @@ Give the German term in brackets the first time a lesson uses it: l'accusatif (A
 | main clause, indirect question (A2) | la proposition principale, la question indirecte | |
 - Kita = crèche (Kita); Kindergarten = jardin d’enfants; Ausbildung = formation; Hausverwaltung = le bureau qui gère l’immeuble; Dienstplan = planning (homework A2)
 | Wechselpräpositionen (A2) | les prépositions mixtes (Wechselpräpositionen) | |
+| Umlaut (ä, ö, ü) | le tréma; first time in a lesson: un tréma (deux points sur la voyelle) | les points |
+- gefallen, passen (A2): « le verbe s'accorde avec la chose », never « le verbe suit la chose » (the verb often stands before it: Mir gefällt die Kette).
+- denn = car, weil = parce que (weil first in the sentence = comme); never swapped in the examples of one step.
+- « l'auxiliaire du verbe », « prend sein », never « le sein du verbe ». seit = depuis, never « pour ».
+- « question à réponse oui ou non », « proposition principale »; not « question oui ou non », « phrase principale ».
+- Oral tasks: « Dites en allemand : … », never only « Dites : … ». Wrong or half German forms are German too: „zum meinem“, not « … ».
+- « À un ami, on dit du », not « Un ami reçoit du ». einen Test schreiben = passer un test. bei mir at a counter: « à mon guichet ».
+- Numbers in French sentences: 2 600 euros (no-break space), not 2.600; the point stays only in quoted German.

@@ -1,0 +1,716 @@
+{
+ "title": "Encontrar um apartamento — Eine Wohnung finden",
+ "intro": "Procurar apartamento leva tempo, e muita gente responde ao mesmo anúncio. Ajuda se você sabe ler as abreviações, sabe o que são o aluguel com e sem despesas e consegue escrever uma mensagem curta e completa. Nesta lição você segue o caminho inteiro: anúncio, ligação, visita, contrato e depois consertos e regulamento do prédio. Você também aprende a entender avisos como “Die Heizung wird repariert”.",
+ "goals": [
+  "ler anúncios de apartamentos com abreviações como 2 ZKB, KM, NK, EBK",
+  "perguntar sobre o aluguel, a caução e uma visita",
+  "escrever ao proprietário uma mensagem curta com quatro pontos",
+  "avisar um problema: **Die Heizung funktioniert nicht**",
+  "entender avisos e o regulamento do prédio"
+ ],
+ "dialogue": {
+  "scene": "Luca leu um anúncio e liga para o proprietário, o senhor Keller. Primeiro escute e responda às perguntas. Depois leia a conversa e anote todos os números.",
+  "lines": [
+   "Keller, boa tarde.",
+   "Boa tarde, senhor Keller. Aqui é Luca Marino. Li o seu anúncio. O apartamento ainda está livre?",
+   "Sim. Para quantas pessoas o senhor está procurando?",
+   "Só para mim. Sou aprendiz num restaurante.",
+   "Certo. O apartamento é pequeno, 38 metros quadrados, mas moderno.",
+   "Está ótimo para mim. Quanto é o aluguel?",
+   "O aluguel sem despesas é de 430 euros, e as despesas extras são 110 euros.",
+   "Então 540 euros com tudo. E a caução?",
+   "Dois aluguéis sem despesas, são 860 euros.",
+   "Certo. Quando posso visitar o apartamento?",
+   "Quinta-feira às cinco e meia da tarde está bom para o senhor?",
+   "Sim, muito bom. Muito obrigado, e até quinta!"
+  ],
+  "checks": [
+   [
+    "Quanto Luca paga por mês?",
+    "430 + 110: „Also 540 Euro warm.“",
+    "Isso é só a Kaltmiete. As Nebenkosten vêm por cima.",
+    "Isso é a caução. Ele a paga uma vez."
+   ],
+   [
+    "Quem vai morar no apartamento?",
+    "„Nur für mich.“",
+    "Ele diz que está procurando só para si.",
+    "O senhor Keller é o proprietário."
+   ],
+   [
+    "Quando Luca pode visitar o apartamento?",
+    "halb sechs = 17.30 Uhr.",
+    "halb sechs é meia hora antes das seis.",
+    "halb sechs é meia hora antes das seis, não antes das cinco."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "2 ZKB, EG, EBK: a língua dos anúncios",
+   "text": "Os anúncios de apartamentos são curtos e cheios de abreviações. A tabela mostra as que você mais vê.\n\n**2 ZKB** quer dizer dois cômodos **mais** cozinha e banheiro. Na Alemanha contam-se só salas e quartos: uma “Zweizimmerwohnung” tem uma sala e um quarto.\n\n**Einbauküche** quer dizer que já há uma cozinha planejada. Sem EBK a cozinha pode estar vazia, e você tem que trazer o seu próprio fogão e armários.\n\nOs andares: **Erdgeschoss** é o nível da rua. O **1. OG** ou **erster Stock** fica um andar acima. Outra palavra para der Stock é **das Stockwerk**.\n\n**ab sofort** quer dizer que você pode se mudar já. **ab 1.7.** quer dizer a partir de 1 de julho. Você também pode ler **bis 31. Mai gültig**: a oferta vale até esse dia.",
+   "head": [
+    "no anúncio",
+    "palavra",
+    "significado"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "dois cômodos, cozinha, banheiro",
+     "térreo",
+     "terceiro andar",
+     "área em metros quadrados",
+     "aluguel sem / com despesas",
+     "despesas extras",
+     "cozinha planejada",
+     "caução",
+     "você pode se mudar já"
+    ]
+   ],
+   "examples": [
+    "O apartamento tem dois cômodos, uma cozinha e um banheiro.",
+    "Fica no terceiro andar e tem uma varanda.",
+    "O nosso apartamento fica no térreo.",
+    "A oferta vale até 31 de maio."
+   ],
+   "checks": [
+    [
+     "O que diz o anúncio?",
+     "2. OG é o segundo andar.",
+     "1 ZKB: um cômodo, cozinha, banheiro. O 2 é do andar.",
+     "ab 1.9.: a partir de 1 de setembro."
+    ],
+    [
+     "O que diz o anúncio?",
+     "EBK = Einbauküche: a cozinha é planejada.",
+     "A cozinha não conta. São três cômodos.",
+     "EG é o térreo."
+    ]
+   ]
+  },
+  {
+   "title": "Aluguel com e sem despesas, caução",
+   "text": "A **Kaltmiete** é o dinheiro só pelo apartamento. As **Nebenkosten** são despesas extras, por exemplo água, lixo e limpeza da escada, e em muitos prédios também o aquecimento. As duas juntas são a **Warmmiete**. É o que você paga todo mês.\n\nAntes de dizer sim, pergunte o que está incluído. **Strom** e internet você geralmente paga por conta própria. Em alguns apartamentos o **Gas** também é à parte.\n\nA **Kaution** é um dinheiro que o proprietário guarda enquanto você mora lá. Por lei são no máximo **três** Kaltmieten, e você pode pagar em três partes iguais: a primeira no começo do aluguel, as outras duas com os dois aluguéis seguintes. Se tudo estiver em ordem quando você sair, você recebe o dinheiro de volta.\n\nUma pergunta serve para todas as quantias: **Wie hoch ist …?** Com Nebenkosten é **Wie hoch sind …?**",
+   "head": [
+    "palavra",
+    "exemplo",
+    "quando?"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "todo mês",
+     "todo mês",
+     "todo mês: 600 + 150",
+     "uma vez: aqui duas Kaltmieten"
+    ]
+   ],
+   "examples": [
+    "Quanto são as despesas extras?",
+    "O aluguel com despesas é de 750 euros por mês.",
+    "Luz e internet não estão incluídas no aluguel.",
+    "O aquecimento está incluído nas despesas extras?"
+   ],
+   "checks": [
+    [
+     "KM 500 €, NK 120 €. Quanto você paga por mês?",
+     "500 + 120: a Warmmiete.",
+     "Isso é só a Kaltmiete.",
+     "As Nebenkosten se somam. Não se subtraem."
+    ],
+    [
+     "A Kaltmiete é de 400 euros. Qual caução a lei permite?",
+     "No máximo três Kaltmieten: 3 × 400.",
+     "Isso é mais que três Kaltmieten.",
+     "Isso são quatro Kaltmieten. É demais."
+    ]
+   ]
+  },
+  {
+   "title": "A primeira mensagem: quatro pontos",
+   "text": "Os proprietários recebem muitas mensagens. Uma boa é curta, educada e completa. Quatro pontos são importantes:\n\n1. **Quem** é você?\n2. **Quantas pessoas** vão morar lá?\n3. Em que você **trabalha**?\n4. **Quando** você pode visitar o apartamento?\n\nUse só frases principais, uma ideia em cada frase. Comece com **Sehr geehrte Frau …** ou **Sehr geehrter Herr …** e termine com **Mit freundlichen Grüßen**. Escreva Sie, Ihnen e Ihre com letra maiúscula.\n\nAo telefone, diga primeiro o seu nome. Depois pergunte: Ist die Wohnung noch frei?\n\nNa primeira mensagem não mande cópia do passaporte nem dados bancários. O proprietário só precisa de documentos como o comprovante de renda mais tarde, quando você quiser mesmo o apartamento.",
+   "head": [
+    "ponto",
+    "frase"
+   ],
+   "examples": [
+    "Boa tarde, li o seu anúncio.",
+    "Somos três pessoas e não temos animais de estimação.",
+    "Trabalho há dois anos numa empresa em Colônia.",
+    "O senhor pode me ligar a partir das 17 horas."
+   ],
+   "checks": [
+    [
+     "Falta um dos quatro pontos nesta mensagem. Qual?",
+     "Ela não pergunta quando pode visitar o apartamento.",
+     "„Wir sind drei Personen.“",
+     "„Mein Mann arbeitet als Fahrer.“"
+    ],
+    [
+     "Você liga para um proprietário. O que você diz primeiro?",
+     "Primeiro o seu nome, depois a pergunta mais importante.",
+     "du e uma ordem não são educados aqui.",
+     "Essa pergunta vem muito mais tarde, depois do contrato."
+    ]
+   ]
+  },
+  {
+   "title": "Na visita: perguntas sobre o apartamento e o bairro",
+   "text": "Na **Besichtigung** (a visita) você olha tudo e faz perguntas. É normal perguntar muito. Abra as janelas, abra a torneira, olhe o porão.\n\nA tabela traz perguntas e respostas típicas.\n\nPara o bairro você precisa destas palavras:\n\n• **in der Nähe**: não longe. Com um substantivo: in der Nähe **von der** Schule, in der Nähe **vom** Park (von + dativo).\n• **nebenan**: no apartamento ou na casa ao lado.\n• **außerhalb**: não na cidade, mas fora dela. außerhalb **von** Köln.\n\nCom os andares usa-se im: **im** Erdgeschoss, **im** ersten Stock, **im** dritten Stock.\n\nPergunte também quem pinta e conserta antes de você se mudar. Se o proprietário prometer algo, isso deve estar no contrato.",
+   "head": [
+    "pergunta",
+    "resposta"
+   ],
+   "tableCells": [
+    [
+     "(O apartamento tem um depósito no porão?)",
+     "(Aqui é tranquilo?)",
+     "(Quem reforma o apartamento?)",
+     "(Quando posso me mudar?)"
+    ],
+    [
+     "(Sim, e uma vaga na garagem.)",
+     "(Sim, só de manhã é um pouco barulhento.)",
+     "(Fazemos isso antes da mudança.)",
+     "(A partir de 1 de março.)"
+    ]
+   ],
+   "examples": [
+    "Há um supermercado aqui perto?",
+    "Ao lado mora uma família com duas crianças.",
+    "O apartamento é em conta, mas fica fora da cidade.",
+    "Quando o senhor reformou o banheiro?"
+   ],
+   "checks": [
+    [
+     "Qual palavra completa a frase?",
+     "in der Nähe von + dativo: von dem = vom.",
+     "in der Nähe vai com von, não com zu.",
+     "Falta o von."
+    ],
+    [
+     "O que significa esta frase?",
+     "nebenan = no apartamento ou na casa ao lado.",
+     "nebenan é muito perto.",
+     "Então ela moraria um andar abaixo."
+    ]
+   ]
+  },
+  {
+   "title": "Contrato, caução, chaves",
+   "text": "A ordem segura está na tabela: primeiro ler, depois assinar, depois pagar, depois receber as chaves.\n\n**Nunca pague uma caução antes de ter visto o apartamento e assinado o contrato.** Alguns anúncios são falsos. O aluguel é muito baixo, o “proprietário” está no exterior e promete mandar a chave depois que você pagar. Não mande dinheiro e pare de responder.\n\nO **Mietvertrag** é um contrato entre o **Mieter** (você) e o **Vermieter**. Leve-o para casa e leia com calma. Peça ajuda a alguém se não entender.\n\nQuando receber as chaves, percorram juntos o apartamento. Anote cada dano e tire fotos. Assim ninguém pode dizer depois que foi você.\n\nPara sair, você tem que **kündigen**: numa carta com a sua assinatura, um e-mail não basta. Um inquilino normalmente tem um aviso prévio de três meses. A carta precisa chegar ao proprietário até o terceiro dia útil de um mês, e então esse mês ainda conta.",
+   "head": [
+    "passo",
+    "o quê?",
+    "significado"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "ler o contrato com atenção",
+     "assinar o contrato",
+     "transferir a caução",
+     "receber as chaves",
+     "fotografar todos os danos"
+    ]
+   ],
+   "examples": [
+    "Gostaria de ler o contrato em casa com calma.",
+    "Podemos marcar um horário para as chaves?",
+    "Fotografamos todos os danos.",
+    "Ele avisou em março que ia sair do apartamento."
+   ],
+   "checks": [
+    [
+     "Você não viu o apartamento. Recebe esta mensagem. O que você faz?",
+     "Sem visita, sem contrato: sem dinheiro.",
+     "O seu dinheiro provavelmente sumiria. Primeiro veja o apartamento e assine.",
+     "Não mande documentos a uma pessoa que você não conhece."
+    ],
+    [
+     "Qual verbo completa a frase?",
+     "kündigen encerra o contrato.",
+     "einziehen é para o apartamento novo. Não se usa com eine Wohnung como objeto.",
+     "Só máquinas ou coisas funktionieren."
+    ]
+   ]
+  },
+  {
+   "title": "Alguma coisa quebrou: avisar um problema",
+   "text": "O aquecimento está frio no inverno? Avise na hora o **Hausmeister** (zelador) ou o proprietário. Um telefonema é rápido, mas escreva também uma mensagem com foto e data.\n\nDiga três coisas e peça ajuda:\n\n1. **Qual** é o problema? Die Heizung funktioniert nicht.\n2. **Onde?** Im Schlafzimmer, dritter Stock.\n3. **Desde quando?** Seit gestern Abend.\n4. Können Sie bitte einen Handwerker schicken?\n\n**funktioniert nicht**, **geht nicht** e **ist kaputt** significam quase a mesma coisa. Para água, luz e gás se diz **Es kommt kein Wasser**, **Es gibt keinen Strom**.\n\nCheiro de gás? Então é uma emergência. Abra as janelas, não acenda fogo e não toque em interruptor nem campainha. Saia do prédio e só ligue de fora: 112 ou o número de emergência da companhia de gás.",
+   "head": [
+    "problema",
+    "pedido"
+   ],
+   "tableCells": [
+    [
+     "(O aquecimento está quebrado.)",
+     "(Não há água quente.)",
+     "(Não há luz no porão.)",
+     "(A janela não fecha.)"
+    ],
+    [
+     "(O senhor pode vir ainda hoje, por favor?)",
+     "(Por favor, mande um técnico.)",
+     "(O senhor pode verificar isso, por favor?)",
+     "(Quando o profissional pode vir?)"
+    ]
+   ],
+   "examples": [
+    "Desde segunda o aquecimento do banheiro não funciona.",
+    "O senhor pode mandar um técnico, por favor?",
+    "O zelador já consertou a lâmpada.",
+    "Quando é bom para o senhor? Estou em casa a partir das 16 horas."
+   ],
+   "checks": [
+    [
+     "Qual frase está certa?",
+     "O verbo está na posição 2, e nicht está no fim.",
+     "kein precisa de um substantivo. Depois de um verbo usa-se nicht.",
+     "O verbo tem que ficar na posição 2."
+    ],
+    [
+     "O zelador pergunta: “Seit wann?” O que você responde?",
+     "O problema começou na segunda e continua.",
+     "bis diz até quando.",
+     "Isso é no futuro."
+    ]
+   ]
+  },
+  {
+   "title": "Die Heizung wird repariert: ler avisos",
+   "text": "No corredor do prédio você vê avisos assim: **Die Heizung wird am Montag repariert.** Essa forma é a voz passiva (Passiv).\n\nA frase não diz **quem** faz. Isso aqui não é importante. Importante é **o que acontece** e **quando**. Alguém virá na segunda e vai consertar o aquecimento.\n\nVocê reconhece a forma por duas partes:\n\n• **wird** (uma coisa) ou **werden** (várias coisas) na posição 2\n• uma forma como **repariert, geputzt, kontrolliert** no fim. Você a conhece do passado com haben.\n\nCompare: Der Techniker **repariert** die Heizung. Agora você sabe quem faz.\n\nNão confunda com werden + profissão: Luca **wird** Koch. Não há segundo verbo.\n\nPor enquanto você só precisa **entender** essa forma. Quando escrever, diga de outro jeito: Ein Techniker repariert die Heizung.",
+   "note": "É parecido com o português: “o aquecimento **será** consertado”. O alemão usa **wird** e põe o particípio no fim.",
+   "head": [
+    "aviso",
+    "o que acontece"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Alguém conserta o aquecimento na segunda.",
+     "Alguém limpa a escada toda semana.",
+     "Alguém limpa as janelas.",
+     "Alguém conserta a lâmpada do porão."
+    ]
+   ],
+   "examples": [
+    "Na terça a água do prédio vai ser verificada.",
+    "As lixeiras são recolhidas na sexta.",
+    "No verão todas as varandas serão reformadas.",
+    "Aqui o lixo é separado."
+   ],
+   "checks": [
+    [
+     "O que significa o aviso?",
+     "O elevador vai ser verificado. O aviso não diz quem faz isso.",
+     "O elevador não faz nada. Faz-se algo com ele.",
+     "O aviso não pede que você faça isso."
+    ],
+    [
+     "O que significa o aviso?",
+     "Alguém vai reformá-la na semana que vem.",
+     "wird … renoviert: não está pronta. Acontece na semana que vem.",
+     "O aviso não diz quem faz, e não é um pedido."
+    ]
+   ]
+  },
+  {
+   "title": "Regulamento do prédio: silêncio e lixo",
+   "text": "A **Hausordnung** (regulamento) muitas vezes está pendurada perto da porta de entrada. Estas palavras ajudam:\n\n• **ist erlaubt**: você pode fazer\n• **ist verboten**: você não pode fazer, é proibido\n• um verbo no fim, sem pessoa: Fahrräder in den Keller **stellen**. É um pedido a todos.\n\n**O horário de silêncio** costuma ser das 22 às 6 horas, em alguns prédios até as 7. Aos domingos e feriados deve haver silêncio o dia todo. Nesse horário, nada de música alta nem furadeira. Um vizinho está fazendo barulho demais? Primeiro fale com ele ou ela de maneira amigável.\n\n**O lixo** é separado. Na maioria das cidades há lixeiras diferentes para papel, para restos de comida (Bio), para embalagens e para o resto. As cores não são iguais em todo lugar, então pergunte aos vizinhos. Garrafas e potes de vidro geralmente vão para grandes contêineres na rua.",
+   "head": [
+    "regra",
+    "significado"
+   ],
+   "tableCells": [
+    null,
+    [
+     "sem barulho entre 22 e 6 horas",
+     "não fazer churrasco na varanda",
+     "é permitido ter gatos e cachorros",
+     "ponha a bicicleta no porão, por favor",
+     "separe papel, restos de comida etc. em lixeiras diferentes"
+    ]
+   ],
+   "examples": [
+    "Por favor, separe papel, restos de comida e vidro.",
+    "Depois das 22 horas não se pode incomodar os vizinhos.",
+    "É permitido ter animais de estimação no apartamento?",
+    "As lixeiras ficam atrás do prédio."
+   ],
+   "checks": [
+    [
+     "O que significa esta regra?",
+     "ist verboten = man darf nicht.",
+     "nicht müssen só quer dizer que não é necessário.",
+     "Quer dizer o contrário."
+    ],
+    [
+     "O horário de silêncio é das 22 às 6. O que é um problema?",
+     "Já passou das 22 horas, e é barulhento.",
+     "Ler não incomoda ninguém.",
+     "Isso é de manhã, fora do horário de silêncio."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "É como a parte 4 da leitura na prova Goethe: pessoas procuram algo, e você escolhe o anúncio. Para uma pessoa nenhum anúncio serve.",
+   "checks": [
+    [
+     "Uma família com uma criança e um carro procura apartamento. Qual anúncio serve?",
+     "Três cômodos, uma garagem e um jardim de infância ao lado.",
+     "Não há garagem, e são só dois cômodos.",
+     "São só dois cômodos e não há nada para o carro."
+    ],
+    [
+     "O senhor Lang tem 80 anos. Ele tem um cachorro e não consegue subir escadas. Precisa de dois cômodos. Qual anúncio serve?",
+     "Térreo, dois cômodos, „Hunde erlaubt“.",
+     "Terceiro andar sem elevador: escada demais.",
+     "Só tem um cômodo, e animais não são permitidos."
+    ],
+    [
+     "Luca pode pagar 500 euros por mês no total. Ele não tem móveis de cozinha. Qual anúncio serve?",
+     "WM 480 € é o preço total, e EBK é uma cozinha planejada.",
+     "520 + 130 = 650 euros. É demais.",
+     "640 + 140 = 780 euros. É demais."
+    ],
+    [
+     "Dois amigos precisam de três cômodos no centro. Qual anúncio serve?",
+     "Nenhum apartamento tem as duas coisas: três cômodos e o centro.",
+     "Fica no centro, mas só tem dois cômodos.",
+     "Tem três cômodos, mas fica fora da cidade."
+    ]
+   ]
+  },
+  {
+   "task": "Este aviso está ao lado do elevador. Avisos da administração do prédio fazem parte da prova DTZ. Leia e responda às perguntas. (die Hausverwaltung = o escritório que administra o prédio)",
+   "checks": [
+    [
+     "O que os inquilinos devem fazer na segunda?",
+     "O técnico vai a todos os apartamentos entre 8 e 12 horas.",
+     "O técnico verifica o aquecimento. Os inquilinos só abrem a porta.",
+     "Isso é para quarta, quando o elevador vai ser consertado."
+    ],
+    [
+     "Certo ou errado?",
+     "„Der Aufzug wird repariert. Bitte benutzen Sie die Treppe.“",
+     "O elevador vai ser consertado nesse dia."
+    ],
+    [
+     "Certo ou errado?",
+     "A garagem vai ser reformada, então os carros devem ficar na rua.",
+     "Veja a sexta: „Bitte parken Sie an diesem Tag auf der Straße.“"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "suchen pede o acusativo direto, sem für.",
+  "Pessoas se visitam (besuchen). Um apartamento se vai ver (besichtigen).",
+  "in + dem = im. O artigo não pode faltar.",
+  "O verbo fica na posição 2.",
+  "Wo? Dativo: in der Nähe.",
+  "É der Termin, e vereinbaren pede o acusativo: einen.",
+  "Você vai para um lugar novo: Wohin? + acusativo."
+ ],
+ "cloze": {
+  "task": "Amina escreve a uma proprietária. Escolha a palavra certa para cada lacuna.",
+  "why": [
+   "Uma Anzeige (anúncio) você lê na internet.",
+   "noch frei = ninguém ficou com ele ainda.",
+   "zwei → plural: die Personen.",
+   "Onde ela trabalha? In einem Krankenhaus.",
+   "Para perguntar uma quantia de dinheiro usa-se Wie hoch …?",
+   "Um apartamento se visita: besichtigen. vereinbaren vai com Termin."
+  ]
+ },
+ "produce": {
+  "startsTask": "Primeiro fale. Um proprietário faz estas perguntas a você ao telefone. Responda por você. Depois veja uma resposta possível.",
+  "startsText": [
+   "Para duas pessoas, meu marido e eu.",
+   "Trabalho como vendedora num supermercado.",
+   "Não, não temos animais de estimação.",
+   "De preferência em junho.",
+   "No sábado a partir das dez horas."
+  ],
+  "task": "Você leu um anúncio de um apartamento. Escreva à proprietária, a senhora Lang (de 30 a 40 palavras). Na parte 2 da prova escrita do Goethe você também escreve uma mensagem formal como esta.",
+  "points": [
+   "Quem é você?",
+   "Quantas pessoas são?",
+   "Em que você trabalha?",
+   "Quando pode visitar o apartamento?"
+  ],
+  "check": [
+   "Escrevi algo sobre os quatro pontos.",
+   "Usei só frases principais, com o verbo na posição 2.",
+   "Usei Sie, Ihnen ou Ihre com letra maiúscula.",
+   "Começa com Sehr geehrte Frau Lang e termina com Mit freundlichen Grüßen e o meu nome."
+  ]
+ },
+ "words": [
+  [
+   "mudar-se (para dentro)",
+   "Vamos nos mudar em maio."
+  ],
+  [
+   "mudança (de casa)",
+   "Na mudança os amigos nos ajudam."
+  ],
+  [
+   "reformar",
+   "Estamos reformando o banheiro."
+  ],
+  [
+   "térreo",
+   "O consultório fica no térreo."
+  ],
+  [
+   "porão",
+   "No porão há uma máquina de lavar."
+  ],
+  [
+   "garagem",
+   "O carro está na garagem."
+  ],
+  [
+   "contrato",
+   "O contrato vale por um ano."
+  ],
+  [
+   "rescindir, avisar que vai sair",
+   "Ela rescindiu o contrato do apartamento."
+  ],
+  [
+   "marcar, combinar",
+   "Gostaria de marcar um horário."
+  ],
+  [
+   "profissional de consertos (mulher: die Handwerkerin)",
+   "O profissional vem às oito."
+  ],
+  [
+   "técnico (mulher: die Technikerin)",
+   "O técnico está consertando o elevador."
+  ],
+  [
+   "verificar, conferir",
+   "Por favor, confira a conta!"
+  ],
+  [
+   "incomodar",
+   "Estou incomodando você agora?"
+  ],
+  [
+   "sossego, silêncio; descanso",
+   "Preciso de um pouco de sossego."
+  ],
+  [
+   "proximidade; in der Nähe = aqui perto",
+   "Há uma farmácia aqui perto?"
+  ],
+  [
+   "ao lado",
+   "Ao lado há um jardim de infância."
+  ],
+  [
+   "fora (de uma cidade)",
+   "Eles moram fora de Bonn."
+  ],
+  [
+   "apertado, estreito",
+   "O banheiro é muito apertado."
+  ],
+  [
+   "moderno",
+   "A cozinha é moderna."
+  ],
+  [
+   "em conta, com bom preço",
+   "O restaurante é bom e não é caro."
+  ],
+  [
+   "aluguel sem despesas",
+   "O aluguel sem despesas é de 450 euros."
+  ],
+  [
+   "aluguel com despesas",
+   "Quanto é o aluguel com despesas?"
+  ],
+  [
+   "caução",
+   "A caução você recebe de volta depois."
+  ],
+  [
+   "contrato de aluguel",
+   "Assinamos o contrato de aluguel."
+  ],
+  [
+   "inquilino (mulher: die Mieterin)",
+   "O inquilino do primeiro andar é muito simpático."
+  ],
+  [
+   "visita (a um imóvel)",
+   "A visita é no sábado às onze."
+  ],
+  [
+   "zelador (mulher: die Hausmeisterin)",
+   "O zelador tem uma chave do porão."
+  ],
+  [
+   "regulamento do prédio",
+   "O regulamento está pendurado ao lado da entrada."
+  ],
+  [
+   "eletricidade, luz",
+   "A luz é cara."
+  ],
+  [
+   "gás",
+   "Cozinhamos com gás."
+  ],
+  [
+   "separar",
+   "Separamos papel e vidro."
+  ],
+  [
+   "lixeira (grande, com rodas)",
+   "A lixeira já está cheia."
+  ],
+  [
+   "dano, estrago",
+   "Fotografei o estrago."
+  ],
+  [
+   "funcionar",
+   "O fogão está funcionando de novo."
+  ]
+ ],
+ "practice": [
+  [
+   "Junte a abreviação e a palavra.",
+   "EBK é a cozinha, EG é o andar. As outras três são sobre dinheiro."
+  ],
+  [
+   "Quanto é a Kaltmiete? Escute e escolha.",
+   "fünfhundertsechzig = 560. Os 140 euros são as Nebenkosten."
+  ],
+  [
+   "Qual é o tamanho do apartamento? Escute e escolha.",
+   "fünfundsechzig: primeiro o 5, depois o 60."
+  ],
+  [
+   "Um anúncio diz “ab 1.7.” O que isso significa?",
+   "ab = a partir desse dia: a partir de 1 de julho."
+  ],
+  [
+   "Água, lixo, limpeza: escreva a palavra.",
+   "Kaltmiete + Nebenkosten = Warmmiete."
+  ],
+  [
+   "Escute e escreva a palavra que falta.",
+   "der Handwerker conserta coisas no prédio."
+  ],
+  [
+   "Ponha as palavras em ordem. Comece com wir: Procuramos um apartamento com três cômodos.",
+   "suchen + acusativo. Depois de mit: Zimmern, com -n."
+  ],
+  [
+   "Ponha em ordem as palavras da pergunta: Podemos marcar um horário amanhã?",
+   "O verbo können vem primeiro, vereinbaren fica no fim."
+  ],
+  [
+   "Qual frase está certa?",
+   "Wo? in der Nähe, depois von + dem = vom."
+  ],
+  [
+   "Escreva a forma curta.",
+   "in + dem = im."
+  ],
+  [
+   "Você avisa um problema. Qual frase está certa?",
+   "O verbo está na posição 2, nicht está no fim."
+  ],
+  [
+   "Dinheiro que o proprietário guarda enquanto você mora lá: escreva a palavra.",
+   "die Kaution: no máximo três Kaltmieten."
+  ],
+  [
+   "Um aviso diz “Am Montag werden die Fenster geputzt.” O que isso significa?",
+   "Diz o que acontece. Não diz quem faz."
+  ],
+  [
+   "Um aviso diz “Der Keller wird im Juni renoviert.” O que isso significa?",
+   "wird … renoviert: alguém faz isso em junho."
+  ],
+  [
+   "Uma regra diz “Grillen ist nur im Garten erlaubt.” O que isso significa?",
+   "nur im Garten: em todos os outros lugares é proibido."
+  ],
+  [
+   "Diga como num regulamento.",
+   "man darf nicht = ist verboten."
+  ],
+  [
+   "Diga com funktionieren.",
+   "er funktioniert, e nicht no fim."
+  ],
+  [
+   "Escreva o verbo na forma certa.",
+   "einziehen é separável: ein fica no fim."
+  ],
+  [
+   "Escreva o verbo: incomodar.",
+   "jemanden stören = incomodar alguém."
+  ],
+  [
+   "Quando é a visita? Escute o recado e escolha.",
+   "Não é na quarta. 17 Uhr 30 = halb sechs."
+  ],
+  [
+   "Escreva o verbo na forma certa.",
+   "man leva a mesma forma que er: man trennt."
+  ],
+  [
+   "Ponha as palavras em ordem. Comece com im Keller: Desde ontem não há luz no porão.",
+   "O lugar está na posição 1, depois gibt es."
+  ],
+  [
+   "O papel com todas as regras sobre o apartamento e o aluguel: escreva a palavra.",
+   "der Mietvertrag: leia antes de assinar."
+  ],
+  [
+   "Qual frase está certa?",
+   "Lugar novo: stellen + acusativo."
+  ],
+  [
+   "Escreva a palavra na forma certa.",
+   "gefallen + dativo: uns."
+  ],
+  [
+   "De quem é a chave? Escreva a palavra que falta.",
+   "von + dativo diz a quem pertence."
+  ],
+  [
+   "Use a palavra curta para a foto.",
+   "A coisa (es) vem antes da pessoa."
+  ],
+  [
+   "Escreva a forma certa.",
+   "umziehen vai de A para B: sind."
+  ],
+  [
+   "Diga: Boa tarde, o apartamento ainda está livre?",
+   ""
+  ],
+  [
+   "Diga: Desde ontem não há água quente.",
+   ""
+  ]
+ ]
+}
