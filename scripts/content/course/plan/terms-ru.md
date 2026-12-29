@@ -60,3 +60,6 @@ Give the German term in brackets the first time a lesson uses it. After that onl
 | direct / indirect question (A2) | прямой / косвенный вопрос (indirekte Frage) | "непрямой вопрос" |
 | Wechselpräpositionen (A2) | предлоги двойного управления (где? — дательный, куда? — винительный) | |
 | renting a flat (A2) | аренда без коммунальных расходов (Kaltmiete), с расходами (Warmmiete); дополнительные расходы (Nebenkosten); залог (Kaution); осмотр квартиры (Besichtigung) | "холодная аренда" |
+| the future tense (A2) | будущее время (Futur): werden + инфинитив | "футурум" |
+| fixed preposition of a verb (A2); the small word in a Relativsatz | постоянный предлог (warten auf); маленькое слово (который) | "управление глагола", "относительное местоимение" |
+| infinitive with zu (um … zu) | zu + инфинитив |  |
