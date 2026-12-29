@@ -1,0 +1,725 @@
+{
+ "title": "İşletmede: vardiya planı, maaş, anlaşmazlıklar — Im Betrieb: Dienstplan, Lohn, Konflikte",
+ "intro": "İlk iş günü geride kaldı, şimdi olağan çalışma hayatı başlıyor. Vardiyalar değiştirilecek, bir maaş bordrosu yanlış, bir iş arkadaşı önemli bir şeyi unutmuş, toplantıda da herkes aynı anda konuşuyor. Bu derste iş yerinde derdinizi anlatmayı öğreniyorsunuz: olgularla, kibarca ve bir şeylerin değişeceği kadar açık. Ayrıca sizi çalışan olarak koruyan birkaç kuralı da öğreniyorsunuz.",
+ "goals": [
+  "bir iş sözleşmesinin ve maaş bordrosunun en önemli noktalarını anlamak",
+  "vardiya değiştirmek ve işi hiçbir şey unutulmayacak şekilde devretmek",
+  "toplantıda öneri yapmak ve kimin neyi ne zamana kadar yapacağını özetlemek",
+  "bir sorunu olgularla ve **ich** ile kurulan cümlelerle konuşmak",
+  "amirinize dört maddelik bir mesaj yazmak"
+ ],
+ "dialogue": {
+  "scene": "Amina ve Jonas aynı serviste çalışıyor. Bu sabah bir şey ters gitti. İşten sonra Amina onunla konuşuyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve Amina'nın hatayı nasıl dile getirdiğine bakın.",
+  "lines": [
+   "Jonas, biraz vaktin var mı? Seninle bir şey konuşmak istiyorum.",
+   "Tabii. Ne oldu?",
+   "Bu sabahki devir teslimde bir bilginin eksik olduğunu fark ettim.",
+   "Gerçekten mi? Hangisi?",
+   "Herr Vogel'in muayeneden önce bir şey yemesinin yasak olduğu. Ona kahvaltı götürdüm, randevu da ertelenmek zorunda kaldı.",
+   "Olamaz! Bunu sana söylemeliydim.",
+   "Çok sinirlendi, bu da benim için oldukça tatsızdı.",
+   "Özür dilerim. Sorumluluğu üstleniyorum ve hemen onunla konuşuyorum.",
+   "Teşekkürler. Belki böyle şeyleri yazabiliriz, artık hiçbir şey unutulmasın diye?",
+   "İyi fikir! Bunu yarın toplantıda öneririm."
+  ],
+  "checks": [
+   [
+    "Sabah ne ters gitti?",
+    "Muayeneden önce bir şey yemesi yasaktı, ama Amina bunu bilmiyordu.",
+    "Kahvaltı aldı. Sorun zaten buydu.",
+    "Muayene yapılmadı. Ertelendi."
+   ],
+   [
+    "Jonas nasıl tepki veriyor?",
+    "„Das hätte ich dir sagen müssen. … Ich übernehme die Verantwortung.“",
+    "Amina'yı suçlamıyor.",
+    "Hastadan özür dilemek istiyor."
+   ],
+   [
+    "Amina ne öneriyor?",
+    "„… solche Dinge aufschreiben, damit nichts mehr vergessen wird.“",
+    "Kimse saatten söz etmiyor.",
+    "Konu yalnızca muayeneden önceki hastalar."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "İş sözleşmesi: içinde neler olmalı?",
+   "text": "İşvereniniz, sözleşmenin en önemli noktalarını size yazılı olarak vermek zorundadır. Bunları evde sakin sakin okuyun. Şunlara bakın:\n\n• **görevler ve çalışma yeri**\n• **haftalık çalışma saati** ve fazla mesaide ne olduğu\n• **maaş**, vergiden önceki tutar, ayrıca örneğin gece çalışması için ek ödeme (**der Zuschlag**)\n• **deneme süresi**: en fazla altı ay. Bu sürede iki taraf da sözleşmeyi çabuk bitirebilir.\n• **izin**: yasaya göre yılda en az **dört hafta**. Birçok firma daha fazla verir.\n• **sözleşmenin sonu**: **befristet** = belli bir günde biter, **unbefristet** = belli bir sonu yoktur\n\nBir şey yolunda değilse kim yardım eder?\n\n• **der Betriebsrat** (işyeri konseyi): çalışanların seçtiği iş arkadaşları. Firmadaki herkes adına konuşurlar. Küçük firmalarda çoğu zaman yoktur.\n• **die Gewerkschaft** (sendika): firmanın dışındaki büyük bir örgüt. Üyeleri her ay para öder. Bütün iş kolları için maaş pazarlığı yapar, grev (**der Streik**) çağrısı yapar ve üyelerine hukuki danışmanlık verir.\n\nİş sözleşmesini bitiren kişi bunu **kâğıt üzerinde ve imzayla** yapmak zorundadır. Bir e-posta ya da mesaj yetmez; bu, patron için de sizin için de geçerlidir. Patron, sözleşmeyi bitiren bir kâğıdı imzalamanızı mı istiyor? Aynı gün imzalamayın. Önce danışın. İşten çıkarılırsanız da hemen danışın: mahkemeye gitmek için yalnızca **üç haftanız** vardır.",
+   "head": [
+    "sözleşmede",
+    "Türkçesi"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Deneme süresi altı aydır.",
+     "Sözleşmenin belli bir sonu yoktur.",
+     "Gece çalışması için ek ödeme yapılır.",
+     "İzin yılda 28 iş günüdür.",
+     "İşten ayrılma / çıkarma yazılı bildirilmelidir."
+    ]
+   ],
+   "examples": [
+    "İşyeri konseyi, çalışanları yönetime karşı temsil eder.",
+    "Sendika maaşlara yüzde beş zam istiyor.",
+    "Grev yüzünden bugün otobüs yok.",
+    "Priya, Frau Holm'un yanındaki işi aldı. Sözleşmeyi imzalamadan önce sakin sakin okuyor."
+   ],
+   "checks": [
+    [
+     "Bu kadın firmanın içinde kiminle konuşabilir?",
+     "Betriebsrat'ı çalışanlar seçer, üyeleri de firmada çalışır.",
+     "Sendika da yardım edebilir, ama firmanın dışındadır ve üye olmak gerekir.",
+     "Bu daire iş arayan insanlara yardım eder."
+    ],
+    [
+     "Doğru olan hangisi?",
+     "Kâğıt üzerinde ve imzayla bildirilmesi gerekir.",
+     "Kural iki taraf için de aynıdır.",
+     "Deneme süresinde bu daha çabuk olur, ama yine kâğıt üzerinde olmalıdır."
+    ],
+    [
+     "Dinleyin. Doğru olan hangisi?",
+     "Yalnızca bir yıl için: befristet.",
+     "unbefristet olsaydı belli bir sonu olmazdı.",
+     "Deneme süresi hakkında bir şey söylemiyor."
+    ]
+   ]
+  },
+  {
+   "title": "Maaş bordrosu: anlamak ve sormak",
+   "text": "Her ay kâğıt üzerinde ya da internetten bir **Lohnabrechnung** (maaş bordrosu) alırsınız. Yukarıdan aşağıya doğru okuyun:\n\n1. **Brutto**: saat sayısı × saat ücreti, artı gece, pazar ya da bayram günü çalışması için ek ödeme (**der Zuschlag**)\n2. **eksi** vergi\n3. **eksi** **Sozialversicherung** (sosyal sigorta) için sizin payınız: hastalık, bakım, yaşlılık ve işsizlik sigortası. İşvereniniz de bir pay öder.\n4. **Netto**: bu para banka hesabınıza gelir.\n\nHer ay iki şeyi kontrol edin: saat sayısını ve ek ödemeyi. Bunun için vardiyalarınızı kendiniz de bir listeye yazın.\n\nBir şey yanlışsa bunun kötü niyet değil, bir hata olduğunu düşünün. Neyi fark ettiğinizi söyleyin, tam yerini gösterin ve rica edin: **Könnten Sie das bitte prüfen?** Söze Sie haben mir zu wenig bezahlt! diye başlamayın.\n\nTablodaki sayılar yuvarlak bir örnektir: çocuksuz, vergi sınıfı I olan ve yasal sağlık sigortası bulunan bir kişi için. Sizin kesintileriniz farklı olabilir, ayrıca her yıl biraz değişir. Gece çalışması için ek ödeme, belli bir sınıra kadar çoğu zaman vergisizdir.\n\nBordronuzun size açıklanmasını isteyebilirsiniz: **Könnten Sie mir bitte erklären, was dieser Punkt bedeutet?**\n\nBüroda kimse, örneğin der **Sekretär** ya da die **Sekretärin** (sekreter), yardım edemiyorsa Betriebsrat'a sorun.\n\nBütün bordrolarınızı saklayın. Bunlar resmî daireler için, yeni bir ev için, bir gün de emekli maaşınız (**die Rente**) için gerekir. Çalışma hayatının sonunda işi bırakan insanlar için **gehen in Rente** denir: der Rentner, die **Rentnerin** (emekli). Devlet memurları için ise **gehen in Pension** ya da **werden pensioniert** denir.",
+   "head": [
+    "bordroda",
+    "örnek"
+   ],
+   "tableCells": [
+    [
+     "(ücret)",
+     "(gece çalışması için ek ödeme)",
+     "(vergiden önce)",
+     "(vergi)",
+     "(sosyal sigorta)",
+     "(elinize geçen)"
+    ],
+    null
+   ],
+   "examples": [
+    "Mayıs ayının maaş bordrosunda iki gece vardiyası eksik.",
+    "İçimde saatlerin doğru olmadığına dair bir his var.",
+    "Zamdan beri geliri biraz daha yüksek."
+   ],
+   "checks": [
+    [
+     "Büroda ne dersiniz?",
+     "Olgu, tam sayı ve açık bir rica.",
+     "Bu bir saldırı. Belki yalnızca bir hataydı.",
+     "Bu saatlerde çalıştınız. Bunu açıkça söyleyin."
+    ],
+    [
+     "Doğru olan hangisi?",
+     "1.720 euro net maaştır.",
+     "brutto hiçbir zaman hesaba gelen para değildir.",
+     "Geri kalanı vergi dairesine ve sigortalara gider. Onun için biriktirilmez."
+    ]
+   ]
+  },
+  {
+   "title": "Vardiya değiştirmek, izin istemek, hastalık bildirmek",
+   "text": "Kelimeleri A2'den biliyorsunuz. Şimdi bunu bir iki uzun cümleyle söylüyorsunuz ve hep bir adım ötesini düşünüyorsunuz: **O zaman benim işimi kim yapacak?**\n\n• **Değiştirmek:** Ich würde gern den Dienst am Samstag tauschen. Marek **könnte mich vertreten**.\n• **İzin:** Ich möchte vom 9. bis zum 20. August Urlaub nehmen. **Ist es möglich, dass** Frau Duda meine Termine übernimmt?\n• **Hastalık:** Bunu vardiyanız başlamadan önce bildirin ve tahminen ne kadar süreceğini söyleyin. Sonra acil olanı söyleyin: Um zehn kommt eine Lieferung. **Jemand müsste sie annehmen.**\n\nBirbirine benzeyen üç fiil:\n\n• **jemanden vertreten** = orada olmayan bir kişinin yerine bakmak: Ich vertrete **meinen Kollegen**.\n• **etwas übernehmen** = bir görevi üstlenmek: Ich übernehme **den Spätdienst**.\n• **für jemanden einspringen** = son anda birinin yerine çalışmak.\n\n**falls** ile bir koşul söylersiniz: **Falls** das nicht geht, arbeite ich natürlich selbst.\n\nBir değişiklik ancak amiriniz bunu biliyorsa geçerlidir. Bu yüzden şunu yazın: **Bitte bestätigen Sie mir das kurz.**",
+   "head": [
+    "vardiya",
+    "saat",
+    "kim"
+   ],
+   "tableCells": [
+    [
+     "(sabah vardiyası)",
+     "(akşam vardiyası)",
+     "(gece vardiyası)",
+     "(yedek)"
+    ],
+    [
+     "",
+     "",
+     "",
+     "(hastalık durumunda)"
+    ],
+    null
+   ],
+   "examples": [
+    "Marek'e sordum bile, kabul ediyor.",
+    "Siz izindeyken yerinize kim bakıyor?",
+    "Şu sıralar o kadar az personelimiz var ki kimse vardiya değiştiremiyor."
+   ],
+   "checks": [
+    [
+     "Hangi fiil uygun?",
+     "Bir kişinin yerine bakıyorsunuz: jemanden vertreten.",
+     "übernehmen'de bir kişiyi değil, bir görevi üstlenirsiniz: Ich übernehme ihren Dienst.",
+     "tauschen'de bir şeyi biriyle değiştirirsiniz: Ich tausche mit ihr."
+    ],
+    [
+     "Bundan sonra ne yaparsınız?",
+     "Değişiklik ancak o zaman geçerlidir.",
+     "Bir şey olursa kimin orada olması gerektiğini kimse bilmez.",
+     "Başkaları plana güvenir. Onu yalnızca amir değiştirir."
+    ],
+    [
+     "Dinleyin. Doğru olan hangisi?",
+     "Sabah yarım saat daha erken, eve de yarım saat daha erken.",
+     "Yalnızca kayıyor. Uzamıyor.",
+     "halb sechs 5.30 demektir, yani daha erken başlıyor."
+    ]
+   ]
+  },
+  {
+   "title": "Devir teslim: Ne bitti, ne kaldı?",
+   "text": "Devir teslimde (**die Übergabe**) iş arkadaşınızın vakti azdır. Bu yüzden hep aynı sırayı kullanın: **bitti – daha bitmedi – dikkat**.\n\n**1. Bitti.** Önemli olan sonuçtur. Almanca burada **sein + ortaç** (Partizip II) kullanır: Die Betten **sind gemacht**. Die Liste **ist fertig ausgefüllt**. Bunu kimin yaptığını da söyleyebilirsiniz: Ich habe die Betten gemacht.\n\n**2. Daha bitmedi.** Şimdi **müssen + edilgen biçim** (Passiv) gerekir, çünkü işi kimin yapacağı önemli değildir: Das Material **muss noch bestellt werden**. Bir kural ya da istek için: Die Tür **soll** nicht **geöffnet werden**.\n\n**3. Dikkat.** Karşınızdaki anlasın diye nedenini söyleyin: Herr Vogel darf nichts essen, **weil** er um elf untersucht wird.\n\nKısa bir not yazıyorsanız bazı kelimeleri atabilirsiniz: „Material noch bestellen!“ Bunu herkes anlar. Ama isimler, saatler ve sayılar tam olmalıdır.\n\nBir soruyla bitirin: **Ist alles klar? Hast du noch Fragen?** İşi **siz** devralıyorsanız en önemli noktayı tekrarlayın: Also, ich rufe um zehn das Labor an, richtig?",
+   "head": [
+    "bitti",
+    "daha yapılacak"
+   ],
+   "examples": [
+    "12 numaralı oda hazırlandı bile.",
+    "İlaçların bugün daha sipariş edilmesi gerekiyor.",
+    "Frau Lang, mümkünse yarın ancak saat sekizde uyandırılmak istiyor."
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "noch … werden: iş daha yapılacak, yani müssen + ortaç + werden.",
+     "sind gewaschen, işin bittiğini söylerdi; o zaman werden fazla olurdu.",
+     "haben, sondaki werden ile hiçbir zaman böyle kullanılmaz."
+    ],
+    [
+     "Bu, sonraki vardiya için ne demek?",
+     "ist + ortaç = iş bitti.",
+     "Bunun Almancası: muss noch abgeschickt werden.",
+     "Bunun Almancası: darf nicht abgeschickt werden."
+    ]
+   ]
+  },
+  {
+   "title": "Toplantıda: sorun, öneri, özet",
+   "text": "Bir **Besprechung**'da (toplantı) uzun konuşmalar gerekmez. İster der **Manager** ile, ister yeni bir **Mitarbeiterin** ile konuşun, iyi **Kommunikation** (iletişim) kısadır. Dört tür cümle yeter:\n\n1. **Sorunu bir olguyla söyleyin**: In dieser Woche haben wir dreimal zu spät geliefert.\n2. **Öneri yapın:** Ich schlage vor, **dass** wir früher packen. Ya da: Wir **könnten** am Abend packen, **damit** die Fahrer pünktlich losfahren.\n3. **Geri sorun:** Meinst du, dass …? Habe ich das richtig verstanden?\n4. Sonunda **özetleyin**: **Also**: Marek packt bis Donnerstag die Kisten, und ich rufe den Kunden an.\n\n**damit** mı, **sodass** mı? damit bir **amaçtır**: Wir schreiben es auf, damit niemand es vergisst. sodass bir **sonuçtur**: Niemand schrieb es auf, sodass es vergessen wurde.\n\nSöz almak için şöyle deyin: **Darf ich dazu kurz etwas sagen?** Biri sözünüzü keserse: **Ich möchte den Satz noch zu Ende sagen.**\n\nİyi bir özet üç soruya cevap verir: **kim**, **neyi ne zamana kadar** yapıyor? Bunu hemen **Terminkalender**'inize (ajanda) yazın. Söylenmediyse sorun: **Und wer kümmert sich darum?**",
+   "head": [
+    "ne istiyorsunuz?",
+    "ne dersiniz"
+   ],
+   "tableCells": [
+    [
+     "bir sorunu söylemek",
+     "öneri yapmak",
+     "söz almak",
+     "kibarca karşı çıkmak",
+     "özetlemek"
+    ],
+    null
+   ],
+   "examples": [
+    "Yeni iş arkadaşlarına daha çok destek olsak iyi olur.",
+    "Yaz şenliğinin planlamasını kim üstleniyor?",
+    "Toplantı o kadar uzun sürdü ki yemekhane çoktan kapanmıştı."
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "Bu bir amaç: damit, fiil de sonda.",
+     "deshalb'dan hemen sonra fiil gelirdi: deshalb kann jeder ihn lesen.",
+     "um için zu gerekir ve um kendi öznesini almaz."
+    ],
+    [
+     "Konuşan kadın ne istiyor?",
+     "Şunu soruyor: Bunu kim yapacak?",
+     "O zaman soru şöyle olurdu: Sind die Fahrer schon da?",
+     "„Gut, dann machen wir das so.“ diyor. Yani öneriyi kabul ediyor."
+    ]
+   ]
+  },
+  {
+   "title": "Anlaşmazlıklar: önce olgular, sonra siz",
+   "text": "İş yerindeki bir anlaşmazlık nadiren kendiliğinden geçer. Kişiyle başkalarının önünde değil, **baş başa** konuşun ve şu sırayı kullanın:\n\n1. **Olgu:** **Mir ist aufgefallen, dass** … (auffallen = dikkatini çekmek). immer yok, nie yok.\n2. **Bunun sizin için anlamı:** Ich musste deshalb zweimal länger bleiben. **Ich habe das Gefühl, dass** …\n3. **İsteğiniz ya da öneriniz:** Können wir die Aufgaben anders verteilen?\n\nSonra **dinleyin**. Belki sizin bilmediğiniz bir neden vardır.\n\nEleştiride **hätte**'li bir biçim, doğrudan suçlamadan daha yumuşaktır: Es **wäre** besser **gewesen**, wenn du mich angerufen **hättest**.\n\n**Siz eleştirilirseniz:** Kendinizi hemen savunmayın. Sorun: **Können Sie mir ein Beispiel geben?** Eleştiri doğruysa şöyle deyin: Sie haben recht. Ich achte **ab jetzt** darauf.\n\n**Hayır demek.** Bir iş tehlikeliyse ya da sizin göreviniz değilse sakin kalın ve nedenini söyleyin: Das möchte ich nicht allein machen, **weil** ich die Maschine nicht kenne. Başka bir şey önerin.\n\nHiçbir şey işe yaramazsa üçüncü bir kişiye başvurun: amirinize, Betriebsrat'a ya da meslek eğitimindeyseniz öğretmeninize.",
+   "note": "„Mir ist aufgefallen“, Türkçedeki “dikkatimi çekti” gibi kurulur: özne siz değilsiniz, dikkatinizi çeken konudur. Siz cümlede ich ile değil, mir ile yer alırsınız.",
+   "head": [
+    "bu insanı kızdırır",
+    "bu işe yarar"
+   ],
+   "examples": [
+    "Dün olanları sakin sakin konuşabilir miyiz?",
+    "Bunu daha önce bilseydim iyi olurdu.",
+    "Açık sözlülüğünüz için teşekkür ederim. Bunun üzerinde düşüneceğim."
+   ],
+   "checks": [
+    [
+     "Konuşmaya nasıl başlarsınız?",
+     "Sayısıyla bir olgu, saldırı yok.",
+     "nie ve unmöglich kişiye saldırır.",
+     "Bu, gizli bir eleştiri. Ne demek istediğinizi doğrudan söyleyin."
+    ],
+    [
+     "Hangi cevap size en çok yardım eder?",
+     "Bir örnekle, neyi daha iyi yapabileceğinizi öğrenirsiniz.",
+     "Bu, sizi başkalarıyla karşılaştırır. Sorunu çözmez.",
+     "Bu, kırılmışsınız gibi gelir; üstelik raporlar işin bir parçasıdır."
+    ],
+    [
+     "Dinleyin. Kadın nasıl tepki veriyor?",
+     "Koşulunu söylüyor: ikinci bir kişi merdiveni tutacak.",
+     "Biri yardım ederse bunu seve seve yapacağını söylüyor.",
+     "Bunu tek başına yapmıyor."
+    ]
+   ]
+  },
+  {
+   "title": "İş güvenliği ve kazalar",
+   "text": "**der Arbeitsschutz** (iş güvenliği), insanları iş yerinde koruyan her şey demektir: ayakkabılar, eldivenler, molalar, kontrol edilen makineler. İşvereniniz, yeni bir işe başlamadan önce size tehlikeleri **çalışma saatleri içinde** açıklamak zorundadır. Açıklamayı anlamadıysanız, anladığınıza dair imza atmadan önce söyleyin: **Könnten Sie mir das bitte noch einmal zeigen?**\n\nSizin de görevleriniz var: verilen ayakkabı ve eldivenleri kullanın, kurallara uyun ve tehlikeleri bildirin: **Die Leiter ist beschädigt. Sie darf nicht mehr benutzt werden.**\n\n**Bir iş kazasından sonra:**\n\n1. Yardım çağırın. Tehlikeli bir durumda 112'yi arayın.\n2. Küçük bir şey gibi görünse bile **hemen amirinize haber verin**. Küçük şeyler büyüyebilir.\n3. Kazayı firmada yazdırın: ne zaman, nerede, nasıl, kim gördü.\n4. Doktora giderseniz bunun **iş yerinde** olduğunu söyleyin. O zaman sağlık sigortanız değil, başka bir sigorta sorumludur, sizi de çoğu zaman özel bir kaza doktoruna gönderirler.\n\nOlayı anlatmak için Präteritum ya da Perfekt kullanın: Ich **trug** eine Kiste und **bin** auf dem nassen Boden **ausgerutscht** (= ayağım kaydı).",
+   "head": [
+    "kural",
+    "tür"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(Sağlam ayakkabı giymeniz gerekir.)",
+     "(Eldiven takmanız gerekir.)",
+     "(Acil çıkışın önünde hiçbir şey duramaz.)",
+     "(Hemen bildirmeniz gerekir.)",
+     "(nicht gestattet = nicht erlaubt)"
+    ]
+   ],
+   "examples": [
+    "Kaza, kasaları depoya götürürken oldu.",
+    "Neyse ki bir iş arkadaşı her şeyi gördü.",
+    "Geçen haftadan beri herkesin baret takması gerekiyor."
+   ],
+   "checks": [
+    [
+     "Ne yaparsınız?",
+     "Küçük kazalar da hemen bildirilir.",
+     "Daha sonra bunun iş yerinde olduğunu kanıtlamak zordur.",
+     "İş kazasından başka bir sigorta sorumludur, firmanın da bundan haberi olmalıdır."
+    ],
+    [
+     "Tabelada ne yazıyor?",
+     "ist zu betreten = yalnızca bu şekilde girilebilir: baretle.",
+     "Tam tersi.",
+     "Tabela, baretlerin nerede olduğunu söylemiyor."
+    ]
+   ]
+  },
+  {
+   "title": "Ses: saatler ve kararlı ama dostça bir ses tonu",
+   "text": "**Saatler.** Vardiya planında **14.30** yazar. Yüksek sesle okunurken **vierzehn Uhr dreißig** denir. Sohbette **halb drei** denir. **halb** kelimesine dikkat edin: bir sonraki saatten yarım saat **öncesidir**. Halb drei = 2.30.\n\nTelefonda iki tuzak daha var:\n\n• **-zehn** ve **-zig**: drei**zehn** (13), drei**ßig** (30). Kelimenin sonunu dinleyin: -zehn uzundur, sonunda açık bir n duyulur. -zig kısadır ve -ich gibi biter.\n• **-den … -e kadar**: **von** sechs **bis** vierzehn Uhr. **ab** sechs = altıdan itibaren, sonu söylenmez.\n\nÖnemli olan her saati tekrarlayın: **Also halb sechs, fünf Uhr dreißig?**\n\n**Kararlı ama dostça bir ses tonu.** Aynı cümle zayıf, kızgın ya da açık gelebilir. **Açık** olması için:\n\n1. Her zamankinden biraz daha yavaş konuşun.\n2. Yalnızca **bir** kelimeyi vurgulayın: Ich kann am Samstag **NICHT** arbeiten.\n3. Sonda sesinizi **alçaltın**. Sesiniz yükselirse soru gibi duyulur.\n4. Sonra susun. Üç kez özür dilemeyin. Bir neden yeter.",
+   "note": "Türkçede “iki buçuk” dersiniz: geçen saat ve yarım saat fazlası. Almanca ise gelecek saati söyler: 2.30 = halb drei. En sık yapılan hata “buçuk”u kelime kelime çevirmektir; o zaman bir saat geç kalırsınız ya da bir saat erken gelirsiniz.",
+   "head": [
+    "planda",
+    "sohbette",
+    "resmî"
+   ],
+   "examples": [
+    "Otobüs altıyı on geçe kalkıyor, vardiya altı buçukta başlıyor.",
+    "Bunu bugün maalesef artık yetiştiremem.",
+    "Saat on üçten itibaren toplantıdayım."
+   ],
+   "checks": [
+    [
+     "Dinleyin. Vardiya ne zaman başlıyor?",
+     "halb acht = sekizden yarım saat önce.",
+     "O zaman halb neun olurdu.",
+     "O zaman um acht olurdu."
+    ],
+    [
+     "Dinleyin. Kaç üniforma gerekiyor?",
+     "drei-zehn: sonda -zehn duyuyorsunuz.",
+     "dreißig kısa bir -ich ile biter.",
+     "drei'dan sonra bir parça daha geliyor."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Oleh patronundan (kadın) bu e-postayı alıyor. Önce bir kez baştan sona okuyun, sonra anlamıyla ilgili soruları cevaplayın. **einspringen** = biri eksik olduğunda son anda onun yerine çalışmak. **zu Recht** = haklı olarak.",
+   "checks": [
+    [
+     "Neden yeni bir plan var?",
+     "„… oft am selben Tag für andere einspringen.“",
+     "Vardiya değiştirmek hâlâ serbest.",
+     "İşyeri konseyi, çok sayıdaki ani vardiyaya karşı çalışanlar adına konuştu."
+    ],
+    [
+     "Hangisi geçerli?",
+     "O cevap verene kadar eski plan geçerlidir.",
+     "Değişiklik henüz geçerli değil.",
+     "Birinin orada olması gerekiyor: eski planda yazan kişinin."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Eylülde yeni şoförler gelene kadar yine fazla mesai olabilir.",
+     "„Bis dahin lassen sich Überstunden leider nicht ganz vermeiden.“"
+    ],
+    [
+     "Son anda birinin yerine çalışanlar ne alıyor?",
+     "„… einen zusätzlichen freien Tag.“",
+     "E-postada paradan değil, zamandan söz ediliyor.",
+     "Hafta sonuyla ilgili kural herkes için geçerli."
+    ]
+   ]
+  },
+  {
+   "task": "Kısa bir devir teslim notu. Elif'in daha ne yapması gerekiyor?",
+   "checks": [
+    [
+     "Hangi iş hâlâ yapılmadı?",
+     "Kızının ancak yarın geleceğini henüz bilmiyor.",
+     "Frau Lang onları zaten aldı.",
+     "„Neue Handschuhe sind bestellt.“ Yani bu iş bitti."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Bir kişinin yerine bakılır: Ich vertrete Marek. Üstlendiğiniz bir görev için: übernehmen.",
+  "Kip fiiliyle edilgen biçim: ortaç + werden.",
+  "İki farklı özne var (ich, niemand): damit. um için zu ve aynı kişi gerekir.",
+  "Bir şey benim dikkatimi çekiyor: mir, yönelme hâli.",
+  "Geçmişte kip fiili varsa sonda iki mastar durur.",
+  "um + saat. halb, bir sonraki saatin hemen önünde durur.",
+  "Üç gün önce başladı ve hâlâ sürüyor: ich bin krankgemeldet + seit. Bildirmenin kendisi için şöyle deyin: Ich habe mich vor drei Tagen krankgemeldet."
+ ],
+ "cloze": {
+  "task": "Oleh maaş bordrosunda bir hata buldu ve patronuna yazıyor. Her boşluk için doğru kelimeyi seçin.",
+  "why": [
+   "auffallen – ist aufgefallen, düzensiz bir fiil.",
+   "Bir kişinin işini yaptı: jemanden vertreten. Görev üstlenilir (übernehmen), amir ise birine vardiya verir (einsetzen).",
+   "Bu bir amaç değil, sonuç: sodass, fiil de sonda.",
+   "Dolaylı bir evet/hayır sorusu: prüfen, ob.",
+   "Bir koşul: başka bilgiye ihtiyacınız olursa.",
+   "Kibar bir istek: Es wäre schön, wenn … könnte. Präteritum biçimi konnte, geçmişte kalmış bir şeyi anlatırdı.",
+   "danken + yönelme hâli + für + belirtme hâli."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun. Bu durumlarda iş yerinde ne dersiniz? Yüksek sesle cevap verin, sonra olası bir cevaba bakın.",
+  "startsText": [
+   "Yeni telefon numarasını almadığımı fark ettim. Bundan sonra böyle şeyleri yazabilir miyiz?",
+   "Bugün maalesef olmuyor, çünkü çocuğumu almam gerekiyor. Yarın seve seve daha uzun kalabilirim.",
+   "Herkes rahatça yemek yiyebilsin diye molaları daha iyi dağıtmamızı öneriyorum.",
+   "Masalar kuruldu. İçeceklerin daha soğutulması gerekiyor.",
+   "Bu maddenin ne anlama geldiğini bana açıklayabilir misiniz, lütfen?"
+  ],
+  "task": "Şimdi DTZ yazma sınavındaki gibi patronunuza bir mesaj yazın. Bir restoranda çalışıyorsunuz ve akşam vardiyanızın olduğu bir cumartesi günü çalışamıyorsunuz. Yaklaşık 80 ila 100 kelime yazın ve dört maddenin hepsi hakkında bir şey söyleyin.",
+  "points": [
+   "Ne için yazıyorsunuz ve nedeni ne?",
+   "Vardiyanızı kim üstlenebilir?",
+   "Karşılığında ne öneriyorsunuz?",
+   "O gün ne yapılmalı ve hangi cevaba ihtiyacınız var?"
+  ],
+  "check": [
+   "Dört maddenin hepsi hakkında bir şey yazdım, hitap ve kapanış da var.",
+   "Tarih, gün ve vardiya açık.",
+   "Kişi için vertreten, görev için übernehmen kullanıyorum.",
+   "En az bir cümlede weil, damit, sodass ya da falls var ve fiil sonda.",
+   "Onay istiyorum."
+  ]
+ },
+ "words": [
+  [
+   "bölüm (iş yerinde)",
+   "Bizim bölümde on iki kişi çalışıyor."
+  ],
+  [
+   "personel, çalışanlar",
+   "Hastane acilen personel arıyor."
+  ],
+  [
+   "işyeri konseyi (çalışan temsilcileri)",
+   "İşyeri konseyi her pazartesi toplanır."
+  ],
+  [
+   "sendika",
+   "Babam otuz yıl sendikadaydı."
+  ],
+  [
+   "grev",
+   "Grev iki gün sürdü."
+  ],
+  [
+   "grev yapmak",
+   "Yarın şoförler grev yapıyor."
+  ],
+  [
+   "talep, istek",
+   "Daha fazla maaş talebi anlaşılır bir şey."
+  ],
+  [
+   "talep etmek, istemek",
+   "Çalışanlar daha uzun molalar istiyor."
+  ],
+  [
+   "(büyük) toplantı",
+   "Toplantıya çalışanların neredeyse hepsi geldi."
+  ],
+  [
+   "toplantı, görüşme",
+   "Toplantı saat dokuzda başlıyor."
+  ],
+  [
+   "konuşmak, görüşmek",
+   "Bunu en iyisi moladan sonra konuşalım."
+  ],
+  [
+   "konferans",
+   "Konferans bu yıl Leipzig'de yapılıyor."
+  ],
+  [
+   "düzenleme; örgüt",
+   "Şenliği düzenlemek çok iş oldu."
+  ],
+  [
+   "planlama",
+   "Planlamaya herkes yardım etti."
+  ],
+  [
+   "vardiya, görev, nöbet",
+   "Vardiyam bugün saat onda bitiyor."
+  ],
+  [
+   "görevlendirmek, kullanmak",
+   "Hafta sonu daha fazla şoför görevlendiriyoruz."
+  ],
+  [
+   "yerine bakmak; temsil etmek",
+   "Pazartesi günü yerime bakabilir misin?"
+  ],
+  [
+   "yerine bakan kişi, vekil",
+   "Mayıs sonuna kadar Frau Weiß'ın yerine ben bakıyorum."
+  ],
+  [
+   "üstlenmek, devralmak",
+   "Bugün kasaya kim bakıyor?"
+  ],
+  [
+   "sorumlu",
+   "Güvenlikten kim sorumlu?"
+  ],
+  [
+   "sorumluluk",
+   "Bu meslekte insan çok sorumluluk taşır."
+  ],
+  [
+   "iş birliği, birlikte çalışma",
+   "İyi iş birliği için çok teşekkürler!"
+  ],
+  [
+   "desteklemek",
+   "İş arkadaşlarım başlangıçta bana çok destek oldu."
+  ],
+  [
+   "destek",
+   "Bilgisayarda desteğe ihtiyacınız var mı?"
+  ],
+  [
+   "anlaşmazlık, çatışma",
+   "Bir konuşma anlaşmazlığı çözebilir."
+  ],
+  [
+   "baskı, stres",
+   "Noel'den önce dükkânda baskı büyük."
+  ],
+  [
+   "başarmak, (iş) yapmak",
+   "Ekip bu yıl çok şey başardı."
+  ],
+  [
+   "başarı, performans",
+   "Sınavdaki başarınız çok iyiydi."
+  ],
+  [
+   "gelir",
+   "İki gelirle biraz para biriktirebiliyoruz."
+  ],
+  [
+   "maaş bordrosu",
+   "Maaş bordrosu ay sonunda geliyor."
+  ],
+  [
+   "sosyal sigorta",
+   "Sosyal sigorta doğrudan maaştan ödenir."
+  ],
+  [
+   "ek ödeme",
+   "Pazar çalışması için ek ödeme alıyoruz."
+  ],
+  [
+   "artırmak, yükseltmek",
+   "Firma maaşlara zam yaptı."
+  ],
+  [
+   "artış, zam",
+   "Son zam iki yıl önceydi."
+  ],
+  [
+   "ek, fazladan",
+   "Kutlama için fazladan sandalyeye ihtiyacımız var."
+  ],
+  [
+   "süresiz, belli bir sonu olmayan",
+   "İki yıl sonra süresiz bir sözleşme aldı."
+  ],
+  [
+   "işten çıkarmak; taburcu etmek",
+   "İşletme on kişiyi işten çıkarmak zorunda kaldı."
+  ],
+  [
+   "işten çıkarma; taburcu etme",
+   "İşten çıkarıldıktan sonra hemen yeni bir iş aradı."
+  ],
+  [
+   "emekli maaşı; emeklilik",
+   "Büyükannem beş yıldır emekli maaşı alıyor."
+  ],
+  [
+   "yemekhane",
+   "Yemekhanede bugün balık var."
+  ],
+  [
+   "üniforma",
+   "Otelde herkes üniforma giyer."
+  ],
+  [
+   "iş güvenliği",
+   "Şantiyede iş güvenliği özellikle önemlidir."
+  ]
+ ],
+ "practice": [
+  [
+   "Hangileri birbirine ait?",
+   "Betriebsrat firmanın içinde, Gewerkschaft dışındadır."
+  ],
+  [
+   "Tabelada şöyle yazıyor: „Im Dienst ist immer die Uniform zu tragen.“ Bu ne demek?",
+   "ist … zu tragen = giyilmesi zorunludur."
+  ],
+  [
+   "Mesajı dinleyin. Adrian ne rica ediyor?",
+   "Bugün ve yarın hasta. Saat on birde teslimatı birinin alması gerekiyor."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "Ünlü değişir: ich vertrete, er vertritt."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "übernehmen ayrılmaz, ünlüsü de değişir: wer übernimmt."
+  ],
+  [
+   "Bu isimden gelen sıfatı yazın.",
+   "verantwortlich für + belirtme hâli."
+  ],
+  [
+   "Eksik fiili yazın.",
+   "Daha yapılacak: muss + ortaç + werden."
+  ],
+  [
+   "Fiili Perfekt'te yazın.",
+   "auffallen – fällt auf – ist aufgefallen."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "sich krankmelden: haben, hemen ardından mich, ortaç sonda."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "Bu bir amaç ve yeni bir özne var (nichts): damit."
+  ],
+  [
+   "Dinleyin. Sabah vardiyası cuma günü ne zaman başlıyor?",
+   "halb sechs = 5.30. Öteki günler altıda başlıyor."
+  ],
+  [
+   "Bunu devir teslim için edilgen biçimle söyleyin.",
+   "Rechnung artık öznedir, jemand ise kalkar."
+  ],
+  [
+   "Yalnızca sonucu söyleyin.",
+   "sein + ortaç = iş bitti."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Marek“ ile başlayın.",
+   "haben 2. konumda, ortaç sonda."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Ich möchte den Vorschlag“ ile başlayın.",
+   "möchte varsa ikinci fiil sonda durur."
+  ],
+  [
+   "Toplantıda bir öneri yapıyorsunuz. Hangi cümle doğru?",
+   "vorschlagen iki parçalı fiildir: ich schlage … vor. dass'tan sonra fiil sona gider."
+  ],
+  [
+   "Eksik kelimeyi yazın. Parantez içindeki kelime yardımcı olur: sonuç.",
+   "sodass sonucu söyler. so dass diye de yazabilirsiniz."
+  ],
+  [
+   "Dinleyin. Kim bir şey sipariş edecek?",
+   "Elif: çarşambaya kadar malzemeyi."
+  ],
+  [
+   "Çok fazla işiniz var. Hangi cümle en çok işe yarar?",
+   "Sayısıyla bir olgu, sonra bir soru. Ötekiler suçlama."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "Geçmişle ilgili yumuşak eleştiri: ortaç + hättest."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "verteilen – verteilt, ge- olmadan."
+  ],
+  [
+   "Eksik kelimeyi yazın.",
+   "netto = hesabınıza gelen para."
+  ],
+  [
+   "Sıfatı doğru biçimde yazın.",
+   "Sayıdan sonra, artikelsiz çoğul: fünf zusätzliche (Helme)."
+  ],
+  [
+   "Dinleyin. Ne oldu?",
+   "Islak bir zemin ve ağrıyan bir diz: düşmüş. Kaza hemen yazılıyor."
+  ],
+  [
+   "İlgi zamirini yazın.",
+   "mit + yönelme hâli, der Betriebsrat: mit dem."
+  ],
+  [
+   "İki cümleyi birleştirin.",
+   "obwohl'lu bölüm başta, bu yüzden sonraki bölüm fiille başlar."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "wegen + tamlayan hâli (Genitiv), der Unfall: des Unfalls."
+  ],
+  [
+   "Nasıl olsa daha iyi olurdu, onu söyleyin. sagen ve sollen kullanın.",
+   "hätte + fiil + sollen: sonda iki mastar."
+  ],
+  [
+   "Cümleyi iki kelimeyle tamamlayın.",
+   "vorhaben + zu + fiil."
+  ],
+  [
+   "Almanca söyleyin: Saatlerin doğru olup olmadığını kontrol edebilir misiniz, lütfen?",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Bugün maalesef daha uzun kalamam, ama yarın olur.",
+   ""
+  ]
+ ]
+}

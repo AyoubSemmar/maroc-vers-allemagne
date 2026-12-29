@@ -1,0 +1,724 @@
+{
+ "title": "Hastanede: sağlık, sigorta, telefon — In der Klinik: Gesundheit, Versicherung, Telefon",
+ "intro": "A2'de **Mir tut der Hals weh** demeyi ve randevu almayı öğrendiniz. Şimdi iş ciddileşiyor: bir ağrıyı tam olarak tarif ediyor, bir ameliyata hazırlanıyor, bir ilacın prospektüsünü okuyor ve bir muayenehaneyle telefonda konuşuyorsunuz. Bir kelime ya da bir ücret açık değilse kime soracağınızı da öğreniyorsunuz. Bu ders dil öğretir. Doktorun yerini tutmaz.",
+ "goals": [
+  "ağrıyı tam olarak tarif etmek: nerede, ne zamandan beri, ne kadar şiddetli, ne iyi geliyor",
+  "doğru yeri bulmak: muayenehane, **116 117**, acil servis ya da **112**",
+  "ameliyattan önce basit kelimelerle açıklama istemek: **Könnten Sie mir das bitte einfacher erklären?**",
+  "bir ilacın prospektüsünü okumak ve yan etkilerini sormak",
+  "telefon etmek, sesli mesaj bırakmak ve telefon notu yazmak"
+ ],
+ "dialogue": {
+  "scene": "Amina bu sabah serviste çalışıyor. Hastası Herr Ahrens bugün dizinden ameliyat olacak. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun: Hangi kelimeler ağrıyı, hangi kelimeler korkusunu anlatıyor? **die Skala** = ölçek, burada 0'dan 10'a kadar.",
+  "lines": [
+   "Günaydın, Herr Ahrens. İyi uyudunuz mu?",
+   "Maalesef hayır. Bütün gece terledim, dizim de hâlâ ağrıyor.",
+   "Sıfırdan ona kadar bir ölçekte ağrınız ne kadar şiddetli?",
+   "Yatarken belki üç. Ama bacağımı oynatır oynatmaz yedi.",
+   "Bunu yazıyorum. Şu anda ağrı kesici alıyor musunuz?",
+   "Hayır. Son hapı dün öğlen aldım.",
+   "İyi. Şimdi bir de tansiyonunuz ölçülecek. Lütfen kolunuzu hiç oynatmayın.",
+   "Ameliyattan korkuyorum. Doktor hanım dün çok hızlı konuştu.",
+   "O zaman ona hemen haber veriyorum. Bunu size bir kez daha sakin sakin açıklasın.",
+   "Teşekkür ederim. Bu beni rahatlatıyor."
+  ],
+  "checks": [
+   [
+    "Ağrı en çok ne zaman oluyor?",
+    "„Sobald ich das Bein bewege, sieben.“",
+    "Yatarken yalnızca üç.",
+    "Yalnızca tansiyonunu ölçüyorlar. Orada ağrıdan söz etmiyor."
+   ],
+   [
+    "Amina, hasta korktuğu için ne yapıyor?",
+    "Doktora haber veriyor, doktor da her şeyi bir daha açıklayacak.",
+    "Bu, doktorun işi. Amina yalnızca haberi iletiyor.",
+    "Yalnızca bir şey alıp almadığını soruyor."
+   ],
+   [
+    "Doğru mu, yanlış mı? Herr Ahrens hat gestern Abend eine Tablette genommen.",
+    "Sonuncusunu öğlen aldı: „gestern Mittag“.",
+    "Günün hangi saati olduğuna dikkat edin: Abend değil, Mittag."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Tam olarak tarif edin",
+   "text": "“Ağrıyor” demek doktora yetmez. Beş bilgi yardımcı olur: **nerede**, **ne zamandan beri**, **ne kadar şiddetli**, **ne iyi geliyor ya da kötüleştiriyor** ve **ne alıyorsunuz**. Bunları evde hazırlayın ve yazın.\n\nGereken dil bilgisine bakın:\n\n• **Ne zamandan beri:** seit + yönelme hâli (Dativ) ya da seitdem + yan cümle. Fiil şimdiki zamanda kalır, çünkü hâlâ ağrıyor: Es **tut** seit Montag weh.\n• **Daha iyi ya da daha kötü:** je … desto: **Je länger** ich sitze, **desto schlimmer** wird es. Ya da wenn ve sobald ile bir yan cümle.\n• **Ne kadar şiddetli:** Bu soru çoğu zaman null'dan zehn'e kadar bir ölçekle sorulur. Null, hiç ağrı yok demektir.\n\n**spüren** işe yarayan bir fiildir: bir şeyi vücudunuzla hissedersiniz: Ich spüre meine Finger nicht mehr.\n\nDoktorlar bazen ağrının nasıl bir ağrı olduğunu sorar. Yalnızca iki kelimeyi anlamanız yeter: **stechend** (iğne batırılıyormuş gibi) ve **dumpf** (derinden gelen, keskin olmayan). Kelimeyi bulamazsanız yeri gösterin ve şöyle deyin: Hier, genau hier.",
+   "head": [
+    "doktor soruyor",
+    "cevap verebilirsiniz"
+   ],
+   "examples": [
+    "Ağrı hep geceleri geliyor ve ayağıma kadar iniyor.",
+    "Kazadan beri iki parmağımı tam oynatamıyorum.",
+    "Bir şey yer yemez kendimi daha iyi hissediyorum."
+   ],
+   "checks": [
+    [
+     "Doktor soruyor: „Seit wann haben Sie die Schmerzen?“ Hangi cevap doğru?",
+     "seitdem + yan cümle; ağrı hâlâ sürüyor: şimdiki zaman.",
+     "Bu, geçmişte kalmış bir zamanı anlatır. Soruya cevap vermez.",
+     "vor zwei Wochen geçmişte bir noktadır. Şimdiki zamanla uymaz."
+    ],
+    [
+     "Bir hastayı dinliyorsunuz. Ağrıya ne iyi geliyor?",
+     "Çok yürüdüğünde neredeyse hiçbir şey hissetmiyor.",
+     "Oturduğu yerde, yani ofiste, en kötüsü oluyor.",
+     "İlaçtan hiç söz etmiyor."
+    ],
+    [
+     "Hangi kelime uygun? Je öfter ich die Treppe steige, ___ stärker wird der Schmerz im Knie.",
+     "je … desto, ikisi de karşılaştırma biçimiyle (Komparativ).",
+     "dann je ile değil, wenn ile kullanılır.",
+     "als, iki şeyi karşılaştırırken karşılaştırma biçiminden sonra gelir."
+    ]
+   ]
+  },
+  {
+   "title": "Ich habe mir den Finger verbrannt: vücut",
+   "text": "Kendi vücudunuzun bir yerini incittiğinizde Almanca “benim parmağım” demez. Kişi **yönelme hâlinde** olur, vücudun yeri de **der, die, das** alır: Ich habe **mir den** Finger verbrannt. Bunu Ich wasche mir die Hände cümlesinden biliyorsunuz.\n\nNeden yönelme hâli? Çünkü cümlede belirtme hâlinde bir kelime (den Finger) zaten var. Böyle bir belirtme hâli yoksa **mich** kullanın: Ich habe **mich** verletzt. Ich habe **mich** erkältet. Vücudun yeri **an**'dan sonra gelirse yine **mich** olur: Ich habe **mich an der** Schulter verletzt.\n\nBunun ismi **die Verletzung**'dur (yaralanma). Hasta ya da yaralı birine **Gute Besserung!** (geçmiş olsun) dersiniz.\n\n**wehtun**'da ağrıyan yer öznedir: Mir **tut** die Brust weh. Mir **tun** die Knochen weh.\n\nGörebileceğiniz ya da hissedebileceğiniz bazı belirtiler: Bir yara (**Wunde**) kanayabilir (**bluten**). Birinin yüzü solgun olabilir (**blass**), biri terleyebilir (**schwitzt**) ya da bitkin olabilir (**erschöpft**, yorgundan çok daha fazlası). Hemşireler böyle belirtileri yazar.\n\n**Şimdi sesler.** **pf** için dudaklarınızı p der gibi kapatın ve havayı hemen f'ye bırakın: **Pf**laster, Kno**pf**, Tro**pf**en, Ko**pf**. Kuzeyde birçok insan kelimenin başında yalnızca f der.\n\n**ch** iki türlü okunur. **a, o, u, au**'dan sonra ağzın arkasından gelir: Na**ch**t, Kno**ch**en, Bau**ch**. Öteki bütün seslerden sonra hafiftir ve önden gelir: ni**ch**t, lei**ch**t, Mil**ch**, Kö**ch**in. **chs** çoğunlukla ks diye okunur: sechs, wachsen.",
+   "note": "Türkçede “parmağımı yaktım” dersiniz: kimin parmağı olduğunu -ım eki gösterir. Almancada bunu mir gösterir: mir den Finger. meinen Finger demek anlaşılır, ama alışılmış söyleyiş bu değildir.",
+   "head": [
+    "vücudun yeri",
+    "ne oldu"
+   ],
+   "examples": [
+    "Yüzün bembeyaz! Otursan iyi olur.",
+    "Elini kırdın mı, yoksa yalnızca çarptın mı?",
+    "Üç gece vardiyasından sonra tamamen bitkindi."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "Kişi yönelme hâlinde, vücudun yeri artikelle: mir die Nase.",
+     "Cümlede belirtme hâlinde bir kelime zaten var: die Nase. Bu yüzden kişi mir olur.",
+     "Belirtme hâliyle (die Nase) kullanılan brechen, haben alır."
+    ],
+    [
+     "Hangi kelime uygun? Er hat ___ beim Sport verletzt, aber nicht schlimm.",
+     "Kendini yaraladı. er için bu kelime hem belirtme hem yönelme hâlinde sich'tir.",
+     "ihm başka bir kişi olurdu. Kendisi için sich denir.",
+     "ihn de başka bir kişi olurdu."
+    ],
+    [
+     "Dinleyin. Hangi kelimede ch, Nacht'takinden farklı?",
+     "l'den sonra ch hafiftir, nicht'teki gibi.",
+     "o'dan sonra arkadan gelir, Nacht'taki gibi.",
+     "au'dan sonra arkadan gelir, Nacht'taki gibi."
+    ]
+   ]
+  },
+  {
+   "title": "Doğru yer ve ücreti kim ödüyor?",
+   "text": "Çoğu sorunda önce bir **Hausarztpraxis**'i (aile hekiminin muayenehanesi) ararsınız. Uzman doktor gerekiyorsa çoğu zaman oradan bir **Überweisung** (sevk kâğıdı) alırsınız. Bazı doktorları, örneğin diş hekimini, doğrudan ararsınız.\n\nBilmeniz gereken iki numara: **116 117**, muayenehaneniz kapalıysa ve açılana kadar bekleyemiyorsanız. Gece gündüz çalışır. Dişler için genellikle başka bir numara vardır. **112**, birinin hayatı tehlikedeyse: göğüste şiddetli ağrı, nefes alamamak, uyanmayan bir kişi, birdenbire düzgün konuşamayan ya da vücudunun bir yanını oynatamayan biri. Emin değilseniz ve durum tehlikeli görünüyorsa 112'yi arayın. **Notaufnahme** (acil servis), **Notfall** (acil durum) içindir. Önce en acil hastalara bakılır, bu yüzden ötekiler saatlerce bekleyebilir.\n\n**Sigorta.** Almanya'da yaşayan herkesin bir **Krankenversicherung**'u (sağlık sigortası) olmalıdır. İnsanların çoğu **gesetzlich versichert**'tir (yasal sağlık sigortalı): kartınızı gösterirsiniz ve normalde fatura almazsınız. Bazı şeylerde yetişkinler bir payı kendileri öder, örneğin birçok ilaçta ve hastanede yatılan günlerde. **privat versichert** (özel sigortalı) olanlar ise faturayı normalde kendileri alır, öder ve sigortaya gönderir.\n\nBazen bir muayenehane size ücretini sizin ödeyeceğiniz ek bir muayene önerir. O zaman önce sorun: **Bezahlt das meine Krankenkasse?** Muayene başlamadan önce ücretin size yazılı olarak bildirilmesi gerekir. Hayır diyebilir ya da düşünmek isteyebilirsiniz.",
+   "head": [
+    "ne oldu?",
+    "nereye?"
+   ],
+   "examples": [
+    "Sigorta ödemezse muayene ne kadar tutar?",
+    "Yasal sağlık sigortalıyım. Buyurun, kartım.",
+    "Damla için ek ücret ödemem gerekiyor mu?"
+   ],
+   "checks": [
+    [
+     "Günlerden pazar. Kızınızın sabahtan beri 39,5 ateşi var ve az içiyor. Bilinci açık. Ne yaparsınız?",
+     "Muayenehane kapalı, beklememesi gerekiyor, ama hayati tehlikesi yok.",
+     "Ateşi yüksek ve az içiyor. Bugün birine danışın.",
+     "Pazar günü bunu kimse okumaz."
+    ],
+    [
+     "Muayenehane size ek bir muayene öneriyor. Size paraya mal olup olmayacağını bilmek istiyorsunuz. Ne sorarsınız?",
+     "übernehmen burada ücreti ödemek demektir. Ondan sonra karar verebilirsiniz.",
+     "Böyle sorarsanız ödemeyi zaten kabul etmiş olursunuz.",
+     "Burada ücretten değil, karttan söz ediliyor."
+    ],
+    [
+     "Otobüs durağında bir adam yerde yatıyor ve size cevap vermiyor. Doğru olan hangisi?",
+     "Uyanmıyor. Bu acil bir durum.",
+     "Bu numara hayati tehlike için değildir.",
+     "Haftalar sonra değil, dakikalar içinde yardıma ihtiyacı var."
+    ]
+   ]
+  },
+  {
+   "title": "Ameliyattan önce: önce anlayın, sonra imzalayın",
+   "text": "Ameliyat olacaksanız **Ich werde operiert** (edilgen biçim, Passiv) ya da **Ich lasse mich operieren** (buna siz karar verdiniz) dersiniz.\n\nÖnce bir konuşma yapılır: **das Aufklärungsgespräch** (bilgilendirme görüşmesi). Yasaya göre bir doktor size **konuşarak** ne yapılacağını, hangi risklerin olduğunu ve başka bir yol olup olmadığını açıklamak zorundadır. Bu, düşünecek zamanınız kalsın diye yeterince erken ve **sizin** anladığınız kelimelerle yapılmalıdır. Yalnızca bir kâğıt yetmez. Hayati tehlike varsa ve zaman yoksa durum farklı olabilir.\n\nGörüşmeden sonra bir form imzalarsınız. Yani sıra şöyledir: anlayın, sorun, sonra imzalayın. İmzaladığınız kâğıdın bir kopyasını alırsınız.\n\nBu kelimeler Almanlar için bile zordur. Üç kez sorarsanız kimse sizin hakkınızda kötü düşünmez. İyi bir yöntem, söyleneni kendi kelimelerinizle tekrarlamaktır: **Habe ich Sie richtig verstanden, dass …?**\n\nTercüme edecek birine (**ein Dolmetscher, eine Dolmetscherin**) ihtiyacınız mı var? Bunu hastaneye olabildiğince erken söyleyin, kimin tercüme edebileceğini ve ücreti kimin ödediğini sorun. Böyle bir görüşmede çocuklara tercümanlık yaptırmayın.",
+   "head": [
+    "ne istiyorsunuz",
+    "ne dersiniz"
+   ],
+   "tableCells": [
+    [
+     "basit kelimeler",
+     "doğru anlayıp anlamadığınızı kontrol etmek",
+     "riskler",
+     "başka bir yol",
+     "daha çok zaman",
+     "dil konusunda yardım"
+    ],
+    null
+   ],
+   "examples": [
+    "Ameliyattan sonra hastanede ne kadar kalmam gerekiyor?",
+    "Kocam gelecek hafta omzundan ameliyat oluyor.",
+    "Bir ağrı kesiciye alerjim var. Belgelerimde yazıyor mu?"
+   ],
+   "checks": [
+    [
+     "Doktor çok hızlı açıklıyor. Sonunda size bir form veriyor. Ne dersiniz?",
+     "Önce anlayın, sonra imzalayın.",
+     "O zaman anlamadığınız bir şeyi kabul etmiş olursunuz.",
+     "Görüşme sizin hakkınız. Yalnızca bir kâğıt yetmez."
+    ],
+    [
+     "Doğru anlayıp anlamadığınızı kontrol etmek istiyorsunuz. Hangi cümle bu işe yarar?",
+     "Kendi kelimelerinizle tekrarlıyorsunuz, doktor da evet ya da hayır diyebilir.",
+     "Bu, neyi anladığınız hakkında bilgi vermez.",
+     "Bu, tercüman istemektir. Bir ayrıntıyı kontrol etmez."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "lassen + sich + zu olmadan mastar: bir doktor onu muayene ediyor.",
+     "lassen'den sonra zu gelmez.",
+     "Edilgen biçim için werden gerekir. lassen'de ise sich ve mastar kullanılır."
+    ]
+   ]
+  },
+  {
+   "title": "Was wird gemacht? Serviste",
+   "text": "Hastanede **size** birçok şey yapılır. Bunu hangi hemşirenin yaptığı önemli değildir. Bu yüzden **edilgen biçimle** söylenir: Jetzt **wird** der Blutdruck **gemessen**.\n\nTablonun birinci ve üçüncü satırına bakın: özne nesnenin kendisidir, kişi ise **yönelme hâlinde** kalır: **Dem Patienten** wird Blut abgenommen. Fiil Blut'a uyar, bu yüzden on hasta olsa bile **wird** denir: **Den Patienten wird** Blut abgenommen.\n\nKişiler: Günlük hayatta **der Pfleger, die Pflegerin** (hemşire) denir. Mesleğin adı Pflegefachmann ya da Pflegefachfrau'dur. Onlar insanlara bakar (**pflegen**): yıkanmalarına, yemelerine ve **hareket etmelerine** yardım ederler. Doktor ise bir hastalığı tedavi eder (**behandelt**), örneğin mit **einer Therapie**.\n\n**verbinden**'in iki anlamı vardır. Die Wunde **wird verbunden**: yara temiz bir bezle sarılır. Telefonda: Ich **verbinde** Sie mit der Station: servisle konuşacaksınız.\n\nBakım alanında çalışıyorsanız bu dile her gün ihtiyacınız olur, telc Deutsch B1·B2 Pflege sınavında da: Ne yapacağınızı yapmadan **önce** söyleyin ve hastaya adıyla hitap edin.",
+   "head": [
+    "hemşire ne yapıyor",
+    "hastaya ne yapılıyor"
+   ],
+   "examples": [
+    "Frau Moreno, şimdi kalkmanıza yardım ediyorum.",
+    "Biraz batacak, sonra geçecek.",
+    "Enfeksiyon güçlü bir ilaçla tedavi ediliyor."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "Özne die Tropfen, yani çoğul: werden.",
+     "Kişi yönelme hâlinde kalır: Der Patientin.",
+     "Fiil die Tropfen'e uyar, o da çoğuldur."
+    ],
+    [
+     "Telefonda bir cümle duyuyorsunuz. Şimdi ne olacak?",
+     "Telefonda verbinden: sizi başka bir servise (burada cerrahi) bağlıyorlar.",
+     "Bu, öteki anlamı. Bunu telefonda kimse yapamaz.",
+     "Yalnızca biraz bekliyorsunuz."
+    ],
+    [
+     "Amina kan almak istiyor. Önce ne söyler?",
+     "Adıyla, başlamadan önce ve tam bir cümleyle.",
+     "Bu cümleyle ondan kendi kanını almasını istemiş olur. Kanı alan Amina'dır, yani: ich nehme Ihnen … ab.",
+     "Bu, işin çoktan bittiğini söyler."
+    ]
+   ]
+  },
+  {
+   "title": "Prospektüs: nasıl, ne zaman ve ne yasak?",
+   "text": "Her ilaç kutusunun içinde bir prospektüs vardır: **die Packungsbeilage**. Uzundur, ama bölümleri hep aynıdır. Önce dört şeye bakın:\n\n1. **Ne için?** Es wirkt **gegen** Schmerzen ya da **bei** Fieber.\n2. **Ne kadar ve ne zaman?** Höchstens drei Tabletten am Tag, mit mindestens sechs Stunden Abstand (= aradaki süre).\n3. **Ne zaman almam yasak?** Nehmen Sie das Mittel **nicht, wenn** … ya da **nicht zusammen mit** Alkohol.\n4. **Neler olabilir?** **Nebenwirkungen** (yan etkiler): häufig (sık), selten (seyrek).\n\n**wirken** ilacın yaptığı şeydir, yani etki etmek: Das Mittel wirkt schnell. **Die Wirkung** istediğiniz etkidir, **die Nebenwirkung** ise istemediğiniz etki.\n\nYutulan ilaç için **die Tablette** denir. Yalnız başına **die Pille** çoğunlukla doğum kontrol hapı demektir. **Die Medizin** tıp bilimidir, ama ilaç için de kullanılır.\n\nEczanede başka neler aldığınızı söyleyin, reçetesiz aldıklarınızı da. Hamileyseniz ya da alerjiniz varsa onu da söyleyin. İlaçlar yalnızca **Apotheke**'de (eczane) satılır; **Drogerie**'de (kozmetik ve temizlik ürünleri satan mağaza) da bulunan birkaç basit ilaç dışında. Bir şey aldıktan sonra kendinizi kötü hissederseniz hemen sorun.",
+   "head": [
+    "prospektüste",
+    "anlamı"
+   ],
+   "examples": [
+    "Hamileysem de damlayı alabilir miyim?",
+    "İlacın hangi yan etkileri olabilir?",
+    "Ağrı kesici ancak yarım saat sonra etki ediyor."
+   ],
+   "checks": [
+    [
+     "Prospektüste şunu okuyorsunuz: „Alle acht Stunden eine Tablette.“ Bir günde kaç hap eder?",
+     "Üç kere sekiz saat 24 saattir.",
+     "Sekiz, iki hap arasındaki saat sayısıdır.",
+     "Her seferinde bir hap, ama sekiz saatte bir."
+    ],
+    [
+     "Damlayı alıyorsunuz ve cildiniz kızarıyor. Bu nedir?",
+     "İlaçtan gelen, istemediğiniz bir şey.",
+     "die Wirkung, ilacın yapması gereken şeydir.",
+     "eine Therapie, tedavinin tamamıdır."
+    ],
+    [
+     "Eczacıyı dinleyin. Adam neyi yapmamalı?",
+     "Sütle birlikte iyi etki etmez.",
+     "Eczacı tam da bunu tavsiye ediyor.",
+     "Sabah bir, akşam bir tane alacak."
+    ]
+   ]
+  },
+  {
+   "title": "Telefonda, adım adım",
+   "text": "Telefonda konuşmak zordur, çünkü karşınızdakini görmezsiniz. Dört adım yardımcı olur:\n\n1. **Ad ve neden:** Guten Tag, mein Name ist … Es geht um … Nedeni tek cümleyle söyleyin.\n2. **Doğru kişi:** Können Sie mich bitte mit … verbinden? Kişi orada değilse: Könnten Sie ihm/ihr bitte etwas **ausrichten**? = bir haber iletmek.\n3. **Sayılar ve isimler:** bunları tekrarlayın. Adınızı harf harf söyleyin. Birçok kişi sayıları ikişer ikişer söyler; şöyle sorabilirsiniz: Können Sie die Nummer bitte wiederholen?\n4. **Son:** ne kararlaştırdığınızı söyleyin, teşekkür edin, Auf Wiederhören.\n\n**Bir makine mi açılıyor?** (der Anrufbeantworter, cep telefonunda **die Mailbox**, Avusturya'da die Mobilbox da denir) Beş cümle yeter: kim olduğunuz, neden aradığınız, ne istediğiniz, numaranız (yavaşça, iki kez), teşekkür. Bunları konuşmadan önce yazın.\n\n**Notu başka biri için mi yazıyorsunuz?** O zaman şunları yazın: kimin için, kim aradı, ne zaman, konu ne, ne yapılacak, numara. Tam cümleler gerekmez.\n\nAnlamadıysanız: **Entschuldigung, das habe ich nicht verstanden. Könnten Sie das bitte noch einmal sagen?** Karşınızdakini iyi duyamıyorsanız şöyle deyin: **Die Verbindung ist schlecht.**",
+   "head": [
+    "adım",
+    "ne dersiniz"
+   ],
+   "tableCells": [
+    [
+     "ad ve neden",
+     "doğru kişi",
+     "haber bırakmak",
+     "tekrarlamak",
+     "harf harf söylemek",
+     "son"
+    ],
+    null
+   ],
+   "examples": [
+    "Frau Dr. Lang şu anda bir muayenede. Kendisine bir şey ileteyim mi?",
+    "Saat 16'dan itibaren bana bu numaradan ulaşabilirsiniz.",
+    "Randevumu değiştirmem gerektiği için arıyorum."
+   ],
+   "checks": [
+    [
+     "Telefon konuşmasını dinleyin. Iryna muayenehaneyi neden arıyor?",
+     "„Liegen die Ergebnisse schon vor?“ = Sonuçlar çıktı mı?",
+     "O geçen salı günüydü.",
+     "Kendini nasıl hissettiğini söylemiyor."
+    ],
+    [
+     "Bir daha dinleyin. Iryna muayenehaneye ne zaman gidiyor?",
+     "halb fünf = 16.30.",
+     "O saatte çalışıyor.",
+     "halb fünf, beşten yarım saat sonra değil, yarım saat öncedir."
+    ],
+    [
+     "Herr Demir ile konuşmak istiyorsunuz, ama ofiste değil. Ne dersiniz?",
+     "Karşınızdakinden ona bir haber iletmesini rica ediyorsunuz.",
+     "ausrichten + yönelme hâli: ihm.",
+     "Haberi alacak kişi ve iletilecek şey eksik."
+    ]
+   ]
+  },
+  {
+   "title": "Sağlıklı kalmak ve insanlara saygı gösteren kelimeler",
+   "text": "Doktorlar yaşamınızı da sorar: nasıl uyuduğunuzu, spor yapıp yapmadığınızı, stresiniz olup olmadığını. Açıkça cevap verebilirsiniz. Doktorların ve ekiplerinin, anlattıklarınızı sizin izniniz olmadan başkalarına söylemesi normalde yasaktır.\n\n• **der Schlaf:** Ich schlafe schlecht ein. Ich wache oft auf.\n• **die Bewegung:** Ich bewege mich zu wenig.\n• **rauchen:** Ich bin Raucherin. Er ist Nichtraucher.\n\n**die Sucht** (bağımlılık) bir hastalıktır ve herkesin başına gelebilir. Bir kişi bir şeye bağımlı olabilir (**süchtig nach** ya da **abhängig von**): sigaraya, alkole (**Alkohol**), uyuşturucuya (**Drogen**), haplara ya da oyunlara. Alkol, nikotin ve uyuşturucu gibi maddelere **Suchtmittel** de denir. **Er ist abhängig** deyin ve onu yargılayan kelimeleri kullanmayın. **betrunken** = biri şu anda fazla alkol içmiş. Bu, Sucht ile aynı şey değildir. Danışma merkezleri vardır, aileler de başvurabilir.\n\n**Biri göremiyorsa ya da duyamıyorsa.** **blind** (kör, görme engelli) ve **taub** (sağır) insanlar için kullanılan normal kelimelerdir: eine blinde Kollegin, ein tauber Mann. İşaret dili kullanan biri için **gehörlos** ya da taub denir. **stumm**, “konuşmayan” demektir. Eski “taubstumm” kelimesi insanları incitir, çünkü onların bir dili vardır. Bu kelimeyi kullanmayın. blind ya da taub kelimesini de hiçbir zaman hakaret olarak kullanmayın.",
+   "examples": [
+    "Düzenli yüzmeye başladığımdan beri çok daha iyi uyuyorum.",
+    "Uzun süre hap bağımlısıydı. Bugün iyi.",
+    "Yeni iş arkadaşımız (kadın) işitme engelli. Ona yazıyoruz ya da ellerimizle konuşuyoruz."
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun? Mein Onkel ist süchtig ___ Zigaretten.",
+     "süchtig nach + yönelme hâli.",
+     "von, abhängig ile kullanılır: abhängig von Zigaretten.",
+     "süchtig, auf almaz."
+    ],
+    [
+     "Bir iş arkadaşınız işaret dili kullanıyor. Ondan nasıl söz edersiniz?",
+     "Saygılı kelime budur.",
+     "Bu eski kelime insanları incitir. Onların bir dili vardır.",
+     "stumm, “konuşmayan” demektir. Duymakla ilgili bir şey söylemez."
+    ],
+    [
+     "Dinleyin. Adamın sorunu ne?",
+     "Üçte yine uyanık.",
+     "Onda yatıyor.",
+     "Onda çok yorgun. Sorun üçte başlıyor."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Bir hastanenin bilgi yazısını okuyun. DTZ okuma sınavının 4. bölümünde böyle bir bilgi metni alır ve karar verirsiniz: doğru mu, yanlış mı? Sorular metindekinden başka kelimeler kullanır. **entlassen werden** = burada: eve gitmesine izin verilmek, taburcu olmak.",
+   "checks": [
+    [
+     "Doğru mu, yanlış mı?",
+     "„Wir suchen dann jemanden, der übersetzt.“ Hastanın yalnızca zamanında haber vermesi gerekiyor.",
+     "Üç gün önceden haber verirseniz hastane birini arıyor."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Su, iki saat öncesine kadar serbest. Dört saat öncesi yeterince erken.",
+     "Gece yarısından sonra su değil, yalnızca yemek yasak."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "24 saat araba kullanmak yasak. Hastayı birinin alması gerekiyor.",
+     "„Sie dürfen 24 Stunden lang nicht Auto fahren.“"
+    ]
+   ]
+  },
+  {
+   "task": "Prospektüsü okuyun ve bu insanların neyi yapabileceğine karar verin. **bei Bedarf** = gerektiğinde, **der Schwindel** = baş dönmesi.",
+   "checks": [
+    [
+     "Diego saat 9'da bir hap aldı. Sırtı hâlâ ağrıyor. Bir sonrakini en erken ne zaman alabilir?",
+     "İki hap arasında en az altı saat olmalı.",
+     "Bu yalnızca üç saat sonrası. Üç, bir günde alınabilecek hap sayısıdır.",
+     "Günde üçe kadar serbest."
+    ],
+    [
+     "Marek hapları üç gün aldı. Ağrı geçmiyor. Ne yapmalı?",
+     "Doktora danışmadan üç günden uzun kullanılmaz.",
+     "„Nehmen Sie keine anderen Schmerzmittel dazu.“",
+     "Günde en fazla üç tane."
+    ],
+    [
+     "Bu hapları alanlarda sık sık ne olur?",
+     "Häufig: Magenschmerzen.",
+     "Bu, selten bölümünde yazıyor.",
+     "Bu acil bir durumdur ve sık olmaz."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Vücudun yeri (den Arm) zaten belirtme hâlinde, bu yüzden kişi mir olur.",
+  "Hâlâ ağrıyor, bu yüzden şimdiki zaman: seit + şimdiki zaman.",
+  "Fiil Blut'a uyar, o da tekildir. Den Patienten yönelme hâlidir.",
+  "ausrichten: haberi alacak kişi yönelme hâlinde olur.",
+  "desto'dan sonra önce karşılaştırma biçimi, sonra fiil gelir.",
+  "Ağrıyla savaşıyorsunuz: gegen.",
+  "lassen'den sonra zu gelmez."
+ ],
+ "cloze": {
+  "task": "Marek kazadan sonra bir arkadaşına yazıyor. Her boşluk için doğru kelimeyi seçin. telc sınavındaki gibi (Sprachbausteine) önce bütün metni okuyun.",
+  "why": [
+   "Cümlede vücudun bir yeri (das Knie) var, bu yüzden kişi yönelme hâlinde.",
+   "immer + karşılaştırma biçimi = gittikçe daha …",
+   "Bu nedendir: çabuk yardıma ihtiyacı olanlar öne geçer.",
+   "Geçmişte edilgen biçim: ich wurde untersucht. würde gerçek olmayan bir şeyi anlatır.",
+   "İlaç ağrıya karşı etki eder.",
+   "Bacağını bir hafta oynatmaması gerekiyor.",
+   "bitten + zu + mastar. İki parçalı fiilde zu ortada durur."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce bir doktorun sorularına yüksek sesle cevap verin. Sonra olası bir cevaba bakın.",
+  "startsText": [
+   "Cumadan beri sol ayağım ağrıyor, özellikle burası, aşağısı.",
+   "Ne kadar uzun ayakta durursam ağrı o kadar şiddetleniyor.",
+   "Evet, kuruyemişe alerjim var.",
+   "Affedersiniz, bu kelimeyi bilmiyorum. Daha basit açıklayabilir misiniz?",
+   "İyi günler, adım Rojas, R-O-J-A-S. Pazartesi günkü randevumu ertelemek istiyorum. Lütfen beni geri arayın: 0221 000038, tekrar ediyorum: 0221 000038. Çok teşekkürler!"
+  ],
+  "task": "DTZ konuşma sınavının 2. bölümünde bir fotoğraf görür, onu anlatır, sonra kendi deneyiminizden söz edersiniz. Şu fotoğrafı gözünüzün önüne getirin: beş kişinin olduğu bir bekleme odası (**das Wartezimmer**). Yaklaşık bir ya da bir buçuk dakika konuşun. Sesinizi kaydedin. Not alın, ama her şeyi yazmayın.",
+  "points": [
+   "Ne görüyorsunuz? Orada kimler var ve ne yapıyorlar?",
+   "Ülkenizde hasta olunca ne yapılır? Önce nereye gidersiniz?",
+   "Almanya'da ne farklı? Neyi daha iyi ya da daha kötü buluyorsunuz?",
+   "Bir doktor ziyaretinizi anlatın."
+  ],
+  "check": [
+   "Fotoğrafla başladım: Auf dem Foto sieht man …",
+   "İki ülkeyi bei uns, während ya da aber ile karşılaştırdım.",
+   "Vücudun yerleriyle mir kullandım.",
+   "Ne düşündüğümü söyledim ve bir neden verdim.",
+   "Uzun ara vermeden en az bir dakika konuştum."
+  ]
+ },
+ "words": [
+  [
+   "acil durum",
+   "Bu acil bir durum, çabuk gelin!"
+  ],
+  [
+   "hastane, klinik",
+   "Teyzem büyük bir hastanede çalışıyor."
+  ],
+  [
+   "ameliyat etmek",
+   "Babam yarın ameliyat oluyor."
+  ],
+  [
+   "hemşire (erkek)",
+   "Hemşire bana birazdan bir bardak su getirecek."
+  ],
+  [
+   "(hastaya, yaşlıya) bakmak",
+   "İki yıldır annesine bakıyor."
+  ],
+  [
+   "tedavi etmek",
+   "Bu hastalık iyi tedavi edilebiliyor."
+  ],
+  [
+   "yara",
+   "Yara temiz kalmalı."
+  ],
+  [
+   "kan",
+   "Gömleğinde kan var!"
+  ],
+  [
+   "kanamak",
+   "Burnun kanıyor, al sana bir mendil."
+  ],
+  [
+   "yara bandı",
+   "Ayağım için bir yara bandın var mı?"
+  ],
+  [
+   "iğne (tıpta), şırınga",
+   "İğneden korkmuyorum."
+  ],
+  [
+   "enfeksiyon",
+   "Bu enfeksiyonla yatakta kalsanız iyi olur."
+  ],
+  [
+   "virüs",
+   "Şu sıralar anaokulunda bir virüs dolaşıyor."
+  ],
+  [
+   "ağrı kesici",
+   "Ağrı kesici olmadan uyuyamadım."
+  ],
+  [
+   "tedavi, terapi",
+   "Tedavi altı hafta sürüyor."
+  ],
+  [
+   "etki etmek, iyi gelmek",
+   "Bu çay öksürüğe iyi geliyor."
+  ],
+  [
+   "etki",
+   "Etkisi yaklaşık sekiz saat sürüyor."
+  ],
+  [
+   "yan etki",
+   "İğnenin bende yan etkisi olmadı."
+  ],
+  [
+   "alerji",
+   "İlkbaharda alerjim özellikle şiddetli oluyor."
+  ],
+  [
+   "sağlık sigortası",
+   "Sağlık sigortanız size yeni bir kart gönderecek."
+  ],
+  [
+   "nefes",
+   "Lütfen nefesinizi kısa bir süre tutun!"
+  ],
+  [
+   "solgun",
+   "Yüzün neden bu kadar solgun?"
+  ],
+  [
+   "göğüs",
+   "Öksürük göğsün derinlerinde."
+  ],
+  [
+   "diz",
+   "Merdiven çıkarken dizlerim ağrıyor."
+  ],
+  [
+   "kemik",
+   "Süt kemiklere iyi gelir."
+  ],
+  [
+   "cilt, deri",
+   "Cildi güneşe dayanamıyor."
+  ],
+  [
+   "burun",
+   "Burnum akıyor."
+  ],
+  [
+   "parmak",
+   "Yüzük artık parmağıma olmuyor."
+  ],
+  [
+   "omuz",
+   "Çocuğu omuzlarında taşıyor."
+  ],
+  [
+   "sinir (jemandem auf die Nerven gehen: birinin sinirine dokunmak)",
+   "Diş hekimi sinirin sağlam olduğunu söylüyor."
+  ],
+  [
+   "terlemek",
+   "Bu sıcakta herkes terler."
+  ],
+  [
+   "uyku",
+   "Çocukların çok uykuya ihtiyacı var."
+  ],
+  [
+   "bitkin",
+   "Taşındıktan sonra tamamen bitkindik."
+  ],
+  [
+   "hareket ettirmek, oynatmak; (sich) hareket etmek",
+   "Lütfen sol kolunuzu oynatın!"
+  ],
+  [
+   "hareket",
+   "Her hareket canını acıtıyor."
+  ],
+  [
+   "sakinleştirmek, yatıştırmak; (sich) sakinleşmek",
+   "Baba, ağlayan çocuğu sakinleştiriyor."
+  ],
+  [
+   "bağımlılık",
+   "Uzun yıllar sonra bağımlılığını yendi."
+  ],
+  [
+   "kör, görme engelli",
+   "Köpek, görme engelli bir adamın yolun karşısına geçmesine yardım ediyor."
+  ],
+  [
+   "sağır, işitme engelli",
+   "Büyükannemin bir kulağı sağır."
+  ],
+  [
+   "bağlamak (telefonda); sarmak (yarayı)",
+   "Hattan ayrılmayın, sizi bağlıyorum."
+  ],
+  [
+   "(haber, selam) iletmek",
+   "Lütfen eşinize selamlarımı iletin!"
+  ],
+  [
+   "hissetmek (vücuduyla)",
+   "Buraya bastırınca bir şey hissediyor musunuz?"
+  ],
+  [
+   "kaldırmak",
+   "Ameliyattan sonra ağır bir şey kaldırması yasak."
+  ]
+ ],
+ "practice": [
+  [
+   "Doktorun sorusunu cevabıyla eşleştirin.",
+   "Wo → bir yer, seit wann → bir zaman, wie stark → bir sayı, wann schlimmer → bir durum, was nehmen → bir ilaç."
+  ],
+  [
+   "Her durumu ona yardımcı olanla eşleştirin.",
+   "bluten → Pflaster, Schmerzen → Schmerzmittel, Husten → Hustensaft, Facharzt → Überweisung, reden → Dolmetscherin."
+  ],
+  [
+   "Gece saat on bir. Komşunuz birdenbire düzgün konuşamıyor ve bir kolunu oynatamıyor. Ne yaparsınız?",
+   "Bu, hayati tehlike olabilir. Doğru numara 112'dir ve her dakika önemlidir."
+  ],
+  [
+   "Dinleyin. Hangi numarayı yazarsınız?",
+   "null null null null, sonra vierundzwanzig: 24."
+  ],
+  [
+   "Belirli artikeli yazın (der, die, das, den …).",
+   "die Hand: mir die Hand. Kişiyi zaten mir söylüyor."
+  ],
+  [
+   "“ich” için uygun zamiri yazın.",
+   "Vücudun bir yeri var (die Schulter), bu yüzden yönelme hâli: mir."
+  ],
+  [
+   "Zamiri yazın.",
+   "Vücudun bir yeri yok: belirtme hâli, mich."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Özne yaradır, işi başka biri yapar: werden ile edilgen biçim."
+  ],
+  [
+   "werden'i doğru biçimde yazın (şimdiki zaman).",
+   "Fiil Blut'a uyar, o da tekildir: wird."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "das Pflaster, başta pf ile."
+  ],
+  [
+   "Bu fiilden gelen ismi yazın.",
+   "wirken – die Wirkung."
+  ],
+  [
+   "Bu fiilden gelen ismi yazın.",
+   "sich bewegen – die Bewegung."
+  ],
+  [
+   "Mesajı dinleyin. Frau Simon ne yapacak?",
+   "İlaç listesini getirecek. Gün ve saat aynı kalıyor."
+  ],
+  [
+   "Prospektüste şöyle yazıyor: „Bei Kindern unter zwölf Jahren nicht anwenden.“ İlacı kim alabilir?",
+   "nicht unter zwölf = ancak on iki yaşından itibaren."
+  ],
+  [
+   "Edatı yazın.",
+   "İlaç bir şeye karşı etki eder: gegen."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Je“ ile başlayın: Ne kadar çok uyursam kendimi o kadar iyi hissediyorum.",
+   "je + karşılaştırma biçimi … fiil sonda, desto + karşılaştırma biçimi + fiil."
+  ],
+  [
+   "Bunu könnte ile kibarca söyleyin.",
+   "Könnten Sie …? Mastar sonda durur."
+  ],
+  [
+   "Daha geç geleceğinizi doktorun (kadın) bilmesini istiyorsunuz. Doktor orada değil. Ne sorarsınız?",
+   "ausrichten + yönelme hâli (ihr) + dass."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "verbinden = telefonda başka bir kişiye bağlamak."
+  ],
+  [
+   "İki kişiyi dinleyin. Adam neden doktorda?",
+   "Yeterince uyumadığı için bütün gün yorgun."
+  ],
+  [
+   "Bunu edilgen biçimle söyleyin. Hemşireyi söylemeyin.",
+   "den Blutdruck → der Blutdruck, wird + gemessen."
+  ],
+  [
+   "Fiili Perfekt'te yazın.",
+   "heben – hat gehoben."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Ich“ ile başlayın: Yarın dizimi muayene ettiriyorum.",
+   "lassen 2. konumda, zu olmadan mastar sonda."
+  ],
+  [
+   "Hangi cümle hem saygılı hem doğru?",
+   "gehörlos, işaret dili kullanan bir kişi için doğru kelimedir."
+  ],
+  [
+   "Tek bir kelime yazın.",
+   "abhängig von + yönelme hâli."
+  ],
+  [
+   "Cümleleri bevor ile birleştirin.",
+   "bevor sonraki hareketle kullanılır: unterschreiben. Fiil sonda, hemen ardından ana cümlenin fiili."
+  ],
+  [
+   "Bir faturada şunu okuyorsunuz: „Bitte überweisen Sie den Betrag innerhalb von 30 Tagen.“ Özel sigortanız var. Normalde ne yaparsınız?",
+   "Özel sigortada faturayı ödersiniz, sonra sigortaya gönderirsiniz."
+  ],
+  [
+   "Hastanedeki anonsu dinleyin. Kimin için?",
+   "Ziyaretçiler saat sekizde gitmeli. Hastalar kalıyor, personel çalışmaya devam ediyor."
+  ],
+  [
+   "İlgi zamirini yazın.",
+   "für die Frau: die'nin belirtme hâli. (für + die)"
+  ],
+  [
+   "Cümleleri obwohl ile birleştirin.",
+   "obwohl + fiili sonda olan yan cümle, hemen ardından ana cümlenin fiili."
+  ],
+  [
+   "Bir hastaya Almanca söyleyin: Şimdi tansiyonunuzu ölçüyorum. Lütfen kolunuzu oynatmayın.",
+   ""
+  ],
+  [
+   "Telefonda Almanca söyleyin: Beni Frau Doktor Lang'a bağlayabilir misiniz, lütfen?",
+   ""
+  ]
+ ]
+}

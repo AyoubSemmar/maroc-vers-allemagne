@@ -1,0 +1,772 @@
+{
+ "title": "Sözleşmeler, para ve şikâyetler — So geht das nicht: Verträge, Geld, Beschwerden",
+ "intro": "Yeni telefon çalışmıyor, spor salonu hâlâ para çekiyor, masanın üstünde de bir ödeme ihtarı duruyor. Bu derste müşteri olarak normalde hangi haklarınızın olduğunu, sözleşmeler ve para için hangi kelimelere ihtiyacınız olduğunu öğreniyorsunuz. Bir şikâyet mektubu ve bir iptal mektubu yazıyor, telefonda sakin kalıyorsunuz.",
+ "goals": [
+  "bir sözleşmede fiyatı, asgari süreyi ve iptal bildirme süresini anlamak",
+  "bozuk bir ürünü geri götürmek ve ne istediğinizi söylemek",
+  "bir ödeme ihtarına tepki vermek ve borç konusunda yardım bulmak",
+  "beş adımda yaklaşık 100 kelimelik bir şikâyet yazmak",
+  "dört cümleyle bir iptal mektubu yazmak"
+ ],
+ "dialogue": {
+  "scene": "Diego üç hafta önce şehir merkezindeki bir dükkândan yeni bir telefon aldı. Şimdi yine dükkânda. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun: Diego'nun hangi cümlesi konuşmayı değiştiriyor? **der Verkäufer** = satan kişi, satıcı; yasada bu, dükkânın kendisidir.",
+  "lines": [
+   "İyi günler! Size nasıl yardımcı olabilirim?",
+   "İyi günler. Bu telefonu şikâyet etmek istiyorum. Üç hafta önce sizden aldım, dünden beri de şarj olmuyor.",
+   "Yere mi düşürdünüz?",
+   "Hayır. Başka bir kablo da denedim. Buyurun, fişi.",
+   "O zaman lütfen onu üreticiye gönderin. Adres kitapçıkta yazıyor.",
+   "Kusura bakmayın, ama bunu kabul etmiyorum. Cihazı sizden aldım. Kusurdan üretici değil, siz sorumlusunuz.",
+   "Haklısınız. Tamir ettirebiliriz. Bu yaklaşık üç hafta sürer.",
+   "Telefonumdan bu kadar uzun süre vazgeçemem. Yeni bir cihazı tercih ederim.",
+   "Bu model şu anda yok. Cuma günü yine gelecek. Bu sizin için uygun mu?",
+   "Evet, bu iyi bir öneri. Bunu bana kısaca yazılı olarak verebilir misiniz, lütfen?"
+  ],
+  "checks": [
+   [
+    "Telefonun nesi var?",
+    "„Seit gestern lädt es nicht mehr.“",
+    "Bunu satıcı soruyor, Diego da hayır diyor.",
+    "Diego ikinci bir kablo bile denedi."
+   ],
+   [
+    "Dükkândaki adam önce ne istiyor?",
+    "„Dann schicken Sie es bitte an den Hersteller.“",
+    "Başka bir model önermiyor.",
+    "Fiş Diego'nun yanında."
+   ],
+   [
+    "Sonunda neyde anlaşıyorlar?",
+    "Aynı model cuma günü geliyor.",
+    "Paranın geri verilmesinden söz etmiyorlar.",
+    "Bu, Diego için çok uzun."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "İmzalamadan önce: fiyat, süre, iptal",
+   "text": "Telefon, internet ya da spor salonu sözleşmesinde her ay ödeme yaparsınız. Bir dergi, bir bilet ya da bir uygulama da böyle olabilir: buna **das Abonnement** (abonelik), kısaca **das Abo** denir. Firma **der Anbieter**'dir (hizmeti veren firma).\n\nİmzalamadan önce üç şeye bakın:\n\n• **fiyat**, ilk aylardan sonraki fiyat da. Çoğu zaman düşük başlar, sonra yükselir.\n• **die Mindestlaufzeit** (asgari süre): en az ne kadar kalmanız gerektiği. Spor salonu ya da telefon sözleşmesinde en fazla iki yıl.\n• **die Kündigungsfrist** (iptal bildirme süresi): sözleşmenin sonundan ne kadar önce iptal etmeniz gerektiği.\n\nSondaki küçük yazılara **das Kleingedruckte** denir. Okuyun ya da birine açıklatın.\n\n**İlk süreden sonra ne olur?** Mart 2022'den beri yapılan bu tür sözleşmelerin çoğunda şu geçerlidir: Belli bir sonu olmadan devam ederler ve siz **istediğiniz zaman, bir ay önceden bildirerek** çıkabilirsiniz. Daha önce çoğu zaman bütün bir yıl uzarlardı. Sigorta sözleşmelerinin kendi kuralları vardır.\n\n**Kapıda ve sokakta:** ein Vertreter (pazarlamacı) ya da tabletli güler yüzlü biri “yalnızca bilgi için” adınızı mı istiyor? Hiçbir şey imzalamak zorunda değilsiniz. Şöyle deyin: Ich unterschreibe nichts sofort. Geben Sie mir bitte den Vertrag mit.",
+   "head": [
+    "sözleşmede",
+    "ne demek"
+   ],
+   "tableCells": [
+    null,
+    [
+     "ilk süre bitince belli bir sonu olmadan devam eder",
+     "en az 12 ay kalmanız gerekir",
+     "çıkmak istediğiniz günden bir ay önce",
+     "her ay, ayın ilk günü",
+     "bunu yalnızca bir kez, başta ödersiniz"
+    ]
+   ],
+   "examples": [
+    "Firma, bana sormadan fiyatı yükseltti.",
+    "Gazeteye yarım yıllığına abone oldum.",
+    "Pazarlamacı kadın kibardı, ama hiçbir şey imzalamadım."
+   ],
+   "checks": [
+    [
+     "Marek'in spor salonu sözleşmesi 1 Eylül 2026'da 12 ay süreyle başladı. İptal etmiyor. Ekim 2027'de doğru olan hangisi?",
+     "İlk süreden sonra: istediğiniz zaman, bir ay önceden bildirerek.",
+     "Mart 2022'den önceki eski sözleşmelerde çoğu zaman böyleydi.",
+     "Biri iptal edene kadar devam eder."
+    ],
+    [
+     "„9,99 Euro in den ersten sechs Monaten, danach 24,99 Euro.“ Yedinci ay ne kadar tutar?",
+     "danach = ilk altı aydan sonra.",
+     "Yalnızca ilk altı ay bu kadar ucuzdur.",
+     "İki fiyat toplanmaz."
+    ],
+    [
+     "Kapıdaki bir adam şöyle diyor: „Bitte unterschreiben Sie hier, das ist nur für die Information.“ En iyi cevap hangisi?",
+     "Kibarsınız ve hiçbir şey imzalamıyorsunuz.",
+     "Bir imza, bir sözleşmenin başlangıcı olabilir.",
+     "Hayır diyebilirsiniz, ama ona hakaret etmeyin."
+    ]
+   ]
+  },
+  {
+   "title": "İnternetten alındı ya da bozuk: haklarınız",
+   "text": "**1. durum: İnternetten aldınız ve beğenmediniz.** Normalde ürünün geldiği günden itibaren **14 gününüz** vardır. Neden söylemeniz gerekmez. Buna **der Widerruf** (cayma) denir. Bunu dükkâna açıkça bildirmeniz gerekir: bir e-posta ya da sitedeki cayma düğmesi yeter. Hiçbir şey söylemeden paketi geri göndermek yetmez. **İstisnalar** vardır, örneğin belli bir tarih için konser biletleri, yalnızca sizin için yapılan şeyler ve çabuk bozulan yiyecekler.\n\n**Şehirdeki bir dükkânda** bu hakkınız yoktur. Dükkân ürünü yine de geri alıyorsa bunu iyi niyetinden yapar: **aus Kulanz**.\n\n**2. durum: Ürün kusurlu.** O zaman internetten mi, dükkândan mı aldığınız fark etmez. (Özel bir kişiden alırsanız kurallar başkadır.) Yeni ürünlerde, kusur baştan beri varsa **satıcı** **iki yıl** sorumludur. İlk yıl içinde kusurun baştan olmadığını satıcının kanıtlaması gerekir. Önce siz seçersiniz: **tamir ya da yenisi**. Paranın geri alınması genellikle daha sonra, bunlar işe yaramadığında gelir. Satıcı, 31 Temmuz 2026'da ya da daha sonra aldığınız bir ürünü tamir ederse iki yıllık süre bir yıl uzar, ama yalnızca bir kez.\n\n**die Garantie** (garanti) başka bir şeydir: üretici ya da dükkân isterse, kendi kurallarıyla verir.\n\nSatın alınan bir ürün hakkında şikâyette bulunmak = **etwas reklamieren**, die Reklamation. Fişi ya da fişin fotoğrafını saklayın.",
+   "note": "Dikkat, tuzak: reklamieren, reklam yapmak demek değildir! Kusurlu bir ürünü şikâyet etmek demektir. Türkçedeki “reklam”ın Almancası die Reklame ya da die Werbung'dur.",
+   "head": [
+    "",
+    "Widerruf",
+    "Reklamation"
+   ],
+   "tableCells": [
+    [
+     "neden?",
+     "nereden alındı?",
+     "ne kadar süre?",
+     "ne alırsınız?"
+    ],
+    [
+     "neden gerekmez",
+     "internetten, telefonda, kapınızda",
+     "normalde 14 gün",
+     "paranızı geri"
+    ],
+    [
+     "ürün kusurlu",
+     "her yerden",
+     "iki yıl (yeni ürünler)",
+     "önce tamir ya da yenisi"
+    ]
+   ],
+   "examples": [
+    "Alıcı, tamir ile yeni cihaz arasında seçim yapabilir.",
+    "Sipariş ettiğim kazak bana dar geliyor. Satın almaktan cayıyorum.",
+    "Lambayı şikâyet edip geri götürdüm, çünkü iki gün sonra bozuldu."
+   ],
+   "checks": [
+    [
+     "Priya bir dükkândan mavi bir palto aldı. Evde rengini çirkin buluyor. Doğru olan hangisi?",
+     "Kusur yok, internetten de alınmadı: Dükkân iyi niyet gösterebilir, ama zorunda değildir.",
+     "Bu, internetten, telefonda ya da kapıda alınan şeyler içindir.",
+     "Paltoda kusur yok."
+    ],
+    [
+     "Yeni bir çamaşır makinesi beş ay sonra bozuldu. Önce kiminle konuşulur?",
+     "Satıcı iki yıl sorumludur.",
+     "Ancak bir Garantie varsa ve onu kullanmak istiyorsanız.",
+     "Onlar, çözüm bulamadığınızda danışmanlık verir."
+    ],
+    [
+     "Hangi şeyi normalde yalnızca beğenmediğiniz için geri GÖNDEREMEZSİNİZ?",
+     "Yalnızca sizin için yapıldı: bir istisna.",
+     "İnternetten alınan normal ürün: 14 gün.",
+     "Telefonda verilen siparişte de kural 14 gündür."
+    ]
+   ]
+  },
+  {
+   "title": "Para kelimeleri: hesap, taksit, faiz",
+   "text": "**Elinizde** **das Bargeld** (nakit para) vardır: **der Schein** (kâğıt para) ve **die Münze** (madenî para). **Bankada** bir hesabınız vardır. Hesaba para yatırabilir (**einzahlen**) ya da hesaptan para çekebilirsiniz (abheben). Banka da bir tutarı bir hesaptan ötekine havale eder.\n\nHavale için **IBAN** gerekir. Eski numaralar, yani Kontonummer (hesap numarası) ve **Bankleitzahl** (banka kodu), onun içinde gizlidir. Banka kartının resmî adı girocard'dır, ama birçok kişi hâlâ **ec-Karte** der. PIN'inizi hiçbir zaman kimseye söylemeyin, telefondaki “bankaya” bile.\n\n**Taksitle almak (die Rate):** Her ay bir parça ödersiniz. Kulağa kolay gelir, ama toplam tutara bakın. **Zinsen** (faiz) ödemeniz gerekiyorsa ürün pahalılaşır: 12 mal 50 Euro **sind** 600 Euro; oysa kanepe 540 euro tutar.\n\n**Gelen para** **die Einnahme** (gelir), giden para **die Ausgabe**'dir (gider). Dükkân iyi satarsa **einen Gewinn** (kâr) yapar, yoksa **einen Verlust** (zarar).\n\nDükkânlardaki fiyatlara **die Mehrwertsteuer** (KDV) dâhildir. Faturada ayrı bir satırda görürsünüz.\n\n**der Betrag** ve **die Summe**, ikisi de bir para tutarıdır. Summe, sayıları toplayınca çıkan sonuçtur.",
+   "head": [
+    "fiil",
+    "isim"
+   ],
+   "examples": [
+    "Yanımda nakit yok. Kartla ödeyebilir miyim?",
+    "Arabayı bankadan bir krediyle finanse ediyoruz.",
+    "Tutar ay sonunda hesaptan çekiliyor."
+   ],
+   "checks": [
+    [
+     "„Null Euro heute! Nur 24 Raten zu 45 Euro.“ Yandaki dükkânda aynı televizyon 899 euro. Doğru olan hangisi?",
+     "24 × 45 = 1.080 euro.",
+     "Hesaplayın: 24 × 45, 899'dan fazladır.",
+     "1.080, 899 değildir."
+    ],
+    [
+     "Hesabınıza 200 euro nakit yatırmak istiyorsunuz. Bankada ne dersiniz?",
+     "Para hesaba giriyor.",
+     "O zaman hesaptan para çıkar.",
+     "O zaman para sizin değildir."
+    ],
+    [
+     "Hangi kelime uygun? Im ersten Jahr hat das Café mehr ausgegeben als eingenommen. Es hat einen ___ gemacht.",
+     "Giden para gelenden fazla.",
+     "O zaman gelen para gidenden fazla olurdu.",
+     "ein Betrag herhangi bir tutardır. „machen“ ile kullanılmaz."
+    ]
+   ]
+  },
+  {
+   "title": "Ödeme ihtarı: hiçbir zaman görmezden gelmeyin",
+   "text": "Bir faturayı unuttunuz. Önce çoğu zaman kibar bir mektup gelir: **die Zahlungserinnerung** (ödeme hatırlatması). Sonra **die Mahnung** (ödeme ihtarı) gelir, belki ek bir ücretle. Şimdi ne yapmalı? Yalnızca üç iyi cevap vardır:\n\n1. **Kontrol edin.** Bu firmayı tanıyor muyum? Bunu satın aldım mı? Tutar doğru mu? Zaten ödedim mi? Bazı mektuplar gerçek değildir, sahtedir.\n2. **Doğruysa: ödeyin** ve havaleye faturanın numarasını yazın. Hepsini birden ödeyemiyorsanız son tarihten **önce** arayın ve taksit isteyin.\n3. **Yanlışsa: yazılı olarak itiraz edin** ve nedenini söyleyin. Örneğin: Den Betrag habe ich bereits am 3. Mai überwiesen.\n\nEn kötü cevap, mektubu çekmeceye koymaktır. **Mahkemeden** bir mektup gelirse (der Mahnbescheid), itiraz etmek için yalnızca **iki haftanız** vardır. O zaman hemen yardım alın.\n\n**Borç suç değildir** ve yalnız değilsiniz. Belediyelerin ve Caritas, Diakonie gibi kuruluşların resmen tanınan borç danışma merkezleri (**die Schuldnerberatung**) **ücretsiz** yardım eder. Randevu için beklemeniz gerekebilir, bu yüzden erken arayın. İnternette çabuk çözüm sözü veren ve önce para isteyen firmalara dikkat edin.",
+   "head": [
+    "durum",
+    "cümle"
+   ],
+   "tableCells": [
+    [
+     "ödendi bile",
+     "yanlış tutar",
+     "şu anda yeterince para yok",
+     "tanınmayan firma"
+    ],
+    null
+   ],
+   "examples": [
+    "İyi kazandığı hâlde borçları var.",
+    "Danışma merkezi, giderlerimi düzene koymama yardım etti.",
+    "Bir hata yüzünden tutar hesaptan iki kez çekildi."
+   ],
+   "checks": [
+    [
+     "Oleh, geçen hafta ödediği bir fatura için ihtar alıyor. En iyisi ne yapmak?",
+     "Mektup yanlış, bu yüzden kanıtıyla birlikte yazılı olarak itiraz ediyor.",
+     "Firma bunu bilmiyor. Başka mektuplar gelebilir.",
+     "O zaman iki kez ödemiş olur."
+    ],
+    [
+     "Mesajı dinleyin. Kadın ne istiyor?",
+     "Her ay 60 euro: üç taksit.",
+     "180 euroyu kabul ediyor.",
+     "Fatura elinde ve doğru olduğunu söylüyor."
+    ],
+    [
+     "Borç konusunda normalde kim ücretsiz yardım eder?",
+     "Tanınan merkezler, borcu olan insanlardan para almaz.",
+     "Dikkat: Bazıları önce para ister.",
+     "O bir şey satmak istiyor."
+    ]
+   ]
+  },
+  {
+   "title": "Beş adımda şikâyet mektubu",
+   "text": "İyi bir şikâyet (**die Beschwerde**) kısa, kibar ve kesindir. Okuyan kişi bir dakika sonra ne yapılması gerektiğini bilmelidir. Beş adım:\n\n1. **Numaralı konu satırı:** Bestellung Nr. 4471 – Kaffeemaschine defekt\n2. **Ne aldım ve ne zaman?** Am 24. Mai habe ich bei Ihnen … gekauft.\n3. **Sorun ne?** Leider funktioniert das Gerät, **das** ich bestellt habe, nicht richtig. Yalnızca olgular. Ne zaman oldu? Neyi denediniz?\n4. **Ne istiyorum?** Ich bitte Sie, das Gerät **zu reparieren**.\n5. **Ne zamana kadar?** bis zum 28. Juni ya da innerhalb von 14 Tagen. Tarih daha açıktır.\n\n**Gereken dil bilgisini** zaten biliyorsunuz:\n\n• ürün için bir ilgi cümlesi: das Gerät, das …\n• karşıtlık için obwohl: Es geht nicht an, **obwohl** ich alles richtig angeschlossen habe.\n• bitten + zu: Ich **bitte** Sie, mir das Geld **zurückzuzahlen**.\n• neden için wegen + tamlayan hâli (Genitiv): **wegen eines Mangels**\n\nKopyaları ekleyin, fişin aslını hiçbir zaman göndermeyin. telc B1 ve DTZ'de aynı mektup dört maddeyle gelir; orada da yaklaşık 100 kelime iyi bir uzunluktur.",
+   "head": [
+    "ne zamana kadar?",
+    "hâl"
+   ],
+   "tableCells": [
+    null,
+    [
+     "bis zu + yönelme hâli",
+     "innerhalb von + yönelme hâli",
+     "innerhalb + tamlayan hâli"
+    ]
+   ],
+   "examples": [
+    "Teslim ettiğiniz raf eksik geldi. Dört vidası yok.",
+    "Yeni cihazı ne zaman alacağımı bana en geç cuma günü bildirin, lütfen.",
+    "Cihazı tutmak istemiyorum ve paramın geri verilmesini rica ediyorum."
+   ],
+   "checks": [
+    [
+     "Sorunun ne olduğunu tam olarak söyleyen cümle hangisi?",
+     "Ne zaman, ne, ne kadar sonra: Okuyan bunu kontrol edebilir.",
+     "Duygu anlaşılıyor, ama kusur anlaşılmıyor.",
+     "Okuyan ne yapacağını bilmiyor."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "bitten + zu + mastar sonda.",
+     "dass'tan sonra bir özne gerekirdi: dass Sie mir … schicken.",
+     "bitten + belirtme hâli: Sie."
+    ],
+    [
+     "Okuyan için en açık süre hangisi?",
+     "Günü herkes bilir.",
+     "Bu, yarın da olabilir, iki ay sonra da.",
+     "O zaman belki hiçbir şey olmaz."
+    ]
+   ]
+  },
+  {
+   "title": "Dört cümleyle iptal",
+   "text": "İptal mektubunda (**die Kündigung**) hikâye gerekmez. Normal sürede çıkıyorsanız neden söylemeniz bile gerekmez. Dört cümle yeter:\n\n1. **Hiermit kündige ich meinen Vertrag mit der Kundennummer 30 18 75 fristgerecht zum nächstmöglichen Termin.**\n2. **Bitte bestätigen Sie mir die Kündigung und das Datum, an dem der Vertrag endet, schriftlich.**\n3. **Ab diesem Tag dürfen Sie kein Geld mehr von meinem Konto abbuchen.**\n4. **Vielen Dank im Voraus.**\n\nfristgerecht = süresinde, zamanında. Tarihten emin değilseniz zum nächstmöglichen Termin işinize yarar: O zaman mümkün olan en erken gün geçerlidir.\n\n**Nasıl gönderirsiniz?** Telefon, internet ve spor salonu sözleşmelerinin çoğunda bir e-posta yeter. Firmanın sitesinde çoğu zaman **Verträge hier kündigen** düğmesi vardır; böyle sözleşmeleri internette satan firmaların bunu normalde koyması gerekir. Onayı saklayın. Cevap gelmezse mektubu taahhütlü gönderin (das Einschreiben): O zaman bunu kanıtlayabilirsiniz.\n\n**İşiniz ve eviniz** konusunda dikkatli olun: Bu fesih bildirimleri için kâğıt ve el ile atılmış imza gerekir. E-posta geçerli değildir.\n\nSözleşmeyi bitirmek için başka bir resmî kelime **auflösen**'dir: Wir lösen den Vertrag auf, iki tarafın da kabul ettiğini söyler.",
+   "head": [
+    "bölüm",
+    "cümle"
+   ],
+   "tableCells": [
+    [
+     "ne yapıyorum",
+     "hangi güne",
+     "sizden ne istiyorum"
+    ],
+    null
+   ],
+   "examples": [
+    "Zamanında iptal ettim, ama aidat yine de hesaptan çekildi.",
+    "Size bir onay geldi mi?",
+    "Hesabını kapattı ve parayı yanında götürdü."
+   ],
+   "checks": [
+    [
+     "Ne eksik? „Hiermit kündige ich zum nächstmöglichen Termin. Mit freundlichen Grüßen Iryna Koval“",
+     "Sözleşmenin adı ve müşteri numarası.",
+     "Neden gerekmez.",
+     "Firma bunu biliyor."
+    ],
+    [
+     "İki hafta önce e-postayla iptal ettiniz. Kimse cevap vermedi. Ne yaparsınız?",
+     "Artık mektubun ulaştığını kanıtlayabilirsiniz.",
+     "O zaman vakit kaybedersiniz.",
+     "E-posta sizin kanıtınız. Onu saklayın."
+    ],
+    [
+     "Hangi sözleşme için e-posta yetmez?",
+     "Ev için fesih bildirimi kâğıt üzerinde ve elle imzalanmış olmalıdır.",
+     "Burada genellikle bir e-posta yeter.",
+     "Genellikle bir e-posta ya da düğme yeter."
+    ]
+   ]
+  },
+  {
+   "title": "Ton merdiveni: dostça, kararlı, hiçbir zaman kaba değil",
+   "text": "Çok sert başlarsanız sonraya bir şeyiniz kalmaz. Üç basamaklı bir merdiven düşünün:\n\n1. **Dostça:** Es tut mir leid, aber da stimmt etwas nicht. / Vielleicht ist es ein Versehen.\n2. **Açık:** Ich bin damit nicht zufrieden. / Damit bin ich nicht einverstanden.\n3. **Kararlı:** Ich erwarte, dass Sie das bis Freitag klären. / Sonst wende ich mich an die Verbraucherzentrale.\n\nAncak önceki basamak işe yaramadıysa bir basamak yukarı çıkın.\n\n**Hiçbir zaman hakaret etmeyin.** Kişiden değil, konudan söz edin. Sie sind unfähig değil, **Das Problem ist noch nicht gelöst.** Hakaret yüzünden polis bile devreye girebilir.\n\n**Ses tonu:** Her zamankinden biraz daha yavaş ve biraz daha alçak sesle konuşun. O zaman kararlı bir cümle bile sakin duyulur. So geht das nicht! kararlı bir cümledir; her cümlede değil, bir kez söyleyin.\n\nKarşı taraf da konunun kapanmasını ister. **entgegenkommen**, birine doğru biraz yol almak, yani kolaylık göstermek demektir: Könnten Sie mir **entgegenkommen**? Siz de bir şey önerin: Wenn Sie die Gebühr streichen, zahle ich noch heute.\n\nSorun çözülünce de: Vielen Dank, das ist sehr entgegenkommend.",
+   "head": [
+    "çok sert",
+    "daha iyi"
+   ],
+   "examples": [
+    "Çok işiniz olduğunu anlıyorum. Yine de bugün bir çözüme ihtiyacım var.",
+    "Satıcı bana kolaylık gösterdi: Yalnızca yarısını ödüyorum.",
+    "Kısa bir özür bana yeterdi."
+   ],
+   "checks": [
+    [
+     "Altı bardaktan biri kırık olduğu için ilk kez yazıyorsunuz. En iyi başlangıç cümlesi hangisi?",
+     "1. basamak: dostça ve kesin.",
+     "Bu 3. basamak. 1. basamakla başlayın.",
+     "İnsanlara saldırıyorsunuz. Bardaktan söz edin."
+    ],
+    [
+     "Hangi cümle bir anlaşma öneriyor?",
+     "İki taraf da bir şey veriyor.",
+     "Bu yalnızca kızgın olduğunuzu söylüyor.",
+     "Bu, çözüm değil, kusurun kendisi."
+    ],
+    [
+     "Sesi ve kelimeleri dinleyin. Arayan kişi merdivenin hangi basamağında?",
+     "Ich erwarte … sonst …: kararlı, tarihli, hakaretsiz.",
+     "Ne „vielleicht“ var ne de „leider“.",
+     "Yalnızca mektuplardan, tarihlerden ve paradan söz ediyor."
+    ]
+   ]
+  },
+  {
+   "title": "Telefonda: sayılar, sakinlik ve bir sonuç",
+   "text": "Aynı beş adım telefonda da işe yarar. Aramadan **önce** sözleşmeyi, bir kalemi ve bir takvimi yanınıza koyun.\n\n**Sayılar.** Uzun numaraları **ikişer ikişer** okuyun ve her çiftten sonra durun: 30 18 75 → dreißig – achtzehn – fünfundsiebzig. Telefonda **zwei** ve **drei** birbirine benzer, bu yüzden birçok kişi **zwo** der. Geri sorun: Ich wiederhole: …\n\n**Tutarlar:** 49,90 € → neunundvierzig **Euro** neunzig. 1.250 € → eintausendzweihundertfünfzig Euro. Nokta yalnızca okumayı kolaylaştırır; virgül centleri ayırır.\n\n**Yüksek sesle hesaplarken:** 40 **plus** 5 ist 45. 40 € + 19 % → vierzig Euro plus neunzehn Prozent.\n\n**Konuşmayı yolunda tutun:**\n\n• Mit wem spreche ich, bitte? (adı yazın)\n• Es geht um meine Rechnung vom 2. Juni.\n• Was schlagen Sie vor?\n• Damit bin ich einverstanden. / Das genügt mir leider nicht.\n• **Ich fasse zusammen:** Sie schicken mir bis Freitag ein neues Gerät.\n• Könnten Sie mir das bitte per E-Mail bestätigen?\n\nSon ikisi en önemlileridir. Kimsenin yazmadığı bir şeyi sonradan kanıtlamak zordur.",
+   "note": "Almanca, 21 ile 99 arasındaki sayılarda önce küçük sayıyı söyler: 43 = dreiundvierzig, yani “üç ve kırk”. Türkçedeki sırayla yazarsanız kolayca 34 olur. İki rakamı da duyduktan sonra yazın.",
+   "head": [
+    "okuduğunuz",
+    "söylediğiniz"
+   ],
+   "examples": [
+    "Yanlış bir fatura yüzünden arıyorum.",
+    "Bir dakika lütfen, adınızı not ediyorum.",
+    "Fatura yanlış hesaplanmış: Üç ay değil, yalnızca iki ay."
+   ],
+   "checks": [
+    [
+     "Dinleyin. Hangi müşteri numarasını duyuyorsunuz?",
+     "dreiundvierzig = 43, siebenundachtzig = 87: Önce küçük sayı söylenir.",
+     "vierunddreißig 34 olurdu.",
+     "sechzehn 16'dır, sechzig 60."
+    ],
+    [
+     "Kararlaştırdığınız şeyi kimse unutmasın diye sonunda ne dersiniz?",
+     "Sonucu tekrarlıyorsunuz, karşı taraf da evet diyebilir.",
+     "Bunu başta sorun.",
+     "O zaman hiçbir şey kesin değildir."
+    ],
+    [
+     "Dinleyin. Kadın ne kadar ödeyecek?",
+     "15 euro yalnızca bir kez ödeniyor.",
+     "Ücret yalnızca ilk ay için: einmalig.",
+     "15 euro, başta ödenen ek ücret."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Iryna spor salonu sözleşmesini iptal etti. Cevabı okuyun. telc B1 ve DTZ okuma sınavlarında bunun gibi resmî mektuplar vardır.",
+   "checks": [
+    [
+     "Iryna spor salonuna ne zamana kadar gidebilir?",
+     "Sözleşme 31 Ağustos'ta bitiyor.",
+     "İptali 14 Haziran'da bildirdi, ama sözleşme devam ediyor.",
+     "15 Temmuz, ara verme önerisi için son tarih."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Temmuzda ve ağustosta.",
+     "„… wird noch im Juli und im August abgebucht.“"
+    ],
+    [
+     "Hâlâ ayrılmak istiyorsa ne yapması gerekiyor?",
+     "„Sonst müssen Sie nichts weiter tun.“ Yalnızca kart geri verilecek.",
+     "Bu yalnızca ara vermek isteyenler için.",
+     "Ancak kartı kaybettiyse."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Sözleşme aynı süre kadar uzuyor.",
+     "„Der Vertrag verlängert sich dann allerdings um dieselbe Zeit.“"
+    ]
+   ]
+  },
+  {
+   "task": "Oleh posta kutusunda bu mektubu buluyor. Bunun onun için ne anlama geldiğine karar verin. **betrachten Sie … als erledigt** = başka bir şey yapmanız gerekmiyor.",
+   "checks": [
+    [
+     "Oleh faturayı üç gün önce ödedi. Ne yapmalı?",
+     "O zaman bu mektup „erledigt“.",
+     "„Falls Sie … bereits gezahlt haben …“: O zaman hayır.",
+     "Mektup parayla ilgili."
+    ],
+    [
+     "Her şeyi birden ödeyemezse ne mümkün?",
+     "„… oder möchten Sie in Raten zahlen? Rufen Sie uns einfach an.“",
+     "Bunu kimse önermiyor.",
+     "Hiçbir zaman beklemeyin. Son tarihten önce arayın."
+    ]
+   ]
+  },
+  {
+   "task": "Bu ilanın küçük yazılarını okuyun. **kündbar** = iptal edilebilir.",
+   "checks": [
+    [
+     "Ücretsiz iki sayıyı okuyorsunuz, sonra hiçbir şey yapmıyorsunuz. Ne olur?",
+     "„… erhält das Magazin weiter für 4,50 Euro im Monat.“",
+     "Ancak iki hafta içinde hayır derseniz.",
+     "Yalnızca ilk ikisi ücretsiz."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "kündigen belirtme hâli ister, edat almaz.",
+  "İlgi zamiri: das (= welches).",
+  "bitten + belirtme hâli.",
+  "warten, auf ister. Kararlı bir mektupta erwarten + belirtme hâli kullanın.",
+  "obwohl'dan sonra fiil sona gider.",
+  "einzahlen = bir hesaba para yatırmak."
+ ],
+ "cloze": {
+  "task": "Marek telefon firmasına yazıyor. Her boşluk için doğru kelimeyi seçin. telc B1'deki „Sprachbausteine“nin 1. bölümünde de her boşluk için üç seçenek vardır.",
+  "why": [
+   "die Rechnung, belirtme hâli: Ich habe die Rechnung erhalten.",
+   "Bir karşıtlık: Sözleşmede başka bir şey yazıyor. Fiil sonda durur.",
+   "Neden + tamlayan hâli: wegen eines Fehlers.",
+   "bitten + zu + mastar.",
+   "innerhalb von zwei Wochen = en geç iki hafta içinde.",
+   "Havale ettiğiniz para tutarı.",
+   "beilegen: Ich lege eine Kopie bei."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun: Bu durumlarda ne dersiniz? Merdivenin birinci ya da ikinci basamağında kalın. Sonra olası bir cevaba bakın.",
+  "startsText": [
+   "İyi günler, bu ceketi şikâyet etmek istiyorum. Fermuarı daha iki gün sonra bozuldu.",
+   "Affedersiniz, burada bir yanlışlık var. Üç değil, yalnızca iki içecek aldık.",
+   "Bütün öğleden önce bekledim, ama teknisyen gelmedi. Ne zaman gelebilir?",
+   "Çok teşekkürler, ama hediye çeki maalesef işime yaramıyor. Paramı geri almayı tercih ederim.",
+   "Özetliyorum: Bana en geç cuma günü yeni bir cihaz gönderiyorsunuz. Bunu e-postayla onaylayabilir misiniz, lütfen?"
+  ],
+  "task": "Şimdi yaklaşık 100 kelimelik bir şikâyet yazın. 24 Mayıs'ta internetten bir kahve makinesi sipariş ettiniz (sipariş numarası 4471). 28 Mayıs'ta geldi. 10 Haziran'dan beri bir kusuru var. „Küchenwelt Nord“ adlı dükkâna yazın. telc B1 ve DTZ'deki gibi 30 dakikanız var.",
+  "points": [
+   "Neyi ne zaman aldınız?",
+   "Sorun ne ve şimdiye kadar neyi denediniz?",
+   "Firmadan ne bekliyorsunuz?",
+   "En geç ne zaman cevap istiyorsunuz?"
+  ],
+  "check": [
+   "Konu satırında sipariş numarası ve sorun var.",
+   "Okuyan, sorunun ne olduğunu ve ne zamandan beri olduğunu tam olarak biliyor.",
+   "Ne istediğimi söylüyorum: tamir, yenisi ya da paramı geri.",
+   "Cevap için bir tarih var.",
+   "Bir ilgi cümlesi ve bitten + zu kullandım.",
+   "Hiçbir kelime bir kişiye saldırmıyor. Hitap ve kapanış resmî."
+  ]
+ },
+ "words": [
+  [
+   "hizmeti veren firma (telefon, internet)",
+   "Hizmet aldığımız firma interneti kesti."
+  ],
+  [
+   "abonelik",
+   "Abonelik ayda on iki euro tutuyor."
+  ],
+  [
+   "abone olmak",
+   "Annemle babam iki gazeteye abone."
+  ],
+  [
+   "pazarlamacı, satış temsilcisi; vekil",
+   "Bir pazarlamacı bana sigorta satmak istedi."
+  ],
+  [
+   "katalog",
+   "Eskiden mobilyaları katalogdan seçerdik."
+  ],
+  [
+   "reklam",
+   "Posta kutumda yalnızca reklam var."
+  ],
+  [
+   "rekabet, rakip firmalar",
+   "Bisiklet rakip firmada daha ucuz."
+  ],
+  [
+   "satın alma",
+   "Ev satın almayı iyi düşünmek gerekir."
+  ],
+  [
+   "alıcı",
+   "Eski arabaya bir alıcı buldum bile."
+  ],
+  [
+   "kendinde tutmak, saklamak",
+   "Üstü kalsın."
+  ],
+  [
+   "kusur; eksiklik",
+   "Bisikletin küçük bir kusuru var."
+  ],
+  [
+   "(kusurlu bir ürünü) şikâyet etmek, iade etmek istemek",
+   "Ayakkabıları hemen şikâyet edip geri götürdüm."
+  ],
+  [
+   "(ürünle ilgili) şikâyet",
+   "Ürün şikâyetleri için lütfen birinci kata gidin."
+  ],
+  [
+   "şikâyet",
+   "Şikâyetiniz inceleniyor."
+  ],
+  [
+   "cayma (sözleşmeden)",
+   "Cayma için on dört gün süreniz var."
+  ],
+  [
+   "garanti etmek",
+   "Size çabuk teslimatı garanti ediyoruz."
+  ],
+  [
+   "tam, eksiksiz",
+   "Oyunun parçaları artık tam değil."
+  ],
+  [
+   "içerik, içindekiler",
+   "Paketin içindekileri kontrol edin!"
+  ],
+  [
+   "nakit para",
+   "Pazarda çoğu zaman nakit para gerekir."
+  ],
+  [
+   "madenî para, bozuk para",
+   "Otomat yalnızca madenî para alıyor."
+  ],
+  [
+   "kâğıt para, banknot",
+   "Bir kâğıt para bozabilir misiniz?"
+  ],
+  [
+   "(hesaba para) yatırmak",
+   "Her ay birikim hesabına yüz euro yatırıyorum."
+  ],
+  [
+   "ödeme",
+   "Ödemenizi aldık."
+  ],
+  [
+   "tutar",
+   "Lütfen tam tutarı girin."
+  ],
+  [
+   "toplam",
+   "Toplam, sağ altta yazıyor."
+  ],
+  [
+   "aidat; katkı",
+   "Dernek aidatı düşük."
+  ],
+  [
+   "az, düşük",
+   "Masraflar düşük."
+  ],
+  [
+   "KDV (katma değer vergisi)",
+   "Bütün fiyatlara KDV dâhildir."
+  ],
+  [
+   "(ücret) almak; hesaplamak",
+   "Teslimat için ücret almıyoruz."
+  ],
+  [
+   "taksit",
+   "Son taksitin ödeme günü aralıkta."
+  ],
+  [
+   "faiz",
+   "Şu sıralar faizler yüksek."
+  ],
+  [
+   "borç",
+   "Sonunda hiç borcum kalmadı!"
+  ],
+  [
+   "ödeme ihtarı",
+   "İkinci ihtar beş euro ek ücret tutuyor."
+  ],
+  [
+   "kâr; ikramiye",
+   "Firma bu yıl kâr etti."
+  ],
+  [
+   "zarar; kayıp",
+   "Zarar beklenenden büyüktü."
+  ],
+  [
+   "(para) kazanmak, tahsil etmek",
+   "Okul şenliğinde 800 euro topladık."
+  ],
+  [
+   "gelir",
+   "Gelirler giderlerden yüksek."
+  ],
+  [
+   "maddi, parasal",
+   "Annesiyle babası ona maddi destek veriyor."
+  ],
+  [
+   "kolaylık göstermek; karşıdan gelmek",
+   "Ev sahibi fiyatta bize kolaylık gösterdi."
+  ],
+  [
+   "yetmek",
+   "Kısa bir mesaj yeter."
+  ],
+  [
+   "sigortalamak; temin etmek",
+   "Bisikletinizi sigortalattınız mı?"
+  ],
+  [
+   "(suda) eritmek; (sözleşmeyi) bitirmek",
+   "Hapı suda eritmek gerekiyor."
+  ]
+ ],
+ "practice": [
+  [
+   "Kelimeyi anlamıyla eşleştirin.",
+   "Schein: kâğıt. Münze: metal. Rate: her ay bir parça. Schulden: daha geri vermeniz gereken para."
+  ],
+  [
+   "Sorunu müşterinin isteğiyle eşleştirin.",
+   "Bozuk: tamir. Çok küçük, internetten alındı: para geri. Yanlış tutar: faturayı düzeltmek. Parça eksik: göndermek."
+  ],
+  [
+   "die Mindestlaufzeit ne demek?",
+   "Sözleşmede en az kalmanız gereken süre."
+  ],
+  [
+   "Dinleyin. Kadın neyden şikâyet ediyor?",
+   "Yanlış renk geldi: yeşil yerine gri."
+  ],
+  [
+   "İlgi zamirini yazın.",
+   "der Drucker, belirtme hâli: den ich gekauft habe."
+  ],
+  [
+   "İlgi zamirini yazın.",
+   "das Paket, yalın hâl: das angekommen ist."
+  ],
+  [
+   "Fiili zu ile yazın.",
+   "zurückzahlen: zu ortaya gelir."
+  ],
+  [
+   "Dikte: Eksik kelimeyi yazın.",
+   "der Betrag: bir para tutarı. ei ile yazılan der Beitrag ise düzenli ödenen aidattır."
+  ],
+  [
+   "Eksik kelimeyi yazın.",
+   "bis + zu dem = bis zum."
+  ],
+  [
+   "Ürünü tutmak istiyorsunuz, ama bir parça eksik. Ne yazarsınız?",
+   "Ne istediğinizi söylüyorsunuz: parçayı."
+  ],
+  [
+   "Anonsu dinleyin. Ürün şikâyeti olan müşteriler ne yapmalı?",
+   "Reklamationen: birinci kat, fişle birlikte."
+  ],
+  [
+   "Artikeli tamlayan hâlinde yazın.",
+   "wegen + tamlayan hâli, der Fehler → eines Fehlers."
+  ],
+  [
+   "Tek bir kelime yazın: obwohl, weil ya da damit.",
+   "Bir karşıtlık: Ödedi, ama yine de ihtar geldi."
+  ],
+  [
+   "Cümleleri bir ilgi cümlesiyle birleştirin.",
+   "die Lampe, die: die'nin belirtme hâli."
+  ],
+  [
+   "Hangi cümle kararlı, ama kaba değil?",
+   "Olgular, bir istek ve bir tarih."
+  ],
+  [
+   "Dikte: Eksik kelimeyi yazın.",
+   "die Kündigung: sözleşmeyi bitiren mektup."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Hiermit“ ile başlayın: Sözleşmemi mümkün olan en erken tarihte bitmek üzere iptal ediyorum.",
+   "Hiermit 1. konumda, sonra fiil."
+  ],
+  [
+   "Fiili Perfekt'te yazın.",
+   "behalten – hat behalten, bir ge- daha almaz."
+  ],
+  [
+   "Hangi kelime uygun? Wenn man Geld von der Bank leiht, muss man meistens ___ zahlen.",
+   "Bankanın borç verdiği para için aldığı şey."
+  ],
+  [
+   "Bunu daha sakin söyleyin. „Ich möchte“ ile başlayın.",
+   "Ne istediğinizi söyleyin. O zaman artık emir olmaz."
+  ],
+  [
+   "zahlen fiilinin ismini yazın.",
+   "zahlen – die Zahlung."
+  ],
+  [
+   "Dinleyin. Müşteri ve dükkân neyde anlaşıyor?",
+   "Masayı tutuyor ve 40 euro daha az ödüyor."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Ich“ ile başlayın: Bana yeni bir fatura göndermenizi rica ediyorum.",
+   "bitten + Sie, virgül, sonra zu + mastar sonda."
+  ],
+  [
+   "“içinde” anlamına gelen kelimeyi yazın (süre için).",
+   "innerhalb + tamlayan hâli: innerhalb eines Monats."
+  ],
+  [
+   "Bunu obwohl ile söyleyin. Ana cümleyle başlayın.",
+   "obwohl + fiil sonda."
+  ],
+  [
+   "Şikâyet mektubu için en iyi sıra hangisi?",
+   "Önce ne ve ne zaman, sonra kusur, sonra tarihiyle birlikte isteğiniz."
+  ],
+  [
+   "Edilgen biçim: Ortacı yazın.",
+   "wurde … geliefert."
+  ],
+  [
+   "Bunu lassen ile söyleyin.",
+   "lassen + mastar sonda: İşi başka biri yapıyor."
+  ],
+  [
+   "können fiilinin kibar biçimini yazın.",
+   "Kibar soru: Könnten Sie."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Wenn“ ile başlayın: Sözleşmeyi okumuş olsaydım imzalamazdım.",
+   "Geçmişte gerçek olmayan: iki kez hätte."
+  ],
+  [
+   "Sakin bir sesle Almanca söyleyin: Kusura bakmayın, ama bunu kabul etmiyorum.",
+   ""
+  ],
+  [
+   "Almanca, yavaşça ve numarayı ikişer ikişer söyleyin: Müşteri numaram 52 17 90. Konu, son faturam.",
+   ""
+  ]
+ ]
+}

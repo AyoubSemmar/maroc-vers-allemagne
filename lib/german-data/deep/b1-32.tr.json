@@ -1,0 +1,785 @@
+{
+ "title": "Okul, meslek eğitimi, denklik — Schule, Ausbildung, Anerkennung",
+ "intro": "Çocuğum için hangi okul uygun? Diplomam Almanya'da geçerli mi? Kırk yaşında yeni bir meslek öğrenebilir miyim? Bu ders size kreşten üniversiteye giden yolu, meslek eğitimini ve yabancı bir diplomanın nasıl tanındığını gösteriyor. Bir öğretmenle konuşmayı, okula kısa bir mektup yazmayı ve kendi okul yıllarınızı buradaki okulla karşılaştırmayı çalışıyorsunuz.",
+ "goals": [
+  "okul sistemini ve mesleğe giden yolu basit kelimelerle açıklamak",
+  "bir diplomanın denkliğini sormak ve adımları anlamak",
+  "bir öğretmenle notlar, sorunlar ve yardım hakkında konuşmak",
+  "okula yaklaşık 40 kelimelik bir yazı yazmak ve çocuk için izin istemek",
+  "iki ülkeyi karşılaştırmak: **Bei uns …, während hier …**"
+ ],
+ "dialogue": {
+  "scene": "Leila İran'da doktordu. Arkadaşı Priya şimdi bir büroda çalışıyor. İşten sonra buluşuyorlar. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun: İkisinden hangisine **Anerkennung** (yabancı diplomanın tanınması, denklik) gerekiyor ve neden?",
+  "lines": [
+   "Leila, denklik konusunda bir haber aldın mı?",
+   "Hayır, hâlâ kararı bekliyorum. İki hafta önce daire bir çeviri daha istedi.",
+   "Ama senin o kadar çok deneyimin var ki! Hemen başlayamaz mısın?",
+   "Maalesef hayır. Burada denklik olmadan doktor olarak çalışmak yasak. Sende nasıldı?",
+   "Daha kolaydı. Bürodaki işim için gerekli değildi. Yine de şimdi diplomamı değerlendirtiyorum.",
+   "Zorunda değilsen neden yaptırıyorsun?",
+   "Başka firmalar diplomamın değerini anlasın diye.",
+   "Akıllıca. Ben her salı, hastalarla konuşmayı çalıştığımız bir seminere gidiyorum.",
+   "Peki öğreniminde bir şey eksikse?",
+   "O zaman bir sınava ya da bir kursa girerim. Pes etmiyorum!"
+  ],
+  "checks": [
+   [
+    "Leila neden henüz doktor olarak çalışamıyor?",
+    "Bescheid'ı (kararı) bekliyor.",
+    "Priya, onun çok deneyimi olduğunu söylüyor.",
+    "Sınav yalnızca daha sonrası için bir olasılık."
+   ],
+   [
+    "Priya diplomasını neden değerlendirtiyor?",
+    "Başka firmalar diplomasının değerini görsün istiyor.",
+    "Böyle bir şey söylemiyor. İşi için gerekli değildi.",
+    "İşi için gerekli değildi."
+   ],
+   [
+    "Leila salı günleri ne yapıyor?",
+    "Seminerde hastalarla konuşmayı çalışıyorlar.",
+    "Daire yalnızca bir çeviri istedi.",
+    "Seminere öğrenen kişi olarak gidiyor."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Kreşten üniversiteye",
+   "text": "Almanya'da okullar hakkında 16 eyalet (**Bundesländer**) karar verir. Bu yüzden adlar ve kurallar farklıdır, ama genel tablo benzerdir.\n\n**Okuldan önce** çocuk bir **Kindertagesstätte**'ye (Kita, gündüz bakımevi) gidebilir. Üç yaşından küçüklerin grubuna çoğu zaman **Krippe** (kreş) denir. Burası okul değildir, kimse gitmek zorunda değildir.\n\n**Okul zorunludur** (Schulpflicht), yaklaşık altı yaşından itibaren. **Grundschule** (ilkokul) dört yıl, Berlin ve Brandenburg'da altı yıl sürer. Sonra yollar ayrılır. Tabloda en yaygın okul türlerini görüyorsunuz. Sizin eyaletinizde bazılarının adı başka olabilir ya da o tür hiç olmayabilir: Bavyera'da **Mittelschule**, birkaç başka eyalette Hauptschule vardır. Özel desteğe ihtiyacı olan çocuklar, destek alarak normal bir okula ya da bir **Förderschule**'ye (destek okulu) gider. Eski adı olan **Sonderschule** bugün kulağa kırıcı gelir.\n\nDevlet okullarında okul ücreti ödenmez.\n\nTablodan iki ifade: **eine weiterführende Schule**, Grundschule'den sonraki her okuldur. **je nach Abschluss** = diplomaya göre değişir.\n\n**Hiçbir yol kapalı değildir.** Öğrenciler okul değiştirebilir. İyi bir Realschule diplomasından sonra yine Abitur yapılabilir. Yetişkinler de bir **Schulabschluss**'u (okul diploması) sonradan alabilir: akşam okullarında ya da kurslarda, örneğin bir **Volkshochschule**'de (halk eğitim merkezi).\n\nOkul değişikliğinden önce okuldan ya da belediyeden danışma görüşmesi isteyin. Öğretmenler bir öneri yazar, ama bunun ne kadar önemli olduğu eyaletten eyalete değişir.",
+   "head": [
+    "yer",
+    "kimin için",
+    "sonra ne gelir"
+   ],
+   "tableCells": [
+    null,
+    [
+     "üç yaşından küçük çocuklar",
+     "üç ila altı yaşındaki çocuklar",
+     "yaklaşık altı yaşından itibaren çocuklar",
+     "Abitur yapmak isteyen ya da sonradan meslek eğitimine geçen öğrenciler",
+     "5. ya da 7. sınıftan, çoğunlukla 10. sınıfa kadar öğrenciler",
+     "bütün öğrenciler birlikte",
+     "Abitur'u ya da benzer bir diploması olan yetişkinler"
+    ],
+    null
+   ],
+   "examples": [
+    "Yeğenim (kız) dört yaşında ve hâlâ anaokuluna gidiyor.",
+    "Bir Gesamtschule'de farklı diplomalar alınabilir.",
+    "Okul diplomasını otuz yaşında sonradan aldı."
+   ],
+   "checks": [
+    [
+     "Bir kız Realschule'yi iyi notlarla bitirdi ve üniversiteye gitmek istiyor. Bu mümkün mü?",
+     "Hiçbir yol kapalı değildir: Realschule'den sonra Abitur'a devam edebilir.",
+     "Bu yollardan biri, ama tek yol değil.",
+     "Normalde önce Abitur ya da benzer bir diploma gerekir."
+    ],
+    [
+     "Bütün çocuklar ilk olarak hangi okula gider?",
+     "Okul orada başlar, yaklaşık altı yaşında.",
+     "Orası üç yaşından küçükler içindir ve zorunlu değildir.",
+     "Bu, Grundschule'den sonra gelir."
+    ],
+    [
+     "Anneyi dinleyin. Oğlu tahminen kaç yaşında?",
+     "Gelecek yaz, yaklaşık altı yaşında okula başlıyor.",
+     "İki yaşındaki bir çocuk Krippe'ye gidebilir.",
+     "Çocukların çoğu on yaşında Grundschule'yi bitirir."
+    ]
+   ]
+  },
+  {
+   "title": "Gym-NA-si-um: uzun kelimeler, tek vurgulu hece",
+   "text": "Okulla ilgili birçok kelime Latinceden ya da Yunancadan gelir. Başka dillerden bildiğiniz kelimelere benzerler, ama **vurgulu hece** çoğu zaman başka bir yerdedir. Vurguyu yanlış yere koyarsanız insanlar sizi anlamayabilir.\n\nBiraz yardım:\n\n• **-ie, -ik, -tät, -ion, -ut**: çoğu zaman son hece vurguludur: die Theo**rie**, das Insti**tut**, die Universi**tät**. Dikkat: Biolo**gie** denir, Bio**lo**gie değil. Ama die **Tech**nik ve die **Lo**gik başta, die Fa**mi**lie ortada vurgulanır.\n• **-or**: ondan önceki hece vurguludur: der Pro**fes**sor, der **Mo**tor. Çoğulda vurgu neredeyse her zaman bir hece ileri gider: die Profes**so**ren, die Mo**to**ren.\n• **-enz**: sonda vurguludur: die Intelli**genz**.\n• **-ium, -um**: sonda değil: das Gym**na**sium, das **Stu**dium.\n\n**die Wissenschaft** gibi Almanca kelimeler başta vurgulanır: **WIS**senschaft, **WIS**senschaftler.\n\nKısa biçimler nasıl? Öğrenciler **Mathe** ve **Bio** der, üniversiteliler **Uni** ve **Prof**. Mektupta kelimenin tamamını yazarsınız.\n\n**Üniversitede:** Bir yılda iki **Semester** (yarıyıl) vardır. **Vorlesung**'da profesör konuşur, **Seminar**'da öğrenciler tartışır. Öğle yemeğini **Mensa**'da (üniversite yemekhanesi) yerler. Bir **Fachhochschule** (birçoğunun adı artık Hochschule für angewandte Wissenschaften), üniversiteye göre uygulamaya daha yakındır.",
+   "head": [
+    "kelime",
+    "vurgulu hece büyük harflerle"
+   ],
+   "examples": [
+    "Profesör (kadın) teoriyi bir örnekle açıklıyor.",
+    "Üçüncü yarıyılda bir enstitüde staj yapıyorum.",
+    "Öğlenleri yemekhanede buluşuyoruz."
+   ],
+   "checks": [
+    [
+     "Dinleyin. Hangi hece vurgulu?",
+     "Pro-fes-SO-ren: çoğulda vurgu bir hece ileri gider.",
+     "Bu, tek bir profesör için doğrudur.",
+     "İlk hece burada hiçbir zaman vurgulu değildir."
+    ],
+    [
+     "„die Biologie“ kelimesinde vurgu nerede?",
+     "-logie ile biten kelimeler sonda vurgulanır: Biolo-GIE.",
+     "Yalnızca kısa biçim Bio başta vurgulanır.",
+     "Bio-LO-gie demeyin."
+    ],
+    [
+     "Üniversite öğrencileri Seminar'da ne yapar?",
+     "Seminar'da öğrenciler birlikte konuşur ve çalışır.",
+     "Bunu Mensa'da yaparlar.",
+     "Seminar bir derstir, bina değil."
+    ]
+   ]
+  },
+  {
+   "title": "Meslek öğrenmek: Ausbildung, Meister, Umschulung",
+   "text": "Almanya'da birçok insan mesleğini üniversitede değil, bir **Ausbildung**'da (meslek eğitimi) öğrenir. En yaygın türüne **dual** denir: iki yer birlikte çalışır. Firmada işin pratiğini, **Berufsschule**'de (meslek okulu) **Theorie**'yi öğrenirsiniz. Genellikle iki ila üç buçuk yıl sürer. Bir firmayla sözleşme imzalarsınız ve firma size her ay **para verir**, her yıl biraz daha fazla.\n\nFirmadaki yere **die Lehrstelle** ya da der Ausbildungsplatz denir. Daha eski olan **die Lehre** ve **der Lehrling** kelimeleri konuşurken hâlâ çok kullanılır. Resmî olarak Ausbildung ve Auszubildende denir. Yasaya göre belli bir okul diploması gerekmez, ama çoğu firma bir diploma görmek ister.\n\nMeslekte birkaç yıl çalıştıktan sonra ilerleyebilirsiniz: **Meister** ya da Meisterin (usta) olabilirsiniz. Meister başkalarını yetiştirebilir. Birçok el sanatı mesleğinde kendi atölyenizi açmak için normalde bu sınav gerekir.\n\nYetişkinler için:\n\n• **die Fortbildung, die Weiterbildung**: kendi mesleğinizde daha çok şey öğrenirsiniz.\n• **die Umschulung**: **yeni** bir meslek öğrenirsiniz, genellikle daha kısa sürede.\n\n**Agentur für Arbeit** (iş kurumu) danışmanlık verir. Bazı durumlarda böyle bir kursun ücretini **Bildungsgutschein** (eğitim kuponu) ile öder. Onlarla kurs başlamadan **önce** konuşmanız gerekir. Normalde bunu kendiliğinden alma hakkınız yoktur.",
+   "head": [
+    "ne istiyorsunuz",
+    "hangi yol?"
+   ],
+   "tableCells": [
+    [
+     "meslek öğrenirken aynı zamanda para kazanmak",
+     "mesleğinizde daha iyi olmak",
+     "bambaşka bir mesleğe geçmek",
+     "bir meslekte başkalarını yetiştirmek",
+     "akşamları bir dil ya da hobi öğrenmek"
+    ],
+    null
+   ],
+   "examples": [
+    "Diego haftada üç gün restoranda, iki gün de meslek okulunda öğreniyor.",
+    "Erkek kardeşim hâlâ elektrikçi olarak meslek eğitimi yeri arıyor.",
+    "Kazasından sonra bilişim uzmanı olmak için yeni bir meslek eğitimi aldı."
+   ],
+   "checks": [
+    [
+     "Eğitimli bir fırıncının (kadın) una alerjisi var ve başka bir meslek öğrenmesi gerekiyor. Ona ne lazım?",
+     "Yeni bir meslek öğreniyor.",
+     "Bununla fırıncılık mesleğinde kalırdı.",
+     "Zaten bir mesleği var. Ona başka bir meslek gerekiyor."
+    ],
+    [
+     "İkili (dual) meslek eğitimi hakkında hangi cümle doğru?",
+     "Firma size her ay para verir.",
+     "İki yer vardır: firma ve okul.",
+     "Yasaya göre belli bir diploma gerekmez."
+    ],
+    [
+     "Bir adamı dinliyorsunuz. Agentur für Arbeit'ta ne sormak istiyor?",
+     "Kurs başlamadan önce ücreti kimin ödediğini bilmek istiyor.",
+     "Kursu zaten buldu.",
+     "Kurs henüz başlamadı."
+    ]
+   ]
+  },
+  {
+   "title": "Diplomam geçerli mi? Die Anerkennung",
+   "text": "Bazı meslekler **yasayla korunur**. Bu mesleklerde ancak devlet diplomanızı tanıdıysa çalışabilirsiniz: örneğin doktor, hemşire ya da devlet okulunda öğretmen olarak. Öteki mesleklerin çoğunda, örneğin aşçı, büro elemanı ya da yazılımcı olarak, denklik olmadan da çalışabilirsiniz. O zaman denklik zorunluluk değil, yardımdır: firmalar diplomanızı daha iyi anlar. Böyle bir meslekte üniversite diploması için resmî bir değerlendirme de vardır: **die Zeugnisbewertung**.\n\nAdımlar:\n\n1. **Doğru daireyi bulun.** Bu, mesleğe ve eyalete bağlıdır. anerkennung-in-deutschland.de sitesinde bunun için birçok dilde bir arama vardır. Başvurmadan önce danışmak önemlidir, çünkü bu işlem para tutar ve belki yardım alabilirsiniz.\n2. **Belgeleri toplayın:** diploma, dersler ve saatler, iş deneyimi; genellikle çevirisiyle birlikte.\n3. **Kararı bekleyin** (der Bescheid). Son belge geldikten sonra birkaç ay sürer.\n4. **Bir şey eksikse** bu eksiği kapatabilirsiniz: gözetim altında bir kursla (der Anpassungslehrgang) ya da bir sınavla (die Kenntnisprüfung). Hangi yolun size açık olduğu mesleğe bağlıdır; doktorlarda bu normalde sınavdır.\n\nDil de önemlidir: Hemşirelere genellikle **B2** seviyesinde Almanca gerekir. Doktorlar için çoğunlukla daha yüksek seviyede bir tıp dili sınavı da vardır. Hangi belgeyi istediğini daire size söyler.",
+   "head": [
+    "soru",
+    "dairenin mektubundaki cevap"
+   ],
+   "examples": [
+    "Diplomamın Almanya'da tanınıp tanınmadığını bilmek istiyorum.",
+    "Hangi belgelere ihtiyacınız var ve bunların çevrilmesi gerekiyor mu?",
+    "Aşçı olarak denklik olmadan da çalışılabilir."
+   ],
+   "checks": [
+    [
+     "Kim ancak denklikten sonra çalışabilir?",
+     "Hemşirelik yasayla korunur.",
+     "Bu meslek için denklik gerekmez.",
+     "Denklik olmadan çalışabilir. Bir değerlendirme yine de işine yarayabilir."
+    ],
+    [
+     "Mektubunuzda şöyle yazıyor: „Ihre Ausbildung wird teilweise anerkannt.“ Bu ne demek?",
+     "teilweise = kısmen. Bir kurs ya da sınav eksiği kapatabilir.",
+     "Bir bölümü tanındı. Bu iyi bir başlangıç.",
+     "O zaman vollständig anerkannt yazardı."
+    ],
+    [
+     "Hangi soru hem doğru hem kibar?",
+     "Dolaylı soru: fiil sonda.",
+     "Können Sie mir sagen'den sonra fiil sona gider.",
+     "Bir özne var (die Prüfung), bu yüzden fiil normal ekini alır: dauert."
+    ]
+   ]
+  },
+  {
+   "title": "Öğretmenle konuşmak",
+   "text": "Velilerin **hakları** vardır: çocuklarının durumunu sorabilir, sınavları görebilir ve sınıf adına konuşan velileri seçebilirler. **Görevleri** de vardır: çocuk okula zamanında gelmelidir, hastaysa siz yazar ya da ararsınız. Almanya'da okulla iyi ilişki normal ve yararlı sayılır. Görüşmek için büyük bir sorun gerekmez.\n\nİki üç madde hazırlayın ve iyi bir şeyle başlayın. Sonra ne gördüğünüzü söyleyin ve sorun. **immer** ve **nie** ile kurulan cümlelerden kaçının, hem çocuğunuz hem öğretmen için.\n\nİşe yarar kelimeler:\n\n• **die Klassenarbeit**: sınıfta yapılan büyük yazılı sınav\n• **die Nachhilfe**: bir öğrenciye verilen ek ders, ücretini çoğu zaman veliler öder. Önce sorun: Birçok okulun kendi ücretsiz desteği (**die Förderung**) vardır.\n• **fördern**: birinin gelişmesine yardım etmek\n• **betreuen, begleiten**: bakmak, ilgilenmek; birine eşlik etmek\n• **frech**: yetişkinlere ya da başka çocuklara karşı saygısız, yaramaz, ama çok ağır bir kelime değil\n• **die Strafe**: çocuk bir kuralı çiğnediğinde verilen ceza\n\nTercümana mı ihtiyacınız var? Birçok şehirde sizinle böyle görüşmelere gelen kişiler vardır. Birkaç hafta önceden okula sorun.",
+   "head": [
+    "ne istiyorsunuz",
+    "ne dersiniz"
+   ],
+   "tableCells": [
+    [
+     "iyi bir şeyle başlamak",
+     "durumun nasıl olduğunu sormak",
+     "bir sorunu söylemek",
+     "yardım istemek",
+     "bir şey önermek",
+     "karşı çıkmak, ama kibarca"
+    ],
+    null
+   ],
+   "examples": [
+    "Bazen biraz saygısız, ama başka çocuklara yardım etmeyi seviyor.",
+    "Onu cezalandırmak yerine neden bu kadar kızgın olduğunu bulsak iyi olur.",
+    "Haftada iki kez İngilizceden ek ders alıyor."
+   ],
+   "checks": [
+    [
+     "Oğlunuz, başka bir çocuğun onun eşyalarını aldığını söylüyor. Öğretmene önce ne dersiniz?",
+     "Bildiğinizi söylüyor ve soruyorsunuz. O zaman birlikte bir çözüm arayabilirsiniz.",
+     "Bu, nie ile bir suçlama. Görüşme kötü başlar.",
+     "Ne olduğunu öğrenmeden karar veriyorsunuz."
+    ],
+    [
+     "Öğretmeni dinleyin. Ne öneriyor?",
+     "Yavaş okuduğu için çarşamba günleri küçük bir grup.",
+     "Hesabı zaten çok iyi.",
+     "Aynı okuldaki bir gruptan söz ediyor."
+    ],
+    [
+     "Hangi kelime uygun? Kinder, die neu in Deutschland sind, sollten beim Lernen besonders ___ werden.",
+     "fördern = birinin gelişmesine yardım etmek.",
+     "Yanlış bir şey yapmadılar.",
+     "befreit, bunu yapmaları gerekmediği anlamına gelirdi."
+    ]
+   ]
+  },
+  {
+   "title": "Okula kırk kelime",
+   "text": "Goethe/ÖSD yazma sınavının 3. bölümünde 15 dakikada yaklaşık **40 kelimelik** kısa, kibar bir mesaj yazarsınız, örneğin bir öğretmene ya da amire. Böyle bir yazı, gerçek hayatta okulla yazışırken de olağandır.\n\nPlanın beş parçası vardır, her biri bir satır: hitap – konu – neden – ricanız – teşekkür ve kapanış.\n\nSık görülen bir konu **izin istemektir**: çocuk belli bir gün gelemiyor, örneğin dinî bir bayram, aile düğünü ya da bir dairede randevu yüzünden. Bunun fiili **befreien**'dir: Könnten Sie meine Tochter an diesem Tag vom Unterricht **befreien**? Birçok okulda **beurlauben** kelimesi kullanılır.\n\n**Bilmeniz iyi olur:** İzni **önceden** ve yazılı olarak istemeniz gerekir. Önemli bir neden şarttır; daha ucuz bir uçak bileti böyle bir neden değildir. Tatilden hemen önce ve hemen sonra okullar özellikle sıkı davranır. Çocuk **hastaysa** izin istemezsiniz. Aynı sabah okula haber verirsiniz.\n\nÖğretmeni iyi tanıyorsanız **Liebe Frau …** yazın, yoksa **Sehr geehrte Frau …** Mesajda çocuğunuzun adı, soyadı ve sınıfı bulunsun.",
+   "head": [
+    "bölüm",
+    "örnek"
+   ],
+   "tableCells": [
+    [
+     "hitap",
+     "konu",
+     "neden",
+     "rica",
+     "teşekkür ve kapanış"
+    ],
+    null
+   ],
+   "examples": [
+    "Kaçırdığı dersleri elbette evde tamamlar.",
+    "Oğlum hasta ve bugün okula gelemiyor.",
+    "Çocuğunuz ne zamandan beri spor dersinden muaf?"
+   ],
+   "checks": [
+    [
+     "Kızınız gelecek ay dinî bir bayram günü evde kalacak. Şimdi ne yazarsınız?",
+     "Kibar bir rica, hem de o günden önce.",
+     "İzni o günden sonra değil, önce istemeniz gerekir.",
+     "Bu bir rica değil, gün de eksik."
+    ],
+    [
+     "Hangi kelime uygun? Wegen ihrer kranken Schulter ist sie zwei Wochen lang vom Sport ___ .",
+     "befreit von = bunu yapmanız gerekmiyor.",
+     "begleiten = birine eşlik etmek.",
+     "Yanlış bir şey yapmadı."
+    ],
+    [
+     "Bu mesajda ne eksik? „Sehr geehrter Herr Kaya, mein Sohn kann am Dienstag nicht kommen. Könnten Sie ihn bitte befreien? Vielen Dank! Rosa Duarte“",
+     "Neden gelemediğini kimse bilmiyor. Okul önemli bir neden ister.",
+     "Rica var: Könnten Sie ihn bitte befreien?",
+     "Gün var: am Dienstag."
+    ]
+   ]
+  },
+  {
+   "title": "1'den 6'ya kadar notlar",
+   "text": "Alman okullarının çoğunda notlar **1'den 6'ya kadardır** ve **en iyisi 1'dir**. Birçok ülkede tam tersidir. Bu yüzden çocuğunuz “Bir aldım” derse dikkatli olun.\n\nHer sayının bir adı vardır; karnede çoğu zaman yalnızca bu kelime yazar. İkisi öğrenenleri şaşırtır: **befriedigend** (3), öğretmen çok memnunmuş gibi duyulur, ama yalnızca şu demektir: orta, fena değil. **ausreichend** (4) şu demektir: yeterli, ancak geçer. **mangelhaft** (5) ise yetersizdir.\n\nŞöyle denir: Sie hat **eine Zwei** in Deutsch. **die** artikeliyle ve büyük harfle. Ya da: Er hat **die Note** Zwei.\n\nBirçok Grundschule ilk yıllarda sayıyla not vermez. Her çocuk hakkında kısa bir metin yazar.\n\nAbitur'dan önceki son yıllarda 0'dan 15'e kadar puan vardır ve orada **en iyisi 15'tir**.\n\n**Çalışma belgelerinde** kelimeler başka türlü işler. Oradaki bir cümle neredeyse her zaman olumlu duyulur. Belgenizin gerçekte ne dediğinden emin değilseniz onu kontrol ettirin, örneğin bir sendikaya (die Gewerkschaft).",
+   "note": "Türkiye'de sayı büyüdükçe not iyileşir. Almanya'da ise 1 en iyi, 6 en kötü nottur. Evdeki büyükanne ve büyükbabalara da bunu anlatın: „eine Eins“ kutlanacak bir nottur.",
+   "head": [
+    "not",
+    "kelime",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "çok iyi",
+     "iyi",
+     "orta, fena değil",
+     "yeterli, ancak geçer",
+     "yetersiz",
+     "çok kötü, neredeyse hiçbir şey doğru değil"
+    ]
+   ],
+   "examples": [
+    "Biyolojiden bir, resimden yalnızca dört aldım.",
+    "Matematikten beş alınsa da çoğu zaman sınıf geçilebilir.",
+    "Ödeve „befriedigend“ notu verildi."
+   ],
+   "checks": [
+    [
+     "Üç öğrenci matematik sınavı hakkında konuşuyor. En iyi not kimin?",
+     "Sayı ne kadar küçükse not o kadar iyidir.",
+     "4 = ancak geçti.",
+     "5 = yetersiz."
+    ],
+    [
+     "Karnede „Physik: ausreichend“ okuyorsunuz. Bu hangi sayı?",
+     "ausreichend = yeterli, ancak geçer.",
+     "2, gut demektir.",
+     "5, mangelhaft demektir."
+    ],
+    [
+     "Dinleyin. Sınav nasıl geçti?",
+     "Kalmaktan korkuyordu, ama 4 yetiyor.",
+     "4 ucu ucuna yeterlidir.",
+     "4 çok iyi bir not değil. Yalnızca geçtiği için seviniyor."
+    ]
+   ]
+  },
+  {
+   "title": "Bei uns und hier: iki ülkeyi karşılaştırmak",
+   "text": "Konuşma sınavlarında sık sık okuldan söz edilir: sizin için nasıldı, Almanya'da nasıl ve siz ne düşünüyorsunuz? Üç yapı taşı yeter.\n\n**1. Kendi okul yıllarınız: Präteritum (basit geçmiş zaman).** Ich **ging** sechs Jahre lang in eine Dorfschule. Wir **mussten** eine Uniform tragen. Es **gab** nur eine Lehrerin.\n\n**2. Karşılaştırın.** Üç yol:\n\n• karşıtlık bildiren **während**, fiil sonda: Hier beginnt der Unterricht um acht, **während** er bei uns erst um neun **beginnt**.\n• **im Gegensatz zu** + yönelme hâli = -den farklı olarak: **Im Gegensatz zu** meiner alten Schule gibt es hier keine Uniform. Fiil 2. konuma gelir.\n• karşılaştırma biçimi (Komparativ): Die Klassen sind hier **kleiner als** bei uns.\n\n**3. Değerlendirin, bir nedenle.** Ein Vorteil ist, **dass** … / Ein Nachteil ist, **dass** … / Ich finde es gut, **dass** …, **weil** …\n\n**bei uns** şu demektir: benim ülkemde, ailemde ya da firmamda. Hangi ülkeden söz ettiğinizi bir kez söyleyin, sonra bei uns açık olur.\n\nHerkesten değil, kendi deneyiminizden söz edin: **an meiner Schule** doğrudur, “benim ülkemde bütün öğretmenler …” ise çoğu zaman doğru değildir.",
+   "note": "Karşıtlık bildiren während, Türkçedeki “ise” gibidir: Burada ders sekizde başlıyor, bizde ise dokuzda. Türkçede fiil zaten sonda durur; Almancada da während'li bölümde fiili sona koyun.",
+   "head": [
+    "eski okulumda",
+    "Almanya'da"
+   ],
+   "examples": [
+    "Hatırlamayı en çok sevdiğim öğretmen (erkek) tarih dersi verirdi.",
+    "Eskiden farklı olarak bugün öğrencilerin neredeyse hepsinin cep telefonu var.",
+    "Bir dezavantaj, bu kadar erken karar vermek zorunda olmak."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "während + fiil sonda.",
+     "während'den sonra fiil sona gider.",
+     "im Gegensatz için zu + yönelme hâli gerekir ve onunla yan cümle kurulmaz."
+    ],
+    [
+     "Hangi kelimeler uygun? Im Gegensatz ___ gab es bei uns keine langen Sommerferien.",
+     "im Gegensatz zu + yönelme hâli.",
+     "Doğru edat zu'dur.",
+     "als karşılaştırma biçiminden sonra gelir: länger als."
+    ],
+    [
+     "Dinleyin. Adam okulunun nesini beğeniyordu?",
+     "Her öğrenciye zaman ayırırlardı.",
+     "Yeterince kitap bile yoktu.",
+     "Okul yoksuldu."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Goethe/ÖSD sınavının okuma bölümü 3: Her kişi için doğru kursu bulun. Bir kişi için uygun kurs yok. **die Vorkenntnisse** = bir konuda önceden bildikleriniz.",
+   "checks": [
+    [
+     "Hangi kurs uygun?",
+     "Bakım alanında olup denkliğini bekleyenler için; üstelik cumartesi günleri.",
+     "Bir diploması ve bir işi var. Bu sınava ihtiyacı yok.",
+     "Bu, hafta içinde tam gün, o ise o zaman çalışıyor."
+    ],
+    [
+     "Hangi kurs uygun?",
+     "İspanyolca için kurs yok.",
+     "Bu, pazar sabahı büyük sorular üzerine bir sohbet.",
+     "D bir Almanca kursu."
+    ],
+    [
+     "Hangi kurs uygun?",
+     "Matematik ödevlerinde yardım etmek isteyen veliler için.",
+     "Bu, kendisi diploma almak isteyen yetişkinler için.",
+     "Bu, iş yerinde bilgisayarla ilgili."
+    ],
+    [
+     "Hangi kurs uygun?",
+     "İki hafta, bir sertifika ve ücreti Agentur für Arbeit ödeyebiliyor.",
+     "Ücretsiz, ama sertifika yok.",
+     "İki yarıyıl sürüyor, ücreti kimin ödediği de yazmıyor."
+    ]
+   ]
+  },
+  {
+   "task": "Duarte ailesinin oğlu okula başlıyor. Sınıf öğretmeninin mektubunu okuyun. Sorular tek tek kelimelerle değil, anlamla ilgili.",
+   "checks": [
+    [
+     "Veliler ilk okul günü kutlamadan sonra ne yapıyor?",
+     "On ikiye kadar avluda kahve içebilirler.",
+     "Oraya yalnızca çocuklar öğretmenleriyle gidiyor.",
+     "Bu 30 Haziran'da, ilk okul gününden çok önce."
+    ],
+    [
+     "Okul, okul yolu hakkında ne diyor?",
+     "„In den ersten Wochen sollten Sie Ihren Sohn zur Schule begleiten.“",
+     "Birçoğu arkadaşlarıyla gidiyor, o da ancak daha sonra.",
+     "Mektupta böyle bir şey yazmıyor."
+    ],
+    [
+     "Betreuung'da yer bulma şansı en yüksek olan kim?",
+     "Önce bu velilere yer veriliyor.",
+     "Yol bir neden olarak yazılmamış.",
+     "Mektupta başka bir neden var: anne de baba da çalışıyor."
+    ]
+   ]
+  },
+  {
+   "task": "Goethe/ÖSD yazma sınavının 3. bölümü için yaklaşık 40 kelimelik bir örnek. Beş parçayı bulun: hitap, konu, neden, rica, kapanış.",
+   "checks": [
+    [
+     "Doğru mu, yanlış mı?",
+     "İlk iki derse giriyor.",
+     "„ab der dritten Stunde“: ancak üçüncü dersten itibaren."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Not olan sayılar die'li kelimelerdir: die Eins, eine Eins.",
+  "Üniversitede bir bölüm okumak: studieren. lernen, sınav için ya da okulda çalışmaktır.",
+  "ob'dan sonra fiil sona gider.",
+  "zu + yönelme hâli.",
+  "während yan cümle kurar: fiil sonda durur.",
+  "Okul türleri auf + das ile kullanılır: aufs Gymnasium, auf die Realschule. Genel olarak: in die Schule, zur Schule.",
+  "fragen + belirtme hâli."
+ ],
+ "cloze": {
+  "task": "Faslı bir öğretmen bir danışma merkezine yazıyor. Her boşluk için doğru kelimeyi seçin. DTZ okuma sınavının 5. bölümü de böyle resmî bir mektuptur ve her boşluk için üç seçenek vardır. **im Voraus** = önceden, şimdiden.",
+  "why": [
+   "Öğretmen oydu: unterrichten = ders vermek. besuchen bir nesne ister, unterhalten ise sich ister.",
+   "Açık bir soru: evet mi, hayır mı? gern wissen, ob …",
+   "Yabancı bir diplomanın burada geçerli sayılmasının resmî adı.",
+   "Kip fiiliyle edilgen biçim: ortaç + werden + müssen.",
+   "Özne die Prüfung, yani tekil. Fiil sonda durur.",
+   "Aynı kişi, zu + mastar: um … zu.",
+   "İçinde bir şey öğrenilen kurslar: in + çoğul yönelme hâli."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce kendi okul yıllarınızı anlatın: Cümleleri yüksek sesle tamamlayın. Sonra olası bir cevaba bakın.",
+  "startsText": [
+   "Çocukken şehrin kenarında küçük bir okula gittim.",
+   "Hatırlamayı sevdiğim öğretmen (kadın) müzik dersi verirdi.",
+   "Bizde herkes üniforma giyerdi, buradaki çocuklar ise istediklerini giyiyor.",
+   "İkili meslek eğitiminin bir avantajı, şimdiden para kazanmak.",
+   "Bir daha okula gidebilseydim daha çok soru sorardım."
+  ],
+  "task": "Şimdi telc B1 konuşma sınavının 2. bölümündeki gibi (bir konu hakkında konuşmak) yaklaşık iki dakikalık kısa bir konuşma yapın: “Ülkemde ve Almanya'da okul”. Tek tek kelimelerle not alın, sonra serbestçe konuşun ve sesinizi kaydedin.",
+  "points": [
+   "Kendi okulunuz nasıldı?",
+   "Almanya'da ne farklı? İki şey söyleyin.",
+   "Alman sisteminin bir avantajı ve bir dezavantajı",
+   "Çocuklarınız ya da genel olarak öğrenciler için ne dilersiniz?"
+  ],
+  "check": [
+   "Okul yıllarımı Präteritum'da anlattım.",
+   "En az iki kez karşılaştırdım: während, im Gegensatz zu ya da bir karşılaştırma biçimi.",
+   "Fikrim için bir neden söyledim.",
+   "Gymnasium, Universität ve Professor kelimelerinde doğru heceyi vurguladım.",
+   "Notlara bakarak konuştum, bütün cümleleri okumadım."
+  ]
+ },
+ "words": [
+  [
+   "kreş (üç yaşından küçükler için)",
+   "Küçük kız mayıstan beri kreşe gidiyor."
+  ],
+  [
+   "Abitur'a götüren lise",
+   "Gymnasium parkın hemen yanında."
+  ],
+  [
+   "10. sınıfa kadar süren ortaokul",
+   "Realschule'de en sevdiğim ders kimyaydı."
+  ],
+  [
+   "bütün öğrencilerin birlikte okuduğu okul",
+   "Semtimizde yeni bir Gesamtschule yapılıyor."
+  ],
+  [
+   "okul diploması",
+   "Hangi okul diplomanız var?"
+  ],
+  [
+   "yüksekokul, üniversite",
+   "Aachen'da bir yüksekokulda okudu."
+  ],
+  [
+   "uygulamalı bilimler yüksekokulu",
+   "Uygulamalı bilimler yüksekokulunda çok staj var."
+  ],
+  [
+   "halk eğitim merkezi",
+   "Cumaları halk eğitim merkezinde gitar öğreniyor."
+  ],
+  [
+   "yarıyıl, sömestr",
+   "Yarıyıl ekimde başlıyor."
+  ],
+  [
+   "seminer",
+   "Seminerde yalnızca on iki kişi var."
+  ],
+  [
+   "enstitü",
+   "Enstitü bugün kapalı."
+  ],
+  [
+   "profesör",
+   "Profesörün salı günleri görüşme saati var."
+  ],
+  [
+   "üniversite yemekhanesi",
+   "Yemekhanede bugün domates çorbası var."
+  ],
+  [
+   "bilim",
+   "Bilim henüz bir cevap bilmiyor."
+  ],
+  [
+   "bilim insanı",
+   "Bilim insanı yeni bir ilaç üzerinde çalışıyor."
+  ],
+  [
+   "teori, kuram",
+   "Teoride bu kulağa iyi geliyor."
+  ],
+  [
+   "teorik, kuramsal",
+   "Sınavın teorik bölümü yazılı."
+  ],
+  [
+   "yöntem",
+   "Bu yöntemle kelimeler daha çabuk öğreniliyor."
+  ],
+  [
+   "zekâ",
+   "Bir not, zekâ hakkında az şey söyler."
+  ],
+  [
+   "test etmek, sınamak",
+   "Bugün dinlediğini anlama sınanıyor."
+  ],
+  [
+   "ders vermek, öğretmek",
+   "Frau Berger İngilizce dersi de veriyor."
+  ],
+  [
+   "(sınıfta) yazılı sınav",
+   "Yarın yazılı sınavımız var."
+  ],
+  [
+   "yeterli; ancak geçer (not)",
+   "Başarısı ancak yeterliydi."
+  ],
+  [
+   "yetersiz, kusurlu",
+   "Mektubun dili yetersizdi."
+  ],
+  [
+   "ek ders, özel ders",
+   "Bir komşu çocuğuna özel ders veriyor."
+  ],
+  [
+   "desteklemek, gelişmesine yardım etmek",
+   "Dernek genç müzisyenleri destekliyor."
+  ],
+  [
+   "destek, teşvik",
+   "Proje için belediyeden destek var."
+  ],
+  [
+   "bakmak, ilgilenmek",
+   "Öğleden sonra çocuklarla iki üniversite öğrencisi ilgileniyor."
+  ],
+  [
+   "bakıcı, grup sorumlusu",
+   "Grup sorumlusu çocuklarla futbol oynuyor."
+  ],
+  [
+   "bakımevi, yurt",
+   "Büyükannem yaşlılar için bir bakımevinde yaşıyor."
+  ],
+  [
+   "eşlik etmek",
+   "Doktora giderken sana eşlik edeyim mi?"
+  ],
+  [
+   "saygısız, yaramaz",
+   "Büyükannene karşı bu kadar saygısız olma!"
+  ],
+  [
+   "cezalandırmak",
+   "Çok hızlı araba kullanan cezalandırılır."
+  ],
+  [
+   "ceza",
+   "Biletsiz yolculuğun cezası var."
+  ],
+  [
+   "muaf",
+   "Emekliler burada giriş ücretinden muaf."
+  ],
+  [
+   "meslek eğitimi, çıraklık",
+   "Okuldan sonra kuaförlük eğitimi aldı."
+  ],
+  [
+   "meslek öğrencisi, çırak",
+   "Çırak işten sonra atölyeyi topluyor."
+  ],
+  [
+   "meslek eğitimi yeri",
+   "İşletmemizde bir meslek eğitimi yeri daha boş."
+  ],
+  [
+   "usta (ustalık sınavını geçmiş)",
+   "Usta her tamiri kontrol ediyor."
+  ],
+  [
+   "meslek içi eğitim",
+   "Pazartesi günü bir meslek içi eğitimdeyim."
+  ],
+  [
+   "yeni bir meslek için eğitim",
+   "Yeni meslek eğitimi iki yıl sürüyor."
+  ],
+  [
+   "eğitim kuponu (kursun ücretini devlet öder)",
+   "Daire kursun ücretini eğitim kuponuyla ödüyor."
+  ],
+  [
+   "denklik, tanınma",
+   "Denklik işlemi beş ay sürdü."
+  ]
+ ],
+ "practice": [
+  [
+   "Kişiyi yeriyle eşleştirin.",
+   "Üç yaşından küçük: Krippe. Altı yaşından itibaren: Grundschule. Abitur: Gymnasium. Çırak: Berufsschule. Akşam kursu: Volkshochschule."
+  ],
+  [
+   "Sayıyı kelimeyle eşleştirin.",
+   "1 en iyisi, 6 en kötüsüdür."
+  ],
+  [
+   "Dinleyin. Kelimenin hangi hecesi vurgulu?",
+   "Gym-NA-si-um."
+  ],
+  [
+   "Dinleyin. Kaç profesörden söz ediliyor?",
+   "Bir kişi: der ProFESsor. İki ya da daha fazla: die ProfesSOren."
+  ],
+  [
+   "Üniversitedeki yerin adını yazın. M ile başlıyor.",
+   "Üniversite yemekhanesine die Mensa denir."
+  ],
+  [
+   "Bir arkadaşınız şöyle diyor: “Otuz beş yaşındayım ve hemşire olmak istiyorum. Şimdiye kadar kuaför olarak çalıştım.” Ona ne lazım?",
+   "Bambaşka bir meslek öğreniyor."
+  ],
+  [
+   "Bu isimden gelen fiili yazın.",
+   "der Unterricht – unterrichten. Özne Herr Winter: unterrichtet."
+  ],
+  [
+   "Bu fiilden gelen ismi yazın.",
+   "anerkennen – die Anerkennung."
+  ],
+  [
+   "Bu fiilden gelen ismi yazın.",
+   "fördern – die Förderung."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "aufs = auf das. Okul türleriyle auf kullanılır."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "das Semester, vurgu ortada."
+  ],
+  [
+   "Fiili Präteritum'da yazın.",
+   "gehen – ging. ich ile ek almaz."
+  ],
+  [
+   "Fiili Präteritum'da yazın.",
+   "tragen – trug, çoğul: trugen."
+  ],
+  [
+   "Mesajı dinleyin. Veliler ne yapacak?",
+   "Gezi ertelendi. Yalnızca çocukları yeni günde gelemiyorsa yazmaları gerekiyor."
+  ],
+  [
+   "Öğretmene mektubunuz. Nedeni hangi cümle söylüyor?",
+   "Öteki ikisi rica ve teşekkür."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Könnten“ ile başlayın: Oğluma cuma günü dersten izin verebilir misiniz, lütfen?",
+   "könnten ile kibar soru, mastar sonda."
+  ],
+  [
+   "Dolaylı soru kurun.",
+   "Virgülden sonra: ob, fiil de sonda."
+  ],
+  [
+   "Cümleleri während (karşıtlık) ile birleştirin.",
+   "während + yan cümle, fiil sonda."
+  ],
+  [
+   "Tek bir kelime yazın.",
+   "im Gegensatz zu + yönelme hâli."
+  ],
+  [
+   "Hangi cümle hem karşılaştırıyor hem fikir söylüyor?",
+   "Ein Vorteil ist … fikri söyler, kleiner … als karşılaştırır."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "die Klassenarbeit = sınıfta yapılan yazılı sınav."
+  ],
+  [
+   "Konuşmayı dinleyin. İkisi neyde anlaşıyor?",
+   "Öğretmen tiyatro grubunu öneriyor, anne de bu fikri beğeniyor. Ek dersle bekliyorlar."
+  ],
+  [
+   "İlgi zamirini yazın.",
+   "denken an + belirtme hâli, der Lehrer: an den."
+  ],
+  [
+   "Kelimeyi tamlayan hâlinde (Genitiv) yazın.",
+   "der Meister → des Meisters."
+  ],
+  [
+   "Bunu edilgen biçimle söyleyin.",
+   "Özne die Unterlagen: müssen + ortaç + werden."
+  ],
+  [
+   "Oğlunuz şöyle diyor: „Ich habe in Deutsch eine Fünf.“ Bu ne demek?",
+   "5 = mangelhaft, yetersiz."
+  ],
+  [
+   "um ya da damit yazın.",
+   "İki farklı kişi (Ich … meine Tochter): damit. um için zu ve aynı kişi gerekir."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Ein“ ile başlayın: Bir dezavantaj, başlangıçta az para kazanmak.",
+   "Ein Nachteil ist + virgül + dass, fiil sonda."
+  ],
+  [
+   "İki kelime yazın: haben, gerçek değil ve geçmişte.",
+   "Geçmişte gerçek olmayan: gehabt hätte. İkinci bölüm (würde) bugünle ilgili."
+  ],
+  [
+   "Cümleleri statt … zu ile birleştirin.",
+   "Aynı kişi: statt + zu + mastar."
+  ],
+  [
+   "Öğretmene Almanca sorun: Okul Almanca için de ek ders veriyor mu?",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Ben küçük bir okula gittim, çocuklarım ise büyük bir okula gidiyor.",
+   ""
+  ]
+ ]
+}
