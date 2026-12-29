@@ -1,0 +1,601 @@
+{
+ "title": "Numrat nga 0 deri në 100 — Zahlen von 0 bis 100",
+ "intro": "Çmimet, numrat e telefonit, adresat, mosha juaj: numrat ju duhen çdo ditë dhe njerëzit i thonë shpejt. Në këtë mësim mësoni të gjithë numrat nga 0 deri në 100. Ushtroheni më shumë me veshë, sepse 13 dhe 30 tingëllojnë pothuajse njësoj. Shtypeni shpesh butonin e zërit dhe thojeni çdo numër me zë.",
+ "goals": [
+  "të kuptoni dhe të thoni numrat nga 0 deri në 100",
+  "ta dëgjoni dallimin midis 13 dhe 30, 16 dhe 60",
+  "të pyesni për çmimin dhe ta thoni: **zwei Euro fünfzig**",
+  "të thoni numrin e telefonit, adresën dhe kodin postar",
+  "të thoni sa vjeç jeni"
+ ],
+ "dialogue": {
+  "scene": "Priya është në zyrën e shkollës së gjuhëve (das Kursbüro). Zonja Lang shënon adresën dhe numrin e saj të telefonit. Së pari dëgjoni dhe përgjigjuni pyetjeve. Pastaj lexojeni tekstin.",
+  "lines": [
+   "Mirëdita, zonja Nair! Cila është adresa juaj?",
+   "Tulpenstraße 16, Këln.",
+   "Ngadalë, ju lutem. Gjashtëdhjetë?",
+   "Jo, gjashtëmbëdhjetë: një, gjashtë.",
+   "Faleminderit. Po cili është numri juaj i telefonit?",
+   "0221 000 83.",
+   "Shumë mirë. Sa vjeç jeni?",
+   "Jam njëzet e nëntë vjeç. Po sa kushton libri?",
+   "Libri kushton katërmbëdhjetë euro e pesëdhjetë.",
+   "Katërmbëdhjetë euro e pesëdhjetë. Urdhëroni!"
+  ],
+  "checks": [
+   [
+    "Cili është numri i shtëpisë së Priyas?",
+    "Ajo thotë „sechzehn“ dhe pastaj çdo shifër: eins, sechs.",
+    "Zonja Lang së pari kupton sechzig. Priya e korrigjon: „Nein, sechzehn“.",
+    "sechs është vetëm shifra e dytë."
+   ],
+   [
+    "Sa vjeç është Priya?",
+    "neun-und-zwanzig: së pari 9, pastaj 20.",
+    "zweiundneunzig do të ishte 92.",
+    "neunzehn është 19. Këtu dëgjoni „-und-zwanzig“."
+   ],
+   [
+    "Sa kushton libri?",
+    "vierzehn Euro fünfzig.",
+    "40 është vierzig. Ajo thotë vierzehn.",
+    "Së pari vijnë eurot (vierzehn), pastaj centët (fünfzig)."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "0 deri në 12: mësojini përmendësh",
+   "text": "Këta trembëdhjetë numra janë baza për të gjithë të tjerët. Për ta nuk ka rregull, prandaj mësojini përmendësh. Dëgjoni, thojeni numrin me zë, pastaj mbulojeni anën e djathtë dhe provojeni përsëri.\n\nDëgjojini me kujdes këto tinguj:\n\n• **sechs**: chs tingëllon si **ks**.\n• **zwei** dhe **zwölf** fillojnë me **ts** (si c shqipe).\n• **fünf** ka ü. **elf** ka një e të shkurtër.\n\nNë telefon shumë veta thonë **zwo** për zwei, sepse zwei dhe drei tingëllojnë ngjashëm. Mjafton ta kuptoni.\n\nShpesh këta numra ju duhen pas një emri: Zimmer **neun**, Seite **zehn**, Aufgabe **drei**. Në këto shprehje nuk ka nyjë.\n\nNjë ushtrim i mirë: numëroni përpara dhe prapa, për shembull në shkallë ose në stacionin e autobusit.",
+   "head": [
+    "numri",
+    "fjala"
+   ],
+   "examples": [
+    "Kjo është dhoma 9.",
+    "Ju lutem, lexoni faqen 10.",
+    "Ushtrimi 3 është i saktë."
+   ],
+   "checks": [
+    [
+     "Cili numër është ky?",
+     "7 është sieben.",
+     "sechs është 6.",
+     "neun është 9."
+    ],
+    [
+     "Dëgjoni. Cilin numër dëgjoni?",
+     "zwölf është 12.",
+     "2 është zwei.",
+     "11 është elf."
+    ]
+   ]
+  },
+  {
+   "title": "13 deri në 19: … zehn",
+   "text": "Nga 13 deri në 19 thoni së pari numrin e vogël dhe pastaj **zehn**: drei + zehn = **dreizehn**, vier + zehn = **vierzehn**. Gjithçka shkruhet si një fjalë.\n\nDy numra humbin diçka. Ky është një gabim tipik në shkrim:\n\n• sechs + zehn = **sechzehn**: **s**-ja në fund të sechs bie.\n• sieben + zehn = **siebzehn**: **en**-ja bie.\n\nNdryshon edhe tingulli i sechzehn. Ch-ja tani është e butë, si te ich, jo më ks.\n\n**elf** dhe **zwölf** nuk e ndjekin modelin. I dini tashmë nga tabela e parë.\n\nZëri është i fortë në fillim: **DREI**zehn, **VIER**zehn, **FÜNF**zehn. Pjesa e fundit zehn ka një e të gjatë. Dëgjojeni këtë e të gjatë, ju ndihmon në hapin 4.",
+   "head": [
+    "numri",
+    "fjala"
+   ],
+   "examples": [
+    "Ky është autobusi 17.",
+    "Ju lutem, lexoni faqen 16.",
+    "Ushtrimi 15 është gabim."
+   ],
+   "checks": [
+    [
+     "Cili shkrim është i saktë?",
+     "S-ja e sechs bie.",
+     "S-ja duhet të bjerë.",
+     "sechzig është 60."
+    ],
+    [
+     "Cili shkrim është i saktë?",
+     "En-ja e sieben bie.",
+     "En-ja duhet të bjerë.",
+     "siebzig është 70."
+    ]
+   ]
+  },
+  {
+   "title": "20, 30, 40 … 100",
+   "text": "Numrat e rrumbullakët nga 20 deri në 90 mbarojnë me **-zig**: vierzig, fünfzig, achtzig. Shikojini këta katër:\n\n• 20 është **zwanzig**, jo „zweizig“.\n• 30 është **dreißig**. Është i vetmi me **ß**.\n• 60 është **sechzig**, pa s-në e sechs.\n• 70 është **siebzig**, pa en-në e sieben.\n\nShihni të njëjtat ndryshime të vogla si te sechzehn dhe siebzehn.\n\nNë gjermanishten standarde mbaresa -ig tingëllon si **-ich**: zwanzich, dreißich. Në jug të Gjermanisë, në Austri dhe në Zvicër shumë veta e thonë me k: zwanzik. Të dyja janë normale.\n\n100 është **hundert**. Do të dëgjoni edhe **einhundert**, do të thotë njësoj. Numrat më të mëdhenj vijnë në një mësim të mëvonshëm.",
+   "head": [
+    "numri",
+    "fjala"
+   ],
+   "examples": [
+    "Hoteli kushton 80 euro.",
+    "Kjo është faqja 30.",
+    "Radioja kushton rreth 40 euro."
+   ],
+   "checks": [
+    [
+     "Cili shkrim është i saktë?",
+     "30 është i vetmi me ß.",
+     "30 shkruhet me ß, jo me z.",
+     "dreizehn është 13."
+    ],
+    [
+     "Cili numër është ky?",
+     "sieb + zig = 70.",
+     "17 është siebzehn.",
+     "7 është sieben."
+    ]
+   ]
+  },
+  {
+   "title": "13 apo 30? Ushtroni veshët",
+   "text": "Këto çifte shkaktojnë më shumë gabime, në dyqane dhe në pjesën e dëgjimit të provimit. Fillimi është i njëjtë dhe zëri është i fortë aty në të dyja fjalët. Prandaj dëgjoni **fundin** e fjalës:\n\n• **-zehn**: **e** e gjatë dhe një **n** në fund → 13 deri në 19\n• **-zig** (ose -ßig): i shkurtër, tingëllon si **-zich** → 30 deri në 90\n\nShtypini disa herë çiftet më poshtë. Së pari shikoni, pastaj mbyllni sytë dhe thoni cilin dëgjoni i pari.\n\nNë jetën e vërtetë mund të pyesni. Përsëriteni numrin me shifra, si Priya: **Sechzehn: eins, sechs?** Është e sjellshme dhe normale. Ose thoni: **Noch einmal, bitte.**\n\nKur i thoni vetë këta numra, bëjeni fundin të qartë: sech**zehn**, sech**zig**.",
+   "head": [
+    "-zehn",
+    "-zig"
+   ],
+   "examples": [
+    "Kjo kushton 14 euro.",
+    "Kjo kushton 40 euro.",
+    "Kjo është dhoma 18.",
+    "Kjo është dhoma 80."
+   ],
+   "checks": [
+    [
+     "E lexoni këtë çmim. Si e thoni?",
+     "50 mbaron me -zig.",
+     "Kjo është 15 €.",
+     "Kjo është 5 €."
+    ],
+    [
+     "Dëgjoni. Cilin numër dëgjoni?",
+     "Dëgjoni **-zehn** me e të gjatë në fund: 19.",
+     "90 është neunzig, me fund të shkurtër.",
+     "9 është neun, pa mbaresë."
+    ]
+   ]
+  },
+  {
+   "title": "21 deri në 99: numri i vogël vjen i pari",
+   "text": "Nga 21 e tutje thoni **së pari shifrën e dytë**, pastaj **und**, pastaj numrin e rrumbullakët:\n\n24 → vier + und + zwanzig = **vierundzwanzig**\n\nGjithçka është një fjalë e gjatë. Në letër duket e vështirë, por gjithmonë ka të njëjtat tri pjesë.\n\nMe 1 fjala **eins** e humb s-në: 21 = **ein**undzwanzig, 31 = **ein**unddreißig.\n\nKujdes kur shkruani një numër që dëgjoni. Shifrën e fundit e dëgjoni të parën. Një dredhi: lini një hapësirë, shkruani 4 djathtas, pastaj shkruani 2 majtas. Ose prisni derisa të keni dëgjuar gjithë fjalën.\n\nTabela i ka 21 deri në 29 një nga një. Në rreshtat më poshtë butoni i zërit thotë të dhjetë numrat e rreshtit.",
+   "note": "Shqipja thotë „njëzet e katër“: së pari dhjetëshja, pastaj njëshi. Gjermanishtja e kthen: **vierundzwanzig**, pra „katër e njëzet“. Kjo është kurthi kryesor për shqipfolësit.",
+   "head": [
+    "numri",
+    "fjala"
+   ],
+   "examples": [
+    "Ky është autobusi 21.",
+    "Oleh është 34 vjeç.",
+    "Kjo është faqja 57.",
+    "Hoteli kushton 99 euro."
+   ],
+   "checks": [
+    [
+     "Cila fjalë është e saktë?",
+     "Së pari 5, pastaj und, pastaj 40.",
+     "Kjo është 54.",
+     "Numri i vogël vjen i pari, me und."
+    ],
+    [
+     "Cila fjalë është e saktë?",
+     "eins e humb s-në: ein + und + dreißig.",
+     "Brenda numrit është ein, jo eins.",
+     "dreizehn është 13."
+    ],
+    [
+     "Dëgjoni. Cilin numër dëgjoni?",
+     "sechs-und-achtzig: së pari 6, pastaj 80.",
+     "68 është achtundsechzig.",
+     "96 është sechsundneunzig. Dëgjoni pjesën e fundit: achtzig."
+    ]
+   ]
+  },
+  {
+   "title": "Was kostet das? Çmimet",
+   "text": "Për çmimin pyesni me **Was kostet das?** ose **Wie viel kostet das?** Përgjigjja fillon me **Das kostet …**\n\nÇmimi shkruhet me presje: **2,50 €**. Kur flisni, thoni **Euro** aty ku është presja: zwei **Euro** fünfzig. Në dyqan do të dëgjoni edhe vetëm „zwei fünfzig“.\n\nTri gjëra për t’u mbajtur mend:\n\n1. **Euro** dhe **Cent** mbeten njësoj pas një numri: zehn Euro, fünfzig Cent. Nuk ka s.\n2. Para Euro dhe Cent thuhet **ein**, jo eins: 1 € = **ein** Euro.\n3. Nën një euro thuhen vetëm centët: 0,99 € = neunundneunzig Cent.\n\nNëse e dini çmimin vetëm afërsisht, përdorni **circa**: Das kostet circa 20 Euro. Nëse çmimi ju duket i ulët, përdorni **nur** (vetëm): Das kostet nur fünf Euro.",
+   "head": [
+    "çmimi",
+    "thoni"
+   ],
+   "examples": [
+    "Sa kushton buka?",
+    "Buka kushton 3 euro e 20.",
+    "Sa kushton telefoni celular?",
+    "Telefoni celular kushton vetëm 65 euro."
+   ],
+   "checks": [
+    [
+     "Si e thoni këtë çmim?",
+     "Euro qëndron aty ku është presja.",
+     "Euro vjen pas numrit të parë.",
+     "Euro nuk ka s këtu."
+    ],
+    [
+     "Si e thoni këtë çmim?",
+     "Para Euro thuhet ein.",
+     "Para emrit është ein, jo eins.",
+     "Kjo është 1,15 €."
+    ],
+    [
+     "Dëgjoni. Sa kushton çaji?",
+     "zwei Euro, pastaj fünf-und-achtzig: 2,85 €.",
+     "58 është achtundfünfzig. 5 e dëgjoni i pari, por e shkruani i fundit.",
+     "zwei dhe drei tingëllojnë ngjashëm. Dëgjoni përsëri: zwei Euro."
+    ]
+   ]
+  },
+  {
+   "title": "Numri i telefonit, adresa, kodi postar",
+   "text": "Mësojini këto pyetje si shprehje të plota. **Ihre** është „juaj“ me Sie, **deine** është „jote“ me du, **meine** është „ime“.\n\n• Wie ist **Ihre** Telefonnummer? – **Meine** Telefonnummer ist …\n• Wie ist **deine** Adresse?\n\n**Numri i telefonit** thuhet shifër për shifër: null zwei zwei eins … Disa thonë çifte: 83 = dreiundachtzig. Nëse kjo është shumë shpejt për ju, thoni: Langsam, bitte. Pjesa e parë e numrit është **die Vorwahl**.\n\nNjë **kod postar** (die Postleitzahl) në Gjermani ka pesë shifra. Edhe ai thuhet shifër për shifër. Qëndron para qytetit: 50600 Köln.\n\n**Numri i shtëpisë** (die Hausnummer) qëndron pas rrugës dhe thuhet si një numër: Tulpenstraße 16 = sechzehn.\n\nNë pjesën 1 të provimit të të folurit egzaminuesi mund t’ju kërkojë të thoni një numër, shpesh numrin e telefonit ose kodin postar. Prandaj ushtrojini numrat tuaj derisa t’ju vijnë pa menduar.",
+   "head": [
+    "çfarë",
+    "shkruani",
+    "thoni"
+   ],
+   "tableCells": [
+    [
+     "(numri i telefonit)",
+     "(prefiksi)",
+     "(kodi postar)",
+     "(numri i shtëpisë)",
+     "(numri i shtëpisë me shkronjë)"
+    ],
+    null,
+    null
+   ],
+   "examples": [
+    "Cili është numri juaj i telefonit? (me mirësjellje)",
+    "Cila është adresa jote? (një mikut)",
+    "Prefiksi im është 0228.",
+    "Adresa ime është Tulpenstraße 8, Këln."
+   ],
+   "checks": [
+    [
+     "Cila pyetje i përket kësaj përgjigjeje?",
+     "Shumë shifra të veçanta: një numër telefoni.",
+     "Numri i shtëpisë është i shkurtër, për shembull sechzehn.",
+     "Për moshën thoni një numër, për shembull neunundzwanzig."
+    ],
+    [
+     "Cila pjesë është kodi postar?",
+     "Pesë shifra para qytetit.",
+     "Ky është numri i shtëpisë.",
+     "Kjo është rruga."
+    ],
+    [
+     "Dëgjoni. Cilin numër telefoni dëgjoni?",
+     "Dy shifrat e fundit janë sieben, sechs: 76.",
+     "Shifrat vijnë një nga një nga e majta në të djathtë: së pari 7, pastaj 6.",
+     "Vorwahl është null zwei zwei eins: 0221."
+    ]
+   ]
+  },
+  {
+   "title": "Ich bin 28 Jahre alt. Ich habe eine Frage.",
+   "text": "Për **moshën** përdoret **sein**, jo haben:\n\n• Wie alt **sind** Sie? – Ich **bin** achtundzwanzig **Jahre alt**.\n• Wie alt **bist** du? – Ich **bin** achtundzwanzig.\n\nEdhe përgjigjja e shkurtër pa Jahre alt është në rregull. **Jahre** është shumësi i das Jahr. Për një foshnjë thoni: Es ist **ein Jahr** alt.\n\nFolja **haben** (të kesh) tregon se diçka ju përket, ose se keni një pyetje a një numër. Tani ju duhen dy forma: **ich habe** dhe **Sie haben**. Format e tjera vijnë në një mësim të mëvonshëm.\n\nMësojeni këtë fjali për kursin, për zyrat dhe për mjekun: **Ich habe eine Frage.** Është një mënyrë e sjellshme për të filluar.\n\nNë provim fjala kyçe për moshën është **Alter?**",
+   "note": "Si në shqip („jam 28 vjeç“), mosha thuhet me **sein**: Ich bin 28 Jahre alt. Vetëm mos harroni **alt** ose thoni thjesht Ich bin 28.",
+   "head": [
+    "pyetja ose fjala kyçe",
+    "përgjigjja",
+    "folja"
+   ],
+   "tableCells": [
+    [
+     "(Sa vjeç jeni?)",
+     "(Mosha?)",
+     "(Sa para keni?)",
+     "(Cilin numër keni?)"
+    ],
+    null,
+    null
+   ],
+   "examples": [
+    "Zonja Lang, kam një pyetje.",
+    "Sa vjeç është Sofia? – Ajo është 6 vjeçe.",
+    "Ju keni dhomën 11."
+   ],
+   "checks": [
+    [
+     "Po thoni moshën. Cila fjali është e saktë?",
+     "Për moshën përdoret sein: ich bin.",
+     "haben nuk vlen për moshën.",
+     "alt kërkon para vetes fjalën Jahre. Ose thoni vetëm: Ich bin 40."
+    ],
+    [
+     "Cila formë përshtatet?",
+     "ich **habe**.",
+     "haben shkon me Sie.",
+     "Ju e keni dhomën, nuk jeni dhoma."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Gjeni këtë njoftim të vogël në një mur në supermarket. Lexojeni dhe përgjigjuni pyetjeve.",
+   "checks": [
+    [
+     "Sa kushton telefoni?",
+     "75: së pari 5, pastaj 70.",
+     "Kjo është 57.",
+     "zwei është mosha: zwei Jahre alt."
+    ],
+    [
+     "Si mbaron numri i telefonit?",
+     "000 68: sechs acht.",
+     "Lexojini shifrat nga e majta në të djathtë: 6, 8.",
+     "75 është çmimi."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Numri i vogël vjen i pari, pastaj und, pastaj numri i rrumbullakët.",
+  "Për moshën përdoret **sein** dhe **alt**.",
+  "Pas një numri Euro dhe Cent mbeten njësoj.",
+  "Te 16 dhe 60 s-ja e sechs bie.",
+  "eins thuhet vetëm kur numëroni ose lexoni shifra. Para emrit është **ein**.",
+  "Te një çmim presja nuk lexohet. Aty thoni **Euro**.",
+  "**Wie alt** është vendi i 1-rë, folja vendi i 2-të."
+ ],
+ "cloze": {
+  "task": "Diego i shkruan shkollës së gjuhëve. Zgjidhni fjalën e duhur për çdo vend bosh.",
+  "why": [
+   "ich heiß**e**. Pas heißen vjen emri.",
+   "22 është më shumë se një: 22 **Jahre** alt.",
+   "Rruga, numri i shtëpisë dhe qyteti janë adresa.",
+   "0221 000 52 është numër telefoni. Kodi postar ka pesë shifra.",
+   "ich **habe** eine Frage.",
+   "der Kurs = er: kost**et**."
+  ]
+ },
+ "produce": {
+  "startsTask": "Ushtroni pjesën 1 të provimit të të folurit: thoni numra. Lexojeni kartën dhe përgjigjuni me zë. Thoni numrat tuaj, pastaj shikoni përgjigjen shembull.",
+  "startsText": [
+   "Numri im i telefonit është 0221 000 64.",
+   "Kodi im postar është 50600.",
+   "Jam 32 vjeç.",
+   "Buka kushton 3 euro e 40.",
+   "Radioja kushton 95 euro."
+  ],
+  "task": "Shkruajini shkollës së gjuhëve. Doni të ndiqni një kurs atje (20 deri në 45 fjalë). Numrat mund t’i shkruani me shifra.",
+  "points": [
+   "emrin tuaj",
+   "moshën tuaj",
+   "adresën dhe numrin e telefonit",
+   "një pyetje për çmimin e kursit"
+  ],
+  "check": [
+   "Kam shkruar për të katër pikat.",
+   "Për moshën kam përdorur **ich bin … Jahre alt**.",
+   "Kodi postar qëndron para qytetit.",
+   "Kam një përshëndetje në fillim dhe në fund."
+  ]
+ },
+ "words": [
+  [
+   "numër (në derë, telefon, biletë)",
+   "Ky është numri 7."
+  ],
+  [
+   "telefon",
+   "Telefoni është i ri."
+  ],
+  [
+   "numër telefoni",
+   "Numri im i telefonit është i ri."
+  ],
+  [
+   "telefon celular",
+   "Celulari është shumë i vogël."
+  ],
+  [
+   "prefiks",
+   "Prefiksi është 0221."
+  ],
+  [
+   "adresë",
+   "Cila është adresa juaj?"
+  ],
+  [
+   "kod postar (shkurt: PLZ)",
+   "Cili është kodi postar?"
+  ],
+  [
+   "numër shtëpie",
+   "Numri i shtëpisë është 24."
+  ],
+  [
+   "euro (pas numrit: Euro)",
+   "Kam vetëm 10 euro."
+  ],
+  [
+   "cent (pas numrit: Cent)",
+   "Kjo kushton 50 centë."
+  ],
+  [
+   "çmim",
+   "Çmimi është i mirë."
+  ],
+  [
+   "kushtoj",
+   "Sa kushton peshku?"
+  ],
+  [
+   "para",
+   "Ku janë paratë?"
+  ],
+  [
+   "i shtrenjtë",
+   "Dhoma është e shtrenjtë."
+  ],
+  [
+   "i lirë",
+   "Celulari është i lirë."
+  ],
+  [
+   "me çmim të favorshëm",
+   "Kursi është me çmim të favorshëm."
+  ],
+  [
+   "i vjetër",
+   "Radioja është e vjetër."
+  ],
+  [
+   "i ri (në moshë)",
+   "Sofia është shumë e re."
+  ],
+  [
+   "mosha (fjalë në formularë dhe në kartat e provimit)",
+   "Mosha: 34 vjeç"
+  ],
+  [
+   "vit",
+   "Foshnja është 1 vjeçe."
+  ],
+  [
+   "sa",
+   "Sa kushton libri?"
+  ],
+  [
+   "rreth, afërsisht",
+   "Kompjuteri kushton rreth 90 euro."
+  ],
+  [
+   "vetëm",
+   "Kjo kushton vetëm 1 euro e 10."
+  ],
+  [
+   "përqind",
+   "Kjo është 10 përqind."
+  ]
+ ],
+ "practice": [
+  [
+   "Cila fjalë është **8**?",
+   "8 është acht. achtzehn është 18, achtzig është 80."
+  ],
+  [
+   "Lidheni numrin me fjalën.",
+   "0 null, 6 sechs, 7 sieben, 11 elf, 12 zwölf."
+  ],
+  [
+   "Dëgjoni. Cilin numër dëgjoni?",
+   "Në fund dëgjoni **-zehn**: 13."
+  ],
+  [
+   "Dëgjoni. Cilin numër dëgjoni?",
+   "Në fund dëgjoni **-zig**: 60."
+  ],
+  [
+   "Lidheni numrin me fjalën.",
+   "-zehn është 17, -zig është 70. Te 77 dhe 71 numri i vogël vjen i pari."
+  ],
+  [
+   "Shkruajeni numrin me fjalë.",
+   "S-ja e sechs bie: sechzehn."
+  ],
+  [
+   "Shkruajeni numrin me fjalë.",
+   "30 shkruhet me ß. Mund të shkruani dreissig."
+  ],
+  [
+   "Dëgjoni. Cilin numër dëgjoni?",
+   "Së pari vier, pastaj siebzig: 74."
+  ],
+  [
+   "Shkruajeni numrin me fjalë.",
+   "ein + und + zwanzig, pa s-në e eins."
+  ],
+  [
+   "Cila fjalë është **53**?",
+   "Së pari 3, pastaj und, pastaj 50."
+  ],
+  [
+   "Dëgjoni. Sa është çmimi?",
+   "fünf**zehn** = 15."
+  ],
+  [
+   "Dëgjoni. Cila dhomë është?",
+   "vier**zig** = 40."
+  ],
+  [
+   "Si e thoni **6,20 €**?",
+   "Thoni Euro aty ku është presja, pa s."
+  ],
+  [
+   "Shkruani fjalën që mungon.",
+   "Para Euro thuhet ein, jo eins."
+  ],
+  [
+   "Shkruani foljen në formën e duhur.",
+   "der Käse = er. Tema mbaron me t, prandaj shtoni **-et**: kostet."
+  ],
+  [
+   "Dëgjoni. Sa është çmimi?",
+   "sieb**zig** Euro neun**zig**: 70,90 €."
+  ],
+  [
+   "Dëgjoni dhe shkruani numrin që mungon.",
+   "acht**zehn** = 18."
+  ],
+  [
+   "Dëgjoni. Cili numër telefoni është?",
+   "Në fund dëgjoni acht, drei: 83. Pjesa e parë është 0170."
+  ],
+  [
+   "Dëgjoni pyetjen. Cila përgjigje përshtatet?",
+   "Postleitzahl ka pesë shifra."
+  ],
+  [
+   "Shkruani fjalën që mungon.",
+   "Përgjigjja është një moshë, pra pyetja është **Wie alt**?"
+  ],
+  [
+   "Cila fjali është e saktë?",
+   "Mosha: sein + Jahre + alt. 30 është më shumë se një, pra Jahre."
+  ],
+  [
+   "Shkruani foljen në formën e duhur.",
+   "ich hab**e**."
+  ],
+  [
+   "Shkruani pyetjen për këtë përgjigje.",
+   "Wie alt, pastaj folja, pastaj personi."
+  ],
+  [
+   "Renditni fjalët: Cilin numër shtëpie keni?",
+   "Welche Hausnummer shkojnë bashkë dhe janë vendi i 1-rë. Pastaj vjen folja."
+  ],
+  [
+   "Renditni fjalët: Radioja kushton vetëm 90 euro.",
+   "Das Radio, pastaj folja. nur qëndron para çmimit."
+  ],
+  [
+   "Një kafe kushton 12 euro. Cila fjalë përshtatet?",
+   "12 euro janë shumë para për një kafe: teuer."
+  ],
+  [
+   "Dëgjoni. Sa vjeç është njeriu?",
+   "drei-und-vierzig: së pari 3, pastaj 40."
+  ],
+  [
+   "Pyeteni zonjën Kaya për shtetin e saj. Cila pyetje është e saktë?",
+   "Fjala me W, folja, personi. Me Sie folja është kommen."
+  ],
+  [
+   "Shkruani nyjën që mungon.",
+   "der Iran → aus **dem** Iran."
+  ],
+  [
+   "Lidheni pyetjen me përgjigjen.",
+   "Wie alt → mosha, was kostet → çmimi, wo → in, woher → aus."
+  ],
+  [
+   "Thoni: Jam 26 vjeç.",
+   ""
+  ],
+  [
+   "Thoni: Sa kushton dhoma?",
+   ""
+  ]
+ ]
+}

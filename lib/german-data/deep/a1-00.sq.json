@@ -1,0 +1,759 @@
+{
+ "title": "Alfabeti — Das Alphabet",
+ "intro": "Gjermanishtja shkruhet me 26 shkronja dhe me katër shkronja shtesë: ä, ö, ü dhe ß. Shumica tingëllojnë njësoj pothuajse në çdo fjalë, prandaj shpejt do të mund t’i lexoni me zë fjalët e reja. Disa shkronja lexohen ndryshe nga shqipja dhe këtu do t’i mësoni. Çdo rresht në tabela ka një buton zëri. Së pari dëgjoni, pastaj thojeni me zë, tri herë.",
+ "goals": [
+  "të emërtoni të gjitha shkronjat e alfabetit gjerman",
+  "të thoni emrin tuaj shkronjë për shkronjë, në telefon dhe në provim",
+  "të shqiptoni **ä, ö, ü** dhe **ß**",
+  "të lexoni çifte shkronjash si **ei, ie, eu, sch** dhe **st**",
+  "të pyesni si shkruhet një fjalë"
+ ],
+ "dialogue": {
+  "scene": "Priya do të regjistrohet në një kurs gjermanishteje. Zoti Lang punon në zyrën e shkollës së gjuhëve dhe e shënon emrin e saj. Dëgjoni dhe kushtojuni vëmendje shkronjave.",
+  "lines": [
+   "Mirëdita! Si e keni mbiemrin, ju lutem?",
+   "Nair.",
+   "Si shkruhet kjo?",
+   "Po e them shkronjë për shkronjë: N, A, I, R.",
+   "Faleminderit. Po emrin?",
+   "Priya. P, R, I, Y, A.",
+   "Me J apo me Y?",
+   "Me Y, ju lutem.",
+   "Faleminderit, zonja Nair. Tani emri është i saktë."
+  ],
+  "checks": [
+   [
+    "Cili është mbiemri i Priyas?",
+    "Ajo e thotë shkronjë për shkronjë: N, A, I, R.",
+    "Shkronja e dytë është A, jo E.",
+    "Janë vetëm katër shkronja: N, A, I, R."
+   ],
+   [
+    "Zoti Lang nuk di si shkruhet emri. Çfarë pyet?",
+    "Kjo pyetje do të thotë: Si shkruhet kjo?",
+    "Me këtë pyetet për kuptimin. Një mbiemër nuk ka nevojë për përkthim këtu.",
+    "Me këtë ai pyet për emrin."
+   ],
+   [
+    "Cila shkronjë vjen pas I-së në **Priya**?",
+    "Ajo thotë: „Mit **Y**, bitte.“",
+    "Zoti Lang pyet për J, por Priya thotë Y.",
+    "A është shkronja e fundit. Y qëndron para saj."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Shkronjat nga A deri te M",
+   "text": "Çdo shkronjë ka dy forma: shkronjën e **madhe** (A) dhe shkronjën e **vogël** (a). Ato tingëllojnë njësoj. Gjermanishtja shkruhet nga e majta në të djathtë. Shikojini me kujdes çiftet si b dhe d, p dhe q, ose I e madhe dhe l e vogël.\n\nShkronja e madhe duhet:\n\n• te fjala e parë e fjalisë\n• te emrat e përveçëm: Priya, Berlin\n• te çdo emër: das Hotel\n• te fjalët e mirësjelljes Sie (ju) dhe Ihr (juaj)\n\nNjë shkronjë ka një **emër** dhe një **tingull**. Emri ju duhet kur e thoni fjalën shkronjë për shkronjë. Tingulli ju duhet kur lexoni. Emri i B-së ka pas saj një e të gjatë, por te **Baby** dëgjohet vetëm b-ja e shkurtër.\n\nButoni i zërit thotë së pari emrin, pastaj fjalën. Disa përshkrime tregojnë çfarë bën goja. Vendoseni dorën në fyt: nëse dridhet, tingulli është i zëshëm.",
+   "head": [
+    "shkronja",
+    "fjala",
+    "tingulli"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(mollë)",
+     "(foshnjë)",
+     "(kompjuter)",
+     "(Gjermani)",
+     "(elefant)",
+     "(fotografi)",
+     "(gotë)",
+     "(hotel)",
+     "(internet)",
+     "(po)",
+     "(kafe)",
+     "(llambë)",
+     "(muzikë)"
+    ],
+    [
+     "goja e hapur mirë",
+     "si b shqipe",
+     "shumicën e herëve si k, jo si c shqipe",
+     "si d shqipe",
+     "buzët pak të hapura, cepat e gojës të larguar",
+     "si f shqipe",
+     "si g shqipe",
+     "si h shqipe, si fryma në një xham të ftohtë",
+     "buzët e shtrira gjerësisht",
+     "si j shqipe",
+     "si k shqipe, me pak më shumë ajër",
+     "si l shqipe, jo si ll",
+     "buzët e mbyllura, ajri nga hunda"
+    ]
+   ],
+   "examples": [
+    "Ky është një hotel.",
+    "Kjo është një gotë.",
+    "Ky është alfabeti."
+   ],
+   "checks": [
+    [
+     "Cila shkronjë e vogël i përket **G**-së?",
+     "G dhe g janë e njëjta shkronjë.",
+     "Kjo është q-ja e vogël. Vija e saj zbret në anën e djathtë pa grep majtas.",
+     "Kjo është j-ja e vogël. Ajo ka një pikë."
+    ],
+    [
+     "Cila fjalë është shkruar saktë?",
+     "**Hotel** është emër, prandaj ka shkronjë të madhe.",
+     "**Hotel** është emër dhe i duhet shkronjë e madhe.",
+     "Vetëm shkronja e parë e emrit është e madhe."
+    ],
+    [
+     "Dëgjoni. Cilën shkronjë dëgjoni?",
+     "Emri i **H**-së është Ha: së pari vetëm frymë, pastaj një a e gjatë.",
+     "Emri i **K**-së është Ka. Fillon me k të fortë, jo me frymë.",
+     "Emri i **A**-së është vetëm a-ja e gjatë, pa frymë para saj."
+    ]
+   ]
+  },
+  {
+   "title": "Shkronjat nga N deri te Z",
+   "text": "Ja gjysma e dytë. Disa nga këto shkronja kërkojnë vëmendje të veçantë:\n\n• **R** formohet prapa në gojë, gati në fyt. Në shumë krahina e dridhin me majën e gjuhës, si rr-ja shqipe. Të dyja janë gjermanisht e mirë.\n• **S** në fillim të fjalës, para një zanoreje, është e zëshme, si zhurma e bletës: Sonne. Zanoret janë a, e, i, o, u, ä, ö, ü. Në jug shumë veta e thonë këtë s pa zë. Do t’i kuptoni të dyja.\n• **V** tingëllon njësoj si F te Vater. Më shumë për V-në në hapin 6.\n• **W** është gjithmonë e zëshme, me dhëmbët e sipërm mbi buzën e poshtme.\n• **Z** janë dy tinguj bashkë: t + s.\n\nNë fjalë **Q** nuk qëndron kurrë vetëm. Pas saj vjen një **u**. Shkronja **Y** është e rrallë. Emri i saj është Ypsilon. Në fund të fjalës tingëllon si i (Handy), në mes shpesh si ü (typisch).",
+   "note": "Në shqip disa shkronja lexohen ndryshe: **W** gjermane është si v shqipe, **V** shpesh si f, **Z** si c shqipe. **S** para zanores tingëllon si z shqipe. **Q** dhe **X** nuk lexohen si q dhe x në shqip.",
+   "head": [
+    "shkronja",
+    "fjala",
+    "tingulli"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(emër)",
+     "(gjyshe)",
+     "(letër)",
+     "(kuiz)",
+     "(radio)",
+     "(diell)",
+     "(çaj)",
+     "(orë)",
+     "(baba)",
+     "(ujë)",
+     "(taksi)",
+     "(telefon celular)",
+     "(kohë)"
+    ],
+    [
+     "si n shqipe, ajri nga hunda",
+     "buzë të rrumbullakosura",
+     "si p shqipe, me pak ajër",
+     "bashkë me u: k + v",
+     "prapa në gojë",
+     "në fillim, para zanores: si z shqipe",
+     "si t shqipe, me pak ajër",
+     "buzë të vogla e të rrumbullakosura",
+     "këtu njësoj si F",
+     "si v shqipe",
+     "k + s",
+     "këtu njësoj si i",
+     "t + s, si c shqipe"
+    ]
+   ],
+   "examples": [
+    "Kjo është radioja.",
+    "Kjo është taksia.",
+    "Uji është në gotë."
+   ],
+   "checks": [
+    [
+     "Cilën shkronjë e dëgjoni si t + s?",
+     "**Zeit** fillon me t + s.",
+     "**Sonne** fillon me një tingull të vetëm, dhe ai është i zëshëm.",
+     "X është k + s: Taxi."
+    ],
+    [
+     "Dëgjoni. Cilën shkronjë dëgjoni?",
+     "Emri i **Q**-së është Ku: k dhe një u e gjatë.",
+     "Emri i **U**-së është vetëm u-ja e gjatë, pa k para saj.",
+     "Emri i **K**-së është Ka. Mbaron me një a të gjatë."
+    ],
+    [
+     "Vendoseni dorën në fyt. Cila fjalë fillon me një tingull që dridhet?",
+     "**W** është e zëshme.",
+     "**F** është vetëm ajër.",
+     "Këtu **V** është njësoj si F: vetëm ajër."
+    ]
+   ]
+  },
+  {
+   "title": "Katër shkronja shtesë: ä, ö, ü, ß",
+   "text": "**ä, ö** dhe **ü** quhen Umlaute. Janë zanore më vete, jo a, o, u me zbukurim. Një shkronjë tjetër do të thotë një fjalë tjetër.\n\nKështu i gjeni tingujt:\n\n• **ü**: është si y shqipe. Ose: thoni një i të gjatë, mbajeni gjuhën aty dhe bëjini buzët të vogla e të rrumbullakëta, si për të fishkëllyer.\n• **ö**: thoni një e të gjatë, si te Tee. Mbajeni gjuhën aty dhe rrumbullakosni buzët.\n• **ä**: është afër e-së shqipe: goja pak më e hapur se për e-në gjermane te Tee.\n\n**ß** e ka emrin **Eszett**. Është një s e fortë pa zë. Qëndron vetëm pas një zanoreje të gjatë ose pas ei, ie, au, eu, äu: Straße, heißen. Pas një zanoreje të shkurtër zakonisht shkruhet ss: Wasser. Asnjë fjalë nuk fillon me ß.\n\nNga mësimi i parë e dini si shkruhen këto shkronja në tastierë: ae, oe, ue, ss.",
+   "note": "**ü** është praktikisht y-ja shqipe, prandaj nuk ju lodh. **ö** nuk ekziston në shqip: mos e zëvendësoni me e ose o, por thoni e me buzë të rrumbullakëta.",
+   "head": [
+    "shkronja",
+    "fjala",
+    "tingulli"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(vajzë)",
+     "(vaj)",
+     "(derë)",
+     "(rrugë)"
+    ],
+    [
+     "si e, me gojë pak më të hapur",
+     "gjuha si për e, buzët si për o",
+     "si y shqipe",
+     "s e fortë pa zë"
+    ]
+   ],
+   "examples": [
+    "Kjo është dera.",
+    "Ky është vaji.",
+    "Kjo është rruga."
+   ],
+   "checks": [
+    [
+     "Gjuha juaj thotë i, buzët thonë u. Cila shkronjë është?",
+     "**ü** është i me buzë të vogla e të rrumbullakëta.",
+     "Për **ö** gjuha është si për e.",
+     "Për **ä** buzët nuk janë të rrumbullakëta."
+    ],
+    [
+     "Si quhet shkronja **ß**?",
+     "Thoni: Straße mit Eszett.",
+     "Ypsilon është emri i Y-së.",
+     "B është shkronjë tjetër. ß është një lloj s-je."
+    ],
+    [
+     "Dëgjoni. Cilën fjalë dëgjoni?",
+     "Dëgjoni **ö**: gjuha si për e, buzët e rrumbullakëta. Fjala do të thotë të zgjidhësh.",
+     "Këtu buzët nuk janë të rrumbullakëta: një e e gjatë. Fjala do të thotë të lexosh.",
+     "Këtu gjuha është prapa: një o e gjatë. Fjala do të thotë të hedhësh short."
+    ]
+   ]
+  },
+  {
+   "title": "Thojeni emrin shkronjë për shkronjë",
+   "text": "Tani përdorni **emrat** e shkronjave. Tabela bashkon shkronjat emrat e të cilave tingëllojnë ngjashëm. Kjo ju ndihmon t’i mbani mend.\n\nDy shkronja të njëjta njëra pas tjetrës shpesh lexohen si **Doppel-**: A, Doppel-N, A = Anna.\n\nNë telefon B, D, P dhe T ose M dhe N ngatërrohen lehtë. Atëherë shtoni një fjalë me **wie**: M wie Maria. Mund të përdorni çdo fjalë ose emër të njohur.\n\nPër një adresë e-maili ju duhen edhe tri fjalë: **@** lexohet „ät“, pika është **Punkt**, dhe viza e shkurtër është **Minus** ose Bindestrich.\n\nNë pjesën e parë të të folurit në provimin A1, egzaminuesi ju kërkon të thoni diçka shkronjë për shkronjë, për shembull emrin: **Buchstabieren Sie bitte Ihren Namen.** Ushtrojeni derisa të mos keni nevojë të mendoni.\n\nNëse emri juaj vjen nga një alfabet tjetër, thojeni saktësisht siç shkruhet me shkronja latine në pasaportë. Ë dhe ç nuk janë në alfabetin gjerman: përdorni shkronjat e pasaportës.",
+   "head": [
+    "shkronjat",
+    "çfarë kanë të përbashkët emrat"
+   ],
+   "tableCells": [
+    null,
+    [
+     "emri mbaron me një e të gjatë",
+     "emri fillon me një e të shkurtër",
+     "emri ka një a të gjatë",
+     "emri mbaron me një u të gjatë",
+     "emri është vetëm zanorja e gjatë",
+     "këto pesë kanë emra të veçantë: Jot, Vau, Ix, Ypsilon, Zett"
+    ]
+   ],
+   "examples": [
+    "Si shkruhet kjo?",
+    "Ju lutem, thojeni emrin tuaj shkronjë për shkronjë.",
+    "Mbiemri im është Keller: K, E, L dyfishe, E, R.",
+    "Emri im është Jonas: J si te xhaketa."
+   ],
+   "checks": [
+    [
+     "Dëgjoni shkronjat. Cili emër është?",
+     "Dëgjoni W, E, B, E, R: pesë shkronja.",
+     "Shkronja e parë është W, jo B.",
+     "Nuk ka I."
+    ],
+    [
+     "Dëgjoni shkronjat. Cilin emër shkruani?",
+     "Dëgjoni A, Doppel-N, E. **Doppel-N** do të thotë nn.",
+     "**Doppel-N** do të thotë që n-në e shkruani dy herë.",
+     "Shkronja e fundit që dëgjoni është E, jo A."
+    ],
+    [
+     "Dikush thotë **Punkt** në një adresë e-maili. Çfarë shkruani?",
+     "**der Punkt** është pika.",
+     "Kjo shenjë lexohet „ät“.",
+     "Kjo është Minus ose Bindestrich."
+    ]
+   ]
+  },
+  {
+   "title": "Dy zanore, një tingull: ei, ie, eu, äu, au",
+   "text": "Disa zanore qëndrojnë në çifte. Çifti lexohet bashkë, jo shkronjë për shkronjë.\n\n• **ei** fillon me një a të hapur dhe shkon te i: drei. Tingëllon si „aj“.\n• **ie** është vetëm një i e gjatë. E-ja nuk dëgjohet: vier.\n• **eu** dhe **äu** tingëllojnë njësoj. Fillojnë me një o të shkurtër dhe shkojnë te i: neun, Häuser. Tingëllojnë si „oj“.\n• **au** fillon me një a të hapur dhe shkon te u: Auto.\n\nNxënësit shpesh ngatërrojnë **ei** dhe **ie**. Mësoni si model një çift numrash: drei (3) dhe vier (4).\n\nKa një përjashtim për **ie**. Në disa fjalë i dhe e janë dy tinguj: Famil**i-e**, Ital**i-e**n, Span**i-e**n, Fer**i-e**n (pushime). Kjo gjendet shpesh në emrat e shteteve. Por jo çdo ie në fund është kështu: te Energ**ie** (energji) është një i e gjatë. Prandaj dëgjojeni kur e mësoni një fjalë të tillë.\n\n**ai** tingëllon njësoj si ei, por është i rrallë: Mai.",
+   "note": "Për shqipfolësit: **ei** lexohet si „aj“, **eu** dhe **äu** si „oj“, **ie** si një i e gjatë. Mos e lexoni shkronjë për shkronjë si në shqip.",
+   "head": [
+    "shkronjat",
+    "fjala",
+    "tingulli"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(tre)",
+     "(katër)",
+     "(nëntë)",
+     "(shtëpi)",
+     "(makinë)",
+     "(familje)",
+     "(Itali)"
+    ],
+    [
+     "a + i",
+     "i e gjatë",
+     "o e shkurtër + i",
+     "o e shkurtër + i",
+     "a + u",
+     "dy tinguj: i + e",
+     "dy tinguj: i + e"
+    ]
+   ],
+   "examples": [
+    "Kjo është një makinë.",
+    "Kjo është familja.",
+    "Ky është ushtrimi 3.",
+    "Shtëpitë janë të reja."
+   ],
+   "checks": [
+    [
+     "Në cilën fjalë dy shkronjat janë **një i e gjatë**?",
+     "**ie** te vier është një i e gjatë.",
+     "**ei** është a + i.",
+     "Te Ital**i-e**n dëgjohen i dhe e, njëra pas tjetrës."
+    ],
+    [
+     "**Häuser** do të thotë shtëpi. Cila fjalë ka në mes të njëjtin tingull?",
+     "**äu** dhe **eu** tingëllojnë njësoj.",
+     "**au** është a + u. Me dy pikat është një tingull tjetër.",
+     "**ei** është a + i."
+    ],
+    [
+     "Dëgjoni. Cilën fjalë dëgjoni?",
+     "Dëgjoni një i të gjatë, të shkruar **ie**. Fjala do të thotë këngë.",
+     "Kjo fjalë ka **ei**: a + i. Do të thotë fatkeqësisht.",
+     "Kjo fjalë ka një e të gjatë, jo i. Do të thotë lëkurë."
+    ]
+   ]
+  },
+  {
+   "title": "Shkronja që befasojnë: w, v, s, z, j",
+   "text": "Këto shkronja duken të njohura, por në gjermanisht kanë tingullin e tyre.\n\n**V** ka dy tinguj:\n\n• si **F** në fjalët gjermane: Vater, vier, viel, edhe te foljet me ver-: verstehen\n• si **W** në shumicën e fjalëve nga gjuhë të tjera: Visum, Video, November\n\nVisum dhe November janë fjalë që ju duhen shpesh, prandaj mësojini bashkë me tingullin.\n\n**S** është e zëshme në fillim të fjalës para zanores (Sonne) dhe mes dy zanoreve (lesen). Në fund të fjalës është pa zë: Haus. **ss** dhe **ß** nuk janë kurrë të zëshme.\n\n**Z** është t + s, si c-ja shqipe, jo zhurma e zëshme e bletës: zehn.\n\n**W** nuk ka kurrë buzë të rrumbullakëta. Dhëmbët e sipërm prekin buzën e poshtme: Wasser.\n\n**J** është tingulli i butë i ja, si j-ja shqipe. Vetëm disa fjalë nga gjuhë të tjera e mbajnë tingullin e tyre: Job, Journalist.",
+   "head": [
+    "shkronja",
+    "fjala",
+    "tingulli"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(katër)",
+     "(vizë)",
+     "(nëntor)",
+     "(fjalë)",
+     "(shtatë)",
+     "(shtëpi)",
+     "(dhjetë)",
+     "(vit)"
+    ],
+    [
+     "njësoj si f",
+     "njësoj si w",
+     "njësoj si w",
+     "e zëshme, dhëmbët mbi buzë",
+     "si z shqipe",
+     "pa zë, si s shqipe",
+     "si c shqipe",
+     "si j shqipe"
+    ]
+   ],
+   "examples": [
+    "Kjo është viza.",
+    "E kuptoj fjalën.",
+    "Kjo është shtëpia numër 10."
+   ],
+   "checks": [
+    [
+     "Cila fjalë fillon me të njëjtin tingull si **Wasser**?",
+     "Në këtë fjalë ndërkombëtare **V** tingëllon njësoj si W.",
+     "Kjo është fjalë gjermane: V tingëllon njësoj si F.",
+     "F është pa zë."
+    ],
+    [
+     "Dëgjoni. Cilën fjalë dëgjoni?",
+     "Dëgjoni **w** të zëshme, dhëmbët mbi buzë. Fjala do të thotë ne.",
+     "Këtu **V** tingëllon njësoj si F, vetëm ajër. Fjala do të thotë katër.",
+     "Kjo fjalë fillon drejtpërdrejt me zanore."
+    ],
+    [
+     "Në cilën fjalë **s** është e zëshme?",
+     "S qëndron para një zanoreje, prandaj është e zëshme.",
+     "S qëndron në fund të fjalës: pa zë.",
+     "S është në mes dhe para t-së: pa zë."
+    ]
+   ]
+  },
+  {
+   "title": "sch, sp, st dhe ch",
+   "text": "**sch** është një tingull i vetëm, si sh-ja shqipe: Schule.\n\n**sp** dhe **st** në fillim të fjalës: shkruani s, por thoni **sch**: sprechen, Stadt. E njëjta vlen kur një pjesë e fjalës fillon me st: ver-stehen. Në mes ose në fund është s + t e zakonshme: Test, ist.\n\n**ch** ka dy tinguj:\n\n• i butë, pas i, e, ä, ö, ü, ei, eu dhe pas n, l, r: ich, richtig. Thoni një i të gjatë dhe nxirrni ajër nëpër të.\n• i ashpër, pas a, o, u, au: Buch, acht. Ajri fërkohet prapa në gojë, gati në fyt.\n\nKëta dy tinguj nuk janë në shqip. Mësimi tjetër i ushtron përsëri. Disa fjalë nga gjuhë të tjera kanë në fillim një tingull tjetër: Chef (shef) fillon me sch, Chaos me k.\n\nTe **chs** zakonisht dëgjohet k + s: sechs. **tsch** është t + sch, si ç-ja shqipe: Deutsch.",
+   "head": [
+    "shkronjat",
+    "fjala",
+    "tingulli"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(shkollë)",
+     "(të flasësh)",
+     "(qytet)",
+     "(test)",
+     "(unë)",
+     "(libër)",
+     "(gjashtë)",
+     "(gjermanisht)"
+    ],
+    [
+     "një tingull, si sh shqipe",
+     "sch + p (shp)",
+     "sch + t (sht)",
+     "s + t e zakonshme",
+     "i butë, gjuha si për i",
+     "i ashpër, prapa në gojë",
+     "k + s",
+     "t + sch, si ç shqipe"
+    ]
+   ],
+   "examples": [
+    "Unë flas gjermanisht.",
+    "Kjo është shkolla.",
+    "Libri është i thjeshtë."
+   ],
+   "checks": [
+    [
+     "Në cilën fjalë thoni **sch**, edhe pse shihni vetëm s?",
+     "**St** në fillim të fjalës: sch + t.",
+     "Këtu **st** është në fund: s + t e zakonshme.",
+     "S në fund është një s e zakonshme pa zë."
+    ],
+    [
+     "Cila fjalë ka **ch** të butë?",
+     "Pas **i** ch-ja është e butë.",
+     "Pas **u** ch-ja është e ashpër.",
+     "Pas **a** ch-ja është e ashpër."
+    ],
+    [
+     "Dëgjoni. Cilën fjalë dëgjoni?",
+     "Dëgjoni një i të shkurtër dhe **ch** të butë. Fjala do të thotë kishë.",
+     "Kjo fjalë ka **sch**, me buzët pak të rrumbullakëta. Do të thotë qershi.",
+     "Kjo fjalë ka **ü**, me buzë të rrumbullakëta. Do të thotë kuzhinë."
+    ]
+   ]
+  },
+  {
+   "title": "qu, ck, tz, ng dhe fjalë nga gjuhë të tjera",
+   "text": "Grupi i fundit është i vogël.\n\n• **qu** = k + w gjermane, pra tingëllon si kv: Quiz.\n• **ck** është një k. Zanorja para saj është e shkurtër: Zucker.\n• **tz** është njësoj si z, t + s. Zanorja para saj është e shkurtër: Platz.\n• **ng** është një tingull i vetëm. Pjesa e pasme e gjuhës ngrihet dhe ajri kalon nga hunda. Mos thoni g më vete: lang.\n• **pf** është p + f, shumë shpejt: Apfel.\n• **ph** është njësoj si f: Alphabet.\n• **th** është njësoj si t: Thema. Nuk është th-ja shqipe.\n\nGjermanishtja përdor edhe shumë fjalë nga anglishtja dhe frëngjishtja. Ato e mbajnë pak a shumë tingullin e tyre: **Baby** ka një e të gjatë, **E-Mail** fillon me një i të gjatë, dhe te **Computer** u-ja lexohet „ju“. Për to nuk ka rregull. Dëgjojeni fjalën një herë dhe thojeni njësoj.",
+   "head": [
+    "shkronjat",
+    "fjala",
+    "tingulli"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(kuiz)",
+     "(sheqer)",
+     "(shesh, vend)",
+     "(i gjatë)",
+     "(mollë)",
+     "(alfabet)",
+     "(temë)"
+    ],
+    [
+     "k + w gjermane (kv)",
+     "një k, zanore e shkurtër para saj",
+     "t + s, zanore e shkurtër para saj",
+     "një tingull nëpër hundë",
+     "p + f",
+     "f",
+     "t"
+    ]
+   ],
+   "examples": [
+    "Sheqeri është këtu.",
+    "Po lexoj e-mailin.",
+    "Foshnja është 6 muajshe."
+   ],
+   "checks": [
+    [
+     "Cila fjalë ka tingullin f, edhe pse nuk ka f?",
+     "**ph** tingëllon njësoj si f.",
+     "Te **pf** f-ja shihet.",
+     "P + l: nuk ka tingull f."
+    ],
+    [
+     "**ck** te **Zucker**: çfarë dëgjoni?",
+     "**ck** është vetëm një k. Ajo tregon se u-ja është e shkurtër.",
+     "Kjo është **z** ose **tz**.",
+     "Në fjalë nuk ka h."
+    ],
+    [
+     "Dëgjoni. Cilën fjalë dëgjoni?",
+     "Dëgjoni **ng**, një tingull nëpër hundë. Fjala do të thotë të këndosh.",
+     "Këtu dëgjoni një k pas tingullit të hundës. Fjala do të thotë të fundosesh.",
+     "Këtu asgjë nuk kalon nga hunda në mes, dhe i-ja është e gjatë. Fjala do të thotë të fitosh."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Ky është formulari i Priyas për kursin. **Anmeldung** do të thotë regjistrim. Rreshti i parë thotë: Ju lutem, shkruani me shkronja të mëdha! Lexojeni formularin dhe përgjigjuni.",
+   "checks": [
+    [
+     "Cila fjalë qëndron para mbiemrit?",
+     "**der Familienname** është emri i familjes, mbiemri: Nair.",
+     "**der Vorname** është emri: Priya.",
+     "Këtu gjendet adresa e e-mailit."
+    ],
+    [
+     "Diego plotëson të njëjtin formular. Si e shkruan emrin?",
+     "Formulari kërkon shkronja të mëdha.",
+     "Këto janë shkronja të vogla. Formulari kërkon shkronja të mëdha.",
+     "Këtu vetëm shkronja e parë është e madhe. Formulari kërkon shkronja të mëdha kudo."
+    ],
+    [
+     "Priya e lexon me zë adresën e e-mailit. Çfarë thotë midis **priya** dhe **nair**?",
+     "Pika është **der Punkt**.",
+     "„ät“ është shenja @. Ajo vjen pas nair.",
+     "Aty ka pikë, jo vizë."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Dëgjoni sch, por shkruani **sp**. Njësoj me **st**: Stadt.",
+  "**drei** ka ei (a + i). **ie** është një i e gjatë, si te vier.",
+  "Dëgjoni tingullin e W-së, por shkruani **V**.",
+  "Emri ka shkronjë të madhe, dhe pas zanores së gjatë shkruhet ß. Nëse nuk mund ta shkruani ß, shkruani ss: Strasse.",
+  "**ver-** tingëllon si „fer“, por shkruhet gjithmonë me v.",
+  "**man** do të thotë njerëzit në përgjithësi. Pyetjes i duhet: Si e shkruajnë njerëzit këtë?",
+  "Haddad është mbiemri i familjes. **Vorname** është Amina."
+ ],
+ "cloze": {
+  "task": "Oleh prezanton veten, gruan e tij Iryna dhe vajzën Sofia në bisedën e kursit. Lexojini shkronjat me zë dhe zgjidhni fjalën ose shkronjën e duhur për çdo vend bosh.",
+  "why": [
+   "**ei** është a + i, dhe s-ja e fortë pas saj shkruhet ß.",
+   "Oleh është emri, Koval është mbiemri.",
+   "Shikojeni emrin në rreshtin e parë: Ko**v**al.",
+   "Ir**y**na shkruhet me Y, Ypsilon.",
+   "**ph** ka të njëjtin tingull si f. Çiftet e tjera tingëllojnë ndryshe.",
+   "A, B, C … është alfabeti."
+  ]
+ },
+ "produce": {
+  "startsTask": "Thojini këto rreshta me emrin tuaj. Pastaj shikoni një shembull.",
+  "startsText": [
+   "Emri im është Oleh.",
+   "Mbiemri im është Koval.",
+   "Po e them shkronjë për shkronjë: O, L, E, H.",
+   "E-maili im është oleh pikë koval te example pikë com."
+  ],
+  "task": "Shkruani çfarë thoni në zyrën e një shkolle gjuhësh: emrin tuaj dhe si shkruhet (4 deri në 15 fjalë). Pastaj lexojeni me zë, ngadalë.",
+  "points": [
+   "Shkruani emrin dhe mbiemrin në një fjali.",
+   "Shkruani mbiemrin shkronjë për shkronjë në një rresht të dytë, me presje pas çdo shkronje."
+  ],
+  "check": [
+   "Emrat e mi fillojnë me shkronjë të madhe.",
+   "E kam shkruar çdo shkronjë, edhe ato dyfishe.",
+   "I lexoj shkronjat me zë pa shikuar tabelën."
+  ]
+ },
+ "words": [
+  [
+   "alfabet",
+   "Alfabeti ka 26 shkronja."
+  ],
+  [
+   "shkronjë",
+   "B është një shkronjë."
+  ],
+  [
+   "them shkronjë për shkronjë",
+   "Unë e them emrin shkronjë për shkronjë."
+  ],
+  [
+   "emër",
+   "Emri është Weber."
+  ],
+  [
+   "emër (i njeriut)",
+   "Emri i saj është Iryna."
+  ],
+  [
+   "mbiemër",
+   "Si e keni mbiemrin?"
+  ],
+  [
+   "i shkruar me shkronjë të madhe",
+   "Emri është i shkruar me shkronjë të madhe."
+  ],
+  [
+   "figurë",
+   "Figura është në libër."
+  ],
+  [
+   "dëgjoj",
+   "Unë i dëgjoj fjalët."
+  ],
+  [
+   "lexoj",
+   "Unë e lexoj tekstin."
+  ],
+  [
+   "shkruaj",
+   "Unë e shkruaj fjalën."
+  ],
+  [
+   "flas",
+   "Flisni ngadalë, ju lutem!"
+  ],
+  [
+   "them",
+   "Çfarë thotë zonja Berger?"
+  ],
+  [
+   "foshnjë",
+   "Foshnja quhet Mia."
+  ],
+  [
+   "taksi",
+   "Ja një taksi."
+  ],
+  [
+   "radio",
+   "Unë dëgjoj radio."
+  ],
+  [
+   "kompjuter",
+   "Ky është kompjuteri im."
+  ],
+  [
+   "hotel",
+   "Ku është hoteli?"
+  ],
+  [
+   "internet",
+   "Fjala është në internet."
+  ],
+  [
+   "e-mail",
+   "Unë po shkruaj një e-mail."
+  ],
+  [
+   "CD",
+   "Teksti është në CD."
+  ]
+ ],
+ "practice": [
+  [
+   "Lidheni shkronjën e madhe me shkronjën e vogël.",
+   "Forma e madhe dhe e vogël janë e njëjta shkronjë."
+  ],
+  [
+   "Dëgjoni. Cilën shkronjë dëgjoni?",
+   "Emri i E-së është një e e gjatë. Emri i I-së është një i e gjatë."
+  ],
+  [
+   "Dëgjoni. Cilën shkronjë dëgjoni?",
+   "Emri i W-së fillon me tingull të zëshëm dhe mbaron me një e të gjatë. V quhet Vau."
+  ],
+  [
+   "Dëgjoni. Cilën shkronjë dëgjoni?",
+   "Emri i G-së fillon prapa në gojë dhe mbaron me një e të gjatë. J quhet Jot."
+  ],
+  [
+   "Dëgjoni. Cilën shkronjë dëgjoni?",
+   "Z quhet Zett dhe fillon me t + s."
+  ],
+  [
+   "Dëgjoni shkronjat. Cili emër është?",
+   "Dëgjoni O, L, E, H."
+  ],
+  [
+   "Dëgjoni shkronjat. Cili mbiemër është?",
+   "Dëgjoni B, E, R, G, E, R. Shkronja e dytë është E, e fundit R."
+  ],
+  [
+   "Dëgjoni. Një fjalë është pije, një është qytet. Cilën dëgjoni?",
+   "Dëgjoni a + i, pra shkruhet **ei**: Wein (verë). **Wien** është qyteti Vjenë, me i të gjatë."
+  ],
+  [
+   "Dëgjoni. Cilën fjalë dëgjoni?",
+   "Në fillim dëgjoni t + s: **zehn** (dhjetë)."
+  ],
+  [
+   "Dëgjoni. Cilën fjalë dëgjoni?",
+   "Dëgjoni ü, i me buzë të rrumbullakëta: **Tür** (derë). **Tier** (kafshë) ka i të gjatë, **Tor** (portë) o të gjatë."
+  ],
+  [
+   "Lidheni fjalën me figurën.",
+   "Thojeni edhe çdo fjalë me zë."
+  ],
+  [
+   "Cila fjalë fillon me tingullin f?",
+   "**viel** (shumë) është fjalë gjermane, prandaj V tingëllon njësoj si F. **Video** dhe **wie** fillojnë me tingull të zëshëm."
+  ],
+  [
+   "Në cilën fjalë i dhe e janë dy tinguj të ndryshëm?",
+   "Famil**i-e**: dëgjoni i, pastaj e."
+  ],
+  [
+   "Shkruani dy shkronjat që mungojnë. Është numri 3.",
+   "a + i shkruhet **ei**: drei."
+  ],
+  [
+   "Shkruani dy shkronjat që mungojnë. Është numri 9.",
+   "o e shkurtër + i shkruhet **eu**: neun."
+  ],
+  [
+   "Shkruani dy shkronjat që mungojnë. Fjala do të thotë të flasësh.",
+   "Thoni sch + p dhe shkruani **sp**: sprechen."
+  ],
+  [
+   "Dëgjoni dhe shkruani fjalën që mungon.",
+   "Një i e gjatë, e shkruar **ie**: vier (4)."
+  ],
+  [
+   "Dëgjoni dhe shkruani fjalën që mungon.",
+   "**das Bild** është figura."
+  ],
+  [
+   "Lexojini shkronjat dhe shkruani fjalinë me emrin.",
+   "A, M, I, N, A = **Amina**."
+  ],
+  [
+   "Lexojini shkronjat dhe shkruani fjalinë me mbiemrin.",
+   "**Doppel-D** do të thotë dd: **Haddad**."
+  ],
+  [
+   "Renditni fjalët: Si shkruhet kjo në gjermanisht?",
+   "Wie – schreibt – man – das – auf Deutsch."
+  ],
+  [
+   "Dikush e thotë një emër shumë shpejt dhe ju humbisni dy shkronja. Çfarë thoni?",
+   "**Noch einmal** kërkon përsëritje, **langsam** një shpejtësi më të ngadaltë."
+  ],
+  [
+   "Dëgjoni. Cilën adresë e-maili dëgjoni?",
+   "**Punkt** është pika dhe **ät** është shenja @. Fjala Minus nuk dëgjohet."
+  ],
+  [
+   "Dëgjoni. Cilën fjalë dëgjoni?",
+   "Dëgjoni o të shkurtër + i, të shkruar **äu**: Häuser (shtëpi). **heiser** (i ngjirur) ka a + i, **Haus** ka a + u."
+  ],
+  [
+   "Thoni: Si shkruhet kjo?",
+   ""
+  ],
+  [
+   "Thoni: Unë lexoj dhe flas gjermanisht.",
+   ""
+  ]
+ ]
+}

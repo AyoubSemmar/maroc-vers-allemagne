@@ -1,0 +1,691 @@
+{
+ "title": "Banesa ime — Meine Wohnung",
+ "intro": "Ku është kuzhina? A ka ballkon? Sa është qiraja me gjithçka brenda? Këto pyetje ju duhen kur kërkoni banesë, dhe në provimin A1 lexoni njoftime të vogla për banesa. Ky mësim ju jep edhe një hap gramatikor që kthehet shumë herë: pas fjalëve si in, auf ose neben, nyja ndryshon.",
+ "goals": [
+  "të emërtoni dhomat dhe orenditë në një banesë",
+  "të thoni çfarë ka dhe çfarë nuk ka: es gibt",
+  "të thoni ku është diçka: **in der Küche, auf dem Tisch**",
+  "të thoni në cilin kat banoni",
+  "të lexoni një njoftim për banesë dhe të llogaritni qiranë e plotë"
+ ],
+ "dialogue": {
+  "scene": "Amina po kërkon banesë në Këln. Herr Keller po ia tregon një. Së pari dëgjoni dhe përgjigjuni pyetjeve. Pastaj lexoni tekstin.",
+  "lines": [
+   "Mirëdita, zoti Keller! A është banesa ende e lirë?",
+   "Po, nga një qershori. Këtu përpara është dhoma e ndenjes.",
+   "Sa e ndritshme! Po kuzhina ku është?",
+   "Pranë banjës. Sobë gatimi dhe frigoriferi janë të rinj.",
+   "A ka edhe ballkon?",
+   "Jo, për fat të keq. Prapa shtëpisë ka një kopsht.",
+   "Shumë mirë. Sa është qiraja?",
+   "480 euro pa shpenzimet shtesë. Shpenzimet shtesë janë 120 euro.",
+   "Pra, 600 euro me gjithçka. A ka ashensor?",
+   "Jo. Banesa është në katin e dytë."
+  ],
+  "checks": [
+   [
+    "Ku është kuzhina?",
+    "Herr Keller thotë: «Neben dem Bad.»",
+    "Dhoma e ndenjes është përpara. Kuzhina është pranë një dhome tjetër.",
+    "Prapa shtëpisë është kopshti."
+   ],
+   [
+    "Çfarë ka?",
+    "«Hinter dem Haus gibt es einen Garten.»",
+    "Amina pyet për ballkon dhe ai thotë: «Nein, leider nicht.»",
+    "Ajo pyet për ashensor dhe ai thotë: «Nein.»"
+   ],
+   [
+    "Sa paguan Amina gjithsej çdo muaj?",
+    "480 + 120 = 600. Amina thotë: «600 Euro warm.»",
+    "Kjo është vetëm qiraja pa shpenzimet shtesë.",
+    "Këto janë vetëm shpenzimet shtesë."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Çfarë ka në banesë?",
+   "text": "Me **es gibt** thoni se diçka ekziston, se gjendet diku. **Gibt es …?** është pyetja, dhe **es gibt kein…** do të thotë se nuk ka.\n\nes gibt mbetet njësoj për një send dhe për shumë: Es gibt **ein** Zimmer. Es gibt **drei** Zimmer.\n\nPas es gibt përdoret rasa kallëzore (Akkusativ). E njihni nga supermarketi: ndryshon vetëm **der**.\n\n• der Balkon → Es gibt **einen** Balkon. Es gibt **keinen** Balkon.\n• die Küche → Es gibt **eine** Küche.\n• das Bad → Es gibt **ein** Bad.\n\nDy fjalë për dhomën: **das Zimmer** është dhomë ku banoni ose flini. **der Raum** është çdo hapësirë, edhe në një zyrë ose shkollë.",
+   "note": "Në shqip thoni «ka një ballkon». Në gjermanisht është shprehja e ngulitur es gibt, jo er hat, dhe pas saj vjen rasa kallëzore.",
+   "head": [
+    "fjala",
+    "me es gibt"
+   ],
+   "examples": [
+    "Ka një dhomë ndenjeje dhe një dhomë gjumi.",
+    "A ka ashensor këtu?",
+    "Këtu nuk ka kopsht.",
+    "A ka edhe dush?"
+   ],
+   "checks": [
+    [
+     "Cila fjali është e saktë?",
+     "der Herd → einen Herd pas es gibt.",
+     "Herd është mashkullor: der. Prandaj duhet einen.",
+     "Pas es gibt duhet rasa kallëzore, jo der."
+    ],
+    [
+     "Jeni mysafir te dikush. Çfarë pyesni?",
+     "Gibt es …? është pyetja për «a ka …?».",
+     "Për «a ka» gjermanishtja përdor gibt, jo ist.",
+     "Mungon fjala es."
+    ]
+   ]
+  },
+  {
+   "title": "Ku? in dem, in der",
+   "text": "Shikoni: **die** Küche, por in **der** Küche. Pse?\n\nKur i përgjigjeni pyetjes **Wo?** (ku?), nyja pas in ndryshon. Kjo formë quhet **dhanore** (Dativ). Duhet të mbani mend vetëm dy gjëra:\n\n• **der** dhe **das** bëhen **dem**\n• **die** bëhet **der**\n\nin dem pothuajse gjithmonë thuhet dhe shkruhet si një fjalë e shkurtër: **im**. Pra: im Garten, im Bad, por in der Küche.\n\nFjala der te «in der Küche» nuk e bën Küche mashkullore. Mbetet die Küche. Ju shihni vetëm formën dhanore të die.\n\nKy mësim i përgjigjet vetëm pyetjes **Wo?**: diçka është në një vend dhe qëndron atje. Për «në drejtim të kuzhinës» gjermanishtja përdor formë tjetër. Atë e mësoni në A2.",
+   "note": "Në shqip thoni «në kuzhinë», dhe nuk ka rëndësi a është dikush atje apo po hyn. Gjermanishtja i dallon: për vendin ku qëndron diçka thuhet in der Küche.",
+   "head": [
+    "fjala",
+    "nyja pas Wo?",
+    "Wo?"
+   ],
+   "examples": [
+    "Ku është Amina? Ajo është në kuzhinë.",
+    "Dollapi është në dhomën e gjumit.",
+    "Sot po hamë mëngjes në kopsht.",
+    "Çelësi është në çantë."
+   ],
+   "checks": [
+    [
+     "Dikush pyet: Wo bist du? Cila përgjigje është e saktë?",
+     "die Küche → in der Küche.",
+     "Pas Wo? die nuk mbetet. Bëhet der.",
+     "im është in dem. Kjo vlen vetëm për fjalët me der dhe das."
+    ],
+    [
+     "Cila fjalë shkon këtu?",
+     "das Wohnzimmer → in dem = im.",
+     "in der është për fjalët me die. Është das Wohnzimmer.",
+     "in die nuk i përgjigjet pyetjes Wo?, dhe është das Wohnzimmer."
+    ]
+   ]
+  },
+  {
+   "title": "Nëntë fjalë të vogla për vendin",
+   "text": "Janë nëntë fjalë të vogla që tregojnë ku është diçka. Pas pyetjes Wo? të gjitha funksionojnë njësoj: **dem** për der dhe das, **der** për die.\n\nDy çifte duhen parë më nga afër:\n\n• **auf**: sipër diçkaje, për shembull auf dem Tisch.\n• **an**: në anë të diçkaje ose fare pranë: **an der Wand, am Fenster**. am është shkurtim i an dem.\n\n• **auf**: e prek sendin poshtë.\n• **über**: është më lart dhe mes tyre ka hapësirë: Die Lampe hängt über dem Tisch.\n\n**zwischen** kërkon dy sende, dhe të dy janë në rasën dhanore: zwischen **dem** Schrank und **der** Tür.\n\nProvojeni tani: shikoni dhomën tuaj dhe bëni pesë fjali për sendet që shihni. Thojini me zë.",
+   "head": [
+    "fjala",
+    "shembulli",
+    "kuptimi"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "në, brenda",
+     "te, pranë (në anë)",
+     "mbi (sipër)",
+     "nën",
+     "sipër (pa e prekur)",
+     "para",
+     "prapa",
+     "pranë",
+     "mes"
+    ]
+   ],
+   "examples": [
+    "Tryeza është pranë dritares.",
+    "Fëmijët po luajnë në rrugë.",
+    "Krevati është mes dritares dhe derës.",
+    "Oleh po pret para derës."
+   ],
+   "checks": [
+    [
+     "Cilat fjalë shkojnë këtu?",
+     "Kafeja është sipër tryezës: auf.",
+     "an është anë e diçkaje, jo pjesa e sipërme.",
+     "in është për brendësinë."
+    ],
+    [
+     "Cilat fjalë shkojnë këtu?",
+     "die Tür → neben der Tür.",
+     "Pas Wo? die bëhet der.",
+     "dem është për fjalët me der dhe das. Është die Tür."
+    ],
+    [
+     "Cila fjalë shkon këtu?",
+     "Llamba varet më lart se krevati, me hapësirë mes tyre.",
+     "auf do të thotë se e prek krevatin.",
+     "unter është poshtë krevatit. Llamba nuk mund të varet atje."
+    ]
+   ]
+  },
+  {
+   "title": "in einem Zimmer, in meiner Tasche",
+   "text": "Fjalët **ein, kein, mein, dein, sein** … marrin të njëjtat shkronja të fundit si nyja:\n\n• de**m** → eine**m**, meine**m**, unsere**m**\n• de**r** → eine**r**, meine**r**, unsere**r**\n\nPra, nuk mësoni asgjë të re. Mendoni së pari për nyjën: die Tasche → in de**r** Tasche → in meine**r** Tasche.\n\nin einem **nuk** shkurtohet në shkrim: Ich wohne in einem Haus. (im Haus do të thotë: në shtëpinë.)\n\nPër më shumë se një send nyja në rasën dhanore është **den**. Duket si den te Ich kaufe den Tisch, por këtu i përket shumësit. Edhe emri merr një **-n** shtesë: die Bücher → in **den** Büchern, die Bäume → zwischen **den** Bäumen. Nëse fjala tashmë mbaron me -n ose -s, nuk shtohet asgjë: in den Taschen, in den Autos.",
+   "head": [
+    "fjala",
+    "me der, die, das",
+    "me ein",
+    "me mein"
+   ],
+   "examples": [
+    "Banoj në një banesë në Këln.",
+    "Celulari im është në çantën time.",
+    "Restoranti është në një hotel.",
+    "Makina qëndron mes pemëve."
+   ],
+   "checks": [
+    [
+     "Cilat fjalë shkojnë këtu?",
+     "die Wohnung → der → in einer Wohnung.",
+     "eine nuk i përgjigjet pyetjes Wo?. Pas Wo? duhet einer.",
+     "einem është për fjalët me der dhe das. Është die Wohnung."
+    ],
+    [
+     "Cila fjalë shkon këtu?",
+     "das Schlafzimmer → dem → meinem.",
+     "meiner është për fjalët me die.",
+     "Pas in dhe Wo? fjala kërkon mbaresën e vet: meinem."
+    ]
+   ]
+  },
+  {
+   "title": "stehen, liegen, hängen",
+   "text": "Me **sein** mund të thoni gjithmonë ku është diçka: Das Handy ist im Schlafzimmer. Por gjermanët shpesh zgjedhin një folje më të saktë:\n\n• **stehen**: sendi qëndron drejt, shpesh mbi këmbë ose mbi bazën e vet. Dollap, shishe, gotë, makinë, biçikletë.\n• **liegen**: sendi është shtrirë. Celular, gazetë, çelësa, një njeri në krevat.\n• **hängen**: sendi është i kapur lart. Llambë, fotografi në mur.\n\nEdhe një qytet ose shtet **liegt** diku: Köln liegt am Rhein.\n\nMund të filloni me vendin. Atëherë vjen folja, dhe pas saj sendi: In der Ecke **steht** ein Stuhl. Nëse janë disa sende, folja është në shumës: Auf dem Tisch **stehen** eine Flasche und zwei Gläser.",
+   "note": "Në shqip shpesh mjafton «është»: «libri është mbi tryezë». Në gjermanisht njerëzit thonë më shpesh das Buch liegt ose die Flasche steht.",
+   "head": [
+    "folja",
+    "shembulli",
+    "si"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "drejt",
+     "shtrirë",
+     "i kapur lart",
+     "vetëm thoni ku është"
+    ]
+   ],
+   "examples": [
+    "Divani është pranë murit.",
+    "Çelësat janë pranë kompjuterit.",
+    "Këlni është në lumin Rein.",
+    "Në qoshe ka një karrige."
+   ],
+   "checks": [
+    [
+     "Cila fjali tingëllon saktë?",
+     "Dollapi qëndron drejt: stehen.",
+     "liegen do të thoshte se ka rënë përmbys.",
+     "hängen do të thotë se është i kapur lart dhe nuk e prek dyshemenë. Dollapi në qoshe qëndron në dysheme."
+    ],
+    [
+     "Cila fjalë shkon këtu?",
+     "Letra është shtrirë në dysheme: liegt.",
+     "Letra nuk mund të qëndrojë drejt vetë.",
+     "Nën tryezë asgjë nuk e mban letrën lart."
+    ]
+   ]
+  },
+  {
+   "title": "Cili kat?",
+   "text": "Numëroni me kujdes. Kati në nivelin e rrugës është **das Erdgeschoss**. Kati mbi të është **der erste Stock**. Pra, «im dritten Stock» do të thotë tri kate mbi rrugën. Shumë njerëz thonë edhe **die Etage**: in der dritten Etage.\n\nPër të thënë në cilin kat, përdorni **im** dhe numrin me **-en**, si te data: am dritten Mai, **im dritten Stock**.\n\nNë ashensor shihni shkronjat **E** ose **EG** për Erdgeschoss, dhe U ose UG për katin poshtë. Në njoftime **OG** (Obergeschoss) është kat mbi përdhesë: 3. OG = dritter Stock.\n\nPesë fjalë të vogla ju ndihmojnë kur i tregoni dikujt shtëpinë tuaj. Qëndrojnë vetëm, pa nyjë:\n\n• **oben** (lart) – **unten** (poshtë)\n• **vorn** ose **vorne** (përpara) – **hinten** (prapa)\n• **draußen** (jashtë)\n\n**daneben** do të thotë pranë saj: Hier ist das Bad und daneben die Küche.",
+   "note": "Si në shqip, përdhesa (das Erdgeschoss) nuk llogaritet si kati i parë. der erste Stock është kati mbi të.",
+   "head": [
+    "kati",
+    "Wo?"
+   ],
+   "examples": [
+    "Ne banojmë poshtë, në përdhesë.",
+    "Herr Keller banon lart, në katin e katërt.",
+    "Dhoma e gjumit është prapa dhe shumë e qetë.",
+    "Ndërtesa ka pesë kate dhe nuk ka ashensor."
+   ],
+   "checks": [
+    [
+     "Në ashensor shihni këta butona. Ku është banesa?",
+     "1 është kati i parë mbi përdhesë.",
+     "Përdhesa është shkronja E.",
+     "Kati i dytë ka numrin 2."
+    ],
+    [
+     "Cilat fjalë shkojnë këtu?",
+     "im + numri me -en.",
+     "Këtu mungon in dem. Duhet im.",
+     "Për katin gjermanishtja përdor im, jo auf."
+    ]
+   ]
+  },
+  {
+   "title": "Si lexohet një njoftim për banesë",
+   "text": "Njoftimet përdorin forma të shkurtra. Mësoni këto pak dhe do të mund të lexoni pothuajse çdo njoftim.\n\n**Dhomat:** Si Zimmer llogariten vetëm dhomat e ndenjes dhe të gjumit. Kuzhina, banjoja dhe korridori nuk llogariten. Pra, një **2-Zimmer-Wohnung** ka një dhomë ndenjeje dhe një dhomë gjumi, plus kuzhinë dhe banjo.\n\n**Paratë:** Ka dy çmime.\n\n• **Kaltmiete (KM)**: vetëm banesa.\n• **Nebenkosten (NK)**: uji, mbeturinat, shkallët dhe shpesh ngrohja.\n• Kaltmiete + Nebenkosten = **Warmmiete (WM)**. Kaq i paguani pronarit çdo muaj.\n\nRryma dhe interneti zakonisht paguhen veç. Njerëzit thonë edhe **500 Euro kalt** ose **630 Euro warm**.\n\n**Kaution** janë para që paguani në fillim (depozita). I merrni mbrapsht kur largoheni, nëse gjithçka është në rregull. Mund të jetë deri në tri muaj Kaltmiete.\n\nNëse dikush ju kërkon para para se ta keni parë banesën, mos paguani.",
+   "head": [
+    "në njoftim",
+    "me fjalë",
+    "kuptimi"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "dhomë ndenjeje dhe dhomë gjumi",
+     "metra katrorë",
+     "qiraja pa shpenzimet shtesë",
+     "shpenzimet shtesë",
+     "qiraja me shpenzimet shtesë",
+     "në përdhesë / në katin e tretë",
+     "depozita",
+     "mund të hyni nga 1 maji"
+    ]
+   ],
+   "examples": [
+    "Banesa ka dy dhoma, një kuzhinë dhe një banjo.",
+    "Sa janë shpenzimet shtesë?",
+    "Banesa ka 54 metra katrorë.",
+    "A është banesa e lirë nga maji?"
+   ],
+   "checks": [
+    [
+     "Sa është Warmmiete?",
+     "500 + 130 = 630.",
+     "Kjo është vetëm Kaltmiete.",
+     "Nebenkosten shtohen. Nuk zbriten."
+    ],
+    [
+     "Cilat dy dhoma nënkuptohen me «2-Zi.»?",
+     "Një dhomë ndenjeje dhe një dhomë gjumi. Kuzhina dhe banjoja nuk llogariten.",
+     "Kuzhina nuk llogaritet si Zimmer.",
+     "Këto janë tri dhoma, jo dy."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Lexoni dy njoftimet si në provim: së pari pyetjen, pastaj kërkoni vendin në njoftim.",
+   "checks": [
+    [
+     "Oleh dhe Iryna kanë një vajzë. U duhen dy dhoma dhe duan ballkon. Cili njoftim u përshtatet?",
+     "Njoftimi A ka dy dhoma dhe ballkon.",
+     "Njoftimi B ka vetëm një dhomë dhe nuk ka ballkon."
+    ],
+    [
+     "Diego nuk ka orendi dhe mund të paguajë më së shumti 500 euro. Cili njoftim i përshtatet?",
+     "Njoftimi B ka krevat, dollap, tryezë dhe karrige, dhe kushton 450 euro gjithsej.",
+     "Banesa A kushton 700 euro gjithsej, dhe njoftimi nuk përmend as krevat, as dollap."
+    ],
+    [
+     "Sa kushton banesa A në muaj me shpenzimet shtesë?",
+     "KM 560 + NK 140 = 700.",
+     "560 është vetëm Kaltmiete.",
+     "Shpenzimet shtesë janë 140, jo 280."
+    ],
+    [
+     "Çfarë ka banesa A?",
+     "2-Zi.-Wohnung: një dhomë ndenjeje dhe një dhomë gjumi, plus kuzhinë dhe banjo.",
+     "Kjo do të ishte 3-Zi.-Wohnung.",
+     "Kjo do të ishte 1-Zi.-Wohnung. Kuzhina nuk llogaritet."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Wo? → die bëhet der: in der Küche.",
+  "der Balkon → einen Balkon pas es gibt.",
+  "die Wohnung → in einer Wohnung.",
+  "das Zimmer → in meinem Zimmer.",
+  "Muri ka anë, jo pjesë të sipërme: an der Wand.",
+  "Kati kërkon im: im dritten Stock.",
+  "Wo steht das Auto? das Haus → vor dem Haus."
+ ],
+ "cloze": {
+  "task": "Iryna i shkruan një shoqeje për banesën e re. Zgjidhni fjalën e saktë për çdo vend bosh.",
+  "why": [
+   "Kati kërkon im: im zweiten Stock.",
+   "zwischen + rasa dhanore: die Tür → der Tür.",
+   "Dhoma e Sofisë: ihr Zimmer. Është das Zimmer, pra in ihrem Zimmer.",
+   "Tryeza dhe karriget qëndrojnë drejt: stehen.",
+   "der Balkon → einen Balkon pas es gibt.",
+   "Ju jeni mbi ballkon: auf dem Balkon."
+  ]
+ },
+ "produce": {
+  "startsTask": "Së pari për veten: përgjigjuni me zë këtyre pyetjeve. Në pjesën e dytë të provimit me gojë tema mund të jetë Wohnen, dhe atëherë njerëzit bëjnë pyetje si këto. Pastaj shikoni një përgjigje të mundshme.",
+  "startsText": [
+   "Banoj në një banesë në Bon.",
+   "Banoj lart, në katin e katërt.",
+   "Ka dy dhoma, një kuzhinë dhe një banjo.",
+   "Në dhomën e ndenjes ka një divan dhe një tryezë.",
+   "Krevati im është pranë dritares."
+  ],
+  "task": "Përshkruani banesën ose dhomën tuaj për një shok (30 deri në 55 fjalë). Mund të jetë edhe banesa që ëndërroni.",
+  "points": [
+   "cili kat dhe cili qytet ose rrugë",
+   "cilat dhoma ka",
+   "ku janë dy ose tri orendi",
+   "një gjë që nuk ka"
+  ],
+  "check": [
+   "Kam shkruar diçka për të katër pikat.",
+   "Pas in, auf, neben … kam dem ose der, einem ose einer.",
+   "Pas es gibt kam einen për fjalët me der.",
+   "Tryezat dhe krevatet stehen, llambat hängen."
+  ]
+ },
+ "words": [
+  [
+   "banesë",
+   "Banesa jonë është e vogël."
+  ],
+  [
+   "banesë e vogël, shpesh me orendi",
+   "Banesa e vogël është e shtrenjtë."
+  ],
+  [
+   "dhomë, hapësirë (çfarëdo)",
+   "Dhoma është shumë e ndritshme."
+  ],
+  [
+   "kuzhinë",
+   "Diego gatuan në kuzhinë."
+  ],
+  [
+   "banjo",
+   "Banjoja nuk ka dritare."
+  ],
+  [
+   "tualet",
+   "Ku është tualeti?"
+  ],
+  [
+   "dush",
+   "Dushi është i prishur."
+  ],
+  [
+   "dhomë ndenjeje",
+   "Në mbrëmje jemi në dhomën e ndenjes."
+  ],
+  [
+   "dhomë gjumi",
+   "Dhoma e gjumit është e errët."
+  ],
+  [
+   "ballkon",
+   "Lulet janë në ballkon."
+  ],
+  [
+   "kopsht",
+   "Fëmijët po luajnë në kopsht."
+  ],
+  [
+   "derë",
+   "Para derës qëndron një biçikletë."
+  ],
+  [
+   "dritare",
+   "Dhoma ka dy dritare."
+  ],
+  [
+   "mur",
+   "Në mur varet një orë."
+  ],
+  [
+   "orendi, mobilie",
+   "Orenditë janë të vjetra."
+  ],
+  [
+   "divan",
+   "Djali im fle në divan."
+  ],
+  [
+   "sobë gatimi",
+   "Soba e gatimit është e re."
+  ],
+  [
+   "frigorifer",
+   "Qumështi është në frigorifer."
+  ],
+  [
+   "qira",
+   "Qiraja është shumë e lartë."
+  ],
+  [
+   "shpenzime shtesë (uji, mbeturinat, ngrohja …)",
+   "Shpenzimet shtesë janë 110 euro."
+  ],
+  [
+   "depozitë (kaucion)",
+   "Depozita është 1.200 euro."
+  ],
+  [
+   "të marrësh me qira",
+   "Po marrim një shtëpi me qira."
+  ],
+  [
+   "të japësh me qira",
+   "Zonja Klein jep me qira dy dhoma."
+  ],
+  [
+   "qiradhënës, pronar i shtëpisë",
+   "Zoti Keller është qiradhënësi im."
+  ],
+  [
+   "të shpërngulesh (në banesë të re)",
+   "Në maj po shpërngulemi."
+  ],
+  [
+   "kat",
+   "Zyra është në katin e parë."
+  ],
+  [
+   "përdhesë",
+   "Furra e bukës është në përdhesë."
+  ],
+  [
+   "shkallë",
+   "Shkallët janë shumë të gjata."
+  ],
+  [
+   "ashensor",
+   "Ashensori sot është i prishur."
+  ],
+  [
+   "qoshe",
+   "Dollapi është në qoshe."
+  ],
+  [
+   "mes",
+   "Tryeza është në mes."
+  ],
+  [
+   "metër katror",
+   "Dhoma ka 18 metra katrorë."
+  ],
+  [
+   "të qëndrojë (drejt)",
+   "Karrigia është te tryeza."
+  ],
+  [
+   "të jetë shtrirë",
+   "Gazeta është mbi divan."
+  ],
+  [
+   "të varet",
+   "Llamba varet në mes."
+  ],
+  [
+   "i qetë",
+   "Rruga është e qetë."
+  ],
+  [
+   "i zhurmshëm",
+   "Muzika është shumë e lartë."
+  ],
+  [
+   "i heshtur, me pak zhurmë",
+   "Frigoriferi nuk bën zhurmë."
+  ],
+  [
+   "i gjerë",
+   "Krevati është dy metra i gjerë."
+  ],
+  [
+   "i lartë",
+   "Dollapi është shumë i lartë."
+  ],
+  [
+   "lart, sipër",
+   "Banjoja është lart."
+  ],
+  [
+   "poshtë",
+   "Poshtë banon një familje."
+  ],
+  [
+   "përpara",
+   "Zyra është përpara."
+  ],
+  [
+   "prapa",
+   "Kopshti është prapa."
+  ],
+  [
+   "jashtë",
+   "Fëmijët janë jashtë."
+  ],
+  [
+   "pranë saj",
+   "Këtu është banjoja, dhe pranë saj kuzhina."
+  ],
+  [
+   "i lirë (jo i zënë)",
+   "A është e lirë kjo karrige?"
+  ]
+ ],
+ "practice": [
+  [
+   "Dëgjoni: ku është gazeta?",
+   "unter = nën karrige."
+  ],
+  [
+   "Cila fjali është e saktë?",
+   "der Tisch → auf dem Tisch pas Wo?."
+  ],
+  [
+   "Lidhni të kundërtat.",
+   "Kush e ka banesën, vermietet, kush ka nevojë për banesë, mietet."
+  ],
+  [
+   "Cila fjali është e saktë?",
+   "der Schrank → einen Schrank pas es gibt."
+  ],
+  [
+   "Shkruani nyjën e duhur.",
+   "Wo? das Haus → dem Haus."
+  ],
+  [
+   "Shkruani nyjën e duhur.",
+   "Wo? die Treppe → der Treppe."
+  ],
+  [
+   "Shkruani nyjën e duhur.",
+   "Wo? der Schrank → dem Schrank."
+  ],
+  [
+   "Shkruani nyjën e duhur.",
+   "Wo? das Sofa → dem Sofa."
+  ],
+  [
+   "Shkruani formën e duhur të ein.",
+   "das Apartment → dem → einem."
+  ],
+  [
+   "Shkruani formën e duhur të fjalës në kllapa.",
+   "die Tasche → der → meiner."
+  ],
+  [
+   "Shkruani formën e duhur të fjalës në kllapa.",
+   "die Tür → der → unserer."
+  ],
+  [
+   "Lidhni shkurtesat e një njoftimi me kuptimin e tyre.",
+   "EG = Erdgeschoss, kati në nivelin e rrugës. NK = Nebenkosten."
+  ],
+  [
+   "Renditni fjalët: Pranë krevatit ka një llambë. Filloni me vendin.",
+   "Vendi është në vendin 1, pastaj vjen folja: Neben dem Bett steht …"
+  ],
+  [
+   "Renditni fjalët: A ka kopsht prapa shtëpisë?",
+   "Pyetja po/jo fillon me foljen: Gibt es …?"
+  ],
+  [
+   "Thojeni anasjelltas.",
+   "der Balkon → neben dem Balkon."
+  ],
+  [
+   "Thojeni anasjelltas.",
+   "die Lampe → unter der Lampe."
+  ],
+  [
+   "Thojeni me es gibt.",
+   "der Garten → keinen Garten pas es gibt."
+  ],
+  [
+   "Dëgjoni dhe shkruani fjalën që mungon.",
+   "die Tür → zwischen … und der Tür."
+  ],
+  [
+   "Dëgjoni dhe shkruani fjalën që mungon.",
+   "fünfte, pas im: fünften."
+  ],
+  [
+   "Dëgjoni qiradhënësin. Sa është qiraja e plotë?",
+   "620 + 130 = 750."
+  ],
+  [
+   "Lexoni: 3-Zi.-Wohnung. Çfarë ka banesa?",
+   "Tri dhoma janë, për shembull, dy dhoma gjumi dhe një dhomë ndenjeje. Kuzhina dhe banjoja nuk llogariten."
+  ],
+  [
+   "Cila folje shkon këtu? Shkruani formën e duhur.",
+   "Fotografia është shtrirë mbi tryezë: liegt."
+  ],
+  [
+   "Cila folje shkon këtu? Shkruani formën e duhur.",
+   "Frigoriferi qëndron drejt: steht."
+  ],
+  [
+   "Shkruani formën e shkurtër të fjalës në kllapa bashkë me nyjën.",
+   "das Bad → in dem = im."
+  ],
+  [
+   "Thoni: Banjoja është pranë dhomës së gjumit.",
+   ""
+  ],
+  [
+   "Cila fjali është e saktë?",
+   "Ora në mur: an, dhe die Wand → der Wand."
+  ],
+  [
+   "Renditni fjalët: Më një maj ne shpërngulemi. Filloni me datën.",
+   "umziehen ka dy pjesë: ziehen në vendin 2, um në fund."
+  ],
+  [
+   "Shkruani fjalën e duhur për «ai».",
+   "der Tisch → er."
+  ],
+  [
+   "Shkruani shumësin.",
+   "der Stuhl, die Stühle."
+  ],
+  [
+   "Cila fjali është e saktë?",
+   "der Balkon → keinen Balkon. nicht nuk qëndron para një emri në këtë mënyrë."
+  ],
+  [
+   "Kur vjen Herr Keller?",
+   "dritten është 3, dhe halb fünf është 16:30, gjysmë ore para pesë."
+  ],
+  [
+   "Thoni: Po kërkoj një banesë në katin e parë.",
+   ""
+  ]
+ ]
+}
