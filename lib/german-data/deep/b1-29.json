@@ -1,0 +1,1223 @@
+{
+ "id": "b1-29",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Die Heizung ist kaputt: Wohnen und Nachbarn",
+ "dialogue": {
+  "titleDe": "Anruf wegen der Heizung",
+  "lines": [
+   [
+    "Herr Keller",
+    "Keller, guten Tag!"
+   ],
+   [
+    "Oleh",
+    "Guten Tag, Herr Keller, hier ist Oleh Koval. Unsere Heizung ist schon wieder kaputt."
+   ],
+   [
+    "Herr Keller",
+    "Das ist ja ärgerlich! Seit wann denn?"
+   ],
+   [
+    "Oleh",
+    "Seit Sonntagabend. Im Kinderzimmer sind es nur noch 15 Grad, und wegen der Kälte schlafen wir jetzt alle im Wohnzimmer."
+   ],
+   [
+    "Herr Keller",
+    "Haben Sie schon mit dem Hausmeister gesprochen?"
+   ],
+   [
+    "Oleh",
+    "Ja, er war gestern hier. Aber obwohl er alles geprüft hat, hat er den Fehler nicht gefunden."
+   ],
+   [
+    "Herr Keller",
+    "Dann lasse ich morgen einen Techniker kommen. Ist bei Ihnen jemand zu Hause?"
+   ],
+   [
+    "Oleh",
+    "Vormittags ist meine Frau da. Und noch etwas: Die Wand, an der unser Bett steht, ist ganz feucht. Ich fürchte, das wird Schimmel."
+   ],
+   [
+    "Herr Keller",
+    "Das muss ich mir ansehen. Machen Sie bitte ein Foto, und schreiben Sie mir alles kurz per E-Mail."
+   ],
+   [
+    "Oleh",
+    "Das mache ich sofort. Vielen Dank, Herr Keller!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Es ist dort zu laut.",
+     "Es ist dort zu kalt.",
+     "Das Zimmer wird renoviert."
+    ],
+    "answer": "Es ist dort zu kalt."
+   },
+   {
+    "options": [
+     "Er schickt jemanden, der die Heizung repariert.",
+     "Er kommt selbst und repariert die Heizung.",
+     "Er schickt noch einmal den Hausmeister."
+    ],
+    "answer": "Er schickt jemanden, der die Heizung repariert."
+   },
+   {
+    "options": [
+     "Er soll die Wand sofort trocknen.",
+     "Er soll weniger Miete bezahlen.",
+     "Er soll das Problem schriftlich melden."
+    ],
+    "answer": "Er soll das Problem schriftlich melden."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Die Miete ist am dritten Werktag fällig.",
+      ""
+     ],
+     [
+      "einschließlich aller Nebenkosten",
+      ""
+     ],
+     [
+      "Heizung inklusive, Strom extra",
+      ""
+     ],
+     [
+      "Die Abrechnung kommt einmal im Jahr.",
+      ""
+     ],
+     [
+      "Die Kaution bekommt man nach dem Auszug zurück.",
+      ""
+     ],
+     [
+      "Die Kündigungsfrist ist drei Monate.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Ist die Heizung in der Miete drin?",
+    "Die Wohnung kostet 720 Euro einschließlich der Nebenkosten.",
+    "Wir haben die Wohnung ohne Makler gefunden."
+   ],
+   "checks": [
+    {
+     "show": "„Zimmer, 390 Euro pauschal“",
+     "options": [
+      "Man zahlt 390 Euro und später die Nebenkosten.",
+      "Man zahlt einmal 390 Euro und dann nie wieder.",
+      "Man zahlt immer 390 Euro, nichts kommt dazu."
+     ],
+     "answer": "Man zahlt immer 390 Euro, nichts kommt dazu."
+    },
+    {
+     "show": "In den Nebenkosten ist die Müllabfuhr schon ___ .",
+     "options": [
+      "übrig",
+      "drin",
+      "fällig"
+     ],
+     "answer": "drin"
+    },
+    {
+     "say": "Ihre Abrechnung ist da. Sie haben im letzten Jahr weniger Wasser gebraucht, als Sie bezahlt haben. Deshalb überweisen wir Ihnen 84 Euro.",
+     "options": [
+      "Der Mieter bekommt Geld zurück.",
+      "Der Mieter muss Geld nachzahlen.",
+      "Die Miete wird ab jetzt billiger."
+     ],
+     "answer": "Der Mieter bekommt Geld zurück."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Im Treppenhaus dürfen keine Fahrräder abgestellt werden.",
+      "Ich darf mein Rad dort nicht stehen lassen."
+     ],
+     [
+      "Von 22 bis 6 Uhr ist Lärm zu vermeiden.",
+      "In der Nacht muss ich leise sein."
+     ],
+     [
+      "Die Treppe muss abwechselnd geputzt werden.",
+      "Einmal putze ich, einmal putzen die Nachbarn."
+     ],
+     [
+      "Auf dem Balkon kann elektrisch gegrillt werden.",
+      "Ich darf dort einen elektrischen Grill benutzen."
+     ],
+     [
+      "Es ist Rücksicht auf die Nachbarn zu nehmen.",
+      "Ich soll an die anderen denken."
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Der Hof ist kein Parkplatz.",
+    "Die Bewohner im Erdgeschoss haben eine kleine Terrasse.",
+    "Kinder dürfen im Hof spielen, und dabei darf es auch laut sein."
+   ],
+   "checks": [
+    {
+     "show": "„Schuhe und Schränke dürfen nicht vor die Wohnungstür gestellt werden.“",
+     "options": [
+      "Der Platz vor der Tür muss frei bleiben.",
+      "Man muss die Schuhe an der Tür ausziehen.",
+      "Schränke dürfen nicht ins Haus gebracht werden."
+     ],
+     "answer": "Der Platz vor der Tür muss frei bleiben."
+    },
+    {
+     "show": "Bitte nehmen Sie Rücksicht ___ die anderen Bewohner.",
+     "options": [
+      "für",
+      "mit",
+      "auf"
+     ],
+     "answer": "auf"
+    },
+    {
+     "show": "„Die Fenster im Keller sind bei Regen zu schließen.“",
+     "options": [
+      "Wenn es regnet, sind sie schon zu.",
+      "Wenn es regnet, muss man sie zumachen.",
+      "Wenn es regnet, kann man sie nicht öffnen."
+     ],
+     "answer": "Wenn es regnet, muss man sie zumachen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Aus der Decke im Bad tropft Wasser.",
+      ""
+     ],
+     [
+      "Die Heizung lässt sich nicht höher stellen.",
+      ""
+     ],
+     [
+      "Die Klingel funktioniert nicht, Besucher müssen klopfen.",
+      ""
+     ],
+     [
+      "Das Wasser in der Badewanne läuft nicht ab.",
+      ""
+     ],
+     [
+      "In der Ecke hinter dem Schrank ist Schimmel.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Seit drei Tagen haben wir nur kaltes Wasser.",
+    "Weil das Schloss kaputt ist, kann jeder ins Haus.",
+    "Obwohl ich jeden Tag heize, bleibt das Zimmer kalt."
+   ],
+   "checks": [
+    {
+     "show": "___ des Lärms kann ich nicht arbeiten.",
+     "options": [
+      "Weil",
+      "Wegen",
+      "Obwohl"
+     ],
+     "answer": "Wegen"
+    },
+    {
+     "options": [
+      "Seit Montag ging der Aufzug nicht.",
+      "Vor Montag geht der Aufzug nicht.",
+      "Seit Montag geht der Aufzug nicht."
+     ],
+     "answer": "Seit Montag geht der Aufzug nicht."
+    },
+    {
+     "say": "Hallo, hier ist Sikora. Unsere Waschmaschine läuft, aber das Wasser kommt unten wieder heraus. Der ganze Boden im Bad ist nass.",
+     "options": [
+      "Die Maschine verliert Wasser.",
+      "Die Maschine bekommt kein Wasser.",
+      "Die Maschine geht nicht an."
+     ],
+     "answer": "Die Maschine verliert Wasser."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Bitte lassen Sie die Klingel reparieren.",
+      "freundlich"
+     ],
+     [
+      "Könnten Sie bitte jemanden schicken, der sich das ansieht?",
+      "sehr höflich"
+     ],
+     [
+      "Ich bitte Sie, den Schaden bis zum 20. Januar reparieren zu lassen.",
+      "klar, mit Frist"
+     ],
+     [
+      "Leider habe ich auf meine E-Mail vom 9. Januar noch keine Antwort bekommen.",
+      "beim zweiten Mal"
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Der Vermieter hat die Fenster im letzten Jahr erneuern lassen.",
+    "Ich würde mich freuen, wenn Sie sich bald darum kümmern könnten.",
+    "Im Notfall rufen Sie bitte die Hausverwaltung an."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich bitte Sie, das Fenster zu reparieren lassen.",
+      "Ich bitte Sie, das Fenster reparieren zu lassen.",
+      "Ich bitte Sie, das Fenster lassen zu reparieren."
+     ],
+     "answer": "Ich bitte Sie, das Fenster reparieren zu lassen."
+    },
+    {
+     "show": "Ihre Heizung wird seit gestern nicht mehr warm.",
+     "options": [
+      "Ich rufe an und schreibe danach noch eine E-Mail.",
+      "Ich warte erst einmal bis zum Monatsende.",
+      "Ich überweise ab sofort nur noch die halbe Miete."
+     ],
+     "answer": "Ich rufe an und schreibe danach noch eine E-Mail."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "1",
+      "Könnten Sie die Musik bitte etwas leiser machen?"
+     ],
+     [
+      "2",
+      "Es ist schon nach elf, und ich muss morgen früh aufstehen."
+     ],
+     [
+      "3",
+      "Ich habe Sie schon zweimal gebeten, nach zehn leise zu sein."
+     ],
+     [
+      "4",
+      "Wenn sich nichts ändert, schreibe ich dem Vermieter."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Entschuldigen Sie bitte den Lärm, wir sind gleich fertig.",
+    "Können wir zusammen eine Lösung finden?",
+    "Samstags hört man den Fernseher der Nachbarn bis in unser Schlafzimmer."
+   ],
+   "checks": [
+    {
+     "show": "Ihr Nachbar bohrt am Sonntagmorgen zum ersten Mal Löcher in die Wand.",
+     "options": [
+      "„Wenn Sie nicht sofort aufhören, rufe ich die Polizei!“",
+      "„Ich habe Sie schon so oft gebeten, am Sonntag leise zu sein.“",
+      "„Guten Morgen! Könnten Sie das bitte morgen machen? Heute ist Sonntag.“"
+     ],
+     "answer": "„Guten Morgen! Könnten Sie das bitte morgen machen? Heute ist Sonntag.“"
+    },
+    {
+     "show": "Ich habe Sie schon dreimal ___, die Tür leise zu schließen.",
+     "options": [
+      "geboten",
+      "gebetet",
+      "gebeten"
+     ],
+     "answer": "gebeten"
+    },
+    {
+     "say": "Oh, das ist mir jetzt peinlich! Ich dachte, Sie sind noch im Urlaub. Ich mache sofort leiser.",
+     "options": [
+      "Die Frau ist wütend.",
+      "Die Frau entschuldigt sich.",
+      "Die Frau versteht das Problem nicht."
+     ],
+     "answer": "Die Frau entschuldigt sich."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Hiermit kündige ich den Mietvertrag für meine Wohnung zum 31. Mai."
+     ],
+     [
+      "",
+      "Bitte bestätigen Sie mir das Ende des Mietvertrags schriftlich."
+     ],
+     [
+      "",
+      "Wann können wir einen Termin für die Übergabe vereinbaren?"
+     ],
+     [
+      "",
+      "Bitte überweisen Sie die Kaution auf dieses Konto: …"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Vor dem Auszug haben wir die Wohnung gründlich geputzt.",
+    "Im Protokoll steht, dass der Boden einen Fleck hat.",
+    "Die Wohnung ist in einem guten Zustand."
+   ],
+   "checks": [
+    {
+     "show": "Tim möchte Ende Mai ausziehen. Heute ist der 1. März.",
+     "options": [
+      "Er bringt dem Vermieter heute einen Brief mit Unterschrift.",
+      "Er schreibt dem Vermieter heute eine freundliche E-Mail.",
+      "Er sagt es dem Vermieter bei der Übergabe im Mai."
+     ],
+     "answer": "Er bringt dem Vermieter heute einen Brief mit Unterschrift."
+    },
+    {
+     "show": "Hiermit ___ ich meinen Mietvertrag zum 30. September.",
+     "options": [
+      "kündige",
+      "entlasse",
+      "beschließe"
+     ],
+     "answer": "kündige"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Größe",
+      "55 m², zwei Zimmer",
+      "78 m², drei Zimmer"
+     ],
+     [
+      "Lage",
+      "mitten in der Stadt, laut",
+      "am Stadtrand, still"
+     ],
+     [
+      "Miete",
+      "690 Euro warm",
+      "740 Euro warm"
+     ],
+     [
+      "Haus",
+      "4. Etage, kein Lift",
+      "EG mit Terrasse"
+     ],
+     [
+      "Zustand",
+      "neu renoviert, möbliert",
+      "älter, leer"
+     ]
+    ],
+    "say": [
+     "Wohnung A hat 55 Quadratmeter und zwei Zimmer. Wohnung B hat 78 Quadratmeter und drei Zimmer.",
+     "Wohnung A liegt mitten in der Stadt und ist laut. Wohnung B liegt am Stadtrand und ist still.",
+     "Wohnung A kostet 690 Euro warm, Wohnung B 740 Euro.",
+     "Wohnung A ist in der vierten Etage ohne Lift. Wohnung B ist im Erdgeschoss und hat eine Terrasse.",
+     "Wohnung A ist neu renoviert und möbliert. Wohnung B ist älter und leer."
+    ]
+   },
+   "examples": [
+    "Obwohl Wohnung B teurer ist, würde ich sie nehmen.",
+    "Der Flur ist so schmal, dass kein Schrank hineinpasst.",
+    "Das Regal, das du suchst, steht jetzt im Keller."
+   ],
+   "checks": [
+    {
+     "show": "Das ist das Zimmer, in ___ die Kinder spielen.",
+     "options": [
+      "das",
+      "den",
+      "dem"
+     ],
+     "answer": "dem"
+    },
+    {
+     "show": "Lena kann keine Treppen steigen und möchte draußen sitzen.",
+     "options": [
+      "Wohnung A passt besser zu ihr.",
+      "Wohnung B passt besser zu ihr.",
+      "Beide Wohnungen passen gleich gut."
+     ],
+     "answer": "Wohnung B passt besser zu ihr."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "das Haus, der Hof, die Heizung",
+      ""
+     ],
+     [
+      "die Ruhe, wohnen, die Drohung",
+      ""
+     ],
+     [
+      "feucht, die Küche, nicht",
+      ""
+     ],
+     [
+      "der Nachbar, das Loch, das Buch",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Hinter dem Haus ist ein ruhiger Hof.",
+    "Auch in der Nacht war es ziemlich feucht.",
+    "Ich möchte euch heute noch besuchen."
+   ],
+   "checks": [
+    {
+     "say": "Jemand klopft an die Haustür.",
+     "options": [
+      "Autotür",
+      "Haustür",
+      "Außentür"
+     ],
+     "answer": "Haustür"
+    },
+    {
+     "options": [
+      "noch",
+      "Nacht",
+      "nicht"
+     ],
+     "answer": "nicht"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "sign",
+   "titleDe": "Hausordnung",
+   "de": "Liebe Bewohnerinnen und Bewohner,\ndamit sich hier alle wohlfühlen, gelten in unserem Haus folgende Regeln:\n\nRuhe: Von 22 bis 6 Uhr und an Sonn- und Feiertagen ist besondere Rücksicht auf die Nachbarn zu nehmen. Wer einmal länger feiern möchte, sollte die anderen einige Tage vorher informieren.\n\nTreppenhaus: Die Treppe wird jede Woche von einer Firma geputzt, die Kosten sind in den Nebenkosten drin. Fahrräder gehören in den Keller. Kinderwagen dürfen im Erdgeschoss stehen, solange der Weg zur Haustür frei bleibt.\n\nMüll: Die Mülltonnen stehen im Hof. Möbel und alte Geräte dürfen dort nicht abgestellt werden. Bitte rufen Sie dafür die Müllabfuhr an. Sie holt solche Dinge auch einzeln ab.\n\nGrill: Auf den Balkonen sind nur elektrische Geräte erlaubt. Auf der Wiese hinter dem Haus kann bis 21 Uhr auch mit Kohle gegrillt werden.\n\nHaustiere: Vögel, Fische und andere kleine Tiere sind kein Problem. Wer einen Hund haben möchte, braucht vorher eine schriftliche Erlaubnis der Vermietung.\n\nSchäden: Bitte melden Sie Schäden sofort dem Hausmeister, auch wenn Sie nicht selbst schuld sind.\n\nIhre Hausverwaltung",
+   "checks": [
+    {
+     "show": "Nach 22 Uhr feiern …",
+     "options": [
+      "darf man, wenn man es den Nachbarn vorher sagt.",
+      "darf man nur am Samstag und am Sonntag.",
+      "ist in diesem Haus ganz verboten."
+     ],
+     "answer": "darf man, wenn man es den Nachbarn vorher sagt."
+    },
+    {
+     "show": "Das Putzen der Treppe …",
+     "options": [
+      "macht jede Woche ein anderer Mieter.",
+      "bezahlen alle Mieter zusammen.",
+      "ist die Aufgabe des Hausmeisters."
+     ],
+     "answer": "bezahlen alle Mieter zusammen."
+    },
+    {
+     "show": "Einen alten Schrank …",
+     "options": [
+      "muss man von der Müllabfuhr abholen lassen.",
+      "kann man neben die Mülltonnen stellen.",
+      "soll man dem Hausmeister bringen."
+     ],
+     "answer": "muss man von der Müllabfuhr abholen lassen."
+    },
+    {
+     "show": "Bevor man einen Hund kauft, …",
+     "options": [
+      "muss man nur den Hausmeister informieren.",
+      "braucht man die Unterschrift aller Nachbarn.",
+      "muss man die Vermietung um Erlaubnis bitten."
+     ],
+     "answer": "muss man die Vermietung um Erlaubnis bitten."
+    }
+   ]
+  },
+  {
+   "kind": "ad",
+   "titleDe": "Wohnung zu vermieten",
+   "de": "Möblierte 2-Zimmer-Wohnung ab 1. März, 3. OG ohne Lift, 52 m². Helle Küche mit Platz für einen kleinen Tisch, Bad mit Badewanne, Balkon zum Hof. 610 Euro inklusive Heizung und Wasser, Strom und Internet einzeln. Die Wohnung wird für zwei Jahre vermietet, da der Besitzer in dieser Zeit im Ausland arbeitet. Keine Raucher. Besichtigung am Samstag zwischen 10 und 12 Uhr, bitte vorher melden!",
+   "checks": [
+    {
+     "show": "Man kann dort sehr lange wohnen bleiben.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "show": "Man braucht kein Bett und keinen Schrank zu kaufen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    },
+    {
+     "show": "In der Miete sind alle Kosten drin.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Im Treppenhaus",
+   "de": "Liebe Nachbarn,\nam Samstag werde ich dreißig und feiere mit ein paar Freunden. Es kann etwas lauter werden, obwohl wir uns Mühe geben. Um eins ist Schluss, versprochen! Falls es Sie stört, klopfen Sie bitte einfach. Noch besser: Kommen Sie rüber und essen Sie ein Stück Kuchen mit!\nViele Grüße aus dem zweiten Stock\nNadja",
+   "checks": [
+    {
+     "options": [
+      "Man soll am nächsten Tag mit ihr reden.",
+      "Man soll den Vermieter anrufen.",
+      "Man soll zu ihr kommen und es sagen."
+     ],
+     "answer": "Man soll zu ihr kommen und es sagen."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Wegen der Aufzug ist kaputt, gehe ich zu Fuß.",
+   "Weil der Aufzug kaputt ist, gehe ich zu Fuß."
+  ],
+  [
+   "Ich bitte Sie, die Heizung zu reparieren lassen.",
+   "Ich bitte Sie, die Heizung reparieren zu lassen."
+  ],
+  [
+   "Seit drei Tagen hatten wir kein Wasser. (Es ist noch so.)",
+   "Seit drei Tagen haben wir kein Wasser."
+  ],
+  [
+   "Der Tisch steht ans Fenster.",
+   "Der Tisch steht am Fenster."
+  ],
+  [
+   "Das ist die Wand, die das Bett steht.",
+   "Das ist die Wand, an der das Bett steht."
+  ],
+  [
+   "Ich habe Sie zweimal geboten, leise zu sein.",
+   "Ich habe Sie zweimal gebeten, leise zu sein."
+  ],
+  [
+   "Bitte nehmen Sie Rücksicht mit den Nachbarn.",
+   "Bitte nehmen Sie Rücksicht auf die Nachbarn."
+  ]
+ ],
+ "cloze": {
+  "text": "Sehr geehrter Herr Keller,\nvielen Dank für unser Gespräch heute Morgen. Hier noch einmal alles schriftlich: {0} Sonntagabend funktioniert unsere Heizung nicht mehr. {1} der Kälte schläft unsere Tochter jetzt im Wohnzimmer. {2} der Hausmeister gestern da war, hat sich nichts geändert. Außerdem ist die Wand, {3} der unser Bett steht, sehr feucht. Zwei Fotos finden Sie in der Anlage.\nIch bitte Sie, die Heizung bis Mittwoch reparieren {4}. Vormittags ist immer jemand da, {5} dem Techniker die Tür öffnet. Ich möchte nur gern wissen, {6} er ungefähr kommt.\nMit freundlichen Grüßen\nOleh Koval",
+  "gaps": [
+   [
+    [
+     "Vor",
+     "Seit",
+     "Ab"
+    ],
+    "Seit"
+   ],
+   [
+    [
+     "Wegen",
+     "Weil",
+     "Trotz"
+    ],
+    "Wegen"
+   ],
+   [
+    [
+     "Obwohl",
+     "Trotzdem",
+     "Damit"
+    ],
+    "Obwohl"
+   ],
+   [
+    [
+     "in",
+     "auf",
+     "an"
+    ],
+    "an"
+   ],
+   [
+    [
+     "zu werden",
+     "zu lassen",
+     "lassen"
+    ],
+    "zu lassen"
+   ],
+   [
+    [
+     "dem",
+     "der",
+     "den"
+    ],
+    "der"
+   ],
+   [
+    [
+     "wenn",
+     "als",
+     "wann"
+    ],
+    "wann"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 75,
+  "max": 110,
+  "starts": [
+   [
+    "Ihr Nachbar hört um Mitternacht laut Musik. Es ist das erste Mal.",
+    "Guten Abend, ich wohne nebenan. Könnten Sie die Musik bitte etwas leiser machen? Ich muss morgen früh aufstehen."
+   ],
+   [
+    "Der Nachbar ist wieder laut. Sie haben schon zweimal mit ihm gesprochen.",
+    "Ich habe Sie schon zweimal gebeten, nach zehn leiser zu sein. Können wir bitte eine Lösung finden?"
+   ],
+   [
+    "Eine Nachbarin beschwert sich: Ihr Kind läuft abends durch die Wohnung.",
+    "Das tut mir leid, das habe ich nicht gewusst. Ich lege einen Teppich in den Flur."
+   ],
+   [
+    "Was gefällt Ihnen an Ihrer Wohnung? Was gefällt Ihnen nicht?",
+    "Meine Wohnung ist hell und hat einen Balkon, auf dem ich gern frühstücke. Leider ist das Bad sehr klein."
+   ],
+   [
+    "Sie besichtigen eine Wohnung. Fragen Sie nach den Kosten.",
+    "Was ist in den Nebenkosten drin? Und wie hoch war die letzte Abrechnung?"
+   ]
+  ],
+  "model": "Sehr geehrte Frau Peters,\nin unserem Bad tropft seit Dienstag Wasser aus der Decke. Am Anfang war es nur wenig, aber seit gestern ist es viel mehr. Der Boden ist nass, und die Wand neben der Badewanne ist schon ganz feucht. Wegen des Wassers können wir dort kein Licht mehr anmachen. Drei Fotos finden Sie in der Anlage.\nIch bitte Sie, den Schaden bis Donnerstag reparieren zu lassen. Ich bin jeden Tag ab 15 Uhr zu Hause. Vormittags kann unser Nachbar, der einen Schlüssel hat, die Tür öffnen.\nMit freundlichen Grüßen\nKarim Naji"
+ },
+ "words": [
+  [
+   "der Bewohner",
+   "noun",
+   "Die Bewohner des Hauses kennen sich gut.",
+   "die Bewohner",
+   "Frau: die Bewohnerin"
+  ],
+  [
+   "der Zustand",
+   "noun",
+   "In welchem Zustand war das Bad?",
+   "die Zustände",
+   ""
+  ],
+  [
+   "das Treppenhaus",
+   "noun",
+   "Im Treppenhaus ist das Licht kaputt.",
+   "die Treppenhäuser",
+   ""
+  ],
+  [
+   "der Flur",
+   "noun",
+   "Häng deine Jacke bitte in den Flur!",
+   "die Flure",
+   "auch: der Gang, der Korridor"
+  ],
+  [
+   "der Hof",
+   "noun",
+   "Im Hof steht ein alter Baum.",
+   "die Höfe",
+   ""
+  ],
+  [
+   "die Terrasse",
+   "noun",
+   "Bei schönem Wetter essen wir auf der Terrasse.",
+   "die Terrassen",
+   ""
+  ],
+  [
+   "die Badewanne",
+   "noun",
+   "Nach der Arbeit lege ich mich gern in die Badewanne.",
+   "die Badewannen",
+   ""
+  ],
+  [
+   "die Klingel",
+   "noun",
+   "Drücken Sie bitte zweimal auf die Klingel.",
+   "die Klingeln",
+   ""
+  ],
+  [
+   "klingeln",
+   "verb",
+   "Es hat geklingelt, machst du bitte auf?",
+   "",
+   "hat geklingelt"
+  ],
+  [
+   "klopfen",
+   "verb",
+   "Bitte klopfen Sie, bevor Sie hereinkommen.",
+   "",
+   "hat geklopft"
+  ],
+  [
+   "eintreten",
+   "verb",
+   "Treten Sie ein, die Tür ist offen!",
+   "",
+   "tritt ein, trat ein, ist eingetreten"
+  ],
+  [
+   "der Lärm",
+   "noun",
+   "Der Lärm auf der Baustelle beginnt um sieben.",
+   "",
+   ""
+  ],
+  [
+   "still",
+   "adjective",
+   "Nachts ist es hier ganz still.",
+   "",
+   ""
+  ],
+  [
+   "die Rücksicht",
+   "noun",
+   "Danke für Ihre Rücksicht!",
+   "",
+   "Rücksicht nehmen auf + Akkusativ"
+  ],
+  [
+   "feucht",
+   "adjective",
+   "Das Handtuch ist noch feucht.",
+   "",
+   ""
+  ],
+  [
+   "der Schimmel",
+   "noun",
+   "Den Schimmel im Bad müssen wir sofort melden.",
+   "",
+   ""
+  ],
+  [
+   "heizen",
+   "verb",
+   "Im Schlafzimmer heizen wir nur wenig.",
+   "",
+   "hat geheizt"
+  ],
+  [
+   "die Klimaanlage",
+   "noun",
+   "Im Sommer ist die Klimaanlage im Büro zu kalt.",
+   "die Klimaanlagen",
+   ""
+  ],
+  [
+   "möbliert",
+   "adjective",
+   "Für das erste Jahr suche ich ein möbliertes Zimmer.",
+   "",
+   ""
+  ],
+  [
+   "die Einrichtung",
+   "noun",
+   "Die Einrichtung der Küche gehört dem Vermieter.",
+   "die Einrichtungen",
+   "auch: ein öffentlicher Ort, z. B. eine Kita"
+  ],
+  [
+   "einrichten",
+   "verb",
+   "Sie hat ihr Zimmer sehr schön eingerichtet.",
+   "",
+   "hat eingerichtet"
+  ],
+  [
+   "dekorieren",
+   "verb",
+   "Wir dekorieren den Raum mit Blumen.",
+   "",
+   "hat dekoriert"
+  ],
+  [
+   "die Kosten",
+   "noun",
+   "Die Kosten für die Reparatur bezahlt der Vermieter.",
+   "die Kosten",
+   "nur Plural"
+  ],
+  [
+   "die Abrechnung",
+   "noun",
+   "Haben Sie die Abrechnung für das letzte Jahr schon bekommen?",
+   "die Abrechnungen",
+   ""
+  ],
+  [
+   "inklusive",
+   "adverb",
+   "Das Frühstück ist inklusive.",
+   "",
+   "auch vor einem Nomen + Genitiv"
+  ],
+  [
+   "einschließlich",
+   "adverb",
+   "Der Laden ist bis einschließlich Samstag geschlossen.",
+   "",
+   "vor einem Nomen + Genitiv"
+  ],
+  [
+   "fällig",
+   "adjective",
+   "Die nächste Zahlung ist am 1. April fällig.",
+   "",
+   ""
+  ],
+  [
+   "drin",
+   "adverb",
+   "In der Tasche ist nichts mehr drin.",
+   "",
+   "gesprochen, kurz für darin"
+  ],
+  [
+   "die Müllabfuhr",
+   "noun",
+   "Die Müllabfuhr kommt jeden Dienstag.",
+   "",
+   ""
+  ],
+  [
+   "der Grill",
+   "noun",
+   "Leg noch zwei Würste auf den Grill!",
+   "die Grills",
+   ""
+  ],
+  [
+   "ordentlich",
+   "adjective",
+   "Bei Tim ist es selten ordentlich.",
+   "",
+   ""
+  ],
+  [
+   "gründlich",
+   "adjective",
+   "Lesen Sie den Vertrag gründlich!",
+   "",
+   ""
+  ],
+  [
+   "übrig",
+   "adjective",
+   "Ist noch etwas von der Suppe übrig?",
+   "",
+   "übrig bleiben, übrig haben"
+  ],
+  [
+   "einzeln",
+   "adjective",
+   "Kann man die Stühle auch einzeln kaufen?",
+   "",
+   ""
+  ],
+  [
+   "die Hütte",
+   "noun",
+   "Im Urlaub haben wir in einer Hütte in den Bergen gewohnt.",
+   "die Hütten",
+   ""
+  ],
+  [
+   "die Vermietung",
+   "noun",
+   "Die Vermietung an Touristen ist hier verboten.",
+   "die Vermietungen",
+   ""
+  ],
+  [
+   "der Makler",
+   "noun",
+   "Der Makler hat uns drei Wohnungen gezeigt.",
+   "die Makler",
+   "Frau: die Maklerin"
+  ],
+  [
+   "die Kündigungsfrist",
+   "noun",
+   "Wie lang ist die Kündigungsfrist in Ihrem Vertrag?",
+   "die Kündigungsfristen",
+   ""
+  ]
+ ],
+ "also": {
+  "14": [
+   "Man muss nachts die Fenster schließen"
+  ],
+  "25": [
+   "umso"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "die Kaltmiete",
+     "Geld nur für die Wohnung"
+    ],
+    [
+     "die Kaution",
+     "Geld, das man später zurückbekommt"
+    ],
+    [
+     "die Abrechnung",
+     "Rechnung am Ende des Jahres"
+    ],
+    [
+     "die Kündigungsfrist",
+     "Zeit bis zum Ende des Vertrags"
+    ],
+    [
+     "der Makler",
+     "Person, die Wohnungen vermittelt"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Man darf dort nichts hinstellen.",
+    "Man muss dort alles hinstellen.",
+    "Man kann dort etwas hinstellen."
+   ],
+   "Man darf dort nichts hinstellen."
+  ],
+  [
+   "hear",
+   "Guten Tag, hier ist die Hausverwaltung. Wegen der Arbeiten in der Straße gibt es am Donnerstag von acht bis zwölf kein Wasser. Der Strom funktioniert ganz normal.",
+   [
+    "Am Donnerstagvormittag fehlt der Strom.",
+    "Am Donnerstagvormittag fehlt das Wasser.",
+    "Am Donnerstag fehlen Wasser und Strom."
+   ],
+   "Am Donnerstagvormittag fehlt das Wasser."
+  ],
+  [
+   "gap",
+   "Die Handtücher sind noch nicht trocken, sie sind noch ___ . (f…)",
+   "feucht"
+  ],
+  [
+   "gap",
+   "Nehmen Sie bitte ___ auf die anderen Mieter! (R…)",
+   "Rücksicht"
+  ],
+  [
+   "gap",
+   "Die Rechnung ist am 15. Mai ___ . (f…)",
+   "fällig"
+  ],
+  [
+   "gap",
+   "Wegen ___ Lärms haben wir die ganze Nacht nicht geschlafen. (der)",
+   "des"
+  ],
+  [
+   "listen",
+   "Obwohl wir den ganzen Tag heizen, bleibt es kalt.",
+   "Obwohl wir den ganzen Tag ___ , bleibt es kalt.",
+   "heizen"
+  ],
+  [
+   "choice",
+   [
+    "Seit gestern funktioniert die Klingel nicht mehr.",
+    "Seit gestern hat die Klingel nicht mehr funktionieren.",
+    "Vor gestern funktioniert die Klingel nicht mehr."
+   ],
+   "Seit gestern funktioniert die Klingel nicht mehr."
+  ],
+  [
+   "gap",
+   "Ich ___ am Wochenende die Heizung reparieren. Ein Techniker kommt. (lassen)",
+   "lasse"
+  ],
+  [
+   "order",
+   "Ich bitte Sie, die Klingel reparieren zu lassen"
+  ],
+  [
+   "rewrite",
+   "Die Heizung ist kaputt. Deshalb ist es kalt. → Weil …",
+   "Weil die Heizung kaputt ist, ist es kalt."
+  ],
+  [
+   "rewrite",
+   "Man darf hier nicht grillen. → Hier darf …",
+   "Hier darf nicht gegrillt werden."
+  ],
+  [
+   "rewrite",
+   "Die Fenster sind nachts zu schließen. → Man muss …",
+   "Man muss die Fenster nachts schließen."
+  ],
+  [
+   "hear",
+   "Sagen Sie, ist bei Ihnen gestern auch der Strom ausgefallen? – Nein, bei uns war alles normal. – Dann liegt es wohl an unserer Wohnung. Ich rufe gleich den Hausmeister an.",
+   [
+    "Im ganzen Haus gab es keinen Strom.",
+    "Der Hausmeister war gestern schon da.",
+    "Nur in einer Wohnung gab es ein Problem."
+   ],
+   "Nur in einer Wohnung gab es ein Problem."
+  ],
+  [
+   "gap",
+   "Das ist der Balkon, auf ___ wir im Sommer frühstücken.",
+   "dem"
+  ],
+  [
+   "gap",
+   "Das neue Regal stellen wir in ___ Flur. (der)",
+   "den"
+  ],
+  [
+   "choice",
+   [
+    "Ich habe Ihnen schon zweimal gebeten, abends leiser zu sein.",
+    "Ich habe Sie schon zweimal gebeten, abends leiser sein.",
+    "Ich habe Sie schon zweimal gebeten, abends leiser zu sein."
+   ],
+   "Ich habe Sie schon zweimal gebeten, abends leiser zu sein."
+  ],
+  [
+   "order",
+   "Könnten Sie bitte den Fernseher etwas leiser machen"
+  ],
+  [
+   "hear",
+   "Der Brief ist am 4. Mai bei uns angekommen, das ist noch in Ordnung. Die drei Monate zählen also ab Mai. Ihr Vertrag endet am 31. Juli.",
+   [
+    "am 4. Mai",
+    "am 31. Juli",
+    "am 4. August"
+   ],
+   "am 31. Juli"
+  ],
+  [
+   "gap",
+   "Hiermit kündige ich den Mietvertrag ___ 30. Juni.",
+   "zum"
+  ],
+  [
+   "listen",
+   "Vor der Übergabe haben wir alles gründlich geputzt.",
+   "Vor der Übergabe haben wir alles ___ geputzt.",
+   "gründlich"
+  ],
+  [
+   "gap",
+   "Von dem Kuchen ist leider nichts mehr ___ . (ü…)",
+   "übrig"
+  ],
+  [
+   "choice",
+   [
+    "Das kleine Zimmer ist zwar billiger, aber dunkler als das große.",
+    "Das kleine Zimmer ist zwar billiger, aber dunkler wie das große.",
+    "Das kleine Zimmer ist zwar mehr billig, aber dunkler als das große."
+   ],
+   "Das kleine Zimmer ist zwar billiger, aber dunkler als das große."
+  ],
+  [
+   "gap",
+   "Je näher eine Wohnung am Zentrum liegt, ___ teurer ist sie meistens.",
+   "desto"
+  ],
+  [
+   "rewrite",
+   "Die Wand ist feucht. An der Wand steht das Sofa. → Die Wand, an …",
+   "Die Wand, an der das Sofa steht, ist feucht."
+  ],
+  [
+   "gap",
+   "Wenn der Vermieter früher gekommen ___ , hätten wir jetzt weniger Schäden. (sein)",
+   "wäre"
+  ],
+  [
+   "gap",
+   "Sie brauchen morgen nicht zu Hause ___ . Der Hausmeister hat einen Schlüssel. (bleiben)",
+   "zu bleiben"
+  ],
+  [
+   "gap",
+   "Er teilt sich die Küche mit einem ___ aus Peru. (der Student)",
+   "Studenten"
+  ],
+  [
+   "rewrite",
+   "Der Aufzug ist kaputt. Trotzdem ziehen sie heute ein. → Obwohl …",
+   "Obwohl der Aufzug kaputt ist, ziehen sie heute ein."
+  ],
+  [
+   "speak",
+   "Seit Montag funktioniert die Heizung in unserem Schlafzimmer nicht."
+  ],
+  [
+   "speak",
+   "Könnten Sie bitte jemanden schicken, der sich das ansieht?"
+  ]
+ ]
+}

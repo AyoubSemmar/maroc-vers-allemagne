@@ -1,0 +1,1236 @@
+{
+ "id": "b1-30",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Im Betrieb: Dienstplan, Lohn, Konflikte",
+ "dialogue": {
+  "titleDe": "Nach dem Dienst",
+  "lines": [
+   [
+    "Amina",
+    "Jonas, hast du kurz Zeit? Ich möchte etwas mit dir besprechen."
+   ],
+   [
+    "Jonas",
+    "Klar. Was ist denn los?"
+   ],
+   [
+    "Amina",
+    "Mir ist aufgefallen, dass bei der Übergabe heute früh eine Information gefehlt hat."
+   ],
+   [
+    "Jonas",
+    "Wirklich? Welche denn?"
+   ],
+   [
+    "Amina",
+    "Dass Herr Vogel vor der Untersuchung nichts essen darf. Ich habe ihm Frühstück gebracht, und der Termin musste verschoben werden."
+   ],
+   [
+    "Jonas",
+    "Oh nein! Das hätte ich dir sagen müssen."
+   ],
+   [
+    "Amina",
+    "Er hat sich sehr aufgeregt, und das war für mich ziemlich unangenehm."
+   ],
+   [
+    "Jonas",
+    "Das tut mir leid. Ich übernehme die Verantwortung und rede gleich mit ihm."
+   ],
+   [
+    "Amina",
+    "Danke. Vielleicht könnten wir solche Dinge aufschreiben, damit nichts mehr vergessen wird?"
+   ],
+   [
+    "Jonas",
+    "Gute Idee! Das schlage ich morgen in der Besprechung vor."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Herr Vogel bekam kein Frühstück, obwohl er Hunger hatte.",
+     "Herr Vogel bekam etwas zu essen, obwohl er das nicht durfte.",
+     "Herr Vogel wurde untersucht, obwohl er das nicht wollte."
+    ],
+    "answer": "Herr Vogel bekam etwas zu essen, obwohl er das nicht durfte."
+   },
+   {
+    "options": [
+     "Er sagt, dass es sein Fehler war.",
+     "Er sagt, dass Amina besser aufpassen soll.",
+     "Er sagt, dass der Patient schuld ist."
+    ],
+    "answer": "Er sagt, dass es sein Fehler war."
+   },
+   {
+    "options": [
+     "Jonas soll morgens früher zur Arbeit kommen.",
+     "Patienten sollen kein Frühstück mehr bekommen.",
+     "Wichtige Dinge sollen schriftlich weitergegeben werden."
+    ],
+    "answer": "Wichtige Dinge sollen schriftlich weitergegeben werden."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Die Probezeit beträgt sechs Monate.",
+      ""
+     ],
+     [
+      "Der Vertrag ist unbefristet.",
+      ""
+     ],
+     [
+      "Für Nachtarbeit wird ein Zuschlag gezahlt.",
+      ""
+     ],
+     [
+      "Der Urlaub beträgt 28 Arbeitstage im Jahr.",
+      ""
+     ],
+     [
+      "Die Kündigung muss schriftlich erfolgen.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Der Betriebsrat vertritt die Mitarbeiter gegenüber der Leitung.",
+    "Die Gewerkschaft fordert fünf Prozent mehr Lohn.",
+    "Wegen des Streiks fahren heute keine Busse."
+   ],
+   "checks": [
+    {
+     "show": "Eine Verkäuferin hat eine Frage zu ihren Pausen. Sie möchte mit einer Kollegin reden, die von allen gewählt wurde.",
+     "options": [
+      "mit der Gewerkschaft",
+      "mit der Agentur für Arbeit",
+      "mit dem Betriebsrat"
+     ],
+     "answer": "mit dem Betriebsrat"
+    },
+    {
+     "show": "„Hallo, du brauchst ab morgen nicht mehr zu kommen. Gruß, Chef“ (Nachricht auf dem Handy)",
+     "options": [
+      "So kann nur der Chef einen Vertrag beenden.",
+      "So kann man einen Arbeitsvertrag nicht beenden.",
+      "So kann man in der Probezeit jeden Vertrag beenden."
+     ],
+     "answer": "So kann man einen Arbeitsvertrag nicht beenden."
+    },
+    {
+     "say": "Das ist ein Vertrag für ein Jahr. Wenn Sie uns gefallen, sprechen wir im Herbst über eine Verlängerung.",
+     "options": [
+      "Der Vertrag ist befristet.",
+      "Der Vertrag ist unbefristet.",
+      "Der Vertrag hat keine Probezeit."
+     ],
+     "answer": "Der Vertrag ist befristet."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Lohn: 160 Stunden",
+      "2.560,00 €"
+     ],
+     [
+      "Zuschlag für Nachtarbeit",
+      "120,00 €"
+     ],
+     [
+      "Brutto",
+      "2.680,00 €"
+     ],
+     [
+      "Steuer",
+      "– 235,00 €"
+     ],
+     [
+      "Sozialversicherung",
+      "– 565,00 €"
+     ],
+     [
+      "Netto",
+      "1.880,00 €"
+     ]
+    ],
+    "say": [
+     "Lohn für 160 Stunden: 2.560 Euro",
+     "Zuschlag für Nachtarbeit: 120 Euro",
+     "Brutto: 2.680 Euro",
+     "Steuer: 235 Euro",
+     "Sozialversicherung: 565 Euro",
+     "Netto: 1.880 Euro"
+    ]
+   },
+   "examples": [
+    "In der Lohnabrechnung für Mai fehlen zwei Nachtdienste.",
+    "Ich habe das Gefühl, dass die Stunden nicht stimmen.",
+    "Ihr Einkommen ist seit der Erhöhung etwas besser."
+   ],
+   "checks": [
+    {
+     "show": "In der Lohnabrechnung fehlen vier Überstunden.",
+     "options": [
+      "„Mir ist aufgefallen, dass vier Überstunden fehlen. Könnten Sie das bitte prüfen?“",
+      "„Ich möchte mein Geld haben. So kann man mit Menschen nicht umgehen!“",
+      "„Vielleicht habe ich mich geirrt, dann ist es nicht so wichtig.“"
+     ],
+     "answer": "„Mir ist aufgefallen, dass vier Überstunden fehlen. Könnten Sie das bitte prüfen?“"
+    },
+    {
+     "show": "Er verdient 2.400 Euro brutto. Auf seinem Konto kommen 1.720 Euro an.",
+     "options": [
+      "Das ist ein Fehler: Es müssen 2.400 Euro ankommen.",
+      "Das ist normal: Den Rest bekommt er am Ende des Jahres.",
+      "Das ist normal: Steuer und Versicherungen gehen vorher weg."
+     ],
+     "answer": "Das ist normal: Steuer und Versicherungen gehen vorher weg."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Frühdienst",
+      "6 bis 14 Uhr",
+      "Marek"
+     ],
+     [
+      "Spätdienst",
+      "14 bis 22 Uhr",
+      "Oleh"
+     ],
+     [
+      "Nachtdienst",
+      "22 bis 6 Uhr",
+      "Frau Duda"
+     ],
+     [
+      "Vertretung",
+      "bei Krankheit",
+      "Herr Öztürk"
+     ]
+    ],
+    "say": [
+     "Den Frühdienst von sechs bis vierzehn Uhr hat Marek.",
+     "Den Spätdienst von vierzehn bis zweiundzwanzig Uhr hat Oleh.",
+     "Den Nachtdienst von zweiundzwanzig bis sechs Uhr hat Frau Duda.",
+     "Die Vertretung bei Krankheit übernimmt Herr Öztürk."
+    ]
+   },
+   "examples": [
+    "Ich habe Marek schon gefragt, und er ist einverstanden.",
+    "Wer vertritt Sie, während Sie im Urlaub sind?",
+    "Wir haben zurzeit so wenig Personal, dass niemand tauschen kann."
+   ],
+   "checks": [
+    {
+     "show": "Elif ist diese Woche krank. Ich ___ sie bis Freitag.",
+     "options": [
+      "übernehme",
+      "vertrete",
+      "tausche"
+     ],
+     "answer": "vertrete"
+    },
+    {
+     "show": "Sie wollen mit einer Kollegin tauschen. Sie ist einverstanden.",
+     "options": [
+      "Ich komme einfach an ihrem Tag, das merkt niemand.",
+      "Ich informiere noch die Chefin und bitte um eine Bestätigung.",
+      "Ich ändere den Dienstplan an der Wand selbst."
+     ],
+     "answer": "Ich informiere noch die Chefin und bitte um eine Bestätigung."
+    },
+    {
+     "say": "Könnten Sie morgen statt um sechs schon um halb sechs anfangen? Dafür dürfen Sie eine halbe Stunde früher gehen.",
+     "options": [
+      "Der Arbeitstag wird eine Stunde länger.",
+      "Der Arbeitstag beginnt später als sonst.",
+      "Die Arbeitszeit bleibt gleich lang."
+     ],
+     "answer": "Die Arbeitszeit bleibt gleich lang."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Der Boden ist geputzt.",
+      "Der Boden muss noch geputzt werden."
+     ],
+     [
+      "Die Rechnungen sind geschrieben.",
+      "Die Rechnungen müssen noch geschrieben werden."
+     ],
+     [
+      "Der Kunde ist informiert.",
+      "Der Kunde muss noch informiert werden."
+     ],
+     [
+      "Alle Teile sind verpackt.",
+      "Zwei Teile müssen noch verpackt werden."
+     ]
+    ],
+    "say": [
+     "Der Boden ist geputzt. Der Boden muss noch geputzt werden.",
+     "Die Rechnungen sind geschrieben. Die Rechnungen müssen noch geschrieben werden.",
+     "Der Kunde ist informiert. Der Kunde muss noch informiert werden.",
+     "Alle Teile sind verpackt. Zwei Teile müssen noch verpackt werden."
+    ]
+   },
+   "examples": [
+    "Zimmer 12 ist schon vorbereitet.",
+    "Die Medikamente müssen heute noch bestellt werden.",
+    "Frau Lang möchte erst nach dem Frühstück geweckt werden, falls das möglich ist."
+   ],
+   "checks": [
+    {
+     "show": "Die Uniformen ___ noch gewaschen werden.",
+     "options": [
+      "müssen",
+      "sind",
+      "haben"
+     ],
+     "answer": "müssen"
+    },
+    {
+     "show": "Die Bestellung ist abgeschickt.",
+     "options": [
+      "Man muss sie heute noch abschicken.",
+      "Man muss sich nicht mehr darum kümmern.",
+      "Man darf sie auf keinen Fall abschicken."
+     ],
+     "answer": "Man muss sich nicht mehr darum kümmern."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Uns fehlt am Wochenende Personal."
+     ],
+     [
+      "",
+      "Ich schlage vor, dass wir den Plan früher schreiben."
+     ],
+     [
+      "",
+      "Darf ich dazu kurz etwas sagen?"
+     ],
+     [
+      "",
+      "Das sehe ich etwas anders, weil …"
+     ],
+     [
+      "",
+      "Ich fasse zusammen: Herr Öztürk schreibt bis Freitag den neuen Plan."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Wir sollten die neuen Kollegen besser unterstützen.",
+    "Wer übernimmt die Planung für das Sommerfest?",
+    "Die Versammlung dauerte so lange, dass die Kantine schon geschlossen war."
+   ],
+   "checks": [
+    {
+     "show": "Wir hängen den Plan in der Kantine auf, ___ jeder ihn lesen kann.",
+     "options": [
+      "damit",
+      "deshalb",
+      "um"
+     ],
+     "answer": "damit"
+    },
+    {
+     "show": "„Gut, dann machen wir das so. Und wer sagt den Fahrern Bescheid?“",
+     "options": [
+      "Sie möchte wissen, ob die Fahrer schon da sind.",
+      "Sie möchte den Vorschlag ablehnen.",
+      "Sie möchte wissen, wer die Aufgabe übernimmt."
+     ],
+     "answer": "Sie möchte wissen, wer die Aufgabe übernimmt."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Du kommst immer zu spät!",
+      "Mir ist aufgefallen, dass du diese Woche zweimal später gekommen bist."
+     ],
+     [
+      "Nie hilft mir jemand!",
+      "Gestern war ich zwei Stunden allein. Ich hätte Unterstützung gebraucht."
+     ],
+     [
+      "Sie sind unfair!",
+      "Ich habe das Gefühl, dass die Wochenenden nicht gerecht verteilt sind."
+     ],
+     [
+      "Das ist nicht mein Job!",
+      "Das habe ich noch nie gemacht. Könnte mir das jemand zeigen?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Können wir in Ruhe darüber sprechen, was gestern passiert ist?",
+    "Es wäre gut gewesen, wenn ich das früher gewusst hätte.",
+    "Danke für Ihre Offenheit. Darüber denke ich nach."
+   ],
+   "checks": [
+    {
+     "show": "Ihre Kollegin hat die Kaffeemaschine zum dritten Mal nicht geputzt.",
+     "options": [
+      "„Du putzt die Kaffeemaschine nie. Das finde ich einfach unmöglich!“",
+      "„Manche Leute hier haben leider noch nie etwas von Sauberkeit gehört.“",
+      "„Mir ist aufgefallen, dass die Maschine diese Woche dreimal schmutzig war.“"
+     ],
+     "answer": "„Mir ist aufgefallen, dass die Maschine diese Woche dreimal schmutzig war.“"
+    },
+    {
+     "show": "Die Chefin sagt: „Ihre Berichte sind manchmal schwer zu verstehen.“",
+     "options": [
+      "„Die Berichte der anderen sind auch nicht besser!“",
+      "„Können Sie mir bitte ein Beispiel zeigen?“",
+      "„Gut, dann schreibe ich ab jetzt keine Berichte mehr.“"
+     ],
+     "answer": "„Können Sie mir bitte ein Beispiel zeigen?“"
+    },
+    {
+     "say": "Entschuldigen Sie, Herr Adler, auf die hohe Leiter steige ich nicht ohne einen zweiten Kollegen. Wenn jemand sie unten festhält, mache ich es gern.",
+     "options": [
+      "Sie lehnt die Aufgabe so nicht ab, aber sie will Hilfe dabei.",
+      "Sie lehnt die Aufgabe ganz ab, weil sie keine Zeit hat.",
+      "Sie macht die Aufgabe sofort, obwohl sie Angst hat."
+     ],
+     "answer": "Sie lehnt die Aufgabe so nicht ab, aber sie will Hilfe dabei."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Hier müssen feste Schuhe getragen werden.",
+      "muss"
+     ],
+     [
+      "Dieses Mittel darf nur mit Handschuhen benutzt werden.",
+      "muss"
+     ],
+     [
+      "Der Notausgang darf nicht zugestellt werden.",
+      "verboten"
+     ],
+     [
+      "Unfälle sind sofort zu melden.",
+      "muss"
+     ],
+     [
+      "Essen und Trinken ist im Labor nicht gestattet.",
+      "verboten"
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Der Unfall ist passiert, als ich die Kisten ins Lager brachte.",
+    "Zum Glück hat eine Kollegin alles gesehen.",
+    "Seit letzter Woche muss jeder einen Helm tragen."
+   ],
+   "checks": [
+    {
+     "show": "Sie haben sich bei der Arbeit leicht in den Finger geschnitten.",
+     "options": [
+      "Ich sage es sofort der Chefin und lasse es aufschreiben.",
+      "Ich sage erst etwas, wenn es nach einer Woche noch wehtut.",
+      "Ich sage es nur der Krankenkasse, nicht dem Betrieb."
+     ],
+     "answer": "Ich sage es sofort der Chefin und lasse es aufschreiben."
+    },
+    {
+     "show": "„Dieser Bereich ist nur mit Helm zu betreten.“",
+     "options": [
+      "Mit Helm darf ich nicht hinein.",
+      "Der Helm liegt drinnen für mich bereit.",
+      "Ohne Helm darf ich nicht hinein."
+     ],
+     "answer": "Ohne Helm darf ich nicht hinein."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "5.30",
+      "halb sechs",
+      "fünf Uhr dreißig"
+     ],
+     [
+      "13.45",
+      "Viertel vor zwei",
+      "dreizehn Uhr fünfundvierzig"
+     ],
+     [
+      "14.15",
+      "Viertel nach zwei",
+      "vierzehn Uhr fünfzehn"
+     ],
+     [
+      "22.30",
+      "halb elf",
+      "zweiundzwanzig Uhr dreißig"
+     ]
+    ],
+    "say": [
+     "halb sechs, fünf Uhr dreißig",
+     "Viertel vor zwei, dreizehn Uhr fünfundvierzig",
+     "Viertel nach zwei, vierzehn Uhr fünfzehn",
+     "halb elf, zweiundzwanzig Uhr dreißig"
+    ]
+   },
+   "examples": [
+    "Der Bus fährt um sechs Uhr zehn, der Dienst beginnt um halb sieben.",
+    "Das schaffe ich heute leider nicht mehr.",
+    "Ab dreizehn Uhr bin ich in der Besprechung."
+   ],
+   "checks": [
+    {
+     "say": "Dein Dienst beginnt am Montag um halb acht.",
+     "options": [
+      "8.30 Uhr",
+      "7.30 Uhr",
+      "8.00 Uhr"
+     ],
+     "answer": "7.30 Uhr"
+    },
+    {
+     "say": "Wir brauchen dreizehn Uniformen in Größe M.",
+     "options": [
+      "30",
+      "13",
+      "3"
+     ],
+     "answer": "13"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "mail",
+   "titleDe": "Neuer Dienstplan ab August",
+   "de": "Liebe Kolleginnen und Kollegen,\nab dem 1. August ändert sich einiges bei unserem Dienstplan. In den letzten Monaten mussten viele von Ihnen oft am selben Tag für andere einspringen, weil uns Personal fehlte. Das war anstrengend, und der Betriebsrat hat uns zu Recht darauf angesprochen. Deshalb haben wir zusammen festgelegt:\n1. Der Plan hängt ab jetzt immer vier Wochen vorher in der Kantine, sodass Sie auch private Termine besser planen können.\n2. Niemand wird mehr als zweimal im Monat am Wochenende eingesetzt.\n3. Wer trotzdem kurz vorher einspringt, bekommt dafür einen zusätzlichen freien Tag.\n4. Dienste dürfen natürlich weiter getauscht werden. Schreiben Sie mir aber vorher, wer mit wem tauscht. Solange ich nicht geantwortet habe, gilt der alte Plan.\nIm September fangen zwei neue Fahrerinnen an. Bis dahin lassen sich Überstunden leider nicht ganz vermeiden.\nAm Donnerstag, dem 8. Juli, besprechen wir alles um 14 Uhr in der Kantine. Falls Sie an diesem Tag nicht im Dienst sind, können Sie mir Ihre Fragen auch schriftlich schicken.\nViele Grüße\nPetra Sommer",
+   "checks": [
+    {
+     "options": [
+      "Weil Mitarbeiter zu oft miteinander getauscht haben.",
+      "Weil der Betriebsrat mehr Überstunden wollte.",
+      "Weil Mitarbeiter zu oft plötzlich arbeiten mussten."
+     ],
+     "answer": "Weil Mitarbeiter zu oft plötzlich arbeiten mussten."
+    },
+    {
+     "show": "Oleh hat am Montag mit Marek getauscht und Frau Sommer geschrieben. Sie hat noch nicht geantwortet.",
+     "options": [
+      "Oleh muss am Montag selbst arbeiten.",
+      "Marek muss am Montag für Oleh arbeiten.",
+      "Beide müssen am Montag nicht arbeiten."
+     ],
+     "answer": "Oleh muss am Montag selbst arbeiten."
+    },
+    {
+     "show": "Schon ab August macht niemand mehr Überstunden.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "options": [
+      "Sie bekommen mehr Geld.",
+      "Sie bekommen einen Tag frei.",
+      "Sie dürfen am Wochenende zu Hause bleiben."
+     ],
+     "answer": "Sie bekommen einen Tag frei."
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Notiz für den Spätdienst",
+   "de": "Hallo Elif,\nZimmer 7 und 8 sind fertig. Frau Lang ist geduscht und hat ihre Tabletten genommen. Bei Herrn Vogel muss um 16 Uhr noch einmal Fieber gemessen werden. Seine Tochter hat angerufen, sie kommt erst morgen. Das habe ich ihm noch nicht sagen können, weil er geschlafen hat. Neue Handschuhe sind bestellt.\nDanke und ruhigen Dienst! Amina",
+   "checks": [
+    {
+     "options": [
+      "Sie muss Herrn Vogel etwas mitteilen.",
+      "Sie muss Frau Lang die Tabletten geben.",
+      "Sie muss neue Handschuhe bestellen."
+     ],
+     "answer": "Sie muss Herrn Vogel etwas mitteilen."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich vertrete den Spätdienst von Marek.",
+   "Ich übernehme den Spätdienst von Marek."
+  ],
+  [
+   "Die Liste muss noch schreiben werden.",
+   "Die Liste muss noch geschrieben werden."
+  ],
+  [
+   "Ich schreibe es auf, um niemand es vergisst.",
+   "Ich schreibe es auf, damit niemand es vergisst."
+  ],
+  [
+   "Ich bin aufgefallen, dass die Zahl nicht stimmt.",
+   "Mir ist aufgefallen, dass die Zahl nicht stimmt."
+  ],
+  [
+   "Du hättest mich früher angerufen müssen.",
+   "Du hättest mich früher anrufen müssen."
+  ],
+  [
+   "Ich beginne halb zu sechs.",
+   "Ich beginne um halb sechs."
+  ],
+  [
+   "Ich habe mich seit drei Tagen krankgemeldet.",
+   "Ich bin seit drei Tagen krankgemeldet."
+  ]
+ ],
+ "cloze": {
+  "text": "Sehr geehrte Frau Sommer,\nvielen Dank für die Lohnabrechnung für Juni. Beim Lesen ist mir {0} , dass meine Stunden vom 12. und 13. Juni fehlen. An diesem Wochenende habe ich Marek {1} , weil er krank war. Der 13. Juni war ein Sonntag, {2} auch noch ein Zuschlag dazukommt.\nKönnten Sie bitte prüfen, {3} die Stunden vergessen wurden? {4} Sie noch Angaben brauchen, schicke ich Ihnen gern meine eigene Liste. Es wäre schön, wenn das noch in diesem Monat korrigiert werden {5} .\nIch danke Ihnen {6} Ihre Mühe.\nViele Grüße\nOleh Koval",
+  "gaps": [
+   [
+    [
+     "auffallen",
+     "aufgefallt",
+     "aufgefallen"
+    ],
+    "aufgefallen"
+   ],
+   [
+    [
+     "übernommen",
+     "eingesetzt",
+     "vertreten"
+    ],
+    "vertreten"
+   ],
+   [
+    [
+     "damit",
+     "sodass",
+     "obwohl"
+    ],
+    "sodass"
+   ],
+   [
+    [
+     "ob",
+     "wenn",
+     "als"
+    ],
+    "ob"
+   ],
+   [
+    [
+     "Falls",
+     "Ob",
+     "Sodass"
+    ],
+    "Falls"
+   ],
+   [
+    [
+     "konnte",
+     "hätte",
+     "könnte"
+    ],
+    "könnte"
+   ],
+   [
+    [
+     "um",
+     "für",
+     "auf"
+    ],
+    "für"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 75,
+  "max": 115,
+  "starts": [
+   [
+    "Eine Kollegin hat vergessen, Ihnen etwas Wichtiges zu sagen.",
+    "Mir ist aufgefallen, dass ich die neue Telefonnummer nicht bekommen habe. Können wir solche Dinge ab jetzt aufschreiben?"
+   ],
+   [
+    "Der Chef möchte, dass Sie heute wieder zwei Stunden länger bleiben. Sie können nicht.",
+    "Heute geht es leider nicht, weil ich mein Kind abholen muss. Morgen kann ich gern länger bleiben."
+   ],
+   [
+    "Machen Sie in der Besprechung einen Vorschlag: Die Pausen sind zu kurz.",
+    "Ich schlage vor, dass wir die Pausen besser verteilen, damit jeder in Ruhe essen kann."
+   ],
+   [
+    "Übergabe: Was ist erledigt? Was muss noch gemacht werden?",
+    "Die Tische sind gedeckt. Die Getränke müssen noch gekühlt werden."
+   ],
+   [
+    "Sie verstehen einen Punkt in Ihrer Lohnabrechnung nicht.",
+    "Könnten Sie mir bitte erklären, was dieser Punkt bedeutet?"
+   ]
+  ],
+  "model": "Sehr geehrte Frau Kaya,\nam Samstag, dem 17. Juli, habe ich Spätdienst. Leider kann ich an diesem Tag nicht arbeiten, weil meine Schwester heiratet. Ich habe schon mit Herrn Adler gesprochen. Er wäre bereit, meinen Dienst zu übernehmen. Dafür würde ich am Sonntag für ihn arbeiten.\nDie Kasse und die Schlüssel übergebe ich ihm schon am Freitag, sodass am Samstag alles normal laufen kann. Er weiß auch, dass zwei große Tische vorbereitet werden müssen.\nSind Sie damit einverstanden? Bitte bestätigen Sie mir das bis Mittwoch kurz per E-Mail.\nVielen Dank und viele Grüße\nNour Aziz"
+ },
+ "words": [
+  [
+   "die Abteilung",
+   "noun",
+   "In unserer Abteilung arbeiten zwölf Leute.",
+   "die Abteilungen",
+   ""
+  ],
+  [
+   "das Personal",
+   "noun",
+   "Das Krankenhaus sucht dringend Personal.",
+   "",
+   ""
+  ],
+  [
+   "der Betriebsrat",
+   "noun",
+   "Der Betriebsrat trifft sich jeden Montag.",
+   "die Betriebsräte",
+   "auch eine Person: die Betriebsrätin"
+  ],
+  [
+   "die Gewerkschaft",
+   "noun",
+   "Mein Vater war dreißig Jahre in der Gewerkschaft.",
+   "die Gewerkschaften",
+   ""
+  ],
+  [
+   "der Streik",
+   "noun",
+   "Der Streik dauerte zwei Tage.",
+   "die Streiks",
+   ""
+  ],
+  [
+   "streiken",
+   "verb",
+   "Morgen streiken die Fahrer.",
+   "",
+   "hat gestreikt"
+  ],
+  [
+   "die Forderung",
+   "noun",
+   "Die Forderung nach mehr Lohn ist verständlich.",
+   "die Forderungen",
+   "+ nach + Dativ"
+  ],
+  [
+   "fordern",
+   "verb",
+   "Die Mitarbeiter fordern längere Pausen.",
+   "",
+   "hat gefordert"
+  ],
+  [
+   "die Versammlung",
+   "noun",
+   "Zur Versammlung kamen fast alle Mitarbeiter.",
+   "die Versammlungen",
+   ""
+  ],
+  [
+   "die Besprechung",
+   "noun",
+   "Die Besprechung beginnt um neun.",
+   "die Besprechungen",
+   ""
+  ],
+  [
+   "besprechen",
+   "verb",
+   "Das besprechen wir am besten nach der Pause.",
+   "",
+   "bespricht, besprach, hat besprochen"
+  ],
+  [
+   "die Konferenz",
+   "noun",
+   "Die Konferenz findet dieses Jahr in Leipzig statt.",
+   "die Konferenzen",
+   ""
+  ],
+  [
+   "die Organisation",
+   "noun",
+   "Die Organisation des Festes war viel Arbeit.",
+   "die Organisationen",
+   ""
+  ],
+  [
+   "die Planung",
+   "noun",
+   "Bei der Planung haben alle geholfen.",
+   "die Planungen",
+   ""
+  ],
+  [
+   "der Dienst",
+   "noun",
+   "Mein Dienst endet heute um zehn.",
+   "die Dienste",
+   "der Frühdienst, der Spätdienst, der Nachtdienst"
+  ],
+  [
+   "einsetzen",
+   "verb",
+   "Am Wochenende setzen wir mehr Fahrer ein.",
+   "",
+   "hat eingesetzt"
+  ],
+  [
+   "vertreten",
+   "verb",
+   "Kannst du mich am Montag vertreten?",
+   "",
+   "+ Akkusativ; vertritt, vertrat, hat vertreten"
+  ],
+  [
+   "die Vertretung",
+   "noun",
+   "Bis Ende Mai bin ich die Vertretung für Frau Weiß.",
+   "die Vertretungen",
+   ""
+  ],
+  [
+   "übernehmen",
+   "verb",
+   "Wer übernimmt heute die Kasse?",
+   "",
+   "+ Akkusativ; übernimmt, übernahm, hat übernommen"
+  ],
+  [
+   "verantwortlich",
+   "adjective",
+   "Wer ist für die Sicherheit verantwortlich?",
+   "",
+   "+ für + Akkusativ"
+  ],
+  [
+   "die Verantwortung",
+   "noun",
+   "In diesem Beruf trägt man viel Verantwortung.",
+   "",
+   ""
+  ],
+  [
+   "die Zusammenarbeit",
+   "noun",
+   "Vielen Dank für die gute Zusammenarbeit!",
+   "",
+   ""
+  ],
+  [
+   "unterstützen",
+   "verb",
+   "Meine Kollegen haben mich am Anfang sehr unterstützt.",
+   "",
+   "+ Akkusativ; hat unterstützt"
+  ],
+  [
+   "die Unterstützung",
+   "noun",
+   "Brauchen Sie Unterstützung am Computer?",
+   "",
+   ""
+  ],
+  [
+   "der Konflikt",
+   "noun",
+   "Ein Gespräch kann den Konflikt lösen.",
+   "die Konflikte",
+   ""
+  ],
+  [
+   "der Druck",
+   "noun",
+   "Vor Weihnachten ist der Druck im Laden groß.",
+   "",
+   "unter Druck stehen"
+  ],
+  [
+   "leisten",
+   "verb",
+   "Das Team hat in diesem Jahr viel geleistet.",
+   "",
+   "hat geleistet; sich etwas leisten können"
+  ],
+  [
+   "die Leistung",
+   "noun",
+   "Ihre Leistung in der Prüfung war sehr gut.",
+   "die Leistungen",
+   ""
+  ],
+  [
+   "das Einkommen",
+   "noun",
+   "Mit zwei Einkommen können wir etwas sparen.",
+   "die Einkommen",
+   ""
+  ],
+  [
+   "die Lohnabrechnung",
+   "noun",
+   "Die Lohnabrechnung kommt am Ende des Monats.",
+   "die Lohnabrechnungen",
+   ""
+  ],
+  [
+   "die Sozialversicherung",
+   "noun",
+   "Die Sozialversicherung wird direkt vom Lohn bezahlt.",
+   "die Sozialversicherungen",
+   ""
+  ],
+  [
+   "der Zuschlag",
+   "noun",
+   "Für Sonntagsarbeit bekommen wir einen Zuschlag.",
+   "die Zuschläge",
+   ""
+  ],
+  [
+   "erhöhen",
+   "verb",
+   "Die Firma hat die Löhne erhöht.",
+   "",
+   "hat erhöht"
+  ],
+  [
+   "die Erhöhung",
+   "noun",
+   "Die letzte Erhöhung war vor zwei Jahren.",
+   "die Erhöhungen",
+   ""
+  ],
+  [
+   "zusätzlich",
+   "adjective",
+   "Für die Feier brauchen wir zusätzliche Stühle.",
+   "",
+   ""
+  ],
+  [
+   "unbefristet",
+   "adjective",
+   "Nach zwei Jahren bekam er einen unbefristeten Vertrag.",
+   "",
+   "Gegenteil: befristet"
+  ],
+  [
+   "entlassen",
+   "verb",
+   "Der Betrieb musste zehn Leute entlassen.",
+   "",
+   "entlässt, entließ, hat entlassen"
+  ],
+  [
+   "die Entlassung",
+   "noun",
+   "Nach der Entlassung suchte sie schnell eine neue Stelle.",
+   "die Entlassungen",
+   ""
+  ],
+  [
+   "die Rente",
+   "noun",
+   "Meine Oma bekommt seit fünf Jahren Rente.",
+   "die Renten",
+   "in Rente gehen; Beamte: in Pension gehen"
+  ],
+  [
+   "die Kantine",
+   "noun",
+   "In der Kantine gibt es heute Fisch.",
+   "die Kantinen",
+   ""
+  ],
+  [
+   "die Uniform",
+   "noun",
+   "Im Hotel tragen alle eine Uniform.",
+   "die Uniformen",
+   ""
+  ],
+  [
+   "der Arbeitsschutz",
+   "noun",
+   "Der Arbeitsschutz ist auf der Baustelle besonders wichtig.",
+   "",
+   ""
+  ]
+ ],
+ "also": {
+  "13": [
+   "Die Lampe ist schon repariert"
+  ],
+  "14": [
+   "Marek hat am Samstag meinen Dienst übernommen"
+  ],
+  "17": [
+   "so dass"
+  ],
+  "28": [
+   "Du hättest mir etwas sagen müssen"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "der Betriebsrat",
+     "gewählte Kollegen im Betrieb"
+    ],
+    [
+     "die Gewerkschaft",
+     "Organisation für viele Betriebe"
+    ],
+    [
+     "die Lohnabrechnung",
+     "Papier mit Brutto und Netto"
+    ],
+    [
+     "der Zuschlag",
+     "Geld extra, z. B. für Nachtarbeit"
+    ],
+    [
+     "die Probezeit",
+     "die ersten Monate im neuen Job"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Man darf keine Uniform anziehen.",
+    "Man muss eine Uniform anziehen.",
+    "Man bekommt eine neue Uniform."
+   ],
+   "Man muss eine Uniform anziehen."
+  ],
+  [
+   "hear",
+   "Guten Morgen, hier ist Tim aus dem Lager. Ich liege leider mit Fieber im Bett und komme heute und morgen nicht. Um elf kommt eine Lieferung. Könnte die bitte jemand annehmen?",
+   [
+    "Die Lieferung soll morgen kommen.",
+    "Tim kommt heute erst um elf.",
+    "Jemand soll um elf im Lager sein."
+   ],
+   "Jemand soll um elf im Lager sein."
+  ],
+  [
+   "gap",
+   "Frau Weiß ist im Urlaub. Herr Adler ___ sie. (vertreten)",
+   "vertritt"
+  ],
+  [
+   "gap",
+   "Wer ___ morgen den Nachtdienst? (übernehmen)",
+   "übernimmt"
+  ],
+  [
+   "gap",
+   "Für die Kasse ist heute Marek ___ . (die Verantwortung)",
+   "verantwortlich"
+  ],
+  [
+   "gap",
+   "Die Betten sind schon gemacht, aber das Bad muss noch geputzt ___ .",
+   "werden"
+  ],
+  [
+   "gap",
+   "Mir ist ___ , dass zwei Stunden fehlen. (auffallen)",
+   "aufgefallen"
+  ],
+  [
+   "choice",
+   [
+    "Ich habe mich heute Morgen krankgemeldet.",
+    "Ich bin mich heute Morgen krankgemeldet.",
+    "Ich habe heute Morgen krankgemeldet mich."
+   ],
+   "Ich habe mich heute Morgen krankgemeldet."
+  ],
+  [
+   "listen",
+   "Bitte schreib alles auf, damit nichts vergessen wird.",
+   "Bitte schreib alles auf, ___ nichts vergessen wird.",
+   "damit"
+  ],
+  [
+   "hear",
+   "Also, der Frühdienst geht von sechs bis vierzehn Uhr. Aber am Freitag fangen wir wegen der Versammlung schon um halb sechs an.",
+   [
+    "6.00 Uhr",
+    "5.30 Uhr",
+    "6.30 Uhr"
+   ],
+   "5.30 Uhr"
+  ],
+  [
+   "rewrite",
+   "Jemand muss die Rechnung noch bezahlen. → Die Rechnung …",
+   "Die Rechnung muss noch bezahlt werden."
+  ],
+  [
+   "rewrite",
+   "Jemand hat die Lampe repariert. Sie ist fertig. → Die Lampe ist …",
+   "Die Lampe ist repariert."
+  ],
+  [
+   "order",
+   "Marek hat meinen Dienst am Samstag übernommen"
+  ],
+  [
+   "order",
+   "Ich möchte den Vorschlag von Elif gern unterstützen"
+  ],
+  [
+   "choice",
+   [
+    "Ich schlage vor, dass wir uns jeden Montag treffen.",
+    "Ich schlage vor, dass wir treffen uns jeden Montag.",
+    "Ich vorschlage, dass wir uns jeden Montag treffen."
+   ],
+   "Ich schlage vor, dass wir uns jeden Montag treffen."
+  ],
+  [
+   "gap",
+   "Gestern waren drei Leute krank, ___ wir allein arbeiten mussten. (Folge)",
+   "sodass"
+  ],
+  [
+   "hear",
+   "Ich fasse zusammen: Elif bestellt bis Mittwoch das Material, Jonas ruft die Firma an, und ich schreibe den Plan.",
+   [
+    "Jonas",
+    "die Person, die spricht",
+    "Elif"
+   ],
+   "Elif"
+  ],
+  [
+   "choice",
+   [
+    "„Nie ist jemand da, wenn man euch braucht! Das ist doch nicht normal.“",
+    "„Ihr denkt wohl, dass ich hier alles allein machen will, oder?“",
+    "„In dieser Woche war ich dreimal allein im Laden. Können wir das ändern?“"
+   ],
+   "„In dieser Woche war ich dreimal allein im Laden. Können wir das ändern?“"
+  ],
+  [
+   "gap",
+   "Es wäre besser gewesen, wenn du mich angerufen ___ . (haben)",
+   "hättest"
+  ],
+  [
+   "listen",
+   "Ich habe das Gefühl, dass die Dienste nicht gerecht verteilt sind.",
+   "Ich habe das Gefühl, dass die Dienste nicht gerecht ___ sind.",
+   "verteilt"
+  ],
+  [
+   "gap",
+   "Brutto minus Steuer und Versicherungen ist das, was man ___ bekommt.",
+   "netto"
+  ],
+  [
+   "gap",
+   "Wir haben nur zehn Helme und brauchen fünf ___ . (zusätzlich)",
+   "zusätzliche"
+  ],
+  [
+   "hear",
+   "Herr Koval, was ist passiert? – Ich wollte eine Kiste tragen und habe die nasse Stelle nicht gesehen. Jetzt tut mir das Knie weh. – Dann schreiben wir das gleich auf.",
+   [
+    "Er hat eine Kiste verloren.",
+    "Er ist bei der Arbeit gestürzt.",
+    "Er hat den Boden geputzt."
+   ],
+   "Er ist bei der Arbeit gestürzt."
+  ],
+  [
+   "gap",
+   "Der Betriebsrat, mit ___ ich gesprochen habe, war sehr freundlich.",
+   "dem"
+  ],
+  [
+   "rewrite",
+   "Wir haben wenig Personal. Trotzdem sind alle Kunden zufrieden. → Obwohl …",
+   "Obwohl wir wenig Personal haben, sind alle Kunden zufrieden."
+  ],
+  [
+   "gap",
+   "Wegen ___ Streiks fährt heute keine U-Bahn. (der)",
+   "des"
+  ],
+  [
+   "rewrite",
+   "Du hast mir nichts gesagt. Das war nicht gut. → Du hättest mir etwas …",
+   "Du hättest mir etwas sagen sollen."
+  ],
+  [
+   "gap",
+   "Ich habe vor, heute pünktlich nach Hause ___ . (gehen)",
+   "zu gehen"
+  ],
+  [
+   "speak",
+   "Könnten Sie bitte prüfen, ob die Stunden stimmen?"
+  ],
+  [
+   "speak",
+   "Heute kann ich leider nicht länger bleiben, aber morgen geht es."
+  ]
+ ]
+}

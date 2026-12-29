@@ -1,0 +1,1136 @@
+{
+ "id": "b1-37",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Die Prüfungen B1 und das Goethe/ÖSD-Zertifikat",
+ "dialogue": {
+  "titleDe": "Welche Prüfung passt zu mir?",
+  "lines": [
+   [
+    "Frau Berger",
+    "In vier Wochen ist unser Kurs zu Ende. Wer möchte danach eine Prüfung machen?"
+   ],
+   [
+    "Mateus",
+    "Ich! Im Herbst möchte ich eine Ausbildung anfangen, und die Firma verlangt B1."
+   ],
+   [
+    "Frau Berger",
+    "Hat die Firma auch gesagt, welches Zertifikat sie anerkennt?"
+   ],
+   [
+    "Mateus",
+    "Nein. Ich dachte, es gibt nur eine Prüfung."
+   ],
+   [
+    "Frau Berger",
+    "Es gibt mehrere. Rufen Sie dort am besten an, bevor Sie sich anmelden."
+   ],
+   [
+    "Priya",
+    "Ich habe schon gefragt. Bei mir ist beides möglich, Goethe oder telc."
+   ],
+   [
+    "Frau Berger",
+    "Und welcher Teil ist für Sie am schwersten?"
+   ],
+   [
+    "Priya",
+    "Das Hören. Vor dem Sprechen habe ich keine Angst mehr."
+   ],
+   [
+    "Frau Berger",
+    "Dann könnte Goethe gut für Sie sein. Dort gibt es vier Module. Wenn Ihnen im Hören Punkte fehlen, machen Sie nur dieses eine noch einmal."
+   ],
+   [
+    "Priya",
+    "Das klingt gut!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Er soll sich schnell anmelden.",
+     "Er soll mit der Firma sprechen.",
+     "Er soll noch einen Kurs machen."
+    ],
+    "answer": "Er soll mit der Firma sprechen."
+   },
+   {
+    "options": [
+     "Sie darf zwischen zwei Prüfungen wählen.",
+     "Sie muss zwei Prüfungen machen.",
+     "Sie braucht kein Zertifikat."
+    ],
+    "answer": "Sie darf zwischen zwei Prüfungen wählen."
+   },
+   {
+    "options": [
+     "Das Hören ist dort kürzer.",
+     "Es gibt dort keinen mündlichen Teil.",
+     "Man kann dort einen Teil allein wiederholen."
+    ],
+    "answer": "Man kann dort einen Teil allein wiederholen."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Aufbau",
+      "vier Module",
+      "schriftlicher und mündlicher Teil",
+      "Hören/Lesen, Schreiben, Sprechen"
+     ],
+     [
+      "schriftlich zusammen",
+      "165 Minuten",
+      "150 Minuten",
+      "100 Minuten"
+     ],
+     [
+      "Sprechen",
+      "etwa 15 Minuten zu zweit",
+      "etwa 15 Minuten zu zweit",
+      "etwa 16 Minuten zu zweit"
+     ],
+     [
+      "Vorbereitung auf das Sprechen",
+      "15 Minuten",
+      "20 Minuten",
+      "keine"
+     ],
+     [
+      "Das braucht man",
+      "60 von 100 Punkten in jedem Modul",
+      "135 von 225 Punkten schriftlich und 45 von 75 mündlich",
+      "B1 im Sprechen und in einem zweiten Teil, im dritten mindestens A2"
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Ich möchte mich für die Prüfung im Juni anmelden.",
+    "Welche Prüfung passt am besten zu mir?",
+    "Ich habe genug Punkte, also habe ich bestanden."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Er hat bestanden, weil er zusammen 190 Punkte hat.",
+      "Er hat den mündlichen Teil nicht bestanden.",
+      "Er hat beide Teile nicht bestanden."
+     ],
+     "answer": "Er hat den mündlichen Teil nicht bestanden."
+    },
+    {
+     "options": [
+      "Goethe/ÖSD",
+      "telc Deutsch B1",
+      "DTZ"
+     ],
+     "say": "Morgen ist meine mündliche Prüfung. Vorher bekomme ich 20 Minuten Zeit, um mich vorzubereiten.",
+     "answer": "telc Deutsch B1"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "die Niederlassungserlaubnis",
+      "normalerweise B1"
+     ],
+     [
+      "die Einbürgerung",
+      "normalerweise B1"
+     ],
+     [
+      "eine Berufsausbildung",
+      "oft B1, manchmal mehr"
+     ],
+     [
+      "die Anerkennung als Pflegefachfrau oder Pflegefachmann",
+      "normalerweise B2"
+     ],
+     [
+      "ein Studium auf Deutsch",
+      "mehr als B1"
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Welche Zertifikate erkennen Sie an?",
+    "Reicht für diese Ausbildung das Niveau B1?",
+    "Könnten Sie mir das bitte schriftlich geben?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Sie muss nur das Hören wiederholen.",
+      "Sie muss nichts tun, weil sie im Durchschnitt mehr als 60 Punkte hat.",
+      "Sie muss alle vier Module wiederholen."
+     ],
+     "answer": "Sie muss nur das Hören wiederholen."
+    },
+    {
+     "options": [
+      "Sie braucht noch einmal B1 von telc.",
+      "Sie braucht noch B2.",
+      "Sie braucht nur einen Lebenslauf."
+     ],
+     "answer": "Sie braucht noch B2."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Teil 1",
+      "ein Blog oder eine E-Mail",
+      "6-mal richtig oder falsch",
+      "10 Minuten"
+     ],
+     [
+      "Teil 2",
+      "zwei Texte aus der Zeitung",
+      "6-mal a, b oder c",
+      "20 Minuten"
+     ],
+     [
+      "Teil 3",
+      "Situationen und Anzeigen",
+      "7-mal die passende Anzeige",
+      "10 Minuten"
+     ],
+     [
+      "Teil 4",
+      "sieben Meinungen zu einem Thema",
+      "7-mal ja oder nein",
+      "15 Minuten"
+     ],
+     [
+      "Teil 5",
+      "Regeln, zum Beispiel eine Hausordnung",
+      "4-mal a, b oder c",
+      "10 Minuten"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Lesen Sie zuerst die Aufgaben und dann den Text.",
+    "In welchem Absatz steht etwas über die Kosten?",
+    "Diese Antwort kann man ausschließen.",
+    "Das steht so nicht im Text."
+   ],
+   "checks": [
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "„Eigentlich wollte ich den Zug nehmen, aber dann hat mich eine Kollegin im Auto mitgenommen.“\n\nDie Schreiberin ist mit dem Zug gefahren.",
+     "answer": "falsch"
+    },
+    {
+     "options": [
+      "den Mitarbeitern der Bibliothek.",
+      "der Stadt.",
+      "einer Besucherin."
+     ],
+     "show": "„Seit März kann man in der Bibliothek nicht nur Bücher, sondern auch Werkzeug leihen. Die Idee kam von einer Frau, die dort oft Bücher leiht und nur einmal im Jahr eine Leiter braucht. Die Stadt bezahlt die neuen Sachen.“\n\nDie Idee stammt von …",
+     "answer": "einer Besucherin."
+    },
+    {
+     "options": [
+      "nie über Nacht bleiben.",
+      "nach 22 Uhr nur mit Anmeldung bleiben.",
+      "sich auch am Tag anmelden."
+     ],
+     "show": "„Besucher sind im Wohnheim bis 22 Uhr willkommen. Wer länger bleiben möchte, muss bis spätestens 18 Uhr im Büro angemeldet werden.“\n\nBesucher dürfen …",
+     "answer": "nach 22 Uhr nur mit Anmeldung bleiben."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Tanzen für Anfänger, dienstags von 10 bis 11 Uhr",
+      ""
+     ],
+     [
+      "Großer Tanzabend für Paare, Eintritt 8 Euro",
+      ""
+     ],
+     [
+      "Neue Tanzgruppe ab 19 Uhr, man muss nichts können",
+      ""
+     ],
+     [
+      "Abendkurs für gute Tänzer, freitags um 20 Uhr",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Für eine Person gibt es keine passende Anzeige.",
+    "Sie hat nur am Wochenende Zeit.",
+    "Er ist gegen das Verbot, obwohl er selbst nicht raucht."
+   ],
+   "checks": [
+    {
+     "options": [
+      "ja",
+      "nein"
+     ],
+     "show": "Hanna: „Mich stört es auch, wenn am Nebentisch jemand laut telefoniert. Aber deshalb muss man doch nicht gleich alles verbieten!“",
+     "answer": "nein"
+    },
+    {
+     "options": [
+      "ja",
+      "nein"
+     ],
+     "show": "Bernd: „Neulich war ich in einem Lokal ohne Handys. Endlich redeten die Leute wieder miteinander! So eine Regel wünsche ich mir überall.“",
+     "answer": "ja"
+    },
+    {
+     "options": [
+      "Werkstatt Nord: Wir reparieren Ihr Rad schnell und günstig.",
+      "Fahrradkurs: Reparieren lernen an zwei Samstagen, 40 Euro.",
+      "Reparieren Sie Ihr Rad selbst! Wir zeigen Ihnen kostenlos, wie das geht."
+     ],
+     "answer": "Reparieren Sie Ihr Rad selbst! Wir zeigen Ihnen kostenlos, wie das geht."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Teil 1",
+      "fünf kurze Texte: Nachrichten am Telefon, Durchsagen, Radio",
+      "zweimal",
+      "5-mal richtig oder falsch, 5-mal a, b oder c"
+     ],
+     [
+      "Teil 2",
+      "ein Vortrag oder eine Führung",
+      "einmal",
+      "5-mal a, b oder c"
+     ],
+     [
+      "Teil 3",
+      "ein Gespräch zwischen Bekannten",
+      "einmal",
+      "7-mal richtig oder falsch"
+     ],
+     [
+      "Teil 4",
+      "eine Diskussion im Radio",
+      "zweimal",
+      "8-mal: Wer sagt was?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Den zweiten Text hören Sie nur einmal.",
+    "Achten Sie darauf, wer spricht.",
+    "Ich habe die Uhrzeit nicht verstanden."
+   ],
+   "checks": [
+    {
+     "options": [
+      "am Montag um neun Uhr kommen",
+      "in der Praxis anrufen",
+      "einen anderen Arzt suchen"
+     ],
+     "say": "Guten Tag, hier ist die Praxis Doktor Seidel. Ihr Termin am Montag um neun muss leider ausfallen, weil die Ärztin krank ist. Am Mittwoch um elf wäre noch etwas frei. Bitte rufen Sie kurz an, ob Ihnen das passt.",
+     "answer": "in der Praxis anrufen"
+    },
+    {
+     "options": [
+      "Räume, in denen Künstler arbeiten",
+      "eine Schuhfabrik",
+      "leere Wohnungen"
+     ],
+     "say": "Herzlich willkommen in unserer alten Fabrik! Bis 1985 wurden hier Schuhe hergestellt. Danach stand das Gebäude zehn Jahre leer, bis die Stadt es gekauft hat. Heute finden Sie im Erdgeschoss ein Café, und im ersten Stock arbeiten Künstler. Dort beginnen wir jetzt.",
+     "answer": "Räume, in denen Künstler arbeiten"
+    },
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Die Schwester war mit an der Ostsee.",
+     "say": "Na, wie war es an der Ostsee? – Schön! Eigentlich wollte ja meine Schwester mitkommen. Aber dann hat sie keinen Urlaub bekommen. – Und du bist trotzdem gefahren? – Ja, und weißt du was? Es hat mir richtig gutgetan.",
+     "answer": "falsch"
+    },
+    {
+     "options": [
+      "der Moderator",
+      "Frau Krause",
+      "Herr Demir"
+     ],
+     "show": "Für Berufstätige wäre es praktisch, wenn die Geschäfte sonntags öffnen würden.",
+     "say": "Guten Abend! Sollen Geschäfte auch sonntags öffnen? Frau Krause, Sie haben einen Buchladen. – Ja, und am Sonntag möchte ich bei meiner Familie sein. Meine Angestellten übrigens auch. – Herr Demir, was meinen Sie? – Ich arbeite die ganze Woche bis abends. Wann soll ich denn in Ruhe einkaufen, wenn nicht am Sonntag?",
+     "answer": "Herr Demir"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Aufgabe 1",
+      "eine E-Mail an einen Freund oder eine Freundin",
+      "etwa 80 Wörter",
+      "20 Minuten",
+      "40 Punkte"
+     ],
+     [
+      "Aufgabe 2",
+      "die eigene Meinung in einem Forum",
+      "etwa 80 Wörter",
+      "25 Minuten",
+      "40 Punkte"
+     ],
+     [
+      "Aufgabe 3",
+      "eine kurze, höfliche E-Mail",
+      "etwa 40 Wörter",
+      "15 Minuten",
+      "20 Punkte"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Vielen Dank für deine Einladung!",
+    "Ein Grund dafür ist, dass viele Menschen wenig Zeit haben.",
+    "Könnten wir einen neuen Termin vereinbaren?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "die Beschreibung",
+      "der Grund",
+      "der Vorschlag"
+     ],
+     "show": "„Hallo Nina, unser Ausflug war toll! Wir sind mit dem Schiff gefahren und haben in einem alten Hafen gegessen. Für mich war der Tag etwas Besonderes, weil ich zum ersten Mal am Meer war. Liebe Grüße, Tarek“",
+     "answer": "der Vorschlag"
+    },
+    {
+     "options": [
+      "Schick mir bitte schnell die Rechnung.",
+      "Könnten Sie mir die Rechnung bitte noch einmal schicken?",
+      "Könnten Sie mir deine Rechnung bitte noch einmal schicken?"
+     ],
+     "answer": "Könnten Sie mir die Rechnung bitte noch einmal schicken?"
+    },
+    {
+     "options": [
+      "Ich lese meiner Tochter jeden Abend vor, und sie möchte dabei selbst umblättern.",
+      "Im Forum steht, dass niemand mehr Bücher aus Papier braucht.",
+      "Über dieses Thema kann man viel schreiben."
+     ],
+     "answer": "Ich lese meiner Tochter jeden Abend vor, und sie möchte dabei selbst umblättern."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Teil 1",
+      "zusammen etwas planen",
+      "etwa 3 Minuten",
+      "28 Punkte"
+     ],
+     [
+      "Teil 2",
+      "ein Thema mit fünf Folien präsentieren",
+      "3 bis 4 Minuten",
+      "40 Punkte"
+     ],
+     [
+      "Teil 3",
+      "über die Präsentationen sprechen",
+      "etwa 2 Minuten",
+      "16 Punkte"
+     ],
+     [
+      "Aussprache",
+      "in allen drei Teilen",
+      "–",
+      "16 Punkte"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich möchte Ihnen heute mein Thema vorstellen.",
+    "Damit komme ich zum nächsten Punkt.",
+    "Mir hat gut gefallen, dass Sie von Ihrer Oma erzählt haben.",
+    "Dann machen wir es so."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ja.",
+      "Ich komme mit dem Bus.",
+      "Schön, aber die hat sie sicher schon. Wie wäre es mit einem Buch?"
+     ],
+     "answer": "Schön, aber die hat sie sicher schon. Wie wäre es mit einem Buch?"
+    },
+    {
+     "options": [
+      "Folie 2: eigene Erfahrung",
+      "Folie 4: Vor- und Nachteile",
+      "Folie 5: Schluss und Dank"
+     ],
+     "show": "Ein Vorteil ist, dass man beim Homeoffice keine Zeit im Stau verliert. Andererseits sieht man die Kollegen kaum.",
+     "answer": "Folie 4: Vor- und Nachteile"
+    },
+    {
+     "options": [
+      "Was kochen Sie, wenn Gäste kommen?",
+      "Von wem haben Sie kochen gelernt?",
+      "Wann ist die Prüfung zu Ende?"
+     ],
+     "answer": "Was kochen Sie, wenn Gäste kommen?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Woche 1",
+      ""
+     ],
+     [
+      "Woche 2",
+      ""
+     ],
+     [
+      "Woche 3",
+      ""
+     ],
+     [
+      "der Tag davor",
+      ""
+     ],
+     [
+      "der Tag der Prüfung",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Bitte zeigen Sie Ihren Ausweis.",
+    "Am schwersten fand ich den zweiten Teil.",
+    "Auf der Aufnahme höre ich, dass ich zu schnell spreche.",
+    "Ich wünsche Ihnen viel Erfolg!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich lese jeden Tag zwei Texte aus der Zeitung.",
+      "Ich lerne beide Module genau gleich viel.",
+      "Ich höre jeden Tag Texte und löse dazu Aufgaben."
+     ],
+     "answer": "Ich höre jeden Tag Texte und löse dazu Aufgaben."
+    },
+    {
+     "options": [
+      "Ich schreibe die vier Antworten auf den Antwortbogen.",
+      "Ich lese den letzten Text noch einmal.",
+      "Ich gebe das Aufgabenblatt ab und erkläre es der Aufsicht."
+     ],
+     "answer": "Ich schreibe die vier Antworten auf den Antwortbogen."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Ein Blog: Vier Wochen ohne Auto",
+   "de": "Hallo zusammen,\nviele von euch wollten wissen, wie mein Leben ohne Auto funktioniert. Also: Vor vier Wochen ging mein alter Wagen kaputt. Die Reparatur hätte mehr gekostet, als er noch wert war. Ich wollte sofort einen neuen kaufen, aber dann sagte mein Nachbar: „Probier es doch erst mal einen Monat lang ohne!“\nDie erste Woche war furchtbar. Zweimal habe ich den Bus verpasst, und einmal stand ich mit drei schweren Tüten im Regen. Inzwischen lasse ich mir die Getränke liefern und trage nur noch, was in meinen Rucksack passt.\nÜberrascht hat mich der Weg zur Arbeit. Mit dem Rad brauche ich zwar zehn Minuten länger als früher, dafür bin ich schon richtig wach, wenn ich im Büro ankomme.\nWas ich vermisse? Die Besuche bei meiner Schwester. Sie wohnt in einem Dorf, in das am Wochenende kein Bus fährt. Letzten Sonntag habe ich mir deshalb das Auto von meinem Nachbarn geliehen.\nUnd wie geht es weiter? Im Moment kaufe ich keinen neuen Wagen. Aber wenn der Winter kommt, denke ich noch einmal darüber nach.\nEure Katrin",
+   "checks": [
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Katrin hat ihr altes Auto verkauft, weil sie Geld brauchte.",
+     "answer": "falsch"
+    },
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Jemand anders hat Katrin vorgeschlagen, eine Zeit ohne Auto zu leben.",
+     "answer": "richtig"
+    },
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Katrin trägt heute alle Einkäufe selbst nach Hause.",
+     "answer": "falsch"
+    },
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Zur Arbeit fährt Katrin jetzt länger als mit dem Auto.",
+     "answer": "richtig"
+    },
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Ohne Auto ist es für Katrin schwierig, ihre Schwester zu sehen.",
+     "answer": "richtig"
+    },
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Katrin will nie wieder ein eigenes Auto haben.",
+     "answer": "falsch"
+    }
+   ]
+  },
+  {
+   "kind": "ad",
+   "titleDe": "Anzeigen: Freizeit in der Stadt",
+   "de": "a\nSingen macht glücklich! Unser Chor sucht neue Stimmen. Niemand muss Noten lesen oder ein Instrument spielen können. Mittwochs um 19.30 Uhr im Gemeindehaus.\n\nb\nSchwimmen für Erwachsene: In acht Stunden verlieren Sie die Angst vor dem Wasser. Kurs A montags um 9 Uhr, Kurs B samstags um 11 Uhr.\n\nc\nKochabend am Freitag: Wir bereiten zusammen ein Menü ohne Fleisch und Fisch zu. 25 Euro, Getränke inklusive. Bitte anmelden!\n\nd\nDie Stadt für kleine Entdecker: Führung für Familien, jeden Sonntag um 14 Uhr. Erwachsene 9 Euro, Kinder frei.",
+   "checks": [
+    {
+     "options": [
+      "Anzeige b",
+      "Anzeige c",
+      "Anzeige d",
+      "keine Anzeige"
+     ],
+     "show": "Thomas kann nicht schwimmen. Er arbeitet montags bis freitags den ganzen Tag.",
+     "answer": "Anzeige b"
+    },
+    {
+     "options": [
+      "Anzeige a",
+      "Anzeige c",
+      "Anzeige d",
+      "keine Anzeige"
+     ],
+     "show": "Frau Arslan möchte mit anderen Leuten Musik machen, hat aber nie ein Instrument gelernt.",
+     "answer": "Anzeige a"
+    },
+    {
+     "options": [
+      "Anzeige a",
+      "Anzeige b",
+      "Anzeige c",
+      "keine Anzeige"
+     ],
+     "show": "Ivana möchte lernen, wie man Fisch zubereitet.",
+     "answer": "keine Anzeige"
+    },
+    {
+     "options": [
+      "Anzeige a",
+      "Anzeige b",
+      "Anzeige d",
+      "keine Anzeige"
+     ],
+     "show": "Familie Petrov möchte am Sonntag etwas machen, das auch den Kindern gefällt.",
+     "answer": "Anzeige d"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Meiner Meinung nach es ist eine gute Idee.",
+   "Meiner Meinung nach ist es eine gute Idee."
+  ],
+  [
+   "Ich kann nicht kommen, weil ich bin krank.",
+   "Ich kann nicht kommen, weil ich krank bin."
+  ],
+  [
+   "Ich präsentiere Ihnen über das Thema Sport.",
+   "Ich präsentiere Ihnen das Thema Sport."
+  ],
+  [
+   "Ihre Präsentation war gut. Ich habe keine Frage.",
+   "Ihre Präsentation war gut. Mich würde interessieren, wie oft Sie trainieren."
+  ],
+  [
+   "Sehr geehrter Frau Müller, …",
+   "Sehr geehrte Frau Müller, …"
+  ],
+  [
+   "Ich habe die Prüfung durchgefallen.",
+   "Ich bin bei der Prüfung durchgefallen."
+  ],
+  [
+   "Ich habe das Modul nicht bestehen.",
+   "Ich habe das Modul nicht bestanden."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo Elena,\ngestern habe ich endlich die Prüfung gemacht! Um halb neun {0} wir unsere Ausweise zeigen, und die Handys waren verboten. Zuerst kam das Lesen. Für die Zeitungstexte habe ich zu lange gebraucht, {1} ich am Ende kaum noch Zeit für die Hausordnung hatte. Beim Hören musste ich mich stark konzentrieren, denn zwei der vier Teile hört man nur {2}.\nNachmittags war das Sprechen. Vorher hatte ich 15 Minuten, {3} mich vorzubereiten. Meine Partnerin war sehr nett. Nach meiner Präsentation sagte sie, {4} ihr das Beispiel aus Brasilien gut gefallen hat. Jetzt muss ich auf {5} Ergebnis warten.\nLiebe Grüße\nMateus",
+  "gaps": [
+   [
+    [
+     "durften",
+     "mussten",
+     "wollten"
+    ],
+    "mussten"
+   ],
+   [
+    [
+     "sodass",
+     "obwohl",
+     "damit"
+    ],
+    "sodass"
+   ],
+   [
+    [
+     "einmal",
+     "zweimal",
+     "immer"
+    ],
+    "einmal"
+   ],
+   [
+    [
+     "für",
+     "zum",
+     "um"
+    ],
+    "um"
+   ],
+   [
+    [
+     "ob",
+     "dass",
+     "was"
+    ],
+    "dass"
+   ],
+   [
+    [
+     "das",
+     "dem",
+     "der"
+    ],
+    "das"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 70,
+  "max": 95,
+  "starts": [
+   [
+    "Schreiben, Aufgabe 3: Ihr Vermieter, Herr Keller, möchte am Dienstag die Heizung kontrollieren lassen. Sie sind nicht zu Hause. Entschuldigen Sie sich und bitten Sie um einen anderen Termin. (etwa 40 Wörter)",
+    "Sehr geehrter Herr Keller,\nvielen Dank für Ihre Nachricht. Leider kann ich am Dienstag nicht zu Hause sein, weil ich arbeiten muss. Das tut mir leid. Könnte der Techniker am Mittwoch nach 16 Uhr oder am Freitag kommen?\nMit freundlichen Grüßen\nOleh Koval"
+   ],
+   [
+    "Schreiben, Aufgabe 2: Im Forum steht: „Ohne Handy kann man heute keinen Urlaub mehr machen.“ Was meinen Sie? (etwa 80 Wörter)",
+    "Ich sehe das anders. Meiner Meinung nach erholt man sich ohne Handy sogar besser. Ein Grund dafür ist, dass man nicht ständig an die Arbeit denkt. Letzten Sommer habe ich mein Handy am Strand verloren. Zuerst war ich nervös, aber nach zwei Tagen habe ich es nicht mehr vermisst. Ich habe Leute nach dem Weg gefragt und viel gelesen. Einerseits sind Karten und Tickets auf dem Handy praktisch, andererseits kann man alles vorher ausdrucken. Eine Woche ohne Handy sollte jeder einmal versuchen!"
+   ],
+   [
+    "Sprechen, Teil 1: „Wollen wir für das Kursfest einen Raum mieten?“",
+    "Das wäre schön, aber ein Raum kostet sicher viel. Wie wäre es, wenn wir im Park feiern?"
+   ],
+   [
+    "Sprechen, Teil 2, Folie 1. Thema: „Brauchen Kinder ein eigenes Handy?“",
+    "Guten Tag! Mein Thema heißt: Brauchen Kinder ein eigenes Handy? Zuerst erzähle ich von meiner Familie, dann von meinem Heimatland. Danach nenne ich Vor- und Nachteile und sage meine Meinung."
+   ],
+   [
+    "Sprechen, Teil 3: Ihr Partner hat über Homeoffice gesprochen. Er arbeitet zwei Tage pro Woche zu Hause.",
+    "Vielen Dank! Interessant fand ich, dass Sie zu Hause weniger Pausen machen. Mich würde interessieren, wie Ihre Kinder das finden."
+   ]
+  ],
+  "model": "Hallo Rafael,\nwie geht es dir? Seit zwei Wochen arbeite ich nun in einem Hotel. Am ersten Tag war ich sehr nervös, aber eine Kollegin hat mir alles gezeigt, und mittags haben wir zusammen gegessen. Besonders gut gefällt mir, dass ich viel mit Gästen sprechen muss, denn so lerne ich schnell Deutsch. Nur an das frühe Aufstehen habe ich mich noch nicht gewöhnt!\nIch würde dir gern mehr erzählen. Wie wäre es, wenn wir am Sonntag zusammen frühstücken? Ab zehn Uhr hätte ich Zeit.\nLiebe Grüße\nSelin"
+ },
+ "words": [
+  [
+   "das Modul",
+   "noun",
+   "Das erste Modul dauert 65 Minuten.",
+   "die Module",
+   ""
+  ],
+  [
+   "das Niveau",
+   "noun",
+   "Für diese Stelle braucht man das Niveau B1.",
+   "die Niveaus",
+   ""
+  ],
+  [
+   "der Modelltest",
+   "noun",
+   "Im Internet gibt es einen kostenlosen Modelltest.",
+   "die Modelltests",
+   ""
+  ],
+  [
+   "die Bewertung",
+   "noun",
+   "Bei der Bewertung zählt auch die Aussprache.",
+   "die Bewertungen",
+   ""
+  ],
+  [
+   "zuordnen",
+   "verb",
+   "Ordnen Sie jeder Person eine Anzeige zu.",
+   "",
+   "+ Dativ + Akkusativ; hat zugeordnet"
+  ],
+  [
+   "ausschließen",
+   "verb",
+   "Zwei Antworten kann ich sofort ausschließen.",
+   "",
+   "schließt aus, schloss aus, hat ausgeschlossen"
+  ],
+  [
+   "festhalten",
+   "verb",
+   "Halten Sie das Wichtigste in Stichwörtern fest.",
+   "",
+   "hält fest, hielt fest, hat festgehalten"
+  ],
+  [
+   "aufnehmen",
+   "verb",
+   "Nimm deinen Vortrag mit dem Handy auf und hör ihn dir an!",
+   "",
+   "nimmt auf, nahm auf, hat aufgenommen"
+  ],
+  [
+   "begrenzt",
+   "adjective",
+   "Die Zahl der Plätze ist begrenzt.",
+   "",
+   ""
+  ],
+  [
+   "durchstreichen",
+   "verb",
+   "Streichen Sie falsche Wörter einfach durch.",
+   "",
+   "strich durch, hat durchgestrichen"
+  ],
+  [
+   "die Aufsicht",
+   "noun",
+   "Die Aufsicht sagt, wann die Zeit vorbei ist.",
+   "die Aufsichten",
+   ""
+  ]
+ ],
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "Lesen, Teil 3",
+     "Anzeigen und Personen"
+    ],
+    [
+     "Lesen, Teil 5",
+     "Regeln in einem Haus oder einer Schule"
+    ],
+    [
+     "Hören, Teil 2",
+     "eine Führung"
+    ],
+    [
+     "Hören, Teil 4",
+     "eine Diskussion im Radio"
+    ],
+    [
+     "Schreiben, Aufgabe 2",
+     "ein Beitrag in einem Forum"
+    ]
+   ]
+  ],
+  [
+   "match",
+   [
+    [
+     "nur mit Anmeldung",
+     "Man muss vorher Bescheid geben."
+    ],
+    [
+     "ab 16 Jahren",
+     "Kinder dürfen nicht mitmachen."
+    ],
+    [
+     "fällt aus",
+     "Es findet nicht statt."
+    ],
+    [
+     "kostenlos",
+     "Man bezahlt nichts."
+    ],
+    [
+     "begrenzte Plätze",
+     "Nicht alle können mitmachen."
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Die Person ist zu spät am Bahnhof gewesen.",
+    "Die Person ist mit einem anderen Zug gefahren.",
+    "Die Person hat den Zug noch bekommen."
+   ],
+   "Die Person hat den Zug noch bekommen."
+  ],
+  [
+   "hear",
+   "Hier ist die Werkstatt Lehmann. Ihr Wagen ist leider erst am Donnerstag fertig, nicht wie besprochen am Mittwoch. Dafür wird die Reparatur billiger, als wir dachten.",
+   [
+    "Die Reparatur kostet weniger.",
+    "Die Reparatur dauert nicht so lange.",
+    "Das Auto kann nicht repariert werden."
+   ],
+   "Die Reparatur kostet weniger."
+  ],
+  [
+   "choice",
+   [
+    "darf man nie etwas kochen.",
+    "muss man sein Geschirr selbst abwaschen.",
+    "kann man jeden Abend bis Mitternacht bleiben."
+   ],
+   "muss man sein Geschirr selbst abwaschen."
+  ],
+  [
+   "gap",
+   "Ordnen Sie die Überschriften den Texten ___ !",
+   "zu"
+  ],
+  [
+   "gap",
+   "Der Vortrag wurde mit dem Handy ___ . (aufnehmen)",
+   "aufgenommen"
+  ],
+  [
+   "gap",
+   "Die Antwort a können wir ___ , denn davon steht nichts im Text.",
+   "ausschließen"
+  ],
+  [
+   "hear",
+   "Und, wie findest du die neue Wohnung? – Na ja, sie ist hell, und die Lage ist super. Nur die Straßenbahn höre ich die ganze Nacht. – Das wird schon, daran gewöhnst du dich.",
+   [
+    "Die Wohnung ist zu dunkel.",
+    "Die Wohnung ist zu weit weg.",
+    "In der Wohnung ist es zu laut."
+   ],
+   "In der Wohnung ist es zu laut."
+  ],
+  [
+   "hear",
+   "Heute geht es um Hausaufgaben. Frau Lang, Sie sind Lehrerin. Brauchen wir sie noch? – Unbedingt, denn beim Üben wird man sicher. – Herr Osman, Sie sehen das anders? – Ja. Meine Tochter sitzt bis abends am Schreibtisch. Wann soll sie da noch Freunde treffen?",
+   [
+    "der Moderator",
+    "Frau Lang",
+    "Herr Osman"
+   ],
+   "Herr Osman"
+  ],
+  [
+   "choice",
+   [
+    "ja",
+    "nein",
+    "Das steht nicht im Text."
+   ],
+   "nein"
+  ],
+  [
+   "gap",
+   "Vielen Dank ___ Ihr Verständnis.",
+   "für"
+  ],
+  [
+   "rewrite",
+   "Am Montag bin ich leider nicht da. Ich habe einen Termin beim Arzt. → Am Montag bin ich leider nicht da, weil …",
+   "Am Montag bin ich leider nicht da, weil ich einen Termin beim Arzt habe."
+  ],
+  [
+   "rewrite",
+   "Treffen wir uns am Samstag im Café? → Wie wäre es, wenn …",
+   "Wie wäre es, wenn wir uns am Samstag im Café treffen?"
+  ],
+  [
+   "order",
+   "Es tut mir leid, dass du nicht dabei sein konntest"
+  ],
+  [
+   "order",
+   "Meiner Meinung nach sollte das jeder selbst entscheiden"
+  ],
+  [
+   "choice",
+   [
+    "Im Forum steht etwas über Autos in der Stadt.",
+    "Seit unsere Straße für Autos gesperrt ist, spielen meine Kinder wieder draußen.",
+    "Autos haben vier Räder und brauchen Benzin."
+   ],
+   "Seit unsere Straße für Autos gesperrt ist, spielen meine Kinder wieder draußen."
+  ],
+  [
+   "listen",
+   "Zuerst erzähle ich von meinen eigenen Erfahrungen.",
+   "Zuerst erzähle ich von meinen eigenen ___ .",
+   "Erfahrungen"
+  ],
+  [
+   "gap",
+   "Ein großer ___ ist, dass man viel Geld spart. (nicht der Nachteil)",
+   "Vorteil"
+  ],
+  [
+   "gap",
+   "Damit komme ich ___ letzten Punkt.",
+   "zum"
+  ],
+  [
+   "match",
+   [
+    [
+     "Folie 1",
+     "Ich spreche heute über das Leben auf dem Land."
+    ],
+    [
+     "Folie 2",
+     "Als Kind habe ich in einem kleinen Dorf gewohnt."
+    ],
+    [
+     "Folie 3",
+     "In meinem Heimatland ziehen viele junge Leute weg."
+    ],
+    [
+     "Folie 4",
+     "Ein Nachteil ist, dass man ein Auto braucht."
+    ],
+    [
+     "Folie 5",
+     "Vielen Dank, dass Sie mir zugehört haben!"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Danke, das war gut.",
+    "Ich mag das Thema Sport leider gar nicht.",
+    "Danke! Neu war für mich, dass Yoga gegen Kopfschmerzen hilft."
+   ],
+   "Danke! Neu war für mich, dass Yoga gegen Kopfschmerzen hilft."
+  ],
+  [
+   "rewrite",
+   "Wie lange trainieren Sie schon? → Mich würde interessieren, …",
+   "Mich würde interessieren, wie lange Sie schon trainieren."
+  ],
+  [
+   "order",
+   "Das ist eine gute Idee, aber wer bezahlt das Essen"
+  ],
+  [
+   "hear",
+   "Wir stehen hier vor dem alten Rathaus. Leider können wir heute nicht hinein, weil gerade eine Hochzeit gefeiert wird. Deshalb gehen wir zuerst zum Hafen und kommen in einer Stunde wieder her.",
+   [
+    "Das Rathaus wird repariert.",
+    "Im Rathaus ist gerade ein Fest.",
+    "Das Rathaus ist nur vormittags geöffnet."
+   ],
+   "Im Rathaus ist gerade ein Fest."
+  ],
+  [
+   "gap",
+   "Mit 58 Punkten hat Igor das Modul leider nicht ___ . (bestehen)",
+   "bestanden"
+  ],
+  [
+   "gap",
+   "Alle Antworten müssen am Ende auf den Antwortbogen ___ werden. (schreiben)",
+   "geschrieben"
+  ],
+  [
+   "rewrite",
+   "Man darf hier kein Wörterbuch benutzen. → Hier darf kein Wörterbuch …",
+   "Hier darf kein Wörterbuch benutzt werden."
+  ],
+  [
+   "gap",
+   "Nachdem ich den Text geschrieben ___ , kontrollierte ich alle Verben.",
+   "hatte"
+  ],
+  [
+   "gap",
+   "Das ist der Teil, vor ___ ich am meisten Angst habe.",
+   "dem"
+  ],
+  [
+   "gap",
+   "Je öfter ich mit der Uhr übe, ___ ruhiger werde ich.",
+   "desto"
+  ],
+  [
+   "speak",
+   "Mich würde interessieren, wie das in Ihrem Heimatland ist."
+  ],
+  [
+   "speak",
+   "Gute Idee, aber wie wäre es, wenn wir später anfangen?"
+  ]
+ ],
+ "also": {
+  "8": [
+   "streichen",
+   "durchstreichen"
+  ],
+  "14": [
+   "Wie wäre es, wenn wir uns am Samstag im Café treffen würden"
+  ],
+  "16": [
+   "Meiner Meinung nach sollte jeder das selbst entscheiden"
+  ],
+  "31": [
+   "umso"
+  ]
+ }
+}

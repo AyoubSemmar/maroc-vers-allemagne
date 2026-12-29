@@ -1,0 +1,1244 @@
+{
+ "id": "b1-28",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Post vom Amt: Bescheid, Frist, Widerspruch",
+ "dialogue": {
+  "titleDe": "Am Schalter der Ausländerbehörde",
+  "lines": [
+   [
+    "Frau Arslan",
+    "Guten Morgen, Frau Nair. Was kann ich für Sie tun?"
+   ],
+   [
+    "Priya",
+    "Guten Morgen! Mein Aufenthaltstitel gilt nur noch bis zum 20. August, und ich möchte ihn verlängern lassen."
+   ],
+   [
+    "Frau Arslan",
+    "Gut, dass Sie so früh kommen. Haben Sie das Formular und einen gültigen Pass dabei?"
+   ],
+   [
+    "Priya",
+    "Das Formular ja. Aber mein Fall ist etwas kompliziert: Mein Pass ist bald nicht mehr gültig, und der neue kommt erst in acht Wochen."
+   ],
+   [
+    "Frau Arslan",
+    "Haben Sie einen Beleg vom Konsulat?"
+   ],
+   [
+    "Priya",
+    "Ja, hier ist die Bestätigung. Reicht das aus?"
+   ],
+   [
+    "Frau Arslan",
+    "Für heute ja. Den neuen Pass reichen Sie dann bitte nach. Bis dahin bekommen Sie von uns eine Fiktionsbescheinigung."
+   ],
+   [
+    "Priya",
+    "Entschuldigung, dieses Wort kenne ich nicht. Könnten Sie mir das bitte einfacher erklären?"
+   ],
+   [
+    "Frau Arslan",
+    "Natürlich. Das ist ein Papier, auf dem steht: Ihr alter Aufenthaltstitel gilt weiter, bis wir entschieden haben."
+   ],
+   [
+    "Priya",
+    "Danke, jetzt ist es klar. Und können Sie mir bitte aufschreiben, was genau noch fehlt?"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Sie hat das Formular zu Hause vergessen.",
+     "Sie hat ihren neuen Pass noch nicht.",
+     "Sie ist zu spät zum Amt gekommen."
+    ],
+    "answer": "Sie hat ihren neuen Pass noch nicht."
+   },
+   {
+    "options": [
+     "ein Papier, mit dem ihr alter Aufenthaltstitel weiter gilt",
+     "eine Bestätigung, dass ihr neuer Pass fertig ist",
+     "einen neuen Aufenthaltstitel für ein weiteres Jahr"
+    ],
+    "answer": "ein Papier, mit dem ihr alter Aufenthaltstitel weiter gilt"
+   },
+   {
+    "options": [
+     "Sie tut so, als ob sie es versteht.",
+     "Sie bittet um einen neuen Termin.",
+     "Sie bittet um eine einfache Erklärung."
+    ],
+    "answer": "Sie bittet um eine einfache Erklärung."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "das Bürgeramt",
+      "den Wohnsitz anmelden, einen Ausweis abholen",
+      ""
+     ],
+     [
+      "die Ausländerbehörde",
+      "den Aufenthaltstitel verlängern",
+      ""
+     ],
+     [
+      "die Agentur für Arbeit",
+      "sich arbeitslos melden",
+      ""
+     ],
+     [
+      "das Jobcenter",
+      "Geld zum Leben beantragen",
+      ""
+     ],
+     [
+      "die Familienkasse",
+      "Kindergeld beantragen",
+      ""
+     ],
+     [
+      "das Standesamt",
+      "heiraten, eine Geburtsurkunde bekommen",
+      ""
+     ],
+     [
+      "das Konsulat",
+      "einen neuen Pass beantragen",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Nach der Geburt braucht das Kind eine Geburtsurkunde vom Standesamt.",
+    "Ich habe einen Termin beim Jobcenter, weil mein Lohn nicht ausreicht.",
+    "Für diese Frage ist die Verwaltung im Rathaus zuständig."
+   ],
+   "checks": [
+    {
+     "show": "Samuels Firma hat geschlossen. Er hat ab nächstem Monat keine Arbeit mehr.",
+     "options": [
+      "bei der Familienkasse",
+      "beim Standesamt",
+      "bei der Agentur für Arbeit"
+     ],
+     "answer": "bei der Agentur für Arbeit"
+    },
+    {
+     "say": "Guten Tag, meine Freundin und ich möchten im September heiraten. Welche Dokumente brauchen wir dafür?",
+     "options": [
+      "bei der Familienkasse",
+      "beim Standesamt",
+      "bei der Ausländerbehörde"
+     ],
+     "answer": "beim Standesamt"
+    },
+    {
+     "show": "Nach dem Umzug muss man den neuen ___ anmelden.",
+     "options": [
+      "Wohnsitz",
+      "Stempel",
+      "Beleg"
+     ],
+     "answer": "Wohnsitz"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Folgende Unterlagen sind bis zum 5. Mai einzureichen.",
+      "Ich muss diese Papiere bis zum 5. Mai schicken oder bringen."
+     ],
+     [
+      "Wir fordern Sie auf, einen Nachweis vorzulegen.",
+      "Ich soll mit einem Papier zeigen, dass es stimmt."
+     ],
+     [
+      "Nach Prüfung Ihrer Angaben …",
+      "Wir haben geprüft, was Sie geschrieben haben."
+     ],
+     [
+      "Ihr Antrag wurde bewilligt.",
+      "Die Antwort ist ja."
+     ],
+     [
+      "Ihr Antrag wird abgelehnt.",
+      "Die Antwort ist nein."
+     ],
+     [
+      "Andernfalls kann keine Entscheidung getroffen werden.",
+      "Wenn Sie nicht antworten, können wir nicht entscheiden."
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Das Formular ist vollständig auszufüllen.",
+    "Hier steht nicht, was passiert, wenn man die Frist versäumt.",
+    "Nach Eingang aller Unterlagen bekommen Sie den Bescheid."
+   ],
+   "checks": [
+    {
+     "show": "„Der Vertrag ist von beiden Seiten zu unterschreiben.“",
+     "options": [
+      "Beide müssen unterschreiben.",
+      "Beide haben schon unterschrieben.",
+      "Beide möchten unterschreiben."
+     ],
+     "answer": "Beide müssen unterschreiben."
+    },
+    {
+     "show": "„Wir bitten um Angabe Ihrer Telefonnummer.“",
+     "options": [
+      "Rufen Sie uns bitte an!",
+      "Wir haben Ihre Nummer schon.",
+      "Schreiben Sie uns Ihre Nummer!"
+     ],
+     "answer": "Schreiben Sie uns Ihre Nummer!"
+    },
+    {
+     "show": "„Falls die Unterlagen nicht bis zum 14. Juni vorliegen, wird nach Aktenlage entschieden.“",
+     "options": [
+      "Dann wartet das Amt noch einen Monat.",
+      "Dann entscheidet das Amt ohne meine Papiere.",
+      "Dann bekomme ich automatisch, was ich will."
+     ],
+     "answer": "Dann entscheidet das Amt ohne meine Papiere."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Anbei schicke ich Ihnen eine Kopie meines Mietvertrags."
+     ],
+     [
+      "",
+      "Die Bestätigung meiner Schule fehlt leider noch."
+     ],
+     [
+      "",
+      "Ich reiche sie nach, sobald ich sie bekomme."
+     ],
+     [
+      "",
+      "Falls Sie weitere Angaben brauchen, melden Sie sich bitte."
+     ],
+     [
+      "",
+      "Bitte bestätigen Sie mir kurz, dass alles angekommen ist."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich lege dem Antrag zwei Belege bei.",
+    "Meine Personalien haben sich nicht geändert, nur die Adresse.",
+    "Das Dokument muss noch übersetzt werden."
+   ],
+   "checks": [
+    {
+     "show": "Die Frist endet am Freitag. Eine von vier Unterlagen kommt erst nächste Woche.",
+     "options": [
+      "Ich warte, bis ich alle vier Unterlagen zusammen habe.",
+      "Ich schicke drei Unterlagen und erkläre, wann die vierte kommt.",
+      "Ich schicke drei Unterlagen und hoffe, dass niemand etwas merkt."
+     ],
+     "answer": "Ich schicke drei Unterlagen und erkläre, wann die vierte kommt."
+    },
+    {
+     "show": "Den Nachweis der Schule ___ ich nächste Woche nach.",
+     "options": [
+      "gebe",
+      "schreibe",
+      "reiche"
+     ],
+     "answer": "reiche"
+    },
+    {
+     "options": [
+      "Bitte bestätigen Sie mir, dass Sie den Antrag bekommen haben.",
+      "Bitte bestätigen Sie mir, dass Sie haben den Antrag bekommen.",
+      "Bitte bestätigen Sie mir, ob Sie bekommen den Antrag haben."
+     ],
+     "answer": "Bitte bestätigen Sie mir, dass Sie den Antrag bekommen haben."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Es geht um meinen Antrag vom 3. Mai."
+     ],
+     [
+      "",
+      "Können Sie mir das bitte mit einfachen Worten erklären?"
+     ],
+     [
+      "",
+      "Habe ich Sie richtig verstanden, dass ich noch ein Foto brauche?"
+     ],
+     [
+      "",
+      "Gibt es bei Ihnen eine Dolmetscherin für Arabisch?"
+     ],
+     [
+      "",
+      "Darf ich zum Termin jemanden mitbringen?"
+     ],
+     [
+      "",
+      "Können Sie mir das bitte schriftlich geben?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Hiermit gebe ich meinem Bruder Karim Naji die Vollmacht, meinen Ausweis abzuholen.",
+    "Ich weiß nicht, ob ich alle Voraussetzungen erfülle.",
+    "Könnten Sie bitte klären, warum meine Akte nicht da ist?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Können Sie mir sagen, wie lange dauert das?",
+      "Können Sie mir sagen, wie lange das dauert?",
+      "Können Sie mir sagen, ob lange das dauert?"
+     ],
+     "answer": "Können Sie mir sagen, wie lange das dauert?"
+    },
+    {
+     "say": "Ihr neuer Ausweis ist da. Sie können ihn ab Montag abholen. Wenn Ihre Frau das für Sie machen soll, geben Sie ihr bitte eine Vollmacht mit.",
+     "options": [
+      "Seine Frau braucht ein Papier von ihm.",
+      "Seine Frau darf den Ausweis nicht holen.",
+      "Der Ausweis wird nach Hause geschickt."
+     ],
+     "answer": "Seine Frau braucht ein Papier von ihm."
+    },
+    {
+     "show": "Sie haben am Schalter nur die Hälfte verstanden.",
+     "options": [
+      "„Ja, ja, alles klar. Vielen Dank und auf Wiedersehen!“",
+      "„Sie sprechen zu schnell. So kann man das nicht verstehen!“",
+      "„Habe ich Sie richtig verstanden, dass ich am Montag wiederkommen soll?“"
+     ],
+     "answer": "„Habe ich Sie richtig verstanden, dass ich am Montag wiederkommen soll?“"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Die Frist endet am 14. Juni.",
+      ""
+     ],
+     [
+      "Ich bitte um eine Verlängerung der Frist bis zum 28. Juni.",
+      ""
+     ],
+     [
+      "Der Grund ist, dass mein Vermieter noch im Urlaub ist.",
+      ""
+     ],
+     [
+      "Bitte bestätigen Sie mir die neue Frist schriftlich.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Obwohl ich rechtzeitig geschrieben habe, ist noch keine Antwort da.",
+    "Wie lange gilt mein Visum noch?",
+    "In Ausnahmefällen kann die Frist verlängert werden."
+   ],
+   "checks": [
+    {
+     "show": "„Ihre Antwort muss bis zum 9. April bei uns sein.“",
+     "options": [
+      "Ich soll den Brief am 9. April zur Post bringen.",
+      "Ich soll erst nach dem 9. April antworten.",
+      "Der Brief soll spätestens am 9. April ankommen."
+     ],
+     "answer": "Der Brief soll spätestens am 9. April ankommen."
+    },
+    {
+     "show": "Ich bitte ___ eine Verlängerung der Frist.",
+     "options": [
+      "für",
+      "um",
+      "nach"
+     ],
+     "answer": "um"
+    },
+    {
+     "show": "Ihr Aufenthaltstitel gilt bis zum 30. September. Heute ist der 2. Juni.",
+     "options": [
+      "Ich kümmere mich jetzt schon um einen Termin.",
+      "Ich gehe am 30. September ohne Termin hin.",
+      "Ich warte auf einen Brief vom Amt."
+     ],
+     "answer": "Ich kümmere mich jetzt schon um einen Termin."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Gegen den Bescheid vom 3. Mai lege ich Widerspruch ein."
+     ],
+     [
+      "",
+      "Die Begründung reiche ich nach."
+     ],
+     [
+      "",
+      "Mit der Entscheidung bin ich nicht einverstanden, weil …"
+     ],
+     [
+      "",
+      "Ich bitte Sie, meinen Antrag noch einmal zu prüfen."
+     ],
+     [
+      "",
+      "Bitte bestätigen Sie mir, dass mein Brief angekommen ist."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ihr Antrag wurde genehmigt. Der Bescheid ist zwei Jahre gültig.",
+    "Sie hat keinen Anspruch auf dieses Geld, weil sie zu viel verdient.",
+    "Bevor ich etwas unterschreibe, gehe ich zur Beratung."
+   ],
+   "checks": [
+    {
+     "show": "„Leider können wir Ihrem Antrag nicht entsprechen.“",
+     "options": [
+      "Die Antwort ist nein.",
+      "Die Antwort ist ja.",
+      "Das Amt hat noch nicht entschieden."
+     ],
+     "answer": "Die Antwort ist nein."
+    },
+    {
+     "show": "Gegen den Bescheid ___ ich Widerspruch ein.",
+     "options": [
+      "reiche",
+      "stelle",
+      "lege"
+     ],
+     "answer": "lege"
+    },
+    {
+     "show": "Die Begründung schicke ich so schnell wie möglich, aber der Widerspruch muss jetzt schon weg.",
+     "options": [
+      "Er ist mit dem Bescheid zufrieden.",
+      "Er will die Frist nicht versäumen.",
+      "Er hat keine Gründe gegen den Bescheid."
+     ],
+     "answer": "Er will die Frist nicht versäumen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Aufenthaltstitel",
+      "Auf-ent-halts-ti-tel"
+     ],
+     [
+      "die Meldebescheinigung",
+      "Mel-de-be-schei-ni-gung"
+     ],
+     [
+      "das Aktenzeichen",
+      "Ak-ten-zei-chen"
+     ],
+     [
+      "die Geburtsurkunde",
+      "Ge-burts-ur-kun-de"
+     ],
+     [
+      "die Staatsangehörigkeit",
+      "Staats-an-ge-hö-rig-keit"
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Mein Name ist Nair: N wie Nordpol, A wie Anton, I wie Ida, R wie Richard.",
+    "Das Aktenzeichen ist 318 Strich 507.",
+    "Können Sie die Nummer bitte noch einmal langsam sagen?"
+   ],
+   "checks": [
+    {
+     "say": "Das Aktenzeichen ist vier, sieben, Schrägstrich, zwo, null, neun.",
+     "options": [
+      "47/309",
+      "47/209",
+      "74/209"
+     ],
+     "answer": "47/209"
+    },
+    {
+     "say": "Ich buchstabiere: B wie Berta, O wie Otto, H wie Heinrich, M wie Martha.",
+     "options": [
+      "Pohm",
+      "Bohn",
+      "Bohm"
+     ],
+     "answer": "Bohm"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "mail",
+   "titleDe": "Ein Brief vom Jobcenter",
+   "de": "Jobcenter Neustadt\nAktenzeichen: 318-5072\nNeustadt, 3. Mai 2027\n\nIhr Antrag vom 19. April\n\nSehr geehrter Herr Costa,\nwir haben Ihren Antrag bekommen. Für eine Entscheidung reichen Ihre Angaben jedoch noch nicht aus. Folgende Unterlagen sind bis zum 21. Mai 2027 einzureichen:\n1. eine Kopie Ihres Mietvertrags\n2. Belege über Ihren Lohn in den letzten drei Monaten\n3. ein Nachweis Ihrer Krankenkasse\nBitte schicken Sie uns keine Originale, da die Papiere nicht zurückgegeben werden. Geben Sie auf jeder Kopie Ihr Aktenzeichen an. Die Unterlagen können online hochgeladen, mit der Post geschickt oder an der Information abgegeben werden.\nAußerdem fehlt auf Seite 4 Ihres Antrags die Angabe, seit wann Ihre Schwester bei Ihnen wohnt. Bitte teilen Sie uns das Datum mit.\nFalls Sie die Frist aus einem wichtigen Grund nicht einhalten können, melden Sie sich bitte vor dem 21. Mai bei uns. In diesem Fall kann die Frist einmal verlängert werden. Wenn wir bis dahin nichts von Ihnen hören, kann Ihr Antrag ganz oder zum Teil abgelehnt werden.\nMit freundlichen Grüßen\nIm Auftrag\nS. Lindholm",
+   "checks": [
+    {
+     "options": [
+      "Das Amt kann noch nicht entscheiden, weil etwas fehlt.",
+      "Das Amt hat den Antrag schon abgelehnt.",
+      "Das Amt bezahlt, sobald der Mietvertrag da ist."
+     ],
+     "answer": "Das Amt kann noch nicht entscheiden, weil etwas fehlt."
+    },
+    {
+     "options": [
+      "Originale, die er später zurückbekommt",
+      "Kopien, auf denen seine Nummer steht",
+      "Kopien, die er persönlich bringen muss"
+     ],
+     "answer": "Kopien, auf denen seine Nummer steht"
+    },
+    {
+     "options": [
+      "das Datum, an dem seine Schwester eingezogen ist",
+      "den Namen und die Adresse seiner Schwester",
+      "den Lohn, den seine Schwester bekommt"
+     ],
+     "answer": "das Datum, an dem seine Schwester eingezogen ist"
+    },
+    {
+     "show": "Daniel bekommt einen der Belege erst am 25. Mai.",
+     "options": [
+      "Er soll einen ganz neuen Antrag stellen.",
+      "Er soll den Beleg am 25. Mai einfach schicken.",
+      "Er soll das vor dem 21. Mai mitteilen."
+     ],
+     "answer": "Er soll das vor dem 21. Mai mitteilen."
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Am Ende eines Bescheids",
+   "de": "Ihre Rechte: Gegen diesen Bescheid können Sie innerhalb eines Monats, nachdem Sie ihn bekommen haben, Widerspruch einlegen. Der Widerspruch ist schriftlich und mit Unterschrift beim Jobcenter Neustadt, Am Markt 1, einzulegen. Sie können ihn auch persönlich im Jobcenter aufschreiben lassen. Eine einfache E-Mail reicht nicht aus.",
+   "checks": [
+    {
+     "show": "Man muss selbst schreiben können, um Widerspruch einzulegen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "show": "Der Monat beginnt, wenn der Brief bei mir ist.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich bitte für einen Termin.",
+   "Ich bitte um einen Termin."
+  ],
+  [
+   "Können Sie mir sagen, wo ist Zimmer 12?",
+   "Können Sie mir sagen, wo Zimmer 12 ist?"
+  ],
+  [
+   "Ich möchte wissen, wenn das ausreicht.",
+   "Ich möchte wissen, ob das ausreicht."
+  ],
+  [
+   "Mein Antrag hat abgelehnt.",
+   "Mein Antrag wurde abgelehnt."
+  ],
+  [
+   "Ich habe Anspruch für Kindergeld.",
+   "Ich habe Anspruch auf Kindergeld."
+  ],
+  [
+   "Ich gehe zum Amt, um verlängern mein Visum.",
+   "Ich gehe zum Amt, um mein Visum zu verlängern."
+  ],
+  [
+   "Die Frist ist bis 14. Juni verlängern.",
+   "Die Frist wird bis zum 14. Juni verlängert."
+  ]
+ ],
+ "cloze": {
+  "text": "Aktenzeichen: 318-5072\nSehr geehrte Frau Lindholm,\nich habe Ihren Brief vom 3. Mai bekommen, in {0} Sie mich um drei Unterlagen bitten. Anbei schicke ich Ihnen die Kopie {1} Mietvertrags und die Belege über meinen Lohn. Der Nachweis der Krankenkasse fehlt leider noch, {2} die Mitarbeiterin dort erst am 24. Mai wieder im Büro ist. Meine Schwester wohnt {3} dem 1. Februar bei mir. Ich hatte vergessen, das Datum {4}.\nIch bitte Sie deshalb {5} eine Verlängerung der Frist bis zum 4. Juni. Ich möchte gern wissen, {6} das möglich ist. Vielen Dank für Ihre Mühe!\nMit freundlichen Grüßen\nDaniel Costa",
+  "gaps": [
+   [
+    [
+     "den",
+     "der",
+     "dem"
+    ],
+    "dem"
+   ],
+   [
+    [
+     "meinem",
+     "meines",
+     "meinen"
+    ],
+    "meines"
+   ],
+   [
+    [
+     "da",
+     "damit",
+     "deshalb"
+    ],
+    "da"
+   ],
+   [
+    [
+     "seit",
+     "vor",
+     "bis"
+    ],
+    "seit"
+   ],
+   [
+    [
+     "angeben",
+     "zu angeben",
+     "anzugeben"
+    ],
+    "anzugeben"
+   ],
+   [
+    [
+     "für",
+     "um",
+     "auf"
+    ],
+    "um"
+   ],
+   [
+    [
+     "dass",
+     "ob",
+     "wenn"
+    ],
+    "ob"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 75,
+  "max": 115,
+  "starts": [
+   [
+    "Am Schalter: Sie verstehen ein langes Wort nicht.",
+    "Entschuldigung, was bedeutet dieses Wort? Können Sie mir das bitte einfacher erklären?"
+   ],
+   [
+    "Am Telefon: Fragen Sie, ob Ihr Antrag schon angekommen ist.",
+    "Guten Tag, ich möchte wissen, ob mein Antrag vom 3. Mai schon angekommen ist."
+   ],
+   [
+    "Ihr Pass ist noch beim Konsulat. Das Amt will ihn heute sehen.",
+    "Mein Pass ist leider noch beim Konsulat. Hier ist die Bestätigung. Ich reiche ihn nach, sobald er da ist."
+   ],
+   [
+    "Sie können nicht selbst kommen. Fragen Sie, ob Ihr Mann oder Ihre Schwester kommen darf.",
+    "Ich kann an diesem Tag leider nicht kommen. Darf meine Schwester das Dokument mit einer Vollmacht abholen?"
+   ],
+   [
+    "Man sagt Ihnen am Telefon: „Das ist in Ordnung.“ Sie möchten einen Beweis.",
+    "Vielen Dank! Könnten Sie mir das bitte kurz per E-Mail bestätigen?"
+   ]
+  ],
+  "model": "Aktenzeichen: 42-1187\nSehr geehrte Damen und Herren,\nin Ihrem Brief vom 10. Mai bitten Sie mich um die Geburtsurkunde meines Sohnes. Anbei schicke ich Ihnen eine Kopie. Die deutsche Übersetzung fehlt leider noch, weil die Übersetzerin zurzeit sehr viel zu tun hat. Sie hat mir versprochen, dass sie bis zum 8. Juni fertig ist. Ich reiche die Übersetzung dann sofort nach.\nIch bitte Sie deshalb, die Frist bis zum 15. Juni zu verlängern. Könnten Sie mir das bitte schriftlich bestätigen? Falls Sie noch Fragen haben, erreichen Sie mich unter 0221 000000.\nMit freundlichen Grüßen\nMarta Silva"
+ },
+ "words": [
+  [
+   "das Dokument",
+   "noun",
+   "Auf diesem Dokument fehlt das Datum.",
+   "die Dokumente",
+   ""
+  ],
+  [
+   "die Urkunde",
+   "noun",
+   "Nach der Prüfung bekam jeder eine Urkunde.",
+   "die Urkunden",
+   "auch: die Geburtsurkunde, die Heiratsurkunde"
+  ],
+  [
+   "der Nachweis",
+   "noun",
+   "Haben Sie einen Nachweis über Ihren Deutschkurs?",
+   "die Nachweise",
+   ""
+  ],
+  [
+   "der Beleg",
+   "noun",
+   "Heben Sie den Beleg gut auf!",
+   "die Belege",
+   ""
+  ],
+  [
+   "der Stempel",
+   "noun",
+   "Ohne Stempel ist das Papier nicht gültig.",
+   "die Stempel",
+   ""
+  ],
+  [
+   "die Personalien",
+   "noun",
+   "Die Polizei hat seine Personalien aufgenommen.",
+   "die Personalien",
+   "nur Plural"
+  ],
+  [
+   "der Wohnsitz",
+   "noun",
+   "Ihr Wohnsitz ist jetzt in Bremen.",
+   "die Wohnsitze",
+   ""
+  ],
+  [
+   "der Aufenthalt",
+   "noun",
+   "Während unseres Aufenthalts in Wien hat es nur geregnet.",
+   "die Aufenthalte",
+   ""
+  ],
+  [
+   "(sich) aufhalten",
+   "verb",
+   "Im Treppenhaus darf man sich nicht lange aufhalten.",
+   "",
+   "hält auf, hielt auf, hat aufgehalten"
+  ],
+  [
+   "die Verwaltung",
+   "noun",
+   "Meine Tante arbeitet in der Verwaltung.",
+   "die Verwaltungen",
+   ""
+  ],
+  [
+   "das Jobcenter",
+   "noun",
+   "Das Jobcenter hat donnerstags länger geöffnet.",
+   "die Jobcenter",
+   ""
+  ],
+  [
+   "das Konsulat",
+   "noun",
+   "Das nächste Konsulat ist in Frankfurt.",
+   "die Konsulate",
+   ""
+  ],
+  [
+   "die Botschaft",
+   "noun",
+   "Die Botschaft bleibt an Feiertagen geschlossen.",
+   "die Botschaften",
+   ""
+  ],
+  [
+   "angeben",
+   "verb",
+   "Sie müssen im Formular auch Ihren Geburtsort angeben.",
+   "",
+   "gibt an, gab an, hat angegeben"
+  ],
+  [
+   "die Angabe",
+   "noun",
+   "Alle Angaben müssen richtig sein.",
+   "die Angaben",
+   ""
+  ],
+  [
+   "ausstellen",
+   "verb",
+   "Das Rathaus hat mir einen neuen Ausweis ausgestellt.",
+   "",
+   "hat ausgestellt"
+  ],
+  [
+   "einreichen",
+   "verb",
+   "Reichen Sie den Antrag bitte bis Freitag ein.",
+   "",
+   "hat eingereicht"
+  ],
+  [
+   "nachreichen",
+   "verb",
+   "Das Foto können Sie nächste Woche nachreichen.",
+   "",
+   "hat nachgereicht"
+  ],
+  [
+   "genehmigen",
+   "verb",
+   "Die Chefin hat meinen Urlaub genehmigt.",
+   "",
+   "hat genehmigt"
+  ],
+  [
+   "bewilligen",
+   "verb",
+   "Das Jobcenter hat ihr einen Computerkurs bewilligt.",
+   "",
+   "hat bewilligt; oft bei Geld und Hilfe vom Amt"
+  ],
+  [
+   "ablehnen",
+   "verb",
+   "Er hat unsere Einladung leider abgelehnt.",
+   "",
+   "hat abgelehnt"
+  ],
+  [
+   "der Anspruch",
+   "noun",
+   "Jeder Mitarbeiter hat Anspruch auf Urlaub.",
+   "die Ansprüche",
+   "+ auf + Akkusativ"
+  ],
+  [
+   "der Widerspruch",
+   "noun",
+   "Ihr Widerspruch ist rechtzeitig angekommen.",
+   "die Widersprüche",
+   "Widerspruch einlegen gegen + Akkusativ"
+  ],
+  [
+   "die Vollmacht",
+   "noun",
+   "Ohne Vollmacht darf ich Ihnen den Brief nicht geben.",
+   "die Vollmachten",
+   ""
+  ],
+  [
+   "erforderlich",
+   "adjective",
+   "Eine Anmeldung ist nicht erforderlich.",
+   "",
+   ""
+  ],
+  [
+   "erfordern",
+   "verb",
+   "Diese Arbeit erfordert viel Zeit.",
+   "",
+   "hat erfordert"
+  ],
+  [
+   "die Voraussetzung",
+   "noun",
+   "Gute Deutschkenntnisse sind eine Voraussetzung für die Stelle.",
+   "die Voraussetzungen",
+   ""
+  ],
+  [
+   "die Bedingung",
+   "noun",
+   "Ich helfe dir, aber nur unter einer Bedingung!",
+   "die Bedingungen",
+   ""
+  ],
+  [
+   "die Ausnahme",
+   "noun",
+   "Kinder unter sechs sind eine Ausnahme, sie zahlen nichts.",
+   "die Ausnahmen",
+   ""
+  ],
+  [
+   "die Bestätigung",
+   "noun",
+   "Die Bestätigung kommt per E-Mail.",
+   "die Bestätigungen",
+   ""
+  ],
+  [
+   "auffordern",
+   "verb",
+   "Der Fahrer forderte alle auf, sich anzuschnallen.",
+   "",
+   "hat aufgefordert"
+  ],
+  [
+   "die Aufforderung",
+   "noun",
+   "Nach der dritten Aufforderung hat er endlich bezahlt.",
+   "die Aufforderungen",
+   ""
+  ],
+  [
+   "die Beratung",
+   "noun",
+   "Die Beratung ist kostenlos und dauert eine halbe Stunde.",
+   "die Beratungen",
+   ""
+  ],
+  [
+   "persönlich",
+   "adjective",
+   "Ich möchte lieber persönlich mit Ihnen sprechen.",
+   "",
+   ""
+  ],
+  [
+   "offiziell",
+   "adjective",
+   "Das offizielle Ergebnis kommt nächste Woche.",
+   "",
+   ""
+  ],
+  [
+   "korrekt",
+   "adjective",
+   "Ist meine Adresse so korrekt?",
+   "",
+   ""
+  ],
+  [
+   "die Geduld",
+   "noun",
+   "Vielen Dank für Ihre Geduld!",
+   "",
+   ""
+  ],
+  [
+   "kompliziert",
+   "adjective",
+   "Die Anleitung ist viel zu kompliziert.",
+   "",
+   ""
+  ],
+  [
+   "klären",
+   "verb",
+   "Diese Frage müssen wir noch klären.",
+   "",
+   "hat geklärt"
+  ],
+  [
+   "zugänglich",
+   "adjective",
+   "Der Parkplatz ist nur für Mitarbeiter zugänglich.",
+   "",
+   ""
+  ],
+  [
+   "gelten",
+   "verb",
+   "Diese Regel gilt für alle.",
+   "",
+   "gilt, galt, hat gegolten"
+  ],
+  [
+   "ausreichen",
+   "verb",
+   "Zwei Flaschen Wasser reichen für die Reise nicht aus.",
+   "",
+   "reicht aus, hat ausgereicht"
+  ],
+  [
+   "melden",
+   "verb",
+   "Einen Unfall muss man sofort melden.",
+   "",
+   "hat gemeldet"
+  ],
+  [
+   "der Fall",
+   "noun",
+   "In diesem Fall rufen Sie bitte mich an.",
+   "die Fälle",
+   ""
+  ],
+  [
+   "festlegen",
+   "verb",
+   "Wir haben den Termin noch nicht festgelegt.",
+   "",
+   "hat festgelegt; in Briefen vom Amt auch: festsetzen"
+  ]
+ ],
+ "also": {
+  "13": [
+   "Können Sie mir sagen, wo ich das Formular bekommen kann"
+  ],
+  "14": [
+   "Ich muss bis Freitag die Rechnung bezahlen"
+  ],
+  "24": [
+   "Falls etwas fehlt, rufen Sie bitte mich an"
+  ],
+  "30": [
+   "Wenn ich den Brief gelesen hätte, dann hätte ich die Frist nicht versäumt"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "das Standesamt",
+     "heiraten"
+    ],
+    [
+     "die Familienkasse",
+     "Kindergeld"
+    ],
+    [
+     "die Ausländerbehörde",
+     "der Aufenthaltstitel"
+    ],
+    [
+     "das Bürgeramt",
+     "der neue Wohnsitz"
+    ],
+    [
+     "die Agentur für Arbeit",
+     "arbeitslos sein"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Ich kann den Antrag mit der Post schicken.",
+    "Ich brauche keinen Antrag.",
+    "Ich muss selbst hingehen."
+   ],
+   "Ich muss selbst hingehen."
+  ],
+  [
+   "choice",
+   [
+    "Das Kindergeld wurde Ihnen gestern genehmigt.",
+    "Das Kindergeld wurde leider abgelehnt.",
+    "Ihr Antrag auf Kindergeld wird zurzeit geprüft."
+   ],
+   "Das Kindergeld wurde Ihnen gestern genehmigt."
+  ],
+  [
+   "hear",
+   "Guten Tag, hier ist das Bürgeramt. Leider ist Ihre Beraterin am Mittwoch krank. Kommen Sie bitte am Donnerstag um elf statt am Mittwoch um neun. Falls das nicht geht, rufen Sie uns an.",
+   [
+    "Der Termin ist am Mittwoch um elf.",
+    "Der Termin ist einen Tag später.",
+    "Der Termin fällt ganz aus."
+   ],
+   "Der Termin ist einen Tag später."
+  ],
+  [
+   "gap",
+   "Mein alter Ausweis ___ nur noch bis März. (gelten)",
+   "gilt"
+  ],
+  [
+   "gap",
+   "Haben Sie auf dem Formular auch Ihre Telefonnummer ___ ? (angeben)",
+   "angegeben"
+  ],
+  [
+   "gap",
+   "Für die Anmeldung ist ein gültiger Ausweis ___ . (erfordern)",
+   "erforderlich"
+  ],
+  [
+   "gap",
+   "Ich möchte wissen, ___ ich auch eine Übersetzung brauche. (ja oder nein?)",
+   "ob"
+  ],
+  [
+   "gap",
+   "Wir brauchen eine Kopie ___ Ausweises. (Ihr)",
+   "Ihres"
+  ],
+  [
+   "listen",
+   "Für diesen Antrag reicht eine einfache Kopie nicht aus.",
+   "Für diesen Antrag ___ eine einfache Kopie nicht aus.",
+   "reicht"
+  ],
+  [
+   "hear",
+   "Ihr Aktenzeichen ist drei, fünf, Strich, neun, zwo, null, sieben.",
+   [
+    "35-9207",
+    "35-9307",
+    "53-9207"
+   ],
+   "35-9207"
+  ],
+  [
+   "order",
+   "Können Sie mir sagen, wann der Bescheid kommt"
+  ],
+  [
+   "rewrite",
+   "Wo bekomme ich das Formular? → Können Sie mir sagen, …",
+   "Können Sie mir sagen, wo ich das Formular bekomme?"
+  ],
+  [
+   "rewrite",
+   "Die Rechnung ist bis Freitag zu bezahlen. → Ich muss …",
+   "Ich muss die Rechnung bis Freitag bezahlen."
+  ],
+  [
+   "rewrite",
+   "Man muss das Formular unterschreiben. → Das Formular …",
+   "Das Formular muss unterschrieben werden."
+  ],
+  [
+   "gap",
+   "Ich habe Anspruch ___ eine kostenlose Beratung.",
+   "auf"
+  ],
+  [
+   "choice",
+   [
+    "Ich bitte Sie für eine Verlängerung bis zum 30. Juni.",
+    "Ich bitte Ihnen um eine Verlängerung bis zum 30. Juni.",
+    "Ich bitte Sie um eine Verlängerung bis zum 30. Juni."
+   ],
+   "Ich bitte Sie um eine Verlängerung bis zum 30. Juni."
+  ],
+  [
+   "gap",
+   "Ich muss den Brief heute noch abgeben, weil die Frist morgen ___ . (enden)",
+   "endet"
+  ],
+  [
+   "hear",
+   "Kann ich den Antrag auch online stellen? – Ja, das geht. Aber das Foto müssen Sie uns trotzdem persönlich bringen.",
+   [
+    "Sie kann alles online erledigen.",
+    "Sie braucht für den Antrag kein Foto.",
+    "Sie muss wegen des Fotos zum Amt gehen."
+   ],
+   "Sie muss wegen des Fotos zum Amt gehen."
+  ],
+  [
+   "gap",
+   "Ich kann nicht selbst kommen. Deshalb bekommt mein Bruder von mir eine schriftliche ___ . (V…)",
+   "Vollmacht"
+  ],
+  [
+   "gap",
+   "Unter welchen ___ kann ich früher einen Termin bekommen? (die Voraussetzung)",
+   "Voraussetzungen"
+  ],
+  [
+   "listen",
+   "Leider kann in Ihrem Fall keine Ausnahme gemacht werden.",
+   "Leider kann in Ihrem Fall keine ___ gemacht werden.",
+   "Ausnahme"
+  ],
+  [
+   "choice",
+   [
+    "Das müssen Sie mir aber sofort aufschreiben!",
+    "Könnten Sie mir das bitte schriftlich geben?",
+    "Ich glaube Ihnen nicht. Schreiben Sie das auf!"
+   ],
+   "Könnten Sie mir das bitte schriftlich geben?"
+  ],
+  [
+   "order",
+   "Falls etwas fehlt, rufen Sie mich bitte an"
+  ],
+  [
+   "gap",
+   "Gegen diesen Bescheid kann man ___ einlegen. (widersprechen)",
+   "Widerspruch"
+  ],
+  [
+   "hear",
+   "Also, Frau Silva, die Kopie haben wir. Aber hier unten fehlt noch etwas: Ihr Name mit der Hand geschrieben. Ohne den können wir leider nichts machen.",
+   [
+    "die Unterschrift",
+    "die Kopie",
+    "das Aktenzeichen"
+   ],
+   "die Unterschrift"
+  ],
+  [
+   "gap",
+   "Ich habe leider vergessen, das Formular ___ . (unterschreiben)",
+   "zu unterschreiben"
+  ],
+  [
+   "gap",
+   "Das ist die Mitarbeiterin, mit ___ ich gestern gesprochen habe.",
+   "der"
+  ],
+  [
+   "gap",
+   "Ich habe heute mit ___ Lindner vom Standesamt telefoniert. (Herr)",
+   "Herrn"
+  ],
+  [
+   "rewrite",
+   "Ich habe den Brief nicht gelesen. Deshalb habe ich die Frist versäumt. → Wenn ich den Brief gelesen hätte, …",
+   "Wenn ich den Brief gelesen hätte, hätte ich die Frist nicht versäumt."
+  ],
+  [
+   "speak",
+   "Könnten Sie mir das bitte mit einfachen Worten erklären?"
+  ],
+  [
+   "speak",
+   "Ich möchte wissen, ob mein Antrag schon genehmigt wurde."
+  ]
+ ]
+}

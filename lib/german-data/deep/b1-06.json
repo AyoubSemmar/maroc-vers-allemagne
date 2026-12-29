@@ -1,0 +1,1231 @@
+{
+ "id": "b1-06",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Die Bewerbung: Anzeige, Lebenslauf, Gespräch",
+ "dialogue": {
+  "titleDe": "Das Vorstellungsgespräch",
+  "lines": [
+   [
+    "Frau Holm",
+    "Frau Nair, schön, dass Sie da sind. Erzählen Sie doch bitte etwas über sich."
+   ],
+   [
+    "Priya",
+    "Gern. Ich habe in Kochi Wirtschaft studiert. Danach war ich fast sechs Jahre im Kundenservice einer Möbelfirma tätig."
+   ],
+   [
+    "Frau Holm",
+    "Was waren dort Ihre Aufgaben?"
+   ],
+   [
+    "Priya",
+    "Ich kümmerte mich um die Lieferungen ins Ausland. Im letzten Jahr leitete ich ein kleines Team."
+   ],
+   [
+    "Frau Holm",
+    "Und seit 2025 haben Sie nicht gearbeitet?"
+   ],
+   [
+    "Priya",
+    "Nein. In dieser Zeit bin ich nach Köln gezogen und habe intensiv Deutsch gelernt. Jetzt möchte ich wieder in meinem Beruf arbeiten."
+   ],
+   [
+    "Frau Holm",
+    "Was können Sie besonders gut?"
+   ],
+   [
+    "Priya",
+    "Ich bleibe ruhig, auch wenn ein Kunde sehr ärgerlich ist. Meistens gelingt es mir, eine Lösung zu finden."
+   ],
+   [
+    "Frau Holm",
+    "Das brauchen wir hier! Haben Sie noch Fragen an uns?"
+   ],
+   [
+    "Priya",
+    "Ja. Wie sieht ein normaler Arbeitstag aus, und wer zeigt mir am Anfang alles?"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Sie baute Möbel in einer Werkstatt.",
+     "Sie arbeitete mit Kunden und Lieferungen.",
+     "Sie unterrichtete Wirtschaft an einer Schule."
+    ],
+    "answer": "Sie arbeitete mit Kunden und Lieferungen."
+   },
+   {
+    "options": [
+     "Sie erklärt ruhig, was sie in dieser Zeit gemacht hat.",
+     "Sie sagt, dass sie darüber nicht sprechen möchte.",
+     "Sie sagt, dass sie keine Arbeit gefunden hat."
+    ],
+    "answer": "Sie erklärt ruhig, was sie in dieser Zeit gemacht hat."
+   },
+   {
+    "options": [
+     "Sie kann besonders schnell arbeiten.",
+     "Sie kann mehrere Sprachen fließend sprechen.",
+     "Sie kann gut mit schwierigen Kunden umgehen."
+    ],
+    "answer": "Sie kann gut mit schwierigen Kunden umgehen."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "(m/w/d)",
+      ""
+     ],
+     [
+      "in Vollzeit / in Teilzeit",
+      ""
+     ],
+     [
+      "ab sofort",
+      ""
+     ],
+     [
+      "Erfahrung von Vorteil",
+      ""
+     ],
+     [
+      "Führerschein erforderlich",
+      ""
+     ],
+     [
+      "auch für Berufsanfänger geeignet",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Wir suchen eine zuverlässige Aushilfe für zwei Abende pro Woche.",
+    "Die Firma bietet flexible Arbeitszeiten und eine gute Bezahlung.",
+    "Die Stelle ist ab dem 1. Juli zu besetzen."
+   ],
+   "checks": [
+    {
+     "show": "„Kenntnisse in Französisch sind von Vorteil.“",
+     "options": [
+      "Man muss sehr gut Französisch sprechen.",
+      "Man lernt in der Firma Französisch.",
+      "Man kann sich auch ohne Französisch bewerben."
+     ],
+     "answer": "Man kann sich auch ohne Französisch bewerben."
+    },
+    {
+     "show": "Er holt mittags seinen Sohn ab. Deshalb sucht er eine Stelle in ___ .",
+     "options": [
+      "Vollzeit",
+      "Teilzeit",
+      "Leitung"
+     ],
+     "answer": "Teilzeit"
+    },
+    {
+     "say": "Wir suchen ab sofort eine Fahrerin oder einen Fahrer. Sie haben einen Führerschein und arbeiten auch gern am Wochenende. Erfahrung ist nicht nötig, wir zeigen Ihnen alles.",
+     "options": [
+      "Man muss auch samstags oder sonntags fahren.",
+      "Man muss schon als Fahrer gearbeitet haben.",
+      "Man kann erst in ein paar Monaten anfangen."
+     ],
+     "answer": "Man muss auch samstags oder sonntags fahren."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Guten Tag, mein Name ist Nair. Ich rufe wegen Ihrer Anzeige an."
+     ],
+     [
+      "",
+      "Können Sie mir sagen, ob die Stelle noch frei ist?"
+     ],
+     [
+      "",
+      "Ich möchte auch wissen, wie viele Stunden pro Woche es sind."
+     ],
+     [
+      "",
+      "An wen schicke ich meine Bewerbung?"
+     ],
+     [
+      "",
+      "Vielen Dank! Ich schicke Ihnen heute noch alles per E-Mail."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Könnten Sie den Namen bitte buchstabieren?",
+    "Die Vermittlung hat mir Ihre Telefonnummer gegeben.",
+    "Soll ich auch meine Zeugnisse mitschicken?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "An wen schicke ich meine Bewerbung?",
+      "An wem schicke ich meine Bewerbung?",
+      "Wen schicke ich meine Bewerbung?"
+     ],
+     "answer": "An wen schicke ich meine Bewerbung?"
+    },
+    {
+     "show": "Guten Tag, hier ist Okoro. Ich rufe ___ Ihrer Anzeige an.",
+     "options": [
+      "weil",
+      "um",
+      "wegen"
+     ],
+     "answer": "wegen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Seit 2025 mache ich eine Ausbildung zur Pflegefachfrau.",
+      "seit 2025: Ausbildung zur Pflegefachfrau"
+     ],
+     [
+      "Von März 2022 bis Mai 2024 habe ich als Verkäufer gearbeitet.",
+      "03/2022 – 05/2024: Verkäufer"
+     ],
+     [
+      "Ich habe Kunden beraten.",
+      "Beratung von Kunden"
+     ],
+     [
+      "Ich habe ein Team mit vier Personen geleitet.",
+      "Leitung eines Teams mit vier Personen"
+     ],
+     [
+      "Ich kann fließend Englisch sprechen.",
+      "Englisch: fließend"
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "2021 machte sie ihr Diplom als Ingenieurin.",
+    "Meine Berufserfahrung steht auf der ersten Seite.",
+    "Neben dem Studium jobbte er in einem Café."
+   ],
+   "checks": [
+    {
+     "show": "Ich habe Rechnungen geschrieben und kontrolliert.",
+     "options": [
+      "Ich schreibe und kontrolliere Rechnungen",
+      "Schreiben und Kontrolle von Rechnungen",
+      "Rechnungen geschrieben ich, auch kontrolliert"
+     ],
+     "answer": "Schreiben und Kontrolle von Rechnungen"
+    },
+    {
+     "show": "Rania hat 2015 ihr Diplom gemacht und von 2016 bis 2023 in einer Klinik gearbeitet. Seit 2024 lernt sie Deutsch.",
+     "options": [
+      "2016 – 2023: Ärztin in einer Klinik",
+      "seit 2024: Deutschkurse",
+      "2015: Diplom in Medizin"
+     ],
+     "answer": "seit 2024: Deutschkurse"
+    },
+    {
+     "show": "___ eines Teams mit acht Personen",
+     "options": [
+      "Leiter",
+      "leiten",
+      "Leitung"
+     ],
+     "answer": "Leitung"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Hiermit bewerbe ich mich um die Stelle als Köchin.",
+      ""
+     ],
+     [
+      "Vielen Dank für das freundliche Gespräch am Telefon.",
+      ""
+     ],
+     [
+      "Ihre Anzeige hat mich sofort angesprochen, weil ich gern mit Kindern arbeite.",
+      ""
+     ],
+     [
+      "Ich interessiere mich sehr für einen Ausbildungsplatz zum Bäcker.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Er hat sich bei drei Firmen gleichzeitig beworben.",
+    "Hat Ihnen jemand beim Anschreiben geholfen?",
+    "Als gelernter Mechaniker habe ich viel Erfahrung mit Autos."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich bewerbe mich um die Stelle als Fahrer.",
+      "Ich bewerbe mich um der Stelle als Fahrer.",
+      "Ich bewerbe mich um die Stelle als ein Fahrer."
+     ],
+     "answer": "Ich bewerbe mich um die Stelle als Fahrer."
+    },
+    {
+     "show": "Sie hat sich ___ einem Hotel am Bahnhof beworben.",
+     "options": [
+      "an",
+      "bei",
+      "von"
+     ],
+     "answer": "bei"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich bin sehr flexibel.",
+      "Im Hotel übernahm ich oft auch Nachtschichten."
+     ],
+     [
+      "Ich bin kreativ.",
+      "Für unseren Laden dekorierte ich jeden Monat das Schaufenster."
+     ],
+     [
+      "Ich arbeite gern im Team.",
+      "Zu viert organisierten wir ein Fest für zweihundert Gäste."
+     ],
+     [
+      "Ich kann gut mit Kunden umgehen.",
+      "Viele Kunden fragten am Ende nach mir."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Es ist mir gelungen, einen wichtigen Kunden zu behalten.",
+    "Mir gefällt, dass Sie nur mit Produkten aus der Region kochen.",
+    "Ich kann ab dem 1. September bei Ihnen anfangen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "In der Bäckerei öffnete ich drei Jahre lang um fünf Uhr den Laden.",
+      "Ich bin ein sehr zuverlässiger und immer pünktlicher Mensch.",
+      "Zuverlässigkeit ist für mich eins der wichtigsten Dinge im Leben."
+     ],
+     "answer": "In der Bäckerei öffnete ich drei Jahre lang um fünf Uhr den Laden."
+    },
+    {
+     "show": "Über eine Einladung zu einem Gespräch ___ .",
+     "options": [
+      "ich freue mich",
+      "freue mich ich",
+      "freue ich mich"
+     ],
+     "answer": "freue ich mich"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Nach der Schule machte ich eine Ausbildung zur Köchin."
+     ],
+     [
+      "",
+      "Zurzeit besuche ich einen B1-Kurs und arbeite nebenbei als Aushilfe."
+     ],
+     [
+      "",
+      "Ich bin hier, weil ich wieder in meinem Beruf arbeiten möchte."
+     ],
+     [
+      "",
+      "Meine Stärke ist, dass ich auch bei Stress genau arbeite."
+     ],
+     [
+      "",
+      "Beim Telefonieren bin ich noch unsicher. Deshalb übe ich das jeden Tag."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Der erste Eindruck ist wichtig, deshalb kam er zehn Minuten früher.",
+    "Welche Herausforderung war für Sie bisher die größte?",
+    "Ich habe zwei Jahre meine Mutter gepflegt."
+   ],
+   "checks": [
+    {
+     "show": "„Was ist Ihre größte Schwäche?“",
+     "options": [
+      "„Eigentlich habe ich keine. Fragen Sie meine Freunde!“",
+      "„Ich komme morgens nicht gern aus dem Bett.“",
+      "„Ich sage oft zu schnell Ja. Jetzt schaue ich zuerst in meinen Kalender.“"
+     ],
+     "answer": "„Ich sage oft zu schnell Ja. Jetzt schaue ich zuerst in meinen Kalender.“"
+    },
+    {
+     "show": "2019 ___ ich in einem Reisebüro und half dort vor allem älteren Kunden.",
+     "options": [
+      "arbeite",
+      "arbeitete",
+      "gearbeitet"
+     ],
+     "answer": "arbeitete"
+    },
+    {
+     "say": "Von 2020 bis 2023 war ich zu Hause. Mein Vater war krank, und ich habe mich um ihn gekümmert. Jetzt geht es ihm besser, und ich suche wieder eine Stelle.",
+     "options": [
+      "Sie erklärt eine Lücke im Lebenslauf.",
+      "Sie erzählt von einer früheren Stelle.",
+      "Sie bittet um ein paar Tage Urlaub."
+     ],
+     "answer": "Sie erklärt eine Lücke im Lebenslauf."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Was möchten Sie verdienen?",
+      "Ich habe an 2.800 Euro brutto im Monat gedacht."
+     ],
+     [
+      "Wann können Sie bei uns anfangen?",
+      "Ab dem 15. August. Vorher muss ich noch kündigen."
+     ],
+     [
+      "Planen Sie Kinder?",
+      "Das ist privat, darüber möchte ich hier nicht sprechen."
+     ],
+     [
+      "Haben Sie noch Fragen an uns?",
+      "Ja, gern. Wie lange dauert die Probezeit?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Wer würde mir in den ersten Wochen alles zeigen?",
+    "Ist es möglich, später mehr Stunden zu arbeiten?",
+    "Hier ist meine Visitenkarte, Sie können mich jederzeit anrufen."
+   ],
+   "checks": [
+    {
+     "show": "„Sind Sie schwanger?“",
+     "options": [
+      "Diese Frage muss man nicht beantworten.",
+      "Diese Frage muss man ehrlich beantworten.",
+      "Diese Frage beantwortet man erst nach dem Gespräch."
+     ],
+     "answer": "Diese Frage muss man nicht beantworten."
+    },
+    {
+     "show": "„Haben Sie noch Fragen an uns?“",
+     "options": [
+      "„Nein, danke. Es war alles sehr klar.“",
+      "„Ja. Darf ich jetzt gehen?“",
+      "„Ja. Mit wem würde ich zusammenarbeiten?“"
+     ],
+     "answer": "„Ja. Mit wem würde ich zusammenarbeiten?“"
+    },
+    {
+     "say": "Das sind bei uns 34.000 Euro brutto im Jahr. Dazu kommen dreißig Tage Urlaub.",
+     "options": [
+      "über das Geld, das aufs Konto kommt",
+      "über das Gehalt vor der Steuer",
+      "über den Preis für ein Produkt"
+     ],
+     "answer": "über das Gehalt vor der Steuer"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Vielen Dank! Ich nehme die Stelle gern an."
+     ],
+     [
+      "",
+      "Leider kann ich die Stelle nicht annehmen, weil ich eine andere Zusage bekommen habe."
+     ],
+     [
+      "",
+      "Ich möchte gern wissen, ob Sie sich schon entschieden haben."
+     ],
+     [
+      "",
+      "Schade! Könnten Sie mir einen Tipp für die nächste Bewerbung geben?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Bis wann muss ich mich entscheiden?",
+    "Sie hat die Stelle bekommen, obwohl sie nicht alle Voraussetzungen erfüllt.",
+    "Nach zwei Wochen ohne Antwort rief er in der Firma an."
+   ],
+   "checks": [
+    {
+     "show": "Das Gespräch war vor drei Tagen. Sie haben noch nichts gehört.",
+     "options": [
+      "Ich rufe jeden Morgen an, bis ich eine Antwort bekomme.",
+      "Ich warte noch etwas und frage nach etwa zwei Wochen nach.",
+      "Ich schreibe, dass ich über die Firma enttäuscht bin."
+     ],
+     "answer": "Ich warte noch etwas und frage nach etwa zwei Wochen nach."
+    },
+    {
+     "show": "Ich ___ Ihr Angebot gern an.",
+     "options": [
+      "sage",
+      "gebe",
+      "nehme"
+     ],
+     "answer": "nehme"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "ad",
+   "titleDe": "Die Anzeige",
+   "de": "Möbelwerkstatt Holm, Köln\n\nMitarbeiter/in im Kundenservice (m/w/d)\nab September, 30 Stunden pro Woche\n\nVor zwölf Jahren gründete Karin Holm unsere Werkstatt. Heute bauen 24 Menschen bei uns Tische und Schränke aus altem Holz und verkaufen sie in ganz Europa.\n\nIhre Aufgaben: Sie beantworten Anrufe und E-Mails unserer Kunden, planen die Lieferungen und helfen, wenn einmal etwas beschädigt ankommt.\n\nDas bringen Sie mit: Sie haben schon mit Kunden gearbeitet, sprechen gut Englisch und können sich auf Deutsch sicher unterhalten. Perfekt muss Ihr Deutsch nicht sein. Erfahrung mit Möbeln ist von Vorteil, aber keine Voraussetzung.\n\nWir bieten: einen unbefristeten Vertrag, flexible Arbeitszeiten, dreißig Tage Urlaub und ein freundliches Team. An zwei Tagen pro Woche können Sie nach der Probezeit zu Hause arbeiten.\n\nInteresse? Schicken Sie Ihre Bewerbung bitte bis zum 25. Juni per E-Mail an Karin Holm. Ein Foto brauchen wir nicht. Fragen beantwortet Ihnen gern Frau Holm persönlich, Telefon 0221 000000.",
+   "checks": [
+    {
+     "options": [
+      "Erfahrung mit Kunden und gutes Englisch",
+      "Erfahrung mit Möbeln und perfektes Deutsch",
+      "ein Foto und ein Zeugnis aus Deutschland"
+     ],
+     "answer": "Erfahrung mit Kunden und gutes Englisch"
+    },
+    {
+     "show": "Man kann vom ersten Tag an zwei Tage pro Woche zu Hause arbeiten.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "show": "Das Ende des Vertrags steht schon fest.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  },
+  {
+   "kind": "form",
+   "titleDe": "Lebenslauf",
+   "de": "Priya Nair\nKöln · Telefon 0221 000000 · priya.nair@example.com\n\nBerufserfahrung\n07/2019 – 03/2025: Mitarbeiterin im Kundenservice, Möbelfirma in Kochi (Indien)\n– Beantwortung von Anrufen und E-Mails\n– Planung der Lieferungen ins Ausland\n– im letzten Jahr: Leitung eines Teams mit drei Personen\n\nAusbildung\nseit 05/2025: Deutschkurse in Köln, zurzeit B1\n2016 – 2019: Studium der Wirtschaft in Kochi, Abschluss: Bachelor\n\nSprachen\nMalayalam: Muttersprache\nEnglisch: fließend\nDeutsch: B1\n\nWeitere Kenntnisse\nComputer: sehr gut\nEhrenamt in Indien: drei Jahre Trainerin einer Kindergruppe\n\nKöln, 9. Juni 2027\nPriya Nair",
+   "checks": [
+    {
+     "options": [
+      "im Juli 2019",
+      "im März 2025",
+      "im Mai 2025"
+     ],
+     "answer": "im März 2025"
+    },
+    {
+     "options": [
+      "zwischen April 2025 und heute",
+      "zwischen 2016 und 2019",
+      "zwischen 2019 und 2025"
+     ],
+     "answer": "zwischen April 2025 und heute"
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Das Anschreiben",
+   "de": "Bewerbung um die Stelle als Mitarbeiterin im Kundenservice\n\nSehr geehrte Frau Holm,\nvielen Dank für das freundliche Gespräch am Telefon. Hiermit bewerbe ich mich um die Stelle als Mitarbeiterin im Kundenservice.\nNach meinem Studium arbeitete ich fast sechs Jahre bei einer Möbelfirma in Kochi. Dort war ich für die Lieferungen ins Ausland zuständig. Einmal kamen fünfzig Tische beschädigt bei den Kunden an. Ich rief alle an und fand mit jedem eine Lösung. Danach bestellten die meisten wieder bei uns. Seit 2025 lebe ich in Köln und lerne intensiv Deutsch.\nIhre Werkstatt gefällt mir, weil aus altem Holz etwas Neues entsteht. Bei Ihnen kann ich meine Erfahrung nutzen und gleichzeitig viel lernen.\nIch kann ab dem 1. September anfangen. Über eine Einladung zu einem Gespräch freue ich mich.\nMit freundlichen Grüßen\nPriya Nair\n\nAnlagen: Lebenslauf, Zeugnisse",
+   "checks": [
+    {
+     "options": [
+      "Sie erklärt damit, warum sie ihre alte Stelle verloren hat.",
+      "Sie möchte damit sagen, dass die Firma schlecht arbeitete.",
+      "Sie zeigt damit, dass sie Probleme mit Kunden lösen kann."
+     ],
+     "answer": "Sie zeigt damit, dass sie Probleme mit Kunden lösen kann."
+    },
+    {
+     "options": [
+      "Sie bieten sehr viele Urlaubstage.",
+      "Sie suchen Menschen, die Englisch sprechen.",
+      "Sie bauen aus alten Dingen etwas Neues."
+     ],
+     "answer": "Sie bauen aus alten Dingen etwas Neues."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich bewerbe mich für die Stelle als eine Verkäuferin.",
+   "Ich bewerbe mich um die Stelle als Verkäuferin."
+  ],
+  [
+   "Ich freue mich über Sie bald kennenzulernen.",
+   "Ich freue mich darauf, Sie bald kennenzulernen."
+  ],
+  [
+   "Seit 2023 bis 2025 arbeitete ich in Lyon.",
+   "Von 2023 bis 2025 arbeitete ich in Lyon."
+  ],
+  [
+   "Ich habe gearbeitet als Köchin in einem Hotel.",
+   "Ich habe als Köchin in einem Hotel gearbeitet."
+  ],
+  [
+   "Es ist mir gelungen, alle Fehler finden.",
+   "Es ist mir gelungen, alle Fehler zu finden."
+  ],
+  [
+   "Ich bin interessiert für Ihre Stelle.",
+   "Ich bin an Ihrer Stelle interessiert."
+  ],
+  [
+   "Über eine Einladung ich freue mich.",
+   "Über eine Einladung freue ich mich."
+  ]
+ ],
+ "cloze": {
+  "text": "Sehr geehrte Frau Holm,\nvor sechs Wochen habe ich mich {0} die Stelle im Kundenservice beworben. Am 6. Juli hatten wir ein sehr freundliches Gespräch, {1} das ich mich noch einmal herzlich bedanken möchte.\nIch möchte gern wissen, {2} Sie sich schon entschieden haben. Ich interessiere mich weiter sehr {3} die Stelle, {4} ich in Ihrem Team sicher viel lernen kann. Falls es für Sie wichtig ist: Ich wäre bereit, auch schon Mitte August {5} .\nÜber eine kurze Antwort {6} ich mich sehr freuen.\nMit freundlichen Grüßen\nPriya Nair",
+  "gaps": [
+   [
+    [
+     "an",
+     "um",
+     "von"
+    ],
+    "um"
+   ],
+   [
+    [
+     "für",
+     "über",
+     "auf"
+    ],
+    "für"
+   ],
+   [
+    [
+     "ob",
+     "dass",
+     "wenn"
+    ],
+    "ob"
+   ],
+   [
+    [
+     "an",
+     "um",
+     "für"
+    ],
+    "für"
+   ],
+   [
+    [
+     "deshalb",
+     "weil",
+     "obwohl"
+    ],
+    "weil"
+   ],
+   [
+    [
+     "anfangen",
+     "anzufangen",
+     "zu anfangen"
+    ],
+    "anzufangen"
+   ],
+   [
+    [
+     "hätte",
+     "wäre",
+     "würde"
+    ],
+    "würde"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 80,
+  "max": 120,
+  "starts": [
+   [
+    "Erzählen Sie etwas über sich.",
+    "Ich heiße Marta Silva und komme aus Portugal. Dort arbeitete ich vier Jahre in einem Hotel. Zurzeit besuche ich einen B1-Kurs, und ich möchte gern eine Ausbildung machen."
+   ],
+   [
+    "Was ist Ihre größte Stärke?",
+    "Ich kann gut zuhören. In meiner letzten Stelle kamen die Kollegen oft mit ihren Problemen zu mir."
+   ],
+   [
+    "Und eine Schwäche?",
+    "Ich bin manchmal zu genau und brauche dann viel Zeit. Deshalb stelle ich mir jetzt oft einen Wecker."
+   ],
+   [
+    "Warum möchten Sie bei uns arbeiten?",
+    "Weil mir Ihr Haus gefällt. Bei meinem Besuch habe ich gesehen, wie freundlich alle miteinander umgehen."
+   ],
+   [
+    "Haben Sie noch Fragen an uns?",
+    "Ja. Mit wem würde ich zusammenarbeiten, und wie lange dauert die Probezeit?"
+   ]
+  ],
+  "model": "Bewerbung um einen Ausbildungsplatz zur Pflegefachfrau\n\nSehr geehrter Herr Pohl,\nIhre Anzeige hat mich sofort angesprochen, weil ich gern mit älteren Menschen arbeite. Hiermit bewerbe ich mich um einen Ausbildungsplatz zur Pflegefachfrau ab Oktober.\nIn Portugal arbeitete ich vier Jahre in einem Hotel. Dort lernte ich, auch bei Stress freundlich zu bleiben. Seit einem Jahr besuche ich jeden Freitag eine alte Nachbarin, lese ihr vor und kaufe für sie ein. Dabei habe ich gemerkt, dass ich beruflich etwas mit Menschen machen möchte.\nIhr Haus gefällt mir, weil Sie sich viel Zeit für neue Auszubildende nehmen.\nÜber eine Einladung zu einem Gespräch freue ich mich.\nMit freundlichen Grüßen\nMarta Silva"
+ },
+ "words": [
+  [
+   "die Arbeitsstelle",
+   "noun",
+   "Seine neue Arbeitsstelle ist gleich um die Ecke.",
+   "die Arbeitsstellen",
+   ""
+  ],
+  [
+   "das Anschreiben",
+   "noun",
+   "Das Anschreiben darf nicht länger als eine Seite sein.",
+   "die Anschreiben",
+   ""
+  ],
+  [
+   "die Berufserfahrung",
+   "noun",
+   "Für diese Stelle braucht man zwei Jahre Berufserfahrung.",
+   "",
+   ""
+  ],
+  [
+   "beruflich",
+   "adjective",
+   "Beruflich ist sie viel unterwegs.",
+   "",
+   ""
+  ],
+  [
+   "berufstätig",
+   "adjective",
+   "Beide Eltern sind berufstätig.",
+   "",
+   ""
+  ],
+  [
+   "die Tätigkeit",
+   "noun",
+   "Diese Tätigkeit macht mir viel Freude.",
+   "die Tätigkeiten",
+   "dazu: tätig sein als / in"
+  ],
+  [
+   "die Karriere",
+   "noun",
+   "Sie hat in einer großen Bank Karriere gemacht.",
+   "die Karrieren",
+   ""
+  ],
+  [
+   "die Qualifikation",
+   "noun",
+   "Ihre Qualifikationen haben uns überrascht.",
+   "die Qualifikationen",
+   ""
+  ],
+  [
+   "das Diplom",
+   "noun",
+   "Das Diplom muss noch übersetzt werden.",
+   "die Diplome",
+   ""
+  ],
+  [
+   "ausgebildet",
+   "adjective",
+   "Sie ist ausgebildete Krankenschwester.",
+   "",
+   ""
+  ],
+  [
+   "geeignet",
+   "adjective",
+   "Dieser Beruf ist für ruhige Menschen gut geeignet.",
+   "",
+   "+ für + Akkusativ"
+  ],
+  [
+   "sich eignen",
+   "verb",
+   "Der Raum eignet sich gut für Besprechungen.",
+   "",
+   "+ für + Akkusativ; hat sich geeignet"
+  ],
+  [
+   "zuverlässig",
+   "adjective",
+   "Unser neuer Fahrer ist sehr zuverlässig.",
+   "",
+   ""
+  ],
+  [
+   "flexibel",
+   "adjective",
+   "Mit Kindern braucht man flexible Arbeitszeiten.",
+   "",
+   "vor dem Nomen: flexible"
+  ],
+  [
+   "die Teilzeit",
+   "noun",
+   "Seit der Geburt arbeitet er in Teilzeit.",
+   "",
+   ""
+  ],
+  [
+   "die Vollzeit",
+   "noun",
+   "Ab Januar möchte ich in Vollzeit arbeiten.",
+   "",
+   ""
+  ],
+  [
+   "halbtags",
+   "adverb",
+   "Meine Schwester arbeitet nur halbtags.",
+   "",
+   ""
+  ],
+  [
+   "nebenbei",
+   "adverb",
+   "Er studiert und fährt nebenbei Taxi.",
+   "",
+   ""
+  ],
+  [
+   "die Aushilfe",
+   "noun",
+   "Im Dezember braucht der Laden drei Aushilfen.",
+   "die Aushilfen",
+   ""
+  ],
+  [
+   "die Arbeitslosigkeit",
+   "noun",
+   "Die Arbeitslosigkeit ist in dieser Region niedrig.",
+   "",
+   ""
+  ],
+  [
+   "die Vermittlung",
+   "noun",
+   "Die Vermittlung einer Stelle durch das Amt kostet nichts.",
+   "die Vermittlungen",
+   ""
+  ],
+  [
+   "der Eindruck",
+   "noun",
+   "Mein erster Eindruck von der Firma war gut.",
+   "die Eindrücke",
+   ""
+  ],
+  [
+   "der Erfolg",
+   "noun",
+   "Viel Erfolg bei deinem Gespräch!",
+   "die Erfolge",
+   ""
+  ],
+  [
+   "erfolgreich",
+   "adjective",
+   "Das neue Produkt ist sehr erfolgreich.",
+   "",
+   ""
+  ],
+  [
+   "gelingen",
+   "verb",
+   "Der Kuchen ist mir gut gelungen.",
+   "",
+   "+ Dativ; gelang, ist gelungen"
+  ],
+  [
+   "die Herausforderung",
+   "noun",
+   "Die Arbeit in der Nacht ist eine Herausforderung.",
+   "die Herausforderungen",
+   ""
+  ],
+  [
+   "die Stärke",
+   "noun",
+   "Kennst du deine Stärken?",
+   "die Stärken",
+   ""
+  ],
+  [
+   "die Schwäche",
+   "noun",
+   "Jeder Mensch hat Schwächen.",
+   "die Schwächen",
+   ""
+  ],
+  [
+   "bieten",
+   "verb",
+   "Diese Stadt bietet viele Möglichkeiten.",
+   "",
+   "bot, hat geboten"
+  ],
+  [
+   "anstellen",
+   "verb",
+   "Die Firma stellt im Herbst zwei Techniker an.",
+   "",
+   "hat angestellt"
+  ],
+  [
+   "besetzen",
+   "verb",
+   "Die Stelle konnte noch nicht besetzt werden.",
+   "",
+   "hat besetzt"
+  ],
+  [
+   "die Probezeit",
+   "noun",
+   "In der Probezeit lernen sich beide Seiten kennen.",
+   "die Probezeiten",
+   ""
+  ],
+  [
+   "gründen",
+   "verb",
+   "Sie will mit einer Freundin eine Firma gründen.",
+   "",
+   "hat gegründet"
+  ],
+  [
+   "der Unternehmer",
+   "noun",
+   "Der Unternehmer hat hier hundert Arbeitsplätze geschaffen.",
+   "die Unternehmer",
+   "Frau: die Unternehmerin"
+  ],
+  [
+   "leiten",
+   "verb",
+   "Wer leitet dieses Projekt?",
+   "",
+   "hat geleitet"
+  ],
+  [
+   "der Leiter",
+   "noun",
+   "Der Leiter der Schule begrüßte alle Gäste.",
+   "die Leiter",
+   "Frau: die Leiterin"
+  ],
+  [
+   "die Leitung",
+   "noun",
+   "Seit Mai hat Frau Kaya die Leitung des Hotels.",
+   "die Leitungen",
+   ""
+  ],
+  [
+   "der Bereich",
+   "noun",
+   "In welchem Bereich möchten Sie arbeiten?",
+   "die Bereiche",
+   ""
+  ],
+  [
+   "speziell",
+   "adjective",
+   "Für diese Maschine gibt es eine spezielle Ausbildung.",
+   "",
+   ""
+  ],
+  [
+   "intensiv",
+   "adjective",
+   "Wir haben uns intensiv auf den Test vorbereitet.",
+   "",
+   ""
+  ],
+  [
+   "die Mappe",
+   "noun",
+   "Die Zeugnisse liegen in der blauen Mappe.",
+   "die Mappen",
+   ""
+  ],
+  [
+   "die Visitenkarte",
+   "noun",
+   "Darf ich Ihnen meine Visitenkarte geben?",
+   "die Visitenkarten",
+   ""
+  ],
+  [
+   "ansprechen",
+   "verb",
+   "Sprechen Sie mich bitte an, wenn Sie Hilfe brauchen.",
+   "",
+   "spricht an, sprach an, hat angesprochen"
+  ]
+ ],
+ "also": {
+  "4": [
+   "auf",
+   "für"
+  ],
+  "16": [
+   "Ich lerne jeden Tag Deutsch, um hier als Köchin arbeiten zu können"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "in Teilzeit",
+     "nicht die ganze Woche"
+    ],
+    [
+     "ab sofort",
+     "so schnell wie möglich"
+    ],
+    [
+     "von Vorteil",
+     "gut, aber nicht nötig"
+    ],
+    [
+     "erforderlich",
+     "ohne das geht es nicht"
+    ],
+    [
+     "unbefristet",
+     "ohne festes Ende"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Man muss einen Führerschein haben.",
+    "Die Firma bezahlt den Führerschein.",
+    "Man soll den Führerschein hinschicken."
+   ],
+   "Man muss einen Führerschein haben."
+  ],
+  [
+   "hear",
+   "Guten Tag, hier ist Okoro. Ist die Stelle als Fahrer noch frei? – Leider nicht mehr. Aber wir suchen ab August noch jemanden für das Lager. – Das interessiert mich auch!",
+   [
+    "Die Stelle als Fahrer ist noch frei.",
+    "Im Lager gibt es noch eine Stelle.",
+    "Die Firma stellt niemanden mehr an."
+   ],
+   "Im Lager gibt es noch eine Stelle."
+  ],
+  [
+   "gap",
+   "Er bewirbt sich ___ einen Ausbildungsplatz.",
+   "um"
+  ],
+  [
+   "gap",
+   "In Spanien habe ich ___ Kellner gearbeitet.",
+   "als"
+  ],
+  [
+   "gap",
+   "Für diese Aufgabe sind Sie besonders gut ___ . (sich eignen)",
+   "geeignet"
+  ],
+  [
+   "gap",
+   "Man kann sich immer auf ihn verlassen. Er ist sehr ___ . (z…)",
+   "zuverlässig"
+  ],
+  [
+   "choice",
+   [
+    "03/2021 – 06/2024: Verkäuferin in einer Bäckerei",
+    "Von März 2021 bis Juni 2024 arbeitete ich in einer Bäckerei.",
+    "März 2021 – Juni 2024: ich verkaufe in einer Bäckerei"
+   ],
+   "03/2021 – 06/2024: Verkäuferin in einer Bäckerei"
+  ],
+  [
+   "listen",
+   "Die Probezeit dauert bei uns sechs Monate.",
+   "Die ___ dauert bei uns sechs Monate.",
+   "Probezeit"
+  ],
+  [
+   "gap",
+   "Nach der Schule ___ sie ein Praktikum in einer Apotheke. (machen, Präteritum)",
+   "machte"
+  ],
+  [
+   "gap",
+   "2022 ___ er mit zwei Freunden eine Firma. (gründen, Präteritum)",
+   "gründete"
+  ],
+  [
+   "rewrite",
+   "Ich habe Kunden aus dem Ausland beraten. → Lebenslauf: Beratung …",
+   "Beratung von Kunden aus dem Ausland"
+  ],
+  [
+   "hear",
+   "Guten Tag, Herr Okoro, hier ist die Firma Lindner. Wir würden Sie gern kennenlernen, am Dienstag um halb drei. Den Lebenslauf haben wir schon. Bringen Sie bitte Ihre Zeugnisse mit, wenn möglich im Original.",
+   [
+    "seinen Lebenslauf",
+    "ein neues Foto",
+    "seine Zeugnisse"
+   ],
+   "seine Zeugnisse"
+  ],
+  [
+   "order",
+   "Wissen Sie, ob die Stelle noch frei ist"
+  ],
+  [
+   "order",
+   "Ich freue mich darauf, Sie persönlich kennenzulernen"
+  ],
+  [
+   "rewrite",
+   "Ich lerne jeden Tag Deutsch. Ich möchte hier als Köchin arbeiten. → Ich lerne jeden Tag Deutsch, um …",
+   "Ich lerne jeden Tag Deutsch, um hier als Köchin zu arbeiten."
+  ],
+  [
+   "gap",
+   "Es ist ihr gelungen, das Problem ___ . (lösen)",
+   "zu lösen"
+  ],
+  [
+   "choice",
+   [
+    "„Schwächen? Da müssen Sie meine Frau fragen, nicht mich!“",
+    "„Ich vergesse oft Termine, aber das ist bis jetzt nie ein Problem gewesen.“",
+    "„Ich rede manchmal zu schnell. Deshalb mache ich jetzt mehr Pausen.“"
+   ],
+   "„Ich rede manchmal zu schnell. Deshalb mache ich jetzt mehr Pausen.“"
+  ],
+  [
+   "hear",
+   "Was haben Sie sich denn beim Gehalt vorgestellt?",
+   [
+    "Ich kann schon am 1. September anfangen.",
+    "Ich habe an 2.600 Euro brutto im Monat gedacht.",
+    "Ich habe drei Jahre in einem Hotel gearbeitet."
+   ],
+   "Ich habe an 2.600 Euro brutto im Monat gedacht."
+  ],
+  [
+   "gap",
+   "Mir ___ besonders gut, dass Sie mit der Region zusammenarbeiten. (gefallen)",
+   "gefällt"
+  ],
+  [
+   "gap",
+   "Unsere Chefin ___ die Firma seit zehn Jahren. (der Leiter)",
+   "leitet"
+  ],
+  [
+   "rewrite",
+   "Ich sage Ihnen heute noch nicht zu. → Leider kann ich …",
+   "Leider kann ich Ihnen heute noch nicht zusagen."
+  ],
+  [
+   "choice",
+   [
+    "Über eine positive Antwort freue ich mich sehr.",
+    "Über eine positive Antwort ich freue mich sehr.",
+    "Über einer positiven Antwort freue ich mich sehr."
+   ],
+   "Über eine positive Antwort freue ich mich sehr."
+  ],
+  [
+   "listen",
+   "Ihr Lebenslauf hat einen guten Eindruck gemacht.",
+   "Ihr Lebenslauf hat einen guten ___ gemacht.",
+   "Eindruck"
+  ],
+  [
+   "gap",
+   "Die Stelle muss bis zum 1. Juli besetzt ___ .",
+   "werden"
+  ],
+  [
+   "gap",
+   "Während ___ Praktikums habe ich viel gelernt. (mein)",
+   "meines"
+  ],
+  [
+   "gap",
+   "Das ist der Mitarbeiter, bei ___ Sie sich melden sollen.",
+   "dem"
+  ],
+  [
+   "rewrite",
+   "Er hat wenig Erfahrung. Trotzdem bekommt er die Stelle. → Obwohl …",
+   "Obwohl er wenig Erfahrung hat, bekommt er die Stelle."
+  ],
+  [
+   "gap",
+   "Wenn ich früher angerufen ___ , wäre die Stelle noch frei gewesen. (haben)",
+   "hätte"
+  ],
+  [
+   "speak",
+   "Ich habe drei Jahre lang als Verkäuferin in einer Bäckerei gearbeitet."
+  ],
+  [
+   "speak",
+   "Können Sie mir sagen, wie ein normaler Arbeitstag bei Ihnen aussieht?"
+  ]
+ ]
+}
