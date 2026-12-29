@@ -1,0 +1,1298 @@
+{
+ "id": "b1-09",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Großes Zimmer, kleiner Preis: Alle Adjektivendungen",
+ "dialogue": {
+  "titleDe": "Das rote Sofa",
+  "lines": [
+   [
+    "Diego",
+    "Guten Tag! Ich komme wegen der Anzeige: „Gemütliches rotes Sofa, guter Zustand“."
+   ],
+   [
+    "Frau Vogt",
+    "Ja, kommen Sie herein. Hier steht es. Echtes Leder, ein paar kleine Flecken, aber sehr bequem."
+   ],
+   [
+    "Diego",
+    "Schöne Farbe! Wie groß ist es denn? Unsere Haustür ist ziemlich schmal."
+   ],
+   [
+    "Frau Vogt",
+    "Moment, ich messe es. Zwei Meter lang und neunzig Zentimeter breit."
+   ],
+   [
+    "Diego",
+    "Das passt. In der Anzeige stehen 180 Euro. Ist das ein fester Preis?"
+   ],
+   [
+    "Frau Vogt",
+    "Machen Sie mir einen Vorschlag."
+   ],
+   [
+    "Diego",
+    "Sagen wir 140? Ich bezahle bar und hole es noch heute ab."
+   ],
+   [
+    "Frau Vogt",
+    "160, und Sie bekommen die drei bunten Kissen gratis dazu."
+   ],
+   [
+    "Diego",
+    "Einverstanden! Mein Mitbewohner kommt gleich mit einem größeren Auto."
+   ],
+   [
+    "Frau Vogt",
+    "Wunderbar. Im Keller steht übrigens noch eine alte Lampe. Die können Sie umsonst mitnehmen."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Das Sofa muss durch die Tür passen.",
+     "Das Zimmer in der WG ist sehr klein.",
+     "Das Auto ist nicht groß genug."
+    ],
+    "answer": "Das Sofa muss durch die Tür passen."
+   },
+   {
+    "options": [
+     "140 Euro",
+     "180 Euro",
+     "160 Euro"
+    ],
+    "answer": "160 Euro"
+   },
+   {
+    "options": [
+     "20 Euro",
+     "gar nichts",
+     "nur die Lampe kostet etwas"
+    ],
+    "answer": "gar nichts"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "der Kaffee",
+      "guter Kaffee",
+      "guten Kaffee"
+     ],
+     [
+      "die Milch",
+      "gute Milch",
+      "gute Milch"
+     ],
+     [
+      "das Brot",
+      "gutes Brot",
+      "gutes Brot"
+     ],
+     [
+      "die Schuhe (Plural)",
+      "alte Schuhe",
+      "alte Schuhe"
+     ]
+    ],
+    "say": [
+     "guter Kaffee, guten Kaffee",
+     "gute Milch, gute Milch",
+     "gutes Brot, gutes Brot",
+     "alte Schuhe, alte Schuhe"
+    ]
+   },
+   "examples": [
+    "Großes Zimmer, kleiner Preis!",
+    "Ich trinke morgens starken Kaffee mit wenig Milch.",
+    "Verkaufe schwarzen Mantel und rote Stiefel.",
+    "Frisches Obst kaufe ich auf dem Markt."
+   ],
+   "checks": [
+    {
+     "show": "Verkaufe ___ Honig, 6 Euro das Glas.",
+     "options": [
+      "frischer",
+      "frischen",
+      "frisches"
+     ],
+     "answer": "frischen"
+    },
+    {
+     "options": [
+      "Gebraucht Fahrrad zu verkaufen",
+      "Gebrauchte Fahrrad zu verkaufen",
+      "Gebrauchtes Fahrrad zu verkaufen"
+     ],
+     "answer": "Gebrauchtes Fahrrad zu verkaufen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "mit dem Kaffee",
+      "mit gutem Kaffee"
+     ],
+     [
+      "mit der Milch",
+      "mit guter Milch"
+     ],
+     [
+      "mit dem Brot",
+      "mit gutem Brot"
+     ],
+     [
+      "mit den Schuhen (Plural)",
+      "mit alten Schuhen"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Der Stuhl ist aus hellem Holz.",
+    "Sie sucht eine Jacke aus weicher Wolle.",
+    "Zimmer mit eigenem Bad und kleinem Balkon.",
+    "Bei schlechtem Wetter bleiben wir zu Hause."
+   ],
+   "checks": [
+    {
+     "show": "Die Tasche ist aus ___ Leder.",
+     "options": [
+      "echtem",
+      "echtes",
+      "echten"
+     ],
+     "answer": "echtem"
+    },
+    {
+     "say": "mit frischer Sahne",
+     "options": [
+      "mit frischem Sahne",
+      "mit frische Sahne",
+      "mit frischer Sahne"
+     ],
+     "answer": "mit frischer Sahne"
+    },
+    {
+     "show": "Wohnung mit ___ Zimmern gesucht!",
+     "options": [
+      "helle",
+      "hellen",
+      "heller"
+     ],
+     "answer": "hellen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Nominativ: der Stoff",
+      "der weiche Stoff",
+      "ein weicher Stoff",
+      "weicher Stoff"
+     ],
+     [
+      "Nominativ: die Wolle",
+      "die weiche Wolle",
+      "eine weiche Wolle",
+      "weiche Wolle"
+     ],
+     [
+      "Nominativ: das Leder",
+      "das weiche Leder",
+      "ein weiches Leder",
+      "weiches Leder"
+     ],
+     [
+      "Nominativ: Plural",
+      "die weichen Schuhe",
+      "meine weichen Schuhe",
+      "weiche Schuhe"
+     ],
+     [
+      "Akkusativ: der Stoff",
+      "den weichen Stoff",
+      "einen weichen Stoff",
+      "weichen Stoff"
+     ],
+     [
+      "Akkusativ: die Wolle",
+      "die weiche Wolle",
+      "eine weiche Wolle",
+      "weiche Wolle"
+     ],
+     [
+      "Akkusativ: das Leder",
+      "das weiche Leder",
+      "ein weiches Leder",
+      "weiches Leder"
+     ],
+     [
+      "Akkusativ: Plural",
+      "die weichen Schuhe",
+      "meine weichen Schuhe",
+      "weiche Schuhe"
+     ],
+     [
+      "Dativ: der Stoff",
+      "dem weichen Stoff",
+      "einem weichen Stoff",
+      "weichem Stoff"
+     ],
+     [
+      "Dativ: die Wolle",
+      "der weichen Wolle",
+      "einer weichen Wolle",
+      "weicher Wolle"
+     ],
+     [
+      "Dativ: das Leder",
+      "dem weichen Leder",
+      "einem weichen Leder",
+      "weichem Leder"
+     ],
+     [
+      "Dativ: Plural",
+      "den weichen Schuhen",
+      "meinen weichen Schuhen",
+      "weichen Schuhen"
+     ]
+    ]
+   },
+   "examples": [
+    "Der alte Hut gehört meinem Opa.",
+    "Mein alter Hut ist weg.",
+    "Alter Hut zu verschenken!",
+    "Mit diesem alten Hut gehst du nicht aus dem Haus!"
+   ],
+   "checks": [
+    {
+     "show": "Im Schaufenster hängt ein ___ Kostüm.",
+     "options": [
+      "blaues",
+      "blaue",
+      "blauen"
+     ],
+     "answer": "blaues"
+    },
+    {
+     "show": "Mit dieser ___ Ware kann man nichts verdienen.",
+     "options": [
+      "billiger",
+      "billigen",
+      "billige"
+     ],
+     "answer": "billigen"
+    },
+    {
+     "options": [
+      "Mein linker Strumpf hat ein Loch.",
+      "Mein linke Strumpf hat ein Loch.",
+      "Mein linken Strumpf hat ein Loch."
+     ],
+     "answer": "Mein linker Strumpf hat ein Loch."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "viele alte Bücher",
+      "alle alten Bücher"
+     ],
+     [
+      "einige gute Ideen",
+      "keine guten Ideen"
+     ],
+     [
+      "mehrere große Räume",
+      "diese großen Räume"
+     ],
+     [
+      "zwei neue Hosen",
+      "beide neuen Hosen"
+     ],
+     [
+      "wenige freie Plätze",
+      "meine freien Tage"
+     ]
+    ],
+    "say": [
+     "viele alte Bücher, alle alten Bücher",
+     "einige gute Ideen, keine guten Ideen",
+     "mehrere große Räume, diese großen Räume",
+     "zwei neue Hosen, beide neuen Hosen",
+     "wenige freie Plätze, meine freien Tage"
+    ]
+   },
+   "examples": [
+    "Die Händlerin hat viele günstige Angebote.",
+    "Alle neuen Modelle sind schon verkauft.",
+    "Er kommt mit zwei großen, schweren Koffern.",
+    "In vielen kleinen Läden kann man nicht mit Karte bezahlen."
+   ],
+   "checks": [
+    {
+     "show": "Auf dem Flohmarkt gab es mehrere ___ Händler.",
+     "options": [
+      "netten",
+      "netter",
+      "nette"
+     ],
+     "answer": "nette"
+    },
+    {
+     "options": [
+      "Beide braunen Hüte passen mir nicht.",
+      "Beide braune Hüte passen mir nicht.",
+      "Beiden braunen Hüte passen mir nicht."
+     ],
+     "answer": "Beide braunen Hüte passen mir nicht."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Der Preis ist besser.",
+      "Das ist ein besserer Preis."
+     ],
+     [
+      "Die Größe ist kleiner.",
+      "Ich brauche eine kleinere Größe."
+     ],
+     [
+      "Das Auto ist größer.",
+      "Er kommt mit einem größeren Auto."
+     ],
+     [
+      "Dieses Angebot ist am billigsten.",
+      "Das ist das billigste Angebot."
+     ],
+     [
+      "Diese Marke ist am beliebtesten.",
+      "Das ist die beliebteste Marke."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Die Verkäuferin hat mir ein schmaleres Regal gezeigt.",
+    "In einem anderen Laden habe ich einen niedrigeren Preis gesehen.",
+    "Das ist der schönste Stoff, den ich je gesehen habe.",
+    "Mit weniger Möbeln sieht das Zimmer riesig aus."
+   ],
+   "checks": [
+    {
+     "show": "Für den Winter brauchst du eine ___ Jacke.",
+     "options": [
+      "wärmer",
+      "mehr warme",
+      "wärmere"
+     ],
+     "answer": "wärmere"
+    },
+    {
+     "options": [
+      "Ich nehme die am billigsten Lampe.",
+      "Ich nehme die billigste Lampe.",
+      "Ich nehme die billigsten Lampe."
+     ],
+     "answer": "Ich nehme die billigste Lampe."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "teuer",
+      "ein teures Original"
+     ],
+     [
+      "dunkel",
+      "ein dunkles Zimmer"
+     ],
+     [
+      "hoch",
+      "ein hohes Regal"
+     ],
+     [
+      "lila",
+      "ein lila Bikini"
+     ],
+     [
+      "violett",
+      "ein violetter Stoff"
+     ],
+     [
+      "Köln",
+      "die Kölner Innenstadt"
+     ],
+     [
+      "dunkelgrün",
+      "eine dunkelgrüne Couch"
+     ],
+     [
+      "links, rechts",
+      "die linke Tür, die rechte Tür"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Der Tisch steht schief, das linke Bein ist kürzer.",
+    "Sauren Wein kann ich nicht trinken.",
+    "In der mittleren Schublade liegen dunkelblaue Socken."
+   ],
+   "checks": [
+    {
+     "show": "Bei so einer ___ Miete kann ich nichts sparen.",
+     "options": [
+      "hochen",
+      "hohen",
+      "hoher"
+     ],
+     "answer": "hohen"
+    },
+    {
+     "options": [
+      "Wir treffen uns am Hamburgeren Hafen.",
+      "Wir treffen uns am hamburger Hafen.",
+      "Wir treffen uns am Hamburger Hafen."
+     ],
+     "answer": "Wir treffen uns am Hamburger Hafen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich verkaufe ein rotes Sofa.",
+      "Verkaufe rotes Sofa"
+     ],
+     [
+      "Es ist in einem guten Zustand.",
+      "in gutem Zustand"
+     ],
+     [
+      "Es ist aus echtem Leder.",
+      "echtes Leder"
+     ],
+     [
+      "Es ist zwei Meter lang.",
+      "Länge: 2 m"
+     ],
+     [
+      "Sie müssen es abholen.",
+      "nur Abholung"
+     ],
+     [
+      "Der Preis ist fest.",
+      "Festpreis"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Schönes altes Regal aus dunklem Holz, Höhe 1,80 m.",
+    "Verkaufe zwei fast neue Hüte, beide zusammen 25 Euro.",
+    "Die Waage zeigt vier Kilo: So viel wiegt die Lampe."
+   ],
+   "checks": [
+    {
+     "options": [
+      "40 Euro, Festpreis",
+      "40 Euro VB",
+      "zu verschenken"
+     ],
+     "answer": "40 Euro, Festpreis"
+    },
+    {
+     "say": "Der Schrank ist einen Meter breit, zwei Meter zehn hoch und sechzig Zentimeter tief.",
+     "options": [
+      "1,00 m",
+      "0,60 m",
+      "2,10 m"
+     ],
+     "answer": "2,10 m"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Ist das Regal noch da?"
+     ],
+     [
+      "",
+      "In was für einem Zustand ist es?"
+     ],
+     [
+      "",
+      "Würden Sie es auch für 50 Euro verkaufen?"
+     ],
+     [
+      "",
+      "Es hat leider einen Fleck, deshalb dachte ich an 50 Euro."
+     ],
+     [
+      "",
+      "Einverstanden, dann komme ich um sechs."
+     ],
+     [
+      "",
+      "Das ist mir leider zu teuer. Trotzdem vielen Dank!"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Können Sie mir beim Preis noch etwas entgegenkommen?",
+    "Ich würde es gern sehen, bevor ich bezahle.",
+    "Was für eine Marke ist das?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "40 Euro, letzter Preis, ich komme heute.",
+      "Guten Tag, der Tisch gefällt mir gut. Würden Sie ihn auch für 65 Euro verkaufen?",
+      "Hallo, warum ist der alte Tisch so teuer?"
+     ],
+     "answer": "Guten Tag, der Tisch gefällt mir gut. Würden Sie ihn auch für 65 Euro verkaufen?"
+    },
+    {
+     "show": "„Ich wohne gerade in England. Überweisen Sie bitte heute 300 Euro, dann schicke ich Ihnen morgen die Kamera.“",
+     "options": [
+      "Ich überweise nichts und suche ein anderes Angebot.",
+      "Ich überweise heute und warte auf das Paket.",
+      "Ich überweise heute nur 150 Euro."
+     ],
+     "answer": "Ich überweise nichts und suche ein anderes Angebot."
+    },
+    {
+     "options": [
+      "Aus was für ein Stoff ist das Kostüm?",
+      "Aus was für einem Stoff ist das Kostüm?",
+      "Aus was für einen Stoff ist das Kostüm?"
+     ],
+     "answer": "Aus was für einem Stoff ist das Kostüm?"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "ad",
+   "titleDe": "Vier Anzeigen",
+   "de": "A\nRiesige Auswahl an gebrauchten Möbeln! In unserem Lager finden Sie Schränke, Tische und Betten aus zweiter Hand. Gute Qualität, kleine Preise. Wir bringen Ihnen die Möbel auch nach Hause (30 Euro). Kein Verkauf von elektrischen Geräten. Mo.–Sa. 10–18 Uhr.\n\nB\nFamilie zieht um und verschenkt: runder Tisch mit vier Stühlen, alte, aber funktionierende Waschmaschine, viele gute Kinderbücher. Alles umsonst! Sie müssen die Sachen aber bis Sonntag selbst abholen.\n\nC\nSchicke Damenmode, wie neu: zwei lange, elegante Kleider und ein dunkelblaues Kostüm, Größe 38, bekannte Marken. Nur einmal getragen. 60 Euro pro Teil. Versand möglich.\n\nD\nKleine Werkstatt repariert alte Waschmaschinen, Herde und Kühlschränke. Faire Preise, schnelle Hilfe, oft noch am selben Tag. Wir kaufen auch defekte Geräte.",
+   "checks": [
+    {
+     "show": "Leila fährt zu einer Hochzeit und braucht schöne Kleidung. Sie hat keine Zeit, etwas abzuholen.",
+     "options": [
+      "Anzeige C",
+      "Anzeige B",
+      "keine Anzeige"
+     ],
+     "answer": "Anzeige C"
+    },
+    {
+     "show": "Marek ist umgezogen und hat noch keine Waschmaschine. Er kann nichts ausgeben, aber ein Freund leiht ihm sein großes Auto.",
+     "options": [
+      "Anzeige D",
+      "Anzeige A",
+      "Anzeige B"
+     ],
+     "answer": "Anzeige B"
+    },
+    {
+     "show": "Tim sucht einen gebrauchten Fernseher mit großem Bildschirm.",
+     "options": [
+      "keine Anzeige",
+      "Anzeige A",
+      "Anzeige D"
+     ],
+     "answer": "keine Anzeige"
+    },
+    {
+     "show": "Iryna möchte einen großen Schrank kaufen, aber sie hat kein Auto.",
+     "options": [
+      "Anzeige B",
+      "Anzeige C",
+      "Anzeige A"
+     ],
+     "answer": "Anzeige A"
+    }
+   ]
+  },
+  {
+   "kind": "chat",
+   "titleDe": "Ist das Fahrrad noch da?",
+   "de": "Priya: Guten Tag, ist das grüne Damenrad noch da? Es sieht sehr schön aus. Wissen Sie, wie alt es ist?\nMax: Hallo! Ja, noch da. Ich habe es vor fünf Jahren neu gekauft, bin aber selten gefahren. Der hintere Reifen verliert etwas Luft, den müssen Sie wechseln.\nPriya: Danke für die ehrliche Antwort! In der Anzeige stehen 150 Euro VB. Ein neuer Reifen kostet ungefähr 25 Euro. Würden Sie das Rad für 125 Euro verkaufen?\nMax: Hm, 130, und ich gebe Ihnen noch ein festes Schloss dazu.\nPriya: Gern! Kann ich es morgen Abend sehen und dann bar bezahlen?\nMax: Morgen arbeite ich bis zehn. Geht es auch am Samstagvormittag?\nPriya: Ja, Samstag um elf passt mir gut. Schicken Sie mir bitte noch Ihre Adresse?",
+   "checks": [
+    {
+     "options": [
+      "Weil das Rad schon fünf Jahre alt ist.",
+      "Weil sie den Reifen bezahlen muss.",
+      "Weil sie es selbst abholt."
+     ],
+     "answer": "Weil sie den Reifen bezahlen muss."
+    },
+    {
+     "options": [
+      "Bevor sie das Rad sieht.",
+      "Wenn sie das Rad gesehen hat.",
+      "Wenn der neue Reifen da ist."
+     ],
+     "answer": "Wenn sie das Rad gesehen hat."
+    },
+    {
+     "show": "Priya holt das Fahrrad am nächsten Abend ab.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich trinke gern starker Kaffee.",
+   "Ich trinke gern starken Kaffee."
+  ],
+  [
+   "Das ist ein Tisch mit gute Qualität.",
+   "Das ist ein Tisch mit guter Qualität."
+  ],
+  [
+   "Der Laden hat viele schönen Möbel.",
+   "Der Laden hat viele schöne Möbel."
+  ],
+  [
+   "Alle neue Modelle sind teuer.",
+   "Alle neuen Modelle sind teuer."
+  ],
+  [
+   "Das ist das am billigste Angebot.",
+   "Das ist das billigste Angebot."
+  ],
+  [
+   "Ich brauche einen besser Preis.",
+   "Ich brauche einen besseren Preis."
+  ],
+  [
+   "Wir haben ein hoches Regal gekauft.",
+   "Wir haben ein hohes Regal gekauft."
+  ]
+ ],
+ "cloze": {
+  "text": "Guten Tag Frau Vogt,\nich bin an dem {0} Schrank aus Ihrer Anzeige interessiert. Er passt gut zu meinen {1} Möbeln. Ich habe noch zwei {2} Fragen: Wie hoch ist er genau? Unsere Räume sind ziemlich niedrig. Und ist er wirklich aus {3} Holz?\nAuf dem Foto sehe ich an der linken Seite einige {4} Flecken. Können Sie mir deshalb vielleicht einen {5} Preis machen? Ich dachte an 70 Euro. Am Samstag kann ich mit {6} Freunden kommen, den Schrank abholen und bar bezahlen.\nViele Grüße\nIryna Koval",
+  "gaps": [
+   [
+    [
+     "großer",
+     "großem",
+     "großen"
+    ],
+    "großen"
+   ],
+   [
+    [
+     "alten",
+     "alte",
+     "alter"
+    ],
+    "alten"
+   ],
+   [
+    [
+     "kurzen",
+     "kurzer",
+     "kurze"
+    ],
+    "kurze"
+   ],
+   [
+    [
+     "echten",
+     "echtem",
+     "echter"
+    ],
+    "echtem"
+   ],
+   [
+    [
+     "dunkle",
+     "dunklen",
+     "dunkler"
+    ],
+    "dunkle"
+   ],
+   [
+    [
+     "besser",
+     "besseren",
+     "bessere"
+    ],
+    "besseren"
+   ],
+   [
+    [
+     "starken",
+     "starke",
+     "starker"
+    ],
+    "starken"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 45,
+  "max": 75,
+  "starts": [
+   [
+    "Zum Frühstück mag ich …",
+    "Zum Frühstück mag ich starken Kaffee und frisches Brot."
+   ],
+   [
+    "Mein Zimmer / Meine Wohnung hat …",
+    "Meine Wohnung hat zwei helle Zimmer und eine kleine Küche."
+   ],
+   [
+    "Heute trage ich …",
+    "Heute trage ich eine dunkelblaue Hose und ein weißes Hemd."
+   ],
+   [
+    "Ich brauche bald einen neuen / eine neue / ein neues …, weil …",
+    "Ich brauche bald ein größeres Bett, weil mein altes zu schmal ist."
+   ],
+   [
+    "Der Preis ist zu hoch. Sie sagen: …",
+    "Das Rad gefällt mir. Würden Sie es auch für 90 Euro verkaufen?"
+   ]
+  ],
+  "model": "Schöner Tisch aus hellem Holz zu verkaufen!\nVerkaufe runden Tisch in gutem Zustand, mit zwei weißen Stühlen. Breite 90 cm, Höhe 75 cm. Er hat einen kleinen, dunklen Fleck, sonst ist er wie neu. Ich ziehe in eine kleinere Wohnung und habe leider keinen Platz mehr. Preis: 60 Euro VB, nur Abholung in Köln. Bei Interesse schicke ich gern noch weitere Fotos."
+ },
+ "words": [
+  [
+   "aus zweiter Hand",
+   "phrase",
+   "Fast alle meine Möbel sind aus zweiter Hand.",
+   "",
+   ""
+  ],
+  [
+   "die Auswahl",
+   "noun",
+   "In diesem Laden ist die Auswahl größer.",
+   "",
+   ""
+  ],
+  [
+   "(sich etwas) aussuchen",
+   "verb",
+   "Such dir einen Stoff aus!",
+   "",
+   "sucht aus, hat ausgesucht"
+  ],
+  [
+   "anschaffen",
+   "verb",
+   "Wir haben uns einen neuen Kühlschrank angeschafft.",
+   "",
+   "(sich) etwas anschaffen; schafft an, hat angeschafft"
+  ],
+  [
+   "die Ware",
+   "noun",
+   "Die Ware kommt immer am Dienstag.",
+   "die Waren",
+   ""
+  ],
+  [
+   "die Marke",
+   "noun",
+   "Diese Marke kenne ich nicht.",
+   "die Marken",
+   ""
+  ],
+  [
+   "das Original",
+   "noun",
+   "Das Bild ist leider kein Original.",
+   "die Originale",
+   ""
+  ],
+  [
+   "der Händler",
+   "noun",
+   "Der Händler gibt mir ein Jahr Garantie.",
+   "die Händler",
+   "Frau: die Händlerin"
+  ],
+  [
+   "der Handel",
+   "noun",
+   "Der Handel im Internet wächst.",
+   "",
+   ""
+  ],
+  [
+   "das Schaufenster",
+   "noun",
+   "Die Tasche im Schaufenster gefällt mir.",
+   "die Schaufenster",
+   ""
+  ],
+  [
+   "das Sonderangebot",
+   "noun",
+   "Kaffee ist diese Woche im Sonderangebot.",
+   "die Sonderangebote",
+   ""
+  ],
+  [
+   "der Rabatt",
+   "noun",
+   "Auf alle Winterjacken gibt es zwanzig Prozent Rabatt.",
+   "die Rabatte",
+   ""
+  ],
+  [
+   "gratis",
+   "adverb",
+   "Zu jedem Handy gibt es eine Hülle gratis.",
+   "",
+   ""
+  ],
+  [
+   "umsonst",
+   "adverb",
+   "Im Museum kommen Kinder umsonst hinein.",
+   "",
+   ""
+  ],
+  [
+   "wert",
+   "adjective",
+   "Das alte Auto ist nur noch 500 Euro wert.",
+   "",
+   "nur mit sein"
+  ],
+  [
+   "der Wert",
+   "noun",
+   "Der Ring hat für mich einen besonderen Wert.",
+   "die Werte",
+   ""
+  ],
+  [
+   "wertvoll",
+   "adjective",
+   "Lassen Sie keine wertvollen Dinge im Auto liegen!",
+   "",
+   ""
+  ],
+  [
+   "wertlos",
+   "adjective",
+   "Ohne Schlüssel ist das Schloss wertlos.",
+   "",
+   ""
+  ],
+  [
+   "messen",
+   "verb",
+   "Ich messe zuerst die Tür.",
+   "",
+   "misst, maß, hat gemessen"
+  ],
+  [
+   "wiegen",
+   "verb",
+   "Der Koffer wiegt 23 Kilo.",
+   "",
+   "wog, hat gewogen"
+  ],
+  [
+   "die Breite",
+   "noun",
+   "Bitte messen Sie auch die Breite.",
+   "die Breiten",
+   ""
+  ],
+  [
+   "die Länge",
+   "noun",
+   "Die Länge der Hose ist richtig.",
+   "die Längen",
+   ""
+  ],
+  [
+   "die Höhe",
+   "noun",
+   "Das Regal hat eine Höhe von zwei Metern.",
+   "die Höhen",
+   ""
+  ],
+  [
+   "schmal",
+   "adjective",
+   "Die Straße ist hier sehr schmal.",
+   "",
+   ""
+  ],
+  [
+   "niedrig",
+   "adjective",
+   "Vorsicht, die Tür ist niedrig!",
+   "",
+   ""
+  ],
+  [
+   "riesig",
+   "adjective",
+   "Sie wohnen in einem riesigen Haus.",
+   "",
+   ""
+  ],
+  [
+   "fest",
+   "adjective",
+   "Für die Berge brauchst du feste Schuhe.",
+   "",
+   ""
+  ],
+  [
+   "locker",
+   "adjective",
+   "Der Knopf ist locker.",
+   "",
+   ""
+  ],
+  [
+   "farbig",
+   "adjective",
+   "Hast du auch farbiges Papier?",
+   "",
+   ""
+  ],
+  [
+   "gemütlich",
+   "adjective",
+   "Bei euch ist es immer so gemütlich.",
+   "",
+   ""
+  ],
+  [
+   "perfekt",
+   "adjective",
+   "Das Kleid passt perfekt.",
+   "",
+   ""
+  ],
+  [
+   "ausgezeichnet",
+   "adjective",
+   "Das Essen war ausgezeichnet.",
+   "",
+   ""
+  ],
+  [
+   "extra",
+   "adverb",
+   "Der Käse kostet einen Euro extra.",
+   "",
+   ""
+  ],
+  [
+   "der Stil",
+   "noun",
+   "Dieser Stil passt gut zu dir.",
+   "die Stile",
+   ""
+  ],
+  [
+   "chic",
+   "adjective",
+   "Du siehst heute sehr chic aus!",
+   "",
+   "auch: schick; vor dem Nomen: ein schickes Kleid"
+  ],
+  [
+   "das Kostüm",
+   "noun",
+   "Zum Karneval braucht Ben ein lustiges Kostüm.",
+   "die Kostüme",
+   ""
+  ],
+  [
+   "der Hut",
+   "noun",
+   "Mein Opa trägt immer einen Hut.",
+   "die Hüte",
+   ""
+  ],
+  [
+   "der Strumpf",
+   "noun",
+   "Im Winter trage ich warme Strümpfe.",
+   "die Strümpfe",
+   ""
+  ],
+  [
+   "anhaben",
+   "verb",
+   "Was hattest du gestern an?",
+   "",
+   "hat an, hatte an, hat angehabt"
+  ],
+  [
+   "der Zustand",
+   "noun",
+   "Das Auto ist in einem schlechten Zustand.",
+   "die Zustände",
+   ""
+  ]
+ ],
+ "also": {
+  "25": [
+   "Ich nehme die hellere"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "der Geschmack",
+     "guter Geschmack"
+    ],
+    [
+     "die Ware",
+     "neue Ware"
+    ],
+    [
+     "das Material",
+     "festes Material"
+    ],
+    [
+     "mit dem Material",
+     "mit festem Material"
+    ],
+    [
+     "mit der Ware",
+     "mit neuer Ware"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Kalte Wasser steht im Kühlschrank.",
+    "Kalter Wasser steht im Kühlschrank.",
+    "Kaltes Wasser steht im Kühlschrank."
+   ],
+   "Kaltes Wasser steht im Kühlschrank."
+  ],
+  [
+   "hear",
+   "in schlechtem Zustand",
+   [
+    "in schlechtem Zustand",
+    "in schlechten Zuständen",
+    "in schlechter Qualität"
+   ],
+   "in schlechtem Zustand"
+  ],
+  [
+   "gap",
+   "Nachmittags trinke ich nur ___ Tee. (grün)",
+   "grünen"
+  ],
+  [
+   "gap",
+   "Auf dem Markt gibt es ___ Gemüse. (frisch)",
+   "frisches"
+  ],
+  [
+   "gap",
+   "Der Pullover ist aus ___ Wolle. (dick)",
+   "dicker"
+  ],
+  [
+   "gap",
+   "Diese Kiste ist aus ___ Holz. (dunkel)",
+   "dunklem"
+  ],
+  [
+   "gap",
+   "Wir suchen einen Laden mit ___ Preisen. (niedrig)",
+   "niedrigen"
+  ],
+  [
+   "choice",
+   [
+    "Der Händler hat mir ein gute Angebot gemacht.",
+    "Der Händler hat mir ein guten Angebot gemacht.",
+    "Der Händler hat mir ein gutes Angebot gemacht."
+   ],
+   "Der Händler hat mir ein gutes Angebot gemacht."
+  ],
+  [
+   "gap",
+   "Mit diesem ___ Hammer kannst du nicht arbeiten. (klein)",
+   "kleinen"
+  ],
+  [
+   "hear",
+   "120 Euro? Das ist mir zu viel. – Gut, sagen wir 100, aber dann holen Sie den Schrank heute noch ab. – Abgemacht!",
+   [
+    "120 Euro",
+    "100 Euro",
+    "20 Euro"
+   ],
+   "100 Euro"
+  ],
+  [
+   "gap",
+   "Im Schaufenster stehen viele ___ Schuhe. (elegant)",
+   "elegante"
+  ],
+  [
+   "gap",
+   "Alle ___ Teller sind schon verkauft. (weiß)",
+   "weißen"
+  ],
+  [
+   "choice",
+   [
+    "Ich habe noch zwei alten Lampen im Keller.",
+    "Ich habe noch zwei alte Lampen im Keller.",
+    "Ich habe noch zwei alter Lampen im Keller."
+   ],
+   "Ich habe noch zwei alte Lampen im Keller."
+  ],
+  [
+   "gap",
+   "Für das Wohnzimmer brauchen wir einen ___ Teppich. (größer)",
+   "größeren"
+  ],
+  [
+   "gap",
+   "Das ist die ___ Waschmaschine im ganzen Laden. (am leisesten)",
+   "leiseste"
+  ],
+  [
+   "choice",
+   [
+    "Seit Mai wohnen wir in einem kleiner Haus.",
+    "Seit Mai wohnen wir in einem mehr kleinen Haus.",
+    "Seit Mai wohnen wir in einem kleineren Haus."
+   ],
+   "Seit Mai wohnen wir in einem kleineren Haus."
+  ],
+  [
+   "gap",
+   "Hinter dem Haus steht ein ___ Baum. (hoch)",
+   "hoher"
+  ],
+  [
+   "choice",
+   [
+    "Sie hat ein rosa T-Shirt an.",
+    "Sie hat ein rosaes T-Shirt an.",
+    "Sie hat ein rosanen T-Shirt an."
+   ],
+   "Sie hat ein rosa T-Shirt an."
+  ],
+  [
+   "listen",
+   "Haben Sie die Hose auch in einer kleineren Größe?",
+   "Haben Sie die Hose auch in einer ___ Größe?",
+   "kleineren"
+  ],
+  [
+   "hear",
+   "Der Tisch ist einen Meter zwanzig lang, achtzig Zentimeter breit und fünfundsiebzig Zentimeter hoch.",
+   [
+    "120 cm",
+    "75 cm",
+    "80 cm"
+   ],
+   "80 cm"
+  ],
+  [
+   "gap",
+   "Wie ___ ist das Paket? – Es wiegt vier Kilo.",
+   "schwer"
+  ],
+  [
+   "order",
+   "In dem alten Schrank hängen meine neuen Kleider"
+  ],
+  [
+   "rewrite",
+   "Ich verkaufe ein kleines Regal in einem guten Zustand. → Verkaufe …",
+   "Verkaufe kleines Regal in gutem Zustand."
+  ],
+  [
+   "rewrite",
+   "Welche Lampe nehmen Sie? Diese Lampe ist heller. → Ich nehme die …",
+   "Ich nehme die hellere Lampe."
+  ],
+  [
+   "listen",
+   "Ich bezahle höchstens dreißig Euro für das Bild.",
+   "Ich bezahle ___ dreißig Euro für das Bild.",
+   "höchstens"
+  ],
+  [
+   "gap",
+   "Das ist der Stoff, aus ___ ich ein Kleid nähen will.",
+   "dem"
+  ],
+  [
+   "choice",
+   [
+    "Ich bin mit der neue Kamera sehr zufrieden.",
+    "Ich bin mit der neuen Kamera sehr zufrieden.",
+    "Ich bin von der neuen Kamera sehr zufrieden."
+   ],
+   "Ich bin mit der neuen Kamera sehr zufrieden."
+  ],
+  [
+   "gap",
+   "Wir haben vor, uns ein ___ Auto anzuschaffen. (gebraucht)",
+   "gebrauchtes"
+  ],
+  [
+   "rewrite",
+   "Der Hut ist teuer. Trotzdem kaufe ich ihn. → Obwohl …",
+   "Obwohl der Hut teuer ist, kaufe ich ihn."
+  ],
+  [
+   "speak",
+   "Verkaufe rotes Fahrrad in sehr gutem Zustand."
+  ],
+  [
+   "speak",
+   "Haben Sie das Hemd auch in einer größeren Größe?"
+  ]
+ ]
+}

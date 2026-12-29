@@ -1,0 +1,1343 @@
+{
+ "id": "b1-14",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Es hängt davon ab: Verben mit Präposition 2",
+ "dialogue": {
+  "titleDe": "Nach der Feier",
+  "lines": [
+   [
+    "Amina",
+    "Priya, bist du noch wütend auf mich?"
+   ],
+   [
+    "Priya",
+    "Wütend nicht, aber ich war enttäuscht. Ich hatte mich auf dich verlassen."
+   ],
+   [
+    "Amina",
+    "Ich weiß. Ich hatte dir versprochen, beim Kochen zu helfen."
+   ],
+   [
+    "Priya",
+    "Ja. Und ich habe mich darüber gewundert, dass du nicht angerufen hast."
+   ],
+   [
+    "Amina",
+    "Eine Kollegin wurde krank, und ich musste bis zehn Uhr bleiben. Vor lauter Stress habe ich nicht daran gedacht, dich anzurufen. Verzeihung!"
+   ],
+   [
+    "Priya",
+    "Das verstehe ich. Aber ich habe mir Sorgen um dich gemacht."
+   ],
+   [
+    "Amina",
+    "Das tut mir wirklich leid. Das nächste Mal rufe ich sofort an."
+   ],
+   [
+    "Priya",
+    "Gut. Darauf verlasse ich mich!"
+   ],
+   [
+    "Amina",
+    "Und wie war die Feier?"
+   ],
+   [
+    "Priya",
+    "Laut und fröhlich. Nur du hast gefehlt."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Sie war enttäuscht.",
+     "Sie war sehr wütend.",
+     "Sie war eifersüchtig."
+    ],
+    "answer": "Sie war enttäuscht."
+   },
+   {
+    "options": [
+     "Sie war an dem Tag krank.",
+     "Sie musste länger arbeiten.",
+     "Sie hatte Streit mit einer Kollegin."
+    ],
+    "answer": "Sie musste länger arbeiten."
+   },
+   {
+    "options": [
+     "Sie sagt das nächste Mal gleich Bescheid.",
+     "Sie kocht das nächste Mal allein.",
+     "Sie macht bald selbst eine Feier."
+    ],
+    "answer": "Sie sagt das nächste Mal gleich Bescheid."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "sich bedanken bei + Dativ, für + Akkusativ",
+      "Ich bedanke mich bei dir für den Tipp."
+     ],
+     [
+      "sich bewerben um + Akkusativ",
+      "Sie bewirbt sich um einen Platz."
+     ],
+     [
+      "sich freuen auf + Akkusativ (später)",
+      "Ich freue mich auf den Urlaub."
+     ],
+     [
+      "sich freuen über + Akkusativ (jetzt)",
+      "Ich freue mich über den Brief."
+     ],
+     [
+      "sich erinnern an + Akkusativ",
+      "Ich erinnere mich an den Tag."
+     ],
+     [
+      "sich interessieren für + Akkusativ",
+      "Er interessiert sich für den Beruf."
+     ],
+     [
+      "sich kümmern um + Akkusativ",
+      "Wer kümmert sich um den Hund?"
+     ],
+     [
+      "sprechen über + Akkusativ, mit + Dativ",
+      "Ich spreche mit ihm über den Plan."
+     ],
+     [
+      "teilnehmen an + Dativ",
+      "Wir nehmen am Kurs teil."
+     ],
+     [
+      "sich treffen mit + Dativ",
+      "Sie trifft sich mit ihrem Bruder."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Hast du dich schon bei den Nachbarn für die Hilfe bedankt?",
+    "Er kümmert sich um seinen kranken Vater.",
+    "Am Ausflug haben alle teilgenommen."
+   ],
+   "checks": [
+    {
+     "show": "Erinnerst du dich noch an ___ Umzug vor drei Jahren?",
+     "options": [
+      "dem",
+      "der",
+      "den"
+     ],
+     "answer": "den"
+    },
+    {
+     "show": "Er hat sich ___ mir für das Geschenk bedankt.",
+     "options": [
+      "bei",
+      "an",
+      "zu"
+     ],
+     "answer": "bei"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "achten auf",
+      "Achten Sie bitte auf den Verkehr!"
+     ],
+     [
+      "sich verlassen auf",
+      "Auf meinen Bruder kann ich mich verlassen."
+     ],
+     [
+      "verzichten auf",
+      "Heute verzichte ich auf den Nachtisch."
+     ],
+     [
+      "sich konzentrieren auf",
+      "Ich muss mich auf den Text konzentrieren."
+     ],
+     [
+      "sich vorbereiten auf",
+      "Wir bereiten uns auf den Test vor."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Man kann sich auf dich verlassen.",
+    "Seit einem Jahr verzichtet er auf Zigaretten.",
+    "Bei diesem Lärm kann ich mich nicht konzentrieren.",
+    "Ich vertraue meiner Ärztin."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Kann ich mich auf deinem Freund verlassen?",
+      "Kann ich auf deinen Freund verlassen?",
+      "Kann ich mich auf deinen Freund verlassen?"
+     ],
+     "answer": "Kann ich mich auf deinen Freund verlassen?"
+    },
+    {
+     "show": "Ich esse kein Fleisch mehr, aber auf Käse kann ich nicht ___ .",
+     "options": [
+      "glauben",
+      "verzichten",
+      "verlassen"
+     ],
+     "answer": "verzichten"
+    },
+    {
+     "say": "Nächste Woche ist mein Vorstellungsgespräch. Ich habe schon alle Fragen geübt.",
+     "options": [
+      "Sie verzichtet auf ein Gespräch.",
+      "Sie bereitet sich auf ein Gespräch vor.",
+      "Sie wundert sich über ein Gespräch."
+     ],
+     "answer": "Sie bereitet sich auf ein Gespräch vor."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "nachdenken über",
+      "Ich denke über den Vorschlag nach."
+     ],
+     [
+      "sich wundern über",
+      "Sie wundert sich über den hohen Preis."
+     ],
+     [
+      "sich beschweren über (bei)",
+      "Er beschwert sich beim Hausmeister über den Müll."
+     ],
+     [
+      "sich aufregen über",
+      "Reg dich nicht über den Stau auf!"
+     ],
+     [
+      "sich gewöhnen an",
+      "Ich habe mich an den Winter gewöhnt."
+     ],
+     [
+      "glauben an",
+      "Sie glaubt an ihren Sohn."
+     ],
+     [
+      "sich entscheiden für",
+      "Er hat sich für den blauen Anzug entschieden."
+     ],
+     [
+      "sorgen für",
+      "Oleh sorgt für gute Musik."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Hast du schon über meine Frage nachgedacht?",
+    "An das frühe Aufstehen kann ich mich nicht gewöhnen.",
+    "Über den Service hat sich noch niemand beschwert."
+   ],
+   "checks": [
+    {
+     "show": "Nach zwei Monaten hat sie sich ___ neuen Beruf gewöhnt.",
+     "options": [
+      "an dem",
+      "auf den",
+      "an den"
+     ],
+     "answer": "an den"
+    },
+    {
+     "options": [
+      "Ich beschwere mich an der Rezeption über die Dusche.",
+      "Ich beschwere mich an der Rezeption von der Dusche.",
+      "Ich beschwere mich an der Rezeption auf die Dusche."
+     ],
+     "answer": "Ich beschwere mich an der Rezeption über die Dusche."
+    },
+    {
+     "show": "Drei Stellen passen mir gut. Ich muss noch bis morgen über alles ___ .",
+     "options": [
+      "denken",
+      "glauben",
+      "nachdenken"
+     ],
+     "answer": "nachdenken"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "zweifeln an",
+      "Er zweifelt an seinem Plan."
+     ],
+     [
+      "leiden an (Krankheit)",
+      "Meine Oma leidet an einer schweren Krankheit."
+     ],
+     [
+      "leiden unter (Situation)",
+      "Viele leiden unter dem Stress."
+     ],
+     [
+      "Angst haben vor",
+      "Hast du Angst vor dem Zahnarzt?"
+     ],
+     [
+      "sich fürchten vor",
+      "Das Kind fürchtet sich vor dem Gewitter."
+     ],
+     [
+      "warnen vor",
+      "Das Radio warnt vor dem Sturm."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Zweifelst du an meiner Freundschaft?",
+    "Sie leidet sehr unter der Trennung.",
+    "Die Polizei warnt vor falschen Handwerkern.",
+    "Ich habe keine Angst vor der Prüfung."
+   ],
+   "checks": [
+    {
+     "show": "Mein Mann hat große Angst ___ Flug.",
+     "options": [
+      "vor den",
+      "vor dem",
+      "von dem"
+     ],
+     "answer": "vor dem"
+    },
+    {
+     "show": "Seit ihrem Umzug leidet sie ___ der Einsamkeit.",
+     "options": [
+      "unter",
+      "vor",
+      "auf"
+     ],
+     "answer": "unter"
+    },
+    {
+     "say": "Liebe Nachbarn, passt bitte auf: Ein Mann geht von Tür zu Tür und will ins Haus. Lasst ihn nicht herein!",
+     "options": [
+      "Er zweifelt an einem Mann.",
+      "Er warnt vor einem Mann.",
+      "Er wartet auf einen Mann."
+     ],
+     "answer": "Er warnt vor einem Mann."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "abhängen von",
+      "Das hängt vom Wetter ab."
+     ],
+     [
+      "umgehen mit",
+      "Sie kann gut mit Kindern umgehen."
+     ],
+     [
+      "zurechtkommen mit",
+      "Kommst du mit dem neuen Gerät zurecht?"
+     ],
+     [
+      "sich beschäftigen mit",
+      "Womit beschäftigst du dich in der Freizeit?"
+     ],
+     [
+      "sich erkundigen nach",
+      "Ich erkundige mich nach dem Preis."
+     ],
+     [
+      "gehören zu",
+      "Diese Übung gehört zum ersten Kapitel."
+     ],
+     [
+      "passen zu",
+      "Die Jacke passt gut zu deiner Hose."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Er geht sehr vorsichtig mit dem Geld um.",
+    "Eine Dame hat sich nach dir erkundigt.",
+    "Die beiden passen gut zueinander.",
+    "Mein Gehalt hängt von der Schicht ab."
+   ],
+   "checks": [
+    {
+     "show": "Wie viel du bezahlst, hängt ___ Alter ab.",
+     "options": [
+      "vom",
+      "am",
+      "zum"
+     ],
+     "answer": "vom"
+    },
+    {
+     "options": [
+      "Ich beschäftige mich mit dem Beginn.",
+      "Ich komme mit dem Beginn zurecht.",
+      "Ich erkundige mich nach dem Beginn."
+     ],
+     "answer": "Ich erkundige mich nach dem Beginn."
+    },
+    {
+     "options": [
+      "Lena gehört zu unserer Mannschaft.",
+      "Lena gehört unserer Mannschaft.",
+      "Lena passt unserer Mannschaft."
+     ],
+     "answer": "Lena gehört zu unserer Mannschaft."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "stolz auf + Akkusativ",
+      "Sie ist stolz auf ihren Sohn."
+     ],
+     [
+      "gespannt auf + Akkusativ",
+      "Ich bin gespannt auf den neuen Film."
+     ],
+     [
+      "wütend auf + Akkusativ (Person)",
+      "Er ist wütend auf seinen Chef."
+     ],
+     [
+      "eifersüchtig auf + Akkusativ",
+      "Der Kleine ist eifersüchtig auf das Baby."
+     ],
+     [
+      "zufrieden mit + Dativ",
+      "Wir sind mit dem Zimmer zufrieden."
+     ],
+     [
+      "enttäuscht von + Dativ",
+      "Ich bin enttäuscht von dem Ergebnis."
+     ],
+     [
+      "interessiert an + Dativ",
+      "Sind Sie an dem Angebot interessiert?"
+     ],
+     [
+      "dankbar für + Akkusativ",
+      "Ich bin dir dankbar für deinen Rat."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Auf diese Arbeit kannst du stolz sein.",
+    "Wir sind sehr dankbar für Ihre Hilfe.",
+    "Bist du mit deinem neuen Job zufrieden?",
+    "Warum bist du auf ihn eifersüchtig?"
+   ],
+   "checks": [
+    {
+     "show": "Ich bin schon sehr gespannt ___ Ausflug am Sonntag.",
+     "options": [
+      "auf dem",
+      "über den",
+      "auf den"
+     ],
+     "answer": "auf den"
+    },
+    {
+     "options": [
+      "Ich bin für die Wohnung interessiert.",
+      "Ich bin an der Wohnung interessiert.",
+      "Ich bin an die Wohnung interessiert."
+     ],
+     "answer": "Ich bin an der Wohnung interessiert."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Worauf verlässt du dich? – Auf den Plan.",
+      "Auf wen verlässt du dich? – Auf meinen Mann."
+     ],
+     [
+      "Wovor hat er Angst? – Vor der Prüfung.",
+      "Vor wem hat er Angst? – Vor dem Trainer."
+     ],
+     [
+      "Womit bist du zufrieden? – Mit der Wohnung.",
+      "Mit wem bist du zufrieden? – Mit der Ärztin."
+     ],
+     [
+      "Darüber wundere ich mich.",
+      "Über ihn wundere ich mich."
+     ],
+     [
+      "Davon hängt es ab.",
+      "Von ihr hängt es ab."
+     ]
+    ],
+    "say": [
+     "Worauf verlässt du dich? Auf den Plan. Auf wen verlässt du dich? Auf meinen Mann.",
+     "Wovor hat er Angst? Vor der Prüfung. Vor wem hat er Angst? Vor dem Trainer.",
+     "Womit bist du zufrieden? Mit der Wohnung. Mit wem bist du zufrieden? Mit der Ärztin.",
+     "Darüber wundere ich mich. Über ihn wundere ich mich.",
+     "Davon hängt es ab. Von ihr hängt es ab."
+    ]
+   },
+   "examples": [
+    "Wonach hat sie sich erkundigt?",
+    "Worum geht es in dem Streit?",
+    "Mein neuer Chef ist nett. Mit ihm komme ich gut zurecht.",
+    "Wer ist dafür, und wer ist dagegen?"
+   ],
+   "checks": [
+    {
+     "say": "Auf wen achtest du denn?",
+     "options": [
+      "Auf die Autos.",
+      "Auf die Kinder am Wasser.",
+      "Darauf."
+     ],
+     "answer": "Auf die Kinder am Wasser."
+    },
+    {
+     "show": "Das Zimmer war sehr schmutzig. Sie hat sich ___ aufgeregt.",
+     "options": [
+      "über es",
+      "daran",
+      "darüber"
+     ],
+     "answer": "darüber"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Es hängt von der Zeit ab.",
+      "Es hängt davon ab, ob er Zeit hat."
+     ],
+     [
+      "Ich verlasse mich auf dich.",
+      "Ich verlasse mich darauf, dass du kommst."
+     ],
+     [
+      "Achten Sie auf die Tür!",
+      "Achten Sie darauf, dass die Tür zu ist!"
+     ],
+     [
+      "Ich freue mich auf den Besuch.",
+      "Ich freue mich darauf, dich zu sehen."
+     ],
+     [
+      "Sie hat sich an die Nachtschicht gewöhnt.",
+      "Sie hat sich daran gewöhnt, nachts zu arbeiten."
+     ],
+     [
+      "Er denkt über einen Umzug nach.",
+      "Er denkt darüber nach, nach Bonn zu ziehen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Es hängt vom Chef ab, wann ich Urlaub bekomme.",
+    "Ich habe Angst davor, einen Fehler zu machen.",
+    "Wir sind stolz darauf, dass du es geschafft hast.",
+    "Sie hat sich darüber beschwert, dass niemand zugehört hat."
+   ],
+   "checks": [
+    {
+     "show": "Bitte achte ___, dass das Licht aus ist.",
+     "options": [
+      "darauf",
+      "daran",
+      "auf"
+     ],
+     "answer": "darauf"
+    },
+    {
+     "options": [
+      "Es hängt ab von ob ich frei bekomme.",
+      "Es hängt davon ab, wenn ich bekomme frei.",
+      "Es hängt davon ab, ob ich frei bekomme."
+     ],
+     "answer": "Es hängt davon ab, ob ich frei bekomme."
+    },
+    {
+     "show": "Ich bin stolz darauf, ___ .",
+     "options": [
+      "ich allein mit dem Bus zu fahren",
+      "allein mit dem Bus zu fahren",
+      "allein mit dem Bus fahren"
+     ],
+     "answer": "allein mit dem Bus zu fahren"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Nie kann man sich auf dich verlassen!",
+      "Ich war enttäuscht, weil ich mich auf dich verlassen hatte."
+     ],
+     [
+      "Du denkst immer nur an dich!",
+      "Gestern habe ich mich sehr allein gefühlt."
+     ],
+     [
+      "Immer kommst du zu spät!",
+      "Ich ärgere mich darüber, dass ich so lange warten musste."
+     ],
+     [
+      "Du hast mich beleidigt!",
+      "Dieser Satz hat mir wehgetan."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Lass uns in Ruhe darüber reden.",
+    "Kannst du mir noch einmal verzeihen?",
+    "Nach dem Streit ist Tim auf Diego zugegangen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich habe mich über die lange Wartezeit geärgert.",
+      "Du bist immer so unpünktlich!",
+      "Nie denkst du an die anderen!"
+     ],
+     "answer": "Ich habe mich über die lange Wartezeit geärgert."
+    },
+    {
+     "show": "Der Mann entschuldigt sich.",
+     "say": "Du, wegen gestern … – Ja? – Das war nicht fair von mir. Du hattest recht, und ich habe dich nicht ausreden lassen. – Schon gut. Trinken wir einen Kaffee?",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    },
+    {
+     "show": "Die Frau will heute über den Streit sprechen.",
+     "say": "Hallo, ich bin’s. Hast du kurz Zeit? Ich möchte mit dir über Samstag reden. – Ach, weißt du, ich bin noch zu wütend. Ruf mich bitte am Wochenende noch einmal an. – Gut, das verstehe ich.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "mail",
+   "titleDe": "Eine Freundschaft",
+   "de": "Lieber Jonas,\nwie geht es dir? Ich schreibe dir, weil ich einen ehrlichen Rat brauche. Nils und ich kennen uns seit der Schule, und wir haben uns immer gut verstanden. Seit drei Wochen reden wir aber nicht mehr miteinander.\nEs ging um unseren Urlaub. Wir wollten zusammen nach Italien fahren, und ich hatte mich schon um alles gekümmert. Eine Woche vorher schrieb Nils, dass er lieber mit seiner neuen Freundin wegfährt. Er hat nicht einmal angerufen! Ich habe mich furchtbar darüber aufgeregt und ihm Dinge geschrieben, auf die ich nicht stolz bin.\nInzwischen denke ich oft darüber nach. Eigentlich war ich nicht nur wütend, sondern auch ein bisschen eifersüchtig. Unsere Freundschaft ist mir wichtig, und ich vermisse ihn. Aber ich fürchte mich davor, ihn anzurufen. Vielleicht legt er einfach auf.\nWas meinst du: Soll ich den ersten Schritt machen, oder soll ich darauf warten, dass er sich meldet?\nViele Grüße\nSandra",
+   "checks": [
+    {
+     "options": [
+      "Nils wollte die Reise nicht bezahlen.",
+      "Nils wollte plötzlich ohne sie in den Urlaub.",
+      "Nils hat sich zu wenig um die Reise gekümmert."
+     ],
+     "answer": "Nils wollte plötzlich ohne sie in den Urlaub."
+    },
+    {
+     "options": [
+      "Sie findet sie nicht gut.",
+      "Sie findet sie sehr ehrlich.",
+      "Sie hat sie noch nicht geschickt."
+     ],
+     "answer": "Sie findet sie nicht gut."
+    },
+    {
+     "options": [
+      "ob Nils noch wütend ist",
+      "ob Jonas mit Nils sprechen kann",
+      "ob sie Nils anrufen soll"
+     ],
+     "answer": "ob sie Nils anrufen soll"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich warte für den Bus.",
+   "Ich warte auf den Bus."
+  ],
+  [
+   "Ich interessiere mich an Musik.",
+   "Ich interessiere mich für Musik."
+  ],
+  [
+   "Das hängt an dem Wetter ab.",
+   "Das hängt vom Wetter ab."
+  ],
+  [
+   "Ich habe Angst von Hunden.",
+   "Ich habe Angst vor Hunden."
+  ],
+  [
+   "Ich verlasse mich auf, dass du kommst.",
+   "Ich verlasse mich darauf, dass du kommst."
+  ],
+  [
+   "Das ist mein Chef. Darauf bin ich wütend.",
+   "Das ist mein Chef. Auf ihn bin ich wütend."
+  ],
+  [
+   "Ich habe mich an dem Wetter gewöhnt.",
+   "Ich habe mich an das Wetter gewöhnt."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo Tim,\ngestern haben wir uns gestritten, und ich habe die halbe Nacht {0} nachgedacht. Ja, ich war wütend {1} dich. Wir hatten doch abgemacht, dass wir samstags zusammen putzen, und ich hatte mich {2} verlassen. Aber es war falsch, so laut zu werden. Es tut mir leid, dass ich dich {3} habe.\nIch weiß, dass du gerade große Angst {4} deiner Prüfung hast und dich nur {5} das Lernen konzentrierst. Und ob wir eine gute WG sind, hängt doch nicht {6} ab, wer den Müll wegbringt!\nHast du heute Abend Hunger? Ich koche für uns beide.\nDiego",
+  "gaps": [
+   [
+    [
+     "darüber",
+     "daran",
+     "darauf"
+    ],
+    "darüber"
+   ],
+   [
+    [
+     "vor",
+     "an",
+     "auf"
+    ],
+    "auf"
+   ],
+   [
+    [
+     "davon",
+     "darauf",
+     "dafür"
+    ],
+    "darauf"
+   ],
+   [
+    [
+     "verzichtet",
+     "beleidigt",
+     "gewundert"
+    ],
+    "beleidigt"
+   ],
+   [
+    [
+     "unter",
+     "von",
+     "vor"
+    ],
+    "vor"
+   ],
+   [
+    [
+     "auf",
+     "an",
+     "bei"
+    ],
+    "auf"
+   ],
+   [
+    [
+     "daran",
+     "damit",
+     "davon"
+    ],
+    "davon"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 70,
+  "max": 100,
+  "starts": [
+   [
+    "Ich bin stolz auf …",
+    "Ich bin stolz auf meine Tochter, weil sie so fleißig ist."
+   ],
+   [
+    "Ich habe mich schnell an … gewöhnt.",
+    "Ich habe mich schnell an das Brot in Deutschland gewöhnt."
+   ],
+   [
+    "Ob ich nächstes Jahr in Urlaub fahre, hängt … ab, …",
+    "Ob ich nächstes Jahr in Urlaub fahre, hängt davon ab, wie viel Geld ich spare."
+   ],
+   [
+    "Ich ärgere mich darüber, dass …",
+    "Ich ärgere mich darüber, dass der Bus so oft zu spät kommt."
+   ],
+   [
+    "Auf … kann ich nicht verzichten.",
+    "Auf meinen Kaffee am Morgen kann ich nicht verzichten."
+   ]
+  ],
+  "model": "Liebe Hanna,\nes tut mir sehr leid, dass ich am Samstag nicht gekommen bin. Du hattest dich auf mich verlassen, und sicher warst du enttäuscht von mir. Ich lag mit Fieber im Bett und habe nicht daran gedacht, dich anzurufen. Das war mein Fehler.\nIch möchte dir trotzdem noch helfen. Stehen schon alle Möbel an ihrem Platz? Am Sonntag habe ich den ganzen Tag Zeit. Wenn du willst, bringe ich einen Kuchen mit, und wir reden in Ruhe darüber. Ich hoffe, dass du mir verzeihen kannst.\nLiebe Grüße\nIryna"
+ },
+ "words": [
+  [
+   "abhängen",
+   "verb",
+   "Der Preis hängt von der Größe ab.",
+   "",
+   "+ von + Dativ; hängt ab, hing ab, hat abgehangen"
+  ],
+  [
+   "achten",
+   "verb",
+   "Achte bitte auf deine kleine Schwester!",
+   "",
+   "+ auf + Akkusativ; hat geachtet"
+  ],
+  [
+   "sich verlassen auf",
+   "verb",
+   "Verlassen Sie sich auf mich!",
+   "",
+   "+ Akkusativ; verlässt sich, verließ sich, hat sich verlassen"
+  ],
+  [
+   "verzichten",
+   "verb",
+   "Er verzichtet auf das Auto und fährt Rad.",
+   "",
+   "+ auf + Akkusativ; hat verzichtet"
+  ],
+  [
+   "sich konzentrieren",
+   "verb",
+   "Nach acht Stunden kann ich mich nicht mehr konzentrieren.",
+   "",
+   "+ auf + Akkusativ; hat sich konzentriert"
+  ],
+  [
+   "vertrauen",
+   "verb",
+   "Ich vertraue dir.",
+   "",
+   "+ Dativ oder auf + Akkusativ; hat vertraut"
+  ],
+  [
+   "das Vertrauen",
+   "noun",
+   "Vertrauen ist in einer Beziehung wichtig.",
+   "",
+   ""
+  ],
+  [
+   "folgen",
+   "verb",
+   "Folgen Sie mir bitte, das Büro ist im zweiten Stock.",
+   "",
+   "+ Dativ; ist gefolgt"
+  ],
+  [
+   "nachdenken",
+   "verb",
+   "Denk in Ruhe darüber nach!",
+   "",
+   "+ über + Akkusativ; denkt nach, dachte nach, hat nachgedacht"
+  ],
+  [
+   "sich wundern",
+   "verb",
+   "Ich wundere mich über seine Antwort.",
+   "",
+   "+ über + Akkusativ; hat sich gewundert"
+  ],
+  [
+   "(sich) aufregen",
+   "verb",
+   "Er regt sich über jede Kleinigkeit auf.",
+   "",
+   "+ über + Akkusativ; regt sich auf, hat sich aufgeregt"
+  ],
+  [
+   "sich gewöhnen",
+   "verb",
+   "Die Kinder haben sich schnell an die Kita gewöhnt.",
+   "",
+   "+ an + Akkusativ; hat sich gewöhnt"
+  ],
+  [
+   "gewohnt",
+   "adjective",
+   "Als Krankenpfleger ist er schwere Arbeit gewohnt.",
+   "",
+   "+ Akkusativ"
+  ],
+  [
+   "zweifeln",
+   "verb",
+   "Niemand zweifelt an deinem Talent.",
+   "",
+   "+ an + Dativ; ich zweifle, hat gezweifelt"
+  ],
+  [
+   "der Zweifel",
+   "noun",
+   "Ich habe noch Zweifel an diesem Angebot.",
+   "die Zweifel",
+   ""
+  ],
+  [
+   "leiden",
+   "verb",
+   "Sie leidet unter der Hitze.",
+   "",
+   "+ an / unter + Dativ; litt, hat gelitten"
+  ],
+  [
+   "(sich) fürchten",
+   "verb",
+   "Früher fürchtete ich mich vor großen Hunden.",
+   "",
+   "+ vor + Dativ; hat sich gefürchtet"
+  ],
+  [
+   "ängstlich",
+   "adjective",
+   "Unsere Katze ist sehr ängstlich.",
+   "",
+   ""
+  ],
+  [
+   "warnen",
+   "verb",
+   "Mein Kollege hat mich vor dieser Firma gewarnt.",
+   "",
+   "+ Akkusativ + vor + Dativ; hat gewarnt"
+  ],
+  [
+   "umgehen",
+   "verb",
+   "Mit Stress kann er schlecht umgehen.",
+   "",
+   "+ mit + Dativ; geht um, ging um, ist umgegangen"
+  ],
+  [
+   "zurechtkommen",
+   "verb",
+   "Danke, ich komme allein zurecht.",
+   "",
+   "+ mit + Dativ; kommt zurecht, kam zurecht, ist zurechtgekommen"
+  ],
+  [
+   "(sich) beschäftigen",
+   "verb",
+   "Diese Frage beschäftigt mich seit Tagen.",
+   "",
+   "sich beschäftigen + mit + Dativ; hat (sich) beschäftigt"
+  ],
+  [
+   "sich erkundigen",
+   "verb",
+   "Erkundigen Sie sich bitte an der Information.",
+   "",
+   "+ nach + Dativ; hat sich erkundigt"
+  ],
+  [
+   "die Freude",
+   "noun",
+   "Die Arbeit mit alten Menschen macht mir Freude.",
+   "die Freuden",
+   ""
+  ],
+  [
+   "fröhlich",
+   "adjective",
+   "Sofia ist ein fröhliches Kind.",
+   "",
+   ""
+  ],
+  [
+   "gespannt",
+   "adjective",
+   "Ich bin gespannt, was er sagt.",
+   "",
+   "+ auf + Akkusativ"
+  ],
+  [
+   "stolz",
+   "adjective",
+   "Die stolzen Eltern haben viele Fotos gemacht.",
+   "",
+   "+ auf + Akkusativ"
+  ],
+  [
+   "dankbar",
+   "adjective",
+   "Ich bin dir sehr dankbar.",
+   "",
+   "+ Dativ; + für + Akkusativ"
+  ],
+  [
+   "der Ärger",
+   "noun",
+   "Mit dem neuen Auto hatten wir nur Ärger.",
+   "",
+   ""
+  ],
+  [
+   "ärgerlich",
+   "adjective",
+   "Es ist ärgerlich, dass der Zug ausfällt.",
+   "",
+   ""
+  ],
+  [
+   "enttäuschen",
+   "verb",
+   "Ich möchte dich nicht enttäuschen.",
+   "",
+   "+ Akkusativ; hat enttäuscht"
+  ],
+  [
+   "die Enttäuschung",
+   "noun",
+   "Das Konzert war leider eine Enttäuschung.",
+   "die Enttäuschungen",
+   ""
+  ],
+  [
+   "einsam",
+   "adjective",
+   "Am Anfang war sie hier sehr einsam.",
+   "",
+   ""
+  ],
+  [
+   "vermissen",
+   "verb",
+   "Ich vermisse meine alten Freunde.",
+   "",
+   "+ Akkusativ; hat vermisst"
+  ],
+  [
+   "eifersüchtig",
+   "adjective",
+   "Er wird schnell eifersüchtig.",
+   "",
+   "+ auf + Akkusativ"
+  ],
+  [
+   "hassen",
+   "verb",
+   "Ich hasse es, im Stau zu stehen.",
+   "",
+   "+ Akkusativ; hat gehasst"
+  ],
+  [
+   "der Streit",
+   "noun",
+   "In der WG gab es gestern Streit.",
+   "die Streite (selten)",
+   ""
+  ],
+  [
+   "der Vorwurf",
+   "noun",
+   "Mach mir bitte keine Vorwürfe!",
+   "die Vorwürfe",
+   ""
+  ],
+  [
+   "beleidigen",
+   "verb",
+   "Ich wollte dich nicht beleidigen.",
+   "",
+   "+ Akkusativ; hat beleidigt"
+  ],
+  [
+   "verzeihen",
+   "verb",
+   "Sie hat ihm alles verziehen.",
+   "",
+   "+ Dativ; verzieh, hat verziehen"
+  ],
+  [
+   "umarmen",
+   "verb",
+   "Zum Abschied umarmte sie ihre Freundin.",
+   "",
+   "+ Akkusativ; hat umarmt"
+  ],
+  [
+   "ehrlich",
+   "adjective",
+   "Sei bitte ehrlich zu mir!",
+   "",
+   ""
+  ],
+  [
+   "treu",
+   "adjective",
+   "Mein Hund ist ein treuer Freund.",
+   "",
+   ""
+  ],
+  [
+   "das Verhältnis",
+   "noun",
+   "Ich habe ein gutes Verhältnis zu meinen Eltern.",
+   "die Verhältnisse",
+   "+ zu + Dativ"
+  ]
+ ],
+ "also": {
+  "22": [
+   "Ich warte darauf, dass du mir antwortest"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "achten",
+     "auf die Fehler"
+    ],
+    [
+     "sich gewöhnen",
+     "an die neue Uhrzeit"
+    ],
+    [
+     "nachdenken",
+     "über ein Problem"
+    ],
+    [
+     "sich erkundigen",
+     "nach dem Weg"
+    ],
+    [
+     "zurechtkommen",
+     "mit wenig Geld"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Ich verzichte heute für den Kaffee.",
+    "Ich verzichte heute auf den Kaffee.",
+    "Ich verzichte heute von dem Kaffee."
+   ],
+   "Ich verzichte heute auf den Kaffee."
+  ],
+  [
+   "hear",
+   "Wovor fürchtet sich Ihr Sohn?",
+   [
+    "Vor dem Wasser.",
+    "Vor seinem Onkel.",
+    "Über das Wasser."
+   ],
+   "Vor dem Wasser."
+  ],
+  [
+   "gap",
+   "Der Arzt hat mich ___ diesem Medikament gewarnt.",
+   "vor"
+  ],
+  [
+   "gap",
+   "Diese Bluse passt sehr gut ___ deinem Rock.",
+   "zu"
+  ],
+  [
+   "gap",
+   "Bei der Arbeit muss sie sich ___ die Maschine konzentrieren.",
+   "auf"
+  ],
+  [
+   "gap",
+   "Ich habe an ___ Rat gezweifelt. (dein)",
+   "deinem"
+  ],
+  [
+   "gap",
+   "Wir müssen uns noch an ___ Lärm gewöhnen. (der)",
+   "den"
+  ],
+  [
+   "gap",
+   "Sie leidet schon lange unter ___ schlechten Verhältnis zu ihrem Vater. (das)",
+   "dem"
+  ],
+  [
+   "choice",
+   [
+    "Er hat sich an der Firma über die Lieferung beschwert.",
+    "Er hat sich bei der Firma über die Lieferung beschwert.",
+    "Er hat sich bei der Firma von der Lieferung beschwert."
+   ],
+   "Er hat sich bei der Firma über die Lieferung beschwert."
+  ],
+  [
+   "hear",
+   "Ich bin zwar müde, aber ich habe es geschafft: Heute habe ich mein Zeugnis bekommen!",
+   [
+    "Sie ist stolz auf ihr Zeugnis.",
+    "Sie wartet auf ihr Zeugnis.",
+    "Sie zweifelt an ihrem Zeugnis."
+   ],
+   "Sie ist stolz auf ihr Zeugnis."
+  ],
+  [
+   "gap",
+   "___ hängt der Preis ab? – Von der Größe.",
+   "Wovon"
+  ],
+  [
+   "gap",
+   "Auf ___ bist du so wütend? – Auf meinen Vermieter.",
+   "wen"
+  ],
+  [
+   "gap",
+   "Frau Berger ist krank. Hast du dich schon nach ___ erkundigt?",
+   "ihr"
+  ],
+  [
+   "choice",
+   [
+    "Der neue Trainer ist nett. Ich komme gut damit zurecht.",
+    "Der neue Trainer ist nett. Ich komme gut mit ihn zurecht.",
+    "Der neue Trainer ist nett. Ich komme gut mit ihm zurecht."
+   ],
+   "Der neue Trainer ist nett. Ich komme gut mit ihm zurecht."
+  ],
+  [
+   "listen",
+   "Denk noch einmal in Ruhe darüber nach.",
+   "Denk noch einmal in Ruhe ___ nach.",
+   "darüber"
+  ],
+  [
+   "gap",
+   "Ich habe mich schon daran ___, so früh aufzustehen. (gewöhnen)",
+   "gewöhnt"
+  ],
+  [
+   "gap",
+   "Wir verlassen uns ___, dass Sie pünktlich liefern.",
+   "darauf"
+  ],
+  [
+   "choice",
+   [
+    "Es hängt davon ab, ob die Kita einen Platz für uns hat.",
+    "Es hängt von ab, ob die Kita einen Platz für uns hat.",
+    "Es hängt davon ab, dass die Kita hat einen Platz für uns."
+   ],
+   "Es hängt davon ab, ob die Kita einen Platz für uns hat."
+  ],
+  [
+   "order",
+   "Ich freue mich darauf, euch bald zu sehen"
+  ],
+  [
+   "order",
+   "Achten Sie darauf, dass die Tür geschlossen ist"
+  ],
+  [
+   "rewrite",
+   "Ich warte auf deine Antwort. → Ich warte darauf, dass …",
+   "Ich warte darauf, dass du antwortest."
+  ],
+  [
+   "rewrite",
+   "Er denkt über einen Jobwechsel nach. → Er denkt darüber nach, den Job …",
+   "Er denkt darüber nach, den Job zu wechseln."
+  ],
+  [
+   "rewrite",
+   "Du hast mir geholfen. Ich bin dir dankbar dafür. → Ich bin dir dankbar dafür, dass …",
+   "Ich bin dir dankbar dafür, dass du mir geholfen hast."
+  ],
+  [
+   "hear",
+   "Sag mal, kommst du am Sonntag mit an den See? – Eigentlich gern. Aber meine Schwiegermutter ist krank, und ich weiß noch nicht, ob sie mich braucht.",
+   [
+    "Es hängt vom Wetter ab.",
+    "Es hängt von der Arbeit ab.",
+    "Es hängt von der Schwiegermutter ab."
+   ],
+   "Es hängt von der Schwiegermutter ab."
+  ],
+  [
+   "gap",
+   "Es tut mir leid. Kannst du mir ___ ? (Verzeihung)",
+   "verzeihen"
+  ],
+  [
+   "choice",
+   [
+    "Du bist nie da, wenn ich dich brauche!",
+    "Ich habe mich allein gefühlt, als du nicht gekommen bist.",
+    "Immer lässt du mich allein!"
+   ],
+   "Ich habe mich allein gefühlt, als du nicht gekommen bist."
+  ],
+  [
+   "gap",
+   "Obwohl wir uns gestritten hatten, haben wir uns zum Abschied ___ . (umarmen)",
+   "umarmt"
+  ],
+  [
+   "gap",
+   "Das ist der Kollege, auf ___ man sich immer verlassen kann.",
+   "den"
+  ],
+  [
+   "listen",
+   "Je länger ich hier wohne, desto weniger vermisse ich den Lärm in der Stadt.",
+   "Je länger ich hier wohne, desto weniger ___ ich den Lärm in der Stadt.",
+   "vermisse"
+  ],
+  [
+   "speak",
+   "Es hängt davon ab, ob ich am Samstag arbeiten muss."
+  ],
+  [
+   "speak",
+   "Es tut mir leid, dass ich dich enttäuscht habe."
+  ]
+ ]
+}

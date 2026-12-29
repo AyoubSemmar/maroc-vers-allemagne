@@ -1,0 +1,1276 @@
+{
+ "id": "b1-24",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Der Angestellte, etwas Neues: Adjektive werden Nomen",
+ "dialogue": {
+  "titleDe": "Etwas ganz Schönes",
+  "lines": [
+   [
+    "Leila",
+    "Diego, du lächelst ja so! Gibt es etwas Neues?"
+   ],
+   [
+    "Diego",
+    "Ja, etwas ganz Schönes: Mein Cousin heiratet eine Deutsche!"
+   ],
+   [
+    "Leila",
+    "Das ist ja toll! Wie haben sich die beiden kennengelernt?"
+   ],
+   [
+    "Diego",
+    "Beim Tanzen in Bogotá. Sie war dort mit Bekannten im Urlaub."
+   ],
+   [
+    "Leila",
+    "Und wo feiern sie?"
+   ],
+   [
+    "Diego",
+    "In Köln, an Pfingsten. Es kommen über achtzig Verwandte und Freunde."
+   ],
+   [
+    "Leila",
+    "So viele! Kommt deine ganze Familie aus Kolumbien?"
+   ],
+   [
+    "Diego",
+    "Fast alle. Nur mein Großvater ist leider vor zwei Monaten gestorben."
+   ],
+   [
+    "Leila",
+    "Oh, das tut mir sehr leid. Mein Beileid."
+   ],
+   [
+    "Diego",
+    "Danke. Er war lange krank. Das Wichtigste ist, dass wir jetzt alle zusammen sind."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Diego heiratet eine Frau aus Köln.",
+     "In Diegos Familie gibt es bald eine Hochzeit.",
+     "Diego fährt bald nach Kolumbien."
+    ],
+    "answer": "In Diegos Familie gibt es bald eine Hochzeit."
+   },
+   {
+    "options": [
+     "Beim Tanzen.",
+     "Beim Arbeiten.",
+     "Auf einer Hochzeit."
+    ],
+    "answer": "Beim Tanzen."
+   },
+   {
+    "options": [
+     "Weil Diegos Großvater krank ist.",
+     "Weil nicht alle kommen können.",
+     "Weil Diegos Großvater tot ist."
+    ],
+    "answer": "Weil Diegos Großvater tot ist."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "der kranke Mann",
+      "der Kranke",
+      ""
+     ],
+     [
+      "ein kranker Mann",
+      "ein Kranker",
+      ""
+     ],
+     [
+      "die kranke Frau",
+      "die Kranke",
+      ""
+     ],
+     [
+      "eine kranke Frau",
+      "eine Kranke",
+      ""
+     ],
+     [
+      "die kranken Leute",
+      "die Kranken",
+      ""
+     ],
+     [
+      "kranke Leute",
+      "Kranke",
+      ""
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ein Bekannter von mir ist Koch.",
+    "Eine Verwandte aus Bonn hat uns besucht.",
+    "Der Kranke muss im Bett bleiben."
+   ],
+   "checks": [
+    {
+     "show": "Herr Aslan ist ein ___ von mir.",
+     "options": [
+      "Bekannter",
+      "Bekannte",
+      "Bekannten"
+     ],
+     "answer": "Bekannter"
+    },
+    {
+     "say": "Eine Bekannte hat für dich angerufen.",
+     "options": [
+      "ein Mann",
+      "mehrere Leute",
+      "eine Frau"
+     ],
+     "answer": "eine Frau"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Nominativ: Mann",
+      "der Angestellte",
+      "ein Angestellter",
+      "Angestellter"
+     ],
+     [
+      "Nominativ: Frau",
+      "die Angestellte",
+      "eine Angestellte",
+      "Angestellte"
+     ],
+     [
+      "Nominativ: Plural",
+      "die Angestellten",
+      "meine Angestellten",
+      "Angestellte"
+     ],
+     [
+      "Akkusativ: Mann",
+      "den Angestellten",
+      "einen Angestellten",
+      "–"
+     ],
+     [
+      "Akkusativ: Frau",
+      "die Angestellte",
+      "eine Angestellte",
+      "–"
+     ],
+     [
+      "Akkusativ: Plural",
+      "die Angestellten",
+      "meine Angestellten",
+      "Angestellte"
+     ],
+     [
+      "Dativ: Mann",
+      "dem Angestellten",
+      "einem Angestellten",
+      "–"
+     ],
+     [
+      "Dativ: Frau",
+      "der Angestellten",
+      "einer Angestellten",
+      "–"
+     ],
+     [
+      "Dativ: Plural",
+      "den Angestellten",
+      "meinen Angestellten",
+      "Angestellten"
+     ]
+    ]
+   },
+   "examples": [
+    "Mein Vater war Beamter, meine Mutter war Angestellte.",
+    "Fragen Sie bitte den Angestellten an der Kasse.",
+    "Ich habe mit einer Verwandten telefoniert.",
+    "Die Firma hat dreißig Angestellte."
+   ],
+   "checks": [
+    {
+     "show": "Auf dem Fest habe ich einen alten ___ getroffen.",
+     "options": [
+      "Bekannter",
+      "Bekannten",
+      "Bekannte"
+     ],
+     "answer": "Bekannten"
+    },
+    {
+     "options": [
+      "Angestellter",
+      "Angestellte",
+      "Angestellten"
+     ],
+     "answer": "Angestellte"
+    },
+    {
+     "options": [
+      "Wir haben die Verletzten geholfen.",
+      "Wir haben den Verletzte geholfen.",
+      "Wir haben den Verletzten geholfen."
+     ],
+     "answer": "Wir haben den Verletzten geholfen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "verwandt",
+      "ein Verwandter",
+      "eine Verwandte",
+      "Verwandte"
+     ],
+     [
+      "jugendlich",
+      "ein Jugendlicher",
+      "eine Jugendliche",
+      "Jugendliche"
+     ],
+     [
+      "arbeitslos",
+      "ein Arbeitsloser",
+      "eine Arbeitslose",
+      "Arbeitslose"
+     ],
+     [
+      "deutsch",
+      "ein Deutscher",
+      "eine Deutsche",
+      "Deutsche"
+     ],
+     [
+      "verletzt",
+      "ein Verletzter",
+      "eine Verletzte",
+      "Verletzte"
+     ],
+     [
+      "reisen",
+      "ein Reisender",
+      "eine Reisende",
+      "Reisende"
+     ],
+     [
+      "der Beamte",
+      "ein Beamter",
+      "eine Beamtin",
+      "Beamte"
+     ]
+    ],
+    "say": [
+     "ein Verwandter, eine Verwandte, Verwandte",
+     "ein Jugendlicher, eine Jugendliche, Jugendliche",
+     "ein Arbeitsloser, eine Arbeitslose, Arbeitslose",
+     "ein Deutscher, eine Deutsche, Deutsche",
+     "ein Verletzter, eine Verletzte, Verletzte",
+     "ein Reisender, eine Reisende, Reisende",
+     "ein Beamter, eine Beamtin, Beamte"
+    ]
+   },
+   "examples": [
+    "Bei dem Unfall gab es zwei Verletzte, aber zum Glück keine Toten.",
+    "Nur Angehörige dürfen die Kranke besuchen.",
+    "Reisende nach Bonn steigen bitte hier um."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Meine Schwester ist Beamtin.",
+      "Meine Schwester ist Beamte.",
+      "Meine Schwester ist Beamter."
+     ],
+     "answer": "Meine Schwester ist Beamtin."
+    },
+    {
+     "show": "Er ist ___ .",
+     "options": [
+      "Deutsche",
+      "Deutschmann",
+      "Deutscher"
+     ],
+     "answer": "Deutscher"
+    },
+    {
+     "say": "Achtung am Gleis vier: Reisende mit Fahrrädern steigen bitte in den letzten Wagen ein.",
+     "options": [
+      "für Leute ohne Fahrkarte",
+      "für Leute mit einem Rad",
+      "für alle Leute am Gleis"
+     ],
+     "answer": "für Leute mit einem Rad"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "viele Angestellte",
+      "alle Angestellten"
+     ],
+     [
+      "einige Verwandte",
+      "meine Verwandten"
+     ],
+     [
+      "zwei Jugendliche",
+      "die beiden Jugendlichen"
+     ],
+     [
+      "mehrere Kranke",
+      "keine Kranken"
+     ],
+     [
+      "Studierende",
+      "die Studierenden"
+     ]
+    ],
+    "say": [
+     "viele Angestellte, alle Angestellten",
+     "einige Verwandte, meine Verwandten",
+     "zwei Jugendliche, die beiden Jugendlichen",
+     "mehrere Kranke, keine Kranken",
+     "Studierende, die Studierenden"
+    ]
+   },
+   "examples": [
+    "Viele Deutsche fahren im Sommer weg.",
+    "Alle Erwachsenen haben gelacht.",
+    "Liebe Kolleginnen und Kollegen, morgen beginnen wir um acht.",
+    "Die Firma sucht Nachwuchs und lädt Jugendliche ein."
+   ],
+   "checks": [
+    {
+     "show": "Mehrere ___ haben sich über den Dienstplan beschwert.",
+     "options": [
+      "Angestellte",
+      "Angestellten",
+      "Angestellter"
+     ],
+     "answer": "Angestellte"
+    },
+    {
+     "options": [
+      "Keine Jugendliche unter 16 dürfen hinein.",
+      "Keine Jugendlichen unter 16 dürfen hinein.",
+      "Keine jugendlichen unter 16 dürfen hinein."
+     ],
+     "answer": "Keine Jugendlichen unter 16 dürfen hinein."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "etwas / nichts / viel / wenig + -es",
+      "Ich habe etwas Schönes gehört."
+     ],
+     [
+      "mit etwas + -em",
+      "Fangen wir mit etwas Leichtem an."
+     ],
+     [
+      "alles + -e",
+      "Ich wünsche dir alles Gute!"
+     ],
+     [
+      "das + -ste",
+      "Das Beste kommt zum Schluss."
+     ],
+     [
+      "als + Erster, Letzter",
+      "Jonas ist als Erster gegangen."
+     ],
+     [
+      "der, die, das Einzige",
+      "Das ist das Einzige, was ich weiß."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Heute ist nichts Besonderes passiert.",
+    "Wir haben viel Interessantes gesehen.",
+    "Das Schwierigste war die Sprache.",
+    "Sie war die Einzige, die geholfen hat."
+   ],
+   "checks": [
+    {
+     "show": "Ich möchte ihr etwas ___ schenken.",
+     "options": [
+      "Praktisches",
+      "Praktische",
+      "praktisch"
+     ],
+     "answer": "Praktisches"
+    },
+    {
+     "options": [
+      "Hanna kam als Letzter an.",
+      "Hanna kam als Letzten an.",
+      "Hanna kam als Letzte an."
+     ],
+     "answer": "Hanna kam als Letzte an."
+    },
+    {
+     "say": "Das Essen war gut und die Musik auch. Aber das Schönste war, dass mein Bruder plötzlich vor der Tür stand.",
+     "options": [
+      "den Besuch von ihrem Bruder",
+      "das gute Essen",
+      "die Musik"
+     ],
+     "answer": "den Besuch von ihrem Bruder"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Man darf hier nicht rauchen.",
+      "Das Rauchen ist hier verboten."
+     ],
+     [
+      "Während ich koche, höre ich Musik.",
+      "Beim Kochen höre ich Musik."
+     ],
+     [
+      "Ich brauche eine Brille, um zu lesen.",
+      "Zum Lesen brauche ich eine Brille."
+     ],
+     [
+      "Es macht mir Spaß zu schwimmen.",
+      "Das Schwimmen macht mir Spaß."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Beim Umziehen ist die Lampe kaputtgegangen.",
+    "Haben Sie etwas zum Schreiben?",
+    "Das lange Warten macht mich müde.",
+    "Sein Verhalten war sehr ungewöhnlich."
+   ],
+   "checks": [
+    {
+     "show": "Er hat sich ___ Skifahren das Bein gebrochen.",
+     "options": [
+      "zum",
+      "das",
+      "beim"
+     ],
+     "answer": "beim"
+    },
+    {
+     "show": "Das Baden im Fluss ist nicht erlaubt.",
+     "options": [
+      "Man soll hier nur im Sommer schwimmen.",
+      "Man darf hier nicht ins Wasser gehen.",
+      "Man braucht das Wasser hier nicht zu trinken."
+     ],
+     "answer": "Man darf hier nicht ins Wasser gehen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Wir bekommen ein Baby!",
+      "Herzlichen Glückwunsch! Das ist ja schön!"
+     ],
+     [
+      "Meine Oma ist gestern gestorben.",
+      "Oh, das tut mir sehr leid. Mein Beileid."
+     ],
+     [
+      "Ich habe die Stelle nicht bekommen.",
+      "Wie schade! Das nächste Mal klappt es sicher."
+     ],
+     [
+      "Mein Sohn liegt im Krankenhaus.",
+      "Oh nein, was ist passiert? Gute Besserung!"
+     ],
+     [
+      "Stell dir vor, ich habe 1.000 Euro gewonnen!",
+      "Das ist ja unglaublich! Was machst du damit?"
+     ]
+    ],
+    "say": [
+     "Wir bekommen ein Baby! Herzlichen Glückwunsch! Das ist ja schön!",
+     "Meine Oma ist gestern gestorben. Oh, das tut mir sehr leid. Mein Beileid.",
+     "Ich habe die Stelle nicht bekommen. Wie schade! Das nächste Mal klappt es sicher.",
+     "Mein Sohn liegt im Krankenhaus. Oh nein, was ist passiert? Gute Besserung!",
+     "Stell dir vor, ich habe 1.000 Euro gewonnen! Das ist ja unglaublich! Was machst du damit?"
+    ]
+   },
+   "examples": [
+    "Weißt du schon das Neueste? Unsere Nachbarn ziehen aus.",
+    "Sie haben den Termin für die Hochzeit bekannt gegeben.",
+    "Wir haben lange nichts voneinander gehört."
+   ],
+   "checks": [
+    {
+     "say": "Du, meine Tochter hat gestern ihre Prüfung zur Krankenpflegerin bestanden!",
+     "options": [
+      "Gute Besserung! Braucht sie etwas?",
+      "Herzlichen Glückwunsch! Du bist sicher stolz auf sie.",
+      "Mein Beileid. Das tut mir leid."
+     ],
+     "answer": "Herzlichen Glückwunsch! Du bist sicher stolz auf sie."
+    },
+    {
+     "show": "Der Mann hat die Neuigkeit schon gekannt.",
+     "say": "Weißt du schon das Neueste? Frau Lang hört auf! – Ach, das hat sie mir schon letzte Woche beim Mittagessen erzählt. – Und warum hast du nichts gesagt? – Sie wollte es selbst bekannt geben.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    },
+    {
+     "show": "Die beiden waren auf derselben Feier.",
+     "say": "Na, wie war die Feier bei deiner Nichte? – Schön, aber ich bin als Erste gegangen, ich hatte Kopfschmerzen. Und du, was hast du gemacht? – Ach, nichts Besonderes. Ich war zu Hause.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Alle Deutschen feiern so.",
+      "Viele Deutsche feiern so, aber nicht alle."
+     ],
+     [
+      "Bei euch ist das falsch.",
+      "Bei uns macht man das anders."
+     ],
+     [
+      "Das ist komisch.",
+      "Das war für mich am Anfang ganz neu."
+     ],
+     [
+      "Das macht man immer so.",
+      "In meiner Familie ist das eine alte Tradition."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "An Pfingsten machen wir oft einen Ausflug mit Verwandten.",
+    "Bei uns kommen am Feiertag drei Generationen zusammen.",
+    "Im Fasching tragen auch viele Erwachsene ein Kostüm."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Bei uns ist das Fest viel besser als bei euch.",
+      "Die Deutschen interessieren sich nicht für ihre Familie.",
+      "Bei uns essen viele Familien an diesem Tag zusammen. Wie ist das bei euch?"
+     ],
+     "answer": "Bei uns essen viele Familien an diesem Tag zusammen. Wie ist das bei euch?"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "mail",
+   "titleDe": "Omas Geburtstag",
+   "de": "Lieber Stefan,\nschade, dass du am Samstag bei Omas neunzigstem Geburtstag nicht dabei sein konntest! Wir haben im Altersheim gefeiert, damit Oma sich zwischendurch ausruhen konnte. Über dreißig Verwandte und Bekannte waren da. Der Jüngste war drei Wochen alt, die Älteste war natürlich sie selbst.\nDas Schönste war die Rede von Onkel Paul. Normalerweise sagt er ja den ganzen Abend kein Wort. Aber diesmal erzählte er, wie Oma als junge Angestellte jeden Tag zwanzig Kilometer mit dem Rad zur Arbeit gefahren war. Viele hatten Tränen in den Augen, sogar die beiden Pflegerinnen.\nUnd dann geschah etwas sehr Ungewöhnliches: Oma stand auf, lächelte und sagte: „Ich habe auch eine Neuigkeit. Herr Winkler aus Zimmer 12 und ich heiraten im Mai.“ Zuerst war es ganz still. Dann haben alle geklatscht.\nIch war natürlich neugierig und habe sie nach Einzelheiten gefragt. Weißt du, was sie geantwortet hat? „Kind, in meinem Alter wartet man nicht mehr lange.“\nAlso, plan im Mai nichts anderes! Oma verlässt sich auf dich.\nLiebe Grüße\nKarin",
+   "checks": [
+    {
+     "options": [
+      "Weil es für die Großmutter bequemer war.",
+      "Weil dort Platz für viele Gäste ist.",
+      "Weil Herr Winkler auch kommen wollte."
+     ],
+     "answer": "Weil es für die Großmutter bequemer war."
+    },
+    {
+     "options": [
+      "Weil er eine Neuigkeit bekannt gab.",
+      "Weil er die Hochzeit organisiert.",
+      "Weil er sonst sehr wenig spricht."
+     ],
+     "answer": "Weil er sonst sehr wenig spricht."
+    },
+    {
+     "options": [
+      "Er soll Oma sofort anrufen.",
+      "Er soll zur Hochzeit kommen.",
+      "Er soll ihr Einzelheiten erzählen."
+     ],
+     "answer": "Er soll zur Hochzeit kommen."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Er ist ein Deutsche.",
+   "Er ist ein Deutscher."
+  ],
+  [
+   "Meine Mutter ist eine Angestellterin.",
+   "Meine Mutter ist Angestellte."
+  ],
+  [
+   "Ich habe etwas neues gehört.",
+   "Ich habe etwas Neues gehört."
+  ],
+  [
+   "Ich wünsche dir alles Gutes.",
+   "Ich wünsche dir alles Gute."
+  ],
+  [
+   "Alle Verwandte kommen.",
+   "Alle Verwandten kommen."
+  ],
+  [
+   "Bei Kochen höre ich Musik.",
+   "Beim Kochen höre ich Musik."
+  ],
+  [
+   "Ich habe mit meinem Bekannter gesprochen.",
+   "Ich habe mit meinem Bekannten gesprochen."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo Oleh,\nviele Grüße aus Polen! Gestern hat meine Nichte geheiratet. Über hundert {0} waren da, und ich habe endlich meine alten Freunde wiedergesehen. {1} Tanzen habe ich leider meine Brille verloren. Zum Glück hat sie ein {2} unter einem Tisch gefunden. Der Mann von meiner Nichte ist übrigens {3}. Er kommt aus Kiel und spricht schon ziemlich gut Polnisch. Und natürlich bin ich wieder als {4} ins Bett gegangen!\nGibt es bei euch in der Firma etwas {5}? Am Montag bin ich wieder da. Frau Sommer hat morgen Geburtstag, wünsch ihr bitte alles {6} von mir.\nViele Grüße\nMarek",
+  "gaps": [
+   [
+    [
+     "Verwandte",
+     "Verwandten",
+     "Verwandter"
+    ],
+    "Verwandte"
+   ],
+   [
+    [
+     "Zum",
+     "Beim",
+     "Das"
+    ],
+    "Beim"
+   ],
+   [
+    [
+     "Bekannter",
+     "Bekannte",
+     "Bekannten"
+    ],
+    "Bekannter"
+   ],
+   [
+    [
+     "Deutsche",
+     "Deutschen",
+     "Deutscher"
+    ],
+    "Deutscher"
+   ],
+   [
+    [
+     "Letzter",
+     "Letzte",
+     "letzter"
+    ],
+    "Letzter"
+   ],
+   [
+    [
+     "Neue",
+     "neues",
+     "Neues"
+    ],
+    "Neues"
+   ],
+   [
+    [
+     "Gutes",
+     "Gute",
+     "gute"
+    ],
+    "Gute"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 60,
+  "max": 95,
+  "starts": [
+   [
+    "„Mein Vater ist gestern gestorben.“ – …",
+    "Oh, das tut mir sehr leid. Mein Beileid. Kann ich etwas für dich tun?"
+   ],
+   [
+    "„Wir haben endlich eine Wohnung gefunden!“ – …",
+    "Das ist ja toll! Ich freue mich für euch."
+   ],
+   [
+    "Das Wichtigste in meinem Leben ist, …",
+    "Das Wichtigste in meinem Leben ist, dass meine Kinder gesund sind."
+   ],
+   [
+    "Beim Deutschlernen finde ich … schwierig.",
+    "Beim Deutschlernen finde ich das Schreiben schwierig."
+   ],
+   [
+    "Das wichtigste Fest in meiner Familie ist …",
+    "Das wichtigste Fest in meiner Familie ist Neujahr. Dann kommen alle Verwandten zu uns, und wir kochen zusammen."
+   ]
+  ],
+  "model": "Liebe Marta,\nstell dir vor, mein Bruder hat endlich geheiratet! Wir haben mit über fünfzig Verwandten und Bekannten in einem kleinen Restaurant am See gefeiert. Das Schönste war die Rede von meiner Mutter. Sie war so ehrlich und so witzig, dass alle Tränen gelacht haben. Beim Tanzen ist dann etwas Komisches passiert: Mein Bruder hat einen Schuh verloren, und niemand hat ihn gefunden!\nUnd wie geht es dir? Gibt es bei dir auch etwas Neues? Schreib mir bald!\nLiebe Grüße\nDaria"
+ },
+ "words": [
+  [
+   "der Angehörige",
+   "noun",
+   "Die Angehörigen warten vor dem Zimmer.",
+   "die Angehörigen",
+   "ein Angehöriger; Frau: die Angehörige"
+  ],
+  [
+   "der Kranke",
+   "noun",
+   "Die Ärztin untersucht den Kranken.",
+   "die Kranken",
+   "ein Kranker; Frau: die Kranke"
+  ],
+  [
+   "der Tote",
+   "noun",
+   "Bei dem Sturm gab es einen Toten.",
+   "die Toten",
+   "ein Toter; Frau: die Tote"
+  ],
+  [
+   "der Studierende",
+   "noun",
+   "Für Studierende ist der Eintritt billiger.",
+   "die Studierenden",
+   "ein Studierender; Frau: die Studierende"
+  ],
+  [
+   "der Arbeitslose",
+   "noun",
+   "In unserer Stadt gibt es weniger Arbeitslose als früher.",
+   "die Arbeitslosen",
+   "ein Arbeitsloser; Frau: die Arbeitslose"
+  ],
+  [
+   "der Neffe",
+   "noun",
+   "Mein Neffe ist fünf Jahre alt.",
+   "die Neffen",
+   ""
+  ],
+  [
+   "die Nichte",
+   "noun",
+   "Meine Nichte studiert in Berlin.",
+   "die Nichten",
+   ""
+  ],
+  [
+   "Schwieger-",
+   "expression",
+   "Meine Schwiegermutter wohnt bei uns.",
+   "",
+   "die Schwiegereltern, der Schwiegersohn, die Schwiegertochter"
+  ],
+  [
+   "die Generation",
+   "noun",
+   "In diesem Haus leben drei Generationen.",
+   "die Generationen",
+   ""
+  ],
+  [
+   "die Senioren",
+   "noun",
+   "Der Kurs ist für Senioren ab 65.",
+   "die Senioren",
+   "ein Mann: der Senior, eine Frau: die Seniorin"
+  ],
+  [
+   "das Altersheim",
+   "noun",
+   "Mein Großvater fühlt sich im Altersheim wohl.",
+   "die Altersheime",
+   "auch: das Altenheim"
+  ],
+  [
+   "das Ereignis",
+   "noun",
+   "Die Geburt war das schönste Ereignis in diesem Jahr.",
+   "die Ereignisse",
+   ""
+  ],
+  [
+   "sich ereignen",
+   "verb",
+   "Der Unfall hat sich am Morgen ereignet.",
+   "",
+   "hat sich ereignet"
+  ],
+  [
+   "geschehen",
+   "verb",
+   "Es ist ein Wunder geschehen!",
+   "",
+   "geschieht, geschah, ist geschehen"
+  ],
+  [
+   "die Neuigkeit",
+   "noun",
+   "Hast du die Neuigkeit schon gehört?",
+   "die Neuigkeiten",
+   ""
+  ],
+  [
+   "neugierig",
+   "adjective",
+   "Unsere Nachbarin ist sehr neugierig.",
+   "",
+   "+ auf + Akkusativ"
+  ],
+  [
+   "die Einzelheit",
+   "noun",
+   "Die Einzelheiten besprechen wir morgen.",
+   "die Einzelheiten",
+   "auch: das Detail, die Details"
+  ],
+  [
+   "gewöhnlich",
+   "adjective",
+   "Gewöhnlich stehe ich um sechs auf.",
+   "",
+   ""
+  ],
+  [
+   "ungewöhnlich",
+   "adjective",
+   "Das ist ein ungewöhnlicher Name.",
+   "",
+   ""
+  ],
+  [
+   "unglaublich",
+   "adjective",
+   "Sie hatte unglaubliches Glück.",
+   "",
+   ""
+  ],
+  [
+   "überraschen",
+   "verb",
+   "Seine Antwort hat mich überrascht.",
+   "",
+   "+ Akkusativ; hat überrascht"
+  ],
+  [
+   "die Schwangerschaft",
+   "noun",
+   "In der Schwangerschaft darf sie nicht nachts arbeiten.",
+   "die Schwangerschaften",
+   ""
+  ],
+  [
+   "das Wissen",
+   "noun",
+   "Ihr Wissen über Pflanzen ist riesig.",
+   "",
+   ""
+  ],
+  [
+   "das Verhalten",
+   "noun",
+   "Dieses Verhalten ist nicht fair.",
+   "",
+   ""
+  ],
+  [
+   "sich verhalten",
+   "verb",
+   "Wie verhält man sich bei einem Feuer?",
+   "",
+   "verhält sich, verhielt sich, hat sich verhalten"
+  ],
+  [
+   "die Tradition",
+   "noun",
+   "Das ist bei uns eine alte Tradition.",
+   "die Traditionen",
+   ""
+  ],
+  [
+   "traditionell",
+   "adjective",
+   "Zum Fest gibt es ein traditionelles Essen.",
+   "",
+   ""
+  ],
+  [
+   "der Fasching",
+   "noun",
+   "In München heißt der Karneval Fasching.",
+   "",
+   ""
+  ],
+  [
+   "Pfingsten",
+   "expression",
+   "An Pfingsten fahren wir ans Meer.",
+   "",
+   "ohne Artikel; an Pfingsten oder zu Pfingsten"
+  ],
+  [
+   "der Nationalfeiertag",
+   "noun",
+   "Am Nationalfeiertag sind die Geschäfte zu.",
+   "die Nationalfeiertage",
+   ""
+  ],
+  [
+   "die Gemeinschaft",
+   "noun",
+   "In unserem Haus gibt es eine gute Gemeinschaft.",
+   "die Gemeinschaften",
+   ""
+  ],
+  [
+   "mehrere",
+   "adjective",
+   "Ich habe mehrere Male angerufen.",
+   "",
+   "nur Plural"
+  ],
+  [
+   "einzig-",
+   "adjective",
+   "Er ist mein einziger Bruder.",
+   "",
+   "immer mit Endung"
+  ],
+  [
+   "bekannt geben",
+   "phrase",
+   "Morgen gibt die Schule die Termine bekannt.",
+   "",
+   "gibt bekannt, gab bekannt, hat bekannt gegeben"
+  ],
+  [
+   "die Erinnerung",
+   "noun",
+   "Ich habe schöne Erinnerungen an diese Zeit.",
+   "die Erinnerungen",
+   "+ an + Akkusativ"
+  ],
+  [
+   "lächeln",
+   "verb",
+   "Das Baby lächelt schon.",
+   "",
+   "ich lächle, hat gelächelt"
+  ],
+  [
+   "die Träne",
+   "noun",
+   "Ihr liefen die Tränen über das Gesicht.",
+   "die Tränen",
+   ""
+  ],
+  [
+   "die Rede",
+   "noun",
+   "Nach der Rede hatten die Zuhörer viele Fragen.",
+   "die Reden",
+   ""
+  ],
+  [
+   "ernst",
+   "adjective",
+   "Warum siehst du heute so ernst aus?",
+   "",
+   ""
+  ],
+  [
+   "begegnen",
+   "verb",
+   "Gestern bin ich im Park meiner Lehrerin begegnet.",
+   "",
+   "+ Dativ; ist begegnet"
+  ],
+  [
+   "das Beileid",
+   "noun",
+   "Mein herzliches Beileid zum Tod von Ihrem Vater.",
+   "",
+   ""
+  ]
+ ],
+ "also": {
+  "17": [
+   "Beim Aufräumen habe ich alte Fotos gefunden"
+  ],
+  "18": [
+   "Das Fotografieren im Museum ist verboten",
+   "Das Fotografieren ist verboten im Museum"
+  ],
+  "21": [
+   "Er ist aus dem Büro als Letzter gegangen"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "reisen",
+     "der Reisende"
+    ],
+    [
+     "verletzen",
+     "der Verletzte"
+    ],
+    [
+     "studieren",
+     "der Studierende"
+    ],
+    [
+     "anstellen",
+     "der Angestellte"
+    ],
+    [
+     "sterben",
+     "der Tote"
+    ]
+   ]
+  ],
+  [
+   "hear",
+   "Am Samstag hat mir ein Bekannter beim Umzug geholfen.",
+   [
+    "eine Frau",
+    "ein Mann",
+    "mehrere Leute"
+   ],
+   "ein Mann"
+  ],
+  [
+   "choice",
+   [
+    "Mein Onkel ist Angestellte bei der Post.",
+    "Mein Onkel ist Angestellten bei der Post.",
+    "Mein Onkel ist Angestellter bei der Post."
+   ],
+   "Mein Onkel ist Angestellter bei der Post."
+  ],
+  [
+   "gap",
+   "Im Wartezimmer sitzt ein ___ mit hohem Fieber. (krank)",
+   "Kranker"
+  ],
+  [
+   "gap",
+   "Frau Kaya arbeitet als ___ in einer Bank. (angestellt)",
+   "Angestellte"
+  ],
+  [
+   "gap",
+   "Der Arzt hat dem ___ eine Spritze gegeben. (verletzt)",
+   "Verletzten"
+  ],
+  [
+   "gap",
+   "Kennst du den jungen ___ , der hier sein Praktikum macht? (deutsch)",
+   "Deutschen"
+  ],
+  [
+   "hear",
+   "Über Weihnachten sind wir bei Verwandten in Kassel.",
+   [
+    "bei mehreren Leuten",
+    "bei einem Mann",
+    "bei einer Frau"
+   ],
+   "bei mehreren Leuten"
+  ],
+  [
+   "choice",
+   [
+    "Viele Jugendlichen arbeiten in den Ferien.",
+    "Viele jugendliche arbeiten in den Ferien.",
+    "Viele Jugendliche arbeiten in den Ferien."
+   ],
+   "Viele Jugendliche arbeiten in den Ferien."
+  ],
+  [
+   "gap",
+   "Alle ___ bekommen im Dezember mehr Geld. (angestellt)",
+   "Angestellten"
+  ],
+  [
+   "gap",
+   "Für ___ kostet die Karte zwölf Euro, für Kinder sechs. (erwachsen)",
+   "Erwachsene"
+  ],
+  [
+   "choice",
+   [
+    "Seine Frau ist Beamte im Rathaus.",
+    "Seine Frau ist Beamtin im Rathaus.",
+    "Seine Frau ist Beamterin im Rathaus."
+   ],
+   "Seine Frau ist Beamtin im Rathaus."
+  ],
+  [
+   "gap",
+   "Heute Abend möchte ich etwas ___ kochen. (lecker)",
+   "Leckeres"
+  ],
+  [
+   "gap",
+   "In diesem Buch steht nichts ___ . (interessant)",
+   "Interessantes"
+  ],
+  [
+   "choice",
+   [
+    "Das Beste an dem Fest war die Musik.",
+    "Das Bestes an dem Fest war die Musik.",
+    "Das Besten an dem Fest war die Musik."
+   ],
+   "Das Beste an dem Fest war die Musik."
+  ],
+  [
+   "gap",
+   "Ihre Kinder waren als ___ im Bus. (erst-, Plural)",
+   "Erste"
+  ],
+  [
+   "rewrite",
+   "Als ich aufräumte, fand ich alte Fotos. → Beim …",
+   "Beim Aufräumen fand ich alte Fotos."
+  ],
+  [
+   "rewrite",
+   "Man darf im Museum nicht fotografieren. → Das Fotografieren …",
+   "Das Fotografieren ist im Museum verboten."
+  ],
+  [
+   "choice",
+   [
+    "Um Nähen brauche ich mehr Licht.",
+    "Zum Nähen brauche ich mehr Licht.",
+    "Zu Nähen brauche ich mehr Licht."
+   ],
+   "Zum Nähen brauche ich mehr Licht."
+  ],
+  [
+   "listen",
+   "Auf der Feier habe ich viele alte Bekannte getroffen.",
+   "Auf der Feier habe ich viele alte ___ getroffen.",
+   "Bekannte"
+  ],
+  [
+   "order",
+   "Er ist als Letzter aus dem Büro gegangen"
+  ],
+  [
+   "order",
+   "Das Schlimmste war, dass niemand angerufen hat"
+  ],
+  [
+   "choice",
+   [
+    "Mein herzliches Beileid.",
+    "Gute Besserung! Trink viel Tee.",
+    "Wie schade! Viel Glück beim nächsten Mal."
+   ],
+   "Mein herzliches Beileid."
+  ],
+  [
+   "hear",
+   "Stell dir vor, wir ziehen um! – Wirklich? Wohin denn? – Nur zwei Straßen weiter. Aber das Beste ist: Im neuen Haus wohnen auch meine Schwiegereltern, und sie passen gern auf die Kleinen auf.",
+   [
+    "Die neue Wohnung ist größer.",
+    "Der Weg zur Arbeit wird kürzer.",
+    "Es gibt Hilfe mit den Kindern."
+   ],
+   "Es gibt Hilfe mit den Kindern."
+  ],
+  [
+   "listen",
+   "Nach der Rede hatte sie Tränen in den Augen.",
+   "Nach der Rede hatte sie ___ in den Augen.",
+   "Tränen"
+  ],
+  [
+   "gap",
+   "Es hängt davon ab, wie viele ___ zur Hochzeit kommen. (verwandt)",
+   "Verwandte"
+  ],
+  [
+   "rewrite",
+   "Er ist arbeitslos. Trotzdem ist er fröhlich. → Obwohl er …",
+   "Obwohl er arbeitslos ist, ist er fröhlich."
+  ],
+  [
+   "gap",
+   "Das ist die Tante, bei ___ ich früher gewohnt habe.",
+   "der"
+  ],
+  [
+   "choice",
+   [
+    "Sie ist mit einem Deutschen verheiratet.",
+    "Sie ist mit einem Deutscher verheiratet.",
+    "Sie ist mit einen Deutschen verheiratet."
+   ],
+   "Sie ist mit einem Deutschen verheiratet."
+  ],
+  [
+   "rewrite",
+   "Ich bin gestern einem alten Freund begegnet. → Ich habe gestern … getroffen.",
+   "Ich habe gestern einen alten Freund getroffen."
+  ],
+  [
+   "speak",
+   "Stell dir vor, ein Bekannter von mir hat eine Reise gewonnen!"
+  ],
+  [
+   "speak",
+   "Das Wichtigste ist, dass du wieder gesund bist."
+  ]
+ ]
+}

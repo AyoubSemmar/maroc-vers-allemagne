@@ -1,0 +1,1220 @@
+{
+ "id": "b1-15",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Den Kollegen, dem Kunden: Die n-Deklination",
+ "dialogue": {
+  "titleDe": "Im Tierpark",
+  "lines": [
+   [
+    "Ben",
+    "Jonas, wo ist denn der Löwe?"
+   ],
+   [
+    "Jonas",
+    "Dort hinten, neben dem Elefanten. Siehst du ihn?"
+   ],
+   [
+    "Ben",
+    "Ja! Entschuldigung, darf ich den Löwen füttern?"
+   ],
+   [
+    "Mitarbeiter",
+    "Lieber nicht, er ist wild und beißt! Aber um drei kannst du mir bei den Affen helfen."
+   ],
+   [
+    "Ben",
+    "Super! Was fressen Affen denn?"
+   ],
+   [
+    "Mitarbeiter",
+    "Obst, Gemüse und Nüsse. Und manchmal eine Brille von einem Besucher."
+   ],
+   [
+    "Ben",
+    "Jonas, kommt Amina auch noch?"
+   ],
+   [
+    "Jonas",
+    "Nein, sie muss heute einem Kollegen helfen. Er hat zu viele Patienten."
+   ],
+   [
+    "Ben",
+    "Schade. Dann machen wir ein Foto für sie, mit dem Bären!"
+   ],
+   [
+    "Jonas",
+    "Gut. Ich frage den jungen Mann dort. Er sieht wie ein Fotograf aus."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "den Löwen füttern",
+     "bei den Affen helfen",
+     "auf dem Elefanten reiten"
+    ],
+    "answer": "bei den Affen helfen"
+   },
+   {
+    "options": [
+     "Weil sie arbeitet.",
+     "Weil sie krank ist.",
+     "Weil sie Angst vor Tieren hat."
+    ],
+    "answer": "Weil sie arbeitet."
+   },
+   {
+    "options": [
+     "eine Brille suchen",
+     "ein Tier kaufen",
+     "ein Foto machen"
+    ],
+    "answer": "ein Foto machen"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Nominativ",
+      "der Kunde",
+      "die Kunden",
+      "der Lehrer"
+     ],
+     [
+      "Akkusativ",
+      "den Kunden",
+      "die Kunden",
+      "den Lehrer"
+     ],
+     [
+      "Dativ",
+      "dem Kunden",
+      "den Kunden",
+      "dem Lehrer"
+     ],
+     [
+      "Genitiv",
+      "des Kunden",
+      "der Kunden",
+      "des Lehrers"
+     ]
+    ],
+    "say": [
+     "der Kunde, die Kunden",
+     "den Kunden, die Kunden",
+     "dem Kunden, den Kunden",
+     "des Kunden, der Kunden"
+    ]
+   },
+   "examples": [
+    "Der Kunde hat eine Frage.",
+    "Ich rufe den Kunden morgen an.",
+    "Wir haben dem Kunden schon geantwortet.",
+    "Haben Sie einen neuen Kollegen?"
+   ],
+   "checks": [
+    {
+     "show": "Kannst du mal kurz den ___ holen?",
+     "options": [
+      "Kollegen",
+      "Kollege",
+      "Kolleger"
+     ],
+     "answer": "Kollegen"
+    },
+    {
+     "say": "Heute Morgen habe ich dem neuen Kunden geholfen.",
+     "options": [
+      "mehreren Leuten",
+      "einer Frau",
+      "einem Mann"
+     ],
+     "answer": "einem Mann"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Junge",
+      "Ich sehe den Jungen.",
+      "mit dem Jungen"
+     ],
+     [
+      "der Neffe",
+      "Ich besuche meinen Neffen.",
+      "mit meinem Neffen"
+     ],
+     [
+      "der Türke",
+      "Ich kenne einen Türken.",
+      "mit einem Türken"
+     ],
+     [
+      "der Löwe",
+      "Wir fotografieren den Löwen.",
+      "vor dem Löwen"
+     ],
+     [
+      "der Hase",
+      "Siehst du den Hasen?",
+      "neben dem Hasen"
+     ]
+    ],
+    "say": [
+     "der Junge. Ich sehe den Jungen. mit dem Jungen",
+     "der Neffe. Ich besuche meinen Neffen. mit meinem Neffen",
+     "der Türke. Ich kenne einen Türken. mit einem Türken",
+     "der Löwe. Wir fotografieren den Löwen. vor dem Löwen",
+     "der Hase. Siehst du den Hasen? neben dem Hasen"
+    ]
+   },
+   "examples": [
+    "Wir haben einen Experten gefragt.",
+    "Ich wohne mit einem Franzosen zusammen.",
+    "Kennst du den kleinen Jungen dort?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Die Polizei hat mit dem Zeuge gesprochen.",
+      "Die Polizei hat mit dem Zeugen gesprochen.",
+      "Die Polizei hat mit den Zeuge gesprochen."
+     ],
+     "answer": "Die Polizei hat mit dem Zeugen gesprochen."
+    },
+    {
+     "show": "Auf dem Brot ist ein Stück von dem ___ aus Holland.",
+     "options": [
+      "Käsen",
+      "Käse",
+      "Käser"
+     ],
+     "answer": "Käse"
+    },
+    {
+     "options": [
+      "Im Kurs sitzt ein Türker neben einem Marokkaner.",
+      "Im Kurs sitzt ein Türke neben einem Marokkanern.",
+      "Im Kurs sitzt ein Türke neben einem Marokkaner."
+     ],
+     "answer": "Im Kurs sitzt ein Türke neben einem Marokkaner."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Patient",
+      "Rufen Sie bitte den Patienten!",
+      "bei dem Patienten"
+     ],
+     [
+      "der Praktikant",
+      "Wir suchen einen Praktikanten.",
+      "mit dem Praktikanten"
+     ],
+     [
+      "der Polizist",
+      "Frag doch den Polizisten!",
+      "vor dem Polizisten"
+     ],
+     [
+      "der Kandidat",
+      "Kennst du den Kandidaten?",
+      "von dem Kandidaten"
+     ],
+     [
+      "der Architekt",
+      "Wir brauchen einen Architekten.",
+      "mit dem Architekten"
+     ],
+     [
+      "der Fotograf",
+      "Ich bezahle den Fotografen.",
+      "bei dem Fotografen"
+     ]
+    ],
+    "say": [
+     "der Patient. Rufen Sie bitte den Patienten! bei dem Patienten",
+     "der Praktikant. Wir suchen einen Praktikanten. mit dem Praktikanten",
+     "der Polizist. Frag doch den Polizisten! vor dem Polizisten",
+     "der Kandidat. Kennst du den Kandidaten? von dem Kandidaten",
+     "der Architekt. Wir brauchen einen Architekten. mit dem Architekten",
+     "der Fotograf. Ich bezahle den Fotografen. bei dem Fotografen"
+    ]
+   },
+   "examples": [
+    "Mein Hausarzt schickt mich zu einem Spezialisten.",
+    "Sie hat dem Journalisten ein Interview gegeben.",
+    "Fragen Sie bitte den Ingenieur, nicht den Praktikanten."
+   ],
+   "checks": [
+    {
+     "show": "Ich teile mein Zimmer mit einem ___ aus Leipzig.",
+     "options": [
+      "Studenten",
+      "Student",
+      "Studentin"
+     ],
+     "answer": "Studenten"
+    },
+    {
+     "options": [
+      "Wir haben einen guten Anwalten gefunden.",
+      "Wir haben einen guten Anwälte gefunden.",
+      "Wir haben einen guten Anwalt gefunden."
+     ],
+     "answer": "Wir haben einen guten Anwalt gefunden."
+    },
+    {
+     "say": "Mit meinem Computer stimmt etwas nicht. Ich habe schon den Praktikanten gefragt, aber der wusste es auch nicht. Jetzt warte ich auf den Techniker.",
+     "options": [
+      "der Praktikant",
+      "der Techniker",
+      "der Architekt"
+     ],
+     "answer": "der Techniker"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Mensch",
+      "den Menschen, dem Menschen",
+      "die Menschen"
+     ],
+     [
+      "der Held",
+      "den Helden, dem Helden",
+      "die Helden"
+     ],
+     [
+      "der Bär",
+      "den Bären, dem Bären",
+      "die Bären"
+     ],
+     [
+      "der Nachbar",
+      "den Nachbarn, dem Nachbarn",
+      "die Nachbarn"
+     ],
+     [
+      "der Bauer",
+      "den Bauern, dem Bauern",
+      "die Bauern"
+     ],
+     [
+      "der Herr",
+      "den Herrn, dem Herrn",
+      "die Herren"
+     ]
+    ],
+    "say": [
+     "der Mensch, den Menschen, die Menschen",
+     "der Held, den Helden, die Helden",
+     "der Bär, den Bären, die Bären",
+     "der Nachbar, den Nachbarn, die Nachbarn",
+     "der Bauer, den Bauern, die Bauern",
+     "der Herr, den Herrn, die Herren"
+    ]
+   },
+   "examples": [
+    "Ich kaufe die Eier direkt beim Bauern.",
+    "Unserem Nachbarn gehört der große Hund.",
+    "Könnte ich bitte mit Herrn Demir sprechen?",
+    "So einen ehrlichen Menschen trifft man selten."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Sehr geehrter Herr Lorenz,",
+      "Sehr geehrter Herrn Lorenz,",
+      "Sehr geehrten Herrn Lorenz,"
+     ],
+     "answer": "Sehr geehrter Herr Lorenz,"
+    },
+    {
+     "show": "Das Paket habe ich ___ Winkler gegeben.",
+     "options": [
+      "Herr",
+      "Herrn",
+      "Herren"
+     ],
+     "answer": "Herrn"
+    },
+    {
+     "options": [
+      "Der Hund mag keinen fremden Menschen.",
+      "Der Hund mag keinen fremden Mensch.",
+      "Der Hund mag kein fremden Menschen."
+     ],
+     "answer": "Der Hund mag keinen fremden Menschen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Name",
+      "den Namen",
+      "dem Namen"
+     ],
+     [
+      "der Gedanke",
+      "den Gedanken",
+      "dem Gedanken"
+     ],
+     [
+      "der Buchstabe",
+      "den Buchstaben",
+      "dem Buchstaben"
+     ],
+     [
+      "das Herz",
+      "das Herz",
+      "dem Herzen"
+     ]
+    ],
+    "say": [
+     "der Name, den Namen, dem Namen",
+     "der Gedanke, den Gedanken, dem Gedanken",
+     "der Buchstabe, den Buchstaben, dem Buchstaben",
+     "das Herz, das Herz, dem Herzen"
+    ]
+   },
+   "examples": [
+    "Unter diesem Namen finde ich keinen Termin.",
+    "Sie hat den Gedanken an einen Umzug aufgegeben.",
+    "Herzlichen Glückwunsch, wir freuen uns von Herzen mit euch!"
+   ],
+   "checks": [
+    {
+     "show": "Sie haben auf dem Formular Ihren ___ vergessen.",
+     "options": [
+      "Vorname",
+      "Vornamens",
+      "Vornamen"
+     ],
+     "answer": "Vornamen"
+    },
+    {
+     "options": [
+      "Der Arzt hat das Herz untersucht.",
+      "Der Arzt hat das Herzen untersucht.",
+      "Der Arzt hat den Herzen untersucht."
+     ],
+     "answer": "Der Arzt hat das Herz untersucht."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "mit dem Patient",
+      "mit dem Patienten"
+     ],
+     [
+      "für den Praktikant",
+      "für den Praktikanten"
+     ],
+     [
+      "mit dem Nachbar",
+      "mit dem Nachbarn"
+     ],
+     [
+      "einen Bär sehen",
+      "einen Bären sehen"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Er hat zwei Jahre als Fotograf gearbeitet.",
+    "Der Bericht ist für den Präsidenten.",
+    "An wen schreibst du? – An einen alten Kollegen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Bitte schicken Sie die Rechnung dem Architekt.",
+      "Bitte schicken Sie die Rechnung den Architekt.",
+      "Bitte schicken Sie die Rechnung dem Architekten."
+     ],
+     "answer": "Bitte schicken Sie die Rechnung dem Architekten."
+    },
+    {
+     "say": "Zum Sommerfest möchte ich dieses Jahr auch die Nachbarn aus dem Erdgeschoss einladen.",
+     "options": [
+      "einen Mann",
+      "mehrere Leute",
+      "eine Frau"
+     ],
+     "answer": "mehrere Leute"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Affe",
+      "Die Kinder lachen über den Affen."
+     ],
+     [
+      "der Pinguin",
+      "Der Pinguin schwimmt sehr gut."
+     ],
+     [
+      "die Schildkröte",
+      "Eine Schildkröte kann sehr alt werden."
+     ],
+     [
+      "die Schlange",
+      "Manche Leute haben Angst vor Schlangen."
+     ],
+     [
+      "das Krokodil",
+      "Das Krokodil liegt den ganzen Tag im Wasser."
+     ],
+     [
+      "die Biene",
+      "Die Biene sucht Blumen, die gerade blühen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Der Bauer füttert morgens zuerst die Schafe.",
+    "Die Giraffe frisst Blätter von hohen Bäumen.",
+    "Plötzlich ist eine Maus aus der Kiste gesprungen."
+   ],
+   "checks": [
+    {
+     "say": "Guten Tag und herzlich willkommen im Tierpark! Mein Name ist Paul Brandt. Unsere Tour dauert ungefähr eine Stunde. Zuerst gehen wir zu den Elefanten. Der älteste ist schon 52 Jahre alt. Danach besuchen wir die Affen. Passen Sie dort bitte gut auf Ihre Sachen auf: Die Affen sind sehr neugierig und nehmen gern Brillen und Handys mit. Den Löwen können wir heute leider nicht besuchen, er ist krank und braucht Ruhe. Zum Schluss kommen wir zum Bauernhof. Dort dürfen die Kinder die Schafe füttern, aber bitte nur mit dem Futter, das Sie von mir bekommen.",
+     "options": [
+      "Die Affen beißen gern Besucher.",
+      "Die Affen nehmen ihnen Sachen weg.",
+      "Die Affen sind krank."
+     ],
+     "answer": "Die Affen nehmen ihnen Sachen weg."
+    },
+    {
+     "say": "Guten Tag und herzlich willkommen im Tierpark! Mein Name ist Paul Brandt. Unsere Tour dauert ungefähr eine Stunde. Zuerst gehen wir zu den Elefanten. Der älteste ist schon 52 Jahre alt. Danach besuchen wir die Affen. Passen Sie dort bitte gut auf Ihre Sachen auf: Die Affen sind sehr neugierig und nehmen gern Brillen und Handys mit. Den Löwen können wir heute leider nicht besuchen, er ist krank und braucht Ruhe. Zum Schluss kommen wir zum Bauernhof. Dort dürfen die Kinder die Schafe füttern, aber bitte nur mit dem Futter, das Sie von mir bekommen.",
+     "options": [
+      "die Elefanten",
+      "die Schafe",
+      "den Löwen"
+     ],
+     "answer": "den Löwen"
+    },
+    {
+     "say": "Guten Tag und herzlich willkommen im Tierpark! Mein Name ist Paul Brandt. Unsere Tour dauert ungefähr eine Stunde. Zuerst gehen wir zu den Elefanten. Der älteste ist schon 52 Jahre alt. Danach besuchen wir die Affen. Passen Sie dort bitte gut auf Ihre Sachen auf: Die Affen sind sehr neugierig und nehmen gern Brillen und Handys mit. Den Löwen können wir heute leider nicht besuchen, er ist krank und braucht Ruhe. Zum Schluss kommen wir zum Bauernhof. Dort dürfen die Kinder die Schafe füttern, aber bitte nur mit dem Futter, das Sie von mir bekommen.",
+     "options": [
+      "Sie dürfen kein eigenes Futter mitbringen.",
+      "Sie dürfen die Tiere nur ansehen.",
+      "Sie müssen eine Stunde warten."
+     ],
+     "answer": "Sie dürfen kein eigenes Futter mitbringen."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "sign",
+   "titleDe": "Wegweiser: Haus am Park",
+   "de": "4. Stock: Sprachschule: Büro, Anmeldung und Beratung für Studierende\n3. Stock: Anwältin Carla Simon (Arbeit, Wohnen, Verkehr) · Architekten Lorenz und Partner\n2. Stock: Praxis Dr. Weiß, Kinderärztin · Dr. Sahin, Spezialist für Herz und Kreislauf\n1. Stock: Hausverwaltung, Herr Demir (Schlüssel, Schäden im Haus) · Praktikanten-Büro der Stadt\nErdgeschoss: Fotograf Brandt (Passfotos ohne Termin) · Apotheke · Café",
+   "checks": [
+    {
+     "show": "Frau Moreno hat seit Monaten Streit mit ihrem Vermieter und möchte wissen, was sie tun kann.",
+     "options": [
+      "in den 1. Stock",
+      "in den 4. Stock",
+      "in den 3. Stock"
+     ],
+     "answer": "in den 3. Stock"
+    },
+    {
+     "show": "Emre braucht ein Bild für seinen neuen Ausweis.",
+     "options": [
+      "in den 1. Stock",
+      "ins Erdgeschoss",
+      "in ein anderes Haus"
+     ],
+     "answer": "ins Erdgeschoss"
+    },
+    {
+     "show": "Herr Lang hat manchmal starke Schmerzen in der Brust. Sein Hausarzt schickt ihn zu einem Facharzt.",
+     "options": [
+      "in den 2. Stock",
+      "ins Erdgeschoss",
+      "in ein anderes Haus"
+     ],
+     "answer": "in den 2. Stock"
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Zwei Wochen Urlaub",
+   "de": "Liebe Julia,\nab Montag bin ich zwei Wochen nicht da. Hier ist das Wichtigste für dich:\nAm Montag um elf kommt ein Journalist. Er schreibt einen Artikel über unseren jungen Löwen und bringt einen Fotografen mit. Geh mit den beiden bitte erst nach zwölf zu den Tieren. Vormittags füttert Herr Brandt, und dann braucht er Ruhe.\nAm Mittwoch fängt der neue Praktikant an. Er heißt Emre, aber seinen Nachnamen habe ich leider vergessen. Du kannst Herrn Brandt danach fragen. Gib dem Praktikanten bitte alle Schlüssel, nur nicht den für den Bären. Zu ihm darf er erst später und nur mit einem erfahrenen Kollegen.\nAm Freitag wollte eigentlich eine Gruppe Senioren kommen. Ich habe den Termin aber mit ihnen verschoben, du hast also etwas mehr Zeit für die Rechnungen.\nWenn es Probleme gibt, ruf bitte nicht mich an, sondern unseren Chef. Ich verlasse mich auf dich!\nHerzliche Grüße\nClaudia Albers",
+   "checks": [
+    {
+     "options": [
+      "Weil Julia vorher keine Zeit hat.",
+      "Weil Herr Brandt sonst nicht in Ruhe arbeiten kann.",
+      "Weil der Fotograf erst später kommt."
+     ],
+     "answer": "Weil Herr Brandt sonst nicht in Ruhe arbeiten kann."
+    },
+    {
+     "options": [
+      "den Schlüssel für den Bären",
+      "den Schlüssel für den Löwen",
+      "den Schlüssel für das Büro"
+     ],
+     "answer": "den Schlüssel für den Bären"
+    },
+    {
+     "options": [
+      "Eine Gruppe von älteren Leuten kommt.",
+      "Julia trifft den Chef.",
+      "Julia kann im Büro arbeiten."
+     ],
+     "answer": "Julia kann im Büro arbeiten."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich habe mit dem Kunde gesprochen.",
+   "Ich habe mit dem Kunden gesprochen."
+  ],
+  [
+   "Der Kunden wartet schon.",
+   "Der Kunde wartet schon."
+  ],
+  [
+   "Ich möchte Herr Keller sprechen.",
+   "Ich möchte Herrn Keller sprechen."
+  ],
+  [
+   "Sehr geehrter Herrn Keller,",
+   "Sehr geehrter Herr Keller,"
+  ],
+  [
+   "Mein Name ist lang. Bitte schreiben Sie den Name richtig.",
+   "Mein Name ist lang. Bitte schreiben Sie den Namen richtig."
+  ],
+  [
+   "Wir haben den Arzten gefragt.",
+   "Wir haben den Arzt gefragt."
+  ],
+  [
+   "Das ist ein Kolleger von mir.",
+   "Das ist ein Kollege von mir."
+  ]
+ ],
+ "cloze": {
+  "text": "Sehr geehrte Frau Simon,\nich habe gestern mit einem {0} aus Ihrem Büro telefoniert. Er hat mir geraten, Ihnen zu schreiben. Es geht um einen Streit mit {1} Vogel, der im Erdgeschoss wohnt.\nSein Hund hat letzte Woche meinen kleinen {2} gebissen. Der Junge musste sofort zum {3}. Herr Vogel sagt, dass sein Hund so etwas nicht macht. Ich habe aber einen {4}: Unsere Hausmeisterin stand direkt daneben und hat alles gesehen.\nKönnten Sie mir bitte einen Termin geben? Meinen {5} und meine Telefonnummer finden Sie unten.\nMit freundlichen Grüßen\nMaria Klein",
+  "gaps": [
+   [
+    [
+     "Kollegen",
+     "Kollege",
+     "Kolleger"
+    ],
+    "Kollegen"
+   ],
+   [
+    [
+     "Herr",
+     "Herren",
+     "Herrn"
+    ],
+    "Herrn"
+   ],
+   [
+    [
+     "Neffe",
+     "Neffen",
+     "Neffes"
+    ],
+    "Neffen"
+   ],
+   [
+    [
+     "Arzten",
+     "Arzt",
+     "Ärzte"
+    ],
+    "Arzt"
+   ],
+   [
+    [
+     "Beweisen",
+     "Beweise",
+     "Beweis"
+    ],
+    "Beweis"
+   ],
+   [
+    [
+     "Namen",
+     "Name",
+     "Namens"
+    ],
+    "Namen"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 35,
+  "max": 60,
+  "starts": [
+   [
+    "Bei Problemen mit dem Computer frage ich …",
+    "Bei Problemen mit dem Computer frage ich meinen Kollegen oder meinen Neffen."
+   ],
+   [
+    "Zuletzt habe ich mit … telefoniert.",
+    "Zuletzt habe ich mit Herrn Demir telefoniert, unserem Hausmeister."
+   ],
+   [
+    "Im Tierpark gefällt mir … am besten, weil …",
+    "Im Tierpark gefällt mir der Elefant am besten, weil er so ruhig und klug ist."
+   ],
+   [
+    "Angst habe ich vor …",
+    "Angst habe ich vor Schlangen, aber nicht vor Mäusen."
+   ]
+  ],
+  "model": "Sehr geehrter Herr Lorenz,\nleider kann ich am Donnerstag nicht zu unserem Termin kommen, weil ich für einen kranken Kollegen arbeiten muss. Ich habe gestern schon mit Ihrem Praktikanten telefoniert. Er meinte, dass Sie nächste Woche noch Zeit haben. Würde es Ihnen am Dienstag um zehn Uhr passen?\nMit freundlichen Grüßen\nMaria Klein"
+ },
+ "words": [
+  [
+   "der Nachname",
+   "noun",
+   "Bitte buchstabieren Sie Ihren Nachnamen.",
+   "die Nachnamen",
+   "den / dem Nachnamen"
+  ],
+  [
+   "der Gedanke",
+   "noun",
+   "Der Gedanke an die Prüfung macht mich nervös.",
+   "die Gedanken",
+   "den / dem Gedanken"
+  ],
+  [
+   "das Herz",
+   "noun",
+   "Mein Herz schlägt ganz schnell.",
+   "die Herzen",
+   "das Herz, dem Herzen"
+  ],
+  [
+   "der Patient",
+   "noun",
+   "Der Patient in Zimmer 4 hat geklingelt.",
+   "die Patienten",
+   "den / dem Patienten; Frau: die Patientin"
+  ],
+  [
+   "der Praktikant",
+   "noun",
+   "Unser Praktikant bleibt drei Monate.",
+   "die Praktikanten",
+   "den / dem Praktikanten; Frau: die Praktikantin"
+  ],
+  [
+   "der Kandidat",
+   "noun",
+   "Der dritte Kandidat war sehr freundlich.",
+   "die Kandidaten",
+   "den / dem Kandidaten; Frau: die Kandidatin"
+  ],
+  [
+   "der Experte",
+   "noun",
+   "Für solche Fragen brauchen wir einen Experten.",
+   "die Experten",
+   "den / dem Experten; Frau: die Expertin"
+  ],
+  [
+   "der Spezialist",
+   "noun",
+   "Dr. Sahin ist Spezialist für das Herz.",
+   "die Spezialisten",
+   "den / dem Spezialisten; Frau: die Spezialistin"
+  ],
+  [
+   "der Architekt",
+   "noun",
+   "Ein Architekt hat das Haus geplant.",
+   "die Architekten",
+   "den / dem Architekten; Frau: die Architektin"
+  ],
+  [
+   "der Fotograf",
+   "noun",
+   "Der Fotograf hat alle Gäste fotografiert.",
+   "die Fotografen",
+   "den / dem Fotografen; Frau: die Fotografin"
+  ],
+  [
+   "der Ingenieur",
+   "noun",
+   "Mein Schwager arbeitet als Ingenieur.",
+   "die Ingenieure",
+   "den / dem Ingenieur; Frau: die Ingenieurin"
+  ],
+  [
+   "der Anwalt",
+   "noun",
+   "Vor Gericht hilft Ihnen ein Anwalt.",
+   "die Anwälte",
+   "den / dem Anwalt; Frau: die Anwältin; auch: der Rechtsanwalt"
+  ],
+  [
+   "der Bauer",
+   "noun",
+   "Der Bauer steht jeden Tag um fünf auf.",
+   "die Bauern",
+   "den / dem Bauern; Frau: die Bäuerin"
+  ],
+  [
+   "der Bauernhof",
+   "noun",
+   "Wir machen Ferien auf dem Bauernhof.",
+   "die Bauernhöfe",
+   ""
+  ],
+  [
+   "das Schaf",
+   "noun",
+   "Auf der Wiese stehen zwanzig Schafe.",
+   "die Schafe",
+   ""
+  ],
+  [
+   "die Ente",
+   "noun",
+   "Auf dem See schwimmen Enten.",
+   "die Enten",
+   ""
+  ],
+  [
+   "der Hase",
+   "noun",
+   "Der Hase ist in den Wald gelaufen.",
+   "die Hasen",
+   "den / dem Hasen"
+  ],
+  [
+   "die Maus",
+   "noun",
+   "Unsere Katze hat eine Maus gefangen.",
+   "die Mäuse",
+   ""
+  ],
+  [
+   "der Tierpark",
+   "noun",
+   "Der Tierpark öffnet um neun.",
+   "die Tierparks",
+   ""
+  ],
+  [
+   "der Affe",
+   "noun",
+   "Der kleine Affe spielt mit einem Ball.",
+   "die Affen",
+   "den / dem Affen"
+  ],
+  [
+   "der Bär",
+   "noun",
+   "Im Winter schläft der Bär.",
+   "die Bären",
+   "den / dem Bären"
+  ],
+  [
+   "der Löwe",
+   "noun",
+   "Der Löwe liegt in der Sonne.",
+   "die Löwen",
+   "den / dem Löwen"
+  ],
+  [
+   "der Elefant",
+   "noun",
+   "Ein Elefant vergisst nichts, sagt man.",
+   "die Elefanten",
+   "den / dem Elefanten"
+  ],
+  [
+   "die Giraffe",
+   "noun",
+   "Die Giraffe hat einen sehr langen Hals.",
+   "die Giraffen",
+   ""
+  ],
+  [
+   "das Krokodil",
+   "noun",
+   "Das Krokodil hat viele Zähne.",
+   "die Krokodile",
+   ""
+  ],
+  [
+   "der Pinguin",
+   "noun",
+   "Pinguine können nicht fliegen.",
+   "die Pinguine",
+   "den / dem Pinguin"
+  ],
+  [
+   "die Schildkröte",
+   "noun",
+   "Meine Schildkröte ist älter als ich.",
+   "die Schildkröten",
+   ""
+  ],
+  [
+   "die Schlange",
+   "noun",
+   "Vorsicht, dort liegt eine Schlange!",
+   "die Schlangen",
+   ""
+  ],
+  [
+   "das Insekt",
+   "noun",
+   "Bienen und Fliegen sind Insekten.",
+   "die Insekten",
+   ""
+  ],
+  [
+   "die Biene",
+   "noun",
+   "Ohne Bienen gibt es weniger Obst.",
+   "die Bienen",
+   ""
+  ],
+  [
+   "die Fliege",
+   "noun",
+   "In der Suppe ist eine Fliege!",
+   "die Fliegen",
+   ""
+  ],
+  [
+   "die Mücke",
+   "noun",
+   "Am See gibt es abends viele Mücken.",
+   "die Mücken",
+   ""
+  ],
+  [
+   "füttern",
+   "verb",
+   "Bitte füttern Sie die Tiere nicht!",
+   "",
+   "+ Akkusativ; hat gefüttert"
+  ],
+  [
+   "fressen",
+   "verb",
+   "Der Hund frisst alles.",
+   "",
+   "frisst, fraß, hat gefressen"
+  ],
+  [
+   "beißen",
+   "verb",
+   "Keine Angst, er beißt nicht.",
+   "",
+   "biss, hat gebissen"
+  ],
+  [
+   "stechen",
+   "verb",
+   "Bienen stechen nur, wenn sie Angst haben.",
+   "",
+   "sticht, stach, hat gestochen"
+  ],
+  [
+   "springen",
+   "verb",
+   "Die Katze ist auf den Tisch gesprungen.",
+   "",
+   "sprang, ist gesprungen"
+  ],
+  [
+   "wild",
+   "adjective",
+   "Im Wald leben wilde Tiere.",
+   "",
+   ""
+  ],
+  [
+   "blühen",
+   "verb",
+   "Im Mai blühen die Apfelbäume.",
+   "",
+   "hat geblüht"
+  ]
+ ],
+ "also": {},
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "der Löwe",
+     "den Löwen"
+    ],
+    [
+     "der Hund",
+     "den Hund"
+    ],
+    [
+     "der Herr",
+     "den Herrn"
+    ],
+    [
+     "der Mensch",
+     "den Menschen"
+    ],
+    [
+     "der Vogel",
+     "den Vogel"
+    ]
+   ]
+  ],
+  [
+   "hear",
+   "Ich habe eben mit dem Kunden telefoniert.",
+   [
+    "mit einer Frau",
+    "mit mehreren Leuten",
+    "mit einem Mann"
+   ],
+   "mit einem Mann"
+  ],
+  [
+   "choice",
+   [
+    "Kennst du den Polizist dort?",
+    "Kennst du den Polizisten dort?",
+    "Kennst du der Polizist dort?"
+   ],
+   "Kennst du den Polizisten dort?"
+  ],
+  [
+   "gap",
+   "Ich habe dem ___ schon eine E-Mail geschrieben. (Architekt)",
+   "Architekten"
+  ],
+  [
+   "gap",
+   "Die Ärztin untersucht den ___ in Zimmer 7. (Patient)",
+   "Patienten"
+  ],
+  [
+   "gap",
+   "Kinder, ärgert den ___ bitte nicht! (Affe)",
+   "Affen"
+  ],
+  [
+   "choice",
+   [
+    "Die Firma sucht einen neuen Ingenieur.",
+    "Die Firma sucht einen neuen Ingenieuren.",
+    "Die Firma sucht einen neuen Ingenieure."
+   ],
+   "Die Firma sucht einen neuen Ingenieur."
+  ],
+  [
+   "gap",
+   "Der Brief ist für ___ Demir aus dem zweiten Stock. (Herr)",
+   "Herrn"
+  ],
+  [
+   "choice",
+   [
+    "Fragen Sie bitte Herr Lorenz, er weiß Bescheid.",
+    "Fragen Sie bitte Herrn Lorenz, er weiß Bescheid.",
+    "Fragen Sie bitte Herren Lorenz, er weiß Bescheid."
+   ],
+   "Fragen Sie bitte Herrn Lorenz, er weiß Bescheid."
+  ],
+  [
+   "gap",
+   "Ich kann mir seinen ___ einfach nicht merken. (Name)",
+   "Namen"
+  ],
+  [
+   "gap",
+   "Mein Großvater hat seit Jahren Probleme mit dem ___ . (Herz)",
+   "Herzen"
+  ],
+  [
+   "hear",
+   "Kannst du dem Nachbarn bitte diesen Schlüssel geben?",
+   [
+    "ein Mann",
+    "eine Frau",
+    "mehrere Leute"
+   ],
+   "ein Mann"
+  ],
+  [
+   "choice",
+   [
+    "Ich treffe mich heute mit meiner Kollegen.",
+    "Ich treffe mich heute mit meinem Kollege.",
+    "Ich treffe mich heute mit meiner Kollegin."
+   ],
+   "Ich treffe mich heute mit meiner Kollegin."
+  ],
+  [
+   "listen",
+   "Den Praktikanten habe ich heute noch nicht gesehen.",
+   "Den ___ habe ich heute noch nicht gesehen.",
+   "Praktikanten"
+  ],
+  [
+   "rewrite",
+   "Das ist mein Neffe. Ich schenke ihm ein Buch. → Ich schenke meinem …",
+   "Ich schenke meinem Neffen ein Buch."
+  ],
+  [
+   "rewrite",
+   "Der Journalist stellt viele Fragen. Ich antworte ihm. → Ich antworte …",
+   "Ich antworte dem Journalisten."
+  ],
+  [
+   "choice",
+   [
+    "Er teilt das Büro mit einem Franzosen.",
+    "Er teilt das Büro mit einem Franzose.",
+    "Er teilt das Büro mit einen Franzosen."
+   ],
+   "Er teilt das Büro mit einem Franzosen."
+  ],
+  [
+   "match",
+   [
+    [
+     "die Biene",
+     "macht Honig"
+    ],
+    [
+     "das Schaf",
+     "gibt uns Wolle"
+    ],
+    [
+     "die Schildkröte",
+     "hat ihr Haus immer dabei"
+    ],
+    [
+     "die Mücke",
+     "sticht am liebsten abends"
+    ],
+    [
+     "der Hase",
+     "hat lange Ohren"
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Eine Biene hat mich in den Finger ___ . (stechen)",
+   "gestochen"
+  ],
+  [
+   "gap",
+   "Der Hund hat unseren Nachbarn ins Bein ___ . (beißen)",
+   "gebissen"
+  ],
+  [
+   "order",
+   "Den Elefanten haben wir leider nicht gesehen"
+  ],
+  [
+   "hear",
+   "Guten Tag, hier ist die Praxis Doktor Sahin. Das ist eine Nachricht für Herrn Aslan. Ihr Termin am Dienstag fällt leider aus, weil Doktor Sahin krank ist. Bitte rufen Sie uns an, dann finden wir einen neuen Termin.",
+   [
+    "am Dienstag kommen",
+    "einen anderen Arzt suchen",
+    "die Praxis anrufen"
+   ],
+   "die Praxis anrufen"
+  ],
+  [
+   "listen",
+   "Den Honig habe ich beim Bauern gekauft.",
+   "Den Honig habe ich beim ___ gekauft.",
+   "Bauern"
+  ],
+  [
+   "choice",
+   [
+    "Sehr geehrter Herrn Winter, vielen Dank für Ihre Antwort.",
+    "Sehr geehrter Herr Winter, vielen Dank für Ihre Antwort.",
+    "Sehr geehrten Herr Winter, vielen Dank für Ihre Antwort."
+   ],
+   "Sehr geehrter Herr Winter, vielen Dank für Ihre Antwort."
+  ],
+  [
+   "gap",
+   "Vor der Tür warten noch zwei ___ auf den Arzt. (krank)",
+   "Kranke"
+  ],
+  [
+   "rewrite",
+   "Der Kunde war wütend. Ich habe mit ihm telefoniert. → Der Kunde, mit …",
+   "Der Kunde, mit dem ich telefoniert habe, war wütend."
+  ],
+  [
+   "gap",
+   "Auf unseren neuen ___ kann man sich wirklich verlassen. (Nachbar)",
+   "Nachbarn"
+  ],
+  [
+   "choice",
+   [
+    "Ein alter Bauer verkauft hier frischer Honig.",
+    "Ein alter Bauer verkauft hier frischen Honig.",
+    "Ein alten Bauer verkauft hier frischen Honig."
+   ],
+   "Ein alter Bauer verkauft hier frischen Honig."
+  ],
+  [
+   "order",
+   "Es hängt davon ab, was der Spezialist sagt"
+  ],
+  [
+   "speak",
+   "Könnte ich bitte mit Herrn Keller sprechen?"
+  ],
+  [
+   "speak",
+   "Fragen Sie bitte meinen Kollegen, ich bin nur der Praktikant."
+  ]
+ ]
+}
