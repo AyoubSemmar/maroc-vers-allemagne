@@ -32,6 +32,7 @@ Give the German term in brackets the first time a lesson uses it: dativo (Dativ)
 | Praxis, Termin, Krankmeldung | consultório, consulta / horário, atestado | |
 | Listen! (task) | Escute | Ouça |
 | Hauptsatz, Nebensatz; Perfekt, Partizip II; reflexive Verben; Umlaut dots | oração principal, oração subordinada (Nebensatz); passado com haben / sein (Perfekt), particípio (Partizip II); verbo reflexivo; “os dois pontos” | trema |
+| Relativsatz; Genitiv; Kita | oração relativa (Relativsatz); genitivo (Genitiv); creche (Kita) | |
 
 ## Writing
 
@@ -54,3 +55,4 @@ Give the German term in brackets the first time a lesson uses it: dativo (Dativ)
 8. "Muitas línguas não têm artigo": Portuguese has o / a. Compare with that.
 9. "um mês sozinho", "Escute a soletração", "a idade do guarda-roupa": word for word. Right: um mês sem dia, Escute alguém soletrando, Quantos anos tem …?
 10. noch ein = mais um; noch = ainda; schon = já; seit = desde / há (with the present).
+| comparative, superlative | comparativo (Komparativ), superlativo (Superlativ) | |
