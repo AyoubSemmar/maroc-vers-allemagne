@@ -1,0 +1,59 @@
+# Urdu terms for the course (settled with the A1 lessons, use them in every level)
+
+Urdu vocabulary, not Hindi in Arabic letters. Give the German term in brackets the first time a lesson uses it: سوالیہ لفظ (W-Wort). After that one of the two is enough.
+
+| Idea | Urdu | Not |
+|---|---|---|
+| noun (Nomen), article (Artikel) | اسم، آرٹیکل | |
+| singular, plural | واحد (Singular)، جمع (Plural) | |
+| gender | مذکر، مؤنث; mostly: der / die / das والے الفاظ | |
+| Nominativ, Akkusativ | فاعلی حالت، مفعولی حالت | |
+| Dativ | stays Dativ; explain at first use when it comes (after mit, bei; wo?) | |
+| subject, object | فاعل (Subjekt)، مفعول (Objekt) | |
+| verb, infinitive, stem | فعل (Verb)، مصدر (Infinitiv)، جڑ (Stamm) | |
+| ending (Endung) | اختتام | آخری حصہ (that is the last part of a compound) |
+| form | شکل، شکلیں | صورت (only: case, situation; صورتِ حال) |
+| person, pronoun, adjective | شخص، ضمیر (Pronomen)، صفت (Adjektiv) | |
+| modal verb | موڈل فعل (Modalverb) | معاون / امدادی فعل (that is haben / sein in A2) |
+| separable verb | دو حصوں والا فعل، الگ ہونے والا فعل (trennbares Verb) | |
+| imperative | امر کا صیغہ (Imperativ) | حکم (an order in tone) |
+| position in the sentence | جگہ 1، جگہ 2 (فعل جگہ 2 پر ہے) | نمبر 2، دوسرے نمبر پر |
+| question word | سوالیہ لفظ (W-Wort)، سوالیہ الفاظ | W-لفظ، W والا لفظ |
+| W-question, yes/no question | سوالیہ لفظ والا سوال، ہاں/نہیں والا سوال | W-سوال |
+| vowel, syllable | حرفِ علت (Vokal)، رکن (Silbe) | |
+| polite, polite form | شائستہ; after a sentence: (ادب سے) | مہذب (= civilised) |
+| first name, family name | پہلا نام، خاندانی نام | |
+| exam, speaking exam, part 1 | امتحان، بولنے کا امتحان، حصہ 1 | |
+| take an exam, pass it | امتحان دینا، امتحان پاس کرنا | امتحان لینا |
+| ankreuzen, Aufgabe, Punkte, Antwortbogen | کراس / نشان لگانا، مشق (سوال)، نمبر، جوابی شیٹ | کام (for Aufgabe) |
+| dialogue in the lesson | گفتگو | مکالمہ |
+| Termin, Kaution, Nebenkosten, Krankmeldung | ملاقات کا وقت، ضمانت کی رقم، اضافی خرچے، بیماری کا سرٹیفکیٹ | |
+
+## Address and names
+
+- The learner is always آپ. In translated sentences: du = تم, ihr = تم لوگ, Sie = آپ. Never آپ for du.
+- Persons stay in Latin letters with Herr / Frau as in German: Herr Koval، Frau Nair. جناب / محترمہ only on the word cards and in "Sehr geehrte …" (محترمہ Frau Weiß). Frau Berger کہتی ہیں (respectful plural).
+- German towns in Latin letters: Köln, Bonn, Berlin. Between two Latin words put a comma: Oleh، Köln میں رہتا ہے۔
+
+## Writing
+
+- “…” around Urdu, „…“ around German. No «…». Never both languages inside one pair.
+- One spelling: چاہئیں، ریستوران، سینما، کمرہ، کوما، ہوگا. Plural things take چاہئیں: پانچ الفاظ چاہئیں۔
+- bitte = براہِ کرم (with Sie always; to a friend also مہربانی کر کے), never a loose "، مہربانی". Guten Tag = دن بخیر. Samstag = سنیچر (ہفتہ is also "week"), Wochenende = ویک اینڈ.
+- Western digits. Floors are not converted: erster Stock = پہلی منزل, Erdgeschoss = گراؤنڈ فلور.
+- Verb cards: infinitive with نا: لکھنا، خریدنا.
+
+## The ten worst traps (wrong → right)
+
+1. du with آپ: "آپ کے والدین" → "تمہارے والدین" (most frequent, even in the lesson on dein).
+2. sollen: "مجھے سیکھنی چاہیے" → "باس کہتے ہیں کہ میں سیکھ لوں" (another person wants it).
+3. noch in "ich muss noch einkaufen": "آج ابھی" → "خریداری بھی کرنی ہے". Haben wir noch Salz? → نمک باقی ہے؟
+4. früher kommen: پہلے → جلدی، وقت سے پہلے.
+5. leicht (task): "مشکل نہیں" / ہلکا → آسان. kaputt: ٹوٹا ہوا → خراب, if it does not work.
+6. "Das ist ein Stift": وہ ایک قلم ہے → یہ ایک قلم ہے۔
+7. lieber: بلکہ (= sondern) → زیادہ پسند ہونا. wandern → لمبی پیدل سیر کرنا.
+8. doch: "کرتا ہے" → کیوں نہیں، …
+9. Halbpension: آدھا کھانا → ہاف بورڈ (ناشتہ اور ایک گرم کھانا).
+10. False notes ("اردو میں چاہیے = sollen", "اردو جملے میں فاعل نہیں"): compare only what is true for Urdu, for example "میں نے کھایا" but "میں گیا" = haben / sein.
+
+## New in A2 (append only, one line per term)
