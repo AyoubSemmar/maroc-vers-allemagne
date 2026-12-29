@@ -67,3 +67,4 @@ Give the German term in brackets the first time a lesson uses it: dativo (Dativ)
 | sich duzen / siezen (B1) | tratar-se por du / por Sie | |
 | time clause, adverb (B1) | oração de tempo; advérbio | |
 | Plusquamperfekt (B1) | mais-que-perfeito (Plusquamperfekt), "tinha aberto" | |
+| Konjunktiv II; n-Deklination (B1) | Konjunktiv II (keep the German name); declinação em n (n-Deklination) | subjuntivo (as its name) |
