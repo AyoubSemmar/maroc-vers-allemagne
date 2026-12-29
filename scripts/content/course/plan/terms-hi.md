@@ -67,3 +67,7 @@ Give the German term in brackets the first time a lesson uses it: कर्म �
 | Wechselpräposition | दो कारकों वाला पूर्वसर्ग | |
 | reflexive verb | निजवाचक क्रिया (reflexives Verb) | |
 | indirect question | अप्रत्यक्ष सवाल (indirekte Frage) | |
+| genitive (Genitiv); lost property office | संबंध कारक (Genitiv); खोया-पाया दफ़्तर (Fundbüro) | |
+| Genitiv | संबंध कारक (Genitiv) | |
+| future tense (Futur) | भविष्य काल (Futur) | |
+| relative clause (Relativsatz) | संबंधवाचक उपवाक्य (Relativsatz) | |
