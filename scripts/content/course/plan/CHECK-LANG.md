@@ -15,3 +15,5 @@ You are a native editor of the language and teach German to speakers of it. You 
 
 Relative paths, no git commands, no other agents, no paid APIs. Helper files only in scripts/content/course/plan/tmp-check-<loc>/, delete only this folder at the end.
 Final message per language max 7 lines: mistakes per lesson read completely (about how many, the worst ones), what the search in the others found, your judgement: do the other lessons need a complete reading too?
+
+Last step for every language: write scripts/content/course/plan/terms-<loc>.md for the translators of A2 and B1 (max 60 lines, model terms-ar.md): the fixed grammar terms and exam words with the German word, form of address, how Herr/Frau, quotation marks, floors and verb cards are written, and the ten worst traps found with the wrong and the right wording.
