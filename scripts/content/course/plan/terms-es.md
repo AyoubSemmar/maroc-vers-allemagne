@@ -51,3 +51,8 @@ Neutral Latin American Spanish. Give the German term in brackets the first time 
 8. Sounds: German w is not Spanish w. qu = kv. Spanish b/v, h (silent) and z are different.
 9. noch ein = otro más; noch = todavía; schon = ya; seit = desde / desde hace (with the present).
 10. Regional words: seguido (oft), alberca, bocina, café (braun), tardecita. Right: a menudo, piscina, altavoz, marrón, noche.
+| Perfekt, Partizip II | el Perfekt (pasado), participio (Partizip); verbo auxiliar only for haben / sein in the Perfekt | |
+| Präteritum | pretérito (Präteritum) | pasado simple |
+| Relativsatz, Relativpronomen | oración de relativo (Relativsatz), pronombre relativo | |
+| Genitiv | genitivo (Genitiv) | |
+| Präposition, Wechselpräposition | preposición; preposiciones de dos casos (Wechselpräpositionen) | |
