@@ -1,0 +1,715 @@
+{
+ "title": "Permisi, bagaimana cara ke stasiun? — Entschuldigung, wie komme ich zum Bahnhof?",
+ "intro": "Anda berada di kota yang baru dan perlu ke stasiun, kantor pos, atau dokter. Pelajaran ini membantu Anda menanyakan jalan dan, yang lebih penting, memahami jawabannya. Sesudah itu Anda membeli tiket, berganti kereta, dan memahami pengumuman di stasiun. Pengumuman dan papan petunjuk seperti ini juga termasuk dalam ujian A1.",
+ "goals": [
+  "menanyakan jalan dengan sopan",
+  "memahami dan memberi petunjuk arah: links, rechts, geradeaus",
+  "mengatakan naik apa Anda pergi: **mit dem Bus, zu Fuß**",
+  "memilih antara **nach, zu, in**, dan **zu Hause**",
+  "memahami papan petunjuk dan pengumuman di stasiun"
+ ],
+ "dialogue": {
+  "scene": "Diego ada di bagian kota yang tidak ia kenal. Ia bertanya kepada seorang perempuan di jalan. Dengarkan dulu dan jawab pertanyaannya. Lalu baca teksnya dan gambar jalannya di selembar kertas.",
+  "lines": [
+   "Permisi, bagaimana cara ke stasiun?",
+   "Anda jalan lurus dari sini sampai lampu lalu lintas. Di situ Anda belok kiri.",
+   "Jadi di lampu lalu lintas belok kiri. Lalu?",
+   "Lalu Anda melewati jembatan. Ambil jalan kedua di sebelah kanan. Di situlah stasiunnya.",
+   "Apakah jauh?",
+   "Kira-kira dua puluh menit jalan kaki. Naik bus hanya lima menit.",
+   "Dan di mana halte busnya?",
+   "Di depan situ, di depan kantor pos. Nomor 12 menuju stasiun.",
+   "Terima kasih banyak!",
+   "Sama-sama. Semoga harimu menyenangkan!"
+  ],
+  "checks": [
+   [
+    "Di lampu lalu lintas, Diego belok ke mana?",
+    "„bis zur Ampel. Dort gehen Sie links.“",
+    "Kanan baru disebut untuk jalan kedua sesudah jembatan.",
+    "Ia jalan lurus hanya sampai lampu lalu lintas."
+   ],
+   [
+    "Berapa lama naik bus?",
+    "„Mit dem Bus nur fünf.“ Maksudnya lima menit.",
+    "Dua puluh menit itu waktu jalan kaki.",
+    "12 adalah nomor busnya."
+   ],
+   [
+    "Di mana halte busnya?",
+    "„Da vorn, vor der Post.“",
+    "Lampu lalu lintas ada di rute jalan kaki: di situ ia belok kiri.",
+    "Busnya menuju stasiun. Halte tempat Diego naik ada di depan kantor pos."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Wie komme ich zum …?",
+   "text": "Anda menanyakan jalan seperti ini:\n\n**Entschuldigung, wie komme ich zu …?**\n\nSesudah **zu** dipakai datif, bentuk yang sama yang Anda kenal dari pelajaran apartemen: dem dan der. Dan zu melebur dengan artikelnya:\n\n• zu + dem = **zum** → untuk kata **der** dan **das**: zum Bahnhof, zum Hotel\n• zu + der = **zur** → untuk kata **die**: zur Post\n\nDengan nama orang tidak ada artikel: zu Frau Berger. Dengan mein, dein … Anda memakai akhiran yang sudah Anda kenal: zu mein**em** Bruder, zu mein**er** Schwester.\n\nKalau Anda tidak mencari satu tempat tertentu, tetapi bank atau supermarket apa saja, tanyakan: **Wo ist hier eine Bank?** atau **Gibt es hier in der Nähe einen Supermarkt?** in der Nähe artinya di dekat sini.",
+   "head": [
+    "tempat",
+    "Wie komme ich …?"
+   ],
+   "examples": [
+    "Permisi, bagaimana cara ke halte?",
+    "Bagaimana cara ke alun-alun pasar dengan jalan kaki?",
+    "Di mana ada bank di sekitar sini?",
+    "Apakah ada supermarket di dekat sini?"
+   ],
+   "checks": [
+    [
+     "Kata mana yang cocok?",
+     "die Bäckerei → zu der = zur.",
+     "zum dipakai untuk kata der dan das.",
+     "Sesudah zu artikelnya berubah: die menjadi der."
+    ],
+    [
+     "Kata mana yang cocok?",
+     "das Schwimmbad → zu dem = zum.",
+     "zur dipakai untuk kata die.",
+     "Sesudah zu artikelnya berubah: das menjadi dem."
+    ]
+   ]
+  },
+  {
+   "title": "Memahami petunjuk jalan",
+   "text": "Orang menjelaskan jalan dengan beberapa kalimat tetap. **Gehen Sie …** dan **Nehmen Sie …** memberi tahu Anda apa yang harus dilakukan. Untuk sekarang, hafalkan apa adanya. Kepada teman Anda bisa mengatakan: Du gehst geradeaus, dann gehst du links.\n\n**Angka membantu:** die erste, die zweite, die dritte Straße (jalan pertama, kedua, ketiga). Hitung jalan di sisi itu. Anda juga akan mendengar **nach links, nach rechts**. Artinya sama.\n\n**Titik-titik di perjalanan:**\n\n• **an der Ampel**: di lampu lalu lintas Anda melakukan sesuatu\n• **bis zur Kreuzung**: sampai persimpangan, lalu ada petunjuk baru\n• **über die Brücke**: dari satu sisi ke sisi lain. Hafalkan ungkapan ini apa adanya. Artinya ke mana Anda pergi, bukan di mana sesuatu berada, jadi die tetap die.\n\nKalau Anda tidak mengerti, ulangi jalannya dengan kata-kata Anda sendiri, seperti Diego: **Also an der Ampel links?** Orang itu akan menjawab ja atau membetulkan Anda. Ini sopan dan lebih berguna daripada hanya mengangguk.",
+   "head": [
+    "di peta",
+    "kalimat"
+   ],
+   "examples": [
+    "Jalan terus lurus, kira-kira 300 meter.",
+    "Di persimpangan Anda belok kanan.",
+    "Ambil jalan ketiga di sebelah kiri.",
+    "Banknya di depan situ, di sebelah hotel."
+   ],
+   "checks": [
+    [
+     "Dengarkan petunjuk jalannya. Di mana Anda belok?",
+     "„bis zur Kreuzung. Dort gehen Sie rechts.“ Dort artinya di persimpangan.",
+     "Tempatnya benar, tetapi yang Anda dengar rechts, bukan links.",
+     "Yang Anda dengar Kreuzung (persimpangan), bukan Ampel (lampu lalu lintas)."
+    ],
+    [
+     "Kata-kata mana yang cocok?",
+     "die Brücke → bis zu der = bis zur.",
+     "bis zum dipakai untuk kata der dan das.",
+     "Sesudah bis zu artikelnya berubah: bis zur Brücke."
+    ]
+   ]
+  },
+  {
+   "title": "mit dem Bus, zu Fuß",
+   "text": "**mit** juga memakai datif. Anda mengatakan naik apa Anda pergi:\n\n• **mit dem** Bus, Zug, Auto, Fahrrad, Taxi\n• **mit der** U-Bahn, S-Bahn, Straßenbahn\n\nDi sini tidak ada yang melebur. mit dem tetap dua kata.\n\nAda empat jenis kereta, dan bedanya ada pada tempat jalannya: **Die U-Bahn** kebanyakan berjalan di bawah tanah. **Die Straßenbahn** berjalan di jalan raya. **Die S-Bahn** menghubungkan kota dengan daerah sekitarnya. **Der Zug** pergi ke kota lain.\n\nTanpa kendaraan, Anda pergi **zu Fuß** (jalan kaki). Dalam ungkapan ini tidak ada artikel.\n\nmit juga dipakai untuk orang: Ich fahre **mit meinem** Mann. Ich spreche **mit der** Chefin.\n\nBandingkan: Ich **nehme den** Bus. (akusatif) Ich fahre **mit dem** Bus. (datif) Artinya sama.",
+   "head": [
+    "kata",
+    "bagaimana?"
+   ],
+   "examples": [
+    "Saya pergi bekerja naik S-Bahn.",
+    "Oleh pergi ke Hamburg naik truk.",
+    "Hari ini saya jalan kaki.",
+    "Amina pergi ke Bonn bersama rekan kerjanya."
+   ],
+   "checks": [
+    [
+     "Kalimat mana yang benar?",
+     "das Auto → mit dem Auto.",
+     "Sesudah mit artikelnya berubah: das menjadi dem.",
+     "der adalah datif untuk kata die. Ini das Auto."
+    ],
+    [
+     "Kata-kata mana yang cocok?",
+     "zu Fuß adalah ungkapan tetap.",
+     "mit dipakai untuk kendaraan atau orang.",
+     "Untuk berjalan kaki, bahasa Jerman memakai zu Fuß, tanpa artikel."
+    ]
+   ],
+   "note": "“Naik bus” dalam bahasa Jerman adalah **mit dem Bus**, artinya harfiahnya “dengan bus”. Jangan lupa artikelnya. Hanya **zu Fuß** (jalan kaki) yang tanpa artikel."
+  },
+  {
+   "title": "Ke mana? nach, in die, zu",
+   "text": "Tiga kata kecil menjawab pertanyaan **Wohin?** (ke mana?). Tanyakan kepada diri sendiri tempat macam apa itu.\n\n**nach**: kota dan sebagian besar negara. nach Köln, nach Indien.\n\n**in**: negara yang punya artikel. Anda mengenalnya dari aus der Türkei. Di sini bentuknya die, den: **in die** Türkei, in die Ukraine, **in den** Iran, in die USA.\n\n**zu**: orang, dan tempat di dalam kota. zum Arzt, zu Oleh, zum Bahnhof, zur Arbeit.\n\nUntuk rumah sendiri ada ungkapan tetap: **nach Hause**.\n\nUntuk toko, bioskop, atau restoran Anda juga akan mendengar in: Ich gehe in den Supermarkt. Artinya Anda masuk ke dalamnya. Dengan zu juga benar: Ich gehe zum Supermarkt. Bentuk dengan in dipelajari di A2.",
+   "head": [
+    "ke mana?",
+    "contoh"
+   ],
+   "tableCells": [
+    [
+     "kota, sebagian besar negara",
+     "negara yang punya artikel",
+     "orang",
+     "tempat di dalam kota",
+     "rumah Anda"
+    ]
+   ],
+   "examples": [
+    "Apakah kereta ini menuju Berlin?",
+    "Musim panas nanti kami pergi ke Turki.",
+    "Besok saya pergi ke dokter.",
+    "Sudah malam. Kita pulang."
+   ],
+   "checks": [
+    [
+     "Kata mana yang cocok?",
+     "Berlin itu kota: nach.",
+     "zu tidak dipakai untuk kota.",
+     "in Berlin menjawab Wo?. Di sini ia pergi ke sana: Wohin?"
+    ],
+    [
+     "Kata mana yang cocok?",
+     "Priya itu orang: zu Priya.",
+     "nach dipakai untuk kota dan negara.",
+     "in tidak dipakai untuk orang."
+    ],
+    [
+     "Kata-kata mana yang cocok?",
+     "die Ukraine punya artikel: in die Ukraine.",
+     "nach dipakai untuk negara tanpa artikel.",
+     "zu tidak dipakai untuk negara."
+    ]
+   ]
+  },
+  {
+   "title": "Ke mana, di mana, dari mana",
+   "text": "Sekarang letakkan tiga pertanyaan berdampingan: **Wohin?** (ke mana), **Wo?** (di mana), **Woher?** (dari mana).\n\nPasangan yang paling sering tertukar:\n\n• **nach Hause**: Anda sedang dalam perjalanan pulang.\n• **zu Hause**: Anda sudah ada di rumah.\n\nUntuk orang:\n\n• **zu** Priya: saya pergi ke tempatnya.\n• **bei** Priya: saya ada di tempatnya. bei juga memakai datif: bei meiner Oma. bei + dem = **beim**: beim Arzt.\n• **von** Priya: saya datang dari tempatnya. von + dem = **vom**.\n\n**aus** punya dua pemakaian. Yang pertama sudah Anda kenal: aus Bonn, aus Marokko. Yang kedua berarti keluar dari gedung atau kendaraan: aus **dem** Haus, aus **dem** Bus.\n\nJadi sekarang Anda sudah mengenal lima kata yang selalu memakai datif: **aus, bei, mit, von, zu**. nach juga termasuk, tetapi di pelajaran ini dipakai tanpa artikel.\n\nKalau tempatnya sudah jelas, Anda tidak menyebutnya lagi: **dorthin** (ke sana), **dort** (di sana), **von dort** (dari sana). Anda mungkin juga membaca dorther untuk von dort.",
+   "head": [
+    "Wohin?",
+    "Wo?",
+    "Woher?"
+   ],
+   "examples": [
+    "Diego tidak ada di rumah hari ini.",
+    "Anak perempuan saya ada di rumah neneknya.",
+    "Saya keluar rumah jam tujuh.",
+    "Dari stasiun hanya lima menit jalan kaki."
+   ],
+   "checks": [
+    [
+     "Kata-kata mana yang cocok?",
+     "Wo? Anda ada di situ: zu Hause.",
+     "nach Hause menjawab Wohin?. Anda masih dalam perjalanan.",
+     "Untuk rumah sendiri, bahasa Jerman memakai zu, bukan in."
+    ],
+    [
+     "Anda ada di ruang tunggu. Kalimat mana yang benar?",
+     "Wo? Dengan orang: bei + dem = beim.",
+     "zum Arzt menjawab Wohin?.",
+     "nach dipakai untuk kota dan negara."
+    ],
+    [
+     "Kata mana yang cocok?",
+     "Ia keluar dari gedung: aus dem Haus.",
+     "bei berarti ia ada di dekatnya. Tetapi ia keluar.",
+     "in dem Haus berarti ia ada di dalam. Tetapi ia keluar."
+    ]
+   ],
+   "note": "**Wohin, wo, woher** persis seperti “ke mana, di mana, dari mana”. Jadi **nach Hause** mirip “pulang”, dan **zu Hause** berarti “di rumah”."
+  },
+  {
+   "title": "Di stasiun",
+   "text": "Kata-kata untuk bepergian adalah kata kerja dua bagian, seperti aufstehen. Bagian kecilnya pindah ke akhir:\n\n• **ab**fahren – Der Zug **fährt** um 9.14 Uhr **ab**.\n• **an**kommen – Er **kommt** um 10.02 Uhr **an**.\n• **ein**steigen, **um**steigen, **aus**steigen – Wir **steigen** in Bonn **um**.\n\nKata bendanya berpasangan dengannya: die Abfahrt (abfahren), die Ankunft (ankommen).\n\nDi loket cukup satu kalimat pendek: **Eine Fahrkarte nach Bonn, bitte.** Petugasnya mungkin bertanya: **Einfach oder hin und zurück?** einfach di sini berarti sekali jalan, hin und zurück berarti pergi-pulang.\n\n**das Gleis** adalah jalur kereta yang diberi nomor. **der Bahnsteig** (peron) adalah tempat Anda berdiri menunggu.\n\nder Automat mendapat tambahan **-en** dalam akusatif dan datif: Ich suche den Automat**en**. Ich stehe am Automat**en**.",
+   "head": [
+    "kata kerja",
+    "contoh",
+    "arti"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "berangkat",
+     "tiba",
+     "naik (kendaraan)",
+     "berganti (kereta, bus)",
+     "turun (dari kendaraan)"
+    ]
+   ],
+   "examples": [
+    "Tolong satu tiket ke Bonn. Pergi-pulang.",
+    "Keretanya berangkat dari mana? – Dari jalur 7.",
+    "Kereta berikutnya berangkat jam 10.30.",
+    "Saya membeli tiket di mesin."
+   ],
+   "checks": [
+    [
+     "Pertanyaan mana yang benar?",
+     "Kata tanya, kata kerja, orang, dan um di akhir.",
+     "umsteigen punya dua bagian. Hanya steigen yang ada di posisi 2.",
+     "Bagian kecil um pindah ke paling akhir."
+    ],
+    [
+     "Kata kerja mana yang cocok?",
+     "Jam 8.40 keretanya tiba di Bonn: ankommen.",
+     "Kereta berangkat dari Köln jam 8.10. Jam 8.40 ia tiba.",
+     "Orang yang naik (einsteigen). Kereta tidak."
+    ]
+   ]
+  },
+  {
+   "title": "Pengumuman",
+   "text": "Pengumuman itu cepat, dan sering hanya Anda dengar sekali. Di bagian 2 ujian mendengar juga sama: setiap pengumuman diputar sekali. Anda tidak harus memahami setiap kata. Dengarkan tiga hal:\n\n1. **Kota tujuan Anda:** Der Zug nach Bonn …\n2. **Angka:** menit atau jalur. Kalau Anda mendengar dua jalur, dengarkan **nicht**: heute auf Gleis 8, **nicht** auf Gleis 3. Beberapa pengumuman mengatakan **von** Gleis 8. Artinya sama.\n3. **Salah satu kata ini:**\n\n• **Verspätung**: keretanya datang terlambat.\n• **fällt aus** (ausfallen): kereta ini sama sekali tidak jalan.\n• **endet hier**: semua penumpang harus turun.\n• **Anschluss**: kereta lanjutan untuk penumpang yang berganti.\n\nDengarkan kalimat-kalimat di tabel dengan mata tertutup, dua atau tiga kali. Lalu bacalah.\n\nBelum mengerti? Tanyakan kepada seseorang di peron: Entschuldigung, fährt der Zug nach Bonn heute auf Gleis 8 ab?",
+   "head": [
+    "pengumuman",
+    "artinya bagi Anda"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Anda menunggu sepuluh menit lebih lama.",
+     "Pergilah ke peron yang lain.",
+     "Anda perlu kereta lain.",
+     "Turun di sini kalau Anda perlu U-Bahn.",
+     "Turun di sini dan cari kereta lain."
+    ]
+   ],
+   "examples": [
+    "Saya tidak mengerti pengumumannya.",
+    "Apakah kereta ke Bonn hari ini berangkat dari jalur 8?",
+    "Kami terlambat dua puluh menit.",
+    "Jam berapa kereta berikutnya ke Trier berangkat?"
+   ],
+   "checks": [
+    [
+     "Dengarkan pengumumannya. Apa yang sekarang Anda tahu?",
+     "Verspätung: keretanya datang, tetapi 25 menit lebih lambat.",
+     "Verspätung tidak pernah berarti lebih awal.",
+     "Kalau keretanya sama sekali tidak datang, Anda mendengar: Der Zug fällt aus."
+    ],
+    [
+     "Anda ada di dalam kereta. Dengarkan pengumumannya. Apa yang Anda lakukan?",
+     "Keretanya tidak jalan lebih jauh, jadi Anda turun.",
+     "Tidak ada yang naik, karena keretanya tidak jalan lebih jauh.",
+     "Keretanya berhenti di sini. Anda tidak bisa melanjutkan perjalanan dengannya."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Anda ada di stasiun dan melihat papan informasi. Bacalah dan jawab pertanyaannya. Kalimat terakhir benar (richtig) atau salah (falsch), seperti dalam ujian.",
+   "checks": [
+    [
+     "Dari mana kereta ke Koblenz berangkat hari ini?",
+     "„heute auf Gleis 4“.",
+     "Di papan tertulis: nicht auf Gleis 7.",
+     "14 itu jamnya, bukan nomor jalur."
+    ],
+    [
+     "Jam berapa S 21 berangkat?",
+     "14.20 + 15 menit = 14.35.",
+     "14.20 adalah waktu tanpa keterlambatan.",
+     "15 adalah jumlah menitnya, bukan jamnya."
+    ],
+    [
+     "Benar atau salah?",
+     "„fällt heute aus“: kereta ini tidak jalan hari ini.",
+     "Waktu 14.31 ada di papan, tetapi di sebelahnya tertulis „fällt heute aus“."
+    ]
+   ]
+  },
+  {
+   "task": "Bacalah papan di halte bus. Apakah kalimatnya benar atau salah?",
+   "checks": [
+    [
+     "Benar atau salah?",
+     "Dari tanggal 3 sampai 7 Mei tidak ada bus yang berhenti di sini. Papan itu mengarahkan Anda ke halte Post.",
+     "Tanggal 5 Mei ada di antara 3 dan 7 Mei, jadi tidak ada bus yang berhenti di Marktplatz."
+    ]
+   ]
+  },
+  {
+   "task": "Bacalah papan di loket tiket.",
+   "checks": [
+    [
+     "Di mana Anda membeli tiket?",
+     "„Am Sonntag … am Automaten.“",
+     "Loket hanya buka dari Senin sampai Sabtu.",
+     "Di papan itu tidak disebut apa-apa tentang kantor."
+    ],
+    [
+     "Benar atau salah?",
+     "Hari Sabtu loket hanya buka sampai 13 Uhr. 15 Uhr sudah lewat.",
+     "Lihat jam untuk hari Sabtu: 9 bis 13 Uhr."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "der Bahnhof → zu dem = zum.",
+  "mit + datif: der Bus → mit dem Bus.",
+  "Arzt itu orang, jadi Anda perlu zu: zum Arzt.",
+  "Untuk kota Anda perlu nach.",
+  "Anda sudah ada di situ: zu Hause. nach Hause adalah perjalanan ke sana.",
+  "Negara yang punya artikel memerlukan in: in die Türkei.",
+  "zu Fuß adalah ungkapan tetap."
+ ],
+ "cloze": {
+  "task": "Nina menjelaskan jalan ke apartemennya. Pilih kata yang tepat untuk setiap bagian kosong.",
+  "why": [
+   "der Marktplatz → zu dem = zum.",
+   "Di halte itu ia turun dari U-Bahn: aussteigen.",
+   "die Ampel → bis zu der = bis zur.",
+   "Yang diambil adalah jalan: die zweite Straße links.",
+   "neben + datif: die Bank → der Bank.",
+   "Ia ada di rumah: zu Hause."
+  ]
+ },
+ "produce": {
+  "startsTask": "Mula-mula jawaban pendek. Ucapkan dengan suara keras, dengan tempat Anda sendiri. Lalu lihat contoh jawabannya.",
+  "startsText": [
+   "Permisi, bagaimana cara ke kantor pos?",
+   "Saya pergi bekerja naik trem.",
+   "Akhir pekan nanti saya pergi ke Hamburg.",
+   "Malam ini saya ada di rumah.",
+   "Tolong satu tiket ke Mainz. Keretanya berangkat dari mana?"
+  ],
+  "task": "Seorang teman akan mengunjungi Anda. Tulis pesan pendek dan jelaskan jalan dari stasiun atau halte ke rumah Anda (30 sampai 55 kata).",
+  "points": [
+   "bus, trem, atau kereta mana yang harus dinaiki teman Anda",
+   "di mana teman Anda turun",
+   "jalan kakinya: dua atau tiga langkah",
+   "apa yang ada di sebelah rumah Anda"
+  ],
+  "check": [
+   "Saya sudah menulis sesuatu tentang keempat poin.",
+   "Sesudah mit dan zu saya memakai dem atau der: mit dem Bus, zum Marktplatz, zur Ampel.",
+   "Bagian kecil kata kerja ada di akhir: … steigst dort aus.",
+   "Ada salam pembuka dan penutup, misalnya Hallo … dan Bis Sonntag!"
+  ]
+ },
+ "words": [
+  [
+   "jalan, arah",
+   "Lewat mana jalan ke hotel?"
+  ],
+  [
+   "(di sebelah) kiri",
+   "Toiletnya di sini di sebelah kiri."
+  ],
+  [
+   "(di sebelah) kanan",
+   "Bioskopnya ada di sebelah kanan."
+  ],
+  [
+   "lurus",
+   "Jalan terus lurus."
+  ],
+  [
+   "lampu lalu lintas",
+   "Banyak mobil menunggu di lampu lalu lintas."
+  ],
+  [
+   "persimpangan",
+   "Toko rotinya ada di persimpangan."
+  ],
+  [
+   "jembatan",
+   "Di belakang jembatan ada restoran."
+  ],
+  [
+   "alun-alun; tempat, tempat duduk",
+   "Ada banyak orang di alun-alun."
+  ],
+  [
+   "kantor pos; surat",
+   "Di mana kantor pos di sini?"
+  ],
+  [
+   "bank",
+   "Banknya ada di sebelah supermarket."
+  ],
+  [
+   "papan petunjuk",
+   "Ada papan: jalur 5."
+  ],
+  [
+   "di dekat sini",
+   "Apakah kamu tinggal di dekat sini?"
+  ],
+  [
+   "jauh",
+   "Apakah masih jauh?"
+  ],
+  [
+   "dekat",
+   "Stasiunnya dekat."
+  ],
+  [
+   "cepat",
+   "Naik kereta cepat sampai."
+  ],
+  [
+   "jalan kaki",
+   "Saya berjalan kaki ke tempat kerja."
+  ],
+  [
+   "di situ, di sini",
+   "Itu haltenya."
+  ],
+  [
+   "di sana",
+   "Kakak perempuan saya tinggal di sana."
+  ],
+  [
+   "ke sana",
+   "Bagaimana cara ke sana?"
+  ],
+  [
+   "kembali",
+   "Saya akan kembali jam delapan."
+  ],
+  [
+   "kereta api",
+   "Saya suka bepergian naik kereta api."
+  ],
+  [
+   "kereta",
+   "Keretanya tepat waktu."
+  ],
+  [
+   "S-Bahn, kereta untuk kota dan daerah sekitarnya",
+   "S-Bahn-nya sebentar lagi datang."
+  ],
+  [
+   "kereta bawah tanah",
+   "Di mana stasiun kereta bawah tanah di sini?"
+  ],
+  [
+   "trem",
+   "Trem berhenti di depan bioskop."
+  ],
+  [
+   "jalur, rute (nomor bus atau trem)",
+   "Naiklah jalur 3."
+  ],
+  [
+   "truk (singkatan dari Lastkraftwagen)",
+   "Truk itu sangat panjang."
+  ],
+  [
+   "jalan tol",
+   "Ada banyak mobil di jalan tol."
+  ],
+  [
+   "halte (bus, trem)",
+   "Haltenya di depan situ."
+  ],
+  [
+   "stasiun",
+   "Stasiunnya ada di belakang jembatan."
+  ],
+  [
+   "peron (tempat menunggu)",
+   "Kami menunggu di peron."
+  ],
+  [
+   "jalur kereta (dengan nomor)",
+   "Keretanya ada di jalur 9."
+  ],
+  [
+   "pergi (naik kendaraan), mengemudi",
+   "Bus ini menuju stasiun."
+  ],
+  [
+   "berhenti",
+   "Apakah keretanya berhenti di Bonn?"
+  ],
+  [
+   "berangkat",
+   "Jam berapa busnya berangkat?"
+  ],
+  [
+   "tiba",
+   "Kapan kita tiba di Köln?"
+  ],
+  [
+   "naik (ke kendaraan)",
+   "Silakan naik."
+  ],
+  [
+   "turun (dari kendaraan)",
+   "Saya turun di sini."
+  ],
+  [
+   "berganti (kereta, bus)",
+   "Anda berganti kereta di Mainz."
+  ],
+  [
+   "dibatalkan, tidak jalan",
+   "Hari ini banyak kereta dibatalkan."
+  ],
+  [
+   "keberangkatan",
+   "Keberangkatannya jam 7.20."
+  ],
+  [
+   "kedatangan",
+   "Kedatangannya jam 9."
+  ],
+  [
+   "tiket (bus, kereta)",
+   "Apakah Anda punya tiket?"
+  ],
+  [
+   "tiket, karcis",
+   "Tiket saya ada di ponsel."
+  ],
+  [
+   "pergi-pulang",
+   "Tolong satu tiket pergi-pulang ke Köln."
+  ],
+  [
+   "mesin (penjual tiket, minuman)",
+   "Mesinnya rusak."
+  ],
+  [
+   "loket",
+   "Seorang perempuan bekerja di loket."
+  ],
+  [
+   "sambungan (kereta lanjutan)",
+   "Di Köln Anda mendapat kereta lanjutan ke Bonn."
+  ],
+  [
+   "pengumuman (di stasiun)",
+   "Pengumumannya sangat keras."
+  ],
+  [
+   "pengumuman, pesan rekaman",
+   "Dengarkan pengumumannya sekali lagi."
+  ],
+  [
+   "keterlambatan",
+   "Busnya terlambat."
+  ],
+  [
+   "informasi",
+   "Saya perlu informasi."
+  ]
+ ],
+ "practice": [
+  [
+   "Jalan mana yang Anda dengar?",
+   "dritte = 3., rechts = di sebelah kanan."
+  ],
+  [
+   "Pertanyaan mana yang benar?",
+   "die Brücke → zur Brücke."
+  ],
+  [
+   "Pasangkan kedua bagiannya.",
+   "nach + kota, in die + negara yang punya artikel, beim + orang, zur + kata die, zu Fuß."
+  ],
+  [
+   "Tulis artikel yang benar.",
+   "mit + datif: die Straßenbahn → der."
+  ],
+  [
+   "Tulis artikel yang benar.",
+   "mit + datif: das Fahrrad → dem."
+  ],
+  [
+   "Tulis zu bersama artikelnya.",
+   "die Bank → zu der = zur."
+  ],
+  [
+   "Tulis zu bersama artikelnya.",
+   "der Schalter → zu dem = zum."
+  ],
+  [
+   "Kalimat mana yang benar?",
+   "die Schweiz punya artikel: in die Schweiz."
+  ],
+  [
+   "Kata mana yang hilang?",
+   "Wohin? Anda pulang: nach Hause."
+  ],
+  [
+   "Kata mana yang hilang?",
+   "Wo? Anda tetap di rumah: zu Hause."
+  ],
+  [
+   "Ibu Anda sekarang ada di ruang tunggu. Kalimat mana yang benar?",
+   "Wo? Dengan orang: bei + dem = beim."
+  ],
+  [
+   "Dengarkan dan tulis kata yang hilang.",
+   "Verspätung: keretanya datang terlambat."
+  ],
+  [
+   "Dari mana kereta ke Bonn berangkat hari ini?",
+   "Dengarkan nicht: bukan jalur 2, melainkan jalur 12."
+  ],
+  [
+   "Dengarkan pengumumannya. Apa yang sekarang Anda tahu?",
+   "ausfallen: keretanya tidak jalan."
+  ],
+  [
+   "Tulis kata kerja dalam bentuk yang benar.",
+   "fahren berganti huruf vokal: der Zug fährt … ab."
+  ],
+  [
+   "Tulis kata kerja dalam bentuk yang benar.",
+   "ihr steigt … um."
+  ],
+  [
+   "Susun kata-katanya: Ambil jalan pertama di sebelah kanan.",
+   "Nehmen Sie, lalu jalannya, lalu arahnya."
+  ],
+  [
+   "Susun kata-katanya: Di lampu lalu lintas Anda belok kanan.",
+   "Tempatnya di posisi 1, jadi berikutnya kata kerja: gehen Sie."
+  ],
+  [
+   "Susun kata-katanya. Anda bertanya kapan keretanya tiba di Köln.",
+   "ankommen punya dua bagian: kommt di posisi 2, an di akhir."
+  ],
+  [
+   "Katakan dengan mit.",
+   "der Zug → mit dem Zug."
+  ],
+  [
+   "Tanyakan jalannya.",
+   "das Kino → zu dem = zum Kino."
+  ],
+  [
+   "Kata mana yang hilang?",
+   "Anda keluar dari gedung: aus dem Haus."
+  ],
+  [
+   "Katakan: Permisi, bagaimana cara ke stasiun kereta bawah tanah?",
+   ""
+  ],
+  [
+   "Katakan: Tolong satu tiket ke Hamburg, pergi-pulang.",
+   ""
+  ],
+  [
+   "Tulis artikel yang benar.",
+   "neben dan Wo?: die Post → der Post."
+  ],
+  [
+   "Susun kata-katanya: Bus saya berangkat jam setengah delapan. Mulai dengan waktunya.",
+   "Waktunya di posisi 1, lalu fährt, lalu mein Bus, dan ab di akhir."
+  ],
+  [
+   "Jam berapa keretanya tiba?",
+   "Viertel nach drei = 15 menit sesudah jam tiga."
+  ],
+  [
+   "Kalimat mana yang benar?",
+   "der Schalter → keinen Schalter sesudah es gibt."
+  ],
+  [
+   "Tulis kein dalam bentuk yang benar.",
+   "die Fahrkarte → keine Fahrkarte."
+  ],
+  [
+   "Tulis angkanya dengan kata.",
+   "2. = zweite, sesudah im: zweiten."
+  ]
+ ]
+}

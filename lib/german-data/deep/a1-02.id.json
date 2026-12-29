@@ -1,0 +1,601 @@
+{
+ "title": "Angka dari 0 sampai 100 — Zahlen von 0 bis 100",
+ "intro": "Harga, nomor telepon, alamat, umur: Anda perlu angka setiap hari, dan orang mengucapkannya dengan cepat. Di pelajaran ini Anda belajar semua angka dari 0 sampai 100. Anda paling banyak melatih telinga, karena 13 dan 30 bunyinya hampir sama. Sering-seringlah menekan tombol suara dan ucapkan setiap angka dengan suara keras.",
+ "goals": [
+  "memahami dan mengucapkan angka dari 0 sampai 100",
+  "mendengar perbedaan antara 13 dan 30, 16 dan 60",
+  "menanyakan harga dan menyebutkannya: **zwei Euro fünfzig**",
+  "menyebut nomor telepon, alamat, dan kode pos Anda",
+  "mengatakan berapa umur Anda"
+ ],
+ "dialogue": {
+  "scene": "Priya ada di kantor sekolah bahasa (das Kursbüro). Bu Lang mencatat alamat dan nomor teleponnya. Dengarkan dulu dan jawab pertanyaannya. Lalu baca teksnya.",
+  "lines": [
+   "Selamat siang, Bu Nair! Apa alamat Anda?",
+   "Tulpenstraße 16, Köln.",
+   "Tolong pelan-pelan. Enam puluh?",
+   "Bukan, enam belas: satu, enam.",
+   "Terima kasih. Dan berapa nomor telepon Anda?",
+   "0221 000 83.",
+   "Bagus sekali. Berapa umur Anda?",
+   "Umur saya dua puluh sembilan tahun. Dan berapa harga bukunya?",
+   "Harga bukunya empat belas euro lima puluh.",
+   "Empat belas euro lima puluh. Ini uangnya!"
+  ],
+  "checks": [
+   [
+    "Berapa nomor rumah Priya?",
+    "Ia mengatakan „sechzehn“ lalu setiap angkanya: eins, sechs.",
+    "Mula-mula Bu Lang mendengar sechzig. Priya membetulkannya: „Nein, sechzehn“.",
+    "sechs hanya angka yang kedua."
+   ],
+   [
+    "Berapa umur Priya?",
+    "neun-und-zwanzig: 9 dulu, lalu 20.",
+    "zweiundneunzig itu 92.",
+    "neunzehn itu 19. Di sini terdengar „-und-zwanzig“."
+   ],
+   [
+    "Berapa harga bukunya?",
+    "vierzehn Euro fünfzig.",
+    "40 itu vierzig. Ia mengatakan vierzehn.",
+    "Euro disebut dulu (vierzehn), lalu sen (fünfzig)."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "0 sampai 12: hafalkan",
+   "text": "Tiga belas angka ini adalah dasar untuk semua angka lainnya. Tidak ada aturannya, jadi hafalkan saja. Dengarkan, ucapkan angkanya dengan suara keras, lalu tutup sisi kanan dan coba lagi.\n\nDengarkan bunyi-bunyi ini dengan teliti:\n\n• **sechs**: chs dibaca seperti **ks**.\n• **zwei** dan **zwölf** diawali bunyi **ts**.\n• **fünf** punya ü. **elf** punya e pendek.\n\nDi telepon banyak orang mengatakan **zwo** untuk zwei, karena zwei dan drei terdengar mirip. Anda cukup memahaminya saja.\n\nAngka-angka ini sering dipakai setelah kata benda: Zimmer **neun**, Seite **zehn**, Aufgabe **drei**. Dalam ungkapan seperti ini tidak ada artikel.\n\nLatihan yang baik: berhitung maju dan mundur, misalnya di tangga atau di halte bus.",
+   "head": [
+    "angka",
+    "kata"
+   ],
+   "examples": [
+    "Ini ruang sembilan.",
+    "Silakan baca halaman sepuluh.",
+    "Soal nomor tiga benar."
+   ],
+   "checks": [
+    [
+     "Angka yang mana ini?",
+     "7 itu sieben.",
+     "sechs itu 6.",
+     "neun itu 9."
+    ],
+    [
+     "Dengarkan. Angka mana yang Anda dengar?",
+     "zwölf itu 12.",
+     "2 itu zwei.",
+     "11 itu elf."
+    ]
+   ]
+  },
+  {
+   "title": "13 sampai 19: … zehn",
+   "text": "Dari 13 sampai 19, sebut angka kecilnya dulu lalu **zehn**: drei + zehn = **dreizehn**, vier + zehn = **vierzehn**. Semuanya ditulis sebagai satu kata.\n\nDua angka kehilangan sesuatu. Ini kesalahan yang umum saat menulis:\n\n• sechs + zehn = **sechzehn**: huruf **s** di akhir sechs hilang.\n• sieben + zehn = **siebzehn**: **en** hilang.\n\nBunyi sechzehn juga berubah. ch di sini lembut, seperti pada ich, bukan lagi ks.\n\n**elf** dan **zwölf** tidak mengikuti pola ini. Anda sudah mengenalnya dari tabel pertama.\n\nTekanan suara kuat di awal: **DREI**zehn, **VIER**zehn, **FÜNF**zehn. Bagian terakhir, zehn, punya e panjang. Perhatikan e panjang ini, karena akan membantu Anda di langkah 4.",
+   "head": [
+    "angka",
+    "kata"
+   ],
+   "examples": [
+    "Ini bus nomor tujuh belas.",
+    "Silakan baca halaman enam belas.",
+    "Soal nomor lima belas salah."
+   ],
+   "checks": [
+    [
+     "Ejaan mana yang benar?",
+     "Huruf s pada sechs hilang.",
+     "Huruf s harus hilang.",
+     "sechzig itu 60."
+    ],
+    [
+     "Ejaan mana yang benar?",
+     "en pada sieben hilang.",
+     "en harus hilang.",
+     "siebzig itu 70."
+    ]
+   ]
+  },
+  {
+   "title": "20, 30, 40 … 100",
+   "text": "Angka puluhan dari 20 sampai 90 berakhiran **-zig**: vierzig, fünfzig, achtzig. Perhatikan empat angka ini:\n\n• 20 adalah **zwanzig**, bukan „zweizig“.\n• 30 adalah **dreißig**. Hanya angka ini yang memakai **ß**.\n• 60 adalah **sechzig**, tanpa s dari sechs.\n• 70 adalah **siebzig**, tanpa en dari sieben.\n\nPerubahan kecilnya sama seperti pada sechzehn dan siebzehn.\n\nDalam bahasa Jerman baku, akhiran -ig dibaca seperti **-ich**: zwanzich, dreißich. Di Jerman selatan, Austria, dan Swiss banyak orang mengucapkannya dengan k: zwanzik. Keduanya biasa.\n\n100 adalah **hundert**. Anda juga akan mendengar **einhundert**, artinya sama. Angka yang lebih besar dibahas di pelajaran berikutnya.",
+   "head": [
+    "angka",
+    "kata"
+   ],
+   "examples": [
+    "Hotel itu tarifnya delapan puluh euro.",
+    "Ini halaman tiga puluh.",
+    "Radio itu harganya sekitar empat puluh euro."
+   ],
+   "checks": [
+    [
+     "Ejaan mana yang benar?",
+     "Hanya 30 yang memakai ß.",
+     "30 ditulis dengan ß, bukan dengan z.",
+     "dreizehn itu 13."
+    ],
+    [
+     "Angka yang mana ini?",
+     "sieb + zig = 70.",
+     "17 itu siebzehn.",
+     "7 itu sieben."
+    ]
+   ]
+  },
+  {
+   "title": "13 atau 30? Latih telinga Anda",
+   "text": "Pasangan angka ini paling sering menimbulkan kesalahan, di toko dan di bagian mendengarkan saat ujian. Awalnya sama, dan pada kedua kata tekanannya kuat di situ. Jadi dengarkan **akhir** katanya:\n\n• **-zehn**: **e** panjang dan **n** di akhir → 13 sampai 19\n• **-zig** (atau -ßig): pendek, terdengar seperti **-zich** → 30 sampai 90\n\nTekan pasangan di bawah beberapa kali. Lihat dulu, lalu tutup mata dan sebutkan mana yang Anda dengar pertama.\n\nDalam kehidupan sehari-hari Anda boleh bertanya. Ulangi angkanya satu per satu, seperti Priya: **Sechzehn: eins, sechs?** Itu sopan dan biasa. Atau katakan: **Noch einmal, bitte.**\n\nKalau Anda sendiri mengucapkan angka-angka ini, ucapkan akhirnya dengan jelas: sech**zehn**, sech**zig**.",
+   "head": [
+    "-zehn",
+    "-zig"
+   ],
+   "examples": [
+    "Harganya empat belas euro.",
+    "Harganya empat puluh euro.",
+    "Ini ruang delapan belas.",
+    "Ini ruang delapan puluh."
+   ],
+   "checks": [
+    [
+     "Anda membaca harga ini. Bagaimana mengucapkannya?",
+     "50 berakhiran -zig.",
+     "Itu 15 €.",
+     "Itu 5 €."
+    ],
+    [
+     "Dengarkan. Angka mana yang Anda dengar?",
+     "Anda mendengar **-zehn** dengan e panjang di akhir: 19.",
+     "90 itu neunzig, dengan akhir yang pendek.",
+     "9 itu neun, tanpa akhiran."
+    ]
+   ]
+  },
+  {
+   "title": "21 sampai 99: angka kecil disebut dulu",
+   "text": "Mulai dari 21, sebut **angka yang kedua dulu**, lalu **und**, lalu angka puluhannya:\n\n24 → vier + und + zwanzig = **vierundzwanzig**\n\nSemuanya satu kata panjang. Di kertas kelihatannya sulit, tetapi bagiannya selalu tiga itu saja.\n\nPada angka 1, kata **eins** kehilangan s: 21 = **ein**undzwanzig, 31 = **ein**unddreißig.\n\nHati-hati saat menulis angka yang Anda dengar. Angka terakhir justru Anda dengar lebih dulu. Triknya: sisakan tempat, tulis 4 di kanan, lalu tulis 2 di kiri. Atau tunggu sampai Anda mendengar seluruh katanya.\n\nTabel ini memuat 21 sampai 29 satu per satu. Di baris-baris bawah, tombol suara mengucapkan kesepuluh angka di baris itu.",
+   "note": "Bahasa Indonesia menyebut puluhan dulu (“dua puluh empat”), bahasa Jerman sebaliknya: “empat dan dua puluh”. Karena itu 24 sering salah ditulis menjadi 42.",
+   "head": [
+    "angka",
+    "kata"
+   ],
+   "examples": [
+    "Ini bus nomor dua puluh satu.",
+    "Umur Oleh tiga puluh empat tahun.",
+    "Ini halaman lima puluh tujuh.",
+    "Hotel itu tarifnya sembilan puluh sembilan euro."
+   ],
+   "checks": [
+    [
+     "Kata mana yang benar?",
+     "5 dulu, lalu und, lalu 40.",
+     "Itu 54.",
+     "Angka kecil disebut dulu, dengan und."
+    ],
+    [
+     "Kata mana yang benar?",
+     "eins kehilangan s: ein + und + dreißig.",
+     "Di dalam angka bentuknya ein, bukan eins.",
+     "dreizehn itu 13."
+    ],
+    [
+     "Dengarkan. Angka mana yang Anda dengar?",
+     "sechs-und-achtzig: 6 dulu, lalu 80.",
+     "68 itu achtundsechzig.",
+     "96 itu sechsundneunzig. Dengarkan bagian akhirnya: achtzig."
+    ]
+   ]
+  },
+  {
+   "title": "Was kostet das? Harga",
+   "text": "Untuk menanyakan harga, katakan **Was kostet das?** atau **Wie viel kostet das?** Jawabannya dimulai dengan **Das kostet …**\n\nHarga ditulis dengan koma: **2,50 €**. Saat diucapkan, **Euro** disebut di tempat koma: zwei **Euro** fünfzig. Di toko Anda juga akan mendengar „zwei fünfzig“ saja.\n\nTiga hal yang perlu diingat:\n\n1. **Euro** dan **Cent** tidak berubah setelah angka: zehn Euro, fünfzig Cent. Tidak ada tambahan s.\n2. Sebelum Euro dan Cent, katakan **ein**, bukan eins: 1 € = **ein** Euro.\n3. Di bawah satu euro, sebut sennya saja: 0,99 € = neunundneunzig Cent.\n\nKalau Anda hanya tahu harganya kira-kira, pakai **circa**: Das kostet circa 20 Euro. Kalau menurut Anda harganya murah, pakai **nur** (hanya): Das kostet nur fünf Euro.",
+   "head": [
+    "harga",
+    "diucapkan"
+   ],
+   "examples": [
+    "Berapa harga roti itu?",
+    "Harga roti itu tiga euro dua puluh.",
+    "Berapa harga ponsel itu?",
+    "Ponsel itu harganya hanya enam puluh lima euro."
+   ],
+   "checks": [
+    [
+     "Bagaimana mengucapkan harga ini?",
+     "Euro disebut di tempat koma.",
+     "Euro disebut setelah angka yang pertama.",
+     "Di sini Euro tidak mendapat s."
+    ],
+    [
+     "Bagaimana mengucapkan harga ini?",
+     "Sebelum Euro, katakan ein.",
+     "Sebelum kata benda bentuknya ein, bukan eins.",
+     "Itu 1,15 €."
+    ],
+    [
+     "Dengarkan. Berapa harga tehnya?",
+     "zwei Euro, lalu fünf-und-achtzig: 2,85 €.",
+     "58 itu achtundfünfzig. 5 Anda dengar dulu, tetapi ditulis paling akhir.",
+     "zwei dan drei terdengar mirip. Dengarkan lagi: zwei Euro."
+    ]
+   ]
+  },
+  {
+   "title": "Nomor telepon, alamat, kode pos",
+   "text": "Hafalkan pertanyaan-pertanyaan ini sebagai kalimat utuh. **Ihre** artinya “Anda” (milik Anda, dengan Sie), **deine** artinya “kamu” (dengan du), **meine** artinya “saya”.\n\n• Wie ist **Ihre** Telefonnummer? – **Meine** Telefonnummer ist …\n• Wie ist **deine** Adresse?\n\n**Nomor telepon** disebut angka demi angka: null zwei zwei eins … Sebagian orang menyebutnya berpasangan: 83 = dreiundachtzig. Kalau itu terlalu cepat untuk Anda, katakan: Langsam, bitte. Bagian pertama nomor itu adalah **die Vorwahl** (kode area).\n\n**Kode pos** (die Postleitzahl) di Jerman terdiri dari lima angka. Kode ini juga disebut angka demi angka. Letaknya sebelum nama kota: 50600 Köln.\n\n**Nomor rumah** (die Hausnummer) ditulis setelah nama jalan dan disebut sebagai satu angka utuh: Tulpenstraße 16 = sechzehn.\n\nDi bagian 1 ujian berbicara, penguji bisa meminta Anda menyebut sebuah angka, sering kali nomor telepon atau kode pos Anda. Jadi latihlah angka-angka Anda sendiri sampai keluar tanpa berpikir.",
+   "head": [
+    "apa",
+    "ditulis",
+    "diucapkan"
+   ],
+   "tableCells": [
+    [
+     "(nomor telepon)",
+     "(kode area)",
+     "(kode pos)",
+     "(nomor rumah)",
+     "(nomor rumah dengan huruf)"
+    ],
+    null,
+    null
+   ],
+   "examples": [
+    "Berapa nomor telepon Anda? (sopan)",
+    "Apa alamatmu? (kepada teman)",
+    "Kode area saya 0228.",
+    "Alamat saya Tulpenstraße 8, Köln."
+   ],
+   "checks": [
+    [
+     "Pertanyaan mana yang cocok dengan jawaban ini?",
+     "Banyak angka satu per satu: itu nomor telepon.",
+     "Nomor rumah itu pendek, misalnya sechzehn.",
+     "Untuk umur, Anda menyebut satu angka, misalnya neunundzwanzig."
+    ],
+    [
+     "Bagian mana yang kode pos?",
+     "Lima angka sebelum nama kota.",
+     "Itu nomor rumah.",
+     "Itu nama jalan."
+    ],
+    [
+     "Dengarkan. Nomor telepon mana yang Anda dengar?",
+     "Dua angka terakhir adalah sieben, sechs: 76.",
+     "Angkanya disebut satu per satu dari kiri ke kanan: 7 dulu, lalu 6.",
+     "Vorwahl-nya null zwei zwei eins: 0221."
+    ]
+   ]
+  },
+  {
+   "title": "Ich bin 28 Jahre alt. Ich habe eine Frage.",
+   "text": "Untuk **umur**, pakai **sein**, bukan haben:\n\n• Wie alt **sind** Sie? – Ich **bin** achtundzwanzig **Jahre alt**.\n• Wie alt **bist** du? – Ich **bin** achtundzwanzig.\n\nJawaban pendek tanpa Jahre alt juga boleh. **Jahre** adalah bentuk jamak dari das Jahr (tahun). Untuk bayi, katakan: Es ist **ein Jahr** alt.\n\nKata kerja **haben** (mempunyai) menunjukkan bahwa sesuatu adalah milik Anda, atau bahwa Anda punya pertanyaan atau nomor. Sekarang Anda perlu dua bentuk: **ich habe** dan **Sie haben**. Bentuk lainnya dibahas di pelajaran berikutnya.\n\nHafalkan kalimat ini untuk di kursus, di kantor, dan di dokter: **Ich habe eine Frage.** (Saya mau bertanya.) Ini cara yang sopan untuk memulai.\n\nDalam ujian, kata kunci untuk umur Anda adalah **Alter?**",
+   "note": "Dalam bahasa Indonesia Anda bilang “Umur saya 28 tahun” tanpa kata kerja. Bahasa Jerman wajib memakai kata kerja **sein**: **Ich bin 28.** Jangan menerjemahkan “punya umur” dengan haben.",
+   "head": [
+    "pertanyaan atau kata kunci",
+    "jawaban",
+    "kata kerja"
+   ],
+   "tableCells": [
+    [
+     "(Berapa umur Anda?)",
+     "(Umur?)",
+     "(Anda punya uang berapa?)",
+     "(Anda mendapat nomor berapa?)"
+    ],
+    null,
+    null
+   ],
+   "examples": [
+    "Bu Lang, saya mau bertanya.",
+    "Berapa umur Sofia? – Umurnya enam tahun.",
+    "Anda mendapat ruang sebelas."
+   ],
+   "checks": [
+    [
+     "Anda menyebut umur Anda. Kalimat mana yang benar?",
+     "Untuk umur, pakai sein: ich bin.",
+     "haben tidak dipakai untuk umur.",
+     "alt memerlukan kata Jahre di depannya. Atau katakan saja: Ich bin 40."
+    ],
+    [
+     "Bentuk mana yang cocok?",
+     "ich **habe**.",
+     "haben dipakai dengan Sie.",
+     "Anda mempunyai ruangan itu, Anda bukan ruangan itu."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Anda menemukan iklan kecil ini di dinding supermarket. Baca dan jawab pertanyaannya.",
+   "checks": [
+    [
+     "Berapa harga ponselnya?",
+     "75: 5 dulu, lalu 70.",
+     "Itu 57.",
+     "zwei adalah umurnya: zwei Jahre alt."
+    ],
+    [
+     "Bagaimana akhir nomor teleponnya?",
+     "000 68: sechs acht.",
+     "Baca angkanya dari kiri ke kanan: 6, 8.",
+     "75 adalah harganya."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Angka kecil disebut dulu, lalu und, lalu angka puluhan.",
+  "Untuk umur, pakai **sein** dan **alt**.",
+  "Setelah angka, Euro dan Cent tidak berubah.",
+  "Pada 16 dan 60, huruf s dari sechs hilang.",
+  "eins hanya dipakai saat berhitung atau membaca angka. Sebelum kata benda bentuknya **ein**.",
+  "Dalam harga, koma tidak dibaca. Sebut **Euro** di tempat itu.",
+  "**Wie alt** ada di posisi 1, kata kerja di posisi 2."
+ ],
+ "cloze": {
+  "task": "Diego menulis surat kepada sekolah bahasa. Pilih kata yang tepat untuk setiap bagian kosong.",
+  "why": [
+   "ich heiß**e**. Setelah heißen datang nama.",
+   "22 lebih dari satu: 22 **Jahre** alt.",
+   "Jalan, nomor rumah, dan kota adalah alamat.",
+   "0221 000 52 adalah nomor telepon. Kode pos terdiri dari lima angka.",
+   "ich **habe** eine Frage.",
+   "der Kurs = er: kost**et**."
+  ]
+ },
+ "produce": {
+  "startsTask": "Latih bagian 1 ujian berbicara: menyebut angka. Baca kartunya dan jawab dengan suara keras. Sebut angka Anda sendiri, lalu lihat contoh jawabannya.",
+  "startsText": [
+   "Nomor telepon saya 0221 000 64.",
+   "Kode pos saya 50600.",
+   "Umur saya tiga puluh dua tahun.",
+   "Harga rotinya tiga euro empat puluh.",
+   "Radio itu harganya sembilan puluh lima euro."
+  ],
+  "task": "Tulis surat kepada sekolah bahasa. Anda ingin mengikuti kursus di sana (20 sampai 45 kata). Angka boleh ditulis dengan digit.",
+  "points": [
+   "nama Anda",
+   "umur Anda",
+   "alamat dan nomor telepon Anda",
+   "pertanyaan tentang harga kursusnya"
+  ],
+  "check": [
+   "Saya sudah menulis tentang keempat poin.",
+   "Untuk umur, saya memakai **ich bin … Jahre alt**.",
+   "Kode pos ada sebelum nama kota.",
+   "Ada salam di awal dan di akhir."
+  ]
+ },
+ "words": [
+  [
+   "nomor (di pintu, telepon, tiket)",
+   "Ini nomor tujuh."
+  ],
+  [
+   "telepon",
+   "Teleponnya baru."
+  ],
+  [
+   "nomor telepon",
+   "Nomor telepon saya baru."
+  ],
+  [
+   "ponsel",
+   "Ponsel itu sangat kecil."
+  ],
+  [
+   "kode area",
+   "Kode areanya 0221."
+  ],
+  [
+   "alamat",
+   "Apa alamat Anda?"
+  ],
+  [
+   "kode pos (singkatan: PLZ)",
+   "Berapa kode posnya?"
+  ],
+  [
+   "nomor rumah",
+   "Nomor rumahnya 24."
+  ],
+  [
+   "euro (setelah angka: Euro)",
+   "Saya hanya punya sepuluh euro."
+  ],
+  [
+   "sen (setelah angka: Cent)",
+   "Harganya lima puluh sen."
+  ],
+  [
+   "harga",
+   "Harganya bagus."
+  ],
+  [
+   "berharga, harganya",
+   "Berapa harga ikan itu?"
+  ],
+  [
+   "uang",
+   "Uangnya di mana?"
+  ],
+  [
+   "mahal",
+   "Kamar itu mahal."
+  ],
+  [
+   "murah",
+   "Ponsel itu murah."
+  ],
+  [
+   "terjangkau, harganya bersahabat",
+   "Kursus itu harganya terjangkau."
+  ],
+  [
+   "tua, lama",
+   "Radio itu sudah tua."
+  ],
+  [
+   "muda",
+   "Sofia masih sangat muda."
+  ],
+  [
+   "umur (kata di formulir dan kartu ujian)",
+   "Umur: 34 tahun"
+  ],
+  [
+   "tahun",
+   "Bayi itu berumur satu tahun."
+  ],
+  [
+   "berapa",
+   "Berapa harga buku itu?"
+  ],
+  [
+   "sekitar, kira-kira",
+   "Komputer itu harganya sekitar sembilan puluh euro."
+  ],
+  [
+   "hanya",
+   "Harganya hanya satu euro sepuluh."
+  ],
+  [
+   "persen",
+   "Itu sepuluh persen."
+  ]
+ ],
+ "practice": [
+  [
+   "Kata mana yang berarti **8**?",
+   "8 itu acht. achtzehn itu 18, achtzig itu 80."
+  ],
+  [
+   "Pasangkan angka dengan katanya.",
+   "0 null, 6 sechs, 7 sieben, 11 elf, 12 zwölf."
+  ],
+  [
+   "Dengarkan. Angka mana yang Anda dengar?",
+   "Anda mendengar **-zehn** di akhir: 13."
+  ],
+  [
+   "Dengarkan. Angka mana yang Anda dengar?",
+   "Anda mendengar **-zig** di akhir: 60."
+  ],
+  [
+   "Pasangkan angka dengan katanya.",
+   "-zehn untuk 17, -zig untuk 70. Pada 77 dan 71 angka kecil disebut dulu."
+  ],
+  [
+   "Tulis angkanya dengan huruf.",
+   "Huruf s pada sechs hilang: sechzehn."
+  ],
+  [
+   "Tulis angkanya dengan huruf.",
+   "30 ditulis dengan ß. Anda boleh mengetik dreissig."
+  ],
+  [
+   "Dengarkan. Angka mana yang Anda dengar?",
+   "vier dulu, lalu siebzig: 74."
+  ],
+  [
+   "Tulis angkanya dengan huruf.",
+   "ein + und + zwanzig, tanpa s dari eins."
+  ],
+  [
+   "Kata mana yang berarti **53**?",
+   "3 dulu, lalu und, lalu 50."
+  ],
+  [
+   "Dengarkan. Berapa harganya?",
+   "fünf**zehn** = 15."
+  ],
+  [
+   "Dengarkan. Ruang nomor berapa?",
+   "vier**zig** = 40."
+  ],
+  [
+   "Bagaimana mengucapkan **6,20 €**?",
+   "Sebut Euro di tempat koma, tanpa s."
+  ],
+  [
+   "Tulis kata yang hilang.",
+   "Sebelum Euro, katakan ein, bukan eins."
+  ],
+  [
+   "Tulis kata kerja dalam bentuk yang benar.",
+   "der Käse = er. Akar katanya berakhiran t, jadi tambahkan **-et**: kostet."
+  ],
+  [
+   "Dengarkan. Berapa harganya?",
+   "sieb**zig** Euro neun**zig**: 70,90 €."
+  ],
+  [
+   "Dengarkan dan tulis angka yang hilang.",
+   "acht**zehn** = 18."
+  ],
+  [
+   "Dengarkan. Nomor telepon yang mana?",
+   "Di akhir terdengar acht, drei: 83. Bagian pertamanya 0170."
+  ],
+  [
+   "Dengarkan pertanyaannya. Jawaban mana yang cocok?",
+   "Postleitzahl terdiri dari lima angka."
+  ],
+  [
+   "Tulis kata yang hilang.",
+   "Jawabannya umur, jadi pertanyaannya **Wie alt**?"
+  ],
+  [
+   "Kalimat mana yang benar?",
+   "Umur: sein + Jahre + alt. 30 lebih dari satu, jadi Jahre."
+  ],
+  [
+   "Tulis kata kerja dalam bentuk yang benar.",
+   "ich hab**e**."
+  ],
+  [
+   "Tulis pertanyaan untuk jawaban ini.",
+   "Wie alt, lalu kata kerja, lalu orangnya."
+  ],
+  [
+   "Susun kata-katanya: Anda punya nomor rumah berapa?",
+   "Welche Hausnummer adalah satu kesatuan dan berada di posisi 1. Lalu kata kerjanya."
+  ],
+  [
+   "Susun kata-katanya: Radio itu harganya hanya sembilan puluh euro.",
+   "Das Radio, lalu kata kerja. nur ada sebelum harga."
+  ],
+  [
+   "Secangkir kopi harganya 12 euro. Kata mana yang cocok?",
+   "12 euro itu banyak uang untuk secangkir kopi: teuer."
+  ],
+  [
+   "Dengarkan. Berapa umur orang itu?",
+   "drei-und-vierzig: 3 dulu, lalu 40."
+  ],
+  [
+   "Tanyakan negara asal Bu Kaya. Pertanyaan mana yang benar?",
+   "Kata W, kata kerja, orang. Dengan Sie kata kerjanya kommen."
+  ],
+  [
+   "Tulis artikel yang hilang.",
+   "der Iran → aus **dem** Iran."
+  ],
+  [
+   "Pasangkan pertanyaan dengan jawabannya.",
+   "Wie alt → umur, was kostet → harga, wo → in, woher → aus."
+  ],
+  [
+   "Ucapkan: Umur saya dua puluh enam tahun.",
+   ""
+  ],
+  [
+   "Ucapkan: Berapa harga kamarnya?",
+   ""
+  ]
+ ]
+}

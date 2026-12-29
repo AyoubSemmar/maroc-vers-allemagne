@@ -1,0 +1,690 @@
+{
+ "title": "Apartemen saya — Meine Wohnung",
+ "intro": "Di mana dapurnya? Apakah ada balkon? Berapa sewanya sudah termasuk semua? Pertanyaan ini Anda perlukan saat mencari apartemen, dan dalam ujian A1 Anda membaca iklan apartemen yang pendek. Pelajaran ini juga memberi satu langkah tata bahasa yang akan muncul berulang kali: sesudah kata seperti in, auf, atau neben, artikelnya berubah.",
+ "goals": [
+  "menyebut ruangan dan perabot di apartemen",
+  "mengatakan apa yang ada dan apa yang tidak ada: es gibt",
+  "mengatakan di mana sesuatu berada: **in der Küche, auf dem Tisch**",
+  "mengatakan Anda tinggal di lantai berapa",
+  "membaca iklan apartemen dan menghitung sewa totalnya"
+ ],
+ "dialogue": {
+  "scene": "Amina mencari apartemen di Köln. Herr Keller menunjukkan satu apartemen kepadanya. Dengarkan dulu dan jawab pertanyaannya. Lalu baca teksnya.",
+  "lines": [
+   "Selamat siang, Pak Keller! Apakah apartemennya masih kosong?",
+   "Ya, mulai tanggal satu Juni. Di depan sini ruang tamunya.",
+   "Bagus dan terang! Dan di mana dapurnya?",
+   "Di sebelah kamar mandi. Kompor dan kulkasnya baru.",
+   "Apakah ada balkon juga?",
+   "Sayangnya tidak. Di belakang rumah ada kebun.",
+   "Bagus sekali. Berapa sewanya?",
+   "480 euro tanpa biaya tambahan. Biaya tambahannya 120 euro.",
+   "Jadi 600 euro sudah termasuk semua. Apakah ada lift?",
+   "Tidak. Apartemennya di lantai 3."
+  ],
+  "checks": [
+   [
+    "Di mana dapurnya?",
+    "Herr Keller berkata: „Neben dem Bad.“",
+    "Ruang tamu ada di depan. Dapur ada di sebelah ruangan lain.",
+    "Di belakang rumah ada kebun."
+   ],
+   [
+    "Apa yang ada?",
+    "„Hinter dem Haus gibt es einen Garten.“",
+    "Amina bertanya tentang balkon, dan ia menjawab: „Nein, leider nicht.“",
+    "Amina bertanya tentang lift, dan ia menjawab: „Nein.“"
+   ],
+   [
+    "Berapa total yang dibayar Amina setiap bulan?",
+    "480 + 120 = 600. Amina berkata: „600 Euro warm.“",
+    "Ini hanya sewa tanpa biaya tambahan.",
+    "Ini hanya biaya tambahannya."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Apa yang ada di apartemen?",
+   "text": "Dengan **es gibt** Anda mengatakan bahwa sesuatu ada. **Gibt es …?** adalah pertanyaannya, dan **es gibt kein…** berarti sesuatu itu tidak ada.\n\nes gibt tetap sama untuk satu benda dan untuk banyak benda: Es gibt **ein** Zimmer. Es gibt **drei** Zimmer.\n\nSesudah es gibt dipakai akusatif. Anda sudah mengenalnya dari pelajaran tentang supermarket: hanya **der** yang berubah.\n\n• der Balkon → Es gibt **einen** Balkon. Es gibt **keinen** Balkon.\n• die Küche → Es gibt **eine** Küche.\n• das Bad → Es gibt **ein** Bad.\n\nAda dua kata untuk ruangan: **das Zimmer** adalah kamar tempat Anda tinggal atau tidur. **der Raum** adalah ruangan apa saja, juga di kantor atau sekolah.",
+   "head": [
+    "kata",
+    "dengan es gibt"
+   ],
+   "examples": [
+    "Ada ruang tamu dan kamar tidur.",
+    "Apakah di sini ada lift?",
+    "Di sini tidak ada kebun.",
+    "Apakah ada shower juga?"
+   ],
+   "checks": [
+    [
+     "Kalimat mana yang benar?",
+     "der Herd → einen Herd sesudah es gibt.",
+     "Herd itu maskulin: der. Jadi Anda perlu einen.",
+     "Sesudah es gibt Anda perlu akusatif, bukan der."
+    ],
+    [
+     "Anda sedang bertamu. Apa yang Anda tanyakan?",
+     "Gibt es …? adalah pertanyaan untuk “apakah ada …?”.",
+     "Untuk “apakah ada”, bahasa Jerman memakai gibt, bukan ist.",
+     "Kata es tidak ada."
+    ]
+   ],
+   "note": "“Ada” dalam bahasa Indonesia sama dengan **es gibt**. Bedanya, sesudah es gibt artikel untuk kata der berubah: **einen**, **keinen**."
+  },
+  {
+   "title": "Di mana? in dem, in der",
+   "text": "Perhatikan: **die** Küche, tetapi in **der** Küche. Mengapa?\n\nKalau Anda menjawab pertanyaan **Wo?** (di mana?), artikel sesudah in berubah. Bentuk ini disebut **datif** (Dativ). Anda hanya perlu mengingat dua hal:\n\n• **der** dan **das** menjadi **dem**\n• **die** menjadi **der**\n\nin dem hampir selalu diucapkan dan ditulis sebagai satu kata pendek: **im**. Jadi: im Garten, im Bad, tetapi in der Küche.\n\nKata der dalam “in der Küche” tidak membuat Küche menjadi maskulin. Kata itu tetap die Küche. Yang Anda lihat hanyalah bentuk datif dari die.\n\nPelajaran ini hanya menjawab pertanyaan **Wo?**: sesuatu berada di suatu tempat dan tetap di situ. Untuk “ke dalam dapur”, bahasa Jerman memakai bentuk lain. Itu Anda pelajari di A2.",
+   "head": [
+    "kata",
+    "artikel sesudah Wo?",
+    "Wo?"
+   ],
+   "examples": [
+    "Di mana Amina? Dia ada di dapur.",
+    "Lemarinya ada di kamar tidur.",
+    "Hari ini kami sarapan di kebun.",
+    "Kuncinya ada di dalam tas."
+   ],
+   "checks": [
+    [
+     "Seseorang bertanya: Wo bist du? Jawaban mana yang benar?",
+     "die Küche → in der Küche.",
+     "Sesudah Wo?, die tidak bisa tetap. Ia menjadi der.",
+     "im adalah in dem. Itu hanya untuk kata der dan das."
+    ],
+    [
+     "Kata mana yang cocok?",
+     "das Wohnzimmer → in dem = im.",
+     "in der dipakai untuk kata die. Padahal ini das Wohnzimmer.",
+     "in die tidak menjawab Wo?, dan ini das Wohnzimmer."
+    ]
+   ],
+   "note": "Dalam bahasa Indonesia cukup “di dapur”. Dalam bahasa Jerman artikelnya ikut berubah: **die Küche**, tetapi **in der Küche**."
+  },
+  {
+   "title": "Sembilan kata kecil untuk tempat",
+   "text": "Ada sembilan kata kecil yang menunjukkan di mana sesuatu berada. Sesudah pertanyaan Wo? semuanya bekerja dengan cara yang sama: **dem** untuk der dan das, **der** untuk die.\n\nDua pasangan perlu diperhatikan lebih teliti:\n\n• **auf**: di atas sesuatu, misalnya auf dem Tisch.\n• **an**: di sisi sesuatu, atau tepat di sebelahnya: **an der Wand, am Fenster**. am adalah singkatan an dem.\n\n• **auf**: menyentuh benda di bawahnya.\n• **über**: lebih tinggi, dan ada jarak di antaranya: Die Lampe hängt über dem Tisch.\n\n**zwischen** memerlukan dua benda, dan keduanya dalam datif: zwischen **dem** Schrank und **der** Tür.\n\nCoba sekarang: lihat sekeliling kamar Anda dan buat lima kalimat tentang benda yang Anda lihat. Ucapkan dengan suara keras.",
+   "head": [
+    "kata",
+    "contoh",
+    "arti"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "di dalam",
+     "di, pada (di sisi)",
+     "di atas (menempel)",
+     "di bawah",
+     "di atas (tidak menempel)",
+     "di depan",
+     "di belakang",
+     "di sebelah",
+     "di antara"
+    ]
+   ],
+   "examples": [
+    "Mejanya ada di dekat jendela.",
+    "Anak-anak bermain di jalan.",
+    "Tempat tidurnya ada di antara jendela dan pintu.",
+    "Oleh menunggu di depan pintu."
+   ],
+   "checks": [
+    [
+     "Kata-kata mana yang cocok?",
+     "Kopinya ada di atas meja: auf.",
+     "an berarti di sisi sesuatu, bukan di atasnya.",
+     "in dipakai untuk bagian dalam."
+    ],
+    [
+     "Kata-kata mana yang cocok?",
+     "die Tür → neben der Tür.",
+     "Sesudah Wo?, die menjadi der.",
+     "dem dipakai untuk kata der dan das. Ini die Tür."
+    ],
+    [
+     "Kata mana yang cocok?",
+     "Lampunya tergantung lebih tinggi daripada tempat tidur, dengan jarak di antaranya.",
+     "auf berarti lampunya menyentuh tempat tidur.",
+     "unter berarti di bawah tempat tidur. Lampu tidak bisa tergantung di situ."
+    ]
+   ]
+  },
+  {
+   "title": "in einem Zimmer, in meiner Tasche",
+   "text": "Kata **ein, kein, mein, dein, sein** … memakai huruf akhir yang sama dengan artikel:\n\n• de**m** → eine**m**, meine**m**, unsere**m**\n• de**r** → eine**r**, meine**r**, unsere**r**\n\nJadi Anda tidak belajar hal baru. Pikirkan artikelnya dulu: die Tasche → in de**r** Tasche → in meine**r** Tasche.\n\nin einem dalam tulisan **tidak** disingkat: Ich wohne in einem Haus. (im Haus berarti: di dalam rumah itu.)\n\nUntuk lebih dari satu benda, artikel datifnya **den**. Bentuknya mirip den dalam Ich kaufe den Tisch, tetapi di sini milik bentuk jamak. Kata bendanya juga mendapat tambahan **-n**: die Bücher → in **den** Büchern, die Bäume → zwischen **den** Bäumen. Kalau kata itu sudah berakhir dengan -n atau -s, tidak ada yang ditambahkan: in den Taschen, in den Autos.",
+   "head": [
+    "kata",
+    "dengan der, die, das",
+    "dengan ein",
+    "dengan mein"
+   ],
+   "examples": [
+    "Saya tinggal di sebuah apartemen di Köln.",
+    "Ponsel saya ada di dalam tas saya.",
+    "Restorannya ada di dalam sebuah hotel.",
+    "Mobilnya berdiri di antara pohon-pohon."
+   ],
+   "checks": [
+    [
+     "Kata-kata mana yang cocok?",
+     "die Wohnung → der → in einer Wohnung.",
+     "eine tidak menjawab Wo?. Sesudah Wo? Anda perlu einer.",
+     "einem dipakai untuk kata der dan das. Ini die Wohnung."
+    ],
+    [
+     "Kata mana yang cocok?",
+     "das Schlafzimmer → dem → meinem.",
+     "meiner dipakai untuk kata die.",
+     "Sesudah in dan Wo?, katanya memerlukan akhiran: meinem."
+    ]
+   ]
+  },
+  {
+   "title": "stehen, liegen, hängen",
+   "text": "Dengan **sein** Anda selalu bisa mengatakan di mana sesuatu berada: Das Handy ist im Schlafzimmer. Tetapi orang Jerman sering memilih kata kerja yang lebih tepat:\n\n• **stehen**: bendanya tegak, sering dengan kaki atau alasnya. Lemari, botol, gelas, mobil, sepeda.\n• **liegen**: bendanya terbaring atau rata. Ponsel, koran, kunci, orang di tempat tidur.\n• **hängen**: bendanya terpasang di bagian atas. Lampu, foto di dinding.\n\nSebuah kota atau negara juga **liegt** di suatu tempat: Köln liegt am Rhein.\n\nAnda boleh memulai dengan tempatnya. Lalu kata kerja datang berikutnya, baru bendanya: In der Ecke **steht** ein Stuhl. Kalau bendanya beberapa, kata kerjanya jamak: Auf dem Tisch **stehen** eine Flasche und zwei Gläser.",
+   "head": [
+    "kata kerja",
+    "contoh",
+    "bagaimana"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "tegak",
+     "terbaring, rata",
+     "terpasang di bagian atas",
+     "hanya mengatakan di mana"
+    ]
+   ],
+   "examples": [
+    "Sofanya ada di dekat dinding.",
+    "Kuncinya ada di sebelah komputer.",
+    "Köln terletak di tepi sungai Rhein.",
+    "Ada kursi di sudut."
+   ],
+   "checks": [
+    [
+     "Kalimat mana yang terdengar benar?",
+     "Lemari itu tegak: stehen.",
+     "liegen berarti lemarinya sudah roboh.",
+     "hängen berarti terpasang di bagian atas dan tidak menyentuh lantai. Lemari di sudut berdiri di lantai."
+    ],
+    [
+     "Kata mana yang cocok?",
+     "Kertas terbaring rata di lantai: liegt.",
+     "Kertas tidak bisa berdiri tegak sendiri.",
+     "Di bawah meja tidak ada yang menahan kertas itu dari atas."
+    ]
+   ]
+  },
+  {
+   "title": "Lantai berapa?",
+   "text": "Hitung dengan teliti. Lantai yang sejajar dengan jalan adalah **das Erdgeschoss** (lantai dasar). Lantai di atasnya adalah **der erste Stock**. Jadi “im dritten Stock” berarti tiga lantai di atas jalan. Banyak orang juga mengatakan **die Etage**: in der dritten Etage.\n\nUntuk mengatakan di lantai berapa, pakai **im** dan angkanya dengan **-en**, seperti pada tanggal: am dritten Mai, **im dritten Stock**.\n\nDi lift Anda melihat huruf **E** atau **EG** untuk Erdgeschoss, dan U atau UG untuk lantai di bawahnya. Dalam iklan, **OG** (Obergeschoss) adalah lantai di atas lantai dasar: 3. OG = dritter Stock.\n\nLima kata kecil membantu Anda saat menunjukkan rumah. Kata-kata ini berdiri sendiri, tanpa artikel:\n\n• **oben** (di atas) – **unten** (di bawah)\n• **vorn** atau **vorne** (di depan) – **hinten** (di belakang)\n• **draußen** (di luar)\n\n**daneben** berarti di sebelahnya: Hier ist das Bad und daneben die Küche.",
+   "head": [
+    "lantai",
+    "Wo?"
+   ],
+   "examples": [
+    "Kami tinggal di bawah, di lantai dasar.",
+    "Herr Keller tinggal di atas, di lantai 5.",
+    "Kamar tidurnya ada di belakang dan sangat tenang.",
+    "Gedung itu punya lima lantai dan tidak ada lift."
+   ],
+   "checks": [
+    [
+     "Anda melihat tombol-tombol ini di lift. Di mana apartemennya?",
+     "1 adalah lantai pertama di atas lantai dasar.",
+     "Lantai dasar adalah huruf E.",
+     "Lantai kedua di atas lantai dasar bernomor 2."
+    ],
+    [
+     "Kata-kata mana yang cocok?",
+     "im + angka dengan -en.",
+     "in dem kurang tepat di sini. Anda perlu im.",
+     "Untuk lantai, bahasa Jerman memakai im, bukan auf."
+    ]
+   ],
+   "note": "Perhatikan: di Indonesia lantai yang sejajar jalan sering disebut lantai 1. Di Jerman itu **das Erdgeschoss**, dan **der erste Stock** adalah lantai 2 menurut cara Indonesia. Karena itu di pelajaran ini nomor lantainya sudah disesuaikan."
+  },
+  {
+   "title": "Cara membaca iklan apartemen",
+   "text": "Iklan memakai singkatan. Pelajari yang sedikit ini, dan Anda bisa membaca hampir semua iklan.\n\n**Ruangan:** Hanya ruang tamu dan kamar tidur yang dihitung sebagai Zimmer. Dapur, kamar mandi, dan lorong tidak dihitung. Jadi **2-Zimmer-Wohnung** punya satu ruang tamu dan satu kamar tidur, ditambah dapur dan kamar mandi.\n\n**Uang:** Ada dua harga.\n\n• **Kaltmiete (KM)**: hanya apartemennya.\n• **Nebenkosten (NK)**: air, sampah, tangga, dan sering juga pemanas.\n• Kaltmiete + Nebenkosten = **Warmmiete (WM)**. Inilah yang Anda bayar kepada pemilik setiap bulan.\n\nListrik dan internet biasanya dibayar terpisah. Orang juga mengatakan **500 Euro kalt** atau **630 Euro warm**.\n\n**Kaution** adalah uang jaminan yang Anda bayar di awal. Uang itu dikembalikan saat Anda pindah kalau semuanya baik. Jumlahnya boleh sampai tiga bulan Kaltmiete.\n\nKalau seseorang meminta uang sebelum Anda melihat apartemennya, jangan bayar.",
+   "head": [
+    "di iklan",
+    "dalam kata-kata",
+    "arti"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "ruang tamu dan kamar tidur",
+     "meter persegi",
+     "sewa tanpa biaya tambahan",
+     "biaya tambahan",
+     "sewa dengan biaya tambahan",
+     "di lantai dasar / tiga lantai di atas lantai dasar",
+     "uang jaminan",
+     "bisa ditempati mulai 1 Mei"
+    ]
+   ],
+   "examples": [
+    "Apartemennya punya dua kamar, dapur, dan kamar mandi.",
+    "Berapa biaya tambahannya?",
+    "Luas apartemennya 54 meter persegi.",
+    "Apakah apartemennya kosong mulai Mei?"
+   ],
+   "checks": [
+    [
+     "Berapa Warmmiete-nya?",
+     "500 + 130 = 630.",
+     "Ini hanya Kaltmiete.",
+     "Nebenkosten ditambahkan. Bukan dikurangkan."
+    ],
+    [
+     "Dua ruangan mana yang dimaksud dengan “2-Zi.”?",
+     "Ruang tamu dan kamar tidur. Dapur dan kamar mandi tidak dihitung.",
+     "Dapur tidak dihitung sebagai Zimmer.",
+     "Ini tiga ruangan, bukan dua."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Bacalah kedua iklan seperti dalam ujian: pertanyaannya dulu, lalu cari tempatnya di iklan.",
+   "checks": [
+    [
+     "Oleh dan Iryna punya anak perempuan. Mereka perlu dua kamar dan ingin ada balkon. Iklan mana yang cocok?",
+     "Anzeige A punya dua kamar dan balkon.",
+     "Anzeige B hanya punya satu kamar dan tidak ada balkon."
+    ],
+    [
+     "Diego tidak punya perabot dan paling banyak bisa membayar 500 euro. Iklan mana yang cocok?",
+     "Anzeige B punya tempat tidur, lemari, meja, dan kursi, dan harganya 450 euro total.",
+     "Apartemen A harganya 700 euro total, dan iklannya tidak menyebut tempat tidur atau lemari."
+    ],
+    [
+     "Berapa biaya apartemen A per bulan dengan biaya tambahan?",
+     "KM 560 + NK 140 = 700.",
+     "560 hanya Kaltmiete.",
+     "Biaya tambahannya 140, bukan 280."
+    ],
+    [
+     "Apa yang dimiliki apartemen A?",
+     "2-Zi.-Wohnung: ruang tamu dan kamar tidur, ditambah dapur dan kamar mandi.",
+     "Itu namanya 3-Zi.-Wohnung.",
+     "Itu namanya 1-Zi.-Wohnung. Dapur tidak dihitung."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Wo? → die menjadi der: in der Küche.",
+  "der Balkon → einen Balkon sesudah es gibt.",
+  "die Wohnung → in einer Wohnung.",
+  "das Zimmer → in meinem Zimmer.",
+  "Dinding punya sisi, bukan permukaan atas: an der Wand.",
+  "Lantai memerlukan im: im dritten Stock.",
+  "Wo steht das Auto? das Haus → vor dem Haus."
+ ],
+ "cloze": {
+  "task": "Iryna menulis kepada seorang teman tentang apartemen barunya. Pilih kata yang tepat untuk setiap bagian kosong.",
+  "why": [
+   "Lantai memerlukan im: im zweiten Stock.",
+   "zwischen + datif: die Tür → der Tür.",
+   "Kamar Sofia: ihr Zimmer. Kata itu das Zimmer, jadi in ihrem Zimmer.",
+   "Meja dan kursi itu tegak: stehen.",
+   "der Balkon → einen Balkon sesudah es gibt.",
+   "Kita berada di atas balkon: auf dem Balkon."
+  ]
+ },
+ "produce": {
+  "startsTask": "Mula-mula tentang diri Anda: jawab pertanyaan ini dengan suara keras. Di bagian 2 ujian berbicara, temanya bisa Wohnen, dan orang mengajukan pertanyaan seperti ini. Lalu lihat contoh jawabannya.",
+  "startsText": [
+   "Saya tinggal di sebuah apartemen di Bonn.",
+   "Saya tinggal di atas, di lantai 5.",
+   "Ada dua kamar, satu dapur, dan satu kamar mandi.",
+   "Di ruang tamu ada sofa dan meja.",
+   "Tempat tidur saya ada di sebelah jendela."
+  ],
+  "task": "Gambarkan apartemen atau kamar Anda untuk seorang teman (30 sampai 55 kata). Boleh juga apartemen impian Anda.",
+  "points": [
+   "lantai berapa dan di kota atau jalan mana",
+   "ruangan apa saja yang ada",
+   "di mana dua atau tiga perabot berada",
+   "satu hal yang tidak ada"
+  ],
+  "check": [
+   "Saya sudah menulis sesuatu tentang keempat poin.",
+   "Sesudah in, auf, neben … saya memakai dem atau der, einem atau einer.",
+   "Sesudah es gibt saya memakai einen untuk kata der.",
+   "Meja dan tempat tidur stehen, lampu hängen."
+  ]
+ },
+ "words": [
+  [
+   "apartemen, tempat tinggal",
+   "Apartemen kami kecil."
+  ],
+  [
+   "apartemen kecil, sering sudah berperabot",
+   "Apartemen kecil itu mahal."
+  ],
+  [
+   "ruangan",
+   "Ruangannya sangat terang."
+  ],
+  [
+   "dapur",
+   "Diego memasak di dapur."
+  ],
+  [
+   "kamar mandi",
+   "Kamar mandinya tidak punya jendela."
+  ],
+  [
+   "toilet",
+   "Di mana toiletnya?"
+  ],
+  [
+   "shower, pancuran",
+   "Showernya rusak."
+  ],
+  [
+   "ruang tamu",
+   "Malam hari kami ada di ruang tamu."
+  ],
+  [
+   "kamar tidur",
+   "Kamar tidurnya gelap."
+  ],
+  [
+   "balkon",
+   "Bunganya ada di balkon."
+  ],
+  [
+   "kebun, taman",
+   "Anak-anak bermain di kebun."
+  ],
+  [
+   "pintu",
+   "Ada sepeda di depan pintu."
+  ],
+  [
+   "jendela",
+   "Ruangan itu punya dua jendela."
+  ],
+  [
+   "dinding",
+   "Ada jam di dinding."
+  ],
+  [
+   "perabot",
+   "Perabotnya sudah tua."
+  ],
+  [
+   "sofa",
+   "Anak laki-laki saya tidur di sofa."
+  ],
+  [
+   "kompor",
+   "Kompornya baru."
+  ],
+  [
+   "kulkas",
+   "Susunya ada di kulkas."
+  ],
+  [
+   "uang sewa",
+   "Sewanya sangat tinggi."
+  ],
+  [
+   "biaya tambahan (air, sampah, pemanas …)",
+   "Biaya tambahannya 110 euro."
+  ],
+  [
+   "uang jaminan",
+   "Uang jaminannya 1.200 euro."
+  ],
+  [
+   "menyewa (Anda membayar)",
+   "Kami menyewa sebuah rumah."
+  ],
+  [
+   "menyewakan (Anda menerima uang)",
+   "Bu Klein menyewakan dua kamar."
+  ],
+  [
+   "pemilik rumah sewa",
+   "Herr Keller pemilik rumah sewa saya."
+  ],
+  [
+   "pindah (ke tempat tinggal baru)",
+   "Kami pindah di bulan Mei."
+  ],
+  [
+   "lantai, tingkat",
+   "Kantornya ada di lantai 2."
+  ],
+  [
+   "lantai dasar",
+   "Toko rotinya ada di lantai dasar."
+  ],
+  [
+   "tangga",
+   "Tangganya sangat panjang."
+  ],
+  [
+   "lift",
+   "Liftnya rusak hari ini."
+  ],
+  [
+   "sudut",
+   "Lemarinya ada di sudut."
+  ],
+  [
+   "tengah",
+   "Mejanya ada di tengah."
+  ],
+  [
+   "meter persegi",
+   "Luas ruangan itu 18 meter persegi."
+  ],
+  [
+   "berdiri, berada (tegak)",
+   "Kursinya ada di dekat meja."
+  ],
+  [
+   "terletak, berada (terbaring)",
+   "Korannya ada di sofa."
+  ],
+  [
+   "tergantung",
+   "Lampunya tergantung di tengah."
+  ],
+  [
+   "tenang",
+   "Jalannya tenang."
+  ],
+  [
+   "bising, keras",
+   "Musiknya sangat keras."
+  ],
+  [
+   "pelan, tidak bersuara keras",
+   "Kulkasnya tidak bising."
+  ],
+  [
+   "lebar",
+   "Tempat tidurnya lebarnya dua meter."
+  ],
+  [
+   "tinggi",
+   "Lemarinya sangat tinggi."
+  ],
+  [
+   "di atas, di lantai atas",
+   "Kamar mandinya ada di atas."
+  ],
+  [
+   "di bawah, di lantai bawah",
+   "Satu keluarga tinggal di bawah."
+  ],
+  [
+   "di depan",
+   "Kantornya ada di depan."
+  ],
+  [
+   "di belakang",
+   "Kebunnya ada di belakang."
+  ],
+  [
+   "di luar",
+   "Anak-anak ada di luar."
+  ],
+  [
+   "di sebelahnya",
+   "Ini kamar mandi, dan di sebelahnya dapur."
+  ],
+  [
+   "kosong, tidak dipakai",
+   "Apakah kursi ini kosong?"
+  ]
+ ],
+ "practice": [
+  [
+   "Dengarkan: di mana korannya?",
+   "unter = di bawah kursi."
+  ],
+  [
+   "Kalimat mana yang benar?",
+   "der Tisch → auf dem Tisch sesudah Wo?."
+  ],
+  [
+   "Pasangkan lawan katanya.",
+   "Orang yang punya apartemen vermietet, orang yang perlu apartemen mietet."
+  ],
+  [
+   "Kalimat mana yang benar?",
+   "der Schrank → einen Schrank sesudah es gibt."
+  ],
+  [
+   "Tulis artikel yang benar.",
+   "Wo? das Haus → dem Haus."
+  ],
+  [
+   "Tulis artikel yang benar.",
+   "Wo? die Treppe → der Treppe."
+  ],
+  [
+   "Tulis artikel yang benar.",
+   "Wo? der Schrank → dem Schrank."
+  ],
+  [
+   "Tulis artikel yang benar.",
+   "Wo? das Sofa → dem Sofa."
+  ],
+  [
+   "Tulis ein dalam bentuk yang benar.",
+   "das Apartment → dem → einem."
+  ],
+  [
+   "Tulis kata dalam kurung dalam bentuk yang benar.",
+   "die Tasche → der → meiner."
+  ],
+  [
+   "Tulis kata dalam kurung dalam bentuk yang benar.",
+   "die Tür → der → unserer."
+  ],
+  [
+   "Pasangkan singkatan dalam iklan dengan artinya.",
+   "EG = Erdgeschoss, lantai yang sejajar jalan. NK = Nebenkosten."
+  ],
+  [
+   "Susun kata-katanya: Ada lampu di sebelah tempat tidur. Mulai dengan tempatnya.",
+   "Tempatnya di posisi 1, lalu kata kerja: Neben dem Bett steht …"
+  ],
+  [
+   "Susun kata-katanya: Apakah ada kebun di belakang rumah?",
+   "Pertanyaan ya/tidak diawali kata kerja: Gibt es …?"
+  ],
+  [
+   "Katakan dengan urutan sebaliknya.",
+   "der Balkon → neben dem Balkon."
+  ],
+  [
+   "Katakan dengan urutan sebaliknya.",
+   "die Lampe → unter der Lampe."
+  ],
+  [
+   "Katakan dengan es gibt.",
+   "der Garten → keinen Garten sesudah es gibt."
+  ],
+  [
+   "Dengarkan dan tulis kata yang hilang.",
+   "die Tür → zwischen … und der Tür."
+  ],
+  [
+   "Dengarkan dan tulis kata yang hilang.",
+   "fünfte, sesudah im: fünften."
+  ],
+  [
+   "Dengarkan pemilik rumahnya. Berapa sewa totalnya?",
+   "620 + 130 = 750."
+  ],
+  [
+   "Anda membaca: 3-Zi.-Wohnung. Apa yang dimiliki apartemen itu?",
+   "Tiga kamar misalnya dua kamar tidur dan satu ruang tamu. Dapur dan kamar mandi tidak dihitung."
+  ],
+  [
+   "Kata kerja mana yang cocok? Tulis bentuk yang benar.",
+   "Fotonya terletak rata di atas meja: liegt."
+  ],
+  [
+   "Kata kerja mana yang cocok? Tulis bentuk yang benar.",
+   "Kulkas itu tegak: steht."
+  ],
+  [
+   "Tulis bentuk singkat dari kata dalam kurung bersama artikelnya.",
+   "das Bad → in dem = im."
+  ],
+  [
+   "Katakan: Kamar mandi ada di sebelah kamar tidur.",
+   ""
+  ],
+  [
+   "Kalimat mana yang benar?",
+   "Jam di dinding: an, dan die Wand → der Wand."
+  ],
+  [
+   "Susun kata-katanya: Kami pindah pada tanggal satu Mei. Mulai dengan tanggalnya.",
+   "umziehen punya dua bagian: ziehen di posisi 2, um di akhir."
+  ],
+  [
+   "Tulis kata yang tepat untuk “ia/itu” (kata gantinya).",
+   "der Tisch → er."
+  ],
+  [
+   "Tulis bentuk jamaknya.",
+   "der Stuhl, die Stühle."
+  ],
+  [
+   "Kalimat mana yang benar?",
+   "der Balkon → keinen Balkon. nicht tidak dipakai di depan kata benda seperti ini."
+  ],
+  [
+   "Kapan Herr Keller datang?",
+   "dritten artinya tanggal 3, dan halb fünf artinya 16.30, setengah jam sebelum jam lima."
+  ],
+  [
+   "Katakan: Saya mencari apartemen di lantai 2 (satu lantai di atas lantai dasar).",
+   ""
+  ]
+ ]
+}
