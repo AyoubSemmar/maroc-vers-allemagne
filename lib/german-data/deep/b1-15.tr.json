@@ -1,0 +1,645 @@
+{
+ "title": "-n alan isimler: n-Deklination — Den Kollegen, dem Kunden: Die n-Deklination",
+ "intro": "Almancada hâli artikel gösterir, ismin kendisi tekilde neredeyse hiç değişmez: der Lehrer, den Lehrer, dem Lehrer. Ama değişen bir der'li isim grubu vardır: der Kollege, **den Kollegen, dem Kollegen**. Bunlara iş yerinde her gün ihtiyacınız olur, çünkü **Kunde, Patient, Kollege, Nachbar** ve **Herr** bu gruptadır. Bu küçük **-n** sınavda sık sık sorulur, mektupta da eksik olduğu hemen fark edilir.",
+ "goals": [
+  "**-n** ya da **-en** alan der'li isimleri tanımak",
+  "onları fiillerden ve edatlardan sonra kullanmak: **Ich frage den Kollegen. Ich spreche mit dem Kunden.**",
+  "isimleri ve görüşülecek kişileri doğru yazmak: **an Herrn Keller**",
+  "hangi isimlerin bu gruba girmediğini söylemek",
+  "rehberli bir turu anlamak ve hayvanlardan söz etmek"
+ ],
+ "dialogue": {
+  "scene": "Jonas, yeğeni Ben ile hayvanat bahçesinde. Orada çalışan bir adamla konuşuyorlar. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve şu kelimelerin eklerine bakın: **Löwe, Elefant** ve **Kollege**.",
+  "lines": [
+   "Jonas, aslan nerede?",
+   "Şurada arkada, filin yanında. Görüyor musun?",
+   "Evet! Affedersiniz, aslana yem verebilir miyim?",
+   "Vermesen iyi olur, o vahşi ve ısırır! Ama saat üçte maymunlarda bana yardım edebilirsin.",
+   "Süper! Maymunlar ne yer?",
+   "Meyve, sebze ve fındık, ceviz gibi şeyler. Bazen de bir ziyaretçinin gözlüğünü.",
+   "Jonas, Amina da gelecek mi?",
+   "Hayır, bugün bir iş arkadaşına yardım etmesi gerekiyor. Onun çok fazla hastası var.",
+   "Yazık. O zaman onun için bir fotoğraf çekelim, ayıyla!",
+   "Tamam. Şuradaki genç adama soruyorum. Fotoğrafçıya benziyor."
+  ],
+  "checks": [
+   [
+    "Ben saat üçte ne yapabilir?",
+    "Adam şöyle diyor: „Um drei kannst du mir bei den Affen helfen.“",
+    "Bunu yapması yasak: aslan ısırır.",
+    "Kimse file binmekten söz etmiyor."
+   ],
+   [
+    "Amina neden orada değil?",
+    "Çok fazla hastası olan bir iş arkadaşına yardım etmesi gerekiyor.",
+    "Hasta olanlar, iş arkadaşının hastaları.",
+    "Jonas böyle bir şey söylemiyor."
+   ],
+   [
+    "Amina için ne yapmak istiyorlar?",
+    "„Dann machen wir ein Foto für sie.“",
+    "Gözlük, maymunlarla ilgili hikâyede geçiyor.",
+    "Yalnızca ayıyla bir fotoğraf istiyorlar."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "der Kunde, ama den Kunden, dem Kunden",
+   "text": "İki cümleyi karşılaştırın: **Der Kunde** wartet. Ich rufe **den Kunden** an. Artikel her zamanki gibi değişiyor, şimdi isim de değişiyor: bir **-n** alıyor.\n\nKural kısadır: bu isimler **biri dışında bütün biçimlerde -n** ya da **-en** alır. İstisna, tekil yalın hâldir (Nominativ), yani kişi özne olduğunda kullanılan sözlükteki biçim.\n\n• Yalın hâl: Der Kunde wartet.\n• Belirtme hâli (Akkusativ): Ich frage **den Kunden**.\n• Yönelme hâli (Dativ): Ich helfe **dem Kunden**.\n• Çoğul: her zaman **die Kunden**.\n\nder Lehrer gibi normal bir isim burada ek almaz: Ich frage den Lehrer.\n\nTabloda tamlayan hâli (Genitiv) de var (**des Kunden**). Şimdilik onu tanımanız yeter. Bir sonraki ders onunla ilgili.\n\nKaç kişiden söz ettiğinizi yalnızca artikel söyler: Ich helfe **dem** Kunden = bir kişi. Ich helfe **den** Kunden = birden çok kişi. Belirtme hâlinde ise bir kişi için **den** Kunden, birden çok kişi için **die** Kunden olur. Yani artikele kulak verin.\n\nBu kalıba **n-Deklination** denir. Bir isim dışında gruptaki bütün isimler der'lidir. O tek istisnayı bu derste ileride göreceksiniz.",
+   "note": "Türkçede isim her hâlde ek alır: müşteri, müşteriyi, müşteriye. Almancada bunu normalde yalnızca artikel gösterir. Bu gruptaki isimler ise -n alır, ama bu ek belirtme ve yönelme hâlinde aynıdır: den Kunden, dem Kunden.",
+   "head": [
+    "hâl",
+    "tek kişi",
+    "birden çok kişi",
+    "karşılaştırın: normal bir isim"
+   ],
+   "examples": [
+    "Müşterinin bir sorusu var.",
+    "Müşteriyi yarın arayacağım.",
+    "Müşteriye cevap verdik bile.",
+    "Yeni bir iş arkadaşınız mı var?"
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "holen + belirtme hâli: den Kollegen.",
+     "-n olmayan Kollege yalnızca özne olur: Der Kollege kommt.",
+     "Böyle bir biçim yoktur."
+    ],
+    [
+     "Dinleyin. Kadın kaç kişiye yardım etmiş?",
+     "dem = bir erkek, yönelme hâli.",
+     "Birden çok kişi: den neuen Kunden.",
+     "Bir kadın: der neuen Kundin."
+    ]
+   ]
+  },
+  {
+   "title": "1. grup: -e ile biten insanlar ve hayvanlar",
+   "text": "En büyük grubu kolayca görürsünüz: **-e ile biten, insan ya da hayvan anlatan der'li isimler**. Bunlar **-n** alır.\n\n• insanlar: der Kollege, der Kunde, der Junge, der Neffe, der Experte, der Zeuge\n• milliyetler: der Franzose, der Türke, der Pole, der Grieche\n• hayvanlar: der Löwe, der Affe, der Hase\n\nBirçok milliyet **-e** ile değil, **-er** ile biter: der Marokkaner, der Ukrainer, der Inder, der Kolumbianer. Bunlar normal isimdir: Ich kenne einen Marokkaner.\n\nDikkat: şu kelimeler -e ile bitse de grupta değildir:\n\n• **der Käse**: insan ya da hayvan değildir. (-e ile biten nesne ve kavramlardan yalnızca birkaçı gruptadır, örneğin der Name. Onlar ileride geliyor.)\n• **der Deutsche, der Angestellte, der Bekannte**: bunlar sıfat eki alır: **ein** Deutsch**er**, ama **ein** Kolleg**e**. Belirtme ve yönelme hâlinde iki tür de aynı görünür: einen Deutschen, einen Kollegen.\n\nYa kadınlar? **die Kundin, die Kollegin, die Türkin** tekilde hiç değişmez: Ich frage die Kundin. Ich spreche mit der Kundin.",
+   "head": [
+    "özne",
+    "belirtme hâli",
+    "yönelme hâli"
+   ],
+   "examples": [
+    "Bir uzmana sorduk.",
+    "Bir Fransız'la aynı evde oturuyorum.",
+    "Şuradaki küçük çocuğu tanıyor musun?"
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "mit + yönelme hâli; der Zeuge de -e ile biten bir insandır: dem Zeugen.",
+     "-n eksik.",
+     "den, tek bir erkek için yönelme hâli değildir. Ayrıca -n eksik."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "der Käse bir nesnedir: -n almaz.",
+     "Yalnızca -e ile biten insanlar ve hayvanlar -n alır (bir de ileride gelen birkaç kelime).",
+     "Böyle bir kelime yoktur."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "ein Türke öznedir: -n yok. Marokkaner -er ile biter ve normal bir isimdir.",
+     "ein'dan sonra yalnızca ein Deutscher gibi kelimeler değişir.",
+     "Marokkaner gibi -er ile biten isimler tekilde -n almaz."
+    ]
+   ]
+  },
+  {
+   "title": "2. grup: der Patient, der Polizist, der Architekt",
+   "text": "İkinci grup, insan anlatan uluslararası kelimelerdir. Onları kolayca duyarsınız: vurgu **sonda ya da sona yakındır**: Pati**ENT**, Poli**ZIST**. Bunlar **-en** alır.\n\nSon harflere bakın:\n\n• **-ent**: der Patient, der Student, der Präsident\n• **-ant**: der Praktikant, der Elefant\n• **-ist**: der Polizist, der Journalist, der Spezialist\n• **-at**: der Kandidat, der Soldat\n• **-oge**: der Psychologe (yalnızca -n, çünkü -e zaten var)\n• bir de **der Architekt, der Fotograf**\n\nKadın için **-in** eklersiniz ve tekilde hiçbir şey değişmez: die Patientin, die Spezialistin, die Praktikantin, die Architektin, die Journalistin.\n\nBu kelimelerin neredeyse hepsi insandır (fil bir hayvandır). Aynı harflerle biten nesneler çoğunlukla normaldir: **der Salat, der Moment**: Warten Sie einen Moment! Bir istisna **der Automat**'tır: am Automaten.\n\n**Bu gruba girmeyen meslekler:** der Arzt, der Ingenieur, der Anwalt, der Koch ve -er ile biten meslekler: der Lehrer, der Techniker. (Yalnızca **der Bauer** farklıdır, sonraki adıma bakın.) **der Professor, der Doktor** ise yalnızca çoğulda -en alır: Ich frage den Professor. Ich frage die Professoren.",
+   "head": [
+    "özne",
+    "den ile",
+    "dem ile"
+   ],
+   "examples": [
+    "Aile hekimim beni bir uzmana gönderiyor.",
+    "Gazeteciye bir röportaj verdi.",
+    "Lütfen stajyere değil, mühendise sorun."
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "mit + yönelme hâli; -ent sonda vurgulu: Studenten.",
+     "-en eki eksik.",
+     "die Studentin için einer gerekir."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "der Anwalt normal bir isimdir. Vurgu baştadır: AN-walt.",
+     "Anwalt bu gruba girmez.",
+     "Anwälte çoğuldur, ama einen tek kişi demektir."
+    ],
+    [
+     "Dinleyin. Adama kim yardım edecek?",
+     "Teknisyeni bekliyor.",
+     "Stajyer cevabı bilmiyormuş.",
+     "Kimse mimardan söz etmiyor."
+    ]
+   ]
+  },
+  {
+   "title": "3. grup: Mensch, Herr, Nachbar, Bauer, Bär",
+   "text": "Üçüncü grup birkaç kısa, eski kelimedir. Bu gruba girdikleri biçimlerinden anlaşılmaz, bu yüzden onları öğrenin:\n\n• **-en** alanlar: der Mensch, der Held, der Bär\n• **-n** alanlar: der Nachbar, der Bauer\n\n**der Herr** özeldir. Tekilde yalnızca **-n**, çoğulda **-en** alır: Ich frage den **Herrn** dort. Ich frage die **Herren** dort.\n\nHerr'e en çok isimlerle ihtiyacınız olur. Orada artikel almaz, ama yine de değişir:\n\n• Das ist **Herr** Keller. (özne)\n• Ich habe **Herrn** Keller angerufen. (belirtme hâli)\n• Ich habe mit **Herrn** Keller gesprochen. (yönelme hâli)\n\n**Mektupta** adres **Herrn** ile başlar, çünkü „an Herrn Keller“ diye düşünürsünüz: Herrn / Thomas Keller / … Ama mektuptaki **hitap** yalın hâldir: **Sehr geehrter Herr Keller**. Birçok kişi orada yanlışlıkla Herrn yazar.\n\n**Frau** hiç değişmez: Ich habe Frau Berger angerufen.",
+   "head": [
+    "özne",
+    "belirtme ve yönelme hâli",
+    "çoğul"
+   ],
+   "examples": [
+    "Yumurtaları doğrudan çiftçiden alıyorum.",
+    "Büyük köpek komşumuzun.",
+    "Herr Demir ile görüşebilir miyim, lütfen?",
+    "Böyle dürüst bir insana az rastlanır."
+   ],
+   "checks": [
+    [
+     "Lorenz adında bir erkeğe e-posta yazıyorsunuz. Nasıl başlarsınız?",
+     "Hitap yalın hâldir: -n yok.",
+     "geehrter yalın hâldir, bu yüzden Herr -n almaz.",
+     "Hitap belirtme hâli değildir."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "geben + yönelme hâlinde kişi: Herrn Winkler.",
+     "Herr yalnızca özne olur.",
+     "Herren çoğuldur."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "mögen + belirtme hâli: keinen fremden Menschen.",
+     "-en eki eksik.",
+     "der Mensch belirtme hâlinde: keinen."
+    ]
+   ]
+  },
+  {
+   "title": "4. grup: der Name, der Gedanke, das Herz",
+   "text": "İnsan ya da hayvan anlatmayan birkaç kelime de buraya girer. -e ile biter ve **-n** alırlar: **der Name, der Gedanke, der Buchstabe**, ayrıca der Glaube. (Eski Almancada biraz farklıydılar. Bugün onları olduğu gibi öğrenirsiniz.)\n\n• Wie schreibt man Ihren Name**n**?\n• Ich habe einen guten Gedanke**n**.\n• Mit welchem Buchstabe**n** beginnt das Wort?\n\nÖzel bir biçimleri vardır: tamlayan hâlinde **-ns** alırlar: die Bedeutung des Name**ns**. Bunu tanımanız yeter.\n\n**der Name** adın tamamı anlamına gelebilir. Formlarda **der Vorname** (Amina) ve **der Nachname** ya da **Familienname** (Haddad) vardır. İkisi de aynı kalıba uyar: Schreiben Sie bitte Ihren Nachnamen in das erste Feld.\n\n**das Herz**, gruptaki das'lı tek isimdir. Farka bakın:\n\n• belirtme hâli **eksiz**: Sie hat ein gutes **Herz**.\n• yönelme hâli **-en ile**: Mein Vater hat Probleme mit dem **Herzen**. Konuşurken birçok kişi mit dem Herz der.\n• çoğul: die Herzen.\n\nYaygın bir kalıp: **von Herzen** = yürekten, içtenlikle: Ich danke dir von Herzen.",
+   "head": [
+    "özne",
+    "belirtme hâli",
+    "yönelme hâli"
+   ],
+   "examples": [
+    "Bu isimle bir randevu bulamıyorum.",
+    "Taşınma düşüncesinden vazgeçti.",
+    "Tebrikler, sevincinizi yürekten paylaşıyoruz!"
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "vergessen + belirtme hâli: Ihren Vornamen.",
+     "-n olmadan yalnızca özne olabilir.",
+     "-ns tamlayan hâlidir."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "das Herz belirtme hâlinde ek almaz.",
+     "-en yalnızca yönelme hâlinde ve çoğulda gelir.",
+     "Herz das'lı bir kelimedir: das."
+    ]
+   ]
+  },
+  {
+   "title": "Yazıda ve konuşmada: Kolleg'n, mit dem Patient",
+   "text": "**Nasıl duyulur?** Normal hızda **-en**'deki e kaybolur. Yalnızca kısa bir n duyarsınız: Kolleg'n, Kund'n, Patient'n. **Herrn**'de zaten e yoktur: r'den sonra yalnızca kısa bir n gelir. Bu yüzden artikele kulak verin: size isimden daha çok şey söyler.\n\n**İnsanlar ne söylüyor?** Konuşurken ismi sık sık eksiz duyarsınız: „mit dem Patient“, „für den Praktikant“. Birçok Alman böyle söyler. Ama mektupta, başvuruda ve sınavda ek gereklidir. -e ile biten kelimelerde (Kollege, Kunde) ve Herrn'de ise ek neredeyse her zaman söylenir.\n\n**als'tan sonra** meslek genellikle öznenin ne olduğunu söyler. O zaman yalın hâldedir ve ek almaz: Er arbeitet **als Architekt**.\n\n**Üç adımda hızlı deneme:**\n\n1. İsim der'li mi? (hayır → tekilde -n yok, dem Herzen dışında)\n2. -e ile biten bir insan ya da hayvan mı, sonu vurgulu uluslararası bir kelime mi, yoksa kısa kelimelerden biri mi?\n3. Özne mi ve tek kişi mi? (evet → -n yok)\n\nEmin değilseniz çoğulunu yapın. Çoğulu die …n değilse isim grupta değildir: die Ärzte, die Köche, die Lehrer. Bu deneme yalnızca bu yönde işe yarar: die Professor**en**, ama den Professor.",
+   "head": [
+    "şunu duyabilirsiniz",
+    "şunu yazarsınız"
+   ],
+   "examples": [
+    "İki yıl fotoğrafçı olarak çalıştı.",
+    "Rapor başkan için.",
+    "Kime yazıyorsun? – Eski bir iş arkadaşıma."
+   ],
+   "checks": [
+    [
+     "İş yerinde bir e-posta yazıyorsunuz. Hangi cümle doğru?",
+     "Yönelme hâli, -en ile. Yazarken ek gereklidir.",
+     "Konuşurken böyle denebilir, ama yazmayın.",
+     "Yönelme hâlinde tek kişi: dem. Ayrıca ek eksik."
+    ],
+    [
+     "Dinleyin. Konuşan kişi kimi davet etmek istiyor?",
+     "die Nachbarn = çoğul.",
+     "Bir erkek: den Nachbarn.",
+     "Bir kadın: die Nachbarin."
+    ]
+   ]
+  },
+  {
+   "title": "Hayvan parkında bir tur",
+   "text": "İşte hayvan parkını (**der Tierpark**) ya da bir çiftliği (**der Bauernhof**) gezerken gereken kelimeler.\n\nİnsanlar için **essen** ve **trinken** denir. Hayvanlar için yemek **fressen**'dir: Der Elefant frisst Obst. Bir insan için fressen derseniz kaba olur. **füttern** = bir hayvana ya da bebeğe yemek vermek.\n\nHayvanlar canınızı farklı şekillerde yakabilir. Köpekler ve yılanlar ısırır: **beißen**. Arılar ve sivrisinekler sokar: **stechen**: Eine Biene hat mich gestochen.\n\nHangi hayvanlar -n alır? **der Affe, der Bär, der Elefant, der Hase, der Löwe**. Bu dersin öteki hayvanları normaldir: der Pinguin, der Hund, der Vogel. Küçük hayvanların çoğu die'li kelimelerdir: die Biene, die Fliege, die Mücke, die Maus, die Ente.\n\n**Rehberi dinlemek.** Goethe/ÖSD dinleme bölümünün 2. kısmında bir konuşmayı ya da rehberli bir turu **bir kez** dinler ve beş soruyu cevaplarsınız. Önce soruları okuyun. Sorular konuşmadaki sırayla gelir. **zuerst, danach, zum Schluss** gibi kelimelere ve bugün farklı olan şeylere dikkat edin: **leider, heute nicht, aber**.",
+   "note": "Türkçede insan da hayvan da “yer”. Almancada iki ayrı fiil vardır: Der Junge isst, der Hund frisst.",
+   "head": [
+    "hayvan",
+    "hakkında söylenen"
+   ],
+   "examples": [
+    "Çiftçi sabahları önce koyunlara yem verir.",
+    "Zürafa yüksek ağaçların yapraklarını yer.",
+    "Birden kasadan bir fare fırladı."
+   ],
+   "checks": [
+    [
+     "Soruyu okuyun, sonra bir turun başını dinleyin. Ziyaretçiler maymunların yanında neden dikkatli olmalı?",
+     "Gözlükleri ve cep telefonlarını almayı severler.",
+     "Rehber ısırmaktan söz etmiyor.",
+     "Hasta olan aslan."
+    ],
+    [
+     "Aynı turu bir daha dinleyin. Ziyaretçiler bugün hangi hayvanı ya da hayvanları göremiyor?",
+     "Aslan hasta ve dinlenmesi gerekiyor.",
+     "Tur onlarla başlıyor.",
+     "Onlar son durak: çocuklar onlara yem verebilir."
+    ],
+    [
+     "Bir kez daha dinleyin. Çiftlikte çocuklar için önemli olan ne?",
+     "Yalnızca rehberin verdiği yeme izin var.",
+     "Koyunlara yem verebilirler.",
+     "Bir saat, bütün turun süresi."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "DTZ okuma sınavının 1. bölümü böyledir: bir liste ya da yön tabelası görür ve doğru yeri ararsınız. İnsanların neye ihtiyacı olduğunu okuyun. Nereye gidiyorlar? **der Wegweiser** = yön tabelası, **die Beratung** = danışmanlık, **die Brust** = göğüs.",
+   "checks": [
+    [
+     "Frau Moreno nereye gidiyor?",
+     "Avukat, konutla ilgili sorunlarda da yardım ediyor (Wohnen).",
+     "Herr Demir bu binayla ilgileniyor. Kiracılara kavgalarında yardım etmiyor.",
+     "Oradaki danışmanlık öğrenciler için (Studierende)."
+    ],
+    [
+     "Emre nereye gidiyor?",
+     "Fotoğrafçı randevusuz vesikalık fotoğraf çekiyor.",
+     "O katta fotoğrafçı yok.",
+     "İhtiyacı olan şeyi bu binada buluyor."
+    ],
+    [
+     "Herr Lang nereye gidiyor?",
+     "Dr. Sahin kalp uzmanıdır.",
+     "Eczanede uzman doktor yok.",
+     "Uzmanı burada buluyor."
+    ]
+   ]
+  },
+  {
+   "task": "Frau Albers bir hayvan parkının bürosunda çalışıyor. İzne çıkıyor ve iş arkadaşına yazıyor. Sıfat olarak **erfahren** = deneyimli, bu işi uzun zamandır yapan.",
+   "checks": [
+    [
+     "Pazartesi günkü ziyaretçiler neden on ikiye kadar beklemeli?",
+     "Öğleden önce hayvanlara yem veriyor ve sessizliğe ihtiyacı var.",
+     "E-postada Julia'nın pazartesi günkü vaktiyle ilgili bir şey yok.",
+     "Fotoğrafçı, gazeteciyle birlikte geliyor."
+    ],
+    [
+     "Stajyer hangi anahtarı almıyor?",
+     "Ayının yanına ancak daha sonra, deneyimli bir iş arkadaşıyla girebilir.",
+     "Biri dışında bütün anahtarları alıyor. O da aslanınki değil.",
+     "Büroyla ilgili bir şey söylenmiyor."
+    ],
+    [
+     "Cuma günü ne oluyor?",
+     "Ziyaret artık başka bir güne alındı, bu yüzden faturalara vakti var.",
+     "Plan buydu, ama tarih değişti.",
+     "Şefi yalnızca sorun olursa aramalı."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Yönelme hâli: der Kunde -n alır.",
+  "Tekil özne -n almaz.",
+  "sprechen + belirtme hâli: Herrn. Artikel olmasa da böyledir.",
+  "Hitap yalın hâldir.",
+  "der Name birinci cümlede özne, ikincisinde belirtme hâlindedir.",
+  "der Arzt grupta değildir. Çoğulu die Ärzte'dir.",
+  "ein'dan sonra yalnızca Deutscher ve Bekannter gibi kelimeler değişir. Kollege gerçek bir isimdir."
+ ],
+ "cloze": {
+  "task": "Maria Klein bir avukata yazıyor. Her boşluk için doğru kelimeyi seçin. Dikkat: bu mektuptaki her isim -n almaz.",
+  "why": [
+   "mit + yönelme hâli: einem Kollegen.",
+   "mit + yönelme hâli: Herrn Vogel.",
+   "beißen + belirtme hâli: meinen Neffen.",
+   "der Arzt normal bir isimdir: zum Arzt.",
+   "der Beweis insan ya da hayvan değildir, normal bir isimdir: einen Beweis.",
+   "finden + belirtme hâli: meinen Namen."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun. Sizinle ilgili cümleleri tamamlayın, sonra örnek cevaba bakın.",
+  "startsText": [
+   "Bilgisayarla sorunum olunca iş arkadaşıma ya da yeğenime sorarım.",
+   "Telefonda en son apartman görevlimiz Herr Demir ile konuştum.",
+   "Hayvan parkında en çok fili beğeniyorum, çünkü çok sakin ve akıllı.",
+   "Yılanlardan korkarım, ama farelerden korkmam."
+  ],
+  "task": "Şimdi Goethe/ÖSD yazma bölümünün 3. kısmındaki gibi kısa, resmî bir e-posta yazın (yaklaşık 40 kelime). Perşembe günü mimar Herr Lorenz ile randevunuz var ve gelemiyorsunuz. Onun bir iş arkadaşıyla telefonda zaten konuştunuz.",
+  "points": [
+   "Herr Lorenz'e hitap.",
+   "Gelemeyeceğinizi ve nedenini kibarca söyleyin.",
+   "İş arkadaşıyla yaptığınız telefon görüşmesinden söz edin ve yeni bir randevu rica edin.",
+   "Kapanış ve isim."
+  ],
+  "check": [
+   "Hitap Sehr geehrter Herr Lorenz, yani -n yok.",
+   "-n alan en az bir isim kullandım: mit Ihrem Kollegen, mit Herrn …",
+   "Sie, Ihnen, Ihr'i büyük harfle yazdım.",
+   "E-postamda bir neden ve kibar bir rica var."
+  ]
+ },
+ "words": [
+  [
+   "soyadı",
+   "Lütfen soyadınızı harf harf söyleyin."
+  ],
+  [
+   "düşünce, fikir",
+   "Sınavı düşünmek beni heyecanlandırıyor."
+  ],
+  [
+   "kalp, yürek",
+   "Kalbim çok hızlı atıyor."
+  ],
+  [
+   "hasta (doktorun hastası)",
+   "4 numaralı odadaki hasta zile bastı."
+  ],
+  [
+   "stajyer",
+   "Stajyerimiz üç ay kalıyor."
+  ],
+  [
+   "aday",
+   "Üçüncü aday çok cana yakındı."
+  ],
+  [
+   "uzman, bilirkişi",
+   "Böyle sorular için bir uzmana ihtiyacımız var."
+  ],
+  [
+   "uzman",
+   "Dr. Sahin kalp uzmanıdır."
+  ],
+  [
+   "mimar",
+   "Evi bir mimar planladı."
+  ],
+  [
+   "fotoğrafçı (die Fotografie = fotoğrafçılık)",
+   "Fotoğrafçı bütün misafirlerin fotoğrafını çekti."
+  ],
+  [
+   "mühendis",
+   "Kayınbiraderim mühendis olarak çalışıyor."
+  ],
+  [
+   "avukat",
+   "Mahkemede size bir avukat yardım eder."
+  ],
+  [
+   "çiftçi",
+   "Çiftçi her gün beşte kalkar."
+  ],
+  [
+   "çiftlik",
+   "Tatilimizi çiftlikte geçiriyoruz."
+  ],
+  [
+   "koyun",
+   "Çayırda yirmi koyun var."
+  ],
+  [
+   "ördek",
+   "Gölde ördekler yüzüyor."
+  ],
+  [
+   "yabani tavşan; günlük dilde: tavşan",
+   "Tavşan ormana kaçtı."
+  ],
+  [
+   "fare",
+   "Kedimiz bir fare yakaladı."
+  ],
+  [
+   "hayvan parkı, hayvanat bahçesi",
+   "Hayvan parkı dokuzda açılıyor."
+  ],
+  [
+   "maymun",
+   "Küçük maymun topla oynuyor."
+  ],
+  [
+   "ayı",
+   "Ayı kışın uyur."
+  ],
+  [
+   "aslan",
+   "Aslan güneşte yatıyor."
+  ],
+  [
+   "fil",
+   "Fil hiçbir şeyi unutmaz derler."
+  ],
+  [
+   "zürafa",
+   "Zürafanın boynu çok uzundur."
+  ],
+  [
+   "timsah",
+   "Timsahın çok dişi var."
+  ],
+  [
+   "penguen",
+   "Penguenler uçamaz."
+  ],
+  [
+   "kaplumbağa",
+   "Kaplumbağam benden yaşlı."
+  ],
+  [
+   "yılan; ayrıca: kuyruk (bekleyenler)",
+   "Dikkat, orada bir yılan var!"
+  ],
+  [
+   "böcek",
+   "Arılar ve sinekler böcektir."
+  ],
+  [
+   "arı",
+   "Arılar olmazsa daha az meyve olur."
+  ],
+  [
+   "sinek",
+   "Çorbada sinek var!"
+  ],
+  [
+   "sivrisinek",
+   "Gölün kıyısında akşamları çok sivrisinek olur."
+  ],
+  [
+   "yem vermek; (bebeğe) mama yedirmek",
+   "Lütfen hayvanlara yem vermeyin!"
+  ],
+  [
+   "yemek (hayvanlar için)",
+   "Köpek her şeyi yer."
+  ],
+  [
+   "ısırmak",
+   "Korkma, ısırmaz."
+  ],
+  [
+   "sokmak, batmak",
+   "Arılar yalnızca korkunca sokar."
+  ],
+  [
+   "atlamak, sıçramak",
+   "Kedi masanın üstüne atladı."
+  ],
+  [
+   "vahşi, yabani",
+   "Ormanda vahşi hayvanlar yaşar."
+  ],
+  [
+   "çiçek açmak",
+   "Elma ağaçları mayısta çiçek açar."
+  ]
+ ],
+ "practice": [
+  [
+   "Yalın hâli belirtme hâliyle eşleştirin.",
+   "Löwe, Herr ve Mensch gruptadır. Hund ve Vogel normal isimdir."
+  ],
+  [
+   "Dinleyin. Kadın kiminle konuşmuş?",
+   "dem Kunden = bir erkek. Birden çok kişi: mit den Kunden."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "kennen + belirtme hâli: den; -ist de -en alır."
+  ],
+  [
+   "İsmi doğru biçimde yazın.",
+   "Yönelme hâli: dem Architekten."
+  ],
+  [
+   "İsmi doğru biçimde yazın.",
+   "untersuchen + belirtme hâli: den Patienten."
+  ],
+  [
+   "İsmi doğru biçimde yazın.",
+   "-e ile biten bir hayvan, belirtme hâlinde: den Affen."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "der Ingenieur normal bir isimdir: belirtme hâlinde ek almaz."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "für + belirtme hâli: Herrn."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "fragen + belirtme hâli: Herrn. Herren çoğuldur."
+  ],
+  [
+   "İsmi doğru biçimde yazın.",
+   "Belirtme hâli: seinen Namen."
+  ],
+  [
+   "İsmi doğru biçimde yazın.",
+   "Yönelme hâli: dem Herzen."
+  ],
+  [
+   "Dinleyin. Anahtarı kim alıyor?",
+   "dem Nachbarn = bir erkek. Bir kadın: der Nachbarin. Birden çok kişi: den Nachbarn."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Bir kadın: die Kollegin, yönelme hâlinde meiner Kollegin, ek yok. Bir erkek için mit meinem Kollegen olurdu."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "1. konumda belirtme hâli: den Praktikanten."
+  ],
+  [
+   "Tek cümleyle söyleyin.",
+   "Yönelme hâli: meinem Neffen."
+  ],
+  [
+   "ihm yerine ismi kullanın.",
+   "antworten + yönelme hâli: dem Journalisten."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "mit + yönelme hâli: einem; der Franzose de -n alır."
+  ],
+  [
+   "Hayvanı ona özgü olan şeyle eşleştirin.",
+   "Arı bal yapar, koyun yün verir, kaplumbağa evini taşır, sivrisinek sokar, tavşanın kulakları uzundur."
+  ],
+  [
+   "Fiili Perfekt'te yazın.",
+   "stechen – hat gestochen."
+  ],
+  [
+   "Fiili Perfekt'te yazın.",
+   "beißen – hat gebissen."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Den“ ile başlayın: Fili maalesef göremedik.",
+   "Belirtme hâli 1. konumda, sonra fiil, sonra özne."
+  ],
+  [
+   "Mesajı dinleyin. Herr Aslan ne yapmalı?",
+   "Randevu iptal oldu, yeni bir randevu için araması gerekiyor."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "beim + yönelme hâli: der Bauer → beim Bauern."
+  ],
+  [
+   "Hangi hitap doğru?",
+   "Hitap yalın hâldir: geehrter ve Herr, -n olmadan."
+  ],
+  [
+   "Sıfattan isim yapın.",
+   "Bu, sıfattan gelen bir isimdir: sayıdan sonra -e ile biter."
+  ],
+  [
+   "İlgi cümlesiyle tek cümle kurun.",
+   "mit + yönelme hâli: mit dem. Der Kunde ana cümlenin öznesidir, bu yüzden -n almaz."
+  ],
+  [
+   "İsmi doğru biçimde yazın.",
+   "sich verlassen auf + belirtme hâli: unseren Nachbarn."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "ein alter Bauer öznedir. frischen Honig artikelsiz belirtme hâlidir."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Es“ ile başlayın: Bu, uzmanın ne diyeceğine bağlı.",
+   "davon ab birinci bölümü kapatır. İkinci bölümde fiil sondadır. der Spezialist öznedir: -en yok."
+  ],
+  [
+   "Telefonda Almanca sorun: Herr Keller ile görüşebilir miyim, lütfen?",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Lütfen iş arkadaşıma (erkek) sorun, ben yalnızca stajyerim.",
+   ""
+  ]
+ ]
+}

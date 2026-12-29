@@ -1,0 +1,715 @@
+{
+ "title": "Cadde boyunca: zaman, yer ve yön — Die Straße entlang: Zeit, Ort und Richtung",
+ "intro": "in, nach, vor, bis, durch, gegen: bu küçük kelimeler ne zaman vardığınızı ve hangi yoldan gittiğinizi söyler. Çoğunu zaten biliyorsunuz. Bu derste onları düzene koyarsınız: zaman, yol ve üç soru: **wo, wohin, woher**. Ayrıca Almanya'da herkesin kullandığı **raus**, **rein** ve **runter** gibi kısa kelimeleri ve trafikte, küçük bir kazaya kadar, size gereken dili öğrenirsiniz.",
+ "goals": [
+  "bir şeyin tam olarak ne zaman olduğunu söylemek: **in zwei Tagen**, **nach zwei Tagen**, **vor zwei Tagen**",
+  "arabayla, bisikletle ya da yürüyerek gidilen bir yolu tarif etmek",
+  "**wo, wohin** ve **woher** için doğru kelimeyi seçmek",
+  "**raus, rein, runter, rauf, rüber**'i anlamak ve kullanmak",
+  "zamanı, nedeni, şekli ve yeri iyi bir sıraya koymak ve **nicht**'in yerini bulmak"
+ ],
+ "dialogue": {
+  "scene": "Marek hastaneye mal getiriyor. Oleh çoktan orada. Marek onu kamyonetinden arıyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve yön gösteren bütün kelimeleri arayın.",
+  "lines": [
+   "Oleh, hastanenin araç girişini bulamıyorum!",
+   "Şu an neredesin?",
+   "Belediye binasının karşısında duruyorum, dönel kavşağın hemen arkasında.",
+   "O zaman fazla ileri gitmişsin. Geri dönebilir misin?",
+   "Hayır, burası tek yönlü yol.",
+   "Tamam, o zaman devam et, parkın yanından geç ve kilisenin etrafından dolaş. Sonra Hafenstraße boyunca trafik ışığına kadar git.",
+   "Ya sonra?",
+   "Araç girişi solda, tam virajda. Yavaş gir, orada çok yaya var.",
+   "Teşekkürler! Beş dakika sonra oradayım.",
+   "Süper, aşağı iniyorum ve sana yardım ediyorum."
+  ],
+  "checks": [
+   [
+    "Marek aradığı sırada nerede?",
+    "Şöyle diyor: „Ich stehe gegenüber dem Rathaus …“",
+    "Hastanenin araç girişini arıyor.",
+    "Parkın yanından daha sonra geçecek."
+   ],
+   [
+    "Marek neden geri dönmüyor?",
+    "Tek yönlü bir yolda: eine Einbahnstraße.",
+    "Kimse trafik sıkışıklığından söz etmiyor.",
+    "Oleh sorunca vakitten hiç söz etmiyor."
+   ],
+   [
+    "Oleh şimdi nerede?",
+    "„Ich komme runter“ diyor. Demek ki şimdi yukarıda.",
+    "Birkaç dakika sonra orada olacak, ama henüz orada değil.",
+    "Arabada olan Oleh değil, Marek."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Ne zaman? in, nach, vor, um, gegen",
+   "text": "Bu kelimeleri biliyorsunuz. Zor olan çift **in** ve **nach**'tır, bu yüzden oradan başlayın.\n\n**in** şimdiden ileriye bakar: Es ist Montag. **In zwei Tagen** habe ich Prüfung. Yani çarşamba günü.\n\n**nach** bir hikâyede bulunur. Geçmişteki bir andan itibaren sayarsınız: Er suchte lange. **Nach zwei Tagen** fand er den Schlüssel. Bir olayla birlikte nach yalnızca o olaydan sonra demektir, gelecekte de: **nach der Pause**, **nach dem Essen**.\n\n**vor**, bir süreyle birlikte şimdiden geriye bakar: **Vor zwei Tagen** war ich beim Arzt. Bir olayla birlikte vor, o olaydan önce demektir: **vor dem Essen**, **vor dem Unfall**.\n\nÜçünde de yönelme hâli (Dativ) kullanılır: in ein**em** Monat, vor ein**er** Stunde, nach zwei Jahr**en**.\n\nSaat için iki kelime gerekir. **um** tam saati verir: um halb neun. **gegen** aşağı yukarı o saatte demektir, biraz önce ya da sonra: gegen halb neun.\n\nBir daha karşılaştırın: Der Bus kommt **in** zehn Minuten = şimdi bekliyorum. Der Bus kam **nach** zehn Minuten = size dünü anlatıyorum.",
+   "note": "Türkçede ikisi de “iki gün sonra”dır. Almancada bugünden sayarsanız in zwei Tagen, hikâyedeki bir andan sayarsanız nach zwei Tagen dersiniz.",
+   "head": [
+    "kelime",
+    "ne söyler",
+    "örnek"
+   ],
+   "tableCells": [
+    null,
+    [
+     "şimdiden geleceğe",
+     "bir şeyden sonra, çoğunlukla hikâyede",
+     "şimdiden geriye; bir şeyden önce",
+     "tam saat",
+     "aşağı yukarı o saatte"
+    ],
+    null
+   ],
+   "examples": [
+    "Bir ay sonra yeni arabamı alıyorum.",
+    "Trafikte sıkışıp kaldık. Bir saat sonra yol açıldı.",
+    "Üç yıl önce henüz ehliyetim yoktu.",
+    "Saat altı gibi yine evdeyim."
+   ],
+   "checks": [
+    [
+     "Bugün 1 Mart, kursunuz 8 Mart'ta başlıyor. Ne dersiniz?",
+     "Bugünden geleceğe bakıyorsunuz: in.",
+     "vor einer Woche geçmiştedir.",
+     "seit, çoktan başladığını ve hâlâ sürdüğünü söyler."
+    ],
+    [
+     "Biri bir hikâye anlatıyor. Hangi kelime uygun?",
+     "Hikâyedeki bir andan sayıyorsunuz: nach.",
+     "in şimdiden sayar, ama bu hikâye geçmişte.",
+     "seit için hâlâ süren bir şey gerekirdi."
+    ]
+   ]
+  },
+  {
+   "title": "Ne zamandan, ne zamana kadar, ne kadar süre?",
+   "text": "Tek bir olaya üç yönden bakın:\n\n• **Vor** einem Jahr bin ich nach Köln gekommen. Geçmişte tek bir an.\n• **Seit** einem Jahr wohne ich hier. O zaman başladı ve hâlâ geçerli, bu yüzden fiil şimdiki zamanda.\n• **Ab** Mai arbeite ich im Krankenhaus. Bu anda başlar ve sürer.\n\n**bis** sondur. Günden, aydan, saatten ya da morgen gibi bir kelimeden önce tek başına bulunur: bis Freitag, bis morgen. Artikelden önce **bis zu** gerekir: bis **zum** Wochenende, bis **zur** Prüfung.\n\n**von … bis** ve **zwischen … und** iki ucu da ister: von acht bis zwölf, zwischen acht und zwölf. von … bis bütün süreyi kaplar. zwischen ile iş, bu sürenin bir anında olur: Der Techniker kommt zwischen acht und zwölf.\n\n**innerhalb von** + yönelme hâli, en fazla ne kadar süreniz olduğunu söyler: innerhalb von drei Tagen.\n\n**über** + belirtme hâli (Akkusativ), “-den fazla” demektir: über **eine** Stunde. **während** + tamlayan hâlini (Genitiv) biliyorsunuz: während **der** Fahrt.",
+   "head": [
+    "kelime",
+    "örnek",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "bu günden itibaren",
+     "önceden başladı, hâlâ sürüyor",
+     "bu ana kadar",
+     "başlangıç ve son",
+     "arada bir zamanda",
+     "bu sürede ya da daha hızlı",
+     "-den daha uzun",
+     "aynı sürede"
+    ]
+   ],
+   "examples": [
+    "Gelecek haftadan itibaren burada otobüs çalışmayacak.",
+    "Cadde sonbahara kadar inşaat alanı.",
+    "Polisi iki saatten fazla bekledik.",
+    "Lütfen park cezasını bir hafta içinde ödeyin."
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "Geçmişte başladı ve hâlâ sürüyor: seit.",
+     "vor drei Monaten geçmişte tek bir andır.",
+     "ab bir başlangıç noktası söyler, örneğin ab Mai."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "Artikelden önce bis zu + yönelme hâli gerekir: die Prüfung, bis zur Prüfung.",
+     "bis doğrudan die Prüfung'un önünde bulunmaz.",
+     "zum, der'li ve das'lı kelimeler içindir."
+    ]
+   ]
+  },
+  {
+   "title": "Yol: vorbei, herum, entlang, durch",
+   "text": "Yol tarif ederken bazı edatların **iki parçası** vardır. İsim ikisinin arasında bulunur:\n\n• **an** der Schule **vorbei**: okulun yanından geçer ve devam edersiniz. an yönelme hâli alır.\n• **um** den Park **herum**: çevresinden dolaşırsınız, park ortada kalır. um belirtme hâli alır.\n• **vom** Balkon **aus**: baktığınız ya da yola çıktığınız nokta.\n\n**entlang** ismin **arkasında** bulunur ve isim belirtme hâlindedir: **die Straße entlang**, **den Kanal entlang**. am Kanal entlang da duyarsınız. Gazetelerde ismin önünde, genellikle tamlayan hâliyle okursunuz: entlang des Kanals. Bunu tanımanız yeter.\n\n**durch** = bir taraftan girip öteki taraftan çıkmak: durch **den** Park. **gegen** = bir şeye çarpana kadar: gegen **einen** Baum. İkisi de belirtme hâli alır.\n\n**bis zu** = -e kadar: bis **zur** Kreuzung. **gegenüber** = karşı tarafta, yüz yüze: gegenüber **der** Post ya da gegenüber **von der** Post. mir, dir, ihm ile bunlardan sonra gelir: Er sitzt **mir gegenüber**.\n\nİki küçük kelime tarifi daha kesin yapar: **mitten** auf der Kreuzung (tam ortasında), **quer** über den Platz (bir uçtan öteki uca). **parallel zu** + yönelme hâli ise yan yana ve aynı yönde demektir: Der Weg läuft parallel zur Straße.",
+   "head": [
+    "edat",
+    "hâl",
+    "örnek"
+   ],
+   "examples": [
+    "Hastanenin yanından geçin, sonra sağa dönün.",
+    "Bisikletle bütün gölün etrafını dolaştık.",
+    "Bu cadde boyunca köprüye kadar gidin.",
+    "Kuleden bütün şehir görünüyor."
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "an … vorbei yönelme hâli alır: am Supermarkt.",
+     "an olmadan vorbei'ın ilk parçası eksik kalır.",
+     "um, vorbei ile değil, herum ile kullanılır."
+    ],
+    [
+     "Hangi kelimeler uygun?",
+     "entlang ismin arkasındadır ve isim belirtme hâlindedir.",
+     "der Strand yalın hâldir.",
+     "um, entlang ile değil, herum ile kullanılır."
+    ],
+    [
+     "Dinleyin. Arabaya ne oldu?",
+     "gegen die Mauer: araba duvara çarptı.",
+     "O zaman an der Mauer vorbei olurdu.",
+     "gegenüber bir yerdir. Burada araba hareket ediyor."
+    ]
+   ]
+  },
+  {
+   "title": "wo, wohin, woher: tek yer, üç kelime",
+   "text": "Almanca her yer için üç soru sorar: **Wohin** gehst du? **Wo** bist du? **Woher** kommst du? Edat soruya göre değişir. Tablodaki her satırı soldan sağa okuyun.\n\nwohin ve wo çoğu zaman aynı edatı başka bir hâlle kullanır: **in die** Stadt, **in der** Stadt. woher için şu kural neredeyse her zaman doğrudur:\n\n• **in** dediğiniz yerden **aus** ile gelirsiniz: im Büro – **aus dem** Büro, in der Türkei – **aus der** Türkei.\n• **an, auf** ya da **bei** dediğiniz yerden **von** ile gelirsiniz: am Bahnhof – **vom** Bahnhof, beim Arzt – **vom** Arzt.\n\n**İnsanlar** her zaman **zu, bei, von** ister: zu meiner Schwester, bei meiner Schwester, von meiner Schwester. “in den Arzt” denmez.\n\n**Ülkeler**: adların çoğunun artikeli yoktur: nach Marokko, in Marokko, aus Marokko. Bazılarının vardır ve bunu duyarsınız: **die** Türkei, **die** Ukraine, **die** Schweiz, **der** Iran, **der** Irak ve çoğul olan **die** USA. O zaman **in die** Ukraine, **in den** Iran, **in die** USA dersiniz; dönüşte ise **aus der** Ukraine, **aus dem** Iran, **aus den** USA. Iran ve Irak'ı artikelsiz de okursunuz: in Iran.\n\n**nach Hause, zu Hause, von zu Hause** kalıplarını olduğu gibi öğrenin.",
+   "note": "Türkçede üç soru için ek değişir: Köln'e, Köln'de, Köln'den. Almancada kelime değişir: nach Köln, in Köln, aus Köln.",
+   "head": [
+    "wohin?",
+    "wo?",
+    "woher?"
+   ],
+   "examples": [
+    "Leila İran'dan geliyor, komşum (kadın) İsviçre'den.",
+    "Şu an diş hekiminden geliyorum.",
+    "Yazın Ukrayna'ya gidiyoruz.",
+    "Bugün evden ne zaman çıktın?"
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "Wo? Bir insan: bei + yönelme hâli, beim Friseur.",
+     "nach şehirler ve artikelsiz ülkeler içindir.",
+     "Bir insan için in kullanılmaz."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "in der Schule – aus der Schule. aus'tan sonra yönelme hâli.",
+     "von yönelme hâli alır, ayrıca burada aus gerekir.",
+     "aus hiçbir zaman belirtme hâli almaz."
+    ]
+   ]
+  },
+  {
+   "title": "raus, rein, rauf, runter, rüber",
+   "text": "İki küçük kelime, yönü konuşan kişinin bakışıyla gösterir:\n\n• **her** = bana doğru: Komm bitte **her**!\n• **hin** = benden uzağa: Da ist ein Fest. Gehst du **hin**?\n\nOnları **woher** ve **wohin**'den tanıyorsunuz. Daha önce söylediğiniz bir yer için **dahin** dersiniz: Wie komme ich dahin? Başka kelimelerle de birleşirler. Biri kapıyı çalıyor ve siz içeridesiniz: Kommen Sie **herein**! Dışarıdasınız ve birine kapıyı gösteriyorsunuz: Gehen Sie **hinein**!\n\nGünlük Almancada kimse bunu uzun uzun düşünmez. Kısa biçim **r-** ile başlar ve **iki** yön için de doğrudur: Komm **rein**! Geh **rein**! raus, rein, rauf, runter, rüber'i bütün gün duyarsınız. Uzun biçimler mektuplara, kitaplara ve kibar cümlelere aittir.\n\nBir hareket fiiliyle birlikte ayrılırlar: Ich **gehe** mal kurz **raus**. Er **ist** schnell **rausgegangen**. Vergiss nicht, den Müll **runterzubringen**.\n\n**runter** ve **rauf**'ta yol, belirtme hâlinde önlerinde bulunur: Er geht **die Treppe runter**.\n\nSon sesi iyi dinleyin. **raus** s ile biter ve dışarı demektir. **rauf** f ile biter ve yukarı demektir.",
+   "head": [
+    "günlük dil",
+    "konuşandan uzağa",
+    "konuşana doğru"
+   ],
+   "examples": [
+    "İçeri girin ve oturun!",
+    "Asansör bozuk, merdivenden çıkmamız gerekiyor.",
+    "Komşu kadın kısa bir süreliğine bize geldi.",
+    "Lütfen balkondan aşağı bir şey atmayın!"
+   ],
+   "checks": [
+    [
+     "Dinleyin. Çocuklar nereye gitmeli?",
+     "raus = evden dışarı.",
+     "Yukarısı için, f ile, rauf duyarsınız.",
+     "Evin içine girmek için rein duyarsınız."
+    ],
+    [
+     "Üçüncü kattaki dairenizdesiniz. Arkadaşınız aşağıda zile basıyor. Ne dersiniz?",
+     "Arkadaşınız aşağıda ve yukarı çıkması gerekiyor: rauf.",
+     "runter aşağı inen yoldur.",
+     "raus binadan dışarı çıkan yoldur."
+    ]
+   ]
+  },
+  {
+   "title": "losfahren, ama überholen",
+   "text": "Hareket fiilleriyle birleşen başka küçük kelimeler de vardır ve **ayrılırlar**:\n\n• **los** = yola çıkmak, başlamak: Wir fahren um acht **los**. Tek başına: Los! Es geht los.\n• **weiter** = devam: Fahren Sie bitte **weiter**!\n• **weg** = uzağa, çekip gitmek: Der Radfahrer fuhr einfach **weg**.\n• **zurück** = geri: Wann kommst du **zurück**?\n\nKüçük kelimeyi vurgulu duyarsınız: **LOS**fahren, **WEI**terfahren. Perfekt'te ge ortadadır: losgefahren.\n\nBirçok trafik fiili **über-** ile başlar. Bunlarda vurgu ikinci parçadadır ve hiçbir şey ayrılmaz: über**HO**len, über**QUE**ren, über**FAH**ren. Bu yüzden Perfekt'te **ge yoktur**: Er hat mich **überholt**. Wir haben die Straße **überquert**. zu ise önde durur: Es ist verboten, hier **zu überholen**.\n\nüber- ile başlayan bir fiil ayrılabilir de. Farkı dinleyin: über**SET**zen = çevirmek (dil), **Ü**bersetzen = tekneyle nehrin karşısına geçmek. Bunu kullanmanız gerekmez, duyunca ayırt etmeniz yeter.",
+   "head": [
+    "fiil",
+    "şimdiki zaman",
+    "Perfekt"
+   ],
+   "examples": [
+    "Kemerlerinizi bağlayın lütfen, yola çıkıyoruz!",
+    "Bu virajdan önce sollamak yasak.",
+    "Moladan sonra hemen yola devam ettik.",
+    "Yolu kırmızı ışıkta mı geçtiniz?"
+   ],
+   "checks": [
+    [
+     "Hangi biçim doğru?",
+     "über- burada vurgulu değildir, bu yüzden ge yoktur.",
+     "Ortadaki ge, losfahren gibi ayrılan fiiller içindir.",
+     "ge hiçbir zaman über-'in önünde bulunmaz."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "losfahren ayrılır: los + ge + fahren, sein ile.",
+     "ge, los ile fahren'in arasındadır.",
+     "Bir yerden başka bir yere fahren, sein ile kullanılır."
+    ]
+   ]
+  },
+  {
+   "title": "Ortadaki sıra ve nicht'in yeri",
+   "text": "Almanca cümlenin çerçevesini biliyorsunuz: 1. konum, fiil, orta, son. Ortada çok şey varsa şu sıra iyi bir yardımcıdır: **zaman – neden – şekil – yer**. Ne zaman? Neden? Nasıl? Nereye?\n\nBu bir yardımdır, yasa değildir. Bir şey ne kadar önemli ya da yeniyse o kadar **sonda** bulunur. Ich fahre morgen mit dem Zug **nach Bonn**, “nereye?” sorusunu cevaplar. Yeni bilgi “trenle” ise Ich fahre nach Bonn **mit dem Zug** da mümkündür. Ayrıca bir parçayı her zaman 1. konuma alabilirsiniz: **Morgen** fahre ich …\n\n**nicht nereye gelir?**\n\n**1. Olumsuz yaptığı parçanın önüne.** Çoğu cümlede bu, şekil ya da yerdir: Ich fahre heute **nicht mit dem Auto**. Wir wohnen **nicht im Zentrum**. Er ist **nicht schnell** gefahren. sein ile kullanılan sıfat da böyledir: Die Straße ist **nicht breit**.\n\n**2. Bunun dışında sona**, ama fiilin ikinci parçasından önce: Ich habe den Radfahrer **nicht gesehen**. Ich rufe ihn heute **nicht an**. Er kommt morgen **nicht**.\n\nYani zaman kelimeleri ve der'li, mein'lı ya da özel isimli nesne normalde nicht'ten önce gelir. ein ile ya da artikel yokken **kein** dersiniz: Ich habe kein Auto.",
+   "head": [
+    "baş",
+    "zaman",
+    "neden",
+    "şekil",
+    "yer",
+    "son"
+   ],
+   "examples": [
+    "Otobüs pazar günleri limana kadar gitmiyor.",
+    "Trafik ışığını maalesef görmedim.",
+    "Bugün pazar meydanında inmiyor."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "der ile kullanılan nesne nicht'ten önce, ortaç en sonda.",
+     "Ortaç (Partizip II) sonda olmalı.",
+     "haben fiili 2. konumda olmalı."
+    ],
+    [
+     "„Gehst du zu Fuß?“ Hangi cevap doğru?",
+     "nicht şekli olumsuz yapar, bu yüzden zu Fuß'tan önce gelir.",
+     "zu Fuß nasıl olduğunu söyler. nicht onun önünde olmalı.",
+     "Fiil 2. konumda olmalı."
+    ]
+   ]
+  },
+  {
+   "title": "Yolda: kurallar ve küçük bir kaza",
+   "text": "**Sözlerle birkaç kural.** Levhası ve trafik ışığı olmayan kavşakta: **rechts vor links**. Sağdan gelen arabanın **Vorfahrt**'ı (geçiş önceliği) vardır. Şehir içinde normal sınır 50'dir. Arabadaki herkesin kemeri takılı olmalıdır (**angeschnallt**) ve sürücü motor çalışırken telefonu elinde tutamaz. 1,50 m'den kısa olan 12 yaşından küçük çocuklar için özel bir koltuk gerekir (**der Sitz**, der Kindersitz).\n\n**Bazı şeylerin iki ya da üç adı vardır.** der Gehweg'e der Gehsteig ya da der Bürgersteig de denir. Haberlerde otomobil **der Pkw**'dir. Kamyon **der Lkw** ya da **der Laster**'dir. Bazı şehirlerde Straßenbahn'a die Tram denir. Levhadaki hız sınırı **die Geschwindigkeitsbeschränkung**'dur. Kısa yazılı metinlerde **per**, mit demektir: per Bahn, per E-Mail.\n\n**Kazadan sonra:**\n1. Durun ve yeri güvenli hâle getirin. Hiçbir zaman çekip gitmeyin.\n2. Yardım edin. Yaralı varsa **112**'yi arayın. Polisin numarası **110**'dur.\n3. Karşı tarafın adını, adresini, plakasını (**Kennzeichen**) ve sigortasını yazın. Fotoğraf çekin.\n4. Ne olduğunu söyleyin, ama suçun sizde olduğunu kabul eden bir şey imzalamayın.\n\n**Ehliyet.** AB dışındaki bir ülkenin ehliyeti normalde Almanya'ya taşındıktan sonra yalnızca **ilk altı ay** geçerlidir. Sonra Alman ehliyeti gerekir ve bu zaman alır. Bu yüzden ehliyet dairesine (die Führerscheinstelle) olabildiğince erken sorun. Bazı kişiler için başka kurallar vardır. Örneğin Ukrayna ehliyeti, sahibi AB'de geçici koruma altında olduğu sürece kabul edilir.",
+   "head": [
+    "ne dersiniz",
+    "ne zaman"
+   ],
+   "tableCells": [
+    null,
+    [
+     "her şeyden önce",
+     "kimin geçiş önceliği olduğunu söylersiniz",
+     "ne olduğunu açıklarsınız",
+     "karşı tarafın bilgilerini istersiniz",
+     "bir tanığa sorarsınız"
+    ]
+   ],
+   "examples": [
+    "Sürücü korna çaldı, ama yaya bir şey duymadı.",
+    "Araba bir araç girişinden geri geri çıktı.",
+    "Neyse ki kötü bir şey olmadı."
+   ],
+   "checks": [
+    [
+     "Bir bisikletli düştü ve yolda yatıyor. Önce ne dersiniz?",
+     "Önce insan gelir. Arabalar ve belgeler hakkında sonra konuşabilirsiniz.",
+     "Bisikletin plakası yoktur; ayrıca ilk sorulacak soru bu değildir.",
+     "Para çok sonra gelir."
+    ],
+    [
+     "Levha yok, trafik ışığı yok. Sağdan bir araba geliyor. Ne doğru?",
+     "rechts vor links: sağdan gelen arabanın Vorfahrt'ı var.",
+     "Siz öteki sürücünün solundan geliyorsunuz, bu yüzden beklersiniz.",
+     "Hız önemli değildir."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Jonas, Amina'ya mangal partisine nasıl geleceğini anlatıyor. E-postayı okuyun ve yolun küçük bir resmini çizin. Sonra soruları cevaplayın. (entgegenkommen = birini yolda karşılamaya gelmek)",
+   "checks": [
+    [
+     "Bisikletle: köprüden hemen sonra ne geliyor?",
+     "Amina köprüden geçiyor, sonra küçük ormanın içinden gidiyor.",
+     "Dönel kavşak ormandan sonra geliyor.",
+     "Otopark en sonda, evin karşısında."
+    ],
+    [
+     "Otobüsle: Amina nerede inmeli?",
+     "„nicht an der Kirche …, sondern eine Haltestelle weiter“.",
+     "Kilise durağından yarım saatten fazla yürümesi gerekirdi.",
+     "weiter, aynı yöndeki bir sonraki durak demektir."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Kapı açık ve içeri girebilir: „komm einfach rein!“",
+     "Kimseyi beklemesi gerekmiyor."
+    ]
+   ]
+  },
+  {
+   "task": "Almanya'ya yeni gelenler için bir bilgi sayfası. (gilt für = … için geçerlidir; nachfragen = sormak, bilgi almak; es reicht = yeter) Okuyun ve soruları cevaplayın.",
+   "checks": [
+    [
+     "Oleh'in arkadaşı ocakta Kolombiya'dan buraya taşındı. Eski ehliyetiyle normalde ne zamana kadar araba kullanabilir?",
+     "Taşındıktan sonra altı ay: ocaktan temmuza kadar.",
+     "Bu, altı aydan çok daha uzun.",
+     "ab, bu andan itibaren demektir. Temmuzda ise süre bitmiştir."
+    ],
+    [
+     "Daireye neden erkenden sormalı?",
+     "Sınav için bir tarih alana kadar birkaç ay geçebilir.",
+     "Metinde açılış saatleriyle ilgili bir şey yok.",
+     "Metinde ücretlerle ilgili bir şey yok."
+    ],
+    [
+     "Sınavlar hakkında ne doğru?",
+     "Ehliyeti hangi ülkede aldığınıza bağlı.",
+     "Bazı kişiler için bir başvuru yeter.",
+     "Birçok kişinin sınava girmesi gerekiyor."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Şimdiden geleceğe in kullanılır. nach, hikâyedeki bir andan sayar.",
+  "Hâlâ burada oturuyorsunuz, bu yüzden seit ve şimdiki zaman gerekir.",
+  "İnsanlar zu, bei, von alır. Doktorun içine değil, doktora gidersiniz.",
+  "in der Türkei – aus der Türkei. aus'tan sonra yönelme hâli gelir.",
+  "entlang ismin arkasında bulunur.",
+  "überholen ayrılmaz, bu yüzden ge yoktur.",
+  "Fiil 2. konumda kalır. nicht, olumsuz yaptığı parçanın önündedir."
+ ],
+ "cloze": {
+  "task": "Diego küçük bir kaza geçirdi ve ev arkadaşı Tim'e yazıyor. Her boşluk için doğru kelimeyi seçin.",
+  "why": [
+   "Geçmişte tek bir an, şimdiden geriye sayılıyor: vor.",
+   "die Bahnhofstraße tek başına belirtme hâlinde: entlang. vorbei için an, herum için um gerekir.",
+   "Araba, araç girişindeydi ve oradan çıktı: aus.",
+   "Levhaya çarptı: gegen + belirtme hâli.",
+   "Wo? Bir insan: beim Arzt.",
+   "Beklemenin sonu: bis elf Uhr.",
+   "Muayenehane dördüncü katta ve Tim arabada kalıyor: Diego aşağı iniyor."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce siz: bu cümleleri sesli olarak ya da kâğıtta tamamlayın. Sonra örnek cevaba bakın.",
+  "startsText": [
+   "İki yıldır Köln'de oturuyorum.",
+   "On gün sonra iznim başlıyor.",
+   "Sabahları evden altı buçukta çıkıyorum.",
+   "İşe giderken bir fırının önünden geçiyorum.",
+   "Arabayla değil, tramvayla gidiyorum."
+  ],
+  "task": "Bir arkadaşınız pazar günü trenle, sonra yürüyerek ya da bisikletle size geliyor. Gardan evinize nasıl gelineceğini yazın (60-90 kelime).",
+  "points": [
+   "Arkadaşınızı ne zaman bekliyorsunuz ve ne zamana kadar vaktiniz var?",
+   "Yol garda nasıl başlıyor?",
+   "Arkadaşınız yolda nelerin yanından geçiyor?",
+   "Arkadaşınız evin önünde ne yapmalı?"
+  ],
+  "check": [
+   "Dört maddenin hepsi için bir şey yazdım.",
+   "Zaman için in, ab, bis ya da seit kullandım.",
+   "vorbei an + yönelme hâliyle kullanılıyor, entlang ismin arkasında.",
+   "Bir cümlenin sonunda rauf, rein ya da raus kullandım.",
+   "Sıra belli: önce şu, sonra bu."
+  ]
+ },
+ "words": [
+  [
+   "yol (araçların gittiği kısım)",
+   "Yolun üstünde bir ağaç yatıyor."
+  ],
+  [
+   "kaldırım",
+   "Bisikletlerin yeri kaldırım değildir."
+  ],
+  [
+   "viraj",
+   "Virajdan önce yavaşla!"
+  ],
+  [
+   "dönel kavşak",
+   "Dönel kavşakta ikinci çıkıştan çıkın."
+  ],
+  [
+   "araç girişi",
+   "Lütfen araç girişinin önüne park etmeyin."
+  ],
+  [
+   "çıkış (otoyolda, otoparkta)",
+   "Bir sonraki çıkış Bonn-Nord."
+  ],
+  [
+   "geçiş önceliği",
+   "Geçiş önceliği otobüsün."
+  ],
+  [
+   "trafik levhası, trafik işareti",
+   "Bu trafik levhası ne anlama geliyor?"
+  ],
+  [
+   "yaya",
+   "Yayalar için ışık yeşil."
+  ],
+  [
+   "bisikletli",
+   "Dikkat et, bir bisikletli geliyor!"
+  ],
+  [
+   "hız",
+   "Bu hızda bu tehlikeli."
+  ],
+  [
+   "hız, tempo",
+   "Bu tempo benim için fazla yüksek."
+  ],
+  [
+   "yol, güzergâh",
+   "Bu yolu her gün gidiyorum."
+  ],
+  [
+   "uzaklık, mesafe",
+   "Havaalanına uzaklık fazla değil."
+  ],
+  [
+   "trafik cezası, park cezası",
+   "Trafik cezası aldım."
+  ],
+  [
+   "fren",
+   "Frenler çok eski."
+  ],
+  [
+   "fren yapmak",
+   "Çok geç fren yaptı."
+  ],
+  [
+   "korna çalmak",
+   "Adam neden korna çalıyor?"
+  ],
+  [
+   "geri dönmek, U dönüşü yapmak (arabayla)",
+   "Burada geri dönülemez."
+  ],
+  [
+   "(arkasına) dönmek; ters çevirmek",
+   "Arkasına döndü ve güldü."
+  ],
+  [
+   "emniyet kemerini takmak",
+   "Çocukların kemerini taktın mı?"
+  ],
+  [
+   "sollamak",
+   "Hep çok hızlı solluyor."
+  ],
+  [
+   "karşıya geçmek",
+   "Caddeyi trafik ışığının olduğu yerden geçin!"
+  ],
+  [
+   "(arabayla) ezmek",
+   "Bir araba kedisini ezdi."
+  ],
+  [
+   "yaklaşmak",
+   "Tren gara yaklaşıyor."
+  ],
+  [
+   "yolunu kaybetmek (yürürken)",
+   "Ormanda yolumuzu kaybettik."
+  ],
+  [
+   "yola çıkmak, hareket etmek",
+   "Otobüs birazdan kalkıyor."
+  ],
+  [
+   "Was ist los? = ne oldu?; viel los = çok hareketli; Los! = haydi!",
+   "Burası bugün çok hareketli."
+  ],
+  [
+   "durak, duruş",
+   "Bir sonraki durak Köln merkez garı."
+  ],
+  [
+   "bulunmak (bir yerde), resmî",
+   "Tuvaletler bodrum katında."
+  ],
+  [
+   "engellemek, engel olmak",
+   "İnşaat trafiği engelliyor."
+  ],
+  [
+   "itmek",
+   "Köprüde bisikleti yürüyerek itmek gerekiyor."
+  ],
+  [
+   "geri geri, geriye doğru",
+   "Geri geri gitmeyi sevmem."
+  ],
+  [
+   "yukarı doğru",
+   "Buradan sonra hep yukarı çıkılıyor."
+  ],
+  [
+   "aşağı doğru",
+   "Asansör aşağı iniyor."
+  ],
+  [
+   "tam ortasında",
+   "Bebek gecenin ortasında uyandı."
+  ],
+  [
+   "içeride, içi",
+   "Arabanın içi tertemiz."
+  ],
+  [
+   "dışarıda, dışı",
+   "Evin dışı beyaz."
+  ],
+  [
+   "bir uçtan öteki uca, enine",
+   "Şehri bir uçtan öteki uca yürüdük."
+  ],
+  [
+   "birbirinden ayrı, uzak",
+   "Dairelerimiz birbirinden çok uzak."
+  ],
+  [
+   "buraya",
+   "Buraya nasıl geldin?"
+  ]
+ ],
+ "practice": [
+  [
+   "Hangi cevap hangi soruya ait?",
+   "in = şimdiden ileri, seit = hâlâ sürüyor, vor = şimdiden geri, über = -den uzun, bis = son."
+  ],
+  [
+   "Dinleyin. Ne tarafa gitmelisiniz?",
+   "f ile biten rauf yukarı demektir. nach unten için runter, nach draußen için raus denirdi."
+  ],
+  [
+   "Bir yıl önce başladınız ve hâlâ yapıyorsunuz. Hangi cümle doğru?",
+   "Hâlâ sürüyor: seit + yönelme hâli, şimdiki zamanla."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "zwischen … und: bu sürenin bir anında geliyor."
+  ],
+  [
+   "Edatla artikelin kısa biçimini yazın.",
+   "Artikelli bir tarihten önce: bis zu + yönelme hâli, bis zum 15. Mai."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "an … vorbei yönelme hâli alır: die Post, an der Post vorbei."
+  ],
+  [
+   "Artikeli doğru hâlde yazın. (der Block = ev grubu, blok)",
+   "um … herum belirtme hâli alır: den Block."
+  ],
+  [
+   "Her grubun ikinci parçasını bulun.",
+   "an … vorbei, um … herum, von … aus. entlang, belirtme hâlindeki bir isimden sonra gelir."
+  ],
+  [
+   "Ah! Hangi cümle doğru?",
+   "gegen + belirtme hâli. gegenüber karşı tarafta demektir."
+  ],
+  [
+   "Nereli? Eksik kelimeyi yazın.",
+   "in der Schweiz – aus der Schweiz."
+  ],
+  [
+   "Eksik artikeli yazın.",
+   "Wohin? in + belirtme hâli. die USA çoğuldur: in die USA."
+  ],
+  [
+   "Edatla artikelin kısa biçimini yazın.",
+   "bei – von: beim Zahnarzt, vom Zahnarzt."
+  ],
+  [
+   "Büronuzdasınız ve biri kapıyı çalıyor. Ne dersiniz?",
+   "Kişi size doğru ve odanın içine geliyor: her + ein."
+  ],
+  [
+   "Dördüncü katta oturuyorsunuz. Hangi kısa kelime eksik?",
+   "aşağı = runter. Yol, yani die Treppe, önünde bulunur."
+  ],
+  [
+   "Dinleyin. Kişi nereye gitmeli?",
+   "s ile biten raus evden dışarı demektir. rauf yukarı, runter aşağı olurdu."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "überholen ayrılmaz, bu yüzden Perfekt'te ge yoktur."
+  ],
+  [
+   "Perfekt'te söyleyin.",
+   "überqueren ayrılmaz: überquert, haben ile."
+  ],
+  [
+   "Perfekt'te söyleyin.",
+   "weiterfahren ayrılır: weiter + ge + fahren, sein ile."
+  ],
+  [
+   "Telefonda yol tarifi dinliyorsunuz. Nerede dönmeniz gerekiyor?",
+   "Önce eczanenin yanından geçin. Bir sonraki trafik ışığında sola dönersiniz."
+  ],
+  [
+   "Kelimeleri sıraya koyun: ne zaman, nasıl, nereye. „Ich“ ile başlayın.",
+   "Zaman (jeden Tag), şekil (mit dem Rad), yer (zur Arbeit)."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "nicht şeklin önündedir. Fiil 2. konumda kalır."
+  ],
+  [
+   "nicht ile tersini söyleyin.",
+   "das ile kullanılan nesne nicht'ten önce gelir, gesehen sonda kalır."
+  ],
+  [
+   "nicht ile tersini söyleyin.",
+   "nicht yerin önündedir."
+  ],
+  [
+   "Herkesin emniyet kemerini takması gerekiyor. Hangi fiil eksik?",
+   "sich anschnallen, müssen'den sonra mastar sonda."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "Vorfahrt haben = önce geçme hakkı olmak."
+  ],
+  [
+   "Radyoda trafik haberlerini dinliyorsunuz. Sıkışıklığın nedeni ne?",
+   "„ein Laster quer auf der Fahrbahn“: bir kamyon yolu enine kapatmış duruyor."
+  ],
+  [
+   "Jonas'ın kız kardeşi Lena bir mesaj bıraktı. Dinleyin. Arkadaşları ne yapmalı?",
+   "„geht schon rein“: onsuz içeri girin. O daha sonra gelecek."
+  ],
+  [
+   "Önceki derslerle karışık: kelimeleri sıraya koyun. „Obwohl“ ile başlayın: Işık kırmızı olduğu hâlde öylece devam etti.",
+   "obwohl'lu bölüm war ile biter, sonra virgül gelir. Ana cümle fuhr fiiliyle başlar."
+  ],
+  [
+   "Önceki derslerle karışık: weil olmadan söyleyin.",
+   "wegen + tamlayan hâli: ein Stau, eines Staus. Sonra kamen fiili."
+  ],
+  [
+   "Önceki derslerle karışık: fiili doğru biçimde yazın.",
+   "vergessen'den sonra zu + mastar gerekir."
+  ],
+  [
+   "Önceki derslerle karışık: iki cümleyi birleştirin.",
+   "in + yönelme hâli: in der. haben fiili sona gider."
+  ],
+  [
+   "Almanca söyleyin (Sie ile): Cadde boyunca gidin, sonra kilisenin yanından geçin.",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Beş dakika sonra aşağı iniyorum.",
+   ""
+  ]
+ ]
+}

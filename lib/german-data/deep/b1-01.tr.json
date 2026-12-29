@@ -1,0 +1,669 @@
+{
+ "title": "Zamanım olsaydı: dilekler ve öğütler — Wenn ich Zeit hätte: Wünsche und Ratschläge",
+ "intro": "Kibar olmak için zaten **Ich hätte gern …** ve **Könnten Sie …?** diyorsunuz. Aynı biçimler ikinci bir dünyanın kapısını açar: gerçek olmayan şeyler. Hayal kurar, dilek diler, başka bir hayatı düşünür ve bir arkadaşınıza öğüt verirsiniz: **An deiner Stelle würde ich …** Bu biçimin adı **Konjunktiv II**'dir. Ona Goethe ve ÖSD sınavının kişisel e-postasında ve arkadaşlarla her güzel sohbette ihtiyacınız olur.",
+ "goals": [
+  "her şey farklı olsaydı ne yapacağınızı söylemek: **Wenn ich Zeit hätte, …**",
+  "**hätte, wäre, könnte, müsste, dürfte, sollte, wollte** ve **würde** kullanmak",
+  "bir dileği söylemek: **Wenn ich nur mehr Zeit hätte!**",
+  "yumuşaktan güçlüye doğru öğüt vermek",
+  "**hatte** ile **hätte**, **konnte** ile **könnte** arasındaki farkı duymak"
+ ],
+ "dialogue": {
+  "scene": "Diego'nun ev arkadaşı Tim bir karar vermek zorunda. Mutfakta Diego'ya soruyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve ä, ö ve ü'lü fiilleri arayın.",
+  "lines": [
+   "Diego, biraz vaktin var mı? Bir öğüde ihtiyacım var.",
+   "Tabii. Ne oldu?",
+   "Hamburg'da bir firma bana iş teklif etti. Orada çok daha fazla kazanırdım.",
+   "Ama bu harika bir fırsat!",
+   "Evet, ama o zaman taşınmam gerekirdi. Orada arkadaşım olmazdı, annemle babam da çok uzakta olurdu.",
+   "Sık sık evden çalışabilsen nasıl olurdu? O zaman Köln'de kalabilirdin.",
+   "Bu ideal olurdu. Ama mümkün mü, bilmiyorum.",
+   "Senin yerinde olsam sorardım, olur biterdi.",
+   "Haklısın. Keşke birazcık daha cesur olsam!",
+   "Olur da firma hayır derse düşünmeye devam ederiz."
+  ],
+  "checks": [
+   [
+    "Tim işin nesini beğeniyor?",
+    "„Ich würde dort viel mehr verdienen.“",
+    "Oraya taşınmak istemiyor.",
+    "Henüz iş arkadaşlarıyla tanışmadı. Yalnızca orada arkadaşının olmayacağını söylüyor."
+   ],
+   [
+    "Tim için en iyi çözüm ne olurdu?",
+    "Evden çalışmak ve Köln'de kalmak: „Das wäre ideal.“",
+    "Taşınmak onun dileği değil, sorunu.",
+    "Köln'deki başka firmalardan hiç söz etmiyor."
+   ],
+   [
+    "Diego'nun öğüdü ne?",
+    "„An deiner Stelle würde ich einfach fragen.“",
+    "Anne babası yalnızca Tim'in gitmek istememesinin bir nedeni.",
+    "Diego einfach fragen diyor. Beklemekten söz etmiyor."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Gerçek mi, değil mi?",
+   "text": "İki kişiyi karşılaştırın.\n\nAmina pazartesi günü diyor ki: **Wenn ich am Samstag Zeit habe, komme ich.** Henüz bilmiyor. Belki gelir. Koşul **gerçektir**, mümkündür. Bunu A2'den biliyorsunuz.\n\nJonas diyor ki: **Wenn ich am Samstag Zeit hätte, würde ich kommen.** Zamanı olmadığını biliyor. Cumartesi çalışıyor. Yalnızca hayal ediyor: başka bir dünyada zamanı var ve o zaman geliyor. Koşul **gerçek değildir**.\n\nYani fark fiillerdedir: **habe – hätte**, **komme – würde kommen**. Zaman aynıdır, şimdi ya da gelecek. hätte, hatte'ye biraz benzese de burada geçmişle ilgisi yoktur.\n\nBöyle bir cümlede **iki** bölümü de değiştirirsiniz: wenn'li cümleyi ve ana cümleyi.\n\nKüçük bir deneme: içinizden “ama maalesef yok / değil” diye ekleyebiliyor musunuz? Ich hätte gern einen Garten (ama maalesef bahçem yok). O zaman Konjunktiv II gerekir.",
+   "note": "Türkçede de böyle bir fark var: “zamanım olursa gelirim” (mümkün) ve “zamanım olsaydı gelirdim” (gerçek değil). Dikkat: olsaydı'da geçmiş zaman eki vardır, ama hätte burada şimdiyi ya da geleceği anlatır.",
+   "head": [
+    "gerçek: belki olur",
+    "gerçek değil: yalnızca hayal ediyorum"
+   ],
+   "examples": [
+    "Şehirde otursaydım arabam olmazdı.",
+    "Kurs daha ucuz olsaydı ona giderdim.",
+    "Otobüs hemen gelirse saat sekizde orada olurum."
+   ],
+   "checks": [
+    [
+     "Hangi kişinin bahçesi yok?",
+     "hätte bunun gerçek olmadığını gösterir: bu kişinin bahçesi yok.",
+     "Bu her seferinde oluyor: kişinin bahçesi var.",
+     "Burada bahçe var. Yalnızca bazen ıslak."
+    ],
+    [
+     "Konuşan kişi hakkında ne biliyorsunuz?",
+     "habe ve helfe: gerçek bir koşul. Mümkün.",
+     "Bunun için şöyle derdi: Wenn ich frei hätte, würde ich dir helfen.",
+     "Cümle yarınla ilgili."
+    ]
+   ]
+  },
+  {
+   "title": "Biçimler: hätte, wäre, könnte, würde",
+   "text": "İşin çoğunu dört fiil yapar. Onları bütün kişiler için öğrenin:\n\n• **hätte** haben'den gelir: Ich **hätte** gern mehr Zeit.\n• **wäre** sein'dan gelir: Das **wäre** schön.\n• **könnte** können'den gelir: Wir **könnten** ans Meer fahren.\n• **würde + mastar** neredeyse bütün öteki fiiller içindir: Ich **würde** mehr **lesen**. Mastar sondadır.\n\nEkler hatte'den bildiğiniz eklerdir: ich ve er'de **biçim aynıdır**, -t yoktur: ich wäre, er wäre. Konuşma dilinde daha kısa olan **du wärst** ve **ihr wärt**'i de duyarsınız. Bugün bunlar normaldir, daha uzun olan du wärest ise seyrektir.\n\nFiilleri karıştırmayın. **Ich hätte Zeit** deyin, çünkü kalıp Zeit **haben**'dir. **Ich wäre müde** deyin, çünkü kalıp müde **sein**'dır. Kendinize şunu sorun: gerçek dünyada bunu nasıl söylerim? Ich **habe** Zeit – ich **hätte** Zeit. Ich **bin** müde – ich **wäre** müde. Ich **arbeite** weniger – ich **würde** weniger **arbeiten**.",
+   "head": [
+    "kişi",
+    "haben",
+    "sein",
+    "können",
+    "öteki fiiller"
+   ],
+   "examples": [
+    "Bir köpeğin olsa daha sık dışarıda olurdun.",
+    "Daha büyük bir dairede çocukların daha çok yeri olurdu.",
+    "Asansör olmasa büyükannem burada oturamazdı.",
+    "Boş bir gününüz olsa ne yapardınız?"
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun? Gerçek cümleyi düşünün: Ihr seid schneller.",
+     "schnell sein: ihr seid – ihr wärt.",
+     "hättet haben'den gelir, ama kalıp schnell sein'dır.",
+     "würdet için cümlenin sonunda bir mastar gerekir."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "Arzt sein: er ist – er wäre. ich ve er'de biçim aynıdır.",
+     "wärt, ihr'e aittir.",
+     "würde için mastar gerekir, örneğin würde gern Arzt werden."
+    ]
+   ]
+  },
+  {
+   "title": "müsste, dürfte, sollte, wollte",
+   "text": "Öteki kip fiillerinin de kendi biçimleri vardır. Onlarla würde kullanılmaz.\n\nA2'den bildiğiniz geçmiş biçimini alın ve ünlüye bakın:\n\n• Mastarda **ü** ya da **ö** varsa umlaut (ünlünün üstündeki iki nokta) geri gelir: konnte – **könnte**, musste – **müsste**, durfte – **dürfte**.\n• **sollte** ve **wollte**'de umlaut yoktur. Geçmiş ve Konjunktiv II'nin yazılışı da söylenişi de tamamen aynıdır.\n\nUzun zamandır kullandığınız bir biçim daha var: **möchte**, mögen'den gelir.\n\nYani sollte ve wollte'de size yalnızca cümle yardım eder:\n\n• Er **sollte** gestern um acht da sein. = Plan buydu. Geçmiş.\n• Er **sollte** mehr schlafen. = Şimdi için öğüdüm bu.\n\nGerçek olmayan dünyada ne anlama gelirler?\n\n**müsste** = gerekli olurdu: Bei dieser Stelle **müsste** ich nachts arbeiten.\n**dürfte** = izin olurdu: Wenn ich **dürfte**, würde ich hier fotografieren.\n**könnte** = mümkün olurdu ya da biri bunu yapabilirdi.\n\nBurada her şeyi iki ses çifti belirler. **o – ö**: konnte, könnte. **u – ü**: musste, müsste, ayrıca wurde, würde. ö ve ü Türkçede de vardır, söylemesi size zor gelmez. Bu kelimelerde hepsi kısadır.",
+   "head": [
+    "mastar",
+    "geçmiş",
+    "Konjunktiv II"
+   ],
+   "examples": [
+    "Arabamız olsa bu kadar erken kalkmamız gerekmezdi.",
+    "Çocuklara izin verilse bütün gün oynarlardı.",
+    "Yorgun görünüyorsun. Biraz ara versen iyi olur."
+   ],
+   "checks": [
+    [
+     "Dinleyin. Gerçek mi, yoksa yalnızca bir fikir mi?",
+     "Kısa bir o duyuyorsunuz: konnten. Bu geçmiştir ve gerçekten mümkündü.",
+     "Fikir, ö ile, şöyle olurdu: Wir könnten im Garten essen.",
+     "Öğütte sollten duyardınız."
+    ],
+    [
+     "Hangi cümlede sollte bugün için öğüt veriyor?",
+     "Hiçbir kelime geçmişi göstermiyor. Bu bir öğüt.",
+     "gestern bunun geçmiş olduğunu gösteriyor.",
+     "damals bunun geçmiş olduğunu gösteriyor."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "Gerçek değil, bu yüzden ü ile. ich'te -n yoktur.",
+     "musste geçmiştir. Ama kurs var, yani bu hiç gerekli olmadı.",
+     "müssten, wir ve sie'ye aittir."
+    ]
+   ]
+  },
+  {
+   "title": "würde kommen mi, käme mi?",
+   "text": "Fiillerin çoğunda **würde + mastar** kullanırsınız. Bu, konuşmada da sınavda da doğrudur: Ich **würde** gern im Süden **leben**.\n\nBazı yaygın fiillerin bir de kısa biçimi vardır. Präteritum'dan gelir: kam – **käme**, ging – **ginge**, gab – **gäbe**, ließ – **ließe**. a, o ya da u'lu olanlar umlaut alır (wusste – wüsste), ich ve er biçimi -e ile biter. **bräuchte**'de de umlaut vardır, oysa geçmişteki brauchte'de yoktur.\n\nSize bunlardan hangileri gerekir?\n\n• **es gäbe** ve **ich wüsste** konuşurken de sık kullanılır: Wenn es hier einen Park **gäbe**, … Ich **wüsste** gern, wie das geht.\n• **ich bräuchte** (bana … gerekiyordu) çok yaygın ve kibardır: Ich **bräuchte** einen Termin.\n• **käme, ginge, ließe**'yi daha çok okursunuz, ama duyarsınız da: Das **ginge**. = Bu mümkün olurdu.\n\nEmin değilseniz würde + mastar iyi bir seçimdir: wenn er kommen würde.\n\nYalnızca **haben, sein** ve **kip fiillerinde** normal olan kısa biçimdir, özellikle wenn'li cümlede: Wenn ich mehr Zeit **hätte** …, “haben würde” değil. Konuşmada uzun biçimi duyabilirsiniz, ama yazıda iyi durmaz.",
+   "head": [
+    "mastar",
+    "kısa biçim",
+    "würde ile"
+   ],
+   "examples": [
+    "Binada asansör olsa her şeyi taşımamız gerekmezdi.",
+    "Bu konuda ne düşündüğünüzü bilmek isterdim.",
+    "Bize iki sandalye daha gerekiyordu.",
+    "Yedide mi? Evet, olur."
+   ],
+   "checks": [
+    [
+     "Bunu bir kitapta okuyorsunuz. Ne demek?",
+     "käme = würde kommen.",
+     "Bu Perfekt'tir. Präteritum kam olurdu.",
+     "Bu gerçek dünyadır. käme ise gerçek değildir ya da çok temkinli bir sözdür."
+    ],
+    [
+     "Mektupta en iyi biçim hangisi?",
+     "haben'in kendi biçimi vardır: hätte.",
+     "hatte geçmiştir.",
+     "würde'den sonra mastar gerekir; haben için ise hätte kullanırsınız."
+    ]
+   ]
+  },
+  {
+   "title": "Cümleyi kurmak: wenn, dann, falls",
+   "text": "Kelime sırası bildiğiniz sıradır. wenn'li cümlede fiil **sondadır**. Bu cümle başta gelirse ana cümle **fiiliyle** başlar:\n\nWenn ich mehr Geld **hätte**, **würde** ich weniger arbeiten.\n\nVirgülde iki fiil buluşur: hätte, würde. Bu iyi bir işarettir.\n\nVirgülden sonra **dann** koyabilirsiniz. Geri kalanı değiştirmez: Wenn ich mehr Geld hätte, **dann würde** ich weniger arbeiten.\n\nAna cümle başta da gelebilir: Ich würde weniger arbeiten, **wenn** ich mehr Geld hätte.\n\nwenn'li cümlede iki fiil varsa kişiye göre değişen fiil en sondadır: wenn ich länger schlafen **könnte**; wenn er mir helfen **würde**.\n\n**falls**, “olur da … -se” demektir. Kelime sırası aynıdır. Bir şeyin olup olmayacağından emin değilseniz kullanırsınız. Çoğu zaman gerçek bir koşuldur: **Falls** es morgen regnet, bleiben wir zu Hause. Konjunktiv II ile daha az olasıdır: **Falls** du doch Zeit hättest, würde ich mich freuen. falls yalnızca koşullar içindir. “Her seferinde” anlamı için wenn gerekir.",
+   "head": [
+    "1. bölüm",
+    "2. bölüm"
+   ],
+   "examples": [
+    "Kira bu kadar yüksek olmasa burada kalırdık.",
+    "Beni arasan sevinirdim.",
+    "Olur da yarın gelmezsem hâlâ hastayım demektir."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "hätte kendi cümlesinin sonunda, sonra ana cümle würde ile başlıyor.",
+     "wenn'li cümleden sonra hemen fiil gelmeli: würde ich.",
+     "hätte, wenn'li cümlenin sonunda olmalı."
+    ],
+    [
+     "Hangi kelime uygun? Paketin gelip gelmeyeceğini bilmiyorsunuz.",
+     "Belki gelir, belki gelmez: falls.",
+     "ob, fragen ya da wissen gibi fiillerden sonra gelir.",
+     "als, geçmişte bir kez olan şey içindir."
+    ]
+   ]
+  },
+  {
+   "title": "Dilekler: Wenn ich nur …! Hätte ich doch …!",
+   "text": "Bazen yalnızca ilk yarıyı söylersiniz. Geri kalanı sesinizden anlaşılır:\n\n**Wenn ich nur mehr Zeit hätte!** Yeterince zamanım yok ve buna üzülüyorum.\n\nBunu dilek yapan, küçük **nur, doch, bloß** kelimeleridir. Biri gereklidir, yoksa dinleyen ikinci yarıyı bekler. Burada aynı anlama gelirler, bloß biraz daha konuşma dilidir. Bu cümlede genellikle özneden ve mich ya da es gibi kelimelerden sonra bulunurlar.\n\nwenn'siz ikinci bir kalıp vardır. **Fiil başta** bulunur:\n\n**Hätte ich doch mehr Zeit! Wäre ich nur am Meer! Könnte ich bloß besser schlafen!**\n\nİki kalıp da ünlem işaretiyle biter. Sesiniz sonda alçalır; nur ya da doch vurgulu değildir.\n\nÜçüncü yol, bütün olarak öğreneceğiniz bir kalıptır: **Ich wünschte, ich wäre zu Hause.** Ardından Konjunktiv II'li normal bir cümle gelir. Kulağa biraz daha ciddi gelir.\n\nGerçekleşebilecek bir dilek için bunların hepsine gerek yoktur. Ich **möchte** mehr Zeit haben ya da Ich **hätte gern** mehr Zeit yeter. **Traum-** ile de hayalinizdeki şeyi söylersiniz: mein **Traumberuf**, meine **Traumwohnung**.",
+   "note": "nur, doch ya da bloß burada Türkçedeki “keşke” gibidir. Ama “keşke” cümlenin başındadır, bu kelimeler ise ortasındadır.",
+   "head": [
+    "gerçek dünya",
+    "wenn'li dilek",
+    "wenn'siz dilek"
+   ],
+   "examples": [
+    "Keşke hava bu kadar sıcak olmasa!",
+    "Keşke bir balkonumuz olsa!",
+    "Keşke daha uzun kalabilsem."
+   ],
+   "checks": [
+    [
+     "Daireniz fazla karanlık. Hangi dilek doğru?",
+     "Konjunktiv II sonda, nur da bunu dilek yapıyor.",
+     "war dilek değil, geçmiştir.",
+     "wenn ile fiil en sonda olmalı."
+    ],
+    [
+     "Gerçek dünyada ne doğru?",
+     "Dilek, gerçek dünyanın tersini gösterir.",
+     "O zaman kimsenin böyle bir dileğe ihtiyacı olmazdı.",
+     "wäre geçmiş değildir."
+    ]
+   ]
+  },
+  {
+   "title": "Öğüt: yumuşaktan güçlüye",
+   "text": "Bir arkadaşınızın sorunu var. Öğüdünüz ne kadar güçlü olmalı? İşte yumuşaktan güçlüye beş basamak:\n\n1. **Du könntest** … bir olanak gösterir. Karşınızdaki serbesttir: Du könntest mal mit ihr sprechen.\n2. **Wie wäre es, wenn** …? soru biçiminde bir öneridir. Fiil sondadır: Wie wäre es, wenn du einen Kurs **machen würdest**? Konuşmada normal şimdiki zamanı da duyarsınız: wenn du einen Kurs machst.\n3. **An deiner Stelle würde ich** … sizin ne yapacağınızı söyler. Bu cana yakındır ve çok yaygındır. Sie ile: **An Ihrer Stelle** würde ich … Aynı düşünce: **Wenn ich du wäre**, …\n4. **Du solltest** … bir şeyin o kişi için doğru ve iyi olacağını söyler. Burada “du sollst” demeyin: o, bunu başka birinin istediği anlamına gelir.\n5. **Du musst** … artık öğüt değildir. Yalnızca bir şey gerçekten gerekliyse kullanın: Du musst zum Arzt!\n\n**an deiner Stelle**'den sonra hemen ana cümlenin fiili gelir: An deiner Stelle **würde ich** warten. Küçük kelimelere dikkat edin: Such **dir** einen Arzt! cümlesi An deiner Stelle würde ich **mir** einen Arzt suchen olur, çünkü özne artık ich'tir.\n\nÖnce karşınızdakini anladığınızı göstermeniz hoşa gider: Das kann ich gut verstehen. Öğüt bundan sonra gelir.",
+   "head": [
+    "öğüt",
+    "ne kadar güçlü?"
+   ],
+   "tableCells": [
+    null,
+    [
+     "bir olanak",
+     "dostça bir öneri",
+     "ben olsam ne yapardım",
+     "açık bir öğüt",
+     "gerekli"
+    ]
+   ],
+   "examples": [
+    "Sizin yerinizde olsam bunu yazılı yapardım.",
+    "Haftada bir kez buluşsak nasıl olur?",
+    "Yeniden daha çok spor yapsan iyi olur."
+   ],
+   "checks": [
+    [
+     "„Ich finde keine Freunde in der neuen Stadt.“ Hangi cevap dostça bir öğüt?",
+     "könntest gelecek için bir olanak gösterir.",
+     "konntest geçmiştir: mümkündü.",
+     "musstest geçmiştir: gerekliydi."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "an deiner Stelle 1. konumdur, sonra fiil, sonra ich.",
+     "Fiil 2. konumda olmalı.",
+     "Kendiniz ne yapardınız, onu söylüyorsunuz; bu yüzden özne ich'tir."
+    ]
+   ]
+  },
+  {
+   "title": "Tanımak için: so tun, als ob",
+   "text": "Hikâyelerde ve konuşmalarda bir kullanımla daha karşılaşırsınız: **Er tut so, als ob er alles wüsste.** Her şeyi biliyormuş gibi davranıyor. Ama bilmiyor. **als ob**'dan sonraki bölüm gerçek değildir, bu yüzden Konjunktiv II'dedir ve fiil sondadır.\n\nŞimdi bunu yalnızca anlamanız yeter. Kurmayı B2'de öğrenirsiniz. En yaygın başlangıçlar **Er tut so, als ob** … ve **Es sieht so aus, als ob** …'dur. Konuşurken birçok kişi als ob'dan sonra normal şimdiki zamanı kullanır.\n\n**Öğüt veren bir e-postayı göndermeden önce** üç şeyi kontrol edin:\n\n1. Asıl fiil **haben** ya da **sein** mı? O zaman hätte ya da wäre, würde değil.\n2. **ä, ö, ü**'nün noktaları var mı? Noktasız hatte, konnte ve musste geçmiştir.\n3. Neden belli mi? İyi bir öğüdün “çünkü”sü vardır: An deiner Stelle würde ich nicht sofort kündigen, **weil** du dann kein Gehalt hättest.\n\nGoethe ve ÖSD sınavında ilk yazma görevinde çoğu zaman bir arkadaşınıza yazarsınız. Bir şey anlatır, bir neden söyler ve bir öneride bulunursunuz. Öneride bu dersin biçimleri doğal durur.",
+   "head": [
+    "duyduğunuz ya da okuduğunuz",
+    "gerçek dünya"
+   ],
+   "tableCells": [
+    null,
+    [
+     "O uyanık.",
+     "O beni tanıyor.",
+     "Sen zengin değilsin."
+    ]
+   ],
+   "examples": [
+    "Zamanı yokmuş gibi yapıyor.",
+    "Bunu bilmiyormuş gibi yapma!"
+   ],
+   "checks": [
+    [
+     "Ne doğru?",
+     "Yalnızca hastaymış gibi davranıyor.",
+     "als ob … wäre bunun gerçek olmadığını gösterir.",
+     "wäre geçmiş değildir."
+    ],
+    [
+     "Dinleyin. Konuşan kişinin balkonu var mı?",
+     "„Auf meinem Balkon“: balkon gerçek. Yalnızca çiçekler bir dilek.",
+     "Dilek balkonla değil, çiçeklerle ilgili.",
+     "„meinem Balkon“ bunu açıkça söylüyor."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Marta bir forumda öğüt istiyor. Cevapları okuyun. Kim ne diyor? Goethe ve ÖSD sınavında da (okuma, 4. bölüm) farklı insanların düşüncelerini karşılaştırırsınız.",
+   "checks": [
+    [
+     "Kim, Marta'nın önce şimdiki yerinde bir çözüm araması gerektiğini düşünüyor?",
+     "Şefiyle konuşmasını öneriyor. Belki işi daha ilginç hâle gelir.",
+     "O, yeni işi denerdi.",
+     "O yalnızca birlikte taşınmayı düşünüyor."
+    ],
+    [
+     "Elena onu neden uyarıyor?",
+     "„am Ende waren wir kein Paar mehr“",
+     "İşin harika olduğunu söylüyor.",
+     "Çok trene binmiş, ama paradan hiç söz etmiyor."
+    ],
+    [
+     "Karim risk hakkında ne diyor?",
+     "„Falls es dir dort nicht gefällt, kannst du immer noch zurückkommen.“",
+     "Karim arkadaşlardan söz etmiyor.",
+     "Böyle bir fırsatın seyrek geldiğini söylüyor, ama başka iş olmadığını söylemiyor."
+    ]
+   ]
+  },
+  {
+   "task": "Bir şehir dergisinden hafif bir metin. (die Umfrage = anket, das Los = piyango bileti) Okuyun ve düşünün: kim yalnızca hayal kuruyor, kimin gerçek bir planı var?",
+   "checks": [
+    [
+     "Herr Albrecht neden çalışmaya devam ederdi?",
+     "Onlar olmadan çabucak sıkılırdı.",
+     "Hayalinde bir milyonu var.",
+     "Daha az çalışmak isterdi, yani karar vermekte serbest."
+    ],
+    [
+     "Frau Peters ile ilgili hangi cümle doğru?",
+     "„Wenn ich jeden Monat zehn Euro spare, habe ich …“: Konjunktiv II yok, bu gerçek bir plan.",
+     "O oynamıyor.",
+     "O oynamıyor. Her ay biraz para biriktiriyor."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Asansörsüz bir binanın beşinci katında oturuyorlar. Yusuf onlara bir ev alırdı.",
+     "würde … kaufen bunun yalnızca bir hayal olduğunu gösteriyor."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Noktasız hâli geçmiştir. Gerçek olmayan dünya için hätte gerekir.",
+  "wenn'li cümleden sonra ana cümlede önce fiil gelir.",
+  "Kalıp müde sein'dır: ich bin – ich wäre. würde için mastar gerekir.",
+  "Kip fiillerinin kendi biçimi vardır. Öğüt du solltest ile verilir.",
+  "an deiner Stelle 1. konumu doldurur, bu yüzden ardından fiil gelir.",
+  "ich ve er'de biçim aynıdır, -t yoktur.",
+  "wenn'li cümlede kişiye göre değişen fiil en sondadır."
+ ],
+ "cloze": {
+  "task": "Arkadaşınız Olga çok stresli ve sizden yardım istedi. Cevap için doğru kelimeleri seçin.",
+  "why": [
+   "Kalıp an deiner Stelle'dir. deiner'den sonra die'li bir kelime gerekir ve bu anlam yalnızca Stelle'de vardır.",
+   "Gerçek değil: ich bin nicht du. sein için wäre gerekir.",
+   "würde'den sonra mastar sonda gelir.",
+   "Özne du: du solltest.",
+   "Kalıp şöyledir: Wie wäre es, wenn …?",
+   "Olur da yalnız gitmek istemezse: falls.",
+   "Zeit haben: ich hätte Zeit. würde için burada mastar yok, hatte ise geçmiştir."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce siz: bu cümleleri sesli olarak ya da kâğıtta tamamlayın. Sonra örnek cevaba bakın.",
+  "startsText": [
+   "Bir ay iznim olsa ailemi ziyaret ederdim.",
+   "Keşke daha iyi uyuyabilsem!",
+   "Biraz daha sabırlı olmak isterdim.",
+   "İşim bu kadar uzakta olmasa hayatım daha kolay olurdu.",
+   "Senin yerinde olsam daha erken yatardım."
+  ],
+  "task": "Arkadaşınız Milan yazıyor: „Ich habe eine Stelle in einer anderen Stadt bekommen. Soll ich umziehen? Ich weiß es einfach nicht.“ Ona cevap verin (60-90 kelime).",
+  "points": [
+   "Onu anladığınızı gösterin.",
+   "Taşınmanın neyi iyi, neyi zor olurdu, söyleyin.",
+   "Ona bir öğüt verin ve nedenini söyleyin.",
+   "Bu konuda ne zaman konuşabileceğinizi önerin."
+  ],
+  "check": [
+   "Dört maddenin hepsi için bir şey yazdım.",
+   "Konjunktiv II'yi en az dört kez kullandım.",
+   "hätte, wäre, könnte ve müsste'nin noktaları var.",
+   "haben, sein ya da bir kip fiiliyle birlikte würde yok.",
+   "weil ya da denn'li bir neden var."
+  ]
+ },
+ "words": [
+  [
+   "-se, olur da … -se",
+   "Soruların olursa bana yaz."
+  ],
+  [
+   "öğüt",
+   "Bu iyi bir öğüttü."
+  ],
+  [
+   "senin yerinde (olsam)",
+   "Senin yerinde olsam hiçbir şey söylemezdim."
+  ],
+  [
+   "düşünmek, düşünüp taşınmak",
+   "Hâlâ düşünüyorum."
+  ],
+  [
+   "karar vermek",
+   "Bir ev kiralamaya karar verdik."
+  ],
+  [
+   "kararlı",
+   "Doktor olmaya kesin kararlı."
+  ],
+  [
+   "fırsat, şans",
+   "Şansın yüksek."
+  ],
+  [
+   "risk",
+   "Risk benim için fazla büyük."
+  ],
+  [
+   "cesaret",
+   "Yüksek sesle konuşmaya cesaretim yok."
+  ],
+  [
+   "cesur",
+   "Çok cesurca davrandın."
+  ],
+  [
+   "gerçeklik (in Wirklichkeit = aslında)",
+   "Aslında oldukça iyi biri."
+  ],
+  [
+   "gerçekçi",
+   "Planın gerçekçi."
+  ],
+  [
+   "düşünce, tasavvur; gösteri",
+   "Hayattan beklentilerim farklı."
+  ],
+  [
+   "ideal",
+   "Daire bizim için ideal."
+  ],
+  [
+   "iyimser",
+   "Sorunlara rağmen iyimser kalıyor."
+  ],
+  [
+   "umut",
+   "Umudunu yitirme!"
+  ],
+  [
+   "pes etmek, vazgeçmek",
+   "O hiçbir zaman pes etmez."
+  ],
+  [
+   "yerine getirmek, gerçekleştirmek",
+   "Bir hayalini gerçekleştirdi."
+  ],
+  [
+   "çılgın, deli",
+   "Bu çılgınca bir fikir!"
+  ],
+  [
+   "lotoda kazanmak",
+   "Dayım bir keresinde lotoda 50 avro kazandı."
+  ],
+  [
+   "bahse girmek",
+   "Bahse girerim, geç kalacak."
+  ],
+  [
+   "keyif, ruh hâli",
+   "Neden bu kadar keyifsizsin?"
+  ],
+  [
+   "hoş, rahat",
+   "Su hoş bir sıcaklıkta."
+  ],
+  [
+   "utandırıcı, mahcup edici",
+   "Bundan çok utanıyorum."
+  ],
+  [
+   "kibar",
+   "Kibarca hayır dedi."
+  ],
+  [
+   "mizah duygusu",
+   "Şefim çok esprilidir."
+  ],
+  [
+   "can sıkıntısı",
+   "Can sıkıntısından bodrumu topladı."
+  ],
+  [
+   "tembellik etmek, keyif yapmak",
+   "Pazar günü yalnızca tembellik etmek istiyoruz."
+  ],
+  [
+   "geçirmek (zaman)",
+   "Tatilinizi nerede geçiriyorsunuz?"
+  ],
+  [
+   "dinlenmek; iyileşmek",
+   "Tatilde iyi dinlendin mi?"
+  ],
+  [
+   "dinlenme",
+   "Sınavdan sonra dinlenmeye ihtiyacım var."
+  ],
+  [
+   "rahatlatıcı",
+   "Sıcak bir banyo rahatlatıcıdır."
+  ],
+  [
+   "eğlenmek",
+   "Partide herkes eğlendi."
+  ],
+  [
+   "susmak, bir şey söylememek",
+   "Herkes susup bekledi."
+  ],
+  [
+   "övmek",
+   "Şef onu sık sık över."
+  ],
+  [
+   "anlayış",
+   "Anlayışınız için teşekkürler!"
+  ],
+  [
+   "tahmin etmek; değer vermek",
+   "50 avro tutacağını tahmin ediyorum."
+  ]
+ ],
+ "practice": [
+  [
+   "Konuşanlardan hangisinin arabası yok?",
+   "hätte ve würde bunun gerçek olmadığını gösterir."
+  ],
+  [
+   "Dinleyin. Ne doğru?",
+   "ä duyuyorsunuz: hätten gern bir dilektir. hatten geçmiş olurdu."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "am Meer sein: ich bin – ich wäre. würde için mastar gerekir."
+  ],
+  [
+   "Hangi biçim hangi kişiye ait?",
+   "ich'te -e, du'da -st, wir'de -en, ihr'de -t vardır."
+  ],
+  [
+   "Fiili Konjunktiv II'de yazın.",
+   "wir haben – wir hätten."
+  ],
+  [
+   "Fiili Konjunktiv II'de yazın.",
+   "der Weg ist – der Weg wäre."
+  ],
+  [
+   "Fiili Konjunktiv II'de yazın.",
+   "ich bin – ich wäre."
+  ],
+  [
+   "Bunu yalnızca hayal ediyorsunuz. Fiili Konjunktiv II'de yazın.",
+   "du musst – du müsstest, ü ile."
+  ],
+  [
+   "Dinleyin. Konuşan kişi ne demek istiyor?",
+   "ö duyuyorsunuz: könnten. konnten geçmiş olurdu."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "wissen: ich wüsste, ü ile."
+  ],
+  [
+   "İki yarıyı eşleştirin.",
+   "İki yarı da aynı dünyada kalır: wäre – würde, regnet – bleiben. falls'tan sonra bir rica gelebilir."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "falls, wenn gibi kullanılır: fiil sondadır."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Wenn“ ile başlayın: Hava daha iyi olsa dışarıda yemek yiyebilirdik.",
+   "İlk bölümün sonunda wäre, sonra virgül, sonra könnten."
+  ],
+  [
+   "Kısa biçimi yazın.",
+   "es gibt – es gäbe."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Gerçek değil, bu yüzden ö ile könnte; o da sondadır."
+  ],
+  [
+   "Neyin farklı olacağını söyleyin.",
+   "habe – hätte, fahre – würde fahren. Anlam tersine döner, bu yüzden nicht eklenir."
+  ],
+  [
+   "wenn ve nur ile bir dilek söyleyin.",
+   "Dilek tersini gösterir: einen Balkon. hätte en sondadır."
+  ],
+  [
+   "wenn'siz bir dilek söyleyin. doch kullanın.",
+   "Fiil başta, sonra özne, sonra doch."
+  ],
+  [
+   "Dinleyin. Bugün ne doğru?",
+   "„Heute wäre das nichts mehr für mich“: büro artık onun gerçeği değil. Bugün bütün gün dışarıda."
+  ],
+  [
+   "Hangi cümle şimdi için bir öğüt?",
+   "İkinci cümlede gestern geçmişi gösteriyor. Üçüncüsü birinin ne istediğini anlatıyor."
+  ],
+  [
+   "Aynı öğüdü dostça verin.",
+   "Özne artık ich, bu yüzden dir, mir olur. Mastar sondadır."
+  ],
+  [
+   "Öneriyi „Wie wäre es, wenn …?“ ile söyleyin.",
+   "wenn'li cümle: kişiye göre değişen fiil en sondadır."
+  ],
+  [
+   "Kelimeleri sıraya koyun: Benim yerimde olsan ne yapardın?",
+   "Soru kelimesi, würdest, özne, kalıp, mastar."
+  ],
+  [
+   "Mesajı dinleyin. Iryna, Priya ile birlikte ne yapmak istiyor?",
+   "Perşembe değil, salı vakti var. Kahve yalnızca bir öğüt: saat dörtten sonra içmemek."
+  ],
+  [
+   "Dinleyin. Kocası hakkında ne doğru?",
+   "als ob … könnte: bu gerçek değil."
+  ],
+  [
+   "Önceki derslerle karışık: gerçek mi, değil mi? Fiili yazın.",
+   "Geçmişte gerçekten böyleydi: hatte, noktasız."
+  ],
+  [
+   "Önceki derslerle karışık: obwohl olmadan söyleyin.",
+   "trotz + tamlayan hâli: des großen Risikos. Sonra fiil."
+  ],
+  [
+   "Önceki derslerle karışık: fiili doğru biçimde yazın.",
+   "„den Mut haben“dan sonra zu gerekir. anrufen ayrılır: anzurufen."
+  ],
+  [
+   "Önceki derslerle karışık: kelimeleri sıraya koyun. „Das ist“ ile başlayın: Bu, beklediğim fırsat.",
+   "warten auf: edat, ilgi zamirinin önünde bulunur."
+  ],
+  [
+   "Önceki derslerle karışık: hatte mi, hätte mi?",
+   "Bu, karar vermeden önce gerçekten oldu: hatte überlegt."
+  ],
+  [
+   "Almanca söyleyin: Daha çok zamanım olsa daha sık okurdum.",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Senin yerinde olsam onunla (bir kadın) konuşurdum.",
+   ""
+  ]
+ ]
+}
