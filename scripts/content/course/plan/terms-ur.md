@@ -57,3 +57,17 @@ Urdu vocabulary, not Hindi in Arabic letters. Give the German term in brackets t
 10. False notes ("اردو میں چاہیے = sollen", "اردو جملے میں فاعل نہیں"): compare only what is true for Urdu, for example "میں نے کھایا" but "میں گیا" = haben / sein.
 
 ## New in A2 (append only, one line per term)
+| present tense (Präsens) | حال کا صیغہ (Präsens) | |
+| Azubi | Azubi (کام سیکھنے والا)، پیشہ ورانہ تربیت لینے والا | |
+| Perfekt | Perfekt (ماضی) | |
+| participle (Partizip II) | Partizip (فعل کی تیسری شکل) | |
+| regular / irregular verb | باقاعدہ فعل / بے قاعدہ فعل | |
+| auxiliary verb haben/sein | معاون فعل | |
+| main clause | اصل جملہ (Hauptsatz) | |
+| simple past (Präteritum) | سادہ ماضی (Präteritum) | |
+| Note (school), Zeugnis | گریڈ، رزلٹ کارڈ | |
+| preposition (Präposition) | حرفِ جار (Präposition) | |
+| subordinate clause (Nebensatz) | ضمنی جملہ (Nebensatz) | |
+| passive (Passiv) | مجہول (Passiv) | |
+| Kaltmiete, Warmmiete | کرایہ اضافی خرچوں کے بغیر / سمیت (German word in brackets) | |
+| Besichtigung | فلیٹ دیکھنا، فلیٹ دیکھنے کی ملاقات | |
