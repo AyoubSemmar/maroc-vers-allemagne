@@ -1,0 +1,714 @@
+{
+ "title": "Kip fiilleriyle edilgen biçim — Das muss gemacht werden: Passiv mit Modalverben",
+ "intro": "“Formun doldurulması gerekiyor.” “Bu kapı açılmamalıdır.” “Fatura internetten ödenebilir.” Kurallar ve talimatlar çoğu zaman bir kişi söylemez, çünkü herkes için geçerlidir. Almancada bunun için bir kip fiili (Modalverb) edilgen biçimle birlikte kullanılır: **muss ausgefüllt werden**. Bunu apartman kurallarında, kullanma kılavuzlarında, iş yerindeki duyurularda ve mektuplarda görürsünüz. Bu derste bu tür metinleri hızlı okumayı ve kendiniz yazmayı öğreniyorsunuz.",
+ "goals": [
+  "neyin yapılması gerektiğini, neye izin olduğunu ya da neyin mümkün olduğunu söylemek: **muss gereinigt werden**",
+  "**darf nicht** (yasak) ile **muss nicht** (gerekli değil) arasını ayırmak",
+  "geçmişte neyin yapılması gerektiğini söylemek: **musste repariert werden**",
+  "**man**'lı bir kuralı edilgen biçime çevirmek ve geri çevirmek",
+  "kısa bir kullanma kılavuzunu ve apartman kurallarını anlamak"
+ ],
+ "dialogue": {
+  "scene": "Diego'nun meslek eğitimi yaptığı restoranda yeni bir kahve makinesi var. İş arkadaşı Nadja ona makineyi anlatıyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve üç fiil parçası olan cümleleri arayın, örneğin **muss … ausgeschaltet werden**.",
+  "lines": [
+   "Diego, biraz vaktin var mı? Sana yeni kahve makinesini göstereyim.",
+   "Seve seve. Önce bütün kılavuzu okumam gerekiyor mu?",
+   "Hayır, yalnızca ilk sayfayı. En önemlisi: Makinenin her akşam temizlenmesi gerekiyor.",
+   "Peki bu bir gün unutulursa ne olur?",
+   "O zaman ertesi sabah kötü kokar. Ama dikkat: Temizlemeden önce kapatılması gerekiyor!",
+   "Bütün parçalar bulaşık makinesine konabilir mi?",
+   "Hayır, siyahlar yalnızca elde yıkanabilir, yoksa zarar görürler.",
+   "Peki bir şey çalışmazsa ne yapayım?",
+   "O zaman lütfen üreticiyi ara. Onu kendin açman yasak. Dün bir kez tamir edilmesi gerekti bile.",
+   "Tamam. O zaman şimdi ikimize birer kahve yapayım. Bunun da çalışılması gerekiyor!"
+  ],
+  "checks": [
+   [
+    "Her akşam ne yapılması gerekiyor?",
+    "„Die Maschine muss jeden Abend gereinigt werden.“",
+    "Diego'nun onu kendisi açması yasak.",
+    "Üreticiyi yalnızca bir şey çalışmazsa arıyor."
+   ],
+   [
+    "Diego'nun siyah parçaları ne yapması gerekiyor?",
+    "Onlar yalnızca elde yıkanabilir.",
+    "Nadja yeni parçalardan söz etmiyor.",
+    "Bulaşık makinesi onlara zarar verir."
+   ],
+   [
+    "Dün ne oldu?",
+    "„Gestern musste sie schon einmal repariert werden.“",
+    "Yalnızca makinenin yeni olduğunu söylüyor. Dün ise tamir edildi.",
+    "Makineyi ilk kez şimdi görüyor."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Üç fiil parçası: muss … gereinigt werden",
+   "text": "Edilgen biçimi biliyorsunuz: Die Maschine **wird gereinigt**. Kip fiillerini de biliyorsunuz: Du **musst** die Maschine reinigen. Şimdi ikisini birleştiriyorsunuz:\n\nDie Maschine **muss** jeden Abend **gereinigt werden**.\n\nÜç parça var ve her birinin sabit bir yeri var:\n\n1. **Kip fiili** 2. konumda durur (evet/hayır sorusunda başta) ve özneye göre değişir: die Maschine **muss**, die Teile **müssen**.\n2. **Ortaç** (Partizip II) sona yakın durur: gereinigt.\n3. **werden** son kelimedir. Burada mastardır, bu yüzden hiç değişmez.\n\nEtken biçimle karşılaştırın: Man muss die Maschine **reinigen**. Edilgende reinigen mastarı **gereinigt werden** olur.\n\nİki hata çok sık yapılır. Bazıları werden'i unutur: „Die Tür muss geöffnet“ bitmemiş bir cümledir. Bazıları da werden'i ortaçtan önce koyar: „muss werden geöffnet“. Sonda sıra her zaman ortaç + werden'dir: muss geöffnet **werden**.",
+   "note": "Türkçede bütün bu parçalar tek bir kelimeye sığar: temizle-n-meli. Almancada aynı şey üç kelimedir: muss (-meli) … gereinigt werden (temizlenmek).",
+   "head": [
+    "etken, man ile",
+    "edilgen"
+   ],
+   "examples": [
+    "Başvurunun en geç cuma günü verilmesi gerekiyor.",
+    "Fatura internetten de ödenebilir.",
+    "Bu haplar bol suyla alınmalıdır.",
+    "Ayakkabılar değiştirilebilir mi?"
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "Kip fiili 2. konumda, sonda da ortaç + werden.",
+     "Sonda werden eksik.",
+     "Ortaç werden'den önce durur."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "die Fenster çoğuldur, kip fiili de özneye bakar.",
+     "muss tek bir şey içindir, ama die Fenster çoğuldur.",
+     "musst, du'ya aittir."
+    ],
+    [
+     "Hangi parça eksik?",
+     "werden'den önce ortaç gerekir: kopiert werden.",
+     "kopieren mastardır. Etken biçimde doğru olurdu: Man kann den Vertrag kopieren.",
+     "kopierte Präteritum biçimidir."
+    ]
+   ]
+  },
+  {
+   "title": "Hangi kip fiili? Zorunluluk, izin, öğüt",
+   "text": "Cümlenin anlamını kip fiili belirler. Kurallara tek tek bakın: Bu bir zorunluluk mu? Bir izin mi? Yoksa yalnızca bir öğüt mü?\n\nİki çift önemlidir, çünkü yanlış seçimin sonuçları olur:\n\n• **darf nicht** = yasaktır. Das Fleisch **darf nicht** roh gegessen werden.\n• **muss nicht** = gerekli değildir, ama yapabilirsiniz. Der Apfel **muss nicht** geschält werden. İsterseniz soyabilirsiniz.\n\nve\n\n• **soll** = bunu biri istiyor: patron, doktor, kılavuz. Die Rechnung **soll** heute noch geschrieben werden.\n• **sollte** = öğüt. İyi olur, ama sizi kimse zorlamaz. Die Fenster **sollten** jeden Tag kurz geöffnet werden.\n\n**könnte** çekingen bir fikir ya da öneridir: Der Tisch **könnte** ans Fenster gestellt werden.\n\nResmî metinlerde çoğu zaman isimleri görürsünüz: **die Pflicht** (zorundasınız), **das Verbot** (yasaktır), **die Vorschrift** (uyulması gereken kural). Sie sind **verpflichtet**, … zu … demek, bunu yapmak zorundasınız demektir.",
+   "note": "Türkçedeki “-memeli” (açılmamalı) çoğu zaman yasak anlamına gelir: Almancası **darf nicht**. **muss nicht** ise “-mesi gerekmiyor” demektir. „muss nicht geöffnet werden“ = açılması gerekmiyor.",
+   "head": [
+    "kip fiili",
+    "örnek"
+   ],
+   "tableCells": [
+    [
+     "(mümkün)",
+     "(izin var)",
+     "(yasak)",
+     "(gerekli)",
+     "(gerekli değil)",
+     "(biri istiyor, bir plan var)",
+     "(öğüt)",
+     "(öneri)"
+    ],
+    null
+   ],
+   "examples": [
+    "Burada yalnızca kartla ödeme yapılabilir.",
+    "Küçük çocuklar yalnız bırakılmasa iyi olur.",
+    "Hediyenin paketlenmesi gerekmiyor.",
+    "Bu kurala uymak zorundasınız."
+   ],
+   "checks": [
+    [
+     "Halı zaten temiz. Onu bir daha temizleyebilirsiniz, ama gerekli değil. Ne dersiniz?",
+     "Gerekli değil = muss nicht.",
+     "darf nicht, yasak olduğu anlamına gelir.",
+     "nicht olmadan bu bir zorunluluktur."
+    ],
+    [
+     "İlacın üstündeki cümle ne demek?",
+     "darf nicht = yasak.",
+     "Bu yalnızca gerekli olmadığı anlamına gelirdi.",
+     "Bu, ilacın nasıl alınacağıyla ilgili bir öğüt olurdu."
+    ],
+    [
+     "Dinleyin. Zorunluluk mu, öğüt mü, izin mi?",
+     "sollte duyuyorsunuz: iyi olur, ama sizi kimse zorlamaz.",
+     "Zorunluluk için muss duyardınız.",
+     "İzin için darf ya da kann duyardınız."
+    ]
+   ]
+  },
+  {
+   "title": "İki parçalı fiiller ve öznesiz cümleler",
+   "text": "ausschalten, abholen ya da aufladen gibi **iki parçalı fiiller** burada bitişik kalır. ge'si ortada olan normal ortacı alırsınız, sonra werden gelir: Das Gerät muss **ausgeschaltet werden**. Das Handy muss **aufgeladen werden**.\n\nbe-, ver-, ent-, er- ile başlayan fiiller ge- almaz: Der Müll muss **entsorgt werden**. Die Regeln müssen **beachtet werden**.\n\n**Öznesiz cümleler** de olur, edilgen biçim dersindeki gibi. O zaman kip fiili er, sie, es biçiminde durur:\n\n• Man darf hier nicht rauchen. → Hier **darf** nicht **geraucht werden**.\n• Man muss den Gästen helfen. → Den Gästen **muss** **geholfen werden**.\n\nden Gästen çoğuldur, ama özne değil, yönelme hâlidir (Dativ). Bu yüzden müssen değil, muss denir.\n\n**nicht** nerede durur? Normalde ortacın hemen önünde: Die Tür darf **nicht** geöffnet werden. Bir yeri, bir zamanı ya da bir şekli olumsuz yapıyorsanız o bölümün önünde durur: Die Tür darf nicht **am Abend** geöffnet werden, ama am Morgen olabilir.",
+   "head": [
+    "fiil",
+    "örnek"
+   ],
+   "examples": [
+    "Pil ilk kullanımdan önce şarj edilmelidir.",
+    "Hastanede telefonla yüksek sesle konuşmak yasaktır.",
+    "Komşuya hemen yardım edilmesi gerekiyor.",
+    "Eski ilaçların doğru şekilde atılması gerekiyor."
+   ],
+   "checks": [
+    [
+     "Hangi biçim doğru?",
+     "ein + ge + schaltet: ge ortada durur.",
+     "ge hiçbir zaman ein'dan önce durmaz.",
+     "einschalten mastardır. werden'den önce ortaç gerekir."
+    ],
+    [
+     "Man muss dem Kunden antworten. Hangi edilgen cümle doğru?",
+     "antworten yönelme hâli ister ve yönelme hâli kalır.",
+     "der Kunde yalın hâldir. antworten yönelme hâli ister.",
+     "werden'den önce ortaç gerekir: geantwortet."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "den Patienten yönelme hâlidir, yani özne yok: muss.",
+     "den Patienten çoğuldur, ama özne değildir.",
+     "müsst, ihr'e aittir."
+    ]
+   ]
+  },
+  {
+   "title": "Tamir edilmesi gerekti: geçmiş",
+   "text": "Geçmiş için yalnızca kip fiilini değiştirirsiniz. Geri kalan her şey aynı kalır:\n\n• bugün: Das Gerät **muss** repariert werden.\n• dün: Das Gerät **musste** repariert werden.\n\nBu biçimleri zaten biliyorsunuz: **musste, konnte, durfte, sollte, wollte**, umlaut (ünlünün üstündeki iki nokta) olmadan. Çoğulda: musst**en**, konnt**en**, durft**en**.\n\nBu kısa geçmiş biçimi normal olanıdır, konuşurken de. Sonunda üç fiil biçimi olan bir Perfekt de vardır. Ona ihtiyacınız yok: musste ya da konnte kullanın.\n\n**Umlauta dikkat ederek dinleyin.** Anlamı tamamen değiştirir:\n\n• Der Schrank **konnte** repariert werden. Mümkün oldu, şimdi yeniden sağlam.\n• Der Schrank **könnte** repariert werden. Bu yalnızca bir fikir. Henüz kimse yapmadı.\n\n**sollte** iki şey için de aynı biçimdedir. Hangisi olduğunu yalnızca cümle gösterir: Das Haus **sollte** 2020 verkauft werden (bir plan vardı). Das Haus **sollte** bald verkauft werden (öğüt).",
+   "note": "Türkçede de benzer: “tamir edilebildi” (konnte) oldu demektir, “tamir edilebilir, edilebilirdi” (könnte) ise yalnızca bir olasılıktır.",
+   "head": [
+    "şimdi",
+    "geçmişte"
+   ],
+   "examples": [
+    "Fırtına yüzünden bütün uçuşların iptal edilmesi gerekti.",
+    "Sorun çabuk çözülebildi.",
+    "Eskiden burada daha hızlı gitmeye izin vardı.",
+    "Trene artık yetişilemedi."
+   ],
+   "checks": [
+    [
+     "Dün asansör bozuktu. Hangi cümle doğru?",
+     "Yalnızca kip fiili geçmişe girer: mussten. werden kalır.",
+     "Geçmişe werden değil, kip fiili girer.",
+     "werden burada mastardır ve hiçbir zaman wurden olmaz."
+    ],
+    [
+     "Dinleyin. Bisiklet ne durumda?",
+     "Umlautsuz konnte duyuyorsunuz: mümkün oldu ve biri yaptı.",
+     "Bunun için könnte duyardınız: yalnızca bir fikir.",
+     "Cümle satmakla değil, tamir etmekle ilgili."
+    ]
+   ]
+  },
+  {
+   "title": "Yan cümlenin sonunda: getrennt werden muss",
+   "text": "weil, dass, wenn, ob, damit, obwohl'dan ve ilgi zamirlerinden sonra fiil sona gider. Hangi fiil? 2. konumdaki, yani **kip fiili**. Böylece artık sonda üç fiil parçası vardır:\n\nDer Müll **muss** getrennt werden. → …, weil der Müll **getrennt werden muss**.\n\nSıra şöyledir: **ortaç – werden – kip fiili**. Uzun gelir, ama yalnızca eski sona bir kelime eklenmiştir.\n\nŞu cümlelerin hepsinde aynı şey olur:\n\n• …, dass hier nicht **geraucht werden darf**.\n• …, ob der Termin **verschoben werden kann**.\n• die Teile, die **ersetzt werden müssen**\n\nYan cümle başta gelirse her zamanki gibi virgülden sonra ana cümlenin fiili gelir: Wenn das Gerät repariert werden **muss**, **rufen** Sie uns an.\n\nKonuşurken çoğu zaman daha kısa bir yol seçilir: weil man den Müll trennen muss. Bu da doğrudur ve sınavda, hatalı uzun bir cümleden daha iyidir.",
+   "head": [
+    "kelime",
+    "kip fiili sonda"
+   ],
+   "examples": [
+    "Kaloriferin tamir edilmesi gerektiği için arıyorum.",
+    "Bunun kopyalanmasına izin var mı, biliyor musun?",
+    "Bunlar daha paketlenmesi gereken kasalar.",
+    "Bir şeyin değiştirilmesi istenirse lütfen bana haber verin."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "ortaç – werden – kip fiili.",
+     "dass'tan sonra kip fiili en sona gider.",
+     "werden kip fiilinden sonra değil, önce durur."
+    ],
+    [
+     "Hangi kelimeler eksik?",
+     "ob'lu yan cümlede kip fiili son kelimedir.",
+     "Bu, ana cümlenin sıralamasıdır.",
+     "Ortaç ile werden yan yana kalır."
+    ]
+   ]
+  },
+  {
+   "title": "Gidiş ve dönüş: man, edilgen, nicht brauchen zu",
+   "text": "Artık aynı kuralı söylemek için birkaç yolunuz var. Birinden ötekine geçebilirseniz duyuruları daha iyi anlarsınız ve yazarken daha çok seçeneğiniz olur.\n\n**Etkenden edilgene:** Man **muss den Schlüssel** abgeben. → **Der Schlüssel muss** abgegeben **werden**. Üç şey değişir: belirtme hâli (Akkusativ) → yalın hâl (Nominativ), mastar → ortaç, bir de werden eklenir.\n\n**Edilgenden etkene:** **man** alın, özneyi belirtme hâline çevirin ve werden'i çıkarın: Der Fleck kann entfernt werden. → **Man** kann **den Fleck** entfernen.\n\nTek bir kişiyle konuşurken **doğrudan bir rica** daha iyidir: Geben Sie bitte den Schlüssel ab.\n\n**nicht brauchen zu**, muss nicht ile aynı anlama gelir. Edilgen biçimle de olur, o zaman zu, werden'den önce durur: Das Formular **braucht nicht** ausgefüllt **zu werden**. Bunu mektuplarda okursunuz. Konuşurken şöyle dersiniz: Sie brauchen das Formular nicht auszufüllen.\n\nEn nazik yol hangisi? Edilgen biçim kimseyi parmakla göstermez. Bu yüzden apartmandaki bir duyuru için uygundur: Die Haustür muss abends geschlossen werden. Kimse kendisine saldırıldığını düşünmez.",
+   "head": [
+    "yol",
+    "örnek"
+   ],
+   "examples": [
+    "Bu lekeyi çıkaramazsınız.",
+    "Bu leke çıkarılamıyor.",
+    "Kimliğin kopyalanmasına gerek yok.",
+    "Lütfen bu çöp kutusuna cam atmayın."
+   ],
+   "checks": [
+    [
+     "Der Vertrag darf nicht verändert werden. Hangi cümle aynı anlama gelir?",
+     "man + darf nicht, der Vertrag da belirtme hâline girer.",
+     "muss nicht yalnızca gerekli olmadığı anlamına gelir.",
+     "man'dan sonra nesne belirtme hâlinde olmalıdır: den Vertrag."
+    ],
+    [
+     "Hangi cümle aynı anlama gelir?",
+     "braucht nicht … zu = muss nicht: gerekli değil.",
+     "darf nicht, yasak olduğu anlamına gelir.",
+     "Bu bir zorunluluktur, ama cümle gerekli olmadığını söylüyor."
+    ]
+   ]
+  },
+  {
+   "title": "Yalnızca tanımak için: ist zu bezahlen, waschbar, Nicht öffnen!",
+   "text": "Kılavuzlarda ve resmî mektuplarda aynı şeyi söylemenin daha kısa yolları vardır. Onları yalnızca **anlamanız** yeter. Kendiniz yazarken müssen, können ya da dürfen ile edilgen biçimi kullanın.\n\n• **ist zu + mastar**: Die Rechnung **ist** bis Freitag **zu bezahlen**. = muss bezahlt werden. leicht ya da kaum gibi bir kelimeyle kann anlamına gelir: Die Schrift ist kaum zu lesen. = kann kaum gelesen werden. nicht ile kann nicht, kurallarda ise darf nicht anlamına gelir: Das Fenster ist nicht zu öffnen.\n• **lässt sich + mastar**: Das Fenster **lässt sich** nicht **öffnen**. = kann nicht geöffnet werden.\n• **-bar ile biten sıfat**: Die Jacke ist **waschbar**. = kann gewaschen werden.\n• **tek başına mastar**, tabelalarda ve kılavuzlarda: **Nicht öffnen! Vor Gebrauch schütteln.** Kimsenin adı söylenmez, herkes kastedilir.\n• **untersagt**, verboten için resmî bir kelimedir: Rauchen ist hier **untersagt**.\n• **maximal** = en fazla, **minimal** = mümkün olan en az: maximal 60 Grad.\n\nYani böyle bir cümle okuyunca kendinize sorun: zorunlu mu, mümkün mü, yasak mı? Sonra onu basit kelimelerle söyleyin.",
+   "note": "-bar eki Türkçedeki “-ılabilir, -ilebilir” gibidir: waschbar = yıkanabilir, essbar = yenebilir.",
+   "head": [
+    "okuduğunuz",
+    "anlamı"
+   ],
+   "examples": [
+    "Anahtar resepsiyona teslim edilmelidir.",
+    "Çanta kolayca temizlenir.",
+    "Açmadan önce fişi çekin!",
+    "Salona girmek yasaktır."
+   ],
+   "checks": [
+    [
+     "Bu cümleyi bir mektupta görüyorsunuz. Ne demek?",
+     "ist zu + mastar = yapılması gerekir.",
+     "Cümle okumakla değil, imzalamakla ilgili.",
+     "Bunun için şunu okurdunuz: Das Formular ist unterschrieben."
+    ],
+    [
+     "Cümle ne demek?",
+     "lässt sich nicht = mümkün değil.",
+     "Bunu kimse yasaklamıyor. Yalnızca olmuyor.",
+     "Biri onu çıkarmak istiyor, ama olmuyor."
+    ],
+    [
+     "Hangi uyarı „nicht nass machen“ anlamına gelir?",
+     "schützen vor + yönelme hâli = -den korumak.",
+     "Bu tam tersini söylüyor: su kullanın.",
+     "schütteln = çalkalamak. Suyla ilgisi yok."
+    ]
+   ]
+  },
+  {
+   "title": "Cihazlar, bilgisayarlar ve uzun kelimeler",
+   "text": "Yeni bir cihazla ya da yeni bir bilgisayarla birlikte **eine Anleitung** gelir. Cihazlarda buna **Bedienungsanleitung** ya da **Gebrauchsanweisung** denir. Bu kelimeler uzun görünür, ama parçaları vardır. Önce son parçayı bulun: die An**leitung**, die An**weisung**. Önündeki parçalar bunun neyle ilgili olduğunu söyler.\n\n**Vurgu nerede?** Uzun kelimelerin çoğunda ilk parçadadır: **AB**falleimer, **SI**cherheitsvorschrift. Tasta**TUR** gibi yabancı kelimelerde çoğu zaman sondadır. İlk parça ge- ya da be- gibi zayıf bir heceyle başlıyorsa vurgu ondan sonra gelir: Ge**BRAUCHS**anweisung, Be**DIE**nungsanleitung.\n\n**Bilgisayar başında** şu fiilleri duyarsınız: **auf** eine Datei **klicken** (dosyaya tıklamak), das Passwort ein**tippen** (yazmak), eine Datei **kopieren** ya da **sichern** (hiçbir şey kaybolmasın diye ikinci bir kopya almak). Bilgisayara **der Rechner** da denir, ekranına **der Bildschirm** ya da **der Monitor**. Eski kılavuzlarda hâlâ **der CD-Player**, **das Laufwerk** ve **die Kassette** ile karşılaşırsınız.\n\n**aufheben**'in üç anlamı vardır: yerden kaldırmak (Heb das bitte auf), saklamak (Ich hebe die Rechnung auf) ve bir kuralı kaldırmak (Das Verbot wurde aufgehoben).",
+   "head": [
+    "uzun kelime",
+    "parçalar",
+    "vurgulu parça"
+   ],
+   "examples": [
+    "Önce kablonun bağlanması gerekiyor.",
+    "Sonra bilgisayar açılır ve bir parola yazılır.",
+    "Önemli dosyaları her hafta yedeklemek iyi olur.",
+    "Faturayı iki yıl saklayın."
+   ],
+   "checks": [
+    [
+     "Dinleyin. Güncellemeden önce ne yapılması gerekiyor?",
+     "„Vorher müssen alle Dateien gesichert werden.“",
+     "Tam tersi: bilgisayarı kapatmayın.",
+     "Parolayla ilgili bir şey duymuyorsunuz."
+    ],
+    [
+     "aufheben burada ne demek?",
+     "Kılavuza belki yine ihtiyacınız olur, bu yüzden onu saklıyorsunuz.",
+     "Kılavuz yerde değil.",
+     "Bir kuralı kaldırabilirsiniz, ama bir kâğıt parçasını değil."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Bir elektrikli süpürge için kısa kılavuz. Doğru mu, yanlış mı? DTZ sınavının 4. okuma bölümünde böyle doğru/yanlış soruları olan daha uzun bir bilgi metni vardır. **der Akku** = şarj edilebilen pil, **vollständig** = tamamen, **reichen** = yetmek, **der Behälter** = kap, hazne, **leeren** = boşaltmak, **aufsaugen** = içine çekmek, **der Kundendienst** = müşteri hizmetleri, servis, **die Sammelstelle** = toplama noktası.",
+   "checks": [
+    [
+     "Doğru mu, yanlış mı?",
+     "Dört saat yalnızca ilk sefer içindir. Sonra iki saat yeter.",
+     "1 numaranın son cümlesini okuyun: sonra daha kısa sürer."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Su bir sıvıdır, yalnızca kuru zeminlere izin var.",
+     "3 numara yalnızca kuru zeminlere izin veriyor."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "„kann mit warmem Wasser gewaschen werden, muss aber ganz trocken sein“.",
+     "Yıkamaya izin var. Yalnızca yeniden takmadan önce kuru olması gerekir."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "„darf nur vom Kundendienst geöffnet werden“: onu yalnızca servis açabilir.",
+     "nur vom Kundendienst şu demektir: başka kimse açamaz."
+    ]
+   ]
+  },
+  {
+   "task": "Goethe/ÖSD sınavının 5. okuma bölümündeki gibi apartman kuralları. **die Verpackung** = ambalaj, **der Karton** = karton kutu, **der Gang** = koridor, **der Kinderwagen** = bebek arabası, **sich halten an** = (bir kurala) uymak, **die Hausverwaltung** = bina yönetimi.",
+   "checks": [
+    [
+     "Priya bir masa sipariş etti ve elinde büyük bir karton kutu var. Ne yapması gerekiyor?",
+     "„Kartons müssen klein gemacht werden“, başkalarının kâğıdına da yer kalsın diye.",
+     "Bodrumun koridoruna hiçbir şey konamaz.",
+     "Yalnızca büyük mobilyaların belediyeye bildirilmesi gerekir."
+    ],
+    [
+     "Eski bir kanepe salı günü alınacak. En erken ne zaman dışarıda durabilir?",
+     "„erst am Abend vorher“: salıdan önceki akşam.",
+     "Bu çok erken.",
+     "Önceki akşam zaten izin var."
+    ],
+    [
+     "Bodrumdaki koridor neden boş kalmalı?",
+     "„Der Weg nach draußen muss immer frei sein“, örneğin yangın çıkarsa.",
+     "Metin çöp kutularının nerede durduğunu söylemiyor.",
+     "Apartman görevlisinde yalnızca odanın anahtarı var."
+    ],
+    [
+     "Bisikletler nereye konabilir?",
+     "Bisikletler ve bebek arabaları için bir oda var. Anahtarını apartman görevlisinden alırsınız.",
+     "„auch keine Fahrräder“: koridora değil.",
+     "Binanın önünde yalnızca eski mobilyalar durabilir, o da yalnızca bir gece."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "werden eksik. O olmadan cümle bitmemiştir.",
+  "Önce ortaç gelir, werden son kelimedir.",
+  "Kip fiilinden sonra werden mastarı gerekir. worden, sein'in bir biçimiyle kullanılır: ist repariert worden.",
+  "Bu yasak: darf nicht. muss nicht yalnızca gerekli olmadığı anlamına gelir.",
+  "Yalnızca kip fiili geçmişe girer: musste. werden kalır.",
+  "Yan cümlede kip fiili en son kelimedir.",
+  "helfen yönelme hâli ister. Özne yok, bu yüzden fiil muss olur."
+ ],
+ "cloze": {
+  "task": "Bir firmada duyuru: bütün bilgisayarlara yeni bir sistem kuruluyor. Her boşluk için doğru kelimeleri seçin.",
+  "why": [
+   "werden'den önce ortaç gerekir: gesichert werden.",
+   "alle Geräte çoğuldur, kip fiili de özneye bakar.",
+   "Özne yok, bu yüzden biçim kann olur. Mümkün değil, çünkü kimse sisteme giremiyor.",
+   "Özne es, yani yeni parola: es darf. Onu başka kimse görmemeli.",
+   "dass'tan sonra kip fiili son kelimedir.",
+   "werden'den önce zu var, zu ile de yalnızca brauchen kullanılır.",
+   "Geçen yıl: kip fiili Präteritum'da (basit geçmiş zaman) durur."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun. Kartlar ya da durumlar ne söylüyor? Bir kip fiili ve edilgen biçim kullanın. Sonra olası bir cevaba bakın.",
+  "startsText": [
+   "Bu kapıyı açmak yasaktır.",
+   "Cep telefonumun şarj edilmesi gerekiyor.",
+   "Bizim evde banyonun temizlenmesi gerekiyor.",
+   "Sokağımızda daha yavaş gidilse iyi olur.",
+   "Okulumda derste yemek yemek yasaktı."
+  ],
+  "task": "Yeni bir iş arkadaşınız ilk kez akşam çalışıyor. Bir mesaj yazın: günün sonunda mutfakta, büroda, dükkânda ya da hastane servisinde neyin yapılması gerekiyor? 50 ila 75 kelime yazın.",
+  "points": [
+   "Neyin temizlenmesi, kapatılması ya da kilitlenmesi gerekiyor? En az üç şey söyleyin.",
+   "Ne yasak ve neden?",
+   "Ne gerekli değil?",
+   "İş arkadaşınız kime sorabilir?"
+  ],
+  "check": [
+   "En az dört cümlede kip fiili + ortaç + werden var.",
+   "werden son kelime, yan cümlede ise kip fiili son kelime.",
+   "darf nicht (yasak) ile muss nicht'i (gerekli değil) kontrol ettim.",
+   "Başta bir hitap, sonda da adım yazıyor."
+  ]
+ },
+ "words": [
+  [
+   "kılavuz, talimat",
+   "Televizyonun kılavuzu hâlâ sende mi?"
+  ],
+  [
+   "kullanma kılavuzu",
+   "Önce kullanma kılavuzunu okuyun."
+  ],
+  [
+   "kural, yönetmelik",
+   "Bizde sıkı kurallar var."
+  ],
+  [
+   "dikkat etmek, uymak (bir kurala)",
+   "Lütfen girişteki tabelaya dikkat edin."
+  ],
+  [
+   "yasak",
+   "Parkta köpek yasağı var."
+  ],
+  [
+   "zorunluluk, görev",
+   "Almanya'da sağlık sigortası zorunludur."
+  ],
+  [
+   "zorunlu, yükümlü",
+   "Firma bunu ödemek zorunda."
+  ],
+  [
+   "(uygun yere) atmak, bertaraf etmek",
+   "Eski boyayı nereye atabilirim?"
+  ],
+  [
+   "çöp kutusu",
+   "Çöp kutusu kapının yanında."
+  ],
+  [
+   "çıkarmak, gidermek",
+   "Leke limonla çıkar."
+  ],
+  [
+   "pislik, kir",
+   "Partiden sonra her yer pislik içindeydi."
+  ],
+  [
+   "kir",
+   "Kir yalnızca sıcak suyla çıkıyor."
+  ],
+  [
+   "toz",
+   "Rafta çok toz var."
+  ],
+  [
+   "kötü kokmak",
+   "Peynir kötü kokuyor, ama tadı güzel."
+  ],
+  [
+   "zehirli",
+   "Bu mantarlar zehirli."
+  ],
+  [
+   "zehir",
+   "Çikolata köpekler için zehirdir."
+  ],
+  [
+   "çalkalamak, sallamak",
+   "Meyve suyunu içmeden önce çalkalamak gerekir."
+  ],
+  [
+   "(bir ayara) almak; vites değiştirmek",
+   "Lütfen telefonu sessize al."
+  ],
+  [
+   "kapatmak (ışığı, cihazı)",
+   "Işığı kim kapattı?"
+  ],
+  [
+   "şarj etmek",
+   "Burada telefonumu şarj edebilir miyim?"
+  ],
+  [
+   "klavye",
+   "Klavyede Almanca harfler yok."
+  ],
+  [
+   "tuş",
+   "Lütfen kırmızı tuşa basın."
+  ],
+  [
+   "sabit disk",
+   "Sabit diskte artık yer yok."
+  ],
+  [
+   "tıklamak",
+   "Resme tıklayın."
+  ],
+  [
+   "(klavyede) yazmak; hafifçe dokunmak",
+   "Çok hızlı yazıyor."
+  ],
+  [
+   "bilgisayar",
+   "Bilgisayarım artık sekiz yaşında."
+  ],
+  [
+   "kopyalamak, fotokopi çekmek",
+   "Bana bu sayfanın fotokopisini çekebilir misiniz?"
+  ],
+  [
+   "yedeklemek; güvene almak",
+   "Fotoğrafları maalesef yedeklemedim."
+  ],
+  [
+   "güvenlik",
+   "Kask sizin güvenliğiniz için."
+  ],
+  [
+   "korumak",
+   "Krem cildi güneşten korur."
+  ],
+  [
+   "koruma, korunma",
+   "Bitkilerin rüzgârdan korunması gerekiyor."
+  ],
+  [
+   "zarar vermek (bir eşyaya)",
+   "Taşınırken dolap zarar gördü."
+  ],
+  [
+   "ihtiyaç duymak (resmî)",
+   "Başvuru için bir fotoğraf gerekiyor."
+  ],
+  [
+   "kullanmak, işine yaramak",
+   "Eski telefon hâlâ işime yarar."
+  ],
+  [
+   "uygulamak (kuralı); sürmek (kremi)",
+   "Bu kural sık sık yanlış uygulanıyor."
+  ],
+  [
+   "saklamak; yerden kaldırmak; (yasağı) kaldırmak",
+   "Fişi lütfen saklayın."
+  ],
+  [
+   "sistem",
+   "Yeni sistem eskisinden daha basit."
+  ],
+  [
+   "gerekli",
+   "Kayıt gerekli değil."
+  ],
+  [
+   "giriş, erişim",
+   "Bütün çalışanlar depoya girebiliyor mu?"
+  ],
+  [
+   "uymak (kurala, saate)",
+   "Lütfen molalara uyun."
+  ]
+ ],
+ "practice": [
+  [
+   "Anlamı aynı olan cümleleri eşleştirin.",
+   "verboten – darf nicht, nicht nötig – muss nicht, Pflicht – muss, möglich – kann, iyi bir fikir – sollte."
+  ],
+  [
+   "Ne yaparsınız? Dinleyin ve seçin.",
+   "vor dem Öffnen: açmadan önce çalkalarsınız."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Son her zaman ortaç + werden'dir."
+  ],
+  [
+   "Çocukların burada oynamasına izin var. Hangi cümle doğru?",
+   "darf + ortaç + werden. worden, sein'in bir biçimiyle kullanılır."
+  ],
+  [
+   "Ortacı yazın.",
+   "braten – gebraten."
+  ],
+  [
+   "Ortacı yazın.",
+   "einhalten iki parçalıdır: ein-ge-halten."
+  ],
+  [
+   "Son kelimeyi yazın.",
+   "kip fiili + ortaç + werden."
+  ],
+  [
+   "Umlauta dikkat ederek dinleyin. Doğru olan hangisi?",
+   "könnte duyuyorsunuz: yalnızca bir fikir. konnte, olduğu anlamına gelirdi."
+  ],
+  [
+   "Girişte şunu okuyorsunuz: „In dieser Halle muss ein Helm getragen werden.“ Bu ne demek?",
+   "muss = zorunluluk. Kasksız girmek yasaktır."
+  ],
+  [
+   "Kip fiilini doğru biçimde yazın.",
+   "Öğüt: sollte."
+  ],
+  [
+   "Kip fiilini doğru biçimde yazın.",
+   "Dün: konnte, umlautsuz."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Yalnızca kip fiili geçmişe girer."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "schützen vor + yönelme hâli: geschützt. nass werden'deki werden başkadır: ıslanmak."
+  ],
+  [
+   "Okuduğunuzu anlamıyla eşleştirin.",
+   "ist zu = zorunlu, lässt sich = mümkün, nicht'li mastar = yasak, braucht nicht zu = gerekli değil."
+  ],
+  [
+   "Bunu edilgen biçimle söyleyin.",
+   "den Müll özne olur; trennen → getrennt werden."
+  ],
+  [
+   "Bunu edilgen biçimle söyleyin. pflücken = (çiçek, meyve) koparmak, düzenli fiil.",
+   "die Blumen çoğuldur: dürfen. nicht ortaçtan önce durur."
+  ],
+  [
+   "Bunu man ile etken biçimde söyleyin.",
+   "werden kaybolur, geöffnet de yeniden öffnen olur."
+  ],
+  [
+   "Bunu brauchen ile söyleyin.",
+   "brauchen zu ister, zu da werden'den önce durur."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Vor dem Reinigen“ ile başlayın: Temizlemeden önce kablonun çıkarılması gerekiyor.",
+   "Zamandan sonra muss gelir, sonra özne, sonda da ortaç + werden."
+  ],
+  [
+   "Kelimeleri sıraya koyun: Buralarda nereye park edilebilir?",
+   "Soru kelimesi, kip fiili, yer, ortaç + werden. Özne yok."
+  ],
+  [
+   "İki kelimeyi doğru sırayla ve doğru biçimde yazın (şimdiki zaman).",
+   "Yan cümlede: ortaç – werden – kip fiili."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Er fragt“ ile başlayın: Kitapların kopyalanmasına izin olup olmadığını soruyor.",
+   "ob'dan sonra üç fiil parçası sonda durur: kopiert werden dürfen."
+  ],
+  [
+   "Cümleleri birleştirin. weil ile başlayın.",
+   "Önce yan cümle, virgül, sonra hemen muss. werden son kelimedir."
+  ],
+  [
+   "İş yerindeki anonsu dinleyin. Ne yapılması gerekiyor?",
+   "Dosyalar şimdi yedeklenmeli, asansörler de saat üçe kadar kullanılamaz."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "der Abfall + der Eimer: vurgu AB'dedir."
+  ],
+  [
+   "Kip fiilini şimdiki zamanda yazın.",
+   "Özne alles, tek bir şey: muss. den neuen Kollegen yönelme hâlidir."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "obwohl, ist'i sona gönderir, virgülden sonra da hemen kip fiili gelir."
+  ],
+  [
+   "Eksik kelimeyi yazın.",
+   "Fotoğraflar nerede? auf + yönelme hâli, die Festplatte de die'li bir kelimedir: auf der."
+  ],
+  [
+   "Artikeli doğru biçimde yazın.",
+   "trotz + tamlayan hâli (Genitiv): das Verbot → des Verbots."
+  ],
+  [
+   "Ne daha iyi olurdu? Bütün cümleyi yazın.",
+   "Gerçek olmayan geçmiş: yan cümlenin sonunda gesichert hätte, sonra hemen wären."
+  ],
+  [
+   "Eksik kelimeyi yazın.",
+   "es hängt davon ab, ob … oder nicht: iki olasılık."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Nachdem alles“ ile başlayın: Her şey temizlendikten sonra eve gittik.",
+   "Edilgende daha önceki geçmiş: gereinigt worden war. Virgülden sonra önce fiil gelir."
+  ],
+  [
+   "Almanca söyleyin: Cihazın temizlenmeden önce kapatılması gerekiyor.",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Burada sigara içmek yasaktır.",
+   ""
+  ]
+ ]
+}

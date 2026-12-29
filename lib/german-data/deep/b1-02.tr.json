@@ -1,0 +1,747 @@
+{
+ "title": "Edilgen biçim — Hier wird gearbeitet: Das Passiv",
+ "intro": "“Sokak pazartesi günü kapatılıyor.” “Bisikletim çalındı.” “Burada çalışılıyor.” Bu tür cümlelerde işi kimin yaptığı önemli değildir, yalnızca ne olduğu önemlidir. Almancada bunun için ayrı bir biçim vardır: **edilgen biçim** (Passiv): Die Straße **wird gesperrt**. Onu her gün tabelalarda, mektuplarda, haberlerde ve kullanma kılavuzlarında görürsünüz. Bu derste onu anlamayı, kurmayı ve bir şeyin nasıl yapıldığını anlatmayı öğreniyorsunuz.",
+ "goals": [
+  "kişiyi söylemeden ne olduğunu söylemek: **Das Auto wird repariert**",
+  "geçmişte ne yapıldığını anlatmak: **wurde gebaut**, **ist gebaut worden**",
+  "**Hier wird nicht geraucht** gibi tabelaları anlamak",
+  "bir hareketi bir sonuçtan ayırmak: **wird geschlossen**, **ist geschlossen**",
+  "bir şeyin nasıl yapıldığını adım adım anlatmak"
+ ],
+ "dialogue": {
+  "scene": "Priya ve Diego Almanca kurslarıyla bir meyve suyu fabrikasını geziyor. Frau Brandt onlara fabrikayı gösteriyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve **wird**, **werden** ve **wurde** kelimelerini arayın: orada işi kim yapıyor, bunu söyleyen var mı?",
+  "lines": [
+   "Fabrikamıza hoş geldiniz! Burada yetmiş yıldan uzun süredir elma suyu üretiliyor.",
+   "Peki elmalar nereden geliyor?",
+   "Bu bölgeden. Hasattan sonra hemen bize getiriliyorlar.",
+   "Sonra onlara ne oluyor?",
+   "Önce yıkanıyorlar, sonra sıkılıyorlar. On kilo elmadan yaklaşık yedi litre meyve suyu çıkıyor.",
+   "Bunların hepsi makineler tarafından mı yapılıyor?",
+   "Bugün evet. Eskiden burada hâlâ çok şey elle yapılıyordu.",
+   "Meyve suyuna şeker de katılıyor mu?",
+   "Hayır, şeker kullanılmıyor. Meyve suyu yalnızca kısa bir süre ısıtılıyor, daha uzun dayansın diye.",
+   "Peki yandaki salon neden bu kadar sessiz?",
+   "Orada bugün çalışılmıyor. Yeni makine daha dün teslim edildi."
+  ],
+  "checks": [
+   [
+    "Elmalara önce ne oluyor?",
+    "„Zuerst werden sie gewaschen.“",
+    "Elmalar yıkandıktan sonra sıkılıyor.",
+    "Bu, elmalara değil, meyve suyuna oluyor."
+   ],
+   [
+    "Eskiden ne farklıydı?",
+    "„Früher wurde hier noch viel mit der Hand gearbeitet.“ Bugün işi makineler yapıyor.",
+    "Yalnızca şeker kullanılmadığını söylüyor. Eskiden şeker katılıp katılmadığı hakkında bir şey söylemiyor.",
+    "Elmalar bu bölgeden geliyor. Başka ülkelerin elmalarından söz etmiyor."
+   ],
+   [
+    "Yandaki salon neden sessiz?",
+    "Makine daha dün teslim edildi, bugün orada kimse çalışmıyor.",
+    "Bir şeyin bozuk olduğunu söylemiyor.",
+    "Yalnızca bugün orada çalışılmadığını söylüyor. İzinden söz etmiyor."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Kimin yaptığı değil, ne olduğu",
+   "text": "Aynı tamirhaneyle ilgili iki cümleye bakın:\n\n• **Der Mechaniker repariert das Auto.** Burada kişi önemlidir.\n• **Das Auto wird repariert.** Burada araba önemlidir. Onu kim tamir ediyor? Belki bilmiyoruz, belki herkes biliyor, belki de önemli değil.\n\nBirinci cümle türüne **etken** (Aktiv), ikincisine **edilgen** (Passiv) denir. Almanca edilgen biçimi çok kullanır: duyurularda, kullanma kılavuzlarında, haberlerde ve resmî dairelerin mektuplarında.\n\nİki parçayla kurulur: 2. konumda (evet/hayır sorusunda 1. konumda) **werden**'in bir biçimi, sonda da **ortaç** (Partizip II). Perfekt'teki ortacın aynısıdır: gebaut, geschrieben, abgeholt, verkauft.\n\nwerden özneye göre değişir. **du wirst** ve **er wird** biçimlerine dikkat edin: öteki kişilerde werd- vardır.\n\nÖzne bir kişi de olabilir. **Ich werde morgen untersucht** şu demektir: yarın biri beni muayene edecek. Ben kendim bir şey yapmıyorum.",
+   "note": "Türkçe bunu fiilin ekiyle söyler: tamir ediyor – tamir ed**il**iyor, yıkıyor – yıka**n**ıyor. Almancada fiilin eki yetmez, iki parça gerekir: werden + ortaç.",
+   "head": [
+    "kişi",
+    "werden + ortaç"
+   ],
+   "examples": [
+    "Bu fabrikada bisiklet üretiliyor.",
+    "Paket yarın teslim edilecek.",
+    "Burada peynir de satılıyor mu?",
+    "Saat sekizde istasyondan alınacaksınız."
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "Möbel burada çoğuldur: sie werden.",
+     "wird tek bir şeyle kullanılır, ama Möbel çoğuldur.",
+     "Mobilyalar bir şey üretmiyor. Onlar üretiliyor: werden."
+    ],
+    [
+     "Biri pencereyi temizliyor. Hangi cümle doğru?",
+     "werden + ortaç: wird geputzt.",
+     "Sonda mastar değil, ortaç gerekir.",
+     "hat ile temizliği pencerenin kendisi yapmış olurdu."
+    ],
+    [
+     "Dinleyin. Doğru olan hangisi?",
+     "„Sie werden … abgeholt“: biri onu almaya geliyor.",
+     "Bunun için şöyle denirdi: Sie holen jemanden ab.",
+     "Biri onu almaya geliyor, yani yalnız değil."
+    ]
+   ]
+  },
+  {
+   "title": "Dört adımda etkenden edilgene",
+   "text": "**Der Arbeiter verpackt den Käse** cümlesini alın.\n\n1. **Belirtme hâlini** (Akkusativ) **bulun**: wen ya da was? → **den Käse**.\n2. **Onu özne yapın**: den Käse → **der Käse**. Artık yalın hâldedir (Nominativ).\n3. **werden'i 2. konuma koyun** ve yeni özneye bakın: der Käse **wird** …, die Kisten **werden** …\n4. **Ortacı sona koyun**: Der Käse wird **verpackt**.\n\nPeki işçi? Onu söylemezsiniz. Zaman ve yer her zamanki yerinde kalır: Der Käse wird **jeden Morgen** verpackt.\n\nGeri dönmek de aynı derecede işe yarar, çünkü bir duyuruyu anlamak için buna sık sık ihtiyacınız olur. Özne olarak **man** alın: Der Käse wird verpackt. = **Man** verpackt **den** Käse.\n\nBirkaç fiil belirtme hâli ister, ama edilgen biçimi yoktur: **haben, bekommen, wissen, kosten, kennen** ve **es gibt**. Yani „Ein Brief wird bekommen“ Almanca değildir. Şöyle denir: Man bekommt einen Brief. **kommen, bleiben** ve **passieren** gibi fiillerin de normalde edilgeni yoktur. sich'li fiiller için de aynısı geçerlidir, örneğin sich freuen.",
+   "note": "Türkçede de aynı şey olur: “peyniri paketliyor” cümlesindeki “peyniri”, edilgende “peynir” olur: Peynir paketleniyor. Almancada bunu artikelden görürsünüz: den Käse → der Käse.",
+   "head": [
+    "etken",
+    "edilgen"
+   ],
+   "examples": [
+    "Çim yazın haftada iki kez sulanıyor.",
+    "Bu yörede çok patates ekiliyor.",
+    "Eski cep telefonları burada geri dönüştürülüyor.",
+    "Bugün üç yeni çalışan işe alınıyor."
+   ],
+   "checks": [
+    [
+     "Man bringt den Schrank in den dritten Stock. Bunu edilgen biçimle söyleyin.",
+     "den Schrank özne olur: der Schrank.",
+     "den Schrank hâlâ belirtme hâlinde. Özne yalın hâlde olmalıdır.",
+     "Sonda ortaç gerekir: gebracht."
+    ],
+    [
+     "Almancada hangi cümle mümkün değildir?",
+     "bekommen'in edilgeni yoktur. Şöyle denir: Man bekommt montags viel Post.",
+     "bringen'in normal bir edilgeni vardır.",
+     "verteilen'in normal bir edilgeni vardır."
+    ],
+    [
+     "Bu duyuru ne demek?",
+     "man öznedir, die Treppe de yeniden belirtme hâlindedir.",
+     "wird geputzt, merdivenin bütün hafta nasıl göründüğünü değil, birinin ne yaptığını söyler.",
+     "Duyuru merdiveni kullanmakla değil, temizlemekle ilgili."
+    ]
+   ]
+  },
+  {
+   "title": "Hier wird gearbeitet: öznesiz bir cümle",
+   "text": "Bazı fiiller belirtme hâli almaz: arbeiten, tanzen, rauchen (ne içildiği söylenmezse), helfen, antworten. Onların edilgeni olabilir mi? Evet. Böyle bir cümlenin öznesi yoktur ve werden, er, sie, es biçiminde durur: **wird**, **wurde**, **ist … worden**.\n\n**Hier wird gearbeitet** şu demektir: burada çalışılıyor. **Hier wird nicht geraucht** bir kuraldır: burada kimse sigara içemez.\n\n**Yönelme hâli** (Dativ) **yönelme hâli olarak kalır.** Man hilft **dem Kunden** → **Dem Kunden** wird geholfen. Man antwortet **mir** → **Mir** wird geantwortet. dem Kunden 1. konumda durur, ama özne değildir.\n\nDüz cümlede 1. konum boş kalamaz. Oraya koyacak başka bir şeyiniz yoksa **es** koyarsınız: **Es** wird getanzt. Başa başka bir kelime gelince es kaybolur: **Heute** wird getanzt. Yani bu es, Es regnet cümlesindeki es değildir. O kalır: Heute regnet **es**.\n\nÖznesi olan bir cümlenin başında da es görürsünüz. O zaman fiil gerçek özneye bakar: Es **werden** neue Wohnungen gebaut.",
+   "note": "Bu size tanıdık gelecek. Türkçede de öznesiz edilgen vardır: Burada çalışılıyor. Burada sigara içilmez. Yönelme hâli de kalır: Bana yardım edildi = Mir wurde geholfen.",
+   "head": [
+    "etken, man ile",
+    "öznesiz edilgen"
+   ],
+   "examples": [
+    "Ekibimizde çok gülünür.",
+    "Pazar günü çalışılmaz.",
+    "Bana hemen yardım edildi.",
+    "Hâlâ yemek yeniyor, lütfen biraz bekleyin."
+   ],
+   "checks": [
+    [
+     "Man dankt den Gästen. Bunu edilgen biçimle söyleyin.",
+     "danken yönelme hâli ister ve yönelme hâli kalır. Özne yoktur, bu yüzden fiil wird olur.",
+     "die Gäste yalın hâldir, ama danken yönelme hâli ister.",
+     "Yönelme hâli doğru, ama özne olmayınca fiil wird olur."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "heute 1. konumdadır, bu yüzden es kaybolur.",
+     "Fiil 2. konumda durmalıdır, heute'den sonra es de gerekmez.",
+     "Özne yok, bu yüzden fiil çoğul olamaz."
+    ],
+    [
+     "Bir kütüphanede bu tabelayı okuyorsunuz. Ne demek?",
+     "leise = alçak sesle. Tabela herkese burada nasıl konuşulacağını söylüyor.",
+     "leise, laut'un karşıtıdır.",
+     "Tabela çalışmakla değil, konuşmakla ilgili."
+    ]
+   ]
+  },
+  {
+   "title": "O zaman ve şimdi: wurde gebaut, ist gebaut worden",
+   "text": "Zamanı yalnızca werden değiştirir. Ortaç aynı kalır.\n\n• **Şimdiki zaman** (Präsens): Das Haus **wird** gebaut.\n• **Präteritum** (basit geçmiş zaman): Das Haus **wurde** gebaut. ich wurde, du wurdest, er wurde, wir wurden, ihr wurdet, sie wurden. Edilgende bu biçim çok sık kullanılır, konuşurken de.\n• **Perfekt:** Das Haus **ist** gebaut **worden**. Edilgenin Perfekt'i her zaman **sein** alır ve son kelime **worden** olur.\n\nNeden geworden değil de worden? werden tek başına “olmak, … hâline gelmek” demektir ve ortacı **geworden**'dir: Es ist kalt **geworden**. Edilgende yardımcı fiil olunca ge- düşer: Es ist gebaut **worden**.\n\nTablonun son iki satırı yalnızca okumak içindir. **war gebaut worden**, geçmişteki başka bir hareketten önce oldu. **wird gebaut werden** gelecekten söz eder. Normalde şöyle denir: Das Haus **wird** nächstes Jahr gebaut.\n\n**Tek bir sese dikkat edin:** wird (i), wurde (u), würde (ü). worden'de kısa bir o vardır.",
+   "note": "Türkçede “yapıldı” ile “yapılmış” arasında anlam farkı vardır (kendiniz gördünüz mü, sonradan mı öğrendiniz). wurde gebaut ile ist gebaut worden arasında böyle bir fark yoktur.",
+   "head": [
+    "zaman",
+    "cümle"
+   ],
+   "tableCells": [
+    [
+     "şimdiki zaman",
+     "geçmiş: yazarken ve konuşurken",
+     "geçmiş: çoğunlukla konuşurken",
+     "yalnızca tanımak için: daha önceki geçmiş",
+     "yalnızca tanımak için: gelecek"
+    ],
+    null
+   ],
+   "examples": [
+    "Elektrik santrali 1998'de kapatıldı.",
+    "Bisikletim dün çalındı.",
+    "En son ne zaman muayene edildiniz?",
+    "Faturalar ödendi bile."
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "Edilgenin Perfekt'i: ist + abgeholt + worden.",
+     "geworden “olmak, … hâline gelmek” anlamındaki werden'e aittir: Es ist spät geworden.",
+     "werden mastardır. ist'ten sonra worden gerekir."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "1995 geçmiştedir, Modelle de çoğuldur: wurden.",
+     "worden sonda, ist ya da sind ile durur. Burada 2. konumdaki fiil eksik.",
+     "wurde tek bir şey içindir. Modelle çoğuldur."
+    ],
+    [
+     "Dinleyin. Fabrika hakkında ne öğreniyorsunuz?",
+     "u ile wurde duyuyorsunuz: artık bitti.",
+     "Bunun için i ile wird duyardınız.",
+     "Bir dilek için ü ile würde ve sonda bir mastar duyardınız."
+    ]
+   ]
+  },
+  {
+   "title": "Kim yaptı? von, durch ve man",
+   "text": "Edilgen cümlelerin çoğu işi kimin yaptığını söylemez. Bu önemliyse şu yollar var:\n\n• İşi yapan kişi, grup ya da firma için **von + yönelme hâli**: Das Modell wurde **von einer jungen Ingenieurin** entwickelt.\n• Neden için ya da bir şeyin hangi yolla olduğu için **durch + belirtme hâli**: Die Halle wurde **durch einen Brand** zerstört. Durch neue Technik wird Energie gespart.\n• Birinin elindeki alet için **mit + yönelme hâli**: Das Brot wird **mit einem Messer** geschnitten.\n\nMakineler ve doğa bu grupların arasındadır. Onlarla hem **von** hem **durch** duyarsınız, örneğin vom Sturm ya da durch den Sturm. Kişiler için von kullanın.\n\nHer edilgen cümleye von + kişi koymayın. Kişi önemliyse çoğu zaman etken cümle daha iyidir. „Das Frühstück wird von mir gemacht“ normal bir konuşmada tuhaf gelir. Şöyle deyin: Ich mache das Frühstück.\n\nKonuşurken çoğu zaman en kolay yol **man**'dır: Hier **baut man** ein Haus. man yalnızca insanlar için kullanılır ve fiil her zaman er biçimindedir.",
+   "note": "Türkçede kişi için “tarafından” (von), neden için “yüzünden, … ile” (durch), alet için “ile, -le” (mit) denir. Türkçede de “kahvaltı benim tarafımdan yapılıyor” tuhaf gelir.",
+   "head": [
+    "kelime",
+    "örnek"
+   ],
+   "examples": [
+    "Ağaçlar komşular tarafından dikildi.",
+    "Yeni cihaz sayesinde çok su tasarruf ediliyor.",
+    "Kasalar elektrikli bir arabayla salona götürülüyor.",
+    "Bizde meyve pazardan alınır."
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "İşi firma yapıyor: von + yönelme hâli.",
+     "durch bir neden ya da yol bildirir, örneğin durch einen Brand. Ayrıca ondan sonra belirtme hâli gerekir: durch eine Firma.",
+     "mit alet içindir. Firma bir alet değildir."
+    ],
+    [
+     "Hangi kelimeler uygun?",
+     "Neden yağmurdur: durch + belirtme hâli.",
+     "durch doğru, ama belirtme hâli ister: den Regen.",
+     "mit, birinin kullandığı alet içindir."
+    ],
+    [
+     "İş arkadaşınız sizin evde yemeği kimin pişirdiğini soruyor. Hangisi doğal gelir?",
+     "Burada önemli olan kişidir, bu yüzden etken en iyisidir.",
+     "Bir kişiyle ilgili basit bir cevap için bu çok ağırdır.",
+     "sein + ortaç bir sonucu gösterirdi. Burada ise onun her zaman ne yaptığını söylüyorsunuz."
+    ]
+   ]
+  },
+  {
+   "title": "Kapı kapatılıyor – kapı kapalı",
+   "text": "Neredeyse aynı görünen iki cümle:\n\n• **Die Tür wird geschlossen.** Biri onu şimdi kapatıyor. Bu bir **harekettir**.\n• **Die Tür ist geschlossen.** Şimdi kimse bir şey yapmıyor. **Sonucu** görüyorsunuz.\n\nYani: **werden + ortaç** = bir şey oluyor. **sein + ortaç** = iş bitti, şimdi durum böyle.\n\nKüçük bir test: cümle hangi soruya cevap veriyor? **Was passiert?** → hareket. **Wie ist es jetzt?** → sonuç. Um acht Uhr **wird** das Geschäft geschlossen: saat sekizde biri kapıyı kilitliyor. Saat dokuzda önünde durup şöyle dersiniz: Schade, es **ist** schon geschlossen.\n\nGeçmişte de aynı şekilde çalışır: Als ich kam, **wurde** der Tisch gerade gedeckt (birinin bunu yaptığını gördüm). Als ich kam, **war** der Tisch schon gedeckt (hazır masayı gördüm). **den Tisch decken** = tabakları ve bardakları masaya koymak, sofrayı kurmak.\n\nGeçmişte birinin bunu **yaptığını** söylemek istiyorsanız worden'i unutmayın: Das Fenster ist gestern **geschlossen worden**.\n\nsein + ortaç olan her cümle böyle bir sonuç değildir. **Er ist gegangen**, sein ile kurulan normal bir Perfekt'tir: bunu kendisi yaptı.",
+   "note": "Türkçede fark açıktır: kapatılıyor (wird geschlossen), kapalı (ist geschlossen). Cümleyi önce Türkçe düşünün: “kapalı, hazır, tamir edilmiş” diyorsanız sein gerekir.",
+   "head": [
+    "hareket: biri bunu yapıyor",
+    "sonuç: iş bitti"
+   ],
+   "examples": [
+    "Mektup yazıldı bile, yalnızca postaneye götürmem gerekiyor.",
+    "Müze pazartesileri kapalı.",
+    "Yeni köprü mayısta açılıyor.",
+    "Yumurtalar tek tek paketlenmişti."
+   ],
+   "checks": [
+    [
+     "Eve geliyorsunuz ve mutfak güzel görünüyor. Çalışan kimseyi görmediniz. Ne dersiniz?",
+     "Sonucu görüyorsunuz: sein + ortaç.",
+     "Bu, birinin tam şu anda temizlik yaptığı anlamına gelir.",
+     "Mutfak hiçbir şeyi temizleyemez."
+    ],
+    [
+     "Hangi cümle bir hareketi anlatıyor?",
+     "wird geschlossen: bu saatte biri onu kapatıyor.",
+     "Bu, pazartesiye kadar durumun nasıl olduğunu söylüyor: bir sonuç.",
+     "Bu, bütün gün durumun nasıl olduğunu söylüyor: bir sonuç."
+    ]
+   ]
+  },
+  {
+   "title": "Bir fiil, üç iş: werden",
+   "text": "**werden** ile üç işte karşılaştınız. Hangisi olduğunu nasıl anlarsınız? Ona ait olan kelimeye bakın. Bu kelime çoğu zaman cümlenin sonundadır.\n\n• **Sıfat ya da isim** → olmak, … hâline gelmek: Es wird **dunkel**. Er wird **Koch**.\n• **Mastar** → gelecek ya da plan: Ich werde dich **anrufen**.\n• **Ortaç** → edilgen: Ich werde **angerufen**.\n\nYani sonuna kadar okumanız ya da dinlemeniz gerekir. **Ich werde Sie morgen anrufen** ile **Ich werde morgen angerufen** aynı başlar, ama birinci cümlede ben arıyorum, ikincisinde biri beni arıyor.\n\nOrtacı mastara benzeyen fiillere dikkat edin, örneğin **vergessen, verlassen, behalten**. O zaman özne yardım eder: Ich werde den Termin nicht **vergessen** (gelecek, bunu ben yapıyorum). Der Termin wird oft **vergessen** (edilgen, insanlar onu unutuyor).\n\nPeki **würde**? O, gerçek olmayan dünyaya aittir ve bir mastarla kullanılır: Ich **würde** gern hier **arbeiten**. Bir ortaçla ise genellikle **wurde** görürsünüz.",
+   "note": "Türkçede bu üç iş için üç ayrı yol vardır: hava karar**ıyor** (werden + sıfat), seni aray**acağım** (werden + mastar), aran**ıyorum** (werden + ortaç).",
+   "head": [
+    "cümle",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    [
+     "sıfat ya da isim: olmak, … hâline gelmek",
+     "mastar: gelecek, plan",
+     "ortaç: edilgen, biri beni arıyor"
+    ]
+   ],
+   "examples": [
+    "Kız kardeşim doktor oluyor.",
+    "Gelecek yıl daha çok spor yapacağım.",
+    "Merak etmeyin, birazdan sizinle ilgilenilecek.",
+    "Sonbaharda yapraklar sararır ve ağaçlardan düşer."
+   ],
+   "checks": [
+    [
+     "Son kelimeye bakın. Cümle ne demek?",
+     "eingeladen bir ortaçtır: edilgen. Bunu başka biri yapıyor.",
+     "Bunun için mastar gerekir: Wir werden andere Leute einladen.",
+     "Cümle planla değil, davetle ilgili."
+    ],
+    [
+     "Dinleyin. Kim telefon edecek?",
+     "„Ich werde Frau Brandt … anrufen“: mastarla, konuşan kişinin kendi planıdır.",
+     "Bunun için şunu duyardınız: Ich werde von Frau Brandt angerufen.",
+     "Moladan sonra biri telefon edecek."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "Henüz gerçek olmayan kibar bir dilek: würde gern + mastar.",
+     "wurde edilgene aittir ve ortaç ister.",
+     "wird, ich ile kullanılmaz."
+    ]
+   ]
+  },
+  {
+   "title": "Tarladan dükkâna: bir şeyin nasıl yapıldığını anlatmak",
+   "text": "Artık bir şeyin nasıl yapıldığını anlatabilirsiniz. Bu, işte, müzede ya da sınavda karşınıza çıkan tipik bir metindir.\n\n**Sıra kelimeleri** dinleyene yardım eder: zuerst, dann, danach, später, zum Schluss. Onlardan sonra hemen fiil gelir: Danach **werden** die Kartoffeln gewaschen.\n\n**wird'i tekrarlamanız gerekmez.** Aynı özneye birkaç şey oluyorsa tek bir werden biçimi yeter: Die Kartoffeln werden **gewaschen, geschnitten und verpackt**.\n\n**Yan cümlede** werden'in biçimi en sona, ortaçtan sonra gider: Ich weiß, dass das Haus gebaut **wird**. Er sagt, dass es 1950 gebaut **wurde**. Perfekt'te ist ya da sind en sonda durur: …, weil die Maschine gerade geliefert worden **ist**.\n\n**Arada bir değiştirin.** Yalnızca edilgen cümlelerden oluşan bir metin yorar. Araya **entstehen** (Aus Milch entsteht Käse), **kommen** (Die Milch kommt vom Bauernhof) gibi fiiller ya da man'lı cümleler koyun.\n\nBu konu için işe yarayan kelimeler: **der Import**, bir ülkenin yurt dışından satın aldığıdır, **der Export** ise yurt dışına sattığı. Şişeler **dicht** olmalıdır, yani hiçbir şey dışarı akmamalıdır. Birçok makine **elektronisch** yönetilir.",
+   "head": [
+    "ne zaman",
+    "ne oluyor"
+   ],
+   "examples": [
+    "Son olarak şişeler kasalara konuyor ve dağıtılıyor.",
+    "Kâğıdın nasıl yapıldığını biliyor musun?",
+    "Sanırım salon ancak 2015'te yapıldı.",
+    "Eski camdan yeni şişeler yapılıyor."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "dass'tan sonra werden'in biçimi en son kelimedir.",
+     "dass'tan sonra fiil sona gider.",
+     "Ortaç wird'den sonra değil, önce durur."
+    ],
+    [
+     "Patates için doğru sıra hangisi?",
+     "Önce toprağa konurlar, sonra hasat edilir, yıkanır ve paketlenirler.",
+     "Ancak daha önce diktiğiniz bir şeyi hasat edebilirsiniz.",
+     "Hasattan sonra yıkanırlar."
+    ],
+    [
+     "Hangi cümle doğru devam ediyor?",
+     "danach, sonra fiil, sonra özne. İki ortaç için tek bir werden yeter.",
+     "danach'tan sonra hemen fiil gelir.",
+     "İkinci fiil de ortaç olmalıdır: verpackt."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Küçük bir şehrin web sitesinden bir sayfa. Goethe/ÖSD sınavının 2. okuma bölümünde basından alınmış metinler ve bu tür sorular vardır. **verlassen** = ayrılmak, terk etmek.",
+   "checks": [
+    [
+     "Altenfeld neden bu kadar hızlı büyüdü?",
+     "Fabrika kuruldu, iş oldu ve aileler geldi.",
+     "Tarım daha önce de vardı, o zaman orada yalnızca 300 kişi yaşıyordu.",
+     "Hastane, zaten gelmiş olan aileler için yapıldı."
+    ],
+    [
+     "Seksenli yıllarda sorun neydi?",
+     "„das Papier aus dem Import“: yurt dışından alınan kâğıt.",
+     "Tam tersiydi: 800 kişi işini kaybetti.",
+     "Metin binanın çok eski olduğunu söylemiyor."
+    ],
+    [
+     "Bugün binada ne yapılabilir?",
+     "Eski depoda bir kütüphane var, ayrıca orada dans ediliyor, ders görülüyor ve tiyatro oynanıyor.",
+     "Orada artık hiçbir şey üretilmiyor.",
+     "Evler çok önce işçiler için yapıldı, bu binada değil."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "„Zehn Jahre lang stand das Gebäude leer.“ Şehir onu ondan sonra satın aldı.",
+     "Önce on yıl boş kaldı."
+    ]
+   ]
+  },
+  {
+   "task": "Dört tabela ve duyuru. Bu kişiler için ne anlama geliyorlar? **die Kantine** = iş yerindeki yemekhane, **anlegen** = (çim, bahçe) yapmak, düzenlemek.",
+   "checks": [
+    [
+     "Priya 5 Ağustos'ta bir lamba almak istiyor. Doğru olan hangisi?",
+     "„In dieser Zeit wird im Lager verkauft“, girişi de avluda.",
+     "Satış devam ediyor, yalnızca başka bir yerde.",
+     "Tabela internetle ilgili bir şey söylemiyor."
+    ],
+    [
+     "Bir işçinin bugün 13:30'da molası var. Doğru olan hangisi?",
+     "Yalnızca saat bire kadar servis yapılıyor.",
+     "Tabela onun için bir işten söz etmiyor.",
+     "Saat birden sonra yemekhane bir kutlama için kullanılıyor."
+    ],
+    [
+     "Çime neden basılmamalı?",
+     "Daha dün yapıldı.",
+     "Kimse onu biçmiyor. Tabela dünden söz ediyor.",
+     "Tabela çimin gerçek olmadığını söylemiyor."
+    ],
+    [
+     "Büfe neden kapalı?",
+     "der Herd ocaktır ve şu anda bağlanıyor.",
+     "Kimse büfeyi satmıyor.",
+     "Tabela başka bir neden veriyor."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Edilgen için ortaç gerekir. werden + mastar gelecektir, araba da hiçbir şeyi tamir edemez.",
+  "Edilgende yardımcı fiil olan werden'in ortacı ge- olmadan worden'dir.",
+  "Belirtme hâli özne olur, bu yüzden yalın hâl gerekir: der Brief.",
+  "helfen yönelme hâli ister ve yönelme hâli edilgende de kalır.",
+  "es yalnızca 1. konumu doldurur. Orada başka bir kelime varsa es kaybolur.",
+  "İşi yapan kişi von'dan sonra gelir ve von her zaman yönelme hâli ister: meine Schwester → von meiner Schwester.",
+  "Yan cümlede werden'in biçimi en sonda durur."
+ ],
+ "cloze": {
+  "task": "Oleh, iş arkadaşı Marek'e yeni bir müşteri hakkında yazıyor. Her boşluk için doğru kelimeyi seçin. telc B1 sınavında böyle, on boşluklu bir dil bilgisi bölümü vardır (Sprachbausteine, 1. bölüm).",
+  "why": [
+   "Edilgenin Perfekt'i: ist + ortaç + worden.",
+   "Özne die Fahrräder, çoğul: werden.",
+   "früher ve bir ortaç: edilgenin geçmişi, u ile wurden.",
+   "Bunu mühendis yaptı, einem de yönelme hâlidir: von + yönelme hâli. durch belirtme hâli ister, kişiler için de von kullanılır.",
+   "Özne yok, bu yüzden fiil wird olur.",
+   "Özne das Lager. wird, dass'tan sonra sonda durur.",
+   "Sonuç: kapı kapalı. sein + ortaç."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun. Cümleleri tamamlayın ve sizinle ilgili soruları cevaplayın. Sonra olası bir cevaba bakın.",
+  "startsText": [
+   "Bizde en çok otomobil ve giyim üretiliyor. Benim bölgemde çok meyve de hasat ediliyor.",
+   "Oturduğum ev altmışlı yıllarda yapıldı.",
+   "Almanca kursumuzda çok konuşuluyor, bazen de gülünüyor.",
+   "Bir keresinde trende sırt çantam çalındı.",
+   "Burada sigara içilmez."
+  ],
+  "task": "Bir şeyin nasıl yapıldığını anlatın: bir yemek, ekmek, çay, işinizden ya da bölgenizden bir ürün. 50 ila 75 kelime yazın.",
+  "points": [
+   "Bu nedir ve nerede yapılıyor?",
+   "Önce, sonra ve sonunda ne oluyor? En az dört hareket söyleyin.",
+   "Bunun için ne kullanılıyor ya da ne kullanılmıyor?",
+   "Elle mi yapılıyor, makinelerle mi?"
+  ],
+  "check": [
+   "En az dört cümlede werden + ortaç var.",
+   "wird mi, werden mi diye kontrol ettim: tek bir şey mi, birkaç şey mi?",
+   "zuerst, danach, zum Schluss kullandım ve fiil hemen onlardan sonra geliyor.",
+   "Her cümle edilgen değil: man, kommen ya da entstehen ile bir iki cümlem var."
+  ]
+ },
+ "words": [
+  [
+   "fabrika",
+   "Amcam bir mobilya fabrikasında çalışıyor."
+  ],
+  [
+   "sanayi",
+   "Bu bölgede çok sanayi var."
+  ],
+  [
+   "üretici (firma)",
+   "Lütfen doğrudan üreticiye sorun."
+  ],
+  [
+   "üretmek",
+   "Firma, bürolar için lamba üretiyor."
+  ],
+  [
+   "üretim",
+   "Üretim mayısta başlıyor."
+  ],
+  [
+   "işçi",
+   "İşçilerin saat ikide molası var."
+  ],
+  [
+   "depo",
+   "Depoda daha yirmi kasa var."
+  ],
+  [
+   "taşıma, nakliye",
+   "Taşıma üç gün sürüyor."
+  ],
+  [
+   "teslimat, gelen mal",
+   "Teslimat maalesef daha geç geliyor."
+  ],
+  [
+   "paketlemek, sarmak",
+   "Bardakları iyice paketleyebilir misin?"
+  ],
+  [
+   "kullanmak",
+   "Salata için yalnızca limon ve yağ kullanıyorum."
+  ],
+  [
+   "dağıtmak",
+   "Kâğıtları bütün katılımcılara dağıtıyor."
+  ],
+  [
+   "geliştirmek",
+   "Arjun cep telefonları için program geliştiriyor."
+  ],
+  [
+   "geliştirme, gelişme",
+   "Geliştirme beş yıl sürdü."
+  ],
+  [
+   "ortaya çıkmak, oluşmak (etken fiil, anlamı edilgene yakın)",
+   "Kanalın kenarında yeni bir park yapılıyor."
+  ],
+  [
+   "teknik, teknoloji",
+   "Oleh teknikle ilgileniyor."
+  ],
+  [
+   "teknik (sıfat)",
+   "Şu anda teknik bir sorunumuz var."
+  ],
+  [
+   "teknoloji",
+   "Bu teknoloji daha çok yeni."
+  ],
+  [
+   "elektrikli",
+   "Kapının elektrikli bir motoru var."
+  ],
+  [
+   "enerji",
+   "Eski buzdolapları çok enerji harcar."
+  ],
+  [
+   "elektrik santrali",
+   "Elektrik santrali şehrin dışında."
+  ],
+  [
+   "açmak (bir dükkânı, binayı ilk kez)",
+   "Küçük bir kafe açmak istiyor."
+  ],
+  [
+   "açılış",
+   "Açılışta kahve ve pasta vardı."
+  ],
+  [
+   "ithalat",
+   "Kahve ithalatı pahalılaşıyor."
+  ],
+  [
+   "tarım",
+   "Annesi ve babası tarımla geçiniyor."
+  ],
+  [
+   "hasat, ürün",
+   "Yağmur yüzünden hasat kötüydü."
+  ],
+  [
+   "dikmek (ağaç, bitki)",
+   "Avluya bir ağaç diktik."
+  ],
+  [
+   "sulamak; dökmek",
+   "İzindeyken çiçeklerimi sulayabilir misin?"
+  ],
+  [
+   "ot, çimen",
+   "Çimenler hâlâ ıslak."
+  ],
+  [
+   "çim (bahçede, parkta)",
+   "Çocuklar çimde oynuyor."
+  ],
+  [
+   "düşürmek, azaltmak",
+   "Satıcı fiyatı bir kez daha düşürdü."
+  ],
+  [
+   "harcamak, tüketmek",
+   "Yeni araba daha az benzin harcıyor."
+  ],
+  [
+   "yapay",
+   "Bunlar yapay çiçek."
+  ],
+  [
+   "dayanıklı, uzun süre bozulmayan",
+   "Bu süt cumaya kadar bozulmaz."
+  ],
+  [
+   "büfe; atıştırmalık",
+   "İstasyonda iyi bir büfe var."
+  ],
+  [
+   "servis yapmak, hizmet etmek; (makineyi) kullanmak",
+   "Garson önce pencerenin yanındaki masaya servis yapıyor."
+  ],
+  [
+   "yürürlüğe koymak, getirmek; ithal etmek",
+   "Firma yeni çalışma saatleri getiriyor."
+  ],
+  [
+   "talep",
+   "Konut talebi yüksek."
+  ],
+  [
+   "model",
+   "Bu modelin yalnızca mavisi var."
+  ],
+  [
+   "boru",
+   "Bodrumda bir boru bozuk."
+  ],
+  [
+   "geri dönüştürmek",
+   "Eski kâğıt kolayca geri dönüştürülebilir."
+  ]
+ ],
+ "practice": [
+  [
+   "Başlangıcı sonuyla eşleştirin.",
+   "das Brot – wird, die Blumen – werden, ich – werde, du – wirst, ihr – werdet."
+  ],
+  [
+   "Bunu nerede duyarsınız? Dinleyin ve seçin.",
+   "bedient werden: birazdan masanıza bir garson gelecek."
+  ],
+  [
+   "Belediye ağaç dikiyor. Hangi cümle doğru?",
+   "Bäume çoğuldur: werden + ortaç."
+  ],
+  [
+   "Man gibt der Lehrerin ein Buch. Hangi edilgen cümle doğru?",
+   "ein Buch özne olur. der Lehrerin yönelme hâlidir ve öyle kalır."
+  ],
+  [
+   "Yardımcı fiilin şimdiki zamandaki doğru biçimini yazın.",
+   "die Pakete çoğuldur: werden."
+  ],
+  [
+   "Yardımcı fiilin şimdiki zamandaki doğru biçimini yazın.",
+   "Cümlenin öznesi yok: wird."
+  ],
+  [
+   "Ortacı yazın.",
+   "-ieren ile biten fiiller ge- almaz: produziert."
+  ],
+  [
+   "Ortacı yazın.",
+   "aufmachen iki parçalıdır: ge ortada durur, auf-ge-macht."
+  ],
+  [
+   "Ünlüye dikkat ederek dinleyin. Doğru olan hangisi?",
+   "u ile wurde ve letztes Jahr duyuyorsunuz: artık bitti."
+  ],
+  [
+   "Yardımcı fiili Präteritum'da yazın.",
+   "früher, bir de tek bir şey: das Gras wurde … geschnitten."
+  ],
+  [
+   "Perfekt'in son kelimesini yazın.",
+   "Edilgenin Perfekt'i: sind + ortaç + worden, ge- olmadan."
+  ],
+  [
+   "Anlamı ve zamanı aynı olan cümleleri eşleştirin.",
+   "Şimdiki zaman – wird, Präteritum – wurde, Perfekt – ist … worden, bitmiş iş – ist + ortaç."
+  ],
+  [
+   "Resmi kim yaptı? Hangi cümle doğru?",
+   "Bir kişi: von + yönelme hâli, von einem Kind. worden yalnızca ist ya da sind ile kullanılır."
+  ],
+  [
+   "Eksik edatı yazın.",
+   "Neden yangındır, ein Feuer de belirtme hâlidir: durch."
+  ],
+  [
+   "Odaya giriyorsunuz ve masaya bakıyorsunuz. Hangi cümle doğru?",
+   "Bir sonuç görüyorsunuz: sein + ortaç. decken ya da hat gedeckt ile işi masanın kendisi yapmış olurdu."
+  ],
+  [
+   "Hareket mi, sonuç mu? Dinleyin ve seçin.",
+   "wird + gerade: tam şu anda oluyor."
+  ],
+  [
+   "Hangi cümlede ona başka biri bir şey yapıyor?",
+   "untersucht bir ortaçtır: edilgen. Technikerin bir isim (olmak), umziehen bir mastardır (gelecek)."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "abholen iki parçalıdır: abgeholt."
+  ],
+  [
+   "Bunu edilgen biçimle söyleyin.",
+   "Eier çoğuldur: werden. Ortaç sonda durur."
+  ],
+  [
+   "Bunu edilgen biçimle söyleyin.",
+   "das Museum tek bir şeydir: wird. Zaman ortaçtan önce gelir."
+  ],
+  [
+   "Bunu man ile etken biçimde söyleyin.",
+   "man, er biçimini alır: spricht."
+  ],
+  [
+   "Bunu edilgen biçimle, Perfekt'te söyleyin.",
+   "Yönelme hâli kalır. Öznesiz: ist … geholfen worden. Präteritum'daki wurde sofort geholfen aynı anlama gelir."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Seit gestern“ ile başlayın: Dünden beri salonda yeniden çalışılıyor.",
+   "1. konum, sonra wird, ortaç sonda. es yok."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Die Kisten“ ile başlayın: Kasalar bir iş arkadaşı tarafından alındı.",
+   "wurden 2. konumda, von + yönelme hâli ortada, ortaç sonda."
+  ],
+  [
+   "Yardımcı fiilin şimdiki zamandaki doğru biçimini yazın.",
+   "Yan cümlede werden'in biçimi sonda durur. diese Jacken çoğuldur."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Er sagt“ ile başlayın: Kaloriferin yarın tamir edileceğini söylüyor.",
+   "dass'tan sonra: özne, zaman, ortaç ve en sonda wird."
+  ],
+  [
+   "İki cümleyi weil ile birleştirin.",
+   "Edilgen cümle başta gelir ve değişmez. weil'den sonra ist fiili sona gider."
+  ],
+  [
+   "Eksik kelimeyi yazın.",
+   "mit + yönelme hâli, die Maschine de die'li bir kelimedir: mit der."
+  ],
+  [
+   "Önce depo, sonra üretim. Hangi cümle doğru?",
+   "Edilgende daha önceki geçmiş gebaut worden war'dır. Bunu yalnızca tanımanız gerekir."
+  ],
+  [
+   "Artikeli doğru biçimde yazın.",
+   "wegen + tamlayan hâli (Genitiv): der Regen → des Regens."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "eröffnen er- ile başlar, bu yüzden ge- yoktur: eröffnet."
+  ],
+  [
+   "İki cümleyi birleştirin.",
+   "obwohl, ist fiilini sona gönderir. Virgülden sonra hemen wird gelir."
+  ],
+  [
+   "Almanca söyleyin: Arabam şu anda tamir ediliyor.",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Ev yüz yıl önce yapıldı.",
+   ""
+  ]
+ ]
+}

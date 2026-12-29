@@ -1,0 +1,743 @@
+{
+ "title": "Kalorifer bozuk: ev ve komşular — Die Heizung ist kaputt: Wohnen und Nachbarn",
+ "intro": "Bir ev buldunuz. Şimdi bir Alman apartmanında günlük hayat başlıyor: çok sayfalı bir sözleşme, merdiven boşluğunda bir kural listesi, ocak ayında çalışmayan bir kalorifer ve gece yarısı müzik açan bir komşu. Bu derste kuralları ve sözleşmeleri okumayı, bir hasarı gerçekten bir şey yapılacak şekilde bildirmeyi ve komşularla güler yüzlü ama açık konuşmayı öğreniyorsunuz.",
+ "goals": [
+  "kira sözleşmesindeki en önemli kelimeleri anlamak",
+  "apartman kurallarını okumak ve neye izin verildiğini kendi sözlerinizle söylemek",
+  "bir hasarı telefonla ve yazıyla bildirmek: ne, ne zamandan beri, ne istiyorsunuz, ne zamana kadar",
+  "gürültüden kibarca, işe yaramazsa daha kararlı bir şekilde şikâyet etmek",
+  "evinizi anlatmak ve iki evi karşılaştırmak"
+ ],
+ "dialogue": {
+  "scene": "Aylardan ocak. Oleh ev sahibi Herr Keller'i arıyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve Oleh'in sorun hakkında söylediği her şeyi toplayın: ne, ne zamandan beri ve sonucu ne.",
+  "lines": [
+   "Keller, iyi günler!",
+   "İyi günler Herr Keller, ben Oleh Koval. Kaloriferimiz yine bozuldu.",
+   "Ne can sıkıcı! Ne zamandan beri?",
+   "Pazar akşamından beri. Çocuk odası artık yalnızca 15 derece ve soğuk yüzünden şimdi hepimiz oturma odasında uyuyoruz.",
+   "Apartman görevlisiyle konuştunuz mu?",
+   "Evet, dün buradaydı. Ama her şeyi kontrol ettiği hâlde arızayı bulamadı.",
+   "O zaman yarın bir teknisyen çağırıyorum. Evde biri olacak mı?",
+   "Öğleden önceleri karım evde. Bir şey daha var: Yatağımızın durduğu duvar iyice nemlenmiş. Korkarım küf olacak.",
+   "Buna bakmam gerekiyor. Lütfen bir fotoğraf çekin ve bana her şeyi kısaca e-postayla yazın.",
+   "Hemen yapıyorum. Çok teşekkürler Herr Keller!"
+  ],
+  "checks": [
+   [
+    "Oleh'in kızı şu anda neden kendi odasında uyumuyor?",
+    "Yalnızca 15 derece ve „wegen der Kälte schlafen wir jetzt alle im Wohnzimmer“.",
+    "Kimse gürültüden söz etmiyor.",
+    "Hiçbir yer yenilenmiyor. Kalorifer çalışmıyor."
+   ],
+   [
+    "Herr Keller yarın ne yapacak?",
+    "„Dann lasse ich morgen einen Techniker kommen.“ Bu işi onun için başka biri yapıyor.",
+    "İşi bir teknisyene yaptırıyor.",
+    "Apartman görevlisi zaten oradaydı ve arızayı bulamadı."
+   ],
+   [
+    "Herr Keller Oleh'ten ne istiyor?",
+    "Bir fotoğraf ve kısa bir e-posta.",
+    "Bunu kimse söylemiyor. Herr Keller önce bakmak istiyor.",
+    "Kiradan söz etmiyorlar."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Kelime kelime sözleşme",
+   "text": "**Kaltmiete**, **Warmmiete** ve **Kaution** kelimelerini biliyorsunuz. Kira sözleşmesinde böyle başka kelimeler de vardır. Acele etmeyin: sözleşmeyi eve götürüp imzalamadan önce okuyabilirsiniz.\n\n• **der Mieter, die Mieterin** (kiracı) kirayı öder. **der Vermieter, die Vermieterin** (ev sahibi) evi kiraya verir. **der Hausmeister, die Hausmeisterin** (apartman görevlisi) binayla ilgilenir.\n• **die Nebenkosten** (yan giderler) bir tahmindir. Her ay aynı tutarı ödersiniz. Ev sahibi yılda bir kez gerçekten ne kadar kullandığınızı hesaplar. Bu kâğıda **die Abrechnung** denir. Ardından ya ek ödeme yaparsınız ya da para geri alırsınız.\n• **inklusive** ve **einschließlich** (+ tamlayan hâli, Genitiv) = fiyata dâhil. Konuşurken şöyle denir: Das ist mit **drin**.\n• **pauschal** = sonradan hesap yapılmayan sabit fiyat.\n• **fällig** = para o gün orada olmalı.\n• **die Kündigungsfrist** = mektubunuzla sözleşmenin sonu arasındaki süre.\n\nİmzalamadan önce dört şeye bakın: Nebenkosten'a tam olarak neler dâhil? Sözleşme belli bir tarihte bitiyor mu? Küçük tamirler ve boya hakkında ne yazıyor? Verilen her söz sözleşmede var mı? Yalnızca sözle söylenen bir şeyi sonradan kanıtlamak zordur.\n\nEvi **ein Makler** (emlakçı) aracılığıyla bulursanız, ona normalde işi veren kişi ödeme yapar.",
+   "head": [
+    "sözleşmede ya da ilanda",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Kira en geç ayın üçüncü iş gününde orada olmalı.",
+     "bütün yan giderler fiyata dâhil",
+     "ısınma fiyata dâhil, elektrik ayrıca ödeniyor",
+     "Hesap yılda bir kez gelir.",
+     "Bir şey bozuk değilse ve borç yoksa depozitoyu taşındıktan sonra geri alırsınız.",
+     "Kiracının mektubundan sözleşmenin sonuna kadar üç ay geçer."
+    ]
+   ],
+   "examples": [
+    "Isınma kiraya dâhil mi?",
+    "Evin kirası yan giderler dâhil 720 euro.",
+    "Evi emlakçısız bulduk."
+   ],
+   "checks": [
+    [
+     "Bu ne demek?",
+     "pauschal = her şey için tek sabit fiyat.",
+     "pauschal'da sonradan ek hesap yoktur.",
+     "Her kirada olduğu gibi bu aylık fiyattır."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "drin = içinde, fiyata dâhil.",
+     "übrig = geriye kalan.",
+     "fällig = şimdi ödenmesi gereken. Bir fatura için söylenir."
+    ],
+    [
+     "Dinleyin. Doğru olan hangisi?",
+     "Fazla ödemiş, bu yüzden parası geri geliyor.",
+     "Daha çok kullanmış olsaydı böyle olurdu.",
+     "Yalnızca geçen yılla ilgili. Mesaj yeni kira hakkında bir şey söylemiyor."
+    ]
+   ]
+  },
+  {
+   "title": "Apartman kuralları: zorunlu, serbest ya da yasak",
+   "text": "**die Hausordnung** çoğu zaman merdiven boşluğunda (**das Treppenhaus**) asılıdır ya da sözleşmenizin bir bölümüdür. Kurallarda kip fiilli edilgen biçim sık kullanılır, çünkü kurallar herkes içindir:\n\n• **muss … werden** = herkes yapmak zorunda: Der Müll muss getrennt werden.\n• **darf nicht / kein … werden** = yasak.\n• **kann … werden** = mümkün ya da serbest.\n• **ist … zu + fiil** = zorunlu: Die Haustür ist nachts geschlossen zu halten.\n\nBunu **man** ya da **ich** ile kendi sözlerinizle söyleyin, o zaman anlaşılır: Ich darf mein Rad nicht in den Flur stellen.\n\n**Rücksicht nehmen auf** + belirtme hâli (Akkusativ), bir şey yapmadan önce başkalarını düşünmek demektir. Kuralların çoğunun temelinde bu düşünce vardır.\n\n**Sessizlik saatleri** (die Ruhezeiten) genellikle 22 ile 6 arasıdır, pazar günleri ve resmî tatillerde ise bütün gündür. Bazı apartmanlarda öğlen de sessizlik saati vardır. Normal hayat, örneğin ağlayan bir bebek, kurallara aykırı değildir.\n\nBalkonda mangal ve büyük evcil hayvanlar konusu apartmandan apartmana değişir. Bir şey satın almadan önce kurallara bakın ve sorun.",
+   "note": "Türkçede de kurallar edilgen yazılır: Çöpler ayrılmal**ıdır** = Der Müll **muss** getrennt **werden**. Bisiklet bırak**ılmaz** = Hier **dürfen** keine Fahrräder abgestellt **werden**.",
+   "head": [
+    "kural",
+    "kendi sözlerinizle"
+   ],
+   "examples": [
+    "Avlu otopark değildir.",
+    "Giriş katında oturanların küçük bir terası var.",
+    "Çocuklar avluda oynayabilir, o sırada gürültü de olabilir."
+   ],
+   "checks": [
+    [
+     "Kural ne diyor?",
+     "Orada hiçbir şey durmamalı.",
+     "Kural ayakkabıların nerede duramayacağını söylüyor. Çıkarmak hakkında bir şey söylemiyor.",
+     "Yalnızca kapının önündeki yerle ilgili."
+    ],
+    [
+     "Hangi edat uygun?",
+     "Rücksicht nehmen auf + belirtme hâli.",
+     "für bu kalıpla kullanılmaz.",
+     "mit, Rücksicht nehmen ile kullanılmaz."
+    ],
+    [
+     "Kural ne diyor?",
+     "sind … zu + fiil = yapılması zorunlu.",
+     "zu schließen daha yapılacak bir iştir. Birinin oraya gitmesi gerekir.",
+     "Neyin mümkün olduğu değil, ne yapmanız gerektiği anlatılıyor."
+    ]
+   ]
+  },
+  {
+   "title": "Bir şey bozuk: sorunu anlatmak",
+   "text": "Teknisyen ancak sorunun ne olduğunu bilirse doğru parçaları getirebilir. Dört şey söyleyin, en iyisi şu sırayla:\n\n1. Sorun **ne** ve **nerede**? Die Heizung im Kinderzimmer wird nicht warm.\n2. **Ne zamandan beri?** **Seit** Sonntagabend. seit ile şimdiki zaman kullanılır, çünkü durum hâlâ sürüyor.\n3. **Sonucu ne?** **wegen** + isim ya da **weil** + cümle kullanın: **Wegen** der Kälte schläft das Kind schlecht. = Das Kind schläft schlecht, **weil** es so kalt ist. Konuşurken yönelme hâliyle (Dativ) wegen dem Lärm de duyarsınız. Mektupta wegen **des** Lärms yazın.\n4. **Siz ne yaptınız?** Obwohl wir alle Fenster geschlossen haben, zieht es.\n\nHasar için işe yarayan cümleler:\n\n• Etwas **funktioniert nicht** (çalışmıyor), **geht nicht an** (açılmıyor), **geht nicht mehr aus** (artık kapanmıyor).\n• Wasser **tropft** (damlıyor) ya da **läuft** (akıyor).\n• Die Wand ist **feucht** (nemli, biraz ıslak). Bir süre sonra **Schimmel** (küf) oluşur: kötü kokan ve sizi hasta edebilen koyu lekeler. Bunu erken bildirin.",
+   "note": "Türkçede de “pazardan beri çalışmıyor” deriz: Almancada da **seit** ile şimdiki zaman gelir, Seit Sonntag **funktioniert** sie nicht.",
+   "head": [
+    "sorun",
+    "Türkçesi"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Banyonun tavanından su damlıyor.",
+     "Kaloriferin ısısı artırılamıyor.",
+     "Zil çalışmıyor, gelenler kapıyı çalmak zorunda.",
+     "Küvetteki su akıp gitmiyor.",
+     "Dolabın arkasındaki köşede küf var."
+    ]
+   ],
+   "examples": [
+    "Üç günden beri yalnızca soğuk suyumuz var.",
+    "Kilit bozuk olduğu için herkes binaya girebiliyor.",
+    "Her gün kaloriferi yaktığım hâlde oda soğuk kalıyor."
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "Arkasından bir isim geliyor: wegen + tamlayan hâli.",
+     "weil, fiili sonda olan bütün bir cümle ister.",
+     "obwohl da bütün bir cümle ister ve karşıtlık bildirir."
+    ],
+    [
+     "Asansör pazartesi bozuldu. Hâlâ çalışmıyor. Hangi cümle doğru?",
+     "seit + şimdiki zaman: pazartesi başladı ve hâlâ sürüyor.",
+     "Geçmiş zaman, durumun bittiği anlamına gelirdi. Hâlâ süren bir şey için Almancada seit'tan sonra şimdiki zaman kullanılır.",
+     "vor Montag = pazartesiden önce."
+    ],
+    [
+     "Dinleyin. Sorun ne?",
+     "Su alttan çıkıyor ve yer ıslak.",
+     "Su var, ama yanlış yerde.",
+     "Kadın şöyle diyor: „Unsere Waschmaschine läuft.“"
+    ]
+   ]
+  },
+  {
+   "title": "Tamir istemek: ne zamana kadar?",
+   "text": "Kaloriferi siz tamir etmezsiniz, ev sahibi de etmez. O **tamir ettirir**: Er **lässt** die Heizung **reparieren**. Bu yüzden isteğiniz şöyle olur:\n\n**Ich bitte Sie, die Heizung bis Freitag reparieren zu lassen.**\n\nSondaki sıra değişmez: reparieren **zu lassen**. Tarih önemlidir. **bis Freitag** (en geç cuma) olmadan ne zaman çok geç olduğunu kimse bilemez.\n\nÜç kural sizi korur:\n\n1. **Hasarı hemen bildirin.** Yasa bunu ister. Beklerseniz ve hasar büyürse bir kısmını siz ödemek zorunda kalabilirsiniz.\n2. **Yazılı bildirin**, fotoğraf ve tarihle; telefon konuşmasından sonra da. Böylece sonradan kanıtlayabilirsiniz.\n3. **Kirayı kendi kendinize eksik ödemeyin.** Ciddi bir sorunda yasaya göre daha düşük kira mümkündür. Ama çok fazla keserseniz evi kaybetme tehlikesi vardır. Önce bir **Mieterverein**'dan, yani kiracılara hukuki sorularda yardım eden bir dernekten danışmanlık alın. Üyeler yıllık bir ücret öder.\n\nAcil durumda, örneğin bir borudan su akıyorsa, akşam da olsa hemen telefon edin.",
+   "note": "lassen, Türkçedeki “-tir” ekidir: tamir et**tir**mek = reparieren **lassen**.",
+   "head": [
+    "cümle",
+    "nasıl duyulur"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(dostça)",
+     "(çok kibar)",
+     "(net, süreli)",
+     "(ikinci kez)"
+    ]
+   ],
+   "examples": [
+    "Ev sahibi geçen yıl pencereleri yeniletti.",
+    "Bununla yakında ilgilenebilirseniz sevinirim.",
+    "Acil durumda lütfen bina yönetimini arayın."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "Önce asıl fiil, sonra en sonda zu lassen.",
+     "zu son fiile aittir: zu lassen.",
+     "lassen sonda durmalı, zu da onun önünde."
+    ],
+    [
+     "Önce ne yaparsınız?",
+     "Çabuk ve yazılı bir kanıtla.",
+     "Hasar hemen bildirilmeli.",
+     "Bu tehlikelidir. Daha az ödemeden önce danışın."
+    ]
+   ]
+  },
+  {
+   "title": "Gürültü: dostça sözden kararlı söze",
+   "text": "Komşuların çoğu gürültü yaptığını bilmez. Bu yüzden **dostça** ve yüz yüze başlayın. Zili çalın, kim olduğunuzu ve sorunun ne olduğunu söyleyin. Sonra ne istediğinizi söyleyin.\n\nBir kavgadan sonra yaptığınız gibi **ich** ile cümleler kurun: **Ich** kann nicht schlafen. Bunu duymak, Sie sind zu laut! cümlesini duymaktan daha kolaydır.\n\nHiçbir şey değişmezse adım adım yükselebilirsiniz. Tabloya bakın: kibar Könnten Sie …? sorusu bir bildirime dönüşür: **Ich habe Sie schon zweimal gebeten, …** Hâlâ kibarsınız, ama netsiniz. Son adım ev sahibine mektuptur. Gürültünün **ne zaman** ve **ne kadar** sürdüğünü yazın.\n\nYa gürültü yapan **sizseniz**? Uzun bahaneler bulmadan özür dileyin ve bir şey önerin: **Das tut mir leid. Ich habe nicht gewusst, dass man das bei Ihnen so gut hört. Ab zehn mache ich die Musik aus.**\n\nEn iyi çözüm iki taraf için de bir kuraldır: Er darf bis acht üben, **dafür** ist es danach ruhig.\n\n**Ses tonunuz** en az kelimeler kadar önemlidir. Yavaş konuşun ve cümlenin sonunda sesi alçaltın. Her kelimeyi vurgularsanız, bitte ile bile kızgın duyulur.",
+   "head": [
+    "adım",
+    "söyleyeceğiniz cümle"
+   ],
+   "examples": [
+    "Gürültü için lütfen kusura bakmayın, hemen bitiriyoruz.",
+    "Birlikte bir çözüm bulabilir miyiz?",
+    "Cumartesileri komşuların televizyonu yatak odamıza kadar duyuluyor."
+   ],
+   "checks": [
+    [
+     "Ne dersiniz?",
+     "İlk kez: dostça, bir neden ve bir öneriyle.",
+     "İlk kez için bu çok serttir.",
+     "Bu doğru değil. Bu ilk kez oluyor."
+    ],
+    [
+     "Hangi biçim doğru?",
+     "bitten – bat – hat gebeten.",
+     "geboten, bieten'den gelir = sunmak, teklif etmek.",
+     "gebetet, beten'den gelir = dua etmek."
+    ],
+    [
+     "Dinleyin. Kadın nasıl tepki veriyor?",
+     "Bundan utanıyor ve müziğin sesini hemen kısıyor.",
+     "Komşuya kızgın değil, utanıyor.",
+     "Hemen anlıyor: „Ich mache sofort leiser.“"
+    ]
+   ]
+  },
+  {
+   "title": "Evden çıkmak",
+   "text": "Taşınmak istiyorsanız sözleşmeyi kendiniz bitirirsiniz: **Ich kündige den Mietvertrag.** Kiracılar için normal **Kündigungsfrist**, orada ne kadar uzun oturmuş olursanız olun, **üç aydır**.\n\nMektup **en geç ayın üçüncü iş gününde** ev sahibinin elinde olmalıdır. O zaman bu ay da sayılır. Örnek: mektup 2 Mart'ta ulaşıyor. Sözleşme 31 Mayıs'ta biter. 20 Mart'ta ulaşırsa 30 Haziran'da biter.\n\n**Biçim** kuralı katıdır: kâğıt üzerinde, elle atılmış imzanızla. E-posta, fotoğraf ya da mesaj **yetmez**. Sözleşmeyi iki kişi imzaladıysa mektubu da ikisi imzalamalıdır. Sözleşmenizin sonu belliyse ya da ilk yıl kimsenin sözleşmeyi bitiremeyeceği yazıyorsa önce danışın.\n\nSonra **die Übergabe** (teslim) gelir: ev sahibiyle boş evi dolaşır, durumunu (**der Zustand**), hasarları, sayaçlardaki rakamları ve kaç anahtar geri verdiğinizi yazarsınız. Bu listeye **das Protokoll** (tutanak) denir. İmzalamadan önce okuyun.\n\n**Kim boya yapmak zorunda?** Sözleşmeye bakın. Ama oradaki her kural geçerli değildir. Size haksız görünüyorsa boya almadan önce Mieterverein'a sorun.",
+   "head": [
+    "amacınız",
+    "yazacağınız cümle"
+   ],
+   "tableCells": [
+    [
+     "sözleşmeyi bitirmek",
+     "onay almak",
+     "teslim için randevu almak",
+     "depozitoyu geri almak"
+    ],
+    null
+   ],
+   "examples": [
+    "Taşınmadan önce evi iyice temizledik.",
+    "Tutanakta yerde bir leke olduğu yazıyor.",
+    "Ev iyi durumda."
+   ],
+   "checks": [
+    [
+     "Doğru olan hangisi?",
+     "Kâğıt üzerinde, imzalı ve zamanında: en geç mart ayının üçüncü iş gününde.",
+     "Kira sözleşmesini bitirmek için e-posta geçerli değildir.",
+     "O zaman çok geç kalmış olur. Üç ay ancak o zaman başlar."
+    ],
+    [
+     "Hangi fiil uygun?",
+     "einen Vertrag kündigen = bir sözleşmeyi bitirmek.",
+     "entlassen bir kişi için, örneğin bir çalışan için kullanılır. Sözleşme için kullanılmaz.",
+     "beschließen = karar vermek. Sözleşmeyi bitirmez."
+    ]
+   ]
+  },
+  {
+   "title": "Evleri anlatmak ve karşılaştırmak",
+   "text": "Bir evi anlatırken önceki derslerden üç şeye ihtiyacınız var.\n\n**1. Nerede ya da nereye?** Der Tisch **steht am** Fenster (nerede? yönelme hâli, Dativ). Ich **stelle** ihn **ans** Fenster (nereye? belirtme hâli, Akkusativ).\n\n**2. İlgi cümleleri.** İki bilgiyi birleştirirler: Das ist die Küche, **in der** wir auch essen. Wir haben einen Balkon, **auf dem** genau zwei Stühle Platz haben.\n\n**3. Karşılaştırma.** Die Wohnung in der Stadt ist zwar **kleiner als** die andere, **aber** sie liegt zentraler. Je größer die Wohnung ist, desto mehr kostet das Heizen.\n\nKapınızın arkasındaki yere **der Flur** denir. Bazıları **der Gang** ya da **der Korridor** der. Birçok ilanda katlar için kısaltmalar vardır: **UG** (Untergeschoss, zeminin altı), **EG** (Erdgeschoss, giriş katı), **1. OG** (Obergeschoss, birinci kat). **die Etage**, der Stock için; **der Lift** da der Aufzug için başka bir kelimedir.\n\n**möbliert**, mobilyaların eve ait olduğu anlamına gelir. **einrichten** ise sizin yaptığınız şeydir: mobilya seçer, resim asar, evi rahat bir yer yaparsınız.\n\nTek kişilik oda **ein Einzelzimmer**'dir. Güneyde birçok kişi nach Hause yerine **heim** der: Ich gehe heim.\n\n**Sizin için** neyin önemli olduğunu söyleyin: Mir ist wichtig, dass es ruhig ist.",
+   "head": [
+    "konu",
+    "A evi",
+    "B evi"
+   ],
+   "tableCells": [
+    [
+     "(büyüklük)",
+     "(konum)",
+     "(kira)",
+     "(bina)",
+     "(durum)"
+    ],
+    null,
+    null
+   ],
+   "examples": [
+    "B evi daha pahalı olduğu hâlde onu tutardım.",
+    "Koridor o kadar dar ki içine dolap sığmıyor.",
+    "Aradığın raf şimdi bodrumda."
+   ],
+   "checks": [
+    [
+     "Hangi ilgi zamiri uygun?",
+     "Nerede oynuyorlar? in + yönelme hâli, das Zimmer: in dem.",
+     "das, nereye sorusuna cevap verirdi: in das wir gehen.",
+     "den, der'li kelimenin belirtme hâlidir. Burada das Zimmer var."
+    ],
+    [
+     "Tabloya bakın. Renate için hangi ev uygun?",
+     "Giriş katında ve terası var.",
+     "Dördüncü kat, asansör yok: merdiven çıkması gerekirdi.",
+     "A evinde çok merdiven var ve balkondan söz edilmiyor."
+    ]
+   ]
+  },
+  {
+   "title": "Ses: h ve feucht'taki ch",
+   "text": "**Baştaki h**, kelimenin ya da kelime parçasının başında net bir nefestir: **H**aus, **H**eizung, **H**of, Treppen**h**aus, ab**h**olen, be**h**alten. Elinizi ağzınızın önüne tutun. Havayı hissetmelisiniz. h'yi söylemezseniz **Haus**, **aus** olur ve kimse sizi anlamaz.\n\n**Ünlüden sonraki h** okunmaz. Yalnızca ünlüyü uzatır: Ru**h**e, wo**h**nen, se**h**r, Stu**h**l. Bu h söylenmez.\n\n**ch'nin iki sesi vardır.** a, o, u ve au'dan sonra ağzın arkasından gelir: Na**ch**bar, Lo**ch**, Bu**ch**, au**ch**. Bütün öteki harflerden sonra yumuşaktır ve önden gelir: i**ch**, Kü**ch**e, ni**ch**t, mö**ch**te, eu**ch**. **feucht** kelimesinde eu duyarsınız, yani yumuşak olanıdır: feu**ch**t. Zor geliyorsa **ja** kelimesini sesinizi kullanmadan, yalnızca havayla söyleyin. (**sechs** ve **wechseln** kelimelerinde chs, ks gibi duyulur.)\n\nSondaki **-ig**, birçok kişide -ich gibi duyulur, standart olan da budur: ruh**ig**, fäll**ig**. Güneyde sık sık -ik duyarsınız.\n\nŞu cümleyi üç kez okuyun: **Herr Hoffmann heizt nicht, deshalb ist die Küche feucht.**",
+   "note": "Almancadaki h, Türkçedeki “hava”nın h'si gibidir. Ünlüden sonraki h ise ğ gibi davranır: okunmaz, ünlüyü uzatır (Ru**h**e, “da**ğ**”).",
+   "head": [
+    "kelimeler",
+    "ne duyuyorsunuz"
+   ],
+   "tableCells": [
+    null,
+    [
+     "h net bir nefestir",
+     "h okunmaz, ünlü uzundur",
+     "yumuşak ch, önden",
+     "sert ch, arkadan"
+    ]
+   ],
+   "examples": [
+    "Evin arkasında sessiz bir avlu var.",
+    "Gece de hava oldukça nemliydi.",
+    "Sizi bugün ziyaret etmek istiyorum."
+   ],
+   "checks": [
+    [
+     "Dinleyin. Hangi kelimeyi duyuyorsunuz?",
+     "Başta h'nin nefesini, sonra da s-t'yi duyuyorsunuz.",
+     "Auto'da h yoktur ve kelime o ile biter.",
+     "Außen'de h yoktur ve kelime iki hecelidir."
+    ],
+    [
+     "Hangi kelimede feucht'taki ch var? Kelimeleri sesli söyleyin.",
+     "ei'dan sonra ch yumuşaktır, eu'dan sonraki gibi.",
+     "o'dan sonra ağzın arkasından gelir.",
+     "a'dan sonra ağzın arkasından gelir."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Goethe/ÖSD B1 okuma sınavının 5. bölümünde bunun gibi kurallı bir metin ve üçer cevaplı dört soru vardır. Önce soruyu okuyun, sonra metinde doğru yeri bulun. **die Kohle** = kömür, ateş için kullanılan siyah madde.",
+   "checks": [
+    [
+     "Hangi devam doğru?",
+     "„Wer einmal länger feiern möchte, sollte die anderen einige Tage vorher informieren.“",
+     "Pazar günleri özellikle sessiz olmak gerekir.",
+     "Ötekiler biliyorsa arada bir mümkündür."
+    ],
+    [
+     "Hangi devam doğru?",
+     "Bunu bir firma yapıyor, masraflar da Nebenkosten'ın içinde.",
+     "Hiçbir kiracının temizlemesi gerekmiyor. Bir firma geliyor.",
+     "Apartman görevlisi burada yalnızca hasarlarla ilgileniyor."
+    ],
+    [
+     "Hangi devam doğru?",
+     "Mobilya avluda duramaz. Tek bir parça için bile Müllabfuhr aranır.",
+     "„Möbel … dürfen dort nicht abgestellt werden.“",
+     "Ona bir şey hasar görünce gidilir."
+    ],
+    [
+     "Hangi devam doğru?",
+     "Yazılı izin gerekir, hem de köpek gelmeden önce.",
+     "İzni apartman görevlisi değil, ev sahibi verir.",
+     "Kurallar komşulara sormayı istemiyor."
+    ]
+   ]
+  },
+  {
+   "task": "Bu ev şu kişiler için uygun olur muydu? İlanı ve cümleleri okuyun.",
+   "checks": [
+    [
+     "Doğru mu, yanlış mı?",
+     "Ev yalnızca iki yıllığına, sahibi geri dönene kadar.",
+     "„Die Wohnung wird für zwei Jahre vermietet.“"
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "möbliert = mobilyalar zaten var.",
+     "İlanın ilk kelimesine bakın."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Isınma ve su dâhil, ama elektrik ve internet ayrıca ödeniyor.",
+     "„Strom und Internet extra.“"
+    ]
+   ]
+  },
+  {
+   "task": "Bu not bina kapısının yanında asılı. **rüber** = buraya, bize.",
+   "checks": [
+    [
+     "Parti çok gürültülü olursa ne yapmalısınız?",
+     "„… klopfen Sie bitte einfach.“",
+     "O zaman çok geç olur, bunu da önermiyor.",
+     "Merle bunu doğrudan komşularla çözmek istiyor."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "wegen yalnızca isimle kullanılır. Bütün bir cümle varsa weil kullanın, fiil de sonda olsun.",
+  "zu son fiile aittir: reparieren zu lassen.",
+  "Durum hâlâ sürüyor, bu yüzden Almancada seit'tan sonra şimdiki zaman kullanılır.",
+  "stehen nerede diye sorar: am + yönelme hâli. ans, stellen ile gelir.",
+  "Yatak duvarın yanında duruyor. Edat ilgi zamirinin önünde durmalıdır.",
+  "bitten – gebeten. geboten, bieten'e aittir.",
+  "Rücksicht nehmen auf + belirtme hâli."
+ ],
+ "cloze": {
+  "task": "Telefon konuşmasından sonra Oleh, Herr Keller'e yazıyor. Her boşluk için doğru kelimeyi seçin. DTZ'de (okuma, 5. bölüm) ve telc B1 sınavında (Sprachbausteine, 1. bölüm) boşluklar böyledir.",
+  "why": [
+   "Pazar akşamı başladı ve hâlâ öyle: seit. ab ileriye bakar.",
+   "İsimden önce ve bu bir neden: wegen + tamlayan hâli.",
+   "Oradaydı, ama hiçbir şey değişmedi: karşıtlık, fiil de sonda.",
+   "Yatak duvarın yanında duruyor: an + yönelme hâli: an der.",
+   "Herr Keller bunu başkasına tamir ettiriyor: bitten … reparieren zu lassen.",
+   "jemand, ilgi cümlesinin öznesidir: jemand, der … öffnet.",
+   "Saatle ilgili dolaylı bir soru: wann."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun. Bu durumlara sesli tepki verin. Sonra olası bir cevaba bakın.",
+  "startsText": [
+   "İyi akşamlar, ben yan dairede oturuyorum. Müziğin sesini biraz kısabilir misiniz lütfen? Yarın erken kalkmam gerekiyor.",
+   "Saat ondan sonra daha sessiz olmanızı sizden iki kez rica ettim. Lütfen bir çözüm bulabilir miyiz?",
+   "Üzgünüm, bunu bilmiyordum. Koridora halı sereceğim.",
+   "Evim aydınlık ve kahvaltı etmeyi sevdiğim bir balkonu var. Maalesef banyo çok küçük.",
+   "Yan giderlere neler dâhil? Son hesap ne kadardı?"
+  ],
+  "task": "Şimdi ev sahibeniz Frau Peters'e bir e-posta yazın. Banyonuzun tavanından su damlıyor. Yaklaşık 80 ila 100 kelime yazın ve dört maddenin hepsi hakkında bir şey söyleyin. DTZ'de böyle bir mesaj için 30 dakikanız vardır.",
+  "points": [
+   "Ne bozuk ve ne zamandan beri?",
+   "Bunun sonucu ne?",
+   "Frau Peters ne yapmalı ve ne zamana kadar?",
+   "Teknisyen ne zaman gelebilir?"
+  ],
+  "check": [
+   "Dört maddenin hepsi hakkında bir şey yazdım, selamlama ve kapanış da var.",
+   "Neyin, nerede ve ne zamandan beri bozuk olduğu belli.",
+   "Bir cümlede tarihle birlikte … zu lassen var.",
+   "wegen'i isimle ya da weil'ı fiil sonda olacak şekilde kullandım.",
+   "Kibar kalıyorum, ama ne istediğim belli."
+  ]
+ },
+ "words": [
+  [
+   "(binada) oturan kişi, sakin",
+   "Bu evde oturanlar birbirini iyi tanıyor."
+  ],
+  [
+   "durum, hâl",
+   "Banyo ne durumdaydı?"
+  ],
+  [
+   "merdiven boşluğu",
+   "Merdiven boşluğunda ışık bozuk."
+  ],
+  [
+   "koridor, hol",
+   "Ceketini lütfen koridora as!"
+  ],
+  [
+   "avlu",
+   "Avluda yaşlı bir ağaç var."
+  ],
+  [
+   "teras",
+   "Hava güzelken terasta yemek yeriz."
+  ],
+  [
+   "küvet",
+   "İşten sonra küvete uzanmayı severim."
+  ],
+  [
+   "(kapı) zili",
+   "Lütfen zile iki kez basın."
+  ],
+  [
+   "(kapı zili) çalmak",
+   "Zil çaldı, kapıyı açar mısın?"
+  ],
+  [
+   "(kapıya) vurmak, kapıyı çalmak",
+   "İçeri girmeden önce lütfen kapıyı çalın."
+  ],
+  [
+   "içeri girmek",
+   "İçeri girin, kapı açık!"
+  ],
+  [
+   "gürültü",
+   "İnşaattaki gürültü saat yedide başlıyor."
+  ],
+  [
+   "sessiz, sakin",
+   "Geceleri burası çok sessiz."
+  ],
+  [
+   "başkalarını düşünme, anlayış",
+   "Anlayışınız için teşekkürler!"
+  ],
+  [
+   "nemli",
+   "Havlu hâlâ nemli."
+  ],
+  [
+   "küf",
+   "Banyodaki küfü hemen bildirmemiz gerekiyor."
+  ],
+  [
+   "(evi) ısıtmak, kaloriferi yakmak",
+   "Yatak odasını çok az ısıtıyoruz."
+  ],
+  [
+   "klima",
+   "Yazın ofisteki klima çok soğuk."
+  ],
+  [
+   "mobilyalı, eşyalı",
+   "İlk yıl için mobilyalı bir oda arıyorum."
+  ],
+  [
+   "eşya, donanım; kurum",
+   "Mutfak eşyaları ev sahibine ait."
+  ],
+  [
+   "döşemek, (evi) düzenlemek",
+   "Odasını çok güzel döşedi."
+  ],
+  [
+   "süslemek",
+   "Odayı çiçeklerle süslüyoruz."
+  ],
+  [
+   "masraf, giderler",
+   "Tamir masrafını ev sahibi ödüyor."
+  ],
+  [
+   "hesap, (yıllık) hesap dökümü",
+   "Geçen yılın hesabını aldınız mı?"
+  ],
+  [
+   "dâhil",
+   "Kahvaltı dâhil."
+  ],
+  [
+   "dâhil, … da içinde",
+   "Dükkân cumartesi dâhil kapalı."
+  ],
+  [
+   "ödeme günü gelen",
+   "Bir sonraki ödeme 1 Nisan'da yapılacak."
+  ],
+  [
+   "içinde",
+   "Çantanın içinde artık hiçbir şey yok."
+  ],
+  [
+   "çöp toplama (servisi)",
+   "Çöpçüler her salı geliyor."
+  ],
+  [
+   "mangal, ızgara",
+   "Mangala iki sosis daha koy!"
+  ],
+  [
+   "düzenli, derli toplu",
+   "Tim'in evi nadiren düzenlidir."
+  ],
+  [
+   "iyice, dikkatlice",
+   "Sözleşmeyi dikkatlice okuyun!"
+  ],
+  [
+   "kalan, artan",
+   "Çorbadan biraz kaldı mı?"
+  ],
+  [
+   "tek tek, ayrı ayrı",
+   "Sandalyeler tek tek de satın alınabiliyor mu?"
+  ],
+  [
+   "kulübe, dağ evi",
+   "Tatilde dağda bir kulübede kaldık."
+  ],
+  [
+   "kiraya verme",
+   "Turistlere kiraya vermek burada yasak."
+  ],
+  [
+   "emlakçı",
+   "Emlakçı bize üç ev gösterdi."
+  ],
+  [
+   "sözleşmeyi bitirme süresi, ihbar süresi",
+   "Sözleşmenizdeki ihbar süresi ne kadar?"
+  ]
+ ],
+ "practice": [
+  [
+   "Hangileri birbirine ait?",
+   "vermitteln = iki tarafı bir araya getirmek, burada: kiracıyla ev sahibini."
+  ],
+  [
+   "Tabelada şöyle yazıyor: „Im Flur dürfen keine Sachen abgestellt werden.“ Bu ne demek?",
+   "dürfen + kein = yasak."
+  ],
+  [
+   "Mesajı dinleyin. Doğru olan hangisi?",
+   "Sekizden on ikiye kadar su yok. Elektrik normal çalışıyor."
+  ],
+  [
+   "Kelimeyi yazın. f ile başlıyor.",
+   "feucht = biraz ıslak. Yumuşak ch ile söyleyin."
+  ],
+  [
+   "Kelimeyi yazın. R ile başlıyor.",
+   "Rücksicht nehmen auf + belirtme hâli = başkalarını düşünmek."
+  ],
+  [
+   "Kelimeyi yazın. f ile başlıyor.",
+   "fällig = para o gün orada olmalı."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "Yazarken: wegen + tamlayan hâli, der Umzug → des Umzugs. Konuşurken birçok kişi wegen dem Umzug der."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "heizen, başta net bir h ile."
+  ],
+  [
+   "Zil dün bozuldu ve hâlâ çalışmıyor. Hangi cümle doğru?",
+   "Hâlâ süren bir şey için seit + şimdiki zaman."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "Bunu benim için başkası yapıyor: ich lasse … reparieren."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Ich“ ile başlayın: Sizden zili tamir ettirmenizi rica ediyorum.",
+   "Sonda: reparieren zu lassen."
+  ],
+  [
+   "İki cümleyi birleştirin.",
+   "Neden, weil'lı bölümde durur. Virgülden sonra hemen fiil gelir."
+  ],
+  [
+   "Bunu bir kural gibi, edilgen biçimle söyleyin.",
+   "darf + nicht + ortaç + werden. Burada özne yoktur."
+  ],
+  [
+   "Kuralı normal Almancayla söyleyin.",
+   "sind … zu schließen = kapatılmak zorunda."
+  ],
+  [
+   "İki komşuyu dinleyin. Doğru olan hangisi?",
+   "Öteki komşuda elektrik vardı. Demek ki sorun yalnızca bir dairede."
+  ],
+  [
+   "İlgi zamirini yazın.",
+   "Nerede? auf + yönelme hâli, der Balkon: auf dem."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "Nereye? in + belirtme hâli: in den Flur."
+  ],
+  [
+   "Kararlı ama kibar olmak istiyorsunuz. Hangi cümle doğru?",
+   "bitten + belirtme hâli (Sie), sonra zu + fiil."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Könnten Sie bitte“ ile başlayın: Televizyonun sesini biraz kısabilir misiniz lütfen?",
+   "machen fiili sonda durur."
+  ],
+  [
+   "Dinleyin. Sözleşme ne zaman bitiyor?",
+   "Mayıs, haziran ve temmuz sayılır. Sözleşme temmuzun son günü biter."
+  ],
+  [
+   "Eksik kelimeyi yazın.",
+   "Son günü söylüyorsunuz: zum + tarih."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "gründlich = her köşeyi temizlersiniz."
+  ],
+  [
+   "Kelimeyi yazın. ü ile başlıyor.",
+   "übrig sein = artmak, geriye kalmak."
+  ],
+  [
+   "İki odayı karşılaştırıyorsunuz. Hangi cümle doğru?",
+   "Karşılaştırma biçimi (Komparativ) + als. Standart Almancada wie yalnızca so … ile kullanılır: so groß wie."
+  ],
+  [
+   "Eksik kelimeyi yazın.",
+   "je + karşılaştırma biçimi, sonra desto ya da umso + karşılaştırma biçimi."
+  ],
+  [
+   "İlgi cümlesiyle tek cümle yapın.",
+   "an + yönelme hâli: an der. İlgi cümlesi iki virgülün arasında durur."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "Gerçek olmayan geçmiş: kommen, sein ile kullanılır, yani gekommen wäre."
+  ],
+  [
+   "Cümleyi iki kelimeyle tamamlayın.",
+   "nicht brauchen + zu = gerekli değil."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "der Student, n-Deklination isimlerindendir: mit einem Studenten."
+  ],
+  [
+   "İki cümleyi birleştirin.",
+   "Onlara engel olması gereken şey obwohl'lu bölümde durur."
+  ],
+  [
+   "Almanca söyleyin: Yatak odamızdaki kalorifer pazartesiden beri çalışmıyor.",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Kilidi tamir edecek birini gönderebilir misiniz lütfen? (tamir ediyor = repariert)",
+   ""
+  ]
+ ]
+}

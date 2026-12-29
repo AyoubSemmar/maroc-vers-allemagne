@@ -1,0 +1,751 @@
+{
+ "title": "İş başvurusu: ilan, öz geçmiş, görüşme — Die Bewerbung: Anzeige, Lebenslauf, Gespräch",
+ "intro": "Priya ilginç bir iş ilanı buldu. Bu derste onunla bütün yolu gidiyorsunuz: ilanı okuyor, kısa bir telefon konuşması yapıyor, öz geçmişi ve başvuru mektubunu yazıyor, görüşmede soruları cevaplıyor, sonra da evet, hayır ya da “Karar verdiniz mi?” diyorsunuz. Aynı adımlar hem iş hem de meslek eğitimi yeri için geçerlidir. Her bölümde kendinizle ilgili cümleler de topluyorsunuz, böylece sonunda kendi başvurunuz neredeyse hazır oluyor.",
+ "goals": [
+  "bir iş ilanının gerçekten ne istediğini ve ne sunduğunu anlamak",
+  "cümleler yerine kısa satırlarla Almanca bir öz geçmiş yazmak",
+  "beş bölümlü bir başvuru mektubu yazmak",
+  "görüşmede deneyiminizden, güçlü ve zayıf bir yönünüzden söz etmek",
+  "iş hakkında soru sormak ve bir teklifi kibarca kabul etmek ya da geri çevirmek"
+ ],
+ "dialogue": {
+  "scene": "Priya, Köln'deki küçük bir mobilya atölyesinin bürosunda oturuyor. Firmayı Frau Holm yönetiyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve Priya'nın eski işini nasıl anlattığını işaretleyin.",
+  "lines": [
+   "Frau Nair, gelmeniz ne güzel. Lütfen biraz kendinizden söz edin.",
+   "Memnuniyetle. Koçi'de ekonomi okudum. Sonra neredeyse altı yıl bir mobilya firmasının müşteri hizmetlerinde çalıştım.",
+   "Orada görevleriniz nelerdi?",
+   "Yurt dışına yapılan teslimatlarla ilgileniyordum. Son yıl küçük bir ekibi yönettim.",
+   "Peki 2025'ten beri çalışmadınız mı?",
+   "Hayır. Bu sürede Köln'e taşındım ve yoğun bir şekilde Almanca öğrendim. Şimdi yeniden mesleğimde çalışmak istiyorum.",
+   "Özellikle neyi iyi yaparsınız?",
+   "Bir müşteri çok kızgın olsa bile sakin kalırım. Çoğu zaman bir çözüm bulmayı başarırım.",
+   "Burada tam da buna ihtiyacımız var! Bize başka sorunuz var mı?",
+   "Evet. Normal bir iş günü nasıl geçiyor ve başlangıçta bana her şeyi kim gösterecek?"
+  ],
+  "checks": [
+   [
+    "Priya son işinde ne yaptı?",
+    "Müşteri hizmetleri; teslimatlarla da ilgileniyordu.",
+    "Firma mobilya satıyordu, ama Priya müşteri hizmetlerinde çalışıyordu.",
+    "Ekonomi (Wirtschaft) okudu. Bu dersi kendisi vermedi."
+   ],
+   [
+    "Frau Holm 2025'ten sonraki dönemi soruyor. Priya nasıl tepki veriyor?",
+    "Taşınmış ve Almanca öğrenmiş, sonra da şimdi ne istediğini söylüyor.",
+    "Soruya açıkça cevap veriyor.",
+    "Bunu söylemiyor. Önce Almanca öğrendi."
+   ],
+   [
+    "Priya hangi güçlü yönünü söylüyor?",
+    "Bir müşteri kızgın olunca sakin kalıyor ve çözüm buluyor.",
+    "Hızdan söz etmiyor.",
+    "Bu bölümde dillerden söz etmiyor."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "İlanı okumak: şart mı, avantaj mı?",
+   "text": "Alman iş ilanlarında normalde dört bölüm vardır: biz kimiz, görevleriniz (**Ihre Aufgaben**), sizden beklenenler (**Ihr Profil** ya da **Das bringen Sie mit**), sunduklarımız (**Wir bieten**).\n\nÜçüncü bölümü iki kez okuyun ve ikiye ayırın:\n\n• **şart**: setzen wir voraus, erforderlich, Sie haben …\n• **olursa iyi**: von Vorteil, wünschenswert, gern auch …\n\nBirçok kişi, tek bir madde eksik olduğu için başvurmaz. Şart olan maddelerin çoğu sizde varsa başvurun.\n\nMeslek adının arkasında neredeyse her zaman **(m/w/d)** görürsünüz: männlich, weiblich, divers. Bu, işin herkese açık olduğu anlamına gelir. İnsanları cinsiyeti, dini ya da kökeni yüzünden dışarıda bırakan ilanlar yasaktır. Kendi mektubunuzda size uyan biçimi kullanın: Verkäufer ya da Verkäufer**in**, Kellner ya da Kellner**in**, Direktor ya da Direktor**in**, Koch ya da Köch**in**, Arzt ya da Ärzt**in**. (Lokantada bazı müşteriler garsona bugün de bazen **Herr Ober** der.)\n\n**in Vollzeit** (tam zamanlı) genellikle haftada 35 ila 40 saattir, **in Teilzeit** (yarı zamanlı) daha azdır. **halbtags** = yarım gün. **unbefristet** = sözleşmenin belli bir sonu yok. **eine Aushilfe**, çok iş olduğunda yardım eden geçici çalışandır.",
+   "note": "Türkçede meslek adı kadın ve erkek için aynıdır: aşçı, satıcı. Almancada kadınlar için çoğu zaman **-in** gelir: der Koch, die Köch**in**.",
+   "head": [
+    "ilanda",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    [
+     "herkese açık",
+     "bütün hafta / daha az saat",
+     "hemen başlayabilirsiniz",
+     "Deneyim olursa iyi olur, ama deneyimsiz de başvurabilirsiniz.",
+     "Ehliyetiniz olmalı. Ehliyet yoksa başvurmanın anlamı yok.",
+     "mesleğe yeni başlayanlar için de uygun"
+    ]
+   ],
+   "examples": [
+    "Haftada iki akşam için güvenilir bir geçici çalışan arıyoruz.",
+    "Firma esnek çalışma saatleri ve iyi bir ücret sunuyor.",
+    "Kadroya 1 Temmuz'dan itibaren biri alınacak."
+   ],
+   "checks": [
+    [
+     "Bu ne demek?",
+     "von Vorteil = yararı olur, ama gerekli değil.",
+     "Bunun için erforderlich ya da Voraussetzung denirdi.",
+     "Cümle firmanın ne sunduğunu değil, neyi istediğini söylüyor."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "Daha az saat, böylece öğlen vakti olur.",
+     "O zaman bütün gün çalışırdı.",
+     "die Leitung, bir ekibin başında olmak demektir."
+    ],
+    [
+     "Radyodaki ilanı dinleyin. Doğru olan hangisi?",
+     "„… arbeiten auch gern am Wochenende.“",
+     "„Erfahrung ist nicht nötig.“",
+     "ab sofort = hemen."
+    ]
+   ]
+  },
+  {
+   "title": "Yazmadan önce kısa bir telefon konuşması",
+   "text": "İki dakikalık bir telefon konuşması size yardım edebilir. İşin hâlâ boş olup olmadığını öğrenirsiniz, mektubunuz için adı alırsınız, firma da Almanca konuşabildiğinizi duyar.\n\nBunu kâğıt üzerinde hazırlayın:\n\n1. **Kim olduğunuzu ve neden aradığınızı söyleyin.** Yavaş konuşun.\n2. İlanda cevabı olmayan **iki üç soru sorun**. Dolaylı sorular kibar duyulur: Können Sie mir sagen, **ob** die Stelle noch frei ist?\n3. **Adı sorun:** An **wen** schicke ich meine Bewerbung? Adı tekrarlayın ve harf harf söyleyin.\n4. **Teşekkür edin** ve bu konuşmayı sonra mektubunuzda kullanın: Vielen Dank für das freundliche Gespräch am Montag.\n\nBu ilk konuşmada para ya da izin sormayın. Bunun için daha sonra zaman olacak.\n\n**Sesiniz:** İnsanlar heyecanlıyken çoğu zaman çok hızlı konuşur. Adınızı söylemeden önce bir nefes alın. Sonra her cümlede **tek** bir kelimeyi vurgulayın, yeni olanı: Ich rufe wegen der **STEL**le im Kundenservice an.",
+   "head": [
+    "adım",
+    "söyleyeceğiniz cümle"
+   ],
+   "tableCells": [
+    [
+     "kim olduğunuzu ve neden aradığınızı söylemek",
+     "işin boş olup olmadığını sormak",
+     "bir soru daha sormak",
+     "adı sormak",
+     "bundan sonra ne yapacağınızı söylemek"
+    ],
+    null
+   ],
+   "examples": [
+    "Adı harf harf söyleyebilir misiniz lütfen?",
+    "Telefon numaranızı bana iş bulma servisi verdi.",
+    "Diplomalarımı ve belgelerimi de göndereyim mi?"
+   ],
+   "checks": [
+    [
+     "Kişinin adını öğrenmek istiyorsunuz. Hangi soru doğru?",
+     "schicken an + belirtme hâli (Akkusativ): an wen.",
+     "an burada belirtme hâli ister, çünkü mektup oraya gidiyor.",
+     "Edat eksik. an olmadan şöyle sorulurdu: Wem schicke ich …?"
+    ],
+    [
+     "Hangi kelime uygun?",
+     "wegen + isim = aramanın nedeni.",
+     "weil bütün bir cümle ister.",
+     "um, bitten ile ya da um … zu kalıbında kullanılır."
+    ]
+   ]
+  },
+  {
+   "title": "Öz geçmiş: cümle değil, satır",
+   "text": "**Der Lebenslauf** bir tablodur, bir ya da iki sayfadır. Her bölümde en yeni şey **başta** durur. Solda ay ve yıl, sağda ne yaptığınız yazar.\n\nBölümler:\n\n1. **Kişisel bilgiler:** ad, adres, telefon, e-posta. Dininizi ya da evli olup olmadığınızı yazmanız gerekmez. Fotoğraf koyabilirsiniz ve birçok firma bunu hâlâ sever, ama göndermek zorunda değilsiniz.\n2. **İş deneyimi** (die **Berufserfahrung**): meslek, firma, yer, iki üç görev. Üniversite sırasındaki küçük işler (**jobben**) de sayılır.\n3. **Okul, meslek eğitimi, üniversite:** aldığınız diplomayla birlikte\n4. **Diller**, seviyesiyle: Deutsch B1\n5. **Başka beceriler:** bilgisayar, ehliyet, gönüllü çalışma\n6. isterseniz yer, tarih ve imza. Birçok kişi bunları hâlâ ekler, ama zorunlu değildir.\n\nÖz geçmişte **ich** ve tam cümle yoktur. Kelime kurma dersinde gördüğünüz gibi fiil **isim** olur: Ich habe Kunden beraten → **Beratung** von Kunden. Ondan sonra **von** ya da tamlayan hâlini (Genitiv) kullanın: Leitung **eines** Teams.\n\nHâlâ sürüyorsa **seit 2025** yazın. Yabancı diplomaları tercüme ettirin. Burada kimsenin bilmediği bir okulu ya da mesleği birkaç kelimeyle açıklayın.",
+   "note": "Türkçe öz geçmişte de öyledir: “Müşterilere danışmanlık yaptım” yerine “müşteri danışmanlığı” yazarsınız = **Beratung** von Kunden.",
+   "head": [
+    "cümle olarak",
+    "öz geçmişte"
+   ],
+   "examples": [
+    "2021'de mühendislik diplomasını aldı.",
+    "İş deneyimim birinci sayfada yazıyor.",
+    "Üniversitede okurken bir kafede çalışıyordu."
+   ],
+   "checks": [
+    [
+     "Bunu öz geçmişe nasıl yazarsınız?",
+     "Fiilden yapılmış iki isim, ich yok.",
+     "Bu hâlâ ich ile kurulmuş bir cümle.",
+     "Öz geçmiş satırı, sırası bozuk bir cümle değildir. İsim kullanın."
+    ],
+    [
+     "Berufserfahrung bölümünde hangi satır başta durur?",
+     "Her bölümde en yeni şey en üstte durur.",
+     "Bu ikinci satır.",
+     "Diploma, okul ve üniversite bölümüne aittir."
+    ],
+    [
+     "Görev listesine hangi kelime uygun?",
+     "Görevin ismi: die Leitung.",
+     "geleitet bir ortaçtır. Tam cümlede habe ister: Ich habe ein Team geleitet.",
+     "Öz geçmişte fiil değil, isim kullanılır."
+    ]
+   ]
+  },
+  {
+   "title": "Mektup, 1. bölüm: konu ve ilk cümle",
+   "text": "**Das Anschreiben** (başvuru mektubu) en fazla bir sayfadır. Beş bölümü vardır:\n\n1. **konu**: Bewerbung um die Stelle als …\n2. **neden yazıyorum**\n3. bir örnekle **ne yapabiliyorum**\n4. **neden bu firma**\n5. **kapanış**: ne zaman başlayabilirim ve görüşmeye gelmek isterim\n\nBurada 1. ve 2. bölüm var. Anahtar fiil **sich bewerben**'dir ve tek cümlede dört farklı bölümle kullanılabilir:\n\n• **um** ya da **auf** + belirtme hâli (Akkusativ): iş. İkisi de doğrudur: um **die** Stelle, auf **die** Stelle.\n• **als** + artikel **olmadan** meslek: als Koch, als Verkäuferin\n• **bei** + yönelme hâli (Dativ): firma: bei Ihn**en**, bei **der** Firma Holm\n• Meslek eğitimi yeri ya da kurs için **für** + belirtme hâli de sık kullanılır: für **einen** Kurs\n\nMeslek eğitimi için şöyle yazarsınız: Bewerbung um einen Ausbildungsplatz **zum** Koch, **zur** Pflegefachfrau.\n\n**Hiermit bewerbe ich mich …** doğrudur ve güvenlidir. Bir neden gösteren ilk cümle daha iyidir: Ihre Anzeige hat mich angesprochen, **weil** …",
+   "note": "Türkçede bir işe “başvururuz” ve -e eki yeter: işe başvurmak. Almancada bunun yerine **um** (ya da auf) + belirtme hâli gelir: sich **um die** Stelle bewerben.",
+   "head": [
+    "ilk cümleler",
+    "Türkçesi"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Bu mektupla aşçı kadrosuna başvuruyorum.",
+     "Telefondaki güzel konuşma için çok teşekkür ederim.",
+     "İlanınız hemen ilgimi çekti, çünkü çocuklarla çalışmayı seviyorum.",
+     "Fırıncılık meslek eğitimi yeriyle çok ilgileniyorum."
+    ]
+   ],
+   "examples": [
+    "Aynı anda üç firmaya başvurdu.",
+    "Başvuru mektubunda size biri yardım etti mi?",
+    "Eğitimli bir araba tamircisi olarak arabalar konusunda çok deneyimim var."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "um + belirtme hâli, als + artikelsiz meslek.",
+     "um belirtme hâli ister: die Stelle.",
+     "als'tan sonra meslek artikel almaz."
+    ],
+    [
+     "Hangi edat uygun?",
+     "Firma, bei + yönelme hâli ile söylenir.",
+     "an, başvurduğunuz bir okulla kullanılır, örneğin an einer Universität. Firma için bei kullanın.",
+     "von bir şeyin nereden geldiğini söyler: eine Antwort vom Hotel."
+    ]
+   ]
+  },
+  {
+   "title": "Mektup, 2. bölüm: göstermek ve bitirmek",
+   "text": "**Ne yapabiliyorum.** Herkes şöyle yazar: Ich bin zuverlässig, flexibel und teamfähig. Bir listeye kimse inanmaz. İlandan **tek** bir madde seçin ve onu kısa bir hikâyeyle **gösterin**: sorun neydi, siz ne yaptınız, nasıl bitti? Burada Präteritum güzel duyulur.\n\n**Neden bu firma.** İki cümle yeter. Önce küçük bir araştırma (**die Recherche**) yapın: firmanın web sitesine bakın ve tanıdıklarınıza sorun. Birçok iş böyle bir **Netzwerk** (çevre, tanıdık ağı) sayesinde bulunur. Sonra gerçek bir şey söyleyin: ne üretiyorlar, müşterileri kim, orada ne öğrenmek istiyorsunuz.\n\n**Kapanış.** Ne zaman başlayabileceğinizi söyleyin. Sonra şöyle bir cümle yazın: **Über eine Einladung zu einem Gespräch freue ich mich.**\n\nIch **würde** mich freuen de okursunuz. İkisi de doğrudur. Ama her cümleye würde, könnte ve hätte koymayın. Ich **kann**, ich **habe**, ich **möchte** aynı anda hem kendinden emin hem de güler yüzlü duyulur.\n\nGöndermeden önce kontrol edin: Kişinin adı doğru mu? İçinde başka bir firmaya ait bir şey kalmış mı? Başka biri de okudu mu? Mektubu, öz geçmişi ve belgeleri **tek** bir PDF olarak gönderin.",
+   "head": [
+    "yalnızca söylenmiş",
+    "gösterilmiş"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(Otelde sık sık gece vardiyalarını da üstlendim.)",
+     "(Dükkânımızın vitrinini her ay ben süsledim.)",
+     "(Dört kişi, iki yüz konukluk bir kutlama düzenledik.)",
+     "(Sonunda birçok müşteri beni soruyordu.)"
+    ]
+   ],
+   "examples": [
+    "Önemli bir müşteriyi elde tutmayı başardım.",
+    "Yalnızca bölgenin ürünleriyle yemek yapmanız hoşuma gidiyor.",
+    "1 Eylül'den itibaren sizde başlayabilirim."
+   ],
+   "checks": [
+    [
+     "Güvenilir olduğunuzu gerçekten gösteren cümle hangisi?",
+     "Gerçek bir örnek. Okuyan, sonucu kendisi çıkarır.",
+     "Bu yalnızca söylüyor. Bunu herkes yazabilir.",
+     "Genel bir düşünce. Sizin hakkınızda bir şey göstermiyor."
+    ],
+    [
+     "Kapanış cümlesi nasıl devam eder?",
+     "Über eine Einladung … 1. konumda durur, bu yüzden hemen fiil gelir.",
+     "Fiil 2. konumda, ilk bölümün hemen arkasında durmalıdır.",
+     "Özne ich, mich'ten önce durur."
+    ]
+   ]
+  },
+  {
+   "title": "Görüşmede: kendinizden söz etmek",
+   "text": "**Erzählen Sie etwas über sich** neredeyse her zaman ilk sorudur. Firma bütün hayatınızı dinlemek istemez. Bir iki dakika konuşun ve üç adım kullanın: **önceden ne öğrendim ya da yaptım**, **şimdi ne yapıyorum**, **bugün neden buradayım**.\n\nBitmiş işler için **Präteritum** (Ich leitete …, ich arbeitete …) ya da Perfekt kullanabilirsiniz. Konuşurken ikisi de olur. **war**, **hatte** ve kip fiillerinde Präteritum normaldir.\n\n**Güçlü bir yön** (die **Stärke**): birini söyleyin ve bir örnek ekleyin.\n\n**Zayıf bir yön** (die **Schwäche**): küçük ve gerçek bir şey söyleyin, **buna karşı ne yaptığınızı** da ekleyin: Ich bin manchmal ungeduldig. **Deshalb** mache ich jetzt immer erst einen Plan. “Zayıf yönüm yok” ya da “Çok fazla çalışırım” dürüst duyulmaz.\n\n**Öz geçmişte bir boşluk:** Bu sürede ne yaptığınızı ve şimdi ne istediğinizi sakince söyleyin. Taşınmak, dil öğrenmek, çocuklar, ailede hastalık: bunların hepsi normaldir. Ayrıntı anlatmanız gerekmez.\n\nBir soruyu anlamazsanız geri sorun. Bu da güçlü bir yöndür: **Meinen Sie, wie ich …?**",
+   "head": [
+    "konu",
+    "söyleyeceğiniz cümle"
+   ],
+   "tableCells": [
+    [
+     "önce",
+     "şimdi",
+     "neden buradayım",
+     "güçlü bir yön",
+     "zayıf bir yön ve buna karşı ne yaptığınız"
+    ],
+    null
+   ],
+   "examples": [
+    "İlk izlenim önemlidir, bu yüzden on dakika erken geldi.",
+    "Sizin için şimdiye kadar en büyük zorluk hangisiydi?",
+    "İki yıl anneme baktım."
+   ],
+   "checks": [
+    [
+     "En iyi cevap hangisi?",
+     "Gerçek, küçük bir zayıf yön ve kişinin buna karşı yaptığı şey.",
+     "Buna kimse inanmaz.",
+     "Bu dürüst, ama firmayı yalnızca endişelendirir. Hem buna karşı ne yapıyor?"
+    ],
+    [
+     "Hangi biçim uygun?",
+     "half gibi Präteritum: arbeiten → arbeitete.",
+     "2019 geçmişte kaldı, bu yüzden şimdiki zaman uymaz.",
+     "Ortaç habe ister: ich habe gearbeitet."
+    ],
+    [
+     "Dinleyin. Kadın ne yapıyor? (**die Lücke** = boşluk, bir şeyin eksik olduğu dönem)",
+     "2020'den 2023'e kadar ne yaptığını ve şimdi ne istediğini söylüyor.",
+     "Evdeydi. Bu ücretli bir iş değildi.",
+     "İzin istemiyor. İş arıyor."
+    ]
+   ]
+  },
+  {
+   "title": "Para, özel sorular ve kendi sorularınız",
+   "text": "**Para.** Birçok firma şöyle sorar: Was möchten Sie verdienen? Almanya'da tutar **ay ya da yıl başına** ve **vergiden önce** söylenir: brutto. Bu meslekte başkalarının ne kadar kazandığına internette bakın, sonra bir sayı ya da küçük bir aralık söyleyin: Ich habe an 2.700 bis 2.900 Euro brutto im Monat gedacht.\n\n**Özel sorular.** Bazı soruların işle ilgisi yoktur. Biri hamile olup olmadığınızı ya da çocuk isteyip istemediğinizi sorarsa cevap vermeniz gerekmez. Dininiz için de aynısı geçerlidir. (Bir istisna: kiliseye bağlı işler.) Sakin kalın ve şöyle deyin: **Das möchte ich nicht beantworten** ya da **Für die Arbeit spielt das keine Rolle.** Ama firma Almanya'da çalışma izniniz olup olmadığını sorabilir.\n\n**Kendi sorularınız.** Sonunda şunu duyarsınız: Haben Sie noch Fragen? Hiçbir zaman yalnızca hayır demeyin. İki iyi soru, ilgilendiğinizi gösterir. Görevleri, ekibi, ilk haftaları ve deneme süresini (die **Probezeit**) sorun.\n\n**Başlangıç.** Wann können Sie anfangen? Hâlâ bir işiniz varsa ihbar sürenizi düşünün.",
+   "head": [
+    "firma sorar",
+    "siz cevap verirsiniz"
+   ],
+   "examples": [
+    "İlk haftalarda bana her şeyi kim gösterirdi?",
+    "Daha sonra daha çok saat çalışmak mümkün mü?",
+    "Kartvizitim burada, beni her zaman arayabilirsiniz."
+   ],
+   "checks": [
+    [
+     "Doğru olan hangisi?",
+     "Firmanın bunu sorması yasaktır.",
+     "Hayır. Bu özel bir konudur ve bu soruya izin yoktur.",
+     "Daha sonra da cevap vermeniz gerekmez."
+    ],
+    [
+     "Hangi cevap iyi bir izlenim bırakır?",
+     "İşi şimdiden düşündüğünüzü gösterir.",
+     "Bu kibar, ama ilgilenmiyormuşsunuz gibi duyulur.",
+     "Bu, orası hoşunuza gitmemiş gibi duyulur."
+    ],
+    [
+     "Dinleyin. Adam neden söz ediyor?",
+     "brutto = vergi ve sigortadan önce.",
+     "Bu netto olurdu. O daha azdır.",
+     "„Euro brutto im Jahr“ ve „Urlaub“: bir işi anlatıyor."
+    ]
+   ]
+  },
+  {
+   "title": "Görüşmeden sonra: evet, hayır ya da yeniden sormak",
+   "text": "**İşi alıyorsunuz.** Teşekkür edin ve kabul edin: Ich nehme die Stelle gern an. **annehmen** (nimmt an, hat angenommen) = bir teklife evet demek. Sözleşmenin ne zaman geleceğini sorun ve imzalamadan önce okuyun.\n\n**İşi istemiyorsunuz.** Çabuk ve kibarca hayır deyin; tek bir neden yeter, uzun hikâye gerekmez: Leider kann ich die Stelle nicht annehmen, weil … Belki bu insanlarla yeniden karşılaşırsınız.\n\n**Hiç haber yok.** Firma cevap için bir gün söyledi mi? O zaman o güne kadar bekleyin. Söylemediyse birçok kişi yaklaşık iki hafta sonra yeniden sorar. Bu bir kural değil, bir alışkanlıktır. Kaba değildir, ilgi gösterir. Üç cümle yazın: görüşme için teşekkürler, hâlâ ilgileniyorum, ne zaman karar vereceksiniz?\n\n**Hayır diyorlar.** Bu herkesin başına gelir, çoğu zaman defalarca. Kısa bir neden sorabilirsiniz: Könnten Sie mir einen Tipp für meine nächste Bewerbung geben? Her firma cevap vermez.\n\n**Net söyleyin.** Önemli olan kelimeyi vurgulayın ve cümlenin sonunda sesi alçaltın: Ich nehme die Stelle **GERN** an.",
+   "head": [
+    "amacınız",
+    "söyleyeceğiniz ya da yazacağınız cümle"
+   ],
+   "tableCells": [
+    [
+     "evet demek",
+     "kibarca hayır demek",
+     "kibarca yeniden sormak",
+     "bir hayırdan ders çıkarmak"
+    ],
+    null
+   ],
+   "examples": [
+    "En geç ne zaman karar vermem gerekiyor?",
+    "Bütün ön koşulları karşılamadığı hâlde işi aldı.",
+    "Cevapsız geçen iki haftadan sonra firmayı aradı."
+   ],
+   "checks": [
+    [
+     "Ne yaparsınız?",
+     "Firmaların zamana ihtiyacı vardır. Kimse bir gün söylemediyse iki hafta beklemek iyidir. Bu bir kural değil, bir alışkanlıktır.",
+     "Bu çok fazla. Firmayı rahatsız eder.",
+     "Üç gün sonra şikâyet etmek için bir neden yok."
+    ],
+    [
+     "Hangi fiil uygun?",
+     "ein Angebot annehmen = bir teklifi kabul etmek.",
+     "zusagen şöyle olurdu: Ich sage gern zu. ansagen, bir şeyi duyurmak demektir.",
+     "angeben, bir bilgiyi vermek demektir, örneğin doğum tarihinizi."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Priya'nın bulduğu ilan bu. Okuyun ve karar verin: şart olan ne, olursa iyi olan ne, firma ne sunuyor?",
+   "checks": [
+    [
+     "Bu iş için ne şart?",
+     "İkisi de „Das bringen Sie mit“ bölümünde, hiçbir sınırlama olmadan yazıyor.",
+     "Mobilya deneyimi von Vorteil'dır, kusursuz Almanca da gerekli değildir.",
+     "Firma fotoğraf istemiyor, Almanya'dan alınmış belgelerden de söz edilmiyor."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Bu ancak deneme süresinden sonra mümkün.",
+     "„… können Sie nach der Probezeit zu Hause arbeiten.“"
+    ],
+    [
+     "Doğru mu, yanlış mı? (**feststehen** = kesin olarak belli olmak)",
+     "unbefristet = belli bir sonu yok.",
+     "O befristet olurdu. İlanda unbefristet yazıyor."
+    ]
+   ]
+  },
+  {
+   "task": "Priya'nın öz geçmişi. Sıraya ve kısa satırlara dikkat edin: ich yok, fiil de neredeyse yok.",
+   "checks": [
+    [
+     "Priya Koçi'deki işini ne zaman bıraktı?",
+     "07/2019 – 03/2025: mart son ay.",
+     "O zaman başlamıştı.",
+     "Mayıs 2025'te Almanca kursları başladı."
+    ],
+    [
+     "Priya'nın üniversiteden sonra ücretli bir işi olmadığı bir dönem var. Hangisi? Frau Holm bunu soracak.",
+     "O zaman Almanca öğrendi. Bu, Ausbildung bölümünde yazıyor.",
+     "Bu, üniversite dönemi. Soru ondan sonraki dönemle ilgili.",
+     "Bu, müşteri hizmetlerindeki işiydi."
+    ]
+   ]
+  },
+  {
+   "task": "Priya'nın mektubu. Beş bölümü bulun: konu, neden yazıyorum, ne yapabiliyorum, neden bu firma, kapanış.",
+   "checks": [
+    [
+     "Priya elli masanın hikâyesini neden anlatıyor?",
+     "Bu onun örneği: sorun, yaptığı şey ve iyi son.",
+     "İşini kaybetmekten hiç söz etmiyor.",
+     "Kendi işini anlatıyor ve eski firması hakkında hiç kötü bir şey söylemiyor."
+    ],
+    [
+     "Priya neden bu firmayı seçti? Ne yazıyor?",
+     "„… weil aus altem Holz etwas Neues entsteht.“",
+     "Bu ilanda yazıyor, ama Priya bunu neden olarak söylemiyor.",
+     "Bu, ilandaki bir koşul. Mektubunda bunu neden olarak göstermiyor."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "İş için um ya da auf + belirtme hâli, als'tan sonra da artikel yok.",
+  "Gelecekteki bir şey: sich freuen auf. zu + fiilden önce da- kelimesi (darauf) ve virgül gerekir.",
+  "Bu bitti: von … bis. seit yalnızca hâlâ süren bir şey içindir.",
+  "Ortaç cümlenin sonunda durur.",
+  "gelingen'den sonra ikinci fiil zu ister.",
+  "interessiert sein an + yönelme hâli. für, fiille kullanılır: Ich interessiere mich für …",
+  "Fiil 2. konumda durur, son cümlede de."
+ ],
+ "cloze": {
+  "task": "Priya görüşmeden iki hafta sonra hâlâ haber almadı. Frau Holm'a yazıyor. Her boşluk için doğru kelimeyi seçin.",
+  "why": [
+   "sich bewerben um + belirtme hâli. auf da doğru olurdu, ama listede yok.",
+   "sich bedanken für + belirtme hâli. Edat ilgi zamirinin önünde durur.",
+   "Henüz bilmiyor: evet mi, hayır mı? Bu yüzden ob.",
+   "sich interessieren für. an, interessiert sıfatıyla kullanılır.",
+   "Bu bir neden ve kann fiili sonda.",
+   "bereit sein + zu. Ayrılan fiilde zu ortada durur.",
+   "Kibar dilek, sonda ikinci bir fiil var: würde … freuen."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce görüşme. Her soruyu okuyun, kendinizle ilgili sesli cevap verin, sonra olası bir cevaba bakın.",
+  "startsText": [
+   "Adım Marta Silva, Portekizliyim. Orada dört yıl bir otelde çalıştım. Şu anda bir B1 kursuna gidiyorum ve meslek eğitimi yapmak istiyorum.",
+   "İyi dinlerim. Son işimde iş arkadaşlarım sorunlarıyla sık sık bana gelirdi.",
+   "Bazen fazla titizim ve o zaman çok zamana ihtiyacım oluyor. Bu yüzden artık sık sık saat kuruyorum.",
+   "Çünkü kurumunuz hoşuma gidiyor. Ziyaretimde herkesin birbirine ne kadar güler yüzlü davrandığını gördüm.",
+   "Evet. Kiminle birlikte çalışırdım ve deneme süresi ne kadar sürüyor?"
+  ],
+  "task": "Şimdi kendi başvurunuzu yazın, yaklaşık 80 ila 120 kelime. Şehrinizdeki bir huzurevi ekimden itibaren Pflegefachfrau ya da Pflegefachmann (hemşire) olmak için meslek eğitimi sunuyor. İlgili kişi Herr Pohl. Size başka bir meslek daha uygunsa onu seçin. Bütün maddeler hakkında bir şey yazın.",
+  "points": [
+   "konu ve neden yazdığınız",
+   "önceden ne yaptığınız, güçlü bir yönünüzü gösteren bir örnekle",
+   "bu işi neden istediğiniz ya da neden orada istediğiniz",
+   "görüşme dileğini içeren kapanış cümlesi"
+  ],
+  "check": [
+   "Adla selamlama, sonda da Mit freundlichen Grüßen var.",
+   "sich bewerben, um ya da auf ile kullanılmış, als'tan sonra gelen meslekte artikel yok.",
+   "Güçlü bir yönümü sıfat listesiyle değil, bir örnekle gösteriyorum.",
+   "Bitmiş işler Präteritum'da ya da Perfekt'te.",
+   "würde ya da könnte ile en fazla bir iki biçim var."
+  ]
+ },
+ "words": [
+  [
+   "iş, iş yeri",
+   "Yeni iş yeri hemen köşede."
+  ],
+  [
+   "başvuru mektubu, ön yazı",
+   "Başvuru mektubu bir sayfadan uzun olmamalı."
+  ],
+  [
+   "iş deneyimi",
+   "Bu iş için iki yıl iş deneyimi gerekiyor."
+  ],
+  [
+   "mesleki, iş gereği",
+   "İşi gereği çok yolculuk yapıyor."
+  ],
+  [
+   "çalışan, bir işi olan",
+   "Anne de baba da çalışıyor."
+  ],
+  [
+   "iş, uğraş, faaliyet",
+   "Bu işi yapmaktan büyük keyif alıyorum."
+  ],
+  [
+   "kariyer",
+   "Büyük bir bankada kariyer yaptı."
+  ],
+  [
+   "nitelik, yeterlilik",
+   "Nitelikleriniz bizi şaşırttı."
+  ],
+  [
+   "(üniversite) diploması",
+   "Diplomanın daha tercüme edilmesi gerekiyor."
+  ],
+  [
+   "eğitimli, meslek eğitimi almış",
+   "O, eğitimli bir hemşire."
+  ],
+  [
+   "uygun",
+   "Bu meslek sakin insanlar için çok uygun."
+  ],
+  [
+   "uygun olmak, elverişli olmak",
+   "Oda toplantılar için çok uygun."
+  ],
+  [
+   "güvenilir",
+   "Yeni şoförümüz çok güvenilir."
+  ],
+  [
+   "esnek",
+   "Çocuk varsa esnek çalışma saatleri gerekir."
+  ],
+  [
+   "yarı zamanlı çalışma",
+   "Doğumdan beri yarı zamanlı çalışıyor."
+  ],
+  [
+   "tam zamanlı çalışma",
+   "Ocaktan itibaren tam zamanlı çalışmak istiyorum."
+  ],
+  [
+   "yarım gün",
+   "Kız kardeşim yalnızca yarım gün çalışıyor."
+  ],
+  [
+   "yanında, ek olarak",
+   "Üniversitede okuyor ve yanında taksi sürüyor."
+  ],
+  [
+   "geçici çalışan, yardımcı",
+   "Aralıkta dükkâna üç geçici çalışan gerekiyor."
+  ],
+  [
+   "işsizlik",
+   "Bu bölgede işsizlik düşük."
+  ],
+  [
+   "aracılık, (iş) bulma",
+   "Dairenin iş bulmaya aracılık etmesi ücretsizdir."
+  ],
+  [
+   "izlenim",
+   "Firma hakkındaki ilk izlenimim iyiydi."
+  ],
+  [
+   "başarı",
+   "Görüşmende başarılar!"
+  ],
+  [
+   "başarılı",
+   "Yeni ürün çok başarılı."
+  ],
+  [
+   "başarmak, iyi olmak (sonuç)",
+   "Kekim çok güzel oldu."
+  ],
+  [
+   "zorluk, zorlu görev",
+   "Gece çalışmak zorlu bir görev."
+  ],
+  [
+   "güçlü yön; güç",
+   "Güçlü yönlerini biliyor musun?"
+  ],
+  [
+   "zayıf yön; zayıflık",
+   "Her insanın zayıf yönleri vardır."
+  ],
+  [
+   "sunmak, teklif etmek",
+   "Bu şehir birçok olanak sunuyor."
+  ],
+  [
+   "işe almak",
+   "Firma sonbaharda iki teknisyen işe alıyor."
+  ],
+  [
+   "(kadroyu) doldurmak; işgal etmek",
+   "Bu kadroya henüz kimse bulunamadı."
+  ],
+  [
+   "deneme süresi",
+   "Deneme süresinde iki taraf birbirini tanır."
+  ],
+  [
+   "kurmak",
+   "Bir kadın arkadaşıyla firma kurmak istiyor."
+  ],
+  [
+   "girişimci, iş insanı",
+   "Girişimci burada yüz kişiye iş yarattı."
+  ],
+  [
+   "yönetmek",
+   "Bu projeyi kim yönetiyor?"
+  ],
+  [
+   "yönetici, müdür",
+   "Okulun müdürü bütün konukları karşıladı."
+  ],
+  [
+   "yönetim",
+   "Mayıstan beri otelin yönetimi Frau Kaya'da."
+  ],
+  [
+   "alan, bölüm",
+   "Hangi alanda çalışmak istiyorsunuz?"
+  ],
+  [
+   "özel, belirli",
+   "Bu makine için özel bir eğitim var."
+  ],
+  [
+   "yoğun",
+   "Sınava yoğun bir şekilde hazırlandık."
+  ],
+  [
+   "dosya, klasör",
+   "Belgeler mavi dosyada."
+  ],
+  [
+   "kartvizit",
+   "Size kartvizitimi verebilir miyim?"
+  ],
+  [
+   "(biriyle) konuşmaya başlamak; ilgisini çekmek",
+   "Yardıma ihtiyacınız olursa lütfen bana söyleyin."
+  ]
+ ],
+ "practice": [
+  [
+   "İş ilanlarındaki bu kelimeler ne demek?",
+   "von Vorteil bir istektir. erforderlich ise şarttır."
+  ],
+  [
+   "İlanda şöyle yazıyor: „Das bringen Sie mit: Führerschein“. Bu ne demek?",
+   "İlanda mitbringen = bu sizde zaten var ya da bunu zaten yapabiliyorsunuz."
+  ],
+  [
+   "Telefon konuşmasını dinleyin. Doğru olan hangisi?",
+   "Şoförlük işi artık yok, ama ağustostan itibaren başka bir iş var."
+  ],
+  [
+   "Edatı yazın.",
+   "sich bewerben um ya da auf + belirtme hâli. Meslek eğitimi yeri için für de kullanılır."
+  ],
+  [
+   "Eksik kelimeyi yazın.",
+   "als + artikelsiz meslek."
+  ],
+  [
+   "Fiile ait sıfatı yazın.",
+   "sich eignen → geeignet."
+  ],
+  [
+   "Sıfatı yazın. z ile başlıyor.",
+   "sich verlassen auf → zuverlässig."
+  ],
+  [
+   "Öz geçmişe hangi satır yazılır?",
+   "Öz geçmişte ich olmadan, isimlerle kurulmuş kısa satırlar vardır."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "proben = denemek. Artikeli die Zeit verir."
+  ],
+  [
+   "Fiili Präteritum'da yazın.",
+   "Düzenli: mach + te."
+  ],
+  [
+   "Fiili Präteritum'da yazın.",
+   "Kök -d ile bitiyor, bu yüzden -ete gerekir."
+  ],
+  [
+   "Öz geçmiş için bir satır yazın.",
+   "Fiil isim olur, ondan sonra da von gelir."
+  ],
+  [
+   "Mesajı dinleyin. Herr Okoro ne getirmeli?",
+   "Öz geçmiş zaten ellerinde. Belgeleri görmek istiyorlar."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Wissen“ ile başlayın: İşin hâlâ boş olup olmadığını biliyor musunuz?",
+   "ob'dan sonra fiil sona gider."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Ich“ ile başlayın: Sizinle yüz yüze tanışacağım için seviniyorum.",
+   "darauf ikinci bölümü haber verir. kennenzulernen tek kelimedir."
+  ],
+  [
+   "Amacı um … zu ile söyleyin.",
+   "İki işi de aynı kişi yapıyor, bu yüzden um … zu. möchte düşer."
+  ],
+  [
+   "Cümleyi iki kelimeyle tamamlayın.",
+   "gelingen + zu + fiil."
+  ],
+  [
+   "„Haben Sie auch eine Schwäche?“ En iyi cevap hangisi?",
+   "Küçük bir şey söyleyin ve buna karşı ne yaptığınızı ekleyin."
+  ],
+  [
+   "Soruyu dinleyin. Hangi cevap uygun?",
+   "das Gehalt = aylık ücret, maaş. Soru parayla ilgili."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "es gefällt mir, ä ile."
+  ],
+  [
+   "İsme ait fiili yazın.",
+   "der Leiter – leiten. -t'den sonra -et gerekir."
+  ],
+  [
+   "Bunu kann ile daha kibar söyleyin.",
+   "zusagen = evet demek, kabul etmek. Kip fiiliyle sonda bitişik durur."
+  ],
+  [
+   "Hangi kapanış cümlesi doğru?",
+   "Fiil 2. konumda, ayrıca sich freuen über + belirtme hâli."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "einen guten Eindruck machen bir kalıptır."
+  ],
+  [
+   "Eksik fiili yazın.",
+   "Kip fiiliyle edilgen biçim: muss + ortaç + werden. sein de mümkündür: o zaman 1 Temmuz'daki sonuca bakarsınız."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "während + tamlayan hâli, das Praktikum: meines Praktikums."
+  ],
+  [
+   "İlgi zamirini yazın.",
+   "bei + yönelme hâli, der Mitarbeiter: bei dem."
+  ],
+  [
+   "İki cümleyi birleştirin.",
+   "obwohl, engel olması gereken şeyin önünde durur. Fiil sona gider."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "Gerçek olmayan geçmiş: angerufen hätte."
+  ],
+  [
+   "Almanca söyleyin: Üç yıl bir fırında satıcı olarak çalıştım. (Erkekler als Verkäufer der.)",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Sizde normal bir iş gününün nasıl geçtiğini bana söyleyebilir misiniz?",
+   ""
+  ]
+ ]
+}

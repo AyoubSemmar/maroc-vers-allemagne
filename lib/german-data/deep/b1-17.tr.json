@@ -1,0 +1,677 @@
+{
+ "title": "Bunu bilseydim: Kaçan fırsatlar — Hätte ich das gewusst: Verpasste Chancen",
+ "intro": "Süt yere döküldü, tren gitti, sınav bitti. Şimdi düşünüyorsunuz: … yapsaydım ne olurdu? Bu derste **olmamış** şeylerden söz ediyorsunuz: **Ich hätte dich angerufen. Ich wäre gekommen.** Bir şeye pişman oluyorsunuz, bir hatayı açıklıyorsunuz, size yardım eden birine teşekkür ediyorsunuz ve biri özür dileyince nazikçe tepki veriyorsunuz. Ayrıca bir kazadan, fırtınadan ya da yangından sonra ne söyleneceğini ve ne yazılacağını öğreniyorsunuz.",
+ "goals": [
+  "koşullar başka olsaydı ne yapacağınızı söylemek: **Ich hätte gefragt**, **Ich wäre gekommen**",
+  "başka türlü olabilecek bir geçmişten söz etmek: **Wenn ich das gewusst hätte, …**",
+  "birinin ne yapması gerektiğini sonradan söylemek: **Du hättest warten sollen**",
+  "az kalsın olacak bir şeyi anlatmak: **Beinahe wäre ich gestürzt**",
+  "bir kazayı ya da hasarı açık cümlelerle bildirmek"
+ ],
+ "dialogue": {
+  "scene": "Dün Priya'nın komşusu Herr Schmitt'in mutfağında küçük bir yangın çıktı. Bugün Herr Schmitt Priya'nın kapısını çalıyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve **hätte** ile **wäre** kelimelerini arayın.",
+  "lines": [
+   "Frau Nair, size bir kez daha teşekkür etmek istiyorum. Siz olmasaydınız dün bütün mutfak yanardı!",
+   "Seve seve yaptım. Tam olarak ne oldu peki?",
+   "Yağ kızdırmıştım. Sonra bir telefon geldi ve mutfaktan çıktım.",
+   "Ve tencereyi unuttunuz.",
+   "Evet. Keşke ocağı kapatsaydım! Vicdanım hiç rahat değil.",
+   "Bu herkesin başına gelebilirdi.",
+   "Üstelik az kalsın yağın üstüne su dökecektim!",
+   "Bu çok tehlikeli olurdu. Neyse ki kapak oradaydı.",
+   "Dumanı fark etmeseydiniz belki şimdi hastanede olurdum. Sizi pazar günü kahveye davet edebilir miyim?",
+   "Çok memnun olurum! Ama ocağı ben kapatacağım."
+  ],
+  "checks": [
+   [
+    "Yağ neden yandı?",
+    "Telefon geldi ve mutfaktan çıktı. Yağ ocakta kaldı.",
+    "Ocağı kapatmayı unuttu. Kimse ocağın önceden bozuk olduğunu söylemiyor.",
+    "Tencere kendi tenceresiydi. Priya yalnızca yardım etti."
+   ],
+   [
+    "Herr Schmitt yağın üstüne su döktü mü?",
+    "„Beinahe hätte ich …“: az kalsın oluyordu, ama olmadı.",
+    "beinahe + hätte, bunun olmadığını gösterir.",
+    "Duman yağdan çıktı. Su yoktu."
+   ],
+   [
+    "Herr Schmitt'in vicdanı rahat değil. Priya buna nasıl tepki veriyor?",
+    "„Das hätte jedem passieren können“: herkesin başına gelebilirdi. Bu nazik bir cevaptır.",
+    "Sonda küçük bir şaka yapıyor, ama onu eleştirmiyor.",
+    "Kimse paradan söz etmiyor."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Bütün geçmiş için tek biçim",
+   "text": "**Şu anda** gerçek olmayan bir şeyi zaten söyleyebiliyorsunuz: Ich **würde** dich **anrufen**, aber ich habe kein Handy. Şimdi geriye bakıyorsunuz. Dün birini aramadınız, ama aramak istiyordunuz:\n\n**Ich hätte dich angerufen**, aber mein Handy war kaputt.\n\nBu biçim iki parçadan oluşur: **hätte** ya da **wäre**, sonda da **ortaç** (Partizip II). İki parçayı da zaten biliyorsunuz.\n\nGerçek dünyada Almancanın geçmiş için üç yolu vardır: ich fragte, ich habe gefragt, ich hatte gefragt. Gerçek olmayan dünyada **yalnızca bir** yol var: ich **hätte gefragt**. Bu işi kolaylaştırır.\n\nGerçek neredeyse her zaman bunun tersidir:\n\n• Ich **wäre** gern **gekommen**. = Gelmedim.\n• Ohne dich **hätte** ich es **nicht geschafft**. = Başardım, çünkü bana yardım ettin.\n\nBu biçimde würde yoktur. Almanca öğrenenler sık sık „ich würde angerufen“ der. Bu yanlıştır: geçmiş için hätte ya da wäre gerekir.",
+   "note": "Türkçede de bu iş için özel bir biçim var: arardım, gelirdim, sana yardım ederdim. Ama Türkçede “yardım ederdim” hem şimdi hem geçmiş için kullanılabilir. Almancada ikisi ayrıdır: ich würde dir helfen (şimdi), ich hätte dir geholfen (geçmiş).",
+   "head": [
+    "gerçekte ne oldu",
+    "gerçek değil"
+   ],
+   "examples": [
+    "Sana seve seve yardım ederdim, ama çalışmam gerekiyordu.",
+    "Bisikletle daha hızlı olurduk.",
+    "İtfaiye olmasaydı bütün ev yanardı."
+   ],
+   "checks": [
+    [
+     "Gerçekte ne oldu?",
+     "hätte genommen gerçek değildir. Sorun fiyattı.",
+     "Öyle olsaydı cümle şöyle olurdu: Ich habe die Wohnung genommen.",
+     "Cümle geriye bakıyor. Konu kapandı."
+    ],
+    [
+     "Hangi cümle dünden söz ediyor?",
+     "hätte + ortaç, gerçek olmayan dünyanın geçmişidir.",
+     "würde + mastar şimdi ya da gelecekle ilgilidir.",
+     "Bu gerçek dünyadır, şimdi ya da gelecekte."
+    ]
+   ]
+  },
+  {
+   "title": "hätte mi, wäre mi? Bir de: hatte mi, hätte mi?",
+   "text": "**hätte mi, wäre mi?** Kural Perfekt'teki kuraldır. Kendinize sorun: ich **habe** mi derim, ich **bin** mi?\n\n• Ich **habe** geschlafen – ich **hätte** geschlafen.\n• Ich **bin** gefahren – ich **wäre** gefahren.\n\nYani A'dan B'ye gitmeyi anlatan fiiller, değişim fiilleri, bir de sein, bleiben, passieren **wäre** alır.\n\n**hatte mi, hätte mi?** Tek bir umlaut (ünlünün üstündeki iki nokta) her şeyi değiştirir:\n\n• Ich **hatte** das **gewusst**. Bu doğrudur. Başka bir şey olmadan önce biliyordum. Bu biçimi nachdem dersinde öğrendiniz.\n• Ich **hätte** das **gewusst**. Bu gerçek değildir. Bilmiyordum.\n\n**war** ile **wäre** de aynı: Er **war** schon gegangen. Gerçekten gitmişti. Er **wäre** gegangen. Gitmedi, kaldı.\n\nDikkatle dinleyin. **hatte** kelimesinde kısa bir a vardır. **hätte** kelimesinde kısa ve açık bir ä vardır. Bett kelimesindeki e gibi okunur. **wäre** kelimesindeki ä uzundur: wääre. Almanya'da birçok kişi onu neredeyse uzun bir e gibi söyler, bu da olur.\n\nYazarken, metni göndermeden önce umlautları kontrol edin. Sınav görevlisi ne demek istediğinizi tahmin edemez.",
+   "note": "Türkçede fark ekte duyulur: bekle**miş**tik (hatten gewartet), bekle**rdi**k (hätten gewartet). Almancada farkı çoğu zaman tek bir harf gösterir: a ya da ä.",
+   "head": [
+    "gerçek, başka bir hareketten önce",
+    "gerçek değil"
+   ],
+   "examples": [
+    "Beklemiştik, ama kimse gelmedi.",
+    "Beklerdik, ama hava çok soğuktu.",
+    "Kaza olmasaydı tren zamanında varırdı."
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "bleiben sein alır: wir sind geblieben – wir wären geblieben.",
+     "bleiben haben almaz.",
+     "würden'den sonra ortaç değil, mastar gerekir."
+    ],
+    [
+     "Dinleyin. Kişi kapıyı kapattı mı?",
+     "a duyuyorsunuz: hatte. Bu gerçektir.",
+     "Bunun için ä ile hätte duymanız gerekirdi.",
+     "Konuşan kişi bundan emin."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "Kişi oteli gerçekten buldu. Haritasız olan, gerçekleşmeyen hikâyedir: hätte gefunden.",
+     "hatte nicht gefunden, kişinin oteli gerçekten bulamadığı anlamına gelirdi.",
+     "finden sein değil, haben alır."
+    ]
+   ]
+  },
+  {
+   "title": "Wenn ich das gewusst hätte, …",
+   "text": "Şimdi iki bölümü birleştirin: gerçekleşmemiş bir koşul ve gerçekleşmemiş bir sonuç.\n\nGerçek hikâye: Ich **wusste** es nicht. Deshalb **bin** ich **gekommen**.\nGerçekleşmeyen hikâye: Wenn ich es **gewusst hätte**, **wäre** ich nicht **gekommen**.\n\nSıralamaya bakın. wenn cümlesinde önce ortaç gelir, sonra en son kelime olarak **hätte** ya da **wäre**. Virgülden sonra ana cümle hemen **hätte** ya da **wäre** ile başlar. Bu yüzden bu fiillerden ikisi çoğu zaman yan yana durur: … gewusst **hätte**, **wäre** ich …\n\nTersi de olur: Ich **wäre** nicht gekommen, wenn ich es gewusst **hätte**.\n\nGerçek bir hikâyeyi değiştirdiğinizde her şey tersine döner. Olmuş olan şey **nicht** alır, olmamış olan şey nicht'ini kaybeder:\n\n• Er **ist** zu schnell gefahren. Er **hatte** einen Unfall.\n• Wenn er **nicht** so schnell gefahren wäre, hätte er **keinen** Unfall gehabt.\n\nYan cümle kurmadan **ohne** + belirtme hâli (Akkusativ) ya da **sonst** kullanabilirsiniz: Ohne den Regen wären wir gewandert. Es hat geregnet, sonst wären wir gewandert.",
+   "note": "Kalıp Türkçedekine çok benzer: bilseydim (wenn ich gewusst hätte), gelmezdim (wäre ich nicht gekommen). Ama Türkçede iki bölümün ekleri farklıdır, Almancada iki bölümde de hätte ya da wäre vardır.",
+   "head": [
+    "wenn … (fiil sonda)",
+    "ana cümle (fiil başta)"
+   ],
+   "examples": [
+    "Yol ıslak olmasaydı zamanında fren yapardım.",
+    "Hasta olmasaydım daha çok çalışırdım.",
+    "Yanımda para yoktu, yoksa bir şey alırdım."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "wenn cümlesinde hätte sonda, sonra ana cümlede hätte başta.",
+     "wenn cümlesinden sonra hemen fiil gelmelidir.",
+     "wenn cümlesinde hätte son kelime olmalıdır."
+    ],
+    [
+     "Gerçek hikâye hangisi?",
+     "İki nicht'i de çıkarın, gerçekte ne olduğunu görürsünüz.",
+     "Bu, gerçekleşmeyen hikâyedir.",
+     "İkinci bölüm de tersine döner: treni kaçırdı."
+    ]
+   ]
+  },
+  {
+   "title": "Hätte ich nur gefragt! Geç kalmış bir dilek",
+   "text": "Şimdiki zaman için dileği biliyorsunuz: **Wenn ich nur Zeit hätte!** Geçmiş için aynı iki kalıbı yeni biçimle kullanırsınız:\n\n• **Wenn ich nur gefragt hätte!** Umlautlu fiil sonda durur.\n• **Hätte ich nur gefragt!** wenn olmadan başta durur.\n\nBunu, bir şeye üzüldüğünüzde ve artık çok geç olduğunda söylersiniz: Wäre ich **doch** früher losgefahren! Hätten wir **bloß** eine Versicherung gehabt!\n\n**nur, doch, bloß** kelimeleri burada da gereklidir. Çoğu zaman ich, wir, er'den sonra dururlar. mich ya da es gibi kısa bir kelime varsa ondan sonra gelirler: Hätte ich **es doch** gewusst!\n\nOlumsuz dilek de aynı derecede sıktır: Hätte ich **nur nichts** gesagt! Wäre ich doch **nicht** eingestiegen!\n\nZamanı bir kez daha karşılaştırın:\n\n• **Wäre** ich doch zu Hause! = şimdi. İşteyim.\n• **Wäre** ich doch zu Hause **geblieben**! = o zaman. Evden çıktım, artık çok geç.\n\nFarkı sondaki ortaç gösterir.",
+   "note": "Türkçede bu dileğin başında çoğu zaman “keşke” vardır: Keşke sorsaydım! Almancada tek bir “keşke” kelimesi yoktur. Onun işini nur, doch ya da bloß yapar.",
+   "head": [
+    "ne oldu",
+    "geç kalmış dilek"
+   ],
+   "examples": [
+    "Keşke bir şemsiye alsaydım!",
+    "Keşke pencereleri kapatsaydık!",
+    "Keşke o kadar hızlı gitmeseydim!"
+   ],
+   "checks": [
+    [
+     "Şemsiyenizi evde bıraktınız, şimdi yağmur yağıyor. Ne dersiniz?",
+     "Umlautlu hätte ve sonda ortaç.",
+     "Umlaut olmadan bu bir dilek değildir.",
+     "hätte'den sonra ortaç gerekir: mitgenommen."
+    ],
+    [
+     "Konuşan kişi şimdi nerede?",
+     "Dilek gerçeğin tersini gösterir: konuşan kişi Bonn'dan ayrıldı ve buna üzülüyor.",
+     "O zaman böyle bir dilek için neden olmazdı.",
+     "geblieben, konuşan kişinin zaten orada olduğunu gösterir."
+    ]
+   ]
+  },
+  {
+   "title": "O zaman ve şimdi: karışık bir cümle",
+   "text": "Bazen neden geçmiştedir, ama sonuç **bugündedir**. O zaman her bölüm kendi biçimini alır:\n\nWenn ich die Prüfung **gemacht hätte** (o zaman), **hätte** ich jetzt eine bessere Stelle (şimdi).\n\n• Geçmiş bölümü: **hätte** ya da **wäre + ortaç**.\n• Şimdiki bölüm: geçen dersteki gibi **hätte, wäre, könnte** ya da **würde + mastar**.\n\nKüçük kelimeler dinleyene yardım eder: bir yanda **damals, gestern, letztes Jahr**, öteki yanda **jetzt, heute**. Onları kullanın.\n\nBu cümlenin gerçek hikâyesi: Ich **habe** die Prüfung nicht **gemacht**. Deshalb **habe** ich jetzt keine bessere Stelle.\n\nŞu iki cümlenin farkına bakın:\n\n• Wenn du besser aufgepasst hättest, **wäre** das nicht **passiert**. İki bölüm de geçmişte.\n• Wenn du besser aufgepasst hättest, **wäre** dein Rad jetzt nicht kaputt. Sonuç şimdi. Sonda ortaç yok.\n\nYani her bölüm için ayrı ayrı sorun: bu o zamanla mı ilgili, şimdiyle mi?",
+   "head": [
+    "o zaman",
+    "şimdi"
+   ],
+   "examples": [
+    "Anahtarı yanıma alsaydım şimdi beklemek zorunda kalmazdım.",
+    "Almanca kursu olmasaydı bugün işim olmazdı.",
+    "Doktora gitseydi şimdi iyileşmiş olurdu."
+   ],
+   "checks": [
+    [
+     "Hangi bölüm uygun? Bugünü kastediyorsunuz.",
+     "Sonuç şimdi: würde + mastar.",
+     "damals ve ortaç geçmişe aittir.",
+     "verstehe gerçektir, ama bu sonuç gerçek değil."
+    ],
+    [
+     "Bugün için doğru olan hangisi?",
+     "Sonuç gerçek değil: henüz doktor değil.",
+     "O zaman hastaydı. Cümle şimdi hasta olduğunu söylemiyor.",
+     "Bu yalnızca gerçekleşmeyen hikâyede böyle olurdu."
+    ]
+   ]
+  },
+  {
+   "title": "Du hättest warten sollen",
+   "text": "Bir şey ters gitti ve sonradan herkes neyin doğru olduğunu biliyor. Bunun için sona bir **kip fiili** (Modalverb) koyarsınız:\n\n**hätte + mastar + mastar hâlinde kip fiili**\n\n• Du **hättest** mich **fragen sollen**. Doğrusu buydu, ama yapmadın.\n• Wir **hätten** den Bus **nehmen können**. Mümkündü, ama yapmadık.\n• Ich **hätte** nicht so viel **versprechen dürfen**. Yanlıştı, ama yaptım.\n• Er **hätte** sofort anhalten **müssen**. Zorundaydı, ama yapmadı.\n\nSonda iki mastar durur, kip fiili de son kelimedir. Bu kalıpta „gesollt“ ya da „gekonnt“ yoktur. Bu sıralamayı **lassen**'den biliyorsunuz: Ich habe das Auto reparieren lassen.\n\nVe **her zaman hätte** kullanılır, fahren ya da gehen ile de, çünkü kararı kip fiili verir: Du **hättest** früher **gehen** sollen.\n\nBu biçimi dikkatli kullanın. **Du hättest … sollen** bir eleştiridir. Arkadaşlar arasında **vielleicht** ile ya da kendinizden söz ettiğinizde daha yumuşak gelir: **Ich hätte dich fragen sollen. Tut mir leid.**\n\ndass ya da weil'li yan cümlede hätte iki mastarın önünde durur: …, dass ich **hätte warten sollen**. Bunu yalnızca tanımanız yeter.",
+   "note": "Türkçede bunu fiilin ekiyle söylersiniz: beklemeliydin, arayabilirdin, araman gerekirdi. Almancada bunun için üç kelime gerekir: hättest … warten sollen.",
+   "head": [
+    "cümle",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    [
+     "doğrusu buydu, ama yapmadın",
+     "mümkündü, ama yapmadın",
+     "gerekliydi, ama yapmadın",
+     "yasaktı ya da yanlıştı, ama yaptın"
+    ]
+   ],
+   "examples": [
+    "Acil çıkışı kullanmalıydınız.",
+    "Kazayı önleyebilirdik.",
+    "Seni dinlemeliydim."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "hätte + mastar + mastar.",
+     "Birinci fiil de mastardır: fahren.",
+     "Kip fiiliyle hätte kullanılır, fahren için de."
+    ],
+    [
+     "Ne oldu?",
+     "Cümle, birinin gerçekten yaptığı bir şeyi eleştiriyor.",
+     "O zaman eleştirecek bir şey olmazdı.",
+     "Cümle geçmişle ilgilidir."
+    ]
+   ]
+  },
+  {
+   "title": "Az kalsın! Ve nazik bir cevap",
+   "text": "**Fast** ya da **beinahe** + hätte/wäre + ortaç, neyin az kalsın olacağını anlatır. Sonunda **olmamıştır**:\n\n• **Beinahe wäre** ich von der Leiter **gestürzt**. Bana bir şey olmadı.\n• **Fast hätte** ich deinen Geburtstag **vergessen**. Son anda aklıma geldi.\n\nİki kelimenin anlamı aynıdır. Konuşmada fast daha sıktır. 1. konumda ya da fiilden sonra dururlar: Ich **wäre fast** gestürzt. Geçmiş için Perfekt de duyarsınız: Ich bin fast gestürzt. İkisi de doğrudur.\n\n**Biri özür dileyince** nazik bir cevap iyi gelir:\n\n• **Das hätte jedem passieren können.** Herkesin başına gelebilirdi. jedem yönelme hâlidir (Dativ), çünkü **mir** passiert denir.\n• Das ist **nicht so schlimm**. **Macht nichts.**\n• Das konntest du **nicht wissen**.\n\n**Suç kimde?** Küçük ve büyük harfe dikkat edin: Ich **bin schuld** (sıfat, küçük harf). Ich **habe Schuld**. Das ist **meine Schuld** (isim, büyük harf). Neyin suçlusu olduğunu **an + yönelme hâli** ile söylersiniz: Er war **schuld an dem Unfall**.\n\nAynı biçimle **yardım edene teşekkür edin**: **Ohne Ihre Hilfe hätte ich das nicht geschafft. Was hätte ich nur ohne Sie gemacht?**",
+   "note": "Türkçede “az kalsın düşüyordum” dersiniz, fiil gerçek geçmiş zamandadır. Almancada ise genellikle Konjunktiv II kullanılır: Beinahe wäre ich gestürzt.",
+   "head": [
+    "az kalsın",
+    "sonunda"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Yetiştim.",
+     "Hâlâ masanın üstünde.",
+     "Yolu bulduk."
+    ]
+   ],
+   "examples": [
+    "Az kalsın iki anahtarı karıştırıyordum.",
+    "Çocuk az kalsın elini sıcak tavaya uzatıyordu. (greifen, griff, hat gegriffen = elini uzatmak, tutmak)",
+    "Özür dilerim, bu benim suçumdu."
+   ],
+   "checks": [
+    [
+     "Ne oldu?",
+     "beinahe: az kalsın oluyordu. Sonunda kişi pencereyi kapattı.",
+     "Öyle olsaydı cümle şöyle olurdu: Ich habe das Fenster offen gelassen.",
+     "Kimse kırık bir pencereden söz etmiyor."
+    ],
+    [
+     "İş arkadaşınız fincanınızı kırdı ve çok üzgün. Nazik cevap hangisi?",
+     "Şunu söylüyor: sen kötü biri değilsin, böyle şeyler olur.",
+     "Bu bir eleştiridir.",
+     "Bu nazik bir cevap değil, bir saldırıdır."
+    ]
+   ]
+  },
+  {
+   "title": "Acil durumda ve sonrasında: hasarı bildirmek",
+   "text": "**Yangında ya da hayati tehlikede 112'yi arayın.** Numara ücretsizdir ve bütün AB'de geçerlidir. Yavaş konuşun ve şunları söyleyin:\n\n1. **Wo** ist es? Şehir, sokak, numara, kat.\n2. **Was** ist passiert? Es brennt. Ein Mann ist gestürzt.\n3. **Wie viele** Menschen sind verletzt?\n4. Bekleyin. Telefondaki kişi soru sorar ve konuşmayı o bitirir.\n\nYangında binadan çıkın, arkanızdan kapıları kapatın ve asansörü kullanmayın. Merdiven boşluğu duman doluysa evinizde kalın, kapıyı kapatın ve pencerede itfaiyeyi bekleyin. Yanan yağın üstüne asla su dökmeyin. İsimdeki **Not-** parçası, bunun acil durum için olduğunu gösterir: der **Not**ausgang, der **Not**ruf, der **Not**arzt.\n\n**Sigortaya bildirim.** Hasarı kısa süre içinde bildirin ve yalnızca bildiğinizi yazın. Präteritum (basit geçmiş zaman) ya da Perfekt kullanın, olayları sırayla anlatın:\n\n• **Am 3. März gegen 18 Uhr** … Ne zaman ve nerede?\n• **Als ich zurückkam, brannte** … Ne oldu?\n• **Die Ursache war** … Neden oldu?\n• **Der Herd ist kaputt.** Hasar nedir?\n• **Frau Nair hat alles gesehen.** Tanık kim?\n\nFotoğraf çekin ve sigorta cevap vermeden bozulan eşyaları atmayın.\n\nBildirimde **gerçek** dünyaya ihtiyacınız var. hätte'li cümleler bu listeye değil, bir arkadaşınıza yazdığınız maile aittir.",
+   "head": [
+    "soru",
+    "bildirim için cümle"
+   ],
+   "examples": [
+    "Lütfen çabuk gelin, üçüncü katta yangın var!",
+    "Fırtına garajın çatısını yıktı.",
+    "Düşerken gözlüğüm kırıldı."
+   ],
+   "checks": [
+    [
+     "112 ile telefondasınız. Önce neyi bilmeleri gerekir?",
+     "Yer bilinmeden kimse size yardım edemez.",
+     "Sigorta çok daha sonra gelir.",
+     "Neden, sonra polis ve bildirim için önemlidir."
+    ],
+    [
+     "Sigortaya yazılan bildirime hangi cümle uygundur?",
+     "Zaman ve olay: bu gerçekten oldu.",
+     "Bu bir olay değil, bir dilektir.",
+     "Bu olmadı, bu yüzden sigortanın buna ihtiyacı yok."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Bu, Herr Schmitt'in sigortasına yazdığı mail. Okuyun. Hangi cümle bir hatayla, hangisi bir soruyla ilgili? Sonra cevaplayın.",
+   "checks": [
+    [
+     "İtfaiyeye neden gerek kalmadı?",
+     "Priya tencerenin üstüne kapak koydu ve ocağı kapattı. Ondan sonra ateş kalmadı.",
+     "Herr Schmitt az önce telefonla konuşmuştu.",
+     "Kimse ne kadar duman olduğunu söylemiyor. Priya onu fark etti."
+    ],
+    [
+     "Herr Schmitt kendisi hakkında ne söylüyor?",
+     "„Ich weiß, dass ich nicht aus der Küche hätte gehen dürfen“: çıkması yanlıştı.",
+     "„Verletzte gab es zum Glück nicht.“",
+     "Mutfaktan çıkmasının bir hata olduğunu biliyor."
+    ],
+    [
+     "Sigortadan ne öğrenmek istiyor?",
+     "Mailin sonundaki soru budur.",
+     "Duvarı anlatıyor, ama onunla ilgili bir şey sormuyor.",
+     "Fotoğraflar zaten mailde."
+    ]
+   ]
+  },
+  {
+   "task": "Gazete yazısını okuyun. Gerçekten ne oldu, ne az kalsın oluyordu?",
+   "checks": [
+    [
+     "Adam neden hâlâ hayatta?",
+     "Çatının altı ona fazla sıcaktı, bu yüzden aşağıda uyudu.",
+     "Evdeydi, kanepede yatıyordu.",
+     "Metin birinin onu kurtardığını söylemiyor."
+    ],
+    [
+     "Komşular ne düşünüyor?",
+     "„Man hätte sofort etwas tun müssen“: belediye hiçbir şey yapmadı.",
+     "Adama değil, belediyeye kızgınlar.",
+     "Bunu belediye söylüyor."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Bir uzman ağacı mayısta kontrol etmiş ve tehlike görmemişti.",
+     "Belediye, bir uzmanın ağacı mayısta kontrol ettiğini söylüyor."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Bu gerçek değil, bu yüzden wenn cümlesinde de hätte + ortaç gerekir.",
+  "kommen sein alır: ich bin gekommen – ich wäre gekommen.",
+  "Kip fiilinden önce ortaç değil, mastar gelir.",
+  "Kip fiiliyle her zaman hätte kullanılır.",
+  "hätte, wenn cümlesinin son kelimesidir.",
+  "würde mastarla kullanılır ve şimdiyi anlatır. Geçmiş için hätte gerekir.",
+  "beinahe 1. konumu doldurur, bu yüzden hemen sonra fiil gelir."
+ ],
+ "cloze": {
+  "task": "Nadia bir kutlamaya gidemedi ve Sami'ye yazıyor. Doğru kelimeleri seçin. Her seferinde kendinize sorun: gerçekten oldu mu, olmadı mı?",
+  "why": [
+   "kommen sein alır ve Nadia gelmedi: wäre gekommen.",
+   "Tarifeyi dikkatle okumadı. Gerçek değil: gelesen hätte.",
+   "passieren sein alır: es ist passiert – es wäre nicht passiert.",
+   "Bu gerçekten oldu, hem de bemerkte'den önce: hatte verlassen, umlautsuz.",
+   "Sonda kip fiili varsa hätte gelir: hätte schreiben sollen.",
+   "Az kalsın oluyordu: beinahe + hätte. Öteki iki kelime zamanla ilgilidir.",
+   "jetzt: sonuç şimdi. sein – ich wäre jetzt noch in Hannover."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce kendinizle ilgili: bu cümleleri yüksek sesle ya da yazarak tamamlayın. Sonra olası bir cevaba bakın.",
+  "startsText": [
+   "Çocukken daha çok spor yapsaydım bugün daha sağlıklı olurdum.",
+   "Keşke kursa daha önce başlasaydım!",
+   "Arkadaşlarım olmasaydı ev bulamazdım.",
+   "Bir keresinde az kalsın merdivenden düşüyordum.",
+   "O kadar çok para harcamamalıydım."
+  ],
+  "task": "Dün küçük bir kaza geçirdiniz ya da çok şanssızdınız ve tanımadığınız biri size yardım etti. Bunu bir arkadaşınıza yazın (60 ila 90 kelime). Goethe ve ÖSD sınavlarının ilk yazma görevi buna benzer.",
+  "points": [
+   "Ne olduğunu, ne zaman ve nerede olduğunu anlatın.",
+   "Ne yapmanız gerektiğini ya da neye pişman olduğunuzu söyleyin.",
+   "Öteki kişinin nasıl yardım ettiğini ve bu yardım olmasaydı ne olacağını anlatın.",
+   "Arkadaşınıza bir şey sorun ya da buluşmayı önerin."
+  ],
+  "check": [
+   "Gerçekten olanlar Perfekt'te ya da Präteritum'da, hätte olmadan.",
+   "hätte ya da wäre + ortacı en az iki kez kullandım.",
+   "Sonunda sollen ya da können olan bir cümle var.",
+   "hätte ve wäre'nin umlautlarını kontrol ettim.",
+   "Bir hitap ve bir kapanış var."
+  ]
+ },
+ "words": [
+  [
+   "suç, kabahat",
+   "Bu senin suçun değildi."
+  ],
+  [
+   "suçlu, sorumlu (sein ile)",
+   "Kazanın suçlusu kim?"
+  ],
+  [
+   "suçlu (mahkemede de)",
+   "Adam suçlu değildi."
+  ],
+  [
+   "şanssızlık",
+   "Ne şanssızlık, otobüs gitti!"
+  ],
+  [
+   "büyük kaza, felaket; talihsizlik",
+   "Kazada ölen olmadı."
+  ],
+  [
+   "felaket",
+   "Parti bir felaketti."
+  ],
+  [
+   "tehlike",
+   "Burada tehlike yok."
+  ],
+  [
+   "itfaiye",
+   "İtfaiye beş dakika sonra oradaydı."
+  ],
+  [
+   "yangın",
+   "Yangın bodrumda başladı."
+  ],
+  [
+   "yanmak; açık olmak (ışık)",
+   "Işık hâlâ yanıyor."
+  ],
+  [
+   "yakmak; bir yerini yakmak",
+   "Elimi yaktım."
+  ],
+  [
+   "kurtarmak",
+   "Doktor onun hayatını kurtardı."
+  ],
+  [
+   "acil çıkış",
+   "Acil çıkışın önü her zaman boş olmalı."
+  ],
+  [
+   "neredeyse, az kalsın",
+   "Neredeyse gece yarısıydı."
+  ],
+  [
+   "yanılmak",
+   "Sanırım yanılıyorsunuz."
+  ],
+  [
+   "karıştırmak (birini ötekiyle)",
+   "İsimleri hep karıştırıyor."
+  ],
+  [
+   "kaçırmak, yapmayı ihmal etmek",
+   "Bu randevuyu kaçırmayın!"
+  ],
+  [
+   "kaçınmak, önlemek",
+   "Stresten kaçının."
+  ],
+  [
+   "neden olmak, yol açmak",
+   "Yağmur büyük zararlara yol açtı."
+  ],
+  [
+   "neden, sebep",
+   "Polis hâlâ nedenini arıyor."
+  ],
+  [
+   "sonuç; bölüm (dizide)",
+   "Kazanın kötü sonuçları oldu."
+  ],
+  [
+   "düşmek (sert bir şekilde)",
+   "Kayak yaparken düştü."
+  ],
+  [
+   "durdurmak; durmak",
+   "Polis arabayı durdurdu."
+  ],
+  [
+   "bozmak, kırmak",
+   "Oyuncağı kim kırdı?"
+  ],
+  [
+   "yok etmek, yıkmak",
+   "Yangın iki evi yok etti."
+  ],
+  [
+   "boşuna, sonuçsuz",
+   "Boşuna bekledik."
+  ],
+  [
+   "vicdan",
+   "Vicdanım rahat."
+  ],
+  [
+   "yıldırım, şimşek",
+   "Ağacımıza yıldırım düştü."
+  ],
+  [
+   "şimşek çakmak",
+   "Şimdiden şimşek çakıyor."
+  ],
+  [
+   "gök gürültüsü",
+   "Köpek gök gürültüsünden korkuyor."
+  ],
+  [
+   "gök gürlemek",
+   "Gök çok şiddetli gürledi."
+  ],
+  [
+   "dolu yağmak",
+   "Dün dolu yağdı."
+  ],
+  [
+   "(bir sırrı) söylemek, ele vermek; ihanet etmek",
+   "Lütfen bana sırrını söyle!"
+  ],
+  [
+   "basmak; tekme atmak",
+   "Ay, ayağıma bastın!"
+  ],
+  [
+   "çarpmak (bir yere); itmek",
+   "Masaya çarptım."
+  ],
+  [
+   "kırılmak; kırmak",
+   "Buz kırılabilir."
+  ],
+  [
+   "ölümcül",
+   "Bu hata neredeyse ölümcüldü."
+  ],
+  [
+   "vurmak, dövmek",
+   "Çocuklara vurmak yasaktır."
+  ],
+  [
+   "zarar vermek",
+   "Sigara sağlığa zarar verir."
+  ],
+  [
+   "ne olur ne olmaz diye, tedbir olarak",
+   "Ne olur ne olmaz, yanına bir şemsiye al."
+  ]
+ ],
+ "practice": [
+  [
+   "Dinleyin. Doğru olan hangisi?",
+   "ä duyuyorsunuz: hätte. Olmadı. hatte olsaydı gerçek olurdu."
+  ],
+  [
+   "Hangi cümlede davet olmadı?",
+   "hätten eingeladen gerçek değildir. Öteki ikisi gerçekten oldu."
+  ],
+  [
+   "Sol taraf gerçek. “Gerçek değil” için uygun biçimi bulun.",
+   "hätte ya da wäre + ortaç, gerçek cümle Präteritum'da olsa da."
+  ],
+  [
+   "Bu olmadı. Eksik fiili yazın.",
+   "ankommen sein alır: ihr seid angekommen – ihr wärt angekommen."
+  ],
+  [
+   "Bir arkadaşınıza yardımı için teşekkür ediyorsunuz. Eksik fiili yazın.",
+   "schaffen haben alır: wir hätten geschafft."
+  ],
+  [
+   "Ortacı yazın.",
+   "vermeiden, vermied, hat vermieden. ver- ile başlayan fiil ge almaz."
+  ],
+  [
+   "Dinleyin. Ne yaptılar?",
+   "wären geblieben gerçek değildir: gittiler, ama gitmek istemiyorlardı."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "hättest sonda, sonra virgül, sonra hätte ich."
+  ],
+  [
+   "Eksik fiili yazın.",
+   "wissen haben alır ve hätte, wenn cümlesinin son kelimesidir."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "aufstehen sein alır: aufgestanden wäre. bekommen haben alır: hätte bekommen."
+  ],
+  [
+   "Kelimeleri sıraya koyun. wenn ile başlayın: Seni görseydik beklerdik.",
+   "hätten birinci bölümü bitirir ve ikincisini başlatır."
+  ],
+  [
+   "Gerçekleşmeyen hikâyeyi yazın.",
+   "İki bölüm de tersine döner: birincide nicht kaybolur, ikincide ortaya çıkar."
+  ],
+  [
+   "Gerçekleşmeyen hikâyeyi yazın. (der Helm = kask)",
+   "keinen Helm, einen Helm olur; sonuç da nicht alır."
+  ],
+  [
+   "Geç kalmış bir dilek yazın. nur kullanın.",
+   "Fiil başta, ortaç sonda durur."
+  ],
+  [
+   "Geç kalmış bir dilek yazın. doch kullanın.",
+   "bleiben sein alır, wäre de son kelimedir."
+  ],
+  [
+   "Sonuç şimdi. Eksik fiili yazın.",
+   "zu Hause sein, şimdi: du wärst zu Hause. İkinci bölümde ortaç yok."
+  ],
+  [
+   "Hangi cümlede sonuç şimdi?",
+   "hätte er heute eine Wohnung: ortaç yok. Öteki iki sonuç geçmişte."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "Kip fiili mastardır ve sonda durur."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "hätte + mastar + mastar hâlinde kip fiili."
+  ],
+  [
+   "Doğrusunun ne olduğunu söyleyin. sollen kullanın.",
+   "hättest + informieren + sollen. nicht kaybolur."
+  ],
+  [
+   "Bunu eleştirin. dürfen kullanın.",
+   "Gerçekten oldu ve yanlıştı, bu yüzden nicht eklenir. Sonda iki mastar var: lassen dürfen."
+  ],
+  [
+   "Dinleyin. Ne oldu?",
+   "beinahe: az kalsın oluyordu, ama olmadı."
+  ],
+  [
+   "Az kalsın oluyordu. Eksik fiili Konjunktiv II ile yazın.",
+   "einsteigen sein alır: wäre eingestiegen."
+  ],
+  [
+   "Hangi açıklama hangi kelimeye ait?",
+   "Ursache önce gelir, Folge sonra."
+  ],
+  [
+   "Acil çağrıyı dinleyin. Önce kimin yardıma ihtiyacı var?",
+   "Hâlâ binada ve iyi yürüyemiyor. Frau Becker telefon ediyor, şimdiye kadar yaralı da yok."
+  ],
+  [
+   "Dinleyin. Adam ne yaptı?",
+   "Trafik sıkışıklığı gerçekleşmeyen hikâyeye ait: hätte gestanden. Gerçekte trene bindi."
+  ],
+  [
+   "Önceki derslerle karışık: war mı, wäre mi?",
+   "Gerçekten oldu, hem de kam'dan önce: war weggelaufen, umlautsuz."
+  ],
+  [
+   "Önceki derslerle karışık: eksik fiili yazın.",
+   "jetzt: geçmiş yok, bu yüzden ortaç da yok. ich bin – ich wäre."
+  ],
+  [
+   "Önceki derslerle karışık: weil olmadan söyleyin.",
+   "wegen + tamlayan hâli (Genitiv): des starken Sturms. Sonra fiil gelir."
+  ],
+  [
+   "Önceki derslerle karışık: kelimeleri sıraya koyun. er ile başlayın.",
+   "ohne … zu + mastar sonda, ohne'den önce virgül."
+  ],
+  [
+   "Almanca söyleyin: Senin yardımın olmasaydı bunu başaramazdım.",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Sana sormalıydım.",
+   ""
+  ]
+ ]
+}
