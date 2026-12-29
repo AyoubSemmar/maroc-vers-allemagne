@@ -1,0 +1,799 @@
+{
+ "title": "Krank sein und zum Arzt — Beim Arzt",
+ "intro": "Wenn Sie krank sind, brauchen Sie schnell die richtigen Wörter: am Telefon mit der Praxis, beim Arzt, in der Apotheke. Bei einem Notfall brauchen Sie sie in ein paar Sekunden. In dieser Lektion lernen Sie zu sagen, was Ihnen Schmerzen macht und seit wann, einen Termin zu machen und die 112 anzurufen.",
+ "goals": [
+  "sagen, wo Sie Schmerzen haben: **Mir tut der Kopf weh.**",
+  "sagen, seit wann Sie krank sind: **seit drei Tagen**",
+  "am Telefon einen Termin machen",
+  "sagen, was der Arzt von Ihnen will: **Ich soll viel trinken.**",
+  "die 112 anrufen und sagen: wer, wo und was"
+ ],
+ "dialogue": {
+  "scene": "Oleh ist Fahrer. Er telefoniert mit der Arztpraxis. Hören Sie zuerst zu und antworten Sie auf die Fragen. Lesen Sie dann den Text.",
+  "lines": [
+   "Hier ist die Praxis von Doktor Brandt, hallo.",
+   "Hallo, ich heiße Oleh Koval. Ich möchte zum Arzt kommen. Wann geht das?",
+   "Was ist Ihr Problem?",
+   "Ich habe Schmerzen hinten am Körper. Arbeiten geht nicht, und Schlafen geht auch nicht.",
+   "Oh, das ist nicht schön. Wie lange tut es schon weh?",
+   "Schon 3 Tage.",
+   "Geht es heute um 16 Uhr bei Ihnen?",
+   "Ja, das passt. Was soll ich dabei haben?",
+   "Nur die Karte von der Krankenkasse. Bis nachher, und werden Sie schnell gesund!",
+   "Ich danke Ihnen sehr! Tschüss am Telefon."
+  ],
+  "checks": [
+   [
+    "Was tut weh?",
+    "Oleh sagt: „Mir tut der Rücken weh.“",
+    "Er sagt nichts über seinen Kopf.",
+    "Er sagt nichts über seinen Bauch."
+   ],
+   [
+    "Seit wann hat er Schmerzen?",
+    "Er sagt: „Seit drei Tagen.“ Er zählt in Tagen.",
+    "Wochen sind länger. Er sagt Tagen.",
+    "Drei Uhr ist eine Uhrzeit. Er sagt Tagen."
+   ],
+   [
+    "Was muss Oleh mitbringen?",
+    "Die Praxis sagt: „Nur die Gesundheitskarte.“",
+    "Niemand fragt nach dem Pass.",
+    "Niemand fragt nach einem Formular."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Mir tut der Kopf weh",
+   "text": "Schauen Sie auf den Satz **Mir tut der Kopf weh.** Der Kopf macht den Schmerz, und zwar bei mir. Also macht der Kopf etwas, nicht Sie.\n\nDer Satz hat vier Teile:\n\n1. **Mir** = bei mir\n2. **tut** = macht\n3. der Teil vom Körper mit seinem Artikel (dem kleinen Wort davor): **der Kopf**\n4. **weh** am Ende\n\nDas Verb (Wort für einen Zustand oder eine Handlung) ist **weh tun**. Es ist gebaut wie die Verben mit zwei Teilen, die Sie von anrufen kennen: tut steht auf Position 2, weh geht ans Ende.\n\nSie können auch mit dem Körperteil beginnen: **Mein Kopf tut weh.** Das ist auch richtig. Im Satz mit **mir** sagt man normalerweise der Kopf, nicht mein Kopf, weil mir schon zeigt, wessen Kopf es ist.\n\nSteht ein anderes Wort am Anfang, dann bleibt tut auf Position 2: **Heute** tut mir der Hals weh.",
+   "head": [
+    "Körperteil",
+    "Satz"
+   ],
+   "tableCells": [
+    [
+     "(ganz oben am Körper)",
+     "(zwischen Kopf und Körper)",
+     "(hinten am Körper)",
+     "(vorne in der Mitte)",
+     "(damit hört man)",
+     "(damit fasst man)"
+    ]
+   ],
+   "examples": [
+    "Mein Arm macht mir Schmerzen.",
+    "Hast du Schmerzen im Fuß?",
+    "In meinem Knie habe ich Schmerzen.",
+    "Der Hals macht mir heute keine Schmerzen."
+   ],
+   "checks": [
+    [
+     "Ihr Bauch macht Schmerzen. Was sagen Sie?",
+     "mir + tut + Körperteil + weh.",
+     "Der Bauch macht den Schmerz, nicht „ich“. Darum braucht der Satz mir.",
+     "weh ist das letzte Wort."
+    ],
+    [
+     "Welches Wort fehlt?",
+     "das Bein ist ein Bein: tut.",
+     "tue passt nur zu ich. Hier macht das Bein es.",
+     "weh steht schon am Ende. Das Verb fehlt."
+    ]
+   ]
+  },
+  {
+   "title": "Zwei Füße, und: Ich habe Fieber",
+   "text": "Ein Fuß macht Schmerzen: Mir **tut** der Fuß weh. Zwei Füße machen Schmerzen: Mir **tun** die Füße weh. Das Verb richtet sich nach dem Körperteil: Singular (einer) tut, Plural (mehrere) tun.\n\nEs gibt eine zweite Art, über Schmerzen zu sprechen: **Ich habe …schmerzen**. Sie stellen den Körperteil davor und schreiben ein Wort: Kopfschmerzen, Bauchschmerzen, Halsschmerzen, Rückenschmerzen, Zahnschmerzen. Dieses Wort ist Plural und hat keinen Artikel: Ich habe Kopfschmerzen.\n\nBei anderen Teilen sagen Sie, wo der Schmerz ist: Ich habe Schmerzen **im Arm**, **in der Hand**.\n\n**Fieber** (hohe Temperatur) und **Husten** (ein Geräusch aus dem Hals, wenn man krank ist) stehen auch mit haben und ohne Artikel: Ich habe Fieber. Ich habe Husten.",
+   "head": [
+    "einer",
+    "zwei oder mehr",
+    "Satz"
+   ],
+   "tableCells": [
+    [
+     "(damit sieht man)",
+     "(damit hört man)",
+     "(damit geht man)",
+     "(ganz unten am Körper)",
+     "(damit fasst man)",
+     "(damit beißt man)"
+    ]
+   ],
+   "examples": [
+    "Wenn die Arbeit vorbei ist, habe ich Schmerzen in den Füßen.",
+    "Mein Kopf macht mir Schmerzen.",
+    "Ist Ihre Temperatur auch hoch?",
+    "Mein Arm macht mir Schmerzen."
+   ],
+   "checks": [
+    [
+     "Welches Wort fehlt?",
+     "die Augen ist Plural: tun.",
+     "tut ist für ein Auge: das Auge.",
+     "tust passt nur zu du."
+    ],
+    [
+     "Welcher Satz ist richtig?",
+     "haben + Bauchschmerzen, ohne Artikel.",
+     "Bauchschmerzen ist Plural, darum kann einen hier nicht stehen.",
+     "Sie haben Schmerzen, also brauchen Sie haben, nicht sein."
+    ],
+    [
+     "Sie haben 39 Grad. Was sagen Sie?",
+     "haben + Fieber, ohne Artikel.",
+     "sein geht hier nicht: Sie haben hohe Temperatur.",
+     "Nur ein Körperteil kann mit weh tun stehen."
+    ]
+   ]
+  },
+  {
+   "title": "mir, dir, ihm, ihr, Ihnen",
+   "text": "Sie kennen schon **Wie geht es Ihnen?** und **Wie geht es dir?** Ihnen ist das Wort Sie in einer anderen Form, und dir ist das Wort du in einer anderen Form. Diese Form heißt **Dativ**. Sie brauchen ihn nach bestimmten Verben. Lernen Sie jetzt diese vier als ganze Ausdrücke:\n\n• **es geht**: Mir geht es gut.\n• **weh tun**: Ihm tut der Arm weh.\n• **fehlen**: Was fehlt Ihnen? Der Arzt fragt das und meint: Was ist Ihr Problem?\n• **helfen**: Können Sie mir helfen?\n\nBrauchen Sie schnell Hilfe? Dann sagen Sie zu einem Freund **Hilf mir bitte!** und zu anderen Menschen **Helfen Sie mir bitte!**\n\nVorsicht: **Mir geht es schlecht** bedeutet, dass Sie sich nicht gut fühlen. **Mir ist schlecht** bedeutet, dass Ihr Magen nicht in Ordnung ist und Sie vielleicht erbrechen müssen.\n\nBei einem Nomen (Wort für Ding oder Person) nehmen Sie die Formen, die Sie von Meine Wohnung kennen: Meine**m** Sohn tut der Bauch weh. Meine**r** Tochter geht es besser. Die Formen für wir, ihr und sie (Plural) kommen in A2.",
+   "head": [
+    "Person",
+    "Ausdruck"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(Es ist alles gut bei mir.)",
+     "(Bist du gesund und froh?)",
+     "(Er fühlt sich nicht gut.)",
+     "(Sie hat Schmerzen hinten am Körper.)",
+     "(Was ist Ihr Problem?)"
+    ]
+   ],
+   "examples": [
+    "Ist es möglich, dass Sie mich unterstützen?",
+    "Ich brauche deine Unterstützung, bitte!",
+    "Hier ist Jonas. Er hat Schmerzen in den Zähnen.",
+    "Meine Tochter fühlt sich heute nicht mehr so krank."
+   ],
+   "checks": [
+    [
+     "Sofia ist ein Mädchen. Welcher Text ist richtig?",
+     "Sofia = sie, darum ist die Form ihr.",
+     "ihm ist für er oder es.",
+     "sie ist die Grundform. Bei weh tun brauchen Sie ihr."
+    ],
+    [
+     "Welches Wort fehlt?",
+     "Zu Herrn Keller sagen Sie Sie, und die Form für Sie ist Ihnen.",
+     "Nach „Wie geht es“ ist die Grundform Sie nicht möglich.",
+     "Ihr mit großem Buchstaben bedeutet: es gehört Ihnen, zum Beispiel Ihr Name."
+    ],
+    [
+     "Ihr Magen ist nicht in Ordnung. Was sagen Sie?",
+     "Mir ist schlecht ist der feste Ausdruck.",
+     "Das bedeutet: Ich bin ein schlechter Mensch oder kann etwas nicht gut.",
+     "schlecht passt hier nicht zu haben."
+    ]
+   ]
+  },
+  {
+   "title": "Seit wann? – Seit drei Tagen",
+   "text": "Der Arzt fragt **Seit wann?** (Wann hat es angefangen?). Sie antworten mit **seit** und dem Zeitpunkt, an dem es angefangen hat, oder mit der Zeit, die vorbei ist.\n\n• ein Tag oder ein Zeitpunkt: **seit gestern**, **seit Montag**\n• eine Zeitspanne (eine Länge von Zeit): **seit einer Woche**, **seit drei Tagen**\n\nseit hat die gleichen Formen wie mit oder zu: ein Jahr → seit **einem** Jahr, eine Woche → seit **einer** Woche. Im Plural bekommt ein Zeitwort am Ende ein **-n**, wenn es noch keines hat: drei Tage → seit drei Tage**n**, aber zwei Wochen → seit zwei Wochen.\n\nDas Verb bleibt in der Gegenwart (Form für jetzt), weil Sie noch krank sind: Ich **habe** seit gestern Fieber.",
+   "note": "Tipp: Bei seit bleibt das Verb in der Gegenwart, weil die Sache noch nicht vorbei ist.",
+   "head": [
+    "Zeit",
+    "mit seit"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(Start: einen Tag vor heute)",
+     "(Start: am ersten Tag der Woche)",
+     "(12 Monate lang bis jetzt)",
+     "(7 Tage lang bis jetzt)",
+     "(3 Tage lang bis jetzt)",
+     "(14 Tage lang bis jetzt)"
+    ]
+   ],
+   "examples": [
+    "Wann hat Ihr Fieber angefangen?",
+    "Mein Fieber hat einen Tag vor heute angefangen.",
+    "Seit 7 Tagen habe ich Schmerzen im Ohr.",
+    "Mein Sohn ist schon 2 Tage lang krank."
+   ],
+   "checks": [
+    [
+     "Welche Antwort ist richtig?",
+     "seit + Plural mit -n: drei Tagen.",
+     "Nach seit bekommt der Plural ein -n: Tagen.",
+     "für drei Tage antwortet nicht auf „seit wann“."
+    ],
+    [
+     "Welcher Satz ist richtig?",
+     "seit steht direkt vor dem Tag: seit Montag.",
+     "seit und Montag gehören zusammen.",
+     "Es heißt seit oder am, nicht beides."
+    ]
+   ]
+  },
+  {
+   "title": "Am Telefon: Ich brauche einen Termin",
+   "text": "Ein Anruf bei einer Praxis hat fast immer die gleichen Teile:\n\n1. **Sie sagen Ihren Namen:** Guten Tag, hier ist Oleh Koval.\n2. **Sie sagen, was Sie wollen:** Ich möchte bitte einen Termin.\n3. **Sie sagen, was nicht in Ordnung ist:** Mir tut der Rücken weh.\n4. **Sie finden eine Zeit:** Geht es am Dienstag? – Ja, das geht.\n5. **Sie verabschieden sich:** Vielen Dank. Auf Wiederhören.\n\nDie Person am Telefon fragt vielleicht **Ist es eilig?** (Muss es schnell gehen?) oder **Ist es dringend?** Beides bedeutet das Gleiche. Sagen Sie ehrlich, wie Sie sich fühlen. So weiß die Praxis, wie schnell Sie einen Arzt brauchen.\n\nPasst die Zeit nicht? Dann sagen Sie **Leider nicht** und fragen nach einer anderen Zeit: Geht es auch später? Können Sie nicht zu einem Termin kommen? Dann rufen Sie an und sagen ab, mindestens einen Tag vorher.\n\nVerstehen Sie etwas nicht? Dann fragen Sie: **Noch einmal, bitte. Langsam, bitte.** Wiederholen Sie am Ende den Tag und die Uhrzeit.\n\nBringen Sie Ihre **Gesundheitskarte** mit, die Karte von Ihrer Krankenkasse (Versicherung für die Gesundheit).",
+   "head": [
+    "Frage",
+    "mögliche Antwort"
+   ],
+   "tableCells": [
+    [
+     "(Was ist Ihr Problem?)",
+     "(Muss es schnell gehen?)",
+     "(Waren Sie noch nie bei uns?)",
+     "(Passt Dienstag, 10 Uhr?)",
+     "(Ist 8 Uhr möglich?)"
+    ],
+    [
+     "(Ich habe Schmerzen im Ohr.)",
+     "(Ja, ich fühle mich sehr krank.)",
+     "(Ja, ich war noch nie hier.)",
+     "(Ja, das passt. Danke.)",
+     "(Nein, das ist schade. Ist eine Zeit danach möglich?)"
+    ]
+   ],
+   "examples": [
+    "Hallo, ich heiße Priya Nair.",
+    "Ich hätte gern eine feste Zeit beim Arzt.",
+    "Gibt es heute noch eine freie Zeit für mich?",
+    "Morgen ist mein Kommen nicht möglich. Passt Freitag?"
+   ],
+   "checks": [
+    [
+     "Die Praxis fragt das. Welche Antwort passt?",
+     "Was fehlt Ihnen? fragt nach Ihrem Problem.",
+     "Das ist eine Antwort auf eine Frage nach einer Zeit.",
+     "Das ist eine Antwort auf „Seit wann?“"
+    ],
+    [
+     "Sie arbeiten am Vormittag. Welche Antwort passt?",
+     "Sie sagen höflich nein und fragen nach einer anderen Zeit.",
+     "Das ist eine Antwort auf „Seit wann?“",
+     "Das ist eine Antwort auf die Frage, ob Sie neu sind."
+    ],
+    [
+     "Hören Sie. Die Praxis ruft Sie an. Wann ist der neue Termin?",
+     "Sie hören „am Freitag um halb zehn“: halb zehn ist 9.30 Uhr.",
+     "Donnerstag ist der alte Termin. Er ist nicht mehr möglich.",
+     "halb zehn ist eine halbe Stunde vor zehn, nicht nach zehn."
+    ]
+   ]
+  },
+  {
+   "title": "Was der Arzt sagt: Ich soll …",
+   "text": "Sie kennen **sollen** aus der Lektion über Verben wie können und müssen. Nach einem Besuch beim Arzt brauchen Sie es oft: Mit **ich soll** sagen Sie, was eine andere Person von Ihnen will.\n\nDer Arzt sagt: „Sie müssen viel trinken.“ Sie sagen zu Ihrer Familie: **Ich soll viel trinken.** Der Rat vom Arzt kann auch ein „nein“ sein: **Ich soll nicht arbeiten.**\n\nich und er/sie haben die gleiche Form: ich soll, du sollst, er/sie soll, wir sollen, ihr sollt, sie/Sie sollen. Das zweite Verb steht am Ende und ändert sich nicht.\n\nSie können nicht arbeiten? Dann rufen Sie am ersten Tag vor der Arbeit in Ihrer Firma an oder schreiben Sie. Fragen Sie den Arzt nach einer **Krankmeldung**. Sie sagt, dass Sie krank sind und wie lange. Haben Sie eine gesetzliche Krankenkasse, dann schickt die Praxis sie digital an Ihre Krankenkasse, und Ihr Arbeitgeber (die Firma) bekommt die Information von dort. Fragen Sie in der Arbeit, ab welchem Tag Sie eine brauchen.",
+   "head": [
+    "der Arzt sagt",
+    "Sie erzählen"
+   ],
+   "tableCells": [
+    [
+     "(Trinken ist sehr wichtig.)",
+     "(Das Bett ist Ihr Platz.)",
+     "(Arbeit ist verboten.)",
+     "(Am ersten Tag der Woche ist Ihr Besuch nötig.)"
+    ]
+   ],
+   "examples": [
+    "Der Arzt möchte, dass ich lange im Bett schlafe.",
+    "Für Iryna ist heute keine Arbeit erlaubt, sagt man.",
+    "Ich muss ein Papier vom Arzt haben, dass ich krank bin.",
+    "Wie viele Tage muss ich in meiner Wohnung bleiben?"
+   ],
+   "checks": [
+    [
+     "Der Arzt sagt: kein Kaffee. Was sagen Sie zu Ihrer Familie?",
+     "soll steht in seinem Teil auf Position 2, trinken am Ende.",
+     "trinken muss am Ende stehen.",
+     "sollt gehört zu ihr. Bei ich heißt es soll."
+    ],
+    [
+     "Welches Wort fehlt?",
+     "Die Krankmeldung sagt, dass Sie krank sind und nicht arbeiten können.",
+     "Eine Krankenkasse ist eine Versicherung für die Gesundheit.",
+     "Ein Krankenhaus ist ein großes Haus für Kranke."
+    ]
+   ]
+  },
+  {
+   "title": "In der Apotheke",
+   "text": "In Deutschland kauft man Medizin in der **Apotheke**. Ein Supermarkt hat nur wenige einfache Sachen, zum Beispiel Vitamine. Für manche Medizin brauchen Sie ein **Rezept**. Das ist ein Zettel oder eine Datei vom Arzt. Meistens ist es digital: Sie zeigen Ihre Gesundheitskarte in der Apotheke, und die Apotheke findet das Rezept online.\n\nBei kleinen Problemen gehen Sie ohne Rezept hinein und fragen: **Haben Sie etwas gegen Husten?** etwas gegen heißt „etwas, das hilft“. Lernen Sie es als einen Ausdruck.\n\nDann müssen Sie verstehen, wie Sie die Medizin nehmen:\n\n• **einmal, zweimal, dreimal am Tag** = 1, 2, 3 mal an einem Tag\n• **vor dem Essen** = bevor Sie essen, **nach dem Essen** = wenn Sie fertig gegessen haben\n• **morgens** = jeden Morgen, **abends** = jeden Abend\n\nFragen Sie **Wie oft soll ich das nehmen?** und wiederholen Sie die Antwort. Nehmen Sie andere Medizin oder sind Sie schwanger? Dann sagen Sie es, bevor Sie etwas kaufen.",
+   "head": [
+    "Frage",
+    "Antwort"
+   ],
+   "tableCells": [
+    [
+     "(Wie viele Male?)",
+     "(Zu welcher Zeit?)",
+     "(Zu welcher Zeit?)",
+     "(Welche Zahl?)"
+    ],
+    [
+     "(3 Mal an einem Tag.)",
+     "(Bevor man isst.)",
+     "(Wenn man gegessen hat.)",
+     "(1 Tablette jeden Morgen.)"
+    ]
+   ],
+   "examples": [
+    "Hallo. Gibt es bei Ihnen eine Medizin, die bei Husten hilft?",
+    "Ich möchte eine Medizin. Hier ist der Zettel vom Arzt.",
+    "Wie viele Male am Tag nehme ich die Tabletten?",
+    "Nehmen Sie die Tabletten erst, wenn Sie gegessen haben."
+   ],
+   "checks": [
+    [
+     "Ihr Kopf tut weh. Was fragen Sie in der Apotheke?",
+     "Der Ausdruck ist etwas gegen + das Problem.",
+     "Mit für bedeutet es, dass Sie dem Schmerz helfen wollen.",
+     "mit heißt: zusammen. Der Ausdruck braucht gegen."
+    ],
+    [
+     "Wann nehmen Sie die Tabletten?",
+     "dreimal am Tag heißt: 3 mal an einem Tag.",
+     "Das sind 3 Tage in der Woche.",
+     "Das ist 1 Mal mit 3 Tabletten."
+    ]
+   ]
+  },
+  {
+   "title": "Notfall: 112",
+   "text": "**112** (eins, eins, zwei) ist die Nummer für den Krankenwagen und die Feuerwehr. Sie gilt in der ganzen Europäischen Union und kostet nichts. Rufen Sie an, wenn das Leben von jemandem in Gefahr ist oder wenn es brennt: Eine Person atmet nicht, hat starke Schmerzen in der Brust oder hatte einen schlimmen Unfall. Sind Sie unsicher, dann rufen Sie 112 an.\n\nSagen Sie diese Dinge in kurzen Sätzen:\n\n1. **Wer** anruft: Mein Name ist …\n2. **Wo** Sie sind: Stadt, Straße, Nummer, Stockwerk. Das ist die wichtigste Information.\n3. **Was** passiert ist und wie viele Menschen Hilfe brauchen: ein Unfall, ein Feuer, eine Frau atmet nicht.\n4. **Warten Sie auf Fragen.** Die andere Person sagt, wann der Anruf zu Ende ist.\n\nDie Person am Telefon fragt oft zuerst: **Wo sind Sie?** oder **Was ist passiert?** Lernen Sie die zweite Frage als festen Ausdruck.\n\n• **110** ist die Notfallnummer der Polizei.\n• **116 117** ist für einen Arzt am Abend, in der Nacht oder am Wochenende, wenn die Praxen zu sind, Sie nicht warten können und niemand in Lebensgefahr ist. Dieser Anruf kostet auch nichts.",
+   "head": [
+    "was man wissen muss",
+    "was Sie sagen"
+   ],
+   "tableCells": [
+    [
+     "(Welche Person?)",
+     "(An welchem Ort?)",
+     "(Welche Sache?)",
+     "(Noch etwas?)"
+    ],
+    [
+     "(Ich heiße Amina Haddad.)",
+     "(Ich bin in Köln, Gartenstraße 12.)",
+     "(Hier gab es einen Unfall. Auf der Straße ist ein Mann am Boden.)",
+     "(Ich bleibe am Telefon und sage die Antworten.)"
+    ]
+   ],
+   "examples": [
+    "Auf der Treppe ist eine Frau am Boden. Sie bekommt keine Luft.",
+    "Feuer! Es ist in der Küche!",
+    "Wir brauchen schnell ein Auto für Kranke.",
+    "Was ist hier los gewesen?"
+   ],
+   "checks": [
+    [
+     "Welche Nummer rufen Sie an?",
+     "Das Leben von dem Mann ist in Gefahr, also rufen Sie 112 an.",
+     "116 117 ist nur für Probleme ohne Gefahr für das Leben.",
+     "110 ist die Polizei. Sie brauchen einen Krankenwagen."
+    ],
+    [
+     "Welche Nummer rufen Sie an?",
+     "Sie brauchen am Sonntag einen Arzt, aber Ihr Leben ist nicht in Gefahr.",
+     "112 ist für Menschen in Lebensgefahr.",
+     "110 ist die Polizei."
+    ],
+    [
+     "Hören Sie diesen Anruf bei 112. Was muss die Person noch sagen?",
+     "Jonas sagt die Stadt und den Namen der Straße nicht. „auf der Straße“ ist nicht genug: Niemand kann ihn finden.",
+     "Er sagt seinen Namen: Jonas Weber.",
+     "Er sagt es: Es gibt einen Unfall, und ein Mann atmet nicht."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Sie stehen vor der Praxis und lesen dieses Schild.",
+   "checks": [
+    [
+     "Wann können Sie zur Praxis gehen?",
+     "Am Montag, Dienstag und Donnerstag ist sie auch von 15 bis 18 Uhr offen.",
+     "Am Mittwoch ist sie nur von 8 bis 12 offen.",
+     "Am Freitag ist sie nur von 8 bis 12 offen."
+    ],
+    [
+     "Was stimmt heute?",
+     "Vom 3. bis 14. August ist die Praxis geschlossen. Das heißt: zu.",
+     "In diesen zwei Wochen ist sie gar nicht offen.",
+     "Die Praxis ist erst nach dem 14. August wieder am Nachmittag offen."
+    ]
+   ]
+  },
+  {
+   "task": "Amina schreibt eine E-Mail an ihre Chefin im Krankenhaus.",
+   "checks": [
+    [
+     "Was ist richtig?",
+     "Sie schreibt: „ich … kann heute nicht arbeiten.“",
+     "Um 11 Uhr ist sie beim Arzt. Heute arbeitet sie nicht.",
+     "Sie ist seit gestern Abend krank, nicht seit einer Woche."
+    ],
+    [
+     "Was macht Amina nach dem Termin?",
+     "„Danach rufe ich Sie an“: Sie ist Frau Schmitz, die Chefin.",
+     "Sie ist krank und kann heute nicht arbeiten.",
+     "Sie telefoniert. Die E-Mail ist von vor dem Termin."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Der Kopf macht den Schmerz, nicht „ich“: mir + tut.",
+  "Zwei Beine sind Plural: tun.",
+  "Nach seit bekommt der Plural ein -n: drei Tagen. Die Zeit steht meistens vor den Schmerzen.",
+  "Man hat eine hohe Temperatur: haben, nicht sein.",
+  "Nach „Wie geht es“ brauchen Sie die Form Ihnen.",
+  "helfen braucht die Form ihm, nicht er.",
+  "Nach soll steht das zweite Verb am Ende und ändert sich nicht: bleiben."
+ ],
+ "cloze": {
+  "task": "Diego ist krank und schreibt seiner Deutschlehrerin. Wählen Sie für jede Lücke das richtige Wort.",
+  "why": [
+   "Es geht … gut braucht mir. Es ist das erste Wort, darum hat es einen großen Buchstaben.",
+   "Es hat vor 2 Tagen angefangen und geht noch weiter: seit.",
+   "die Ohren ist Plural: tun.",
+   "Bei ich heißt die Form soll, ohne Endung.",
+   "soll steht auf Position 2, darum steht das zweite Verb am Ende im Infinitiv.",
+   "Nach nach steht dem, wenn das Essen kommt."
+  ]
+ },
+ "produce": {
+  "startsTask": "Sprechen Sie zuerst. Die ersten drei Karten sind wie die Themenkarten im Sprechen Teil 2 der Prüfung: Machen Sie eine Frage und antworten Sie. Die letzten zwei sind Fragen aus einem Anruf bei 112. Schauen Sie dann eine mögliche Antwort an.",
+  "startsText": [
+   "Haben Sie Kopfschmerzen? – Ja, seit einem Tag.",
+   "Besuchen Sie oft den Arzt? – Nein, selten.",
+   "Wie viele Stunden schlafen Sie pro Nacht? – 7.",
+   "Mein Ort ist Köln, Blumenstraße 7, eine Etage hoch.",
+   "Mein Vater ist im Bad am Boden und kann nicht hoch."
+  ],
+  "task": "Sie wollen morgen mit einer Freundin ins Kino gehen, aber Sie sind krank. Schreiben Sie eine Nachricht (25 bis 40 Wörter).",
+  "points": [
+   "Sagen Sie, dass Sie nicht kommen können.",
+   "Schreiben Sie, wo Sie Schmerzen haben und seit wann.",
+   "Schreiben Sie, was der Arzt sagt.",
+   "Fragen Sie nach einer anderen Zeit."
+  ],
+  "check": [
+   "Ich habe zu allen vier Punkten etwas geschrieben.",
+   "Ich habe mir tut oder mir tun … weh benutzt.",
+   "Ich habe seit mit der richtigen Form benutzt.",
+   "Nach ich soll steht das zweite Verb am Ende.",
+   "Am Ende stehen ein Gruß und mein Name."
+  ]
+ },
+ "words": [
+  [
+   "alles vom Kopf bis zu den Füßen",
+   "Ich bin müde, alles an mir will Ruhe."
+  ],
+  [
+   "der obere Teil vom Körper mit Augen und Mund",
+   "Heute habe ich Schmerzen ganz oben."
+  ],
+  [
+   "das, was oben auf dem Kopf wächst (oft Mehrzahl)",
+   "Sie hat lange, dunkle Haare auf dem Kopf."
+  ],
+  [
+   "damit sieht man",
+   "Ich kann kaum noch schauen, so müde bin ich."
+  ],
+  [
+   "damit hört man",
+   "Auf dieser Seite kann ich nichts hören."
+  ],
+  [
+   "damit isst und spricht man",
+   "Machen Sie ihn bitte weit auf."
+  ],
+  [
+   "ein weißes, hartes Teil im Mund zum Beißen",
+   "Beim Beißen habe ich große Schmerzen."
+  ],
+  [
+   "der Teil zwischen Kopf und Körper",
+   "Beim Schlucken habe ich Schmerzen."
+  ],
+  [
+   "der lange Körperteil von der Schulter zur Hand",
+   "Vom Ellbogen bis zur Schulter habe ich Schmerzen."
+  ],
+  [
+   "der Teil am Ende vom Arm mit 5 Fingern",
+   "Was hältst du da mit den Fingern?"
+  ],
+  [
+   "die hintere Seite vom Körper",
+   "Hinten am Körper habe ich ein Problem."
+  ],
+  [
+   "vorne in der Mitte vom Körper, beim Magen",
+   "Mein Sohn hat Schmerzen beim Magen."
+  ],
+  [
+   "damit steht und geht man",
+   "Nach dem Sport habe ich Schmerzen beim Gehen."
+  ],
+  [
+   "die Stelle in der Mitte vom Bein, wo man es biegt",
+   "Mit der Stelle in der Mitte vom Bein stimmt etwas nicht."
+  ],
+  [
+   "ganz unten am Bein, darauf steht man",
+   "Ich habe unten Schmerzen und kann nicht laufen."
+  ],
+  [
+   "nicht gesund",
+   "Ich habe Fieber und bleibe im Bett."
+  ],
+  [
+   "nicht krank, gut für den Körper",
+   "Obst und Gemüse sind gut für den Körper."
+  ],
+  [
+   "Schmerzen machen",
+   "An welcher Stelle sind die Schmerzen?"
+  ],
+  [
+   "ein unangenehmes Gefühl im Körper, wenn etwas nicht in Ordnung ist",
+   "Haben Sie ein schlimmes Gefühl im Bein?"
+  ],
+  [
+   "eine zu hohe Temperatur im Körper",
+   "Meine Tochter ist ganz heiß, 39 Grad."
+  ],
+  [
+   "ein Geräusch aus dem Hals, wenn man erkältet ist",
+   "Seit 7 Tagen huste ich."
+  ],
+  [
+   "nicht da sein; die Frage: Was ist Ihr Problem?",
+   "Was ist Ihr Problem?"
+  ],
+  [
+   "nicht gut",
+   "Ich fühle mich heute nicht gut."
+  ],
+  [
+   "gesünder oder schöner als vorher",
+   "Heute fühle ich mich nicht mehr so krank."
+  ],
+  [
+   "die Räume, wo ein Arzt arbeitet",
+   "Die Räume vom Arzt sind 2 Stockwerke hoch."
+  ],
+  [
+   "ein anderes Wort für Arzt, beim Sprechen",
+   "Arbeitet der Arzt heute?"
+  ],
+  [
+   "ein großes Haus, wo Kranke bleiben und Ärzte arbeiten",
+   "Amina hat ihre Arbeit im großen Haus für Kranke."
+  ],
+  [
+   "die Versicherung, die für den Arzt bezahlt",
+   "Wer bezahlt bei Ihnen für den Arzt?"
+  ],
+  [
+   "die Karte von der Versicherung für den Arzt",
+   "Wollen Sie meine Karte von der Versicherung haben?"
+  ],
+  [
+   "ein Papier, dass man krank ist und nicht arbeitet",
+   "Mein Papier vom Arzt gilt bis Freitag."
+  ],
+  [
+   "für viel Zeit",
+   "Die Wartezeit ist nur kurz für mich."
+  ],
+  [
+   "das Geschäft für Medizin",
+   "Das Geschäft für Medizin ist gleich beim Arzt."
+  ],
+  [
+   "ein Zettel oder eine Datei vom Arzt für die Medizin",
+   "Vom Arzt bekomme ich den Zettel für die Medizin."
+  ],
+  [
+   "etwas, das man nimmt, um gesund zu werden",
+   "Ich nehme keine Medizin."
+  ],
+  [
+   "eine kleine runde Medizin zum Schlucken",
+   "Die runde Medizin nehme ich mit Wasser."
+  ],
+  [
+   "ein Geschmack, der nicht süß ist, wie starker Kaffee",
+   "Die Medizin schmeckt gar nicht süß, sondern sehr scharf und unangenehm."
+  ],
+  [
+   "3 Mal in 24 Stunden",
+   "Morgens, mittags und abends nehme ich 1 Tablette."
+  ],
+  [
+   "eine Frage nach einer Medizin, die hilft",
+   "Gibt es eine Medizin, die bei Halsschmerzen hilft?"
+  ],
+  [
+   "ein Wunsch: Werde bald gesund",
+   "Du bist krank? Werde schnell gesund!"
+  ],
+  [
+   "etwas, das schwer ist und eine Lösung braucht",
+   "Das geht, alles ist gut."
+  ],
+  [
+   "jemanden unterstützen",
+   "Kann ich etwas für Sie tun?"
+  ],
+  [
+   "die Unterstützung",
+   "Bitte, jemand muss mir helfen!"
+  ],
+  [
+   "schnell, man kann nicht warten",
+   "Wir haben keine Zeit zu warten, wir brauchen einen Arzt."
+  ],
+  [
+   "ein schlimmes Ereignis, zum Beispiel mit dem Auto",
+   "Auf der schnellen Straße sind zwei Wagen zusammengestoßen."
+  ],
+  [
+   "der Anruf bei der Nummer für Gefahr",
+   "Bei Gefahr wählt man die 112."
+  ],
+  [
+   "das Auto, das Kranke ins Krankenhaus bringt",
+   "Das Auto für Kranke ist in 10 Minuten da."
+  ],
+  [
+   "Flammen, etwas brennt",
+   "Im Haus gibt es Flammen."
+  ],
+  [
+   "ein Ruf: Feuer ist da!",
+   "Hilfe, Feuer!"
+  ],
+  [
+   "die Menschen, die für Sicherheit und Ordnung sorgen",
+   "Die Nummer 110 ist für sie."
+  ],
+  [
+   "Luft in den Körper holen",
+   "Der Mann holt Luft, aber er sagt nichts."
+  ],
+  [
+   "eine Frage, was geschehen ist",
+   "Oh, Ihre Hand! Wie ist das gekommen?"
+  ]
+ ],
+ "practice": [
+  [
+   "Ihr Knie macht Schmerzen. Welcher Satz ist richtig?",
+   "mir + tut + Körperteil + weh."
+  ],
+  [
+   "Welcher Satz ist richtig?",
+   "Hände und Arme sind Plural: tun."
+  ],
+  [
+   "Hören Sie. Wer hat Schmerzen?",
+   "ihr ist die Form für sie: eine Frau."
+  ],
+  [
+   "Schreiben Sie das fehlende Verb.",
+   "der Zahn ist ein Zahn: tut."
+  ],
+  [
+   "Schreiben Sie das fehlende Verb.",
+   "die Ohren ist Plural: tun."
+  ],
+  [
+   "Schreiben Sie die richtige Form.",
+   "ich → mir. Am Anfang hat es einen großen Buchstaben."
+  ],
+  [
+   "Schreiben Sie die richtige Form.",
+   "du → dir."
+  ],
+  [
+   "Schreiben Sie die richtige Form.",
+   "helfen braucht den Dativ: er → ihm."
+  ],
+  [
+   "Hören Sie und schreiben Sie das fehlende Wort.",
+   "weh tun mit Sie: Ihnen."
+  ],
+  [
+   "Schreiben Sie die richtige Form.",
+   "fehlen braucht den Dativ: Sie → Ihnen."
+  ],
+  [
+   "Verbinden Sie Frage und Antwort.",
+   "Seit wann – ein Tag; Was fehlt – ein Schmerz; Wie oft – zweimal; Ihrer Tochter – ihr."
+  ],
+  [
+   "Der Husten hat vor 3 Tagen angefangen und ist noch da. Welches Wort fehlt?",
+   "Für eine Zeit, die noch weitergeht, benutzt man seit."
+  ],
+  [
+   "Er ist noch im Krankenhaus. Welcher Satz ist richtig?",
+   "eine Woche → seit einer Woche. Wo? Im Krankenhaus."
+  ],
+  [
+   "Hören Sie. Welche Zeit bietet die Praxis Ihnen an?",
+   "Viertel nach acht ist 15 Minuten nach acht."
+  ],
+  [
+   "Bringen Sie die Wörter in die richtige Reihenfolge. Es geht um Schmerzen in den Ohren von einem Mann, die einen Tag vor heute angefangen haben.",
+   "Die Zeit steht zuerst, dann das Verb tun, und weh am Ende."
+  ],
+  [
+   "Sagen Sie es anders, mit weh tun.",
+   "Kopfschmerzen = der Kopf tut weh. mein Vater = er, also ist die Form ihm."
+  ],
+  [
+   "Der Arzt sagt das zu Ihnen. Sagen Sie es Ihrer Familie und benutzen Sie sollen.",
+   "ich soll, dann der Rest, und nehmen am Ende."
+  ],
+  [
+   "Schreiben Sie die richtige Form.",
+   "Diego = er: er soll."
+  ],
+  [
+   "Bringen Sie die Wörter in die richtige Reihenfolge. Der Arzt will keine Zigaretten für Sie.",
+   "nicht steht vor dem Verb am Ende."
+  ],
+  [
+   "Hören Sie. Wie müssen Sie die Medizin nehmen?",
+   "zweimal am Tag und nach dem Essen."
+  ],
+  [
+   "Aus dem Fenster von einer Wohnung kommt Feuer. Welche Nummer rufen Sie an?",
+   "112 ist die Nummer für Feuerwehr und Krankenwagen."
+  ],
+  [
+   "Sie rufen 112 an. Hören Sie die Frage. Was antworten Sie?",
+   "Wo fragt nach dem Ort."
+  ],
+  [
+   "Schreiben Sie die richtige Form.",
+   "eine Frau = sie, und helfen braucht den Dativ: ihr."
+  ],
+  [
+   "Sprechen Sie: Sie bitten um einen Termin und sagen, dass Ihr Ohr schmerzt.",
+   ""
+  ],
+  [
+   "Schreiben Sie die richtige Form vom Verb.",
+   "anrufen hat zwei Teile: ich rufe … an."
+  ],
+  [
+   "nicht oder kein? Schreiben Sie die richtige Form.",
+   "Fieber ist ein Nomen ohne Artikel, darum nimmt man kein."
+  ],
+  [
+   "Schreiben Sie das Nomen in der richtigen Form.",
+   "zwei braucht den Plural: Tabletten."
+  ],
+  [
+   "Dort ist Rauchen verboten. Welcher Satz ist richtig?",
+   "nicht dürfen = es ist verboten. Das Verb steht auf Position 2."
+  ],
+  [
+   "Bringen Sie die Wörter in die richtige Reihenfolge. Sie haben eine Aufgabe für Montag: ein Telefongespräch mit dem Arzt.",
+   "Zeit, dann muss, dann ich, und anrufen am Ende."
+  ],
+  [
+   "Sprechen Sie: Sie melden einen Unfall und bitten um ein Auto für Kranke.",
+   ""
+  ]
+ ]
+}
