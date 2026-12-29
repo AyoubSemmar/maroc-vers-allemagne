@@ -104,7 +104,8 @@
    "examples": [
     "Der Betriebsrat vertritt die Mitarbeiter gegenüber der Leitung.",
     "Die Gewerkschaft fordert fünf Prozent mehr Lohn.",
-    "Wegen des Streiks fahren heute keine Busse."
+    "Wegen des Streiks fahren heute keine Busse.",
+    "Priya hat die Stelle bei Frau Holm bekommen. Bevor sie den Vertrag unterschreibt, liest sie ihn in Ruhe."
    ],
    "checks": [
     {
@@ -126,7 +127,7 @@
      "answer": "So kann man einen Arbeitsvertrag nicht beenden."
     },
     {
-     "say": "Das ist ein Vertrag für ein Jahr. Wenn Sie uns gefallen, sprechen wir im Herbst über eine Verlängerung.",
+     "say": "Das ist ein Vertrag für ein Jahr. Wenn alles gut läuft, sprechen wir im Herbst über eine Verlängerung.",
      "options": [
       "Der Vertrag ist befristet.",
       "Der Vertrag ist unbefristet.",
@@ -153,30 +154,30 @@
      ],
      [
       "Steuer",
-      "– 235,00 €"
+      "– 200,00 €"
      ],
      [
       "Sozialversicherung",
-      "– 565,00 €"
+      "– 560,00 €"
      ],
      [
       "Netto",
-      "1.880,00 €"
+      "1.920,00 €"
      ]
     ],
     "say": [
      "Lohn für 160 Stunden: 2.560 Euro",
      "Zuschlag für Nachtarbeit: 120 Euro",
      "Brutto: 2.680 Euro",
-     "Steuer: 235 Euro",
-     "Sozialversicherung: 565 Euro",
-     "Netto: 1.880 Euro"
+     "Steuer: 200 Euro",
+     "Sozialversicherung: 560 Euro",
+     "Netto: 1.920 Euro"
     ]
    },
    "examples": [
     "In der Lohnabrechnung für Mai fehlen zwei Nachtdienste.",
     "Ich habe das Gefühl, dass die Stunden nicht stimmen.",
-    "Ihr Einkommen ist seit der Erhöhung etwas besser."
+    "Ihr Einkommen ist seit der Erhöhung etwas höher."
    ],
    "checks": [
     {
@@ -295,7 +296,7 @@
    "examples": [
     "Zimmer 12 ist schon vorbereitet.",
     "Die Medikamente müssen heute noch bestellt werden.",
-    "Frau Lang möchte erst nach dem Frühstück geweckt werden, falls das möglich ist."
+    "Frau Lang möchte morgen erst um acht geweckt werden, falls das möglich ist."
    ],
    "checks": [
     {
@@ -419,11 +420,11 @@
     {
      "say": "Entschuldigen Sie, Herr Adler, auf die hohe Leiter steige ich nicht ohne einen zweiten Kollegen. Wenn jemand sie unten festhält, mache ich es gern.",
      "options": [
-      "Sie lehnt die Aufgabe so nicht ab, aber sie will Hilfe dabei.",
+      "Sie ist bereit, aber nur mit Hilfe einer zweiten Person.",
       "Sie lehnt die Aufgabe ganz ab, weil sie keine Zeit hat.",
       "Sie macht die Aufgabe sofort, obwohl sie Angst hat."
      ],
-     "answer": "Sie lehnt die Aufgabe so nicht ab, aber sie will Hilfe dabei."
+     "answer": "Sie ist bereit, aber nur mit Hilfe einer zweiten Person."
     }
    ]
   },
@@ -541,7 +542,7 @@
   {
    "kind": "mail",
    "titleDe": "Neuer Dienstplan ab August",
-   "de": "Liebe Kolleginnen und Kollegen,\nab dem 1. August ändert sich einiges bei unserem Dienstplan. In den letzten Monaten mussten viele von Ihnen oft am selben Tag für andere einspringen, weil uns Personal fehlte. Das war anstrengend, und der Betriebsrat hat uns zu Recht darauf angesprochen. Deshalb haben wir zusammen festgelegt:\n1. Der Plan hängt ab jetzt immer vier Wochen vorher in der Kantine, sodass Sie auch private Termine besser planen können.\n2. Niemand wird mehr als zweimal im Monat am Wochenende eingesetzt.\n3. Wer trotzdem kurz vorher einspringt, bekommt dafür einen zusätzlichen freien Tag.\n4. Dienste dürfen natürlich weiter getauscht werden. Schreiben Sie mir aber vorher, wer mit wem tauscht. Solange ich nicht geantwortet habe, gilt der alte Plan.\nIm September fangen zwei neue Fahrerinnen an. Bis dahin lassen sich Überstunden leider nicht ganz vermeiden.\nAm Donnerstag, dem 8. Juli, besprechen wir alles um 14 Uhr in der Kantine. Falls Sie an diesem Tag nicht im Dienst sind, können Sie mir Ihre Fragen auch schriftlich schicken.\nViele Grüße\nPetra Sommer",
+   "de": "Liebe Kolleginnen und Kollegen,\nab dem 1. August ändert sich einiges an unserem Dienstplan. In den letzten Monaten mussten viele von Ihnen oft am selben Tag für andere einspringen, weil uns Personal fehlte. Das war anstrengend, und der Betriebsrat hat uns zu Recht darauf angesprochen. Deshalb haben wir zusammen festgelegt:\n1. Der Plan hängt ab jetzt immer vier Wochen vorher in der Kantine, sodass Sie auch private Termine besser planen können.\n2. Niemand wird mehr als zweimal im Monat am Wochenende eingesetzt.\n3. Wer trotzdem kurz vorher einspringt, bekommt dafür einen zusätzlichen freien Tag.\n4. Dienste dürfen natürlich weiter getauscht werden. Schreiben Sie mir aber vorher, wer mit wem tauscht. Solange ich nicht geantwortet habe, gilt der alte Plan.\nIm September fangen zwei neue Fahrerinnen an. Bis dahin lassen sich Überstunden leider nicht ganz vermeiden.\nAm Donnerstag, dem 8. Juli, besprechen wir alles um 14 Uhr in der Kantine. Falls Sie an diesem Tag nicht im Dienst sind, können Sie mir Ihre Fragen auch schriftlich schicken.\nViele Grüße\nPetra Sommer",
    "checks": [
     {
      "options": [
@@ -1016,7 +1017,9 @@
    "Marek hat am Samstag meinen Dienst übernommen"
   ],
   "17": [
-   "so dass"
+   "so dass",
+   "weshalb",
+   "weswegen"
   ],
   "28": [
    "Du hättest mir etwas sagen müssen"
@@ -1059,10 +1062,10 @@
   ],
   [
    "hear",
-   "Guten Morgen, hier ist Tim aus dem Lager. Ich liege leider mit Fieber im Bett und komme heute und morgen nicht. Um elf kommt eine Lieferung. Könnte die bitte jemand annehmen?",
+   "Guten Morgen, hier ist Adrian aus dem Lager. Ich liege leider mit Fieber im Bett und komme heute und morgen nicht. Um elf kommt eine Lieferung. Könnte die bitte jemand annehmen?",
    [
     "Die Lieferung soll morgen kommen.",
-    "Tim kommt heute erst um elf.",
+    "Adrian kommt heute erst um elf.",
     "Jemand soll um elf im Lager sein."
    ],
    "Jemand soll um elf im Lager sein."
@@ -1181,7 +1184,7 @@
   ],
   [
    "gap",
-   "Brutto minus Steuer und Versicherungen ist das, was man ___ bekommt.",
+   "Brutto minus Steuer und Versicherungen ist das, was man ___ bekommt. (nicht brutto, sondern …)",
    "netto"
   ],
   [
@@ -1211,7 +1214,7 @@
   ],
   [
    "gap",
-   "Wegen ___ Streiks fährt heute keine U-Bahn. (der)",
+   "Wegen ___ Unfalls ist die Halle heute geschlossen. (der)",
    "des"
   ],
   [
