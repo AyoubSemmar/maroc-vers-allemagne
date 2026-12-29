@@ -93,3 +93,15 @@ Beim ersten Mal steht der Name mit einer kurzen Erklärung in Klammern, danach n
 - announcement → die Durchsage („Information aus dem Lautsprecher“); cancelled → „fährt nicht“; future → die Zukunft („die Zeit nach heute“), werden + Infinitiv; promise → etwas versprechen; to choose by place → „es kommt auf den Ort an“ (a2-09)
 - change (weather) → „etwas ändert sich“; weather report → der Wetterbericht; season → Jahreszeit; to agree (small talk) → „ja sagen und noch etwas dazu“; es disappears / stays → „es fällt weg“ / „es bleibt“ (a2-10)
 - advice → der Rat („Das ist gut für Sie, tun Sie es!“; sollte); emergency, danger to life → „jemand stirbt vielleicht“; public insurance → „normale Krankenkasse“; referral → Überweisung („ein Papier für einen anderen Arzt“); feel sick → „der Bauch ist nicht in Ordnung“ (a2-11)
+
+## Neu in B1 (nur unten anfügen, eine Zeile pro Wort)
+
+- simple past in B1 → das Präteritum, „mit nur einem Wort“; irregular → „neuer Vokal, keine Endung“; mixed verbs → „sieben besondere Verben“ (brachte, kannte); fairy tale → Märchen („alte Geschichte für Kinder“) (b1-21)
+- stress → „einen Teil stark sprechen“, nie Wortakzent; dialect → Dialekt, standard German → Hochdeutsch („das Deutsch, das man in der Schule spricht“) (b1-20)
+- time clause → der Zeitsatz („ein Nebensatz über die Zeit“); earlier / later action → „was zuerst kommt / was später kommt“; contrast → der Gegensatz; at the same time → „in der gleichen Zeit“ (b1-18)
+- past perfect → das Plusquamperfekt (hatte oder war + Partizip), „einen Schritt zurück“; pair of tenses → „zwei Zeitformen, ein Paar“ (b1-08)
+- obwohl → „was eigentlich dagegen spricht“, „das Problem“; trotzdem → „was dann wirklich passiert“; colloquial → Umgangssprache („so spricht man nur im Alltag“); reason / result → Grund / Ergebnis (b1-05, b1-18)
+- two-part words → „Wörter, die ein Paar sind“; both / one of the two / neither → beides / eins von beiden / keins von beiden (b1-22)
+- infinitive with zu → Infinitiv mit zu; „zu + Verb steht am Ende von seinem Teil“; who does it? → „die gleiche Person / eine andere Person“; purpose → das Ziel (wozu?) (b1-19)
+- Aufgaben mit Paaren und Gegensätzen: in der Situation das gesuchte Wort nie nennen, auch nicht in der Umschreibung („Er ist allergisch“ → „bekommt davon keine Luft“) (b1-05)
+- causative lassen → „jemand macht es für mich“; allow → „ich erlaube es“; leave → „es bleibt, wo es ist“; double infinitive → „zwei Infinitive am Ende“; ohne … zu → „etwas fehlt“; statt … zu → „man macht das eine und nicht das andere“ (b1-23)
