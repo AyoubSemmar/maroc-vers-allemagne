@@ -65,3 +65,13 @@ Give the German term in brackets the first time a lesson uses it: l'accusatif (A
 - Oral tasks: « Dites en allemand : … », never only « Dites : … ». Wrong or half German forms are German too: „zum meinem“, not « … ».
 - « À un ami, on dit du », not « Un ami reçoit du ». einen Test schreiben = passer un test. bei mir at a counter: « à mon guichet ».
 - Numbers in French sentences: 2 600 euros (no-break space), not 2.600; the point stays only in quoted German.
+- B1: le verbe régulier / irrégulier / mixte (changement de voyelle et -te); la phrase Als … = la subordonnée avec als; la forme de l'infinitif = l'infinitif; l'accent (d'un mot) = l'accent, la partie forte.
+- B1: time clause = la subordonnée de temps; simple past = le prétérit.
+- B1 (b1-24): adjective used as a noun = l'adjectif employé comme nom; participle = le participe; colon/star form for groups = les formes avec étoile ou deux-points.
+- B1: Plusquamperfekt = le plus-que-parfait; Perfekt = le parfait; Zeuge = témoin; Täter = l'auteur des faits.
+- B1 (b1-15): n-Deklination = la déclinaison en -n; in the dictionary form = à l'infinitif / au nominatif singulier.
+- B1 (b1-03): Genitiv = le génitif; nominalisation: from a clause to a noun = de la proposition au nom.
+- B1 (b1-22): zweiteilige Wörter = les mots en deux parties / la paire; der Komparativ after je/desto = le comparatif; indirect question = la question indirecte.
+- B1 (b1-19): Infinitiv mit zu = l'infinitif avec zu.
+- B1 (b1-23): lassen = faire faire (sense 1), laisser / permettre; Kostenvoranschlag = le devis.
+- B1 (b1-01): Konjunktiv II = le subjonctif II (Konjunktiv II at first use); real / not real condition = condition réelle / pas réelle.
