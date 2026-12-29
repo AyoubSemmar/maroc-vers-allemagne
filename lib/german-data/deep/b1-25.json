@@ -1,0 +1,1330 @@
+{
+ "id": "b1-25",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Die Straße entlang: Zeit, Ort und Richtung",
+ "dialogue": {
+  "titleDe": "Wo ist die Einfahrt?",
+  "lines": [
+   [
+    "Marek",
+    "Oleh, ich finde die Einfahrt zum Krankenhaus nicht!"
+   ],
+   [
+    "Oleh",
+    "Wo bist du gerade?"
+   ],
+   [
+    "Marek",
+    "Ich stehe gegenüber dem Rathaus, gleich hinter dem Kreisverkehr."
+   ],
+   [
+    "Oleh",
+    "Dann bist du schon zu weit gefahren. Kannst du wenden?"
+   ],
+   [
+    "Marek",
+    "Nein, das ist eine Einbahnstraße."
+   ],
+   [
+    "Oleh",
+    "Gut, dann fahr weiter, am Park vorbei und um die Kirche herum. Danach fährst du die Hafenstraße entlang, bis zur Ampel."
+   ],
+   [
+    "Marek",
+    "Und dann?"
+   ],
+   [
+    "Oleh",
+    "Die Einfahrt ist links, mitten in der Kurve. Fahr langsam rein, da sind viele Fußgänger."
+   ],
+   [
+    "Marek",
+    "Danke! Ich bin in fünf Minuten da."
+   ],
+   [
+    "Oleh",
+    "Super, ich komme runter und helfe dir."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "vor dem Krankenhaus",
+     "auf dem Parkplatz am Park",
+     "gegenüber dem Rathaus"
+    ],
+    "answer": "gegenüber dem Rathaus"
+   },
+   {
+    "options": [
+     "Hinter ihm ist ein Stau.",
+     "Er hat dafür keine Zeit.",
+     "Dort darf man nur in eine Richtung fahren."
+    ],
+    "answer": "Dort darf man nur in eine Richtung fahren."
+   },
+   {
+    "options": [
+     "unten an der Einfahrt",
+     "oben im Krankenhaus",
+     "im Auto"
+    ],
+    "answer": "oben im Krankenhaus"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "in + Dativ",
+      "",
+      "in einer Stunde"
+     ],
+     [
+      "nach + Dativ",
+      "",
+      "nach einer Stunde, nach der Pause"
+     ],
+     [
+      "vor + Dativ",
+      "",
+      "vor einer Stunde, vor der Pause"
+     ],
+     [
+      "um",
+      "",
+      "um zehn Uhr"
+     ],
+     [
+      "gegen",
+      "",
+      "gegen zehn Uhr"
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "In einem Monat bekomme ich mein neues Auto.",
+    "Wir standen im Stau. Nach einer Stunde ging es weiter.",
+    "Vor drei Jahren hatte ich noch keinen Führerschein.",
+    "Ich bin gegen sechs wieder zu Hause."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Der Kurs beginnt in einer Woche.",
+      "Der Kurs beginnt vor einer Woche.",
+      "Der Kurs beginnt seit einer Woche."
+     ],
+     "answer": "Der Kurs beginnt in einer Woche."
+    },
+    {
+     "show": "Der Wagen blieb stehen, aber ___ wenigen Minuten fuhr er wieder.",
+     "options": [
+      "nach",
+      "in",
+      "seit"
+     ],
+     "answer": "nach"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ab + Dativ",
+      "ab dem ersten Mai",
+      ""
+     ],
+     [
+      "seit + Dativ",
+      "seit einem Jahr",
+      ""
+     ],
+     [
+      "bis / bis zu + Dativ",
+      "bis Freitag, bis zum Abend",
+      ""
+     ],
+     [
+      "von … bis",
+      "von Montag bis Freitag",
+      ""
+     ],
+     [
+      "zwischen … und",
+      "zwischen zwei und vier Uhr",
+      ""
+     ],
+     [
+      "innerhalb von + Dativ",
+      "innerhalb von einer Woche",
+      ""
+     ],
+     [
+      "über + Akkusativ",
+      "über einen Monat",
+      ""
+     ],
+     [
+      "während + Genitiv",
+      "während des Kurses",
+      ""
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ab nächster Woche fährt hier kein Bus mehr.",
+    "Die Straße ist bis zum Herbst eine Baustelle.",
+    "Wir haben über zwei Stunden auf die Polizei gewartet.",
+    "Bitte bezahlen Sie den Strafzettel innerhalb von einer Woche."
+   ],
+   "checks": [
+    {
+     "show": "Ich mache ___ drei Monaten den Führerschein und lerne immer noch.",
+     "options": [
+      "vor",
+      "ab",
+      "seit"
+     ],
+     "answer": "seit"
+    },
+    {
+     "show": "Ich habe nur noch bis ___ Prüfung Zeit.",
+     "options": [
+      "die",
+      "zur",
+      "zum"
+     ],
+     "answer": "zur"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "an … vorbei",
+      "Dativ",
+      "am Bahnhof vorbei"
+     ],
+     [
+      "um … herum",
+      "Akkusativ",
+      "um den See herum"
+     ],
+     [
+      "… entlang",
+      "Akkusativ",
+      "den Fluss entlang"
+     ],
+     [
+      "durch",
+      "Akkusativ",
+      "durch das Tor"
+     ],
+     [
+      "gegen",
+      "Akkusativ",
+      "gegen einen Baum"
+     ],
+     [
+      "bis zu",
+      "Dativ",
+      "bis zur nächsten Ampel"
+     ],
+     [
+      "von … aus",
+      "Dativ",
+      "vom Fenster aus"
+     ],
+     [
+      "gegenüber",
+      "Dativ",
+      "gegenüber der Apotheke"
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Fahren Sie am Krankenhaus vorbei und dann rechts.",
+    "Wir sind mit dem Rad um den ganzen See herum gefahren.",
+    "Gehen Sie diese Straße entlang bis zur Brücke.",
+    "Vom Turm aus sieht man die ganze Stadt."
+   ],
+   "checks": [
+    {
+     "show": "Gehen Sie ___ vorbei.",
+     "options": [
+      "den Supermarkt",
+      "am Supermarkt",
+      "um den Supermarkt"
+     ],
+     "answer": "am Supermarkt"
+    },
+    {
+     "show": "Am Abend laufen wir oft ___ entlang.",
+     "options": [
+      "der Strand",
+      "um den Strand",
+      "den Strand"
+     ],
+     "answer": "den Strand"
+    },
+    {
+     "say": "Das Auto ist gegen die Mauer gefahren.",
+     "options": [
+      "Es hatte einen Unfall.",
+      "Es ist an der Mauer vorbeigefahren.",
+      "Es steht gegenüber der Mauer."
+     ],
+     "answer": "Es hatte einen Unfall."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "nach Köln",
+      "in Köln",
+      "aus Köln"
+     ],
+     [
+      "in die Türkei",
+      "in der Türkei",
+      "aus der Türkei"
+     ],
+     [
+      "ins Kino",
+      "im Kino",
+      "aus dem Kino"
+     ],
+     [
+      "zum Arzt",
+      "beim Arzt",
+      "vom Arzt"
+     ],
+     [
+      "an den Strand",
+      "am Strand",
+      "vom Strand"
+     ],
+     [
+      "auf den Markt",
+      "auf dem Markt",
+      "vom Markt"
+     ],
+     [
+      "nach Hause",
+      "zu Hause",
+      "von zu Hause"
+     ]
+    ],
+    "say": [
+     "nach Köln, in Köln, aus Köln",
+     "in die Türkei, in der Türkei, aus der Türkei",
+     "ins Kino, im Kino, aus dem Kino",
+     "zum Arzt, beim Arzt, vom Arzt",
+     "an den Strand, am Strand, vom Strand",
+     "auf den Markt, auf dem Markt, vom Markt",
+     "nach Hause, zu Hause, von zu Hause"
+    ]
+   },
+   "examples": [
+    "Leila kommt aus dem Iran, ihre Nachbarin aus der Schweiz.",
+    "Ich komme gerade vom Zahnarzt.",
+    "Im Sommer fliegen wir in die Ukraine.",
+    "Wann bist du heute von zu Hause losgegangen?"
+   ],
+   "checks": [
+    {
+     "show": "Priya war gestern ___ Friseur.",
+     "options": [
+      "nach",
+      "beim",
+      "im"
+     ],
+     "answer": "beim"
+    },
+    {
+     "show": "Die Kinder kommen um eins ___ Schule.",
+     "options": [
+      "aus der",
+      "von die",
+      "aus die"
+     ],
+     "answer": "aus der"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "rein",
+      "hineingehen",
+      "hereinkommen"
+     ],
+     [
+      "raus",
+      "hinausgehen",
+      "herauskommen"
+     ],
+     [
+      "rauf",
+      "hinaufgehen",
+      "heraufkommen"
+     ],
+     [
+      "runter",
+      "hinuntergehen",
+      "herunterkommen"
+     ],
+     [
+      "rüber",
+      "hinübergehen",
+      "herüberkommen"
+     ]
+    ],
+    "say": [
+     "rein, hineingehen, hereinkommen",
+     "raus, hinausgehen, herauskommen",
+     "rauf, hinaufgehen, heraufkommen",
+     "runter, hinuntergehen, herunterkommen",
+     "rüber, hinübergehen, herüberkommen"
+    ]
+   },
+   "examples": [
+    "Kommen Sie herein und setzen Sie sich!",
+    "Der Aufzug ist kaputt, wir müssen die Treppe raufgehen.",
+    "Die Nachbarin ist kurz rübergekommen.",
+    "Werfen Sie bitte nichts aus dem Fenster runter!"
+   ],
+   "checks": [
+    {
+     "say": "Kinder, es ist schön draußen. Geht doch mal raus!",
+     "options": [
+      "in den ersten Stock",
+      "ins Haus",
+      "in den Garten"
+     ],
+     "answer": "in den Garten"
+    },
+    {
+     "options": [
+      "Komm runter!",
+      "Komm raus!",
+      "Komm rauf!"
+     ],
+     "answer": "Komm rauf!"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "losfahren",
+      "Wir fahren jetzt los.",
+      "Wir sind losgefahren."
+     ],
+     [
+      "weitergehen",
+      "Geh bitte weiter!",
+      "Er ist weitergegangen."
+     ],
+     [
+      "wegwerfen",
+      "Ich werfe das weg.",
+      "Ich habe das weggeworfen."
+     ],
+     [
+      "überholen",
+      "Er überholt den Laster.",
+      "Er hat den Laster überholt."
+     ],
+     [
+      "überqueren",
+      "Sie überquert die Straße.",
+      "Sie hat die Straße überquert."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Schnallt euch bitte an, wir fahren los!",
+    "Vor einer Kurve darf man nicht überholen.",
+    "Nach der Pause sind wir gleich weitergefahren.",
+    "Haben Sie die Fahrbahn bei Rot überquert?"
+   ],
+   "checks": [
+    {
+     "show": "Das Motorrad hat uns ___ . (überholen)",
+     "options": [
+      "übergeholt",
+      "überholt",
+      "geüberholt"
+     ],
+     "answer": "überholt"
+    },
+    {
+     "options": [
+      "Wann seid ihr gestern losgefahren?",
+      "Wann seid ihr gestern gelosfahren?",
+      "Wann habt ihr gestern losgefahren?"
+     ],
+     "answer": "Wann seid ihr gestern losgefahren?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich bin",
+      "gestern",
+      "wegen des Staus",
+      "mit dem Rad",
+      "zur Arbeit",
+      "gefahren."
+     ],
+     [
+      "Wir müssen",
+      "heute",
+      "wegen der Baustelle",
+      "langsam",
+      "durch die Stadt",
+      "fahren."
+     ],
+     [
+      "Sie ist",
+      "am Abend",
+      "wegen der Hitze",
+      "ohne Jacke",
+      "nach Hause",
+      "gelaufen."
+     ]
+    ],
+    "say": [
+     "Ich bin gestern wegen des Staus mit dem Rad zur Arbeit gefahren.",
+     "Wir müssen heute wegen der Baustelle langsam durch die Stadt fahren.",
+     "Sie ist am Abend wegen der Hitze ohne Jacke nach Hause gelaufen."
+    ]
+   },
+   "examples": [
+    "Der Bus fährt sonntags nicht bis zum Hafen.",
+    "Ich habe die Ampel leider nicht gesehen.",
+    "Er steigt heute nicht am Marktplatz aus."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wir haben den Weg nicht gefunden.",
+      "Wir haben nicht gefunden den Weg.",
+      "Wir nicht haben den Weg gefunden."
+     ],
+     "answer": "Wir haben den Weg nicht gefunden."
+    },
+    {
+     "options": [
+      "Nein, ich gehe heute zu Fuß nicht.",
+      "Nein, ich nicht gehe heute zu Fuß.",
+      "Nein, ich gehe heute nicht zu Fuß."
+     ],
+     "answer": "Nein, ich gehe heute nicht zu Fuß."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Sind Sie verletzt? Soll ich einen Krankenwagen rufen?",
+      ""
+     ],
+     [
+      "Ich hatte Vorfahrt. Sie sind von links gekommen.",
+      ""
+     ],
+     [
+      "Ich habe gebremst, aber die Straße war nass.",
+      ""
+     ],
+     [
+      "Können wir bitte unsere Namen und Telefonnummern notieren?",
+      ""
+     ],
+     [
+      "Haben Sie den Unfall gesehen?",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Der Fahrer hat gehupt, aber der Fußgänger hat nichts gehört.",
+    "Das Auto kam rückwärts aus einer Einfahrt.",
+    "Zum Glück ist nichts Schlimmes passiert."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wie ist Ihr Kennzeichen?",
+      "Haben Sie sich verletzt? Brauchen Sie Hilfe?",
+      "Wer bezahlt mein Auto?"
+     ],
+     "answer": "Haben Sie sich verletzt? Brauchen Sie Hilfe?"
+    },
+    {
+     "options": [
+      "Ich darf zuerst fahren.",
+      "Das andere Auto darf zuerst fahren.",
+      "Das schnellere Auto darf zuerst fahren."
+     ],
+     "answer": "Das andere Auto darf zuerst fahren."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "mail",
+   "titleDe": "So findest du uns",
+   "de": "Liebe Amina,\nschön, dass du am Samstag zu unserem Grillfest kommst! Ab 15 Uhr sind wir im Garten meiner Schwester. Das ist ein bisschen außerhalb, deshalb erkläre ich dir den Weg.\n\nMit dem Rad ist es am schönsten: Fahr vom Krankenhaus aus immer den Kanal entlang, etwa fünf Kilometer. An der zweiten Brücke fährst du rüber und dann quer durch den kleinen Wald. Hinter dem Wald kommt ein Kreisverkehr. Dort nimmst du die Straße nach Süden. Lenas Haus ist das letzte auf der rechten Seite, gegenüber einem großen Parkplatz.\n\nMit dem Bus geht es auch: Die Linie 12 fährt alle 30 Minuten. Steig aber nicht an der Kirche aus, sondern eine Haltestelle weiter, sonst musst du noch über eine halbe Stunde zu Fuß gehen. Wenn du dich verläufst, ruf mich an, dann komme ich dir entgegen.\n\nDas Tor ist offen, komm einfach rein!\nViele Grüße\nJonas",
+   "checks": [
+    {
+     "options": [
+      "ein Kreisverkehr",
+      "ein Parkplatz",
+      "ein Wald"
+     ],
+     "answer": "ein Wald"
+    },
+    {
+     "options": [
+      "eine Haltestelle nach der Kirche",
+      "an der Kirche",
+      "eine Haltestelle vor der Kirche"
+     ],
+     "answer": "eine Haltestelle nach der Kirche"
+    },
+    {
+     "show": "Am Tor muss Amina warten, bis jemand kommt.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Neu in Deutschland: Darf ich hier Auto fahren?",
+   "de": "Haben Sie Ihren Führerschein in einem Land der EU gemacht? Dann ist er auch hier gültig, und Sie brauchen normalerweise nichts zu tun.\n\nFür Führerscheine aus vielen anderen Ländern gilt: Nach dem Umzug nach Deutschland dürfen Sie noch sechs Monate damit fahren. Danach brauchen Sie einen deutschen Führerschein. Wer trotzdem weiterfährt, bekommt große Probleme, auch mit der Versicherung.\n\nBeginnen Sie rechtzeitig! Fragen Sie am besten schon in den ersten Wochen bei der Führerscheinstelle Ihrer Stadt nach. Welche Papiere und welche Prüfungen Sie brauchen, hängt vom Land ab. Manchmal reicht ein Antrag, oft müssen Sie aber auch eine theoretische und eine praktische Prüfung machen. Bis zu einem Termin für die Prüfung kann es mehrere Monate dauern.",
+   "checks": [
+    {
+     "options": [
+      "bis zum Ende des nächsten Jahres",
+      "bis Juli",
+      "ab Juli"
+     ],
+     "answer": "bis Juli"
+    },
+    {
+     "options": [
+      "Weil alles lange dauern kann.",
+      "Weil das Büro nur im Januar offen ist.",
+      "Weil der Antrag später mehr kostet."
+     ],
+     "answer": "Weil alles lange dauern kann."
+    },
+    {
+     "options": [
+      "Jeder muss zwei Prüfungen machen.",
+      "Niemand muss eine Prüfung machen.",
+      "Nicht jeder muss die gleichen Prüfungen machen."
+     ],
+     "answer": "Nicht jeder muss die gleichen Prüfungen machen."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Nach zwei Tagen habe ich Prüfung. (Heute ist Montag, die Prüfung ist am Mittwoch.)",
+   "In zwei Tagen habe ich Prüfung."
+  ],
+  [
+   "Ich wohne hier vor zwei Jahren.",
+   "Ich wohne hier seit zwei Jahren."
+  ],
+  [
+   "Ich gehe in den Arzt.",
+   "Ich gehe zum Arzt."
+  ],
+  [
+   "Ich komme von die Türkei.",
+   "Ich komme aus der Türkei."
+  ],
+  [
+   "Gehen Sie entlang die Straße.",
+   "Gehen Sie die Straße entlang."
+  ],
+  [
+   "Er hat mich übergeholt.",
+   "Er hat mich überholt."
+  ],
+  [
+   "Ich nicht fahre heute mit dem Auto.",
+   "Ich fahre heute nicht mit dem Auto."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo Tim,\n{0} einer Stunde hatte ich mit dem Fahrrad einen kleinen Unfall. Ich bin die Bahnhofstraße {1} gefahren. Plötzlich kam ein Auto rückwärts {2} einer Einfahrt. Ich habe sofort gebremst, aber die Straße war nass, und ich bin {3} ein Verkehrszeichen gefahren. Mein Knie tut weh, und das Rad ist kaputt. Ich sitze jetzt {4} Arzt und muss noch {5} elf Uhr warten. Kannst du mich mit dem Auto abholen? Die Praxis ist im vierten Stock, aber bleib bitte im Auto. Ich komme {6}, wenn ich fertig bin.\nDanke!\nDiego",
+  "gaps": [
+   [
+    [
+     "Seit",
+     "In",
+     "Vor"
+    ],
+    "Vor"
+   ],
+   [
+    [
+     "vorbei",
+     "entlang",
+     "herum"
+    ],
+    "entlang"
+   ],
+   [
+    [
+     "aus",
+     "von",
+     "bei"
+    ],
+    "aus"
+   ],
+   [
+    [
+     "gegen",
+     "durch",
+     "gegenüber"
+    ],
+    "gegen"
+   ],
+   [
+    [
+     "zum",
+     "vom",
+     "beim"
+    ],
+    "beim"
+   ],
+   [
+    [
+     "ab",
+     "bis",
+     "seit"
+    ],
+    "bis"
+   ],
+   [
+    [
+     "rauf",
+     "runter",
+     "rein"
+    ],
+    "runter"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 60,
+  "max": 90,
+  "starts": [
+   [
+    "Ich wohne seit … in …",
+    "Ich wohne seit zwei Jahren in Köln."
+   ],
+   [
+    "In … Tagen …",
+    "In zehn Tagen habe ich Urlaub."
+   ],
+   [
+    "Morgens gehe ich um … aus dem Haus.",
+    "Morgens gehe ich um halb sieben aus dem Haus."
+   ],
+   [
+    "Auf dem Weg zur Arbeit komme ich an … vorbei.",
+    "Auf dem Weg zur Arbeit komme ich an einer Bäckerei vorbei."
+   ],
+   [
+    "Ich fahre nicht …, sondern …",
+    "Ich fahre nicht mit dem Auto, sondern mit der Straßenbahn."
+   ]
+  ],
+  "model": "Hallo Paulo,\nschön, dass du am Sonntag kommst! Ab 14 Uhr bin ich zu Hause, und ich habe bis zum Abend Zeit. Geh aus dem Bahnhof raus und dann die Hauptstraße entlang. Du kommst an einer Post und an einem Park vorbei. An der zweiten Kreuzung gehst du nach links und über die Brücke. Unser Haus ist das gelbe, gegenüber der Schule. Wir wohnen im dritten Stock, komm einfach rauf. Vom Bahnhof bis zu uns brauchst du zwanzig Minuten.\nBis Sonntag!\nKarim"
+ },
+ "words": [
+  [
+   "die Fahrbahn",
+   "noun",
+   "Auf der Fahrbahn liegt ein Baum.",
+   "die Fahrbahnen",
+   ""
+  ],
+  [
+   "der Gehweg",
+   "noun",
+   "Räder gehören nicht auf den Gehweg.",
+   "die Gehwege",
+   "auch: der Gehsteig, der Bürgersteig"
+  ],
+  [
+   "die Kurve",
+   "noun",
+   "Fahr vor der Kurve langsam!",
+   "die Kurven",
+   ""
+  ],
+  [
+   "der Kreisverkehr",
+   "noun",
+   "Im Kreisverkehr nehmen Sie die zweite Ausfahrt.",
+   "die Kreisverkehre",
+   ""
+  ],
+  [
+   "die Einfahrt",
+   "noun",
+   "Bitte parken Sie nicht vor der Einfahrt.",
+   "die Einfahrten",
+   ""
+  ],
+  [
+   "die Ausfahrt",
+   "noun",
+   "Die nächste Ausfahrt ist Bonn-Nord.",
+   "die Ausfahrten",
+   ""
+  ],
+  [
+   "die Vorfahrt",
+   "noun",
+   "Der Bus hat Vorfahrt.",
+   "",
+   ""
+  ],
+  [
+   "das Verkehrszeichen",
+   "noun",
+   "Was bedeutet dieses Verkehrszeichen?",
+   "die Verkehrszeichen",
+   ""
+  ],
+  [
+   "der Fußgänger",
+   "noun",
+   "Die Ampel für Fußgänger ist grün.",
+   "die Fußgänger",
+   "die Fußgängerin"
+  ],
+  [
+   "der Radfahrer",
+   "noun",
+   "Pass auf, da kommt ein Radfahrer!",
+   "die Radfahrer",
+   "die Radfahrerin"
+  ],
+  [
+   "die Geschwindigkeit",
+   "noun",
+   "Bei dieser Geschwindigkeit ist das gefährlich.",
+   "die Geschwindigkeiten",
+   ""
+  ],
+  [
+   "das Tempo",
+   "noun",
+   "Das Tempo ist mir zu hoch.",
+   "",
+   ""
+  ],
+  [
+   "die Strecke",
+   "noun",
+   "Diese Strecke fahre ich jeden Tag.",
+   "die Strecken",
+   ""
+  ],
+  [
+   "die Entfernung",
+   "noun",
+   "Die Entfernung zum Flughafen ist nicht groß.",
+   "die Entfernungen",
+   "auch: die Distanz"
+  ],
+  [
+   "der Strafzettel",
+   "noun",
+   "Ich habe einen Strafzettel bekommen.",
+   "die Strafzettel",
+   ""
+  ],
+  [
+   "die Bremse",
+   "noun",
+   "Die Bremsen sind zu alt.",
+   "die Bremsen",
+   ""
+  ],
+  [
+   "bremsen",
+   "verb",
+   "Sie hat zu spät gebremst.",
+   "",
+   "hat gebremst"
+  ],
+  [
+   "hupen",
+   "verb",
+   "Warum hupt der Mann?",
+   "",
+   "hat gehupt"
+  ],
+  [
+   "wenden",
+   "verb",
+   "Hier kann man nicht wenden.",
+   "",
+   "hat gewendet"
+  ],
+  [
+   "(sich) umdrehen",
+   "verb",
+   "Sie hat sich umgedreht und gelacht.",
+   "",
+   "dreht (sich) um, hat (sich) umgedreht"
+  ],
+  [
+   "anschnallen",
+   "verb",
+   "Hast du die Kinder angeschnallt?",
+   "",
+   "schnallt (sich) an, hat (sich) angeschnallt"
+  ],
+  [
+   "überholen",
+   "verb",
+   "Er überholt immer zu schnell.",
+   "",
+   "hat überholt"
+  ],
+  [
+   "überqueren",
+   "verb",
+   "Überqueren Sie die Straße an der Ampel!",
+   "",
+   "hat überquert"
+  ],
+  [
+   "überfahren",
+   "verb",
+   "Ein Auto hat ihre Katze überfahren.",
+   "",
+   "überfährt, überfuhr, hat überfahren"
+  ],
+  [
+   "sich nähern",
+   "verb",
+   "Der Zug nähert sich dem Bahnhof.",
+   "",
+   "+ Dativ; hat sich genähert"
+  ],
+  [
+   "sich verlaufen",
+   "verb",
+   "Wir haben uns im Wald verlaufen.",
+   "",
+   "verläuft sich, verlief sich, hat sich verlaufen"
+  ],
+  [
+   "losfahren",
+   "verb",
+   "Der Bus fährt gleich los.",
+   "",
+   "fährt los, fuhr los, ist losgefahren"
+  ],
+  [
+   "los",
+   "adverb",
+   "Hier ist heute viel los.",
+   "",
+   ""
+  ],
+  [
+   "der Halt",
+   "noun",
+   "Der nächste Halt ist Köln Hauptbahnhof.",
+   "die Halte",
+   ""
+  ],
+  [
+   "sich befinden",
+   "verb",
+   "Die Toiletten befinden sich im Keller.",
+   "",
+   "befand sich, hat sich befunden"
+  ],
+  [
+   "behindern",
+   "verb",
+   "Die Baustelle behindert den Verkehr.",
+   "",
+   "hat behindert"
+  ],
+  [
+   "schieben",
+   "verb",
+   "Auf der Brücke muss man das Rad schieben.",
+   "",
+   "schob, hat geschoben"
+  ],
+  [
+   "rückwärts",
+   "adverb",
+   "Ich fahre nicht gern rückwärts.",
+   "",
+   ""
+  ],
+  [
+   "aufwärts",
+   "adverb",
+   "Von hier geht es nur noch aufwärts.",
+   "",
+   ""
+  ],
+  [
+   "abwärts",
+   "adverb",
+   "Der Aufzug fährt abwärts.",
+   "",
+   ""
+  ],
+  [
+   "mitten",
+   "adverb",
+   "Mitten in der Nacht ist das Baby aufgewacht.",
+   "",
+   ""
+  ],
+  [
+   "innen",
+   "adverb",
+   "Innen ist das Auto ganz sauber.",
+   "",
+   ""
+  ],
+  [
+   "außen",
+   "adverb",
+   "Das Haus ist außen weiß.",
+   "",
+   ""
+  ],
+  [
+   "quer",
+   "adverb",
+   "Wir sind quer durch die Stadt gelaufen.",
+   "",
+   ""
+  ],
+  [
+   "auseinander",
+   "adverb",
+   "Unsere Wohnungen liegen weit auseinander.",
+   "",
+   ""
+  ],
+  [
+   "hierher",
+   "adverb",
+   "Wie bist du hierher gekommen?",
+   "",
+   ""
+  ]
+ ],
+ "also": {
+  "14": [
+   "hinunter",
+   "herunter"
+  ],
+  "20": [
+   "Ich fahre mit dem Rad jeden Tag zur Arbeit",
+   "Ich fahre jeden Tag zur Arbeit mit dem Rad"
+  ],
+  "29": [
+   "Wegen des Staus kamen wir zu spät",
+   "Wegen einem Stau kamen wir zu spät"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "Wann beginnt der Kurs?",
+     "In zwei Wochen."
+    ],
+    [
+     "Seit wann wohnst du hier?",
+     "Seit zwei Jahren."
+    ],
+    [
+     "Wann war der Unfall?",
+     "Vor zwei Stunden."
+    ],
+    [
+     "Wie lange hast du gewartet?",
+     "Über zwei Stunden."
+    ],
+    [
+     "Bis wann hast du Zeit?",
+     "Bis um zwei."
+    ]
+   ]
+  ],
+  [
+   "hear",
+   "Kommen Sie bitte rauf, das Büro ist im dritten Stock.",
+   [
+    "nach unten",
+    "nach draußen",
+    "nach oben"
+   ],
+   "nach oben"
+  ],
+  [
+   "choice",
+   [
+    "Ich fahre seit einem Jahr mit dem E-Bike.",
+    "Ich fahre vor einem Jahr mit dem E-Bike.",
+    "Ich fahre ab einem Jahr mit dem E-Bike."
+   ],
+   "Ich fahre seit einem Jahr mit dem E-Bike."
+  ],
+  [
+   "listen",
+   "Der Techniker kommt zwischen neun und elf Uhr.",
+   "Der Techniker kommt ___ neun und elf Uhr.",
+   "zwischen"
+  ],
+  [
+   "gap",
+   "Bitte schicken Sie uns das Formular bis ___ 15. Mai. (der)",
+   "zum"
+  ],
+  [
+   "choice",
+   [
+    "Dann gehen Sie an die Post vorbei.",
+    "Dann gehen Sie an der Post vorbei.",
+    "Dann gehen Sie um die Post vorbei."
+   ],
+   "Dann gehen Sie an der Post vorbei."
+  ],
+  [
+   "gap",
+   "Wir sind um ___ Block herumgelaufen. (der)",
+   "den"
+  ],
+  [
+   "match",
+   [
+    [
+     "am Kiosk",
+     "vorbei"
+    ],
+    [
+     "um die Ecke",
+     "herum"
+    ],
+    [
+     "die Mauer",
+     "entlang"
+    ],
+    [
+     "vom Dach",
+     "aus"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Er ist gegen die Tür gelaufen.",
+    "Er ist gegen der Tür gelaufen.",
+    "Er ist gegenüber die Tür gelaufen."
+   ],
+   "Er ist gegen die Tür gelaufen."
+  ],
+  [
+   "gap",
+   "Meine Kollegin kommt ___ der Schweiz.",
+   "aus"
+  ],
+  [
+   "gap",
+   "Im August fliegen wir in ___ USA.",
+   "die"
+  ],
+  [
+   "gap",
+   "Ich war beim Zahnarzt. Um elf bin ich ___ Zahnarzt zurückgekommen.",
+   "vom"
+  ],
+  [
+   "choice",
+   [
+    "Hinein, bitte!",
+    "Heraus, bitte!",
+    "Herein, bitte!"
+   ],
+   "Herein, bitte!"
+  ],
+  [
+   "gap",
+   "Der Müll muss weg. Ich gehe schnell die Treppe ___ .",
+   "runter"
+  ],
+  [
+   "hear",
+   "Ist dir warm? Dann geh doch kurz raus!",
+   [
+    "in den zweiten Stock",
+    "in den Keller",
+    "vor die Tür"
+   ],
+   "vor die Tür"
+  ],
+  [
+   "choice",
+   [
+    "Ein Laster hat uns auf der Brücke übergeholt.",
+    "Ein Laster hat uns auf der Brücke überholt.",
+    "Ein Laster ist uns auf der Brücke überholen."
+   ],
+   "Ein Laster hat uns auf der Brücke überholt."
+  ],
+  [
+   "rewrite",
+   "Ich überquere die Straße. Gestern …",
+   "Gestern habe ich die Straße überquert."
+  ],
+  [
+   "rewrite",
+   "Wir fahren gleich weiter. Nach dem Essen …",
+   "Nach dem Essen sind wir gleich weitergefahren."
+  ],
+  [
+   "hear",
+   "Sie fahren jetzt über die Brücke und danach noch etwa hundert Meter geradeaus. Dann sehen Sie rechts eine Apotheke. Fahren Sie daran vorbei und biegen Sie erst an der nächsten Ampel links ab. Die Einfahrt zum Parkplatz ist gleich hinter der Tankstelle.",
+   [
+    "an der Ampel nach der Apotheke",
+    "direkt vor der Apotheke",
+    "gleich hinter der Brücke"
+   ],
+   "an der Ampel nach der Apotheke"
+  ],
+  [
+   "order",
+   "Ich fahre jeden Tag mit dem Rad zur Arbeit"
+  ],
+  [
+   "choice",
+   [
+    "Ich komme morgen nicht mit dem Bus.",
+    "Ich nicht komme morgen mit dem Bus.",
+    "Ich komme morgen mit dem nicht Bus."
+   ],
+   "Ich komme morgen nicht mit dem Bus."
+  ],
+  [
+   "rewrite",
+   "Er hat das Verkehrszeichen gesehen. (nicht)",
+   "Er hat das Verkehrszeichen nicht gesehen."
+  ],
+  [
+   "rewrite",
+   "Wir wohnen im Zentrum. (nicht)",
+   "Wir wohnen nicht im Zentrum."
+  ],
+  [
+   "gap",
+   "Im Auto müssen sich alle ___ .",
+   "anschnallen"
+  ],
+  [
+   "listen",
+   "Halt! Der Radfahrer hat Vorfahrt!",
+   "Halt! Der Radfahrer hat ___ !",
+   "Vorfahrt"
+  ],
+  [
+   "hear",
+   "Und jetzt der Verkehr: Auf der A3 Richtung Frankfurt steht hinter der Ausfahrt Siegburg ein Laster quer auf der Fahrbahn. Dort geht es im Moment nur sehr langsam weiter. Der Stau ist über acht Kilometer lang. Nehmen Sie bitte eine andere Strecke.",
+   [
+    "Auf der A3 ist eine Baustelle.",
+    "Das Wetter ist schlecht.",
+    "Ein Laster steht im Weg."
+   ],
+   "Ein Laster steht im Weg."
+  ],
+  [
+   "hear",
+   "Hier ist noch einmal Lena. Ich stehe seit zwanzig Minuten im Stau und schaffe es nicht bis um sechs. Bitte wartet nicht vor dem Kino auf mich, sondern geht schon rein. Ich komme später.",
+   [
+    "Sie sollen vor dem Kino warten.",
+    "Sie sollen ohne Lena ins Kino gehen.",
+    "Sie sollen Lena abholen."
+   ],
+   "Sie sollen ohne Lena ins Kino gehen."
+  ],
+  [
+   "order",
+   "Obwohl die Ampel rot war, fuhr er einfach weiter"
+  ],
+  [
+   "rewrite",
+   "Weil es einen Stau gab, kamen wir zu spät. Wegen …",
+   "Wegen eines Staus kamen wir zu spät."
+  ],
+  [
+   "gap",
+   "Er hat vergessen, vor der Kurve ___ . (bremsen)",
+   "zu bremsen"
+  ],
+  [
+   "rewrite",
+   "Das ist die Straße. Wir haben uns in dieser Straße verlaufen. Das ist die Straße, in …",
+   "Das ist die Straße, in der wir uns verlaufen haben."
+  ],
+  [
+   "speak",
+   "Gehen Sie die Straße entlang und dann an der Kirche vorbei."
+  ],
+  [
+   "speak",
+   "Ich komme in fünf Minuten runter."
+  ]
+ ]
+}

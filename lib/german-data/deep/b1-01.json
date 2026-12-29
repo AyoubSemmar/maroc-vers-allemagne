@@ -1,0 +1,1253 @@
+{
+ "id": "b1-01",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Wenn ich Zeit hätte: Wünsche und Ratschläge",
+ "dialogue": {
+  "titleDe": "Ein Angebot aus Hamburg",
+  "lines": [
+   [
+    "Tim",
+    "Diego, hast du kurz Zeit? Ich brauche einen Rat."
+   ],
+   [
+    "Diego",
+    "Klar. Was ist los?"
+   ],
+   [
+    "Tim",
+    "Eine Firma in Hamburg hat mir eine Stelle angeboten. Ich würde dort viel mehr verdienen."
+   ],
+   [
+    "Diego",
+    "Das ist doch eine tolle Chance!"
+   ],
+   [
+    "Tim",
+    "Ja, aber dann müsste ich umziehen. Ich hätte dort keine Freunde, und meine Eltern wären weit weg."
+   ],
+   [
+    "Diego",
+    "Wie wäre es, wenn du oft zu Hause arbeiten könntest? Dann könntest du in Köln bleiben."
+   ],
+   [
+    "Tim",
+    "Das wäre ideal. Aber ich weiß nicht, ob das geht."
+   ],
+   [
+    "Diego",
+    "An deiner Stelle würde ich einfach fragen."
+   ],
+   [
+    "Tim",
+    "Du hast recht. Wenn ich nur ein bisschen mutiger wäre!"
+   ],
+   [
+    "Diego",
+    "Und falls die Firma nein sagt, überlegen wir weiter."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "die Stadt",
+     "das Gehalt",
+     "die Kollegen"
+    ],
+    "answer": "das Gehalt"
+   },
+   {
+    "options": [
+     "nach Hamburg umziehen",
+     "in Köln wohnen und für die Firma arbeiten",
+     "in Köln eine andere Firma suchen"
+    ],
+    "answer": "in Köln wohnen und für die Firma arbeiten"
+   },
+   {
+    "options": [
+     "Tim soll seine Eltern fragen.",
+     "Tim soll noch lange warten.",
+     "Tim soll die Firma fragen."
+    ],
+    "answer": "Tim soll die Firma fragen."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Wenn ich Zeit habe, komme ich.",
+      "Wenn ich Zeit hätte, würde ich kommen."
+     ],
+     [
+      "Wenn das Wetter gut ist, grillen wir.",
+      "Wenn das Wetter gut wäre, würden wir grillen."
+     ],
+     [
+      "Wenn du mir hilfst, schaffe ich es.",
+      "Wenn du mir helfen würdest, würde ich es schaffen."
+     ]
+    ],
+    "say": [
+     "Wenn ich Zeit habe, komme ich. Wenn ich Zeit hätte, würde ich kommen.",
+     "Wenn das Wetter gut ist, grillen wir. Wenn das Wetter gut wäre, würden wir grillen.",
+     "Wenn du mir hilfst, schaffe ich es. Wenn du mir helfen würdest, würde ich es schaffen."
+    ]
+   },
+   "examples": [
+    "Wenn ich in der Stadt wohnen würde, hätte ich kein Auto.",
+    "Wenn der Kurs billiger wäre, würde ich ihn machen.",
+    "Wenn der Bus gleich kommt, bin ich um acht da."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wenn ich einen Garten hätte, wäre ich oft draußen.",
+      "Wenn ich im Garten bin, höre ich das Telefon nicht.",
+      "Wenn der Garten nass ist, bleibe ich drinnen."
+     ],
+     "answer": "Wenn ich einen Garten hätte, wäre ich oft draußen."
+    },
+    {
+     "show": "Wenn ich morgen frei habe, helfe ich dir.",
+     "options": [
+      "Er hilft morgen sicher nicht.",
+      "Vielleicht hilft er morgen.",
+      "Er hat gestern geholfen."
+     ],
+     "answer": "Vielleicht hilft er morgen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ich",
+      "hätte",
+      "wäre",
+      "könnte",
+      "würde lesen"
+     ],
+     [
+      "du",
+      "hättest",
+      "wärst",
+      "könntest",
+      "würdest lesen"
+     ],
+     [
+      "er, sie, es",
+      "hätte",
+      "wäre",
+      "könnte",
+      "würde lesen"
+     ],
+     [
+      "wir",
+      "hätten",
+      "wären",
+      "könnten",
+      "würden lesen"
+     ],
+     [
+      "ihr",
+      "hättet",
+      "wärt",
+      "könntet",
+      "würdet lesen"
+     ],
+     [
+      "sie, Sie",
+      "hätten",
+      "wären",
+      "könnten",
+      "würden lesen"
+     ]
+    ],
+    "say": [
+     "ich hätte, ich wäre, ich könnte, ich würde lesen",
+     "du hättest, du wärst, du könntest, du würdest lesen",
+     "er hätte, er wäre, er könnte, er würde lesen",
+     "wir hätten, wir wären, wir könnten, wir würden lesen",
+     "ihr hättet, ihr wärt, ihr könntet, ihr würdet lesen",
+     "sie hätten, sie wären, sie könnten, sie würden lesen"
+    ]
+   },
+   "examples": [
+    "Mit einem Hund wärst du öfter draußen.",
+    "In einer größeren Wohnung hätten die Kinder mehr Platz.",
+    "Ohne den Aufzug könnte meine Oma nicht hier wohnen.",
+    "Was würdet ihr mit einem freien Tag machen?"
+   ],
+   "checks": [
+    {
+     "show": "Mit dem Rad ___ ihr schneller.",
+     "options": [
+      "wärt",
+      "hättet",
+      "würdet"
+     ],
+     "answer": "wärt"
+    },
+    {
+     "show": "Mein Bruder ___ gern Arzt.",
+     "options": [
+      "wärt",
+      "würde",
+      "wäre"
+     ],
+     "answer": "wäre"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "können",
+      "ich konnte",
+      "ich könnte"
+     ],
+     [
+      "müssen",
+      "ich musste",
+      "ich müsste"
+     ],
+     [
+      "dürfen",
+      "ich durfte",
+      "ich dürfte"
+     ],
+     [
+      "sollen",
+      "ich sollte",
+      "ich sollte"
+     ],
+     [
+      "wollen",
+      "ich wollte",
+      "ich wollte"
+     ],
+     [
+      "haben",
+      "ich hatte",
+      "ich hätte"
+     ],
+     [
+      "werden",
+      "ich wurde",
+      "ich würde"
+     ]
+    ],
+    "say": [
+     "ich konnte, ich könnte",
+     "ich musste, ich müsste",
+     "ich durfte, ich dürfte",
+     "ich sollte",
+     "ich wollte",
+     "ich hatte, ich hätte",
+     "ich wurde, ich würde"
+    ]
+   },
+   "examples": [
+    "Mit einem Auto müssten wir nicht so früh aufstehen.",
+    "Wenn die Kinder dürften, würden sie den ganzen Tag spielen.",
+    "Du siehst müde aus. Du solltest eine Pause machen."
+   ],
+   "checks": [
+    {
+     "say": "Wir konnten im Garten essen.",
+     "options": [
+      "Es ist nur eine Idee.",
+      "Es ist ein Rat.",
+      "Es war so."
+     ],
+     "answer": "Es war so."
+    },
+    {
+     "options": [
+      "Er sollte gestern anrufen.",
+      "Er sollte weniger Kaffee trinken.",
+      "Er sollte damals Bäcker werden."
+     ],
+     "answer": "Er sollte weniger Kaffee trinken."
+    },
+    {
+     "show": "Ohne den Kurs ___ ich allein lernen. (müssen)",
+     "options": [
+      "müsste",
+      "musste",
+      "müssten"
+     ],
+     "answer": "müsste"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "kommen",
+      "er käme",
+      "er würde kommen"
+     ],
+     [
+      "gehen",
+      "es ginge",
+      "es würde gehen"
+     ],
+     [
+      "geben",
+      "es gäbe",
+      "es würde geben"
+     ],
+     [
+      "wissen",
+      "ich wüsste",
+      "ich würde wissen"
+     ],
+     [
+      "brauchen",
+      "ich bräuchte",
+      "ich würde brauchen"
+     ],
+     [
+      "lassen",
+      "ich ließe",
+      "ich würde lassen"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Wenn es im Haus einen Aufzug gäbe, müssten wir nicht alles tragen.",
+    "Ich wüsste gern, was Sie davon halten.",
+    "Wir bräuchten noch zwei Stühle.",
+    "Um sieben? Ja, das ginge."
+   ],
+   "checks": [
+    {
+     "show": "Er käme gern mit.",
+     "options": [
+      "Er würde gern mitkommen.",
+      "Er ist gern mitgekommen.",
+      "Er kommt gern mit."
+     ],
+     "answer": "Er würde gern mitkommen."
+    },
+    {
+     "show": "Wenn ich eine Arbeit ___, könnte ich eine Wohnung mieten.",
+     "options": [
+      "hatte",
+      "würde",
+      "hätte"
+     ],
+     "answer": "hätte"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Wenn ich du wäre,",
+      "würde ich fragen."
+     ],
+     [
+      "Wenn wir ein Auto hätten,",
+      "dann könnten wir aufs Land fahren."
+     ],
+     [
+      "Er würde öfter lachen,",
+      "wenn er weniger Stress hätte."
+     ],
+     [
+      "Falls ihr Hilfe braucht,",
+      "ruft uns bitte an."
+     ]
+    ],
+    "say": [
+     "Wenn ich du wäre, würde ich fragen.",
+     "Wenn wir ein Auto hätten, dann könnten wir aufs Land fahren.",
+     "Er würde öfter lachen, wenn er weniger Stress hätte.",
+     "Falls ihr Hilfe braucht, ruft uns bitte an."
+    ]
+   },
+   "examples": [
+    "Wenn die Miete nicht so hoch wäre, würden wir hier bleiben.",
+    "Ich wäre froh, wenn du mich anrufen würdest.",
+    "Falls ich morgen nicht komme, bin ich noch krank."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wenn ich Urlaub hätte, ich würde viel schlafen.",
+      "Wenn ich Urlaub hätte, würde ich viel schlafen.",
+      "Wenn ich hätte Urlaub, würde ich viel schlafen."
+     ],
+     "answer": "Wenn ich Urlaub hätte, würde ich viel schlafen."
+    },
+    {
+     "show": "___ ein Paket für mich kommt, nimm es bitte an.",
+     "options": [
+      "Ob",
+      "Falls",
+      "Als"
+     ],
+     "answer": "Falls"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich habe keine Zeit.",
+      "Wenn ich nur Zeit hätte!",
+      "Hätte ich nur Zeit!"
+     ],
+     [
+      "Ich bin nicht dort.",
+      "Wenn ich doch dort wäre!",
+      "Wäre ich doch dort!"
+     ],
+     [
+      "Ich kann nicht schlafen.",
+      "Wenn ich bloß schlafen könnte!",
+      "Könnte ich bloß schlafen!"
+     ],
+     [
+      "Er ruft nicht an.",
+      "Wenn er nur anrufen würde!",
+      "Würde er nur anrufen!"
+     ]
+    ],
+    "say": [
+     "Wenn ich nur Zeit hätte! Hätte ich nur Zeit!",
+     "Wenn ich doch dort wäre! Wäre ich doch dort!",
+     "Wenn ich bloß schlafen könnte! Könnte ich bloß schlafen!",
+     "Wenn er nur anrufen würde! Würde er nur anrufen!"
+    ]
+   },
+   "examples": [
+    "Wenn es nur nicht so heiß wäre!",
+    "Hätten wir doch einen Balkon!",
+    "Ich wünschte, ich könnte länger bleiben."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wenn die Wohnung nur heller war!",
+      "Wenn die Wohnung wäre nur heller!",
+      "Wenn die Wohnung nur heller wäre!"
+     ],
+     "answer": "Wenn die Wohnung nur heller wäre!"
+    },
+    {
+     "show": "Wäre mein Deutsch doch schon besser!",
+     "options": [
+      "Die Person ist mit ihrem Deutsch nicht zufrieden.",
+      "Die Person spricht sehr gut Deutsch.",
+      "Die Person hat früher besser gesprochen."
+     ],
+     "answer": "Die Person ist mit ihrem Deutsch nicht zufrieden."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Du könntest eine Pause machen.",
+      ""
+     ],
+     [
+      "Wie wäre es, wenn du eine Pause machen würdest?",
+      ""
+     ],
+     [
+      "An deiner Stelle würde ich eine Pause machen.",
+      ""
+     ],
+     [
+      "Du solltest eine Pause machen.",
+      ""
+     ],
+     [
+      "Du musst eine Pause machen!",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "An Ihrer Stelle würde ich das schriftlich machen.",
+    "Wie wäre es, wenn wir uns einmal pro Woche treffen würden?",
+    "Du solltest wieder mehr Sport machen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Du konntest in einen Verein gehen.",
+      "Du könntest in einen Verein gehen.",
+      "Du musstest in einen Verein gehen."
+     ],
+     "answer": "Du könntest in einen Verein gehen."
+    },
+    {
+     "options": [
+      "An deiner Stelle würde ich warten.",
+      "An deiner Stelle ich würde warten.",
+      "An deiner Stelle würdest du warten."
+     ],
+     "answer": "An deiner Stelle würde ich warten."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Er tut so, als ob er schlafen würde.",
+      ""
+     ],
+     [
+      "Sie tut so, als ob sie mich nicht kennen würde.",
+      ""
+     ],
+     [
+      "Du tust so, als ob du reich wärst.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Er tut so, als ob er keine Zeit hätte.",
+    "Tu nicht so, als ob du das nicht wüsstest!"
+   ],
+   "checks": [
+    {
+     "show": "Mein Nachbar tut so, als ob er krank wäre.",
+     "options": [
+      "Er ist krank.",
+      "Er war krank.",
+      "Er ist gesund."
+     ],
+     "answer": "Er ist gesund."
+    },
+    {
+     "say": "Auf meinem Balkon hätte ich gern mehr Blumen.",
+     "options": [
+      "Nein, er hätte gern einen.",
+      "Das kann man nicht sagen.",
+      "Ja, aber mit wenigen Blumen."
+     ],
+     "answer": "Ja, aber mit wenigen Blumen."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "chat",
+   "titleDe": "Forum: Neue Stelle, aber 500 Kilometer entfernt",
+   "de": "Marta: Ich bin 31 und arbeite seit sechs Jahren in einem kleinen Hotel. Meine Kollegen sind nett, aber ich lerne nichts Neues mehr. Jetzt könnte ich in einem großen Hotel an der Ostsee anfangen und würde auch mehr verdienen. Mein Freund hat hier eine gute Arbeit und möchte nicht weg. Was würdet ihr an meiner Stelle machen?\n\nKarim: Ich würde es versuchen! So eine Chance kommt nicht jedes Jahr. Falls es dir dort nicht gefällt, kannst du immer noch zurückkommen.\n\nElena: Ich habe das einmal gemacht und saß zwei Jahre lang jedes Wochenende im Zug. Die Arbeit war toll, aber am Ende waren wir kein Paar mehr. An deiner Stelle würde ich nur zusammen mit deinem Freund umziehen.\n\nPaul: Hast du schon mit deiner Chefin gesprochen? Wenn sie wüsste, dass du gehen willst, würde sie dir vielleicht interessantere Aufgaben geben. Danach könntest du dich immer noch entscheiden.",
+   "checks": [
+    {
+     "options": [
+      "Karim",
+      "Paul",
+      "Elena"
+     ],
+     "answer": "Paul"
+    },
+    {
+     "options": [
+      "Ihre Beziehung ist kaputtgegangen.",
+      "Ihre Arbeit war langweilig.",
+      "Die Fahrkarten waren zu teuer."
+     ],
+     "answer": "Ihre Beziehung ist kaputtgegangen."
+    },
+    {
+     "options": [
+      "Marta kann später wieder zurück.",
+      "Marta verliert alle Freunde.",
+      "Marta findet nie wieder Arbeit."
+     ],
+     "answer": "Marta kann später wieder zurück."
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Umfrage: Eine Million im Lotto, und dann?",
+   "de": "Was würden Sie machen, wenn Sie im Lotto gewinnen würden? Wir haben drei Leute auf der Straße gefragt.\n\nHerr Albrecht, 58, Busfahrer: „Ich würde trotzdem weiterarbeiten. Ohne meine Kollegen wäre mir schnell langweilig. Aber ich würde nur noch drei Tage pro Woche fahren. Und ich hätte endlich ein Auto, dessen Heizung funktioniert!“\n\nFrau Peters, 35, Verkäuferin: „Ich spiele nicht. Fast alle verlieren doch, und das Geld für die Lose wäre weg. Wenn ich jeden Monat zehn Euro spare, habe ich nach einigen Jahren genug für eine schöne Reise. Das ist realistisch.“\n\nYusuf, 24, Student: „Zuerst würde ich schweigen und es niemandem erzählen. Sonst hätte ich plötzlich viel zu viele Freunde! Dann würde ich meinen Eltern ein Haus mit Garten kaufen. Sie arbeiten beide sehr viel und wohnen im fünften Stock ohne Aufzug.“",
+   "checks": [
+    {
+     "options": [
+      "Er braucht das Geld.",
+      "Er darf nicht aufhören.",
+      "Er mag seine Kollegen."
+     ],
+     "answer": "Er mag seine Kollegen."
+    },
+    {
+     "options": [
+      "Sie hat im Lotto gewonnen.",
+      "Sie spart für eine Reise.",
+      "Sie spielt jeden Monat."
+     ],
+     "answer": "Sie spart für eine Reise."
+    },
+    {
+     "show": "Yusufs Eltern haben schon ein Haus mit Garten.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Wenn ich Zeit hatte, würde ich kommen.",
+   "Wenn ich Zeit hätte, würde ich kommen."
+  ],
+  [
+   "Wenn ich reich wäre, ich würde eine Reise machen.",
+   "Wenn ich reich wäre, würde ich eine Reise machen."
+  ],
+  [
+   "Ich würde müde.",
+   "Ich wäre müde."
+  ],
+  [
+   "Du würdest mehr schlafen sollen.",
+   "Du solltest mehr schlafen."
+  ],
+  [
+   "An deiner Stelle ich würde kündigen.",
+   "An deiner Stelle würde ich kündigen."
+  ],
+  [
+   "Er könntet uns helfen.",
+   "Er könnte uns helfen."
+  ],
+  [
+   "Wie wäre es, wenn du würdest mitkommen?",
+   "Wie wäre es, wenn du mitkommen würdest?"
+  ]
+ ],
+ "cloze": {
+  "text": "Liebe Olga,\ndanke für deine Nachricht. Es tut mir leid, dass du im Moment so viel Stress hast. An deiner {0} würde ich zuerst mit deinem Chef sprechen. Vielleicht weiß er gar nicht, dass du jeden Abend so lange arbeitest. Wenn ich du {1}, würde ich am Wochenende auch keine E-Mails {2}. Du {3} dich mehr erholen. Wie wäre es, {4} du wieder schwimmen gehen würdest? Das hat dir doch immer Spaß gemacht. Ich komme gern mit, {5} du nicht allein gehen möchtest. Am Samstag {6} ich Zeit.\nLiebe Grüße\nNadia",
+  "gaps": [
+   [
+    [
+     "Platz",
+     "Stelle",
+     "Lage"
+    ],
+    "Stelle"
+   ],
+   [
+    [
+     "war",
+     "würde",
+     "wäre"
+    ],
+    "wäre"
+   ],
+   [
+    [
+     "lesen",
+     "lese",
+     "gelesen"
+    ],
+    "lesen"
+   ],
+   [
+    [
+     "sollte",
+     "solltest",
+     "solltet"
+    ],
+    "solltest"
+   ],
+   [
+    [
+     "wenn",
+     "dass",
+     "ob"
+    ],
+    "wenn"
+   ],
+   [
+    [
+     "ob",
+     "damit",
+     "falls"
+    ],
+    "falls"
+   ],
+   [
+    [
+     "hatte",
+     "würde",
+     "hätte"
+    ],
+    "hätte"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 60,
+  "max": 90,
+  "starts": [
+   [
+    "Wenn ich einen Monat frei hätte, …",
+    "Wenn ich einen Monat frei hätte, würde ich meine Familie besuchen."
+   ],
+   [
+    "Wenn ich nur …!",
+    "Wenn ich nur besser schlafen könnte!"
+   ],
+   [
+    "Ich wäre gern …",
+    "Ich wäre gern ein bisschen geduldiger."
+   ],
+   [
+    "Mein Leben wäre einfacher, wenn …",
+    "Mein Leben wäre einfacher, wenn meine Arbeit nicht so weit weg wäre."
+   ],
+   [
+    "Freund: „Ich bin immer müde.“ – An deiner Stelle …",
+    "An deiner Stelle würde ich früher ins Bett gehen."
+   ]
+  ],
+  "model": "Lieber Milan,\ndas ist wirklich keine einfache Entscheidung, das verstehe ich gut. Mit der neuen Stelle hättest du mehr Geld und könntest viel lernen. Aber du müsstest dir auch neue Freunde suchen. An deiner Stelle würde ich zuerst für ein Wochenende hinfahren, weil du dann die Stadt sehen könntest. Falls sie dir gefällt, solltest du die Chance nutzen. Wie wäre es, wenn wir am Sonntag darüber sprechen würden? Ich hätte ab 15 Uhr Zeit.\nLiebe Grüße\nDaria"
+ },
+ "words": [
+  [
+   "falls",
+   "expression",
+   "Falls du Fragen hast, schreib mir.",
+   "",
+   ""
+  ],
+  [
+   "der Rat",
+   "noun",
+   "Das war ein guter Rat.",
+   "",
+   "Plural: die Ratschläge"
+  ],
+  [
+   "an deiner Stelle",
+   "phrase",
+   "An deiner Stelle würde ich nichts sagen.",
+   "",
+   "an Ihrer Stelle, an meiner Stelle"
+  ],
+  [
+   "überlegen",
+   "verb",
+   "Ich überlege noch.",
+   "",
+   "hat überlegt; sich etwas überlegen"
+  ],
+  [
+   "sich entschließen",
+   "verb",
+   "Wir haben uns entschlossen, ein Haus zu mieten.",
+   "",
+   "entschloss sich, hat sich entschlossen"
+  ],
+  [
+   "entschlossen",
+   "adjective",
+   "Sie ist fest entschlossen, Ärztin zu werden.",
+   "",
+   ""
+  ],
+  [
+   "die Chance",
+   "noun",
+   "Du hast gute Chancen.",
+   "die Chancen",
+   ""
+  ],
+  [
+   "das Risiko",
+   "noun",
+   "Das Risiko ist mir zu groß.",
+   "die Risiken",
+   ""
+  ],
+  [
+   "der Mut",
+   "noun",
+   "Mir fehlt der Mut, laut zu sprechen.",
+   "",
+   ""
+  ],
+  [
+   "mutig",
+   "adjective",
+   "Das war sehr mutig von dir.",
+   "",
+   ""
+  ],
+  [
+   "die Wirklichkeit",
+   "noun",
+   "In Wirklichkeit ist er ganz nett.",
+   "",
+   "auch: die Realität"
+  ],
+  [
+   "realistisch",
+   "adjective",
+   "Dein Plan ist realistisch.",
+   "",
+   ""
+  ],
+  [
+   "die Vorstellung",
+   "noun",
+   "Ich habe andere Vorstellungen vom Leben.",
+   "die Vorstellungen",
+   ""
+  ],
+  [
+   "ideal",
+   "adjective",
+   "Die Wohnung ist ideal für uns.",
+   "",
+   ""
+  ],
+  [
+   "optimistisch",
+   "adjective",
+   "Trotz der Probleme bleibt er optimistisch.",
+   "",
+   ""
+  ],
+  [
+   "die Hoffnung",
+   "noun",
+   "Gib die Hoffnung nicht auf!",
+   "die Hoffnungen",
+   ""
+  ],
+  [
+   "aufgeben",
+   "verb",
+   "Er gibt nie auf.",
+   "",
+   "gibt auf, gab auf, hat aufgegeben"
+  ],
+  [
+   "erfüllen",
+   "verb",
+   "Sie hat sich einen Traum erfüllt.",
+   "",
+   "hat erfüllt"
+  ],
+  [
+   "verrückt",
+   "adjective",
+   "Das ist eine verrückte Idee!",
+   "",
+   "auch: wahnsinnig"
+  ],
+  [
+   "im Lotto gewinnen",
+   "phrase",
+   "Mein Onkel hat einmal 50 Euro im Lotto gewonnen.",
+   "",
+   "gewann, hat gewonnen"
+  ],
+  [
+   "wetten",
+   "verb",
+   "Ich wette, dass sie zu spät kommt.",
+   "",
+   "hat gewettet"
+  ],
+  [
+   "die Laune",
+   "noun",
+   "Warum hast du so schlechte Laune?",
+   "die Launen",
+   ""
+  ],
+  [
+   "angenehm",
+   "adjective",
+   "Das Wasser ist angenehm warm.",
+   "",
+   ""
+  ],
+  [
+   "peinlich",
+   "adjective",
+   "Das ist mir sehr peinlich.",
+   "",
+   ""
+  ],
+  [
+   "höflich",
+   "adjective",
+   "Er hat höflich nein gesagt.",
+   "",
+   ""
+  ],
+  [
+   "der Humor",
+   "noun",
+   "Meine Chefin hat viel Humor.",
+   "",
+   ""
+  ],
+  [
+   "die Langeweile",
+   "noun",
+   "Aus Langeweile hat er den Keller aufgeräumt.",
+   "",
+   ""
+  ],
+  [
+   "faulenzen",
+   "verb",
+   "Am Sonntag wollen wir nur faulenzen.",
+   "",
+   "hat gefaulenzt"
+  ],
+  [
+   "verbringen",
+   "verb",
+   "Wo verbringt ihr euren Urlaub?",
+   "",
+   "verbrachte, hat verbracht"
+  ],
+  [
+   "sich erholen",
+   "verb",
+   "Hast du dich im Urlaub gut erholt?",
+   "",
+   "hat sich erholt"
+  ],
+  [
+   "die Erholung",
+   "noun",
+   "Nach der Prüfung brauche ich Erholung.",
+   "",
+   ""
+  ],
+  [
+   "entspannend",
+   "adjective",
+   "Ein heißes Bad ist entspannend.",
+   "",
+   ""
+  ],
+  [
+   "sich amüsieren",
+   "verb",
+   "Auf dem Fest haben sich alle amüsiert.",
+   "",
+   "hat sich amüsiert"
+  ],
+  [
+   "schweigen",
+   "verb",
+   "Alle schwiegen und warteten.",
+   "",
+   "schwieg, hat geschwiegen"
+  ],
+  [
+   "loben",
+   "verb",
+   "Der Chef lobt sie oft.",
+   "",
+   "hat gelobt"
+  ],
+  [
+   "das Verständnis",
+   "noun",
+   "Danke für Ihr Verständnis!",
+   "",
+   ""
+  ],
+  [
+   "schätzen",
+   "verb",
+   "Ich schätze, dass es 50 Euro kostet.",
+   "",
+   "hat geschätzt"
+  ]
+ ],
+ "also": {
+  "14": [
+   "geben würde"
+  ],
+  "16": [
+   "Wenn ich ein Fahrrad hätte, führe ich nicht mit dem Bus",
+   "Wenn ich ein Fahrrad hätte, müsste ich nicht mit dem Bus fahren",
+   "Wenn ich ein Fahrrad hätte, dann würde ich nicht mit dem Bus fahren"
+  ],
+  "18": [
+   "Wäre ich jetzt doch am Strand"
+  ],
+  "21": [
+   "An deiner Stelle würde ich einen neuen Job suchen"
+  ],
+  "22": [
+   "Wie wäre es, wenn wir uns am Freitag treffen",
+   "Wie wäre es, wenn wir uns am Freitag treffen könnten"
+  ]
+ },
+ "practice": [
+  [
+   "choice",
+   [
+    "Wenn ich mit dem Auto komme, hole ich dich ab.",
+    "Wenn ich ein Auto hätte, würde ich dich abholen.",
+    "Weil ich ein Auto habe, hole ich dich ab."
+   ],
+   "Wenn ich ein Auto hätte, würde ich dich abholen."
+  ],
+  [
+   "hear",
+   "Wir hätten gern eine Katze.",
+   [
+    "Sie haben keine Katze.",
+    "Sie haben eine Katze.",
+    "Sie hatten früher eine Katze."
+   ],
+   "Sie haben keine Katze."
+  ],
+  [
+   "choice",
+   [
+    "Ich wäre jetzt gern am Meer.",
+    "Ich hätte jetzt gern am Meer.",
+    "Ich würde jetzt gern am Meer."
+   ],
+   "Ich wäre jetzt gern am Meer."
+  ],
+  [
+   "match",
+   [
+    [
+     "ich",
+     "hätte"
+    ],
+    [
+     "du",
+     "wärst"
+    ],
+    [
+     "wir",
+     "könnten"
+    ],
+    [
+     "ihr",
+     "müsstet"
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Wenn wir mehr Platz ___ , würden wir öfter Gäste einladen. (haben)",
+   "hätten"
+  ],
+  [
+   "gap",
+   "Wenn der Weg nicht so weit ___ , würde ich zu Fuß gehen. (sein)",
+   "wäre"
+  ],
+  [
+   "gap",
+   "Ohne dich ___ ich jetzt allein. (sein)",
+   "wäre"
+  ],
+  [
+   "gap",
+   "Bei dieser Firma ___ du auch am Sonntag arbeiten. (müssen)",
+   "müsstest"
+  ],
+  [
+   "hear",
+   "Wir könnten zusammen kochen.",
+   [
+    "Das war gestern so.",
+    "Das ist verboten.",
+    "Das ist ein Vorschlag."
+   ],
+   "Das ist ein Vorschlag."
+  ],
+  [
+   "listen",
+   "Ich wüsste gern, wer das war.",
+   "Ich ___ gern, wer das war.",
+   "wüsste"
+  ],
+  [
+   "match",
+   [
+    [
+     "Wenn ich reich wäre,",
+     "würde ich weniger arbeiten."
+    ],
+    [
+     "Wenn es morgen regnet,",
+     "bleiben wir zu Hause."
+    ],
+    [
+     "Falls du meinen Schlüssel findest,",
+     "leg ihn bitte auf den Tisch."
+    ],
+    [
+     "Wenn du früher ins Bett gehen würdest,",
+     "wärst du morgens nicht so müde."
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Falls komme ich später, fangt bitte ohne mich an.",
+    "Falls ich später komme, fangt bitte ohne mich an.",
+    "Falls ich komme später, fangt bitte ohne mich an."
+   ],
+   "Falls ich später komme, fangt bitte ohne mich an."
+  ],
+  [
+   "order",
+   "Wenn das Wetter besser wäre, könnten wir draußen essen"
+  ],
+  [
+   "gap",
+   "Wenn es hier einen Spielplatz ___ , wären die Kinder glücklich. (geben)",
+   "gäbe"
+  ],
+  [
+   "choice",
+   [
+    "Wenn er besser Deutsch konnte, hätte er mehr Chancen.",
+    "Wenn er besser Deutsch könnte, hätte er mehr Chancen.",
+    "Wenn er könnte besser Deutsch, hätte er mehr Chancen."
+   ],
+   "Wenn er besser Deutsch könnte, hätte er mehr Chancen."
+  ],
+  [
+   "rewrite",
+   "Ich habe kein Fahrrad. Deshalb fahre ich mit dem Bus. Wenn ich ein Fahrrad …, … nicht …",
+   "Wenn ich ein Fahrrad hätte, würde ich nicht mit dem Bus fahren."
+  ],
+  [
+   "rewrite",
+   "Ich habe keinen Balkon. (nur) Wenn …",
+   "Wenn ich nur einen Balkon hätte!"
+  ],
+  [
+   "rewrite",
+   "Ich bin leider nicht am Strand. (doch) Wäre …",
+   "Wäre ich doch am Strand!"
+  ],
+  [
+   "hear",
+   "Ich habe ja auch lange im Büro gearbeitet. Heute wäre das nichts mehr für mich. Ich bin froh, dass ich jetzt den ganzen Tag draußen bin.",
+   [
+    "Er arbeitet im Büro.",
+    "Er sucht eine Arbeit im Büro.",
+    "Er arbeitet draußen."
+   ],
+   "Er arbeitet draußen."
+  ],
+  [
+   "choice",
+   [
+    "Du solltest dich ausruhen.",
+    "Er sollte gestern um acht hier sein.",
+    "Ich wollte mich nicht ausruhen."
+   ],
+   "Du solltest dich ausruhen."
+  ],
+  [
+   "rewrite",
+   "Such dir einen neuen Job! An deiner Stelle …",
+   "An deiner Stelle würde ich mir einen neuen Job suchen."
+  ],
+  [
+   "rewrite",
+   "Können wir uns am Freitag treffen? Wie wäre es, wenn …?",
+   "Wie wäre es, wenn wir uns am Freitag treffen würden?"
+  ],
+  [
+   "order",
+   "Was würdest du an meiner Stelle machen"
+  ],
+  [
+   "hear",
+   "Hallo Priya, hier ist Iryna. Du hast geschrieben, dass du nachts schlecht schläfst. Also, ich würde nach vier Uhr keinen Kaffee mehr trinken. Und wie wäre es, wenn wir abends zusammen spazieren gehen würden? Am Dienstag hätte ich Zeit, am Donnerstag leider nicht. Ruf mich doch an!",
+   [
+    "am Donnerstag spazieren gehen",
+    "am Dienstag spazieren gehen",
+    "um vier Uhr Kaffee trinken"
+   ],
+   "am Dienstag spazieren gehen"
+  ],
+  [
+   "hear",
+   "Mein Mann tut so, als ob er kochen könnte.",
+   [
+    "Er kann nicht kochen.",
+    "Er kocht sehr gut.",
+    "Er lernt gerade kochen."
+   ],
+   "Er kann nicht kochen."
+  ],
+  [
+   "gap",
+   "Früher ___ ich keine Zeit für Sport, heute gehe ich dreimal pro Woche schwimmen. (haben)",
+   "hatte"
+  ],
+  [
+   "rewrite",
+   "Obwohl das Risiko groß ist, möchte er kündigen. Trotz …",
+   "Trotz des großen Risikos möchte er kündigen."
+  ],
+  [
+   "gap",
+   "Sie hatte nicht den Mut, den Chef ___ . (anrufen)",
+   "anzurufen"
+  ],
+  [
+   "order",
+   "Das ist die Chance, auf die ich warte"
+  ],
+  [
+   "gap",
+   "Nachdem er lange überlegt ___ , entschied er sich für die neue Stelle.",
+   "hatte"
+  ],
+  [
+   "speak",
+   "Wenn ich mehr Zeit hätte, würde ich öfter lesen."
+  ],
+  [
+   "speak",
+   "An deiner Stelle würde ich mit ihr sprechen."
+  ]
+ ]
+}

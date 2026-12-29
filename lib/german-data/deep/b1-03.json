@@ -1,0 +1,1235 @@
+{
+ "id": "b1-03",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Das Dach des Hauses: Der Genitiv",
+ "dialogue": {
+  "titleDe": "Stadtführung bei Wind",
+  "lines": [
+   [
+    "Stadtführerin",
+    "Willkommen! Wir stehen hier am Rand der Altstadt, vor dem Tor der alten Stadtmauer."
+   ],
+   [
+    "Priya",
+    "Wie alt ist die Mauer?"
+   ],
+   [
+    "Stadtführerin",
+    "Sie stammt aus dem 13. Jahrhundert. Ein Teil liegt heute unter den Häusern der Fußgängerzone.",
+    "Sie stammt aus dem dreizehnten Jahrhundert. Ein Teil liegt heute unter den Häusern der Fußgängerzone."
+   ],
+   [
+    "Arjun",
+    "Und der Turm dort oben auf dem Hügel?"
+   ],
+   [
+    "Stadtführerin",
+    "Das ist der Turm der Burg. Wegen des starken Windes ist er heute leider geschlossen."
+   ],
+   [
+    "Priya",
+    "Schade! Kann man die Stadt auch von der anderen Seite des Flusses sehen?"
+   ],
+   [
+    "Stadtführerin",
+    "Ja, sehr gut sogar. Die Fähre fährt trotz des Windes. Innerhalb einer Stunde sind Sie wieder hier."
+   ],
+   [
+    "Arjun",
+    "Priya, ist das nicht das Boot von dem Mann aus dem Café?"
+   ],
+   [
+    "Priya",
+    "Genau! Das ist der Mann, dessen Hund deinen Kuchen gefressen hat."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "auf dem Hügel",
+     "am Ufer des Flusses",
+     "am Rand der Altstadt"
+    ],
+    "answer": "am Rand der Altstadt"
+   },
+   {
+    "options": [
+     "Es ist zu windig.",
+     "Der Turm ist zu alt.",
+     "Es ist schon zu spät."
+    ],
+    "answer": "Es ist zu windig."
+   },
+   {
+    "options": [
+     "Er arbeitet im Café.",
+     "Er hat einen Hund.",
+     "Er ist ein Nachbar."
+    ],
+    "answer": "Er hat einen Hund."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "der Vater",
+      "das Zimmer des Vaters",
+      "das Zimmer meines Vaters"
+     ],
+     [
+      "das Zimmer",
+      "die Tür des Zimmers",
+      "die Tür eines Zimmers"
+     ],
+     [
+      "die Stadt",
+      "der Rand der Stadt",
+      "der Rand einer Stadt"
+     ],
+     [
+      "die Nachbarn (Plural)",
+      "der Garten der Nachbarn",
+      "der Garten unserer Nachbarn"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Am Ende des Monats bekomme ich mein Gehalt.",
+    "Das ist die Telefonnummer der Vermieterin.",
+    "Die Eltern meines Freundes wohnen auf dem Land.",
+    "Der Bau dieser Brücke hat drei Jahre gedauert."
+   ],
+   "checks": [
+    {
+     "show": "Wo ist der Schlüssel ___ Kellers?",
+     "options": [
+      "des",
+      "der",
+      "dem"
+     ],
+     "answer": "des"
+    },
+    {
+     "show": "Wie heißt der Hund ___ Schwester?",
+     "options": [
+      "deine",
+      "deines",
+      "deiner"
+     ],
+     "answer": "deiner"
+    },
+    {
+     "show": "Das Fahrrad der Kollegin steht vor der Tür.",
+     "options": [
+      "ein Mann",
+      "mehrere Personen",
+      "eine Frau"
+     ],
+     "answer": "eine Frau"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "-es",
+      "",
+      "des Hauses, des Flusses, des Platzes"
+     ],
+     [
+      "-es",
+      "",
+      "des Mannes, des Tages, des Kindes"
+     ],
+     [
+      "-s",
+      "",
+      "des Vaters, des Hafens, des Autos"
+     ],
+     [
+      "-(e)n",
+      "",
+      "des Kunden, des Menschen, des Herrn"
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Die Fenster des Rathauses sind neu.",
+    "Der Name des Kindes fehlt auf dem Formular.",
+    "Die Lage des Hotels ist perfekt.",
+    "Bitte notieren Sie die Adresse des Patienten."
+   ],
+   "checks": [
+    {
+     "show": "Das Ende ___ war traurig. (der Film)",
+     "options": [
+      "des Filmen",
+      "des Films",
+      "der Film"
+     ],
+     "answer": "des Films"
+    },
+    {
+     "show": "Die Meinung ___ ist uns wichtig. (der Kunde)",
+     "options": [
+      "des Kunden",
+      "des Kundes",
+      "des Kundens"
+     ],
+     "answer": "des Kunden"
+    },
+    {
+     "say": "In den Häusern am Ufer wohnen viele Familien.",
+     "options": [
+      "den Häusern",
+      "des Hauses",
+      "der Häuser"
+     ],
+     "answer": "den Häusern"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der hohe Turm",
+      "die Treppe des hohen Turms"
+     ],
+     [
+      "das neue Gebäude",
+      "das Dach des neuen Gebäudes"
+     ],
+     [
+      "eine schöne Region",
+      "das Wetter einer schönen Region"
+     ],
+     [
+      "die kleinen Boote",
+      "der Hafen der kleinen Boote"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Die Zimmer des alten Hauses sind sehr hoch.",
+    "Wir wohnen am Ende einer ruhigen Straße.",
+    "Die Besitzer der neuen Läden sind zufrieden.",
+    "Trotz hoher Kosten baut die Stadt eine Schule."
+   ],
+   "checks": [
+    {
+     "show": "Das ist die Tochter meines ___ Lehrers.",
+     "options": [
+      "früherer",
+      "frühere",
+      "früheren"
+     ],
+     "answer": "früheren"
+    },
+    {
+     "show": "Wegen starken Windes heute keine Fähre!",
+     "options": [
+      "Heute ist kein Wind.",
+      "Heute ist zu viel Wind.",
+      "Die Fähre ist zu stark."
+     ],
+     "answer": "Heute ist zu viel Wind."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "das Haus meiner Eltern",
+      "das Haus von meinen Eltern"
+     ],
+     [
+      "der Chef des Hotels",
+      "der Chef von dem Hotel"
+     ],
+     [
+      "eins der Fenster",
+      "eins von den Fenstern"
+     ],
+     [
+      "der Bau von Straßen",
+      "der Bau von Straßen"
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Der Bau von neuen Wohnungen dauert lange.",
+    "Das ist einer der schönsten Orte an der Nordsee.",
+    "Eine Kollegin von mir kommt aus dieser Gegend.",
+    "Eins der Kinder ist krank."
+   ],
+   "checks": [
+    {
+     "options": [
+      "der Kauf Möbel",
+      "der Kauf von Möbeln",
+      "der Kauf der Möbeln"
+     ],
+     "answer": "der Kauf von Möbeln"
+    },
+    {
+     "show": "Köln ist ___ Städte Deutschlands.",
+     "options": [
+      "einer der größten",
+      "eine der größte",
+      "eine der größten"
+     ],
+     "answer": "eine der größten"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "wegen / aufgrund",
+      "",
+      "wegen des Unfalls"
+     ],
+     [
+      "trotz",
+      "",
+      "trotz der Kälte"
+     ],
+     [
+      "während",
+      "",
+      "während des Essens"
+     ],
+     [
+      "statt",
+      "",
+      "statt eines Autos"
+     ],
+     [
+      "innerhalb",
+      "",
+      "innerhalb der Stadt, innerhalb eines Jahres"
+     ],
+     [
+      "außerhalb",
+      "",
+      "außerhalb der Wohnung"
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Während der Fahrt darf man nicht mit dem Fahrer sprechen.",
+    "Statt eines Hotels haben wir eine kleine Wohnung gemietet.",
+    "Der Bauernhof liegt außerhalb des Dorfes.",
+    "Bitte antworten Sie innerhalb von zwei Wochen."
+   ],
+   "checks": [
+    {
+     "show": "___ der Hitze haben wir im Garten gearbeitet.",
+     "options": [
+      "Trotz",
+      "Obwohl",
+      "Trotzdem"
+     ],
+     "answer": "Trotz"
+    },
+    {
+     "show": "Ich konnte wegen ___ nicht kommen.",
+     "options": [
+      "ein Stau",
+      "eines Staus",
+      "einen Stau"
+     ],
+     "answer": "eines Staus"
+    },
+    {
+     "say": "Ja, meinetwegen.",
+     "options": [
+      "Das ist mir egal, wir können das machen.",
+      "Nein, das ist mein Essen.",
+      "Wir essen das nur, weil ich es will."
+     ],
+     "answer": "Das ist mir egal, wir können das machen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "weil es regnet",
+      "wegen des Regens"
+     ],
+     [
+      "obwohl die Miete hoch ist",
+      "trotz der hohen Miete"
+     ],
+     [
+      "während wir arbeiten",
+      "während der Arbeit"
+     ],
+     [
+      "weil mein Zug Verspätung hatte",
+      "wegen der Verspätung meines Zuges"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Obwohl das Wetter schlecht war, sind wir gewandert.",
+    "Trotz des schlechten Wetters sind wir gewandert.",
+    "Weil sie krank ist, kann sie nicht arbeiten.",
+    "Wegen ihrer Krankheit kann sie nicht arbeiten."
+   ],
+   "checks": [
+    {
+     "show": "weil wir umziehen",
+     "options": [
+      "trotz unseres Umzugs",
+      "während unseres Umzugs",
+      "wegen unseres Umzugs"
+     ],
+     "answer": "wegen unseres Umzugs"
+    },
+    {
+     "show": "obwohl er Schmerzen hat",
+     "options": [
+      "trotz er Schmerzen hat",
+      "wegen seiner Schmerzen",
+      "trotz seiner Schmerzen"
+     ],
+     "answer": "trotz seiner Schmerzen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Nachbar",
+      "Sein Hund bellt.",
+      "der Nachbar, dessen Hund bellt"
+     ],
+     [
+      "das Haus",
+      "Sein Dach ist kaputt.",
+      "das Haus, dessen Dach kaputt ist"
+     ],
+     [
+      "die Frau",
+      "Ihr Auto steht hier.",
+      "die Frau, deren Auto hier steht"
+     ],
+     [
+      "die Leute",
+      "Ihr Boot ist weg.",
+      "die Leute, deren Boot weg ist"
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Ich habe einen Freund, dessen Eltern ein Restaurant haben.",
+    "Die Kollegin, deren Mann im Krankenhaus liegt, kommt heute nicht.",
+    "Das ist ein Dorf, dessen Einwohner fast alle am Hafen arbeiten."
+   ],
+   "checks": [
+    {
+     "show": "Das ist die Ärztin, ___ Praxis am Marktplatz ist.",
+     "options": [
+      "dessen",
+      "deren",
+      "die"
+     ],
+     "answer": "deren"
+    },
+    {
+     "options": [
+      "Der Mann, dessen Tochter hier arbeitet, ist nett.",
+      "Der Mann, deren Tochter hier arbeitet, ist nett.",
+      "Der Mann, dessen die Tochter hier arbeitet, ist nett."
+     ],
+     "answer": "Der Mann, dessen Tochter hier arbeitet, ist nett."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "im Norden der Stadt",
+      "nördlich der Stadt"
+     ],
+     [
+      "im Süden des Landes",
+      "südlich des Landes"
+     ],
+     [
+      "im Osten von Berlin",
+      "östlich von Berlin"
+     ],
+     [
+      "im Westen der Region",
+      "westlich der Region"
+     ]
+    ]
+   },
+   "examples": [
+    "Östlich des Flusses beginnt der Wald.",
+    "Unser Dorf liegt im Süden der Region.",
+    "Von dem Hügel aus sieht man das ganze Tal."
+   ],
+   "checks": [
+    {
+     "say": "Wir wohnen südlich von Bonn, direkt am Rhein.",
+     "options": [
+      "außerhalb von Bonn",
+      "in der Mitte von Bonn",
+      "nördlich von Bonn"
+     ],
+     "answer": "außerhalb von Bonn"
+    },
+    {
+     "show": "Das Schwimmbad liegt nicht außerhalb, sondern ___ der Stadt.",
+     "options": [
+      "östlich",
+      "nach Osten",
+      "im Osten"
+     ],
+     "answer": "im Osten"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "sign",
+   "titleDe": "Regeln für Besucher des Stadtturms",
+   "de": "Der Turm ist von April bis Oktober täglich von 10 bis 18 Uhr geöffnet. Um 17.30 Uhr schließt die Kasse.\n\n1. Kinder unter zwölf Jahren dürfen nur zusammen mit einem Erwachsenen auf den Turm.\n2. Große Taschen und Rucksäcke müssen während des Besuchs unten bei der Kasse bleiben.\n3. Bei Gewitter oder starkem Wind schließen wir den Turm. In diesem Fall bekommen Sie das Geld für Ihre Karte zurück.\n4. Das Mitbringen von Hunden ist nicht erlaubt.\n5. Innerhalb des Gebäudes dürfen Sie weder essen noch rauchen. Vor dem Tor gibt es Bänke und Tische.\n6. Haben Sie etwas verloren? Fundsachen können Sie innerhalb von vier Wochen im Büro abholen. Danach bringen wir sie zum Fundbüro der Stadt.",
+   "checks": [
+    {
+     "show": "Ein Kind von zehn Jahren …",
+     "options": [
+      "darf nicht auf den Turm.",
+      "braucht einen Erwachsenen.",
+      "darf allein auf den Turm."
+     ],
+     "answer": "braucht einen Erwachsenen."
+    },
+    {
+     "options": [
+      "Man wartet an der Kasse.",
+      "Man bekommt sein Geld zurück.",
+      "Man kommt am nächsten Tag noch einmal."
+     ],
+     "answer": "Man bekommt sein Geld zurück."
+    },
+    {
+     "options": [
+      "im Büro des Turms",
+      "an der Kasse des Turms",
+      "beim Fundbüro der Stadt"
+     ],
+     "answer": "beim Fundbüro der Stadt"
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Aus der Zeitung: Keine Autos mehr am Hafen",
+   "de": "Seit Montag fahren am alten Hafen keine Autos mehr. Die Stadt hat die Straße am Ufer zur Fußgängerzone gemacht. Viele Menschen aus der Umgebung freuen sich: Wegen des Verkehrs konnten sie früher nachts oft nicht schlafen. „Meine Kinder können jetzt allein zur Wiese am Kanal laufen“, erzählt eine Mutter, deren Wohnung direkt am Wasser liegt.\n\nNicht alle sind zufrieden. Die Besitzerin eines Schuhgeschäfts hat Angst, Kunden zu verlieren. „Wer nicht gut laufen kann, kommt nicht mehr zu uns“, meint sie. Die Stadt plant deshalb, am Rand des Gebiets einen Parkplatz für 200 Autos zu bauen. Trotz der hohen Kosten war fast niemand im Rathaus dagegen. Der Bau beginnt im Herbst. Bis zum Herbst fährt am Wochenende alle 15 Minuten ein kostenloser Bus vom Bahnhof zum Hafen.",
+   "checks": [
+    {
+     "options": [
+      "Es war nachts zu laut.",
+      "Es gab keinen Bus.",
+      "Die Wohnungen waren zu teuer."
+     ],
+     "answer": "Es war nachts zu laut."
+    },
+    {
+     "options": [
+      "Weil sie ihr Geschäft verkaufen muss.",
+      "Weil manche Kunden nicht weit gehen können.",
+      "Weil der Parkplatz vor ihrem Laden liegt."
+     ],
+     "answer": "Weil manche Kunden nicht weit gehen können."
+    },
+    {
+     "show": "Den neuen Parkplatz gibt es schon.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "das Dach des Haus",
+   "das Dach des Hauses"
+  ],
+  [
+   "das Auto von meines Bruders",
+   "das Auto meines Bruders"
+  ],
+  [
+   "am Rand der kleine Stadt",
+   "am Rand der kleinen Stadt"
+  ],
+  [
+   "Trotz es regnet, gehen wir raus.",
+   "Trotz des Regens gehen wir raus."
+  ],
+  [
+   "wegen der Regen",
+   "wegen des Regens"
+  ],
+  [
+   "die Frau, dessen Sohn hier arbeitet",
+   "die Frau, deren Sohn hier arbeitet"
+  ],
+  [
+   "der Mann, dessen der Hund bellt",
+   "der Mann, dessen Hund bellt"
+  ]
+ ],
+ "cloze": {
+  "text": "Liebe Lena,\nviele Grüße von der Ostsee! Unser Hotel liegt am Ende {0}. Vom Fenster aus können wir die Boote {1} Hafens sehen. Gestern war das Wasser ziemlich kalt, aber {2} der Kälte sind wir geschwommen. Heute fährt {3} des starken Windes keine Fähre. Deshalb machen wir einen Spaziergang durch das Zentrum. Dort gibt es {4} ältesten Kirchen der Region. Am Abend treffen wir eine Bekannte, {5} Bruder hier ein kleines Restaurant hat. Leider müssen wir schon am Sonntag nach Hause.\nLiebe Grüße\nPriya",
+  "gaps": [
+   [
+    [
+     "einer ruhigen Straße",
+     "eine ruhige Straße",
+     "eines ruhigen Straße"
+    ],
+    "einer ruhigen Straße"
+   ],
+   [
+    [
+     "der",
+     "den",
+     "des"
+    ],
+    "des"
+   ],
+   [
+    [
+     "wegen",
+     "obwohl",
+     "trotz"
+    ],
+    "trotz"
+   ],
+   [
+    [
+     "weil",
+     "wegen",
+     "trotz"
+    ],
+    "wegen"
+   ],
+   [
+    [
+     "eine der",
+     "einer der",
+     "eine die"
+    ],
+    "eine der"
+   ],
+   [
+    [
+     "deren",
+     "dessen",
+     "die"
+    ],
+    "deren"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 60,
+  "max": 90,
+  "starts": [
+   [
+    "Ich wohne in der Nähe …",
+    "Ich wohne in der Nähe des Bahnhofs."
+   ],
+   [
+    "In der Mitte meiner Stadt …",
+    "In der Mitte meiner Stadt steht eine alte Kirche."
+   ],
+   [
+    "Eins der schönsten Gebäude ist …",
+    "Eins der schönsten Gebäude ist das Rathaus."
+   ],
+   [
+    "Wegen … ist es dort manchmal …",
+    "Wegen des Verkehrs ist es dort manchmal laut."
+   ],
+   [
+    "Trotz … gefällt es mir dort.",
+    "Trotz der vielen Autos gefällt es mir dort."
+   ]
+  ],
+  "model": "Liebe Leila,\nschön, dass du mich besuchen willst! Ich wohne am Rand einer kleinen Stadt, nördlich von Köln. In der Nähe meiner Wohnung fließt der Rhein, und am Ufer des Flusses gibt es große Wiesen. Im Zentrum steht eins der ältesten Rathäuser der Region. Wegen der vielen Baustellen ist es zurzeit leider etwas laut. Trotz der hohen Mieten lebe ich gern hier. Während deines Besuchs können wir mit der Fähre fahren und in einem Café am Hafen sitzen.\nViele Grüße\nMarta"
+ },
+ "words": [
+  [
+   "trotz",
+   "expression",
+   "Trotz der Kälte ist der Markt voll.",
+   "",
+   "+ Genitiv"
+  ],
+  [
+   "innerhalb",
+   "expression",
+   "Innerhalb der Stadt fährt die U-Bahn.",
+   "",
+   "+ Genitiv; innerhalb von + Dativ"
+  ],
+  [
+   "aufgrund",
+   "expression",
+   "Aufgrund einer Störung hat der Zug Verspätung.",
+   "",
+   "+ Genitiv"
+  ],
+  [
+   "das Gebäude",
+   "noun",
+   "In diesem Gebäude sind nur Büros.",
+   "die Gebäude",
+   ""
+  ],
+  [
+   "der Bau",
+   "noun",
+   "Der Bau der Brücke beginnt im Mai.",
+   "die Bauten",
+   ""
+  ],
+  [
+   "der Turm",
+   "noun",
+   "Der Turm der Kirche ist 60 Meter hoch.",
+   "die Türme",
+   ""
+  ],
+  [
+   "das Tor",
+   "noun",
+   "Das Tor zum Parkplatz ist nachts zu.",
+   "die Tore",
+   ""
+  ],
+  [
+   "die Mauer",
+   "noun",
+   "Hinter der Mauer liegt ein Garten.",
+   "die Mauern",
+   ""
+  ],
+  [
+   "das Dach",
+   "noun",
+   "Auf dem Dach sitzt eine Katze.",
+   "die Dächer",
+   ""
+  ],
+  [
+   "das Denkmal",
+   "noun",
+   "Vor dem Rathaus steht ein Denkmal.",
+   "die Denkmäler",
+   ""
+  ],
+  [
+   "der Marktplatz",
+   "noun",
+   "Wir treffen uns auf dem Marktplatz.",
+   "die Marktplätze",
+   ""
+  ],
+  [
+   "die Fußgängerzone",
+   "noun",
+   "In der Fußgängerzone gibt es viele Läden.",
+   "die Fußgängerzonen",
+   ""
+  ],
+  [
+   "der Vorort",
+   "noun",
+   "Oleh wohnt in einem Vorort von Köln.",
+   "die Vororte",
+   ""
+  ],
+  [
+   "der Rand",
+   "noun",
+   "Am Rand der Straße stehen Bäume.",
+   "die Ränder",
+   ""
+  ],
+  [
+   "die Lage",
+   "noun",
+   "Die Lage der Wohnung ist gut, aber sie ist teuer.",
+   "die Lagen",
+   ""
+  ],
+  [
+   "die Umgebung",
+   "noun",
+   "In der Umgebung kann man gut wandern.",
+   "die Umgebungen",
+   ""
+  ],
+  [
+   "die Gegend",
+   "noun",
+   "Das ist eine ruhige Gegend.",
+   "die Gegenden",
+   ""
+  ],
+  [
+   "die Region",
+   "noun",
+   "In dieser Region wächst viel Obst.",
+   "die Regionen",
+   ""
+  ],
+  [
+   "regional",
+   "adjective",
+   "Auf dem Markt kaufe ich regionales Gemüse.",
+   "",
+   ""
+  ],
+  [
+   "das Gebiet",
+   "noun",
+   "In diesem Gebiet darf man keine Häuser bauen.",
+   "die Gebiete",
+   ""
+  ],
+  [
+   "das Gebirge",
+   "noun",
+   "Im Gebirge liegt noch Schnee.",
+   "die Gebirge",
+   ""
+  ],
+  [
+   "der Hügel",
+   "noun",
+   "Hinter dem Hügel beginnt der Wald.",
+   "die Hügel",
+   ""
+  ],
+  [
+   "das Tal",
+   "noun",
+   "Unten im Tal liegt ein kleines Dorf.",
+   "die Täler",
+   ""
+  ],
+  [
+   "das Ufer",
+   "noun",
+   "Am Ufer sitzen Leute in der Sonne.",
+   "die Ufer",
+   ""
+  ],
+  [
+   "das Feld",
+   "noun",
+   "Der Bauer arbeitet auf dem Feld.",
+   "die Felder",
+   ""
+  ],
+  [
+   "die Wiese",
+   "noun",
+   "Die Kinder spielen auf der Wiese.",
+   "die Wiesen",
+   ""
+  ],
+  [
+   "der Hafen",
+   "noun",
+   "Im Hafen liegen große Schiffe.",
+   "die Häfen",
+   ""
+  ],
+  [
+   "die Fähre",
+   "noun",
+   "Die Fähre bringt uns auf die Insel.",
+   "die Fähren",
+   ""
+  ],
+  [
+   "das Boot",
+   "noun",
+   "Wir haben ein kleines Boot gemietet.",
+   "die Boote",
+   ""
+  ],
+  [
+   "der Kanal",
+   "noun",
+   "Auf dem Kanal fahren große Schiffe.",
+   "die Kanäle",
+   ""
+  ],
+  [
+   "die Grenze",
+   "noun",
+   "Unser Dorf liegt an der Grenze zu Frankreich.",
+   "die Grenzen",
+   ""
+  ],
+  [
+   "die Nordsee",
+   "noun",
+   "Im Sommer fahren wir an die Nordsee.",
+   "",
+   ""
+  ],
+  [
+   "die Ostsee",
+   "noun",
+   "Die Ostsee liegt im Norden Deutschlands.",
+   "",
+   ""
+  ],
+  [
+   "die Fläche",
+   "noun",
+   "Die Fläche des Parks ist sehr groß.",
+   "die Flächen",
+   ""
+  ],
+  [
+   "zentral",
+   "adjective",
+   "Die Wohnung liegt zentral.",
+   "",
+   ""
+  ],
+  [
+   "städtisch",
+   "adjective",
+   "Sofia geht in eine städtische Schule.",
+   "",
+   ""
+  ],
+  [
+   "das Grundstück",
+   "noun",
+   "Meine Tante hat ein Grundstück am See gekauft.",
+   "die Grundstücke",
+   ""
+  ],
+  [
+   "der Stein",
+   "noun",
+   "Das Haus ist aus Stein, nicht aus Holz.",
+   "die Steine",
+   ""
+  ],
+  [
+   "der Sand",
+   "noun",
+   "Nach dem Strand hatte ich Sand in den Schuhen.",
+   "",
+   ""
+  ],
+  [
+   "steil",
+   "adjective",
+   "Der Weg auf den Berg ist sehr steil.",
+   "",
+   ""
+  ],
+  [
+   "fließen",
+   "verb",
+   "Der Fluss fließt in die Nordsee.",
+   "",
+   "fließt, floss, ist geflossen"
+  ]
+ ],
+ "also": {
+  "4": [
+   "des Bauernhofes"
+  ],
+  "19": [
+   "von den ältesten"
+  ],
+  "24": [
+   "Ein altes Denkmal steht im Zentrum der Stadt"
+  ],
+  "30": [
+   "Trotz der lauten Züge wohne ich hier gern"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Die Schlüssel des Hauses liegen auf dem Tisch.",
+   [
+    "der Häuser",
+    "den Häusern",
+    "des Hauses"
+   ],
+   "des Hauses"
+  ],
+  [
+   "choice",
+   [
+    "die Unterschrift des Patients",
+    "die Unterschrift des Patienten",
+    "die Unterschrift des Patientens"
+   ],
+   "die Unterschrift des Patienten"
+  ],
+  [
+   "match",
+   [
+    [
+     "der Fluss",
+     "des Flusses"
+    ],
+    [
+     "das Tor",
+     "des Tores"
+    ],
+    [
+     "die Mauer",
+     "der Mauer"
+    ],
+    [
+     "der Junge",
+     "des Jungen"
+    ],
+    [
+     "die Türme",
+     "der Türme"
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Das Dach ___ ist sehr alt. (der Bauernhof)",
+   "des Bauernhofs"
+  ],
+  [
+   "gap",
+   "Die Lage ___ gefällt uns gut. (die Wohnung)",
+   "der Wohnung"
+  ],
+  [
+   "gap",
+   "Am Ende ___ gibt es eine Bäckerei. (dieser Platz)",
+   "dieses Platzes"
+  ],
+  [
+   "choice",
+   [
+    "am Ufer des große Sees",
+    "am Ufer des großen Sees",
+    "am Ufer des großes Sees"
+   ],
+   "am Ufer des großen Sees"
+  ],
+  [
+   "gap",
+   "Die Zimmer unserer ___ Wohnung waren dunkel. (alt)",
+   "alten"
+  ],
+  [
+   "listen",
+   "Das Büro liegt außerhalb des Zentrums.",
+   "Das Büro liegt außerhalb des ___ .",
+   "Zentrums"
+  ],
+  [
+   "choice",
+   [
+    "Wegen der Nebel fahren alle langsam.",
+    "Weil des Nebels fahren alle langsam.",
+    "Wegen des Nebels fahren alle langsam."
+   ],
+   "Wegen des Nebels fahren alle langsam."
+  ],
+  [
+   "hear",
+   "Liebe Fahrgäste, wegen eines Unfalls hält die Linie 4 heute nicht am Hafen. Bitte steigen Sie am Rathaus aus und nehmen Sie den Bus.",
+   [
+    "Es gab einen Unfall.",
+    "Das Rathaus ist geschlossen.",
+    "Es gibt zu viele Fahrgäste."
+   ],
+   "Es gab einen Unfall."
+  ],
+  [
+   "gap",
+   "___ der hohen Preise wollen viele Leute in dieser Gegend wohnen.",
+   "Trotz"
+  ],
+  [
+   "listen",
+   "Sie bekommen Ihr Geld innerhalb von zehn Tagen zurück.",
+   "Sie bekommen Ihr Geld innerhalb ___ zehn Tagen zurück.",
+   "von"
+  ],
+  [
+   "match",
+   [
+    [
+     "weil es regnet",
+     "wegen des Regens"
+    ],
+    [
+     "obwohl es regnet",
+     "trotz des Regens"
+    ],
+    [
+     "während es regnet",
+     "während des Regens"
+    ],
+    [
+     "nachdem es geregnet hat",
+     "nach dem Regen"
+    ]
+   ]
+  ],
+  [
+   "rewrite",
+   "Weil das Wetter schlecht ist, bleibt der Turm geschlossen. Wegen …",
+   "Wegen des schlechten Wetters bleibt der Turm geschlossen."
+  ],
+  [
+   "rewrite",
+   "Obwohl die Miete hoch ist, nehmen wir die Wohnung. Trotz …",
+   "Trotz der hohen Miete nehmen wir die Wohnung."
+  ],
+  [
+   "choice",
+   [
+    "Hier wohnt ein Herr, deren Töchter in Hamburg leben.",
+    "Hier wohnt ein Herr, dessen Töchter in Hamburg leben.",
+    "Hier wohnt ein Herr, dessen seine Töchter in Hamburg leben."
+   ],
+   "Hier wohnt ein Herr, dessen Töchter in Hamburg leben."
+  ],
+  [
+   "gap",
+   "Kennst du die Leute, ___ Grundstück am Fluss liegt?",
+   "deren"
+  ],
+  [
+   "gap",
+   "Das ist eine ___ Kirchen des Landes. (die älteste)",
+   "der ältesten"
+  ],
+  [
+   "rewrite",
+   "Ich kenne einen Mann. Seine Frau arbeitet auf einer Fähre. Ich kenne einen Mann, …",
+   "Ich kenne einen Mann, dessen Frau auf einer Fähre arbeitet."
+  ],
+  [
+   "choice",
+   [
+    "Der Verkauf von Grundstücken ist schwierig.",
+    "Der Verkauf Grundstücke ist schwierig.",
+    "Der Verkauf der Grundstücken ist schwierig."
+   ],
+   "Der Verkauf von Grundstücken ist schwierig."
+  ],
+  [
+   "hear",
+   "Unser Bauernhof liegt westlich der Stadt, nicht weit vom Wald.",
+   [
+    "im Westen der Stadt",
+    "in der Mitte der Stadt",
+    "außerhalb der Stadt"
+   ],
+   "außerhalb der Stadt"
+  ],
+  [
+   "order",
+   "Während der Führung dürfen Sie keine Fotos machen"
+  ],
+  [
+   "order",
+   "Im Zentrum der Stadt steht ein altes Denkmal"
+  ],
+  [
+   "hear",
+   "Wir stehen hier vor dem ältesten Haus der Stadt. Es stammt aus dem Jahr 1480. Früher gehörte es einem reichen Händler, dessen Schiffe bis nach Norwegen fuhren. Später war hier eine Schule. Heute ist es ein kleines Museum. Leider ist es wegen einer großen Reparatur noch bis März geschlossen. Rechts sehen Sie ein Café. Dort machen wir jetzt eine Pause von zwanzig Minuten.",
+   [
+    "eine Schule",
+    "ein Café",
+    "ein Museum"
+   ],
+   "ein Museum"
+  ],
+  [
+   "hear",
+   "Rechts sehen Sie die Brücke. Trotz ihres Alters fahren dort jeden Tag noch viele Autos. Der Bau einer neuen Brücke ist zu teuer, sagt die Stadt.",
+   [
+    "Sie ist für Autos zu alt.",
+    "Man kann sie noch benutzen.",
+    "Die Stadt baut gerade eine neue."
+   ],
+   "Man kann sie noch benutzen."
+  ],
+  [
+   "gap",
+   "Trotz des Regens hatten die Kinder keine Lust, nach Hause ___ . (gehen)",
+   "zu gehen"
+  ],
+  [
+   "gap",
+   "Nachdem wir den Turm besichtigt ___ , tranken wir am Hafen einen Kaffee.",
+   "hatten"
+  ],
+  [
+   "rewrite",
+   "Der Turm war sehr alt. Wir standen auf ihm. Der Turm, auf …",
+   "Der Turm, auf dem wir standen, war sehr alt."
+  ],
+  [
+   "rewrite",
+   "Ich wohne gern hier, obwohl die Züge laut sind. Trotz …",
+   "Trotz der lauten Züge wohne ich gern hier."
+  ],
+  [
+   "speak",
+   "Wegen des schlechten Wetters bleiben wir heute zu Hause."
+  ],
+  [
+   "speak",
+   "Das ist eins der schönsten Gebäude der Stadt."
+  ]
+ ]
+}

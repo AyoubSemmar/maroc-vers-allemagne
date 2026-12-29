@@ -1,0 +1,1215 @@
+{
+ "id": "b1-17",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Hätte ich das gewusst: Verpasste Chancen",
+ "dialogue": {
+  "titleDe": "Das Öl auf dem Herd",
+  "lines": [
+   [
+    "Herr Schmitt",
+    "Frau Nair, ich möchte mich noch einmal bei Ihnen bedanken. Ohne Sie hätte gestern die ganze Küche gebrannt!"
+   ],
+   [
+    "Priya",
+    "Das habe ich gern gemacht. Was ist denn genau passiert?"
+   ],
+   [
+    "Herr Schmitt",
+    "Ich hatte Öl heiß gemacht. Dann bekam ich einen Anruf und ging aus der Küche."
+   ],
+   [
+    "Priya",
+    "Und da haben Sie den Topf vergessen."
+   ],
+   [
+    "Herr Schmitt",
+    "Ja. Hätte ich nur den Herd ausgemacht! Ich habe ein ganz schlechtes Gewissen."
+   ],
+   [
+    "Priya",
+    "Das hätte jedem passieren können."
+   ],
+   [
+    "Herr Schmitt",
+    "Und beinahe hätte ich Wasser auf das Öl gegossen!"
+   ],
+   [
+    "Priya",
+    "Das wäre sehr gefährlich gewesen. Zum Glück war der Deckel da."
+   ],
+   [
+    "Herr Schmitt",
+    "Wenn Sie den Rauch nicht bemerkt hätten, wäre ich jetzt vielleicht im Krankenhaus. Darf ich Sie am Sonntag zum Kaffee einladen?"
+   ],
+   [
+    "Priya",
+    "Sehr gern! Aber den Herd mache ich aus."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Der Herd war kaputt.",
+     "Herr Schmitt war nicht in der Küche.",
+     "Priya hatte den Topf vergessen."
+    ],
+    "answer": "Herr Schmitt war nicht in der Küche."
+   },
+   {
+    "options": [
+     "Ja, aber es war zu wenig.",
+     "Ja, und dann kam der Rauch.",
+     "Nein, aber er wollte es tun."
+    ],
+    "answer": "Nein, aber er wollte es tun."
+   },
+   {
+    "options": [
+     "Sie sagt, dass so etwas jeder tun kann.",
+     "Sie sagt, dass er besser aufpassen muss.",
+     "Sie sagt, dass er den Herd bezahlen muss."
+    ],
+    "answer": "Sie sagt, dass so etwas jeder tun kann."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich habe nicht gefragt.",
+      "Ich hätte gefragt."
+     ],
+     [
+      "Er kam nicht.",
+      "Er wäre gekommen."
+     ],
+     [
+      "Wir hatten keine Zeit.",
+      "Wir hätten Zeit gehabt."
+     ],
+     [
+      "Es war nicht schön.",
+      "Es wäre schön gewesen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich hätte dir gern geholfen, aber ich musste arbeiten.",
+    "Mit dem Rad wären wir schneller gewesen.",
+    "Ohne die Feuerwehr hätte das ganze Haus gebrannt."
+   ],
+   "checks": [
+    {
+     "show": "Ich hätte die Wohnung genommen, aber sie war zu teuer.",
+     "options": [
+      "Er hat sie genommen.",
+      "Er hat sie nicht genommen.",
+      "Er nimmt sie vielleicht noch."
+     ],
+     "answer": "Er hat sie nicht genommen."
+    },
+    {
+     "options": [
+      "Ich hätte dich gern besucht.",
+      "Ich würde dich gern besuchen.",
+      "Ich besuche dich gern."
+     ],
+     "answer": "Ich hätte dich gern besucht."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ich hatte gewusst",
+      "ich hätte gewusst"
+     ],
+     [
+      "du hattest gefragt",
+      "du hättest gefragt"
+     ],
+     [
+      "er war gegangen",
+      "er wäre gegangen"
+     ],
+     [
+      "wir hatten gewartet",
+      "wir hätten gewartet"
+     ],
+     [
+      "ihr wart geblieben",
+      "ihr wärt geblieben"
+     ],
+     [
+      "sie waren gestürzt",
+      "sie wären gestürzt"
+     ]
+    ],
+    "say": [
+     "ich hatte gewusst, ich hätte gewusst",
+     "du hattest gefragt, du hättest gefragt",
+     "er war gegangen, er wäre gegangen",
+     "wir hatten gewartet, wir hätten gewartet",
+     "ihr wart geblieben, ihr wärt geblieben",
+     "sie waren gestürzt, sie wären gestürzt"
+    ]
+   },
+   "examples": [
+    "Wir hatten gewartet, aber niemand kam.",
+    "Wir hätten gewartet, aber es war zu kalt.",
+    "Ohne den Unfall wäre der Zug pünktlich angekommen."
+   ],
+   "checks": [
+    {
+     "show": "Bei Regen ___ wir zu Hause geblieben.",
+     "options": [
+      "hätten",
+      "würden",
+      "wären"
+     ],
+     "answer": "wären"
+    },
+    {
+     "say": "Ich hatte die Tür zugemacht.",
+     "options": [
+      "Nein, die Tür war offen.",
+      "Das weiß die Person nicht mehr.",
+      "Ja, die Tür war zu."
+     ],
+     "answer": "Ja, die Tür war zu."
+    },
+    {
+     "show": "Zum Glück hatte ich eine Karte. Ohne sie ___ ich das Hotel nicht gefunden.",
+     "options": [
+      "hatte",
+      "hätte",
+      "wäre"
+     ],
+     "answer": "hätte"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Wenn ich das gewusst hätte,",
+      "hätte ich nichts gesagt."
+     ],
+     [
+      "Wenn du angerufen hättest,",
+      "wäre ich sofort gekommen."
+     ],
+     [
+      "Wenn wir früher gegangen wären,",
+      "hätten wir den Bus bekommen."
+     ],
+     [
+      "Wenn er zu Hause geblieben wäre,",
+      "wäre das nicht passiert."
+     ]
+    ],
+    "say": [
+     "Wenn ich das gewusst hätte, hätte ich nichts gesagt.",
+     "Wenn du angerufen hättest, wäre ich sofort gekommen.",
+     "Wenn wir früher gegangen wären, hätten wir den Bus bekommen.",
+     "Wenn er zu Hause geblieben wäre, wäre das nicht passiert."
+    ]
+   },
+   "examples": [
+    "Wenn die Straße nicht nass gewesen wäre, hätte ich rechtzeitig gebremst.",
+    "Ich hätte mehr gelernt, wenn ich nicht krank gewesen wäre.",
+    "Ich hatte kein Geld dabei, sonst hätte ich etwas gekauft."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wenn er mich gesehen hätte, hätte er angehalten.",
+      "Wenn er mich gesehen hätte, er hätte angehalten.",
+      "Wenn er hätte mich gesehen, hätte er angehalten."
+     ],
+     "answer": "Wenn er mich gesehen hätte, hätte er angehalten."
+    },
+    {
+     "show": "Wenn ich nicht umgestiegen wäre, hätte ich den Zug nicht verpasst.",
+     "options": [
+      "Ich bin umgestiegen und habe den Zug verpasst.",
+      "Ich bin nicht umgestiegen und habe den Zug bekommen.",
+      "Ich bin umgestiegen und habe den Zug bekommen."
+     ],
+     "answer": "Ich bin umgestiegen und habe den Zug verpasst."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich habe ihn nicht gefragt.",
+      "Hätte ich ihn doch gefragt!"
+     ],
+     [
+      "Wir sind zu spät losgegangen.",
+      "Wären wir nur früher losgegangen!"
+     ],
+     [
+      "Ich habe das Handy verkauft.",
+      "Wenn ich das Handy nur nicht verkauft hätte!"
+     ],
+     [
+      "Sie ist nicht geblieben.",
+      "Wenn sie bloß geblieben wäre!"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Hätte ich doch einen Regenschirm gekauft!",
+    "Wenn wir nur die Fenster geschlossen hätten!",
+    "Wäre ich bloß nicht so schnell gefahren!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Hatte ich nur den Schirm mitgenommen!",
+      "Hätte ich nur den Schirm mitnehmen!",
+      "Hätte ich nur den Schirm mitgenommen!"
+     ],
+     "answer": "Hätte ich nur den Schirm mitgenommen!"
+    },
+    {
+     "show": "Wäre ich doch in Bonn geblieben!",
+     "options": [
+      "noch in Bonn",
+      "nicht mehr in Bonn",
+      "auf dem Weg nach Bonn"
+     ],
+     "answer": "nicht mehr in Bonn"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Wenn ich gefrühstückt hätte,",
+      "hätte ich jetzt keinen Hunger."
+     ],
+     [
+      "Wenn sie in Kiew geblieben wäre,",
+      "würde sie heute dort arbeiten."
+     ],
+     [
+      "Wenn wir das Auto nicht verkauft hätten,",
+      "könnten wir jetzt ans Meer fahren."
+     ],
+     [
+      "Wenn du gestern nicht so lange gefeiert hättest,",
+      "wärst du heute nicht so müde."
+     ]
+    ],
+    "say": [
+     "Wenn ich gefrühstückt hätte, hätte ich jetzt keinen Hunger.",
+     "Wenn sie in Kiew geblieben wäre, würde sie heute dort arbeiten.",
+     "Wenn wir das Auto nicht verkauft hätten, könnten wir jetzt ans Meer fahren.",
+     "Wenn du gestern nicht so lange gefeiert hättest, wärst du heute nicht so müde."
+    ]
+   },
+   "examples": [
+    "Wenn ich den Schlüssel mitgenommen hätte, müsste ich jetzt nicht warten.",
+    "Ohne den Deutschkurs hätte ich heute keine Arbeit.",
+    "Wenn er zum Arzt gegangen wäre, wäre er jetzt gesund."
+   ],
+   "checks": [
+    {
+     "show": "Wenn ich früher Deutsch gelernt hätte, ___ .",
+     "options": [
+      "hätte ich damals alles verstanden",
+      "würde ich jetzt alles verstehen",
+      "verstehe ich jetzt alles"
+     ],
+     "answer": "würde ich jetzt alles verstehen"
+    },
+    {
+     "show": "Wenn sie damals nicht krank gewesen wäre, wäre sie jetzt schon Ärztin.",
+     "options": [
+      "Sie ist jetzt krank.",
+      "Sie ist Ärztin.",
+      "Sie ist noch keine Ärztin."
+     ],
+     "answer": "Sie ist noch keine Ärztin."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Du hättest anrufen sollen.",
+      ""
+     ],
+     [
+      "Du hättest anrufen können.",
+      ""
+     ],
+     [
+      "Du hättest anrufen müssen.",
+      ""
+     ],
+     [
+      "Du hättest nicht anrufen dürfen.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Sie hätten den Notausgang nehmen sollen.",
+    "Wir hätten das Unglück vermeiden können.",
+    "Ich hätte auf dich hören sollen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Er hätte langsamer fahren sollen.",
+      "Er hätte langsamer gefahren sollen.",
+      "Er wäre langsamer fahren sollen."
+     ],
+     "answer": "Er hätte langsamer fahren sollen."
+    },
+    {
+     "show": "Du hättest den Brief nicht öffnen dürfen.",
+     "options": [
+      "Du hast ihn nicht geöffnet.",
+      "Du hast ihn geöffnet, und das war falsch.",
+      "Du musst ihn jetzt öffnen."
+     ],
+     "answer": "Du hast ihn geöffnet, und das war falsch."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Fast hätte ich den Zug verpasst.",
+      ""
+     ],
+     [
+      "Beinahe wäre das Glas runtergefallen.",
+      ""
+     ],
+     [
+      "Wir hätten uns fast verlaufen.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Beinahe hätte ich die beiden Schlüssel verwechselt.",
+    "Fast wäre ich im Kino eingeschlafen.",
+    "Es tut mir leid, das war meine Schuld."
+   ],
+   "checks": [
+    {
+     "show": "Beinahe hätte ich das Fenster offen gelassen.",
+     "options": [
+      "Das Fenster war dann zu.",
+      "Das Fenster war die ganze Nacht offen.",
+      "Jemand hat das Fenster kaputtgemacht."
+     ],
+     "answer": "Das Fenster war dann zu."
+    },
+    {
+     "options": [
+      "Das hätte nicht passieren dürfen.",
+      "Daran bist nur du schuld.",
+      "Das hätte jedem passieren können."
+     ],
+     "answer": "Das hätte jedem passieren können."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Wann und wo?",
+      "Der Unfall passierte am 3. März um 18 Uhr vor meinem Haus."
+     ],
+     [
+      "Was ist passiert?",
+      "Ein Radfahrer stürzte auf der nassen Straße."
+     ],
+     [
+      "Was war die Ursache?",
+      "Die Ursache war ein Loch in der Fahrbahn."
+     ],
+     [
+      "Was sind die Folgen?",
+      "Das Rad ist kaputt, und er hat sich am Knie verletzt."
+     ],
+     [
+      "Wer hat es gesehen?",
+      "Meine Nachbarin war dabei."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Kommen Sie bitte schnell, im dritten Stock brennt es!",
+    "Der Sturm hat das Dach der Garage zerstört.",
+    "Beim Sturz ist meine Brille kaputtgegangen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "die Nummer Ihrer Versicherung",
+      "den Grund für das Feuer",
+      "den genauen Ort"
+     ],
+     "answer": "den genauen Ort"
+    },
+    {
+     "options": [
+      "Hätte ich doch in der Garage geparkt!",
+      "Gegen acht Uhr fiel ein Baum auf mein Auto.",
+      "Beinahe wäre ich auch noch gestürzt."
+     ],
+     "answer": "Gegen acht Uhr fiel ein Baum auf mein Auto."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "mail",
+   "titleDe": "Brief an die Versicherung",
+   "de": "Betreff: Schaden in meiner Küche am 12. Oktober\n\nSehr geehrte Damen und Herren,\nich möchte Ihnen einen Schaden melden. Am 12. Oktober gegen 18 Uhr machte ich in meiner Küche Öl in einem Topf heiß. Dann bekam ich einen Anruf und ging ins Wohnzimmer, weil das Telefon dort steht. Als ich nach etwa fünf Minuten zurückkam, brannte das Öl. Meine Nachbarin, Frau Nair, hatte den Rauch bemerkt und kam sofort. Sie legte einen Deckel auf den Topf und machte den Herd aus. Die Feuerwehr mussten wir deshalb nicht rufen.\n\nDer Herd funktioniert nicht mehr, und die Wand dahinter ist schwarz. Auch einen Küchenschrank kann ich nicht mehr benutzen. Verletzte gab es zum Glück nicht. Ich weiß, dass ich nicht aus der Küche hätte gehen dürfen.\n\nVier Fotos finden Sie in dieser Mail. Ich habe noch nichts weggeworfen. Bitte schreiben Sie mir, ob ich schon einen neuen Herd kaufen darf.\n\nMit freundlichen Grüßen\nGerhard Schmitt",
+   "checks": [
+    {
+     "options": [
+      "Das Feuer war schnell aus.",
+      "Das Telefon war kaputt.",
+      "Es gab nur wenig Rauch."
+     ],
+     "answer": "Das Feuer war schnell aus."
+    },
+    {
+     "options": [
+      "Er hat einen Fehler gemacht.",
+      "Er hat sich verletzt.",
+      "Er hat alles richtig gemacht."
+     ],
+     "answer": "Er hat einen Fehler gemacht."
+    },
+    {
+     "options": [
+      "Darf er die Wand selbst reparieren?",
+      "Wohin soll er die Fotos schicken?",
+      "Darf er einen neuen Herd kaufen?"
+     ],
+     "answer": "Darf er einen neuen Herd kaufen?"
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Aus der Zeitung: Baum stürzt auf Wohnhaus",
+   "de": "Ein schwerer Sturm hat in der Nacht zum Donnerstag große Schäden verursacht. Gegen zwei Uhr begann es zu blitzen und zu donnern, danach hagelte es fast zwanzig Minuten lang. Am Rand der Altstadt stürzte ein alter Baum auf das Dach eines Hauses. Der Besitzer, ein Mann von 70 Jahren, hatte großes Glück. Er schläft normalerweise direkt unter dem Dach. „In dieser Nacht war es mir dort zu warm, deshalb lag ich unten auf dem Sofa“, erzählt er. „Sonst wäre ich jetzt vielleicht tot.“\n\nSeine Nachbarn sind wütend. Sie hatten schon im Frühling im Rathaus angerufen, weil der Baum krank aussah. „Man hätte sofort etwas tun müssen“, sagt eine Frau. Die Stadt sieht das anders: Ein Fachmann hatte den Baum im Mai geprüft und keine Gefahr gefunden. Niemand hätte wissen können, dass er innen schon ganz weich war. Die Feuerwehr war bis zum Morgen unterwegs.",
+   "checks": [
+    {
+     "options": [
+      "Er war in dieser Nacht nicht zu Hause.",
+      "Er hat in einem anderen Raum geschlafen.",
+      "Die Feuerwehr hat ihn gerettet."
+     ],
+     "answer": "Er hat in einem anderen Raum geschlafen."
+    },
+    {
+     "options": [
+      "Der Mann ist selbst schuld.",
+      "Die Stadt hat einen Fehler gemacht.",
+      "Niemand konnte etwas tun."
+     ],
+     "answer": "Die Stadt hat einen Fehler gemacht."
+    },
+    {
+     "show": "Vor dem Sturm hatte niemand den Baum kontrolliert.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Wenn ich das wusste, wäre ich nicht gekommen.",
+   "Wenn ich das gewusst hätte, wäre ich nicht gekommen."
+  ],
+  [
+   "Ich hätte gern gekommen.",
+   "Ich wäre gern gekommen."
+  ],
+  [
+   "Du hättest mich gefragt sollen.",
+   "Du hättest mich fragen sollen."
+  ],
+  [
+   "Du wärst früher gehen sollen.",
+   "Du hättest früher gehen sollen."
+  ],
+  [
+   "Wenn ich hätte Zeit gehabt, wäre ich gekommen.",
+   "Wenn ich Zeit gehabt hätte, wäre ich gekommen."
+  ],
+  [
+   "Ich würde dich gestern angerufen.",
+   "Ich hätte dich gestern angerufen."
+  ],
+  [
+   "Beinahe ich wäre gestürzt.",
+   "Beinahe wäre ich gestürzt."
+  ]
+ ],
+ "cloze": {
+  "text": "Lieber Sami,\nes tut mir so leid, dass ich gestern nicht auf deinem Fest war. Ich {0} so gern gekommen! Leider bin ich am Bahnhof in den falschen Zug eingestiegen. Wenn ich den Fahrplan genau gelesen {1}, {2} mir das nicht passiert. Als ich den Fehler bemerkte, {3} der Zug die Stadt schon verlassen. Ich weiß, ich {4} dir gleich schreiben sollen, aber mein Handy war leer. {5} hätte ich im Zug geweint. Zum Glück saß da eine nette Frau, die mir geholfen hat. Ohne sie {6} ich jetzt noch in Hannover! Darf ich dich am Freitag zum Essen einladen?\nLiebe Grüße\nNadia",
+  "gaps": [
+   [
+    [
+     "hätte",
+     "würde",
+     "wäre"
+    ],
+    "wäre"
+   ],
+   [
+    [
+     "hätte",
+     "hatte",
+     "habe"
+    ],
+    "hätte"
+   ],
+   [
+    [
+     "hätte",
+     "wäre",
+     "war"
+    ],
+    "wäre"
+   ],
+   [
+    [
+     "hatte",
+     "hätte",
+     "war"
+    ],
+    "hatte"
+   ],
+   [
+    [
+     "wäre",
+     "würde",
+     "hätte"
+    ],
+    "hätte"
+   ],
+   [
+    [
+     "Bereits",
+     "Bisher",
+     "Beinahe"
+    ],
+    "Beinahe"
+   ],
+   [
+    [
+     "war",
+     "wäre",
+     "hätte"
+    ],
+    "wäre"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 60,
+  "max": 90,
+  "starts": [
+   [
+    "Wenn ich als Kind mehr … hätte, …",
+    "Wenn ich als Kind mehr Sport gemacht hätte, wäre ich heute gesünder."
+   ],
+   [
+    "Hätte ich nur …!",
+    "Hätte ich nur früher mit dem Kurs angefangen!"
+   ],
+   [
+    "Ohne … hätte ich …",
+    "Ohne meine Freunde hätte ich keine Wohnung gefunden."
+   ],
+   [
+    "Einmal wäre ich beinahe …",
+    "Einmal wäre ich beinahe von der Leiter gefallen."
+   ],
+   [
+    "Ich hätte nicht … sollen.",
+    "Ich hätte nicht so viel Geld ausgeben sollen."
+   ]
+  ],
+  "model": "Liebe Olga,\nstell dir vor, was mir gestern passiert ist! Ich bin mit dem Rad zur Arbeit gefahren, obwohl die Straße nass war. In einer Kurve bin ich gestürzt. Ich hätte langsamer fahren sollen! Eine Frau hat sofort angehalten und mich zum Arzt gebracht. Ohne sie hätte ich lange auf der Straße gesessen, weil mein Handy kaputt war. Wenn ein Auto gekommen wäre, wäre es viel schlimmer gewesen. Hast du am Samstag Zeit? Dann können wir Kaffee trinken.\nLiebe Grüße\nMarta"
+ },
+ "words": [
+  [
+   "die Schuld",
+   "noun",
+   "Es war nicht deine Schuld.",
+   "",
+   ""
+  ],
+  [
+   "schuld",
+   "adjective",
+   "Wer ist schuld an dem Unfall?",
+   "",
+   "schuld sein an + Dativ"
+  ],
+  [
+   "schuldig",
+   "adjective",
+   "Der Mann war nicht schuldig.",
+   "",
+   ""
+  ],
+  [
+   "das Pech",
+   "noun",
+   "So ein Pech, der Bus ist weg!",
+   "",
+   ""
+  ],
+  [
+   "das Unglück",
+   "noun",
+   "Bei dem Unglück gab es keine Toten.",
+   "die Unglücke",
+   ""
+  ],
+  [
+   "die Katastrophe",
+   "noun",
+   "Das Fest war eine Katastrophe.",
+   "die Katastrophen",
+   ""
+  ],
+  [
+   "die Gefahr",
+   "noun",
+   "Hier besteht keine Gefahr.",
+   "die Gefahren",
+   ""
+  ],
+  [
+   "die Feuerwehr",
+   "noun",
+   "Die Feuerwehr war nach fünf Minuten da.",
+   "",
+   ""
+  ],
+  [
+   "der Brand",
+   "noun",
+   "Der Brand begann im Keller.",
+   "die Brände",
+   ""
+  ],
+  [
+   "brennen",
+   "verb",
+   "Das Licht brennt noch.",
+   "",
+   "brannte, hat gebrannt"
+  ],
+  [
+   "(sich) verbrennen",
+   "verb",
+   "Ich habe mir die Hand verbrannt.",
+   "",
+   "verbrannte, hat verbrannt"
+  ],
+  [
+   "retten",
+   "verb",
+   "Der Arzt hat ihr das Leben gerettet.",
+   "",
+   "hat gerettet"
+  ],
+  [
+   "der Notausgang",
+   "noun",
+   "Der Notausgang muss immer frei sein.",
+   "die Notausgänge",
+   ""
+  ],
+  [
+   "beinahe",
+   "adverb",
+   "Es war beinahe Mitternacht.",
+   "",
+   ""
+  ],
+  [
+   "sich irren",
+   "verb",
+   "Ich glaube, Sie irren sich.",
+   "",
+   "hat sich geirrt"
+  ],
+  [
+   "verwechseln",
+   "verb",
+   "Er verwechselt immer die Namen.",
+   "",
+   "hat verwechselt"
+  ],
+  [
+   "versäumen",
+   "verb",
+   "Versäumen Sie diesen Termin nicht!",
+   "",
+   "hat versäumt"
+  ],
+  [
+   "vermeiden",
+   "verb",
+   "Vermeiden Sie Stress.",
+   "",
+   "vermied, hat vermieden"
+  ],
+  [
+   "verursachen",
+   "verb",
+   "Der Regen verursachte große Schäden.",
+   "",
+   "hat verursacht"
+  ],
+  [
+   "die Ursache",
+   "noun",
+   "Die Polizei sucht noch die Ursache.",
+   "die Ursachen",
+   "Keine Ursache! = Bitte!"
+  ],
+  [
+   "die Folge",
+   "noun",
+   "Der Unfall hatte schlimme Folgen.",
+   "die Folgen",
+   ""
+  ],
+  [
+   "stürzen",
+   "verb",
+   "Er ist beim Skifahren gestürzt.",
+   "",
+   "ist gestürzt"
+  ],
+  [
+   "stoppen",
+   "verb",
+   "Die Polizei stoppte den Wagen.",
+   "",
+   "hat gestoppt"
+  ],
+  [
+   "kaputtmachen",
+   "verb",
+   "Wer hat das Spielzeug kaputtgemacht?",
+   "",
+   "macht kaputt, hat kaputtgemacht"
+  ],
+  [
+   "zerstören",
+   "verb",
+   "Das Feuer hat zwei Häuser zerstört.",
+   "",
+   "hat zerstört"
+  ],
+  [
+   "vergeblich",
+   "adjective",
+   "Wir haben vergeblich gewartet.",
+   "",
+   ""
+  ],
+  [
+   "das Gewissen",
+   "noun",
+   "Ich habe ein gutes Gewissen.",
+   "",
+   ""
+  ],
+  [
+   "der Blitz",
+   "noun",
+   "Der Blitz hat unseren Baum getroffen.",
+   "die Blitze",
+   ""
+  ],
+  [
+   "blitzen",
+   "verb",
+   "Es blitzt schon.",
+   "",
+   "es hat geblitzt"
+  ],
+  [
+   "der Donner",
+   "noun",
+   "Der Hund hat Angst vor dem Donner.",
+   "",
+   ""
+  ],
+  [
+   "donnern",
+   "verb",
+   "Es hat laut gedonnert.",
+   "",
+   "es hat gedonnert"
+  ],
+  [
+   "hageln",
+   "verb",
+   "Gestern hat es gehagelt.",
+   "",
+   "es hat gehagelt"
+  ],
+  [
+   "verraten",
+   "verb",
+   "Verrate mir bitte dein Geheimnis!",
+   "",
+   "verrät, verriet, hat verraten"
+  ],
+  [
+   "treten",
+   "verb",
+   "Au, du bist mir auf den Fuß getreten!",
+   "",
+   "tritt, trat, ist / hat getreten"
+  ],
+  [
+   "(sich) stoßen",
+   "verb",
+   "Ich habe mich am Tisch gestoßen.",
+   "",
+   "stößt, stieß, hat gestoßen"
+  ],
+  [
+   "brechen",
+   "verb",
+   "Das Eis kann brechen.",
+   "",
+   "bricht, brach, ist / hat gebrochen"
+  ],
+  [
+   "tödlich",
+   "adjective",
+   "Dieser Fehler war fast tödlich.",
+   "",
+   ""
+  ],
+  [
+   "schlagen",
+   "verb",
+   "Man darf Kinder nicht schlagen.",
+   "",
+   "schlägt, schlug, hat geschlagen"
+  ],
+  [
+   "schaden",
+   "verb",
+   "Rauchen schadet der Gesundheit.",
+   "",
+   "+ Dativ; hat geschadet"
+  ],
+  [
+   "vorsichtshalber",
+   "adverb",
+   "Nimm vorsichtshalber einen Schirm mit.",
+   "",
+   ""
+  ]
+ ],
+ "also": {
+  "4": [
+   "wäret"
+  ],
+  "12": [
+   "Wenn ich besser aufgepasst hätte, wäre ich nicht gestürzt",
+   "Wenn ich aufgepasst hätte, dann wäre ich nicht gestürzt"
+  ],
+  "13": [
+   "Wenn er einen Helm getragen hätte, hätte er sich nicht verletzt"
+  ],
+  "14": [
+   "Hätte ich den Arzt nur gefragt"
+  ],
+  "15": [
+   "Wenn ich zu Hause doch geblieben wäre"
+  ],
+  "21": [
+   "Ihr hättet nicht die Tür offen lassen dürfen"
+  ],
+  "29": [
+   "Wegen des starken Sturmes fuhren keine Züge",
+   "Wegen des Sturms fuhren keine Züge"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Ich hätte den Schlüssel mitgenommen.",
+   [
+    "Er hat den Schlüssel nicht mitgenommen.",
+    "Er hatte den Schlüssel in der Tasche.",
+    "Er nimmt den Schlüssel morgen mit."
+   ],
+   "Er hat den Schlüssel nicht mitgenommen."
+  ],
+  [
+   "choice",
+   [
+    "Wir hätten dich gern eingeladen.",
+    "Wir hatten dich auch eingeladen.",
+    "Wir haben dich doch eingeladen."
+   ],
+   "Wir hätten dich gern eingeladen."
+  ],
+  [
+   "match",
+   [
+    [
+     "Er hat geholfen.",
+     "Er hätte geholfen."
+    ],
+    [
+     "Er ist gekommen.",
+     "Er wäre gekommen."
+    ],
+    [
+     "Er rief an.",
+     "Er hätte angerufen."
+    ],
+    [
+     "Er ging weg.",
+     "Er wäre weggegangen."
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Mit dem Taxi ___ ihr pünktlich angekommen.",
+   "wärt"
+  ],
+  [
+   "gap",
+   "Allein ___ wir das nie geschafft.",
+   "hätten"
+  ],
+  [
+   "gap",
+   "Mit mehr Zeit hätten wir diesen Fehler ___ . (vermeiden)",
+   "vermieden"
+  ],
+  [
+   "hear",
+   "Wir wären gern länger geblieben.",
+   [
+    "Sie sind lange geblieben.",
+    "Sie bleiben noch ein bisschen.",
+    "Sie sind früher gegangen."
+   ],
+   "Sie sind früher gegangen."
+  ],
+  [
+   "choice",
+   [
+    "Wenn du mich gefragt hättest, ich hätte dir geholfen.",
+    "Wenn du mich gefragt hättest, hätte ich dir geholfen.",
+    "Wenn du hättest mich gefragt, hätte ich dir geholfen."
+   ],
+   "Wenn du mich gefragt hättest, hätte ich dir geholfen."
+  ],
+  [
+   "gap",
+   "Wenn ich das früher gewusst ___ , wäre ich nicht losgefahren.",
+   "hätte"
+  ],
+  [
+   "choice",
+   [
+    "Wenn er früher aufgestanden hätte, hätte er den Zug bekommen.",
+    "Wenn er früher aufgestanden wäre, hätte er den Zug bekommen.",
+    "Wenn er früher aufgestanden war, hätte er den Zug bekommen."
+   ],
+   "Wenn er früher aufgestanden wäre, hätte er den Zug bekommen."
+  ],
+  [
+   "order",
+   "Wenn wir dich gesehen hätten, hätten wir gewartet"
+  ],
+  [
+   "rewrite",
+   "Ich habe nicht aufgepasst. Deshalb bin ich gestürzt. Wenn ich …",
+   "Wenn ich aufgepasst hätte, wäre ich nicht gestürzt."
+  ],
+  [
+   "rewrite",
+   "Er hatte keinen Helm. Deshalb hat er sich verletzt. Wenn er …",
+   "Wenn er einen Helm gehabt hätte, hätte er sich nicht verletzt."
+  ],
+  [
+   "rewrite",
+   "Ich habe den Arzt nicht gefragt. (nur) Hätte …",
+   "Hätte ich nur den Arzt gefragt!"
+  ],
+  [
+   "rewrite",
+   "Ich bin nicht zu Hause geblieben. (doch) Wenn …",
+   "Wenn ich doch zu Hause geblieben wäre!"
+  ],
+  [
+   "gap",
+   "Wenn du die Tabletten genommen hättest, ___ du jetzt wieder gesund.",
+   "wärst"
+  ],
+  [
+   "choice",
+   [
+    "Wenn er damals umgezogen wäre, hätte er eine Wohnung gefunden.",
+    "Wenn er damals gefragt hätte, hätte ich ihm geholfen.",
+    "Wenn er damals umgezogen wäre, hätte er heute eine große Wohnung."
+   ],
+   "Wenn er damals umgezogen wäre, hätte er heute eine große Wohnung."
+  ],
+  [
+   "listen",
+   "Sie hätten sofort die Feuerwehr rufen sollen.",
+   "Sie hätten sofort die Feuerwehr rufen ___ .",
+   "sollen"
+  ],
+  [
+   "choice",
+   [
+    "Du hättest mir das sagen müssen.",
+    "Du hättest mir das gesagt müssen.",
+    "Du wärst mir das sagen müssen."
+   ],
+   "Du hättest mir das sagen müssen."
+  ],
+  [
+   "rewrite",
+   "Du hast den Chef nicht informiert. Das war falsch. (sollen) Du …",
+   "Du hättest den Chef informieren sollen."
+  ],
+  [
+   "rewrite",
+   "Ihr habt die Tür offen gelassen. Das war falsch. (dürfen) Ihr …",
+   "Ihr hättet die Tür nicht offen lassen dürfen."
+  ],
+  [
+   "hear",
+   "Beinahe hätte ich das falsche Medikament genommen.",
+   [
+    "Er hat das falsche Medikament genommen.",
+    "Es ist nichts passiert.",
+    "Er hat kein Medikament gefunden."
+   ],
+   "Es ist nichts passiert."
+  ],
+  [
+   "gap",
+   "Fast ___ ich in den falschen Bus eingestiegen.",
+   "wäre"
+  ],
+  [
+   "match",
+   [
+    [
+     "der Notausgang",
+     "Dort kommt man bei Gefahr raus."
+    ],
+    [
+     "die Ursache",
+     "Sie ist der Grund für ein Unglück."
+    ],
+    [
+     "die Folge",
+     "Sie kommt nach dem Unglück."
+    ],
+    [
+     "das Pech",
+     "Das hat man, wenn man kein Glück hat."
+    ]
+   ]
+  ],
+  [
+   "hear",
+   "Hier ist Nadia Becker, Gartenstraße 8. In unserem Keller brennt es! Die meisten Leute sind schon draußen vor dem Haus. Nur Herr Lang aus dem ersten Stock ist noch in seiner Wohnung. Er kann nicht gut laufen. Verletzte gibt es bisher nicht.",
+   [
+    "Herr Lang",
+    "Frau Becker",
+    "ein Verletzter"
+   ],
+   "Herr Lang"
+  ],
+  [
+   "hear",
+   "Eigentlich wollte ich gestern mit dem Auto nach Bonn fahren. Aber Marek hat mich angerufen und gewarnt. Also habe ich den Zug genommen. Mit dem Auto hätte ich drei Stunden im Stau gestanden!",
+   [
+    "Er stand drei Stunden im Stau.",
+    "Er ist zu Hause geblieben.",
+    "Er ist mit dem Zug gefahren."
+   ],
+   "Er ist mit dem Zug gefahren."
+  ],
+  [
+   "gap",
+   "Als die Polizei kam, ___ der Dieb schon weggelaufen.",
+   "war"
+  ],
+  [
+   "gap",
+   "Wenn ich jetzt zu Hause ___ , würde ich schlafen.",
+   "wäre"
+  ],
+  [
+   "rewrite",
+   "Weil der Sturm so stark war, fuhren keine Züge. Wegen …",
+   "Wegen des starken Sturms fuhren keine Züge."
+  ],
+  [
+   "order",
+   "Er ging weg, ohne uns zu helfen"
+  ],
+  [
+   "speak",
+   "Ohne deine Hilfe hätte ich das nicht geschafft."
+  ],
+  [
+   "speak",
+   "Ich hätte dich fragen sollen."
+  ]
+ ]
+}
