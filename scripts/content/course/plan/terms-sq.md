@@ -63,7 +63,7 @@ Give the German term in brackets the first time a lesson uses it. After that the
 - Perfekt = e kryera (Perfekt); past tense in general = koha e shkuar; auxiliary = folja ndihmëse
 - participle (Partizip) = pjesorja; regular / irregular verb = folje e rregullt / e parregullt; housework = punët e shtëpisë
 - genitive (Genitiv) = rasa gjinore; Fundbüro = zyra e sendeve të humbura; WG = banesë e përbashkët; Mitbewohner = shok banese; Flohmarkt = treg pleshtash
-- indirect / direct question = pyetje e tërthortë / e drejtpërdrejtë; question mark = pikëpyetje; full stop = pikë; Umlaut = dy pika
+- indirect / direct question = pyetje e tërthortë / e drejtpërdrejtë; question mark = pikëpyetje; full stop = pikë; Umlaut = umlauti (first use in a lesson: "umlauti (dy pikat mbi shkronjë)"), never "dy pikat" alone
 - Azubi/Ausbildung = nxënësi i formimit profesional / formim profesional; Berufsschule = shkollë profesionale; Abschluss = diplomë
 - Amt = zyrë (shtetërore); Rathaus = bashki; Ausländerbehörde = zyra për të huajt; Aufenthaltstitel = leje qëndrimi; sich anmelden = regjistroj adresën; Meldebescheinigung = vërtetim vendbanimi; Antrag = kërkesë; Unterlagen = dokumente; Frist = afat; Gebühr = tarifë
 - simple past (Präteritum) = e shkuara e thjeshtë; school subject = lëndë; school mark = notë; head teacher = drejtor shkolle
@@ -81,3 +81,10 @@ Give the German term in brackets the first time a lesson uses it. After that the
 - flat: Kaltmiete = qiraja pa shpenzime shtesë; Warmmiete = qiraja me shpenzime shtesë; Nebenkosten = shpenzimet shtesë; Kaution = depozita; Besichtigung = vizita në banesë; Hausmeister = kujdestari i pallatit; Anzeige = njoftimi; Aushang = lajmërimi; Hausordnung = rregullorja e shtëpisë; einziehen / umziehen = hyj (në banesë të re) / shpërngulem
 - comparative (Komparativ) = shkalla krahasore, shkurt krahasorja; superlative (Superlativ) = shkalla sipërore, shkurt sipërorja (a2-05)
 - genitive (Genitiv) = rasa gjinore; indirect question = pyetje e tërthortë; future = e ardhmja (a2-09)
+- Umlaut = umlauti; first use in a lesson "umlaut (dy pika mbi shkronjë)", never only "dy pika" (= colon)
+- Flohmarkt = treg i gjërave të përdorura (not treg pleshtash); Umleitung = devijim (not rrugë anësore); Vorspeise = paragjellë; Comics = komikse
+- sollte (advice) = do të ishte mirë të …; müssen = duhet; möchte / will of another person = dëshiron të … (not do të …, that is the future)
+- stress (Betonung) = theksi bie te …, shqiptohet pa theks (not "pjesa e fortë"); verb of the main clause after a wenn/weil part = folja e fjalisë kryesore (not folja kryesore)
+- numerals: tri with feminine nouns (ditë, javë, gradë, fjali), tre with masculine nouns (hapa, vjet, muaj)
+- German example, word card or speaking task with du or a du-imperative = ti ("Të lutem, prit!"), never "Ju lutem, prisni"; bitte to a du person = të lutem
+- bis + deadline = më së voni (më së voni të premten); erst um zehn = jo para orës dhjetë; schmutzig = i papastër; Olehu / Jonasi as subject, Elif without ending; Email with ending = emaili, emaile
