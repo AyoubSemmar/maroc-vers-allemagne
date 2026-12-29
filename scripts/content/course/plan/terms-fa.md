@@ -67,6 +67,7 @@ Give the German term in brackets the first time a lesson uses it. After that use
 | Station (review lesson); Techniker (A2) | ایستگاه 1; تکنسین | |
 | Kita; Erzieherin; Elternabend; Klassenlehrerin; Sekretariat; Stundenplan; Zeugnis; Sprechstunde; Abschnitt (A2) | مهدکودک; مربی; جلسهٔ اولیا; معلم کلاس; دفتر مدرسه; برنامهٔ هفتگی; کارنامه; ساعت ملاقات; برگهٔ جداشدنی | |
 | alle zwei Wochen; jeder; einige; manche; beide (A2) | هر دو هفته یک بار; هر; چند، چند تا; بعضی; هر دو | |
+| Vorschlag; verabredet sein; klappen; verschieben; stattfinden; Ausstellung (A2) | پیشنهاد; قرار داشتن (با کسی); جور شدن; عقب انداختن، جابه‌جا کردن; برگزار شدن; نمایشگاه | |
 
 ## Writing
 
