@@ -1,0 +1,708 @@
+{
+ "title": "Di dokter dan di apotek — Beim Arzt und in der Apotheke",
+ "intro": "Anda sakit, dan sekarang Anda harus menelepon tempat praktik, menjelaskan di mana yang sakit, dan memahami apa yang dikatakan dokter. Dalam pelajaran ini Anda belajar kata-kata untuk bagian tubuh dan keluhan, serta dua hal tata bahasa yang Anda perlukan: saran dengan **sollte**, dan **mir** dalam kalimat seperti Ich wasche mir die Hände. Anda juga belajar siapa yang harus dihubungi kalau tempat praktik tutup.",
+ "goals": [
+  "mengatakan apa keluhan Anda: **Mir ist schlecht. Ich habe seit drei Tagen Husten.**",
+  "memahami dan memberi saran: **Sie sollten sich ausruhen.**",
+  "mengatakan apa yang sudah terjadi: **Ich habe mir den Arm gebrochen.**",
+  "membuat janji temu dan membeli obat",
+  "tahu kapan harus menelepon 112 dan kapan 116 117"
+ ],
+ "dialogue": {
+  "scene": "Diego merasa tidak enak badan. Ia di dokter, Bu Dr. Wolf. Dengarkan dulu dan jawab pertanyaannya. Lalu baca teksnya dan cari saran-sarannya.",
+  "lines": [
+   "Selamat siang, Pak Rojas. Apa keluhan Anda?",
+   "Sudah tiga hari saya batuk dan tenggorokan saya sakit.",
+   "Apakah Anda juga demam?",
+   "Ya, tadi malam 38,5.",
+   "Coba buka mulutnya. – Ya, tenggorokannya merah sekali. Sekarang tarik napas dalam-dalam.",
+   "Apakah ini flu?",
+   "Bukan, hanya pilek berat. Anda sebaiknya beristirahat dan banyak minum.",
+   "Apakah besok saya bisa bekerja di dapur lagi?",
+   "Tidak, sama sekali tidak. Anda saya beri surat keterangan sakit sampai Jumat. Dan saya tuliskan resep obat untuk batuknya.",
+   "Terima kasih banyak. Apakah saya harus datang lagi?",
+   "Hanya kalau tidak membaik. Semoga lekas sembuh!"
+  ],
+  "checks": [
+   [
+    "Apa penyakit Diego?",
+    "„Nein, nur eine starke Erkältung.“",
+    "Ia menanyakan itu, dan dokternya bilang bukan.",
+    "Ia berbicara tentang tenggorokannya, bukan lambungnya."
+   ],
+   [
+    "Apa yang sebaiknya Diego lakukan?",
+    "„Sie sollten sich ausruhen und viel trinken.“",
+    "Dokter berkata: auf keinen Fall.",
+    "Dokter tidak mengatakan itu."
+   ],
+   [
+    "Kapan Diego harus datang lagi?",
+    "Ini kata-kata terakhir dokter. Kalau ia membaik, ia tidak perlu datang.",
+    "Jumat adalah akhir surat keterangan sakitnya.",
+    "Tidak ada yang mengatakan itu."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Was fehlt Ihnen? Katakan apa keluhannya",
+   "text": "Dokter bertanya: **Was fehlt Ihnen?** atau **Was kann ich für Sie tun?** Ada empat pola untuk jawabannya.\n\n1. **Mir tut** … **weh**: Mir tut der Hals weh. Jamak: Mir **tun** die Ohren weh.\n2. **Ich habe** + kata + **-schmerzen**: Ich habe Rückenschmerzen. Di sini kata itu tanpa artikel. Juga: Ich habe Husten, Schnupfen, Fieber.\n3. **Mir ist** schlecht. Mir ist schwindlig. Orangnya ada dalam datif. **Mir ist schlecht** artinya ada yang tidak beres dengan perut Anda, Anda mual. Mir **geht es** schlecht lebih umum: saya tidak sehat.\n4. **Ich bin** erkältet. Ich bin allergisch **gegen** Nüsse.\n\nTambahkan sudah berapa lama, dengan **seit** dan bentuk sekarang: Ich **habe** seit drei Tagen Husten.\n\n**Dengarkan h dan ch.** Di awal kata h terdengar seperti embusan napas: **H**als, **h**usten. Sesudah vokal biasanya tidak diucapkan, dan vokalnya panjang: Za**h**n, O**h**r. ch terdengar berat dalam Bau**ch** dan ringan dalam schle**ch**t.",
+   "head": [
+    "bagian tubuh",
+    "dengan wehtun",
+    "dengan haben"
+   ],
+   "tableCells": [
+    [
+     "(tenggorokan, leher)",
+     "(punggung)",
+     "(lambung)",
+     "(telinga)",
+     "(gigi)",
+     "(kepala)"
+    ]
+   ],
+   "examples": [
+    "Sejak kemarin saya sakit perut.",
+    "Sejak tadi pagi saya pusing.",
+    "Di sini sakit kalau saya bernapas.",
+    "Saya pilek berat."
+   ],
+   "checks": [
+    [
+     "Kalimat mana yang benar?",
+     "Jamak: tun. Dan orangnya dalam datif.",
+     "die Augen berbentuk jamak, jadi kata kerjanya tun.",
+     "Matanya adalah subjek, dan orangnya dalam datif: mir."
+    ],
+    [
+     "Tiga hari yang lalu Anda mulai demam dan sekarang masih demam. Apa yang Anda katakan?",
+     "seit + bentuk sekarang: sampai sekarang masih begitu.",
+     "Ini artinya demamnya sudah lewat.",
+     "Untuk waktu sampai sekarang Anda perlu seit."
+    ],
+    [
+     "Dengarkan. Apa masalahnya?",
+     "„Seit heute Nacht tut mir ein Zahn weh.“ h dalam Zahn tidak diucapkan.",
+     "Yang Anda dengar Zahn, bukan Bauch.",
+     "Orang itu tidak berkata apa-apa tentang batuk."
+    ]
+   ]
+  },
+  {
+   "title": "Sie sollten: saran yang baik",
+   "text": "Untuk saran, bahasa Jerman memakai **sollte** dan infinitif di akhir: Sie **sollten** zum Arzt **gehen**. Menurut Anda itu ide yang baik, tetapi orang lain yang memutuskan.\n\nAkhirannya sama seperti yang Anda kenal dari konnte dan wollte: ich sollte, du solltest, er sollte. Dalam kalimat lain bentuk yang sama bisa berarti lampau (Gestern sollte ich arbeiten). Tetapi kalau Anda berbicara tentang **sekarang atau nanti**, sollte adalah saran (sebaiknya).\n\nBandingkan dengan **soll**:\n• Du **solltest** mehr schlafen. Itu saran saya.\n• Ich **soll** mehr schlafen. Ada yang menyuruh saya, misalnya dokter.\n\n**nicht** menjadikannya saran untuk tidak melakukan sesuatu: Sie sollten heute **nicht** arbeiten. **unbedingt** membuatnya lebih kuat: Du solltest **unbedingt** zum Arzt gehen!\n\nKalau teman bertanya **Was soll ich machen?**, jawablah dengan du solltest. Itu ramah, dan bukan perintah.",
+   "head": [
+    "orang",
+    "sollte",
+    "contoh"
+   ],
+   "examples": [
+    "Kamu sebaiknya banyak minum teh.",
+    "Anda sebaiknya tidak menyetir hari ini.",
+    "Dia sebaiknya benar-benar berbicara dengan dokter.",
+    "Sebaiknya saya minum apa untuk batuk?"
+   ],
+   "checks": [
+    [
+     "Teman Anda pilek. Saran mana yang benar?",
+     "solltest di posisi 2, bleiben di akhir.",
+     "Infinitif ada di akhir.",
+     "Sesudah sollte tidak ada zu."
+    ],
+    [
+     "Bentuk mana yang cocok?",
+     "ihr memakai -t: ihr solltet.",
+     "sollten milik wir, sie, dan Sie.",
+     "solltest milik du."
+    ]
+   ]
+  },
+  {
+   "title": "Ruhen Sie sich aus! Menyuruh seseorang melakukan sesuatu",
+   "text": "Dokter sering memakai Imperativ (kalimat perintah). Anda sudah mengenal tiga bentuknya: Trink! Trinkt! Trinken Sie! Sekarang tambahkan kata kerja dengan **sich** (kata kerja refleksif).\n\nKata kecil itu mengikuti orangnya: du → **dich**, ihr → **euch**, Sie → **sich**. Letaknya langsung sesudah kata kerja. Dengan Sie letaknya sesudah Sie: Ruhen **Sie sich** aus!\n\n**nicht** ada di depan bagian kata kerja yang di akhir: Steh **nicht** auf! Kalau tidak ada bagian seperti itu, nicht sering di paling akhir: Rauchen Sie **nicht**!\n\nSeberapa keras sebuah kalimat? Dari yang keras ke yang lembut:\n\n1. Sie **müssen** im Bett bleiben. Tidak ada pilihan.\n2. **Bleiben Sie** im Bett! Petunjuk yang tegas.\n3. Sie **sollten** im Bett bleiben. Saran yang baik.\n4. Sie **könnten** einen Tee trinken. Hanya usul.\n\nKepada rekan kerja atau tetangga, nomor 3 atau 4 paling enak didengar. Imperativ dengan **bitte** juga boleh.",
+   "head": [
+    "kata kerja",
+    "du",
+    "ihr",
+    "Sie"
+   ],
+   "tableCells": [
+    [
+     "(beristirahat)",
+     "(duduk)",
+     "(membasuh diri)",
+     "(tetap di tempat tidur)",
+     "(jangan bangun)"
+    ]
+   ],
+   "examples": [
+    "Silakan duduk dan buka mulut Anda.",
+    "Istirahatlah dan minum banyak air!",
+    "Anak-anak, mandi dulu ya!",
+    "Jangan menyetir hari ini!"
+   ],
+   "checks": [
+    [
+     "Taksi untuk Bu Klein sudah menunggu. Apa yang Anda katakan kepadanya?",
+     "kata kerja, lalu Sie, lalu sich.",
+     "sich ada sesudah Sie, bukan sebelumnya.",
+     "dich milik du. Dengan Sie bentuknya sich."
+    ],
+    [
+     "Kalimat mana yang paling lembut?",
+     "könnten hanya sebuah usul.",
+     "müssen tidak memberi pilihan.",
+     "Imperativ adalah petunjuk yang tegas."
+    ]
+   ]
+  },
+  {
+   "title": "Ich wasche mir die Hände: mir atau mich?",
+   "text": "Anda sudah mengenal Ich wasche **mich**. Sekarang Anda menyebut bagian mana: Ich wasche **mir die Hände**.\n\nMengapa mich berubah menjadi mir? Kalimatnya sekarang punya benda dalam akusatif: die Hände. Untuk orangnya tinggal datif, seperti dalam Ich gebe **dir das Buch**. Jadi tanyakan: **Apakah ada benda lain dalam akusatif?**\n\n• tidak → **mich, dich**: Ich kämme mich.\n• ya → **mir, dir**: Ich kämme mir **die Haare**.\n\nHanya **ich** dan **du** yang menunjukkan perbedaan itu. sich, uns, dan euch bentuknya sama dalam kedua kasus.\n\nSekarang lihat artikelnya: bahasa Jerman biasanya bilang **die** Hände, bukan „meine Hände“. Kata mir sudah menunjukkan tangan siapa.\n\nIni berlaku untuk seluruh kegiatan pagi: Ich putze mir die Zähne. Ich ziehe mir **eine Jacke** an. Dalam pertanyaan: Hast **du dir** die Hände gewaschen?",
+   "head": [
+    "orang",
+    "tanpa benda",
+    "dengan benda"
+   ],
+   "examples": [
+    "Saya menggosok gigi sesudah makan.",
+    "Pakailah kaus kaki yang hangat!",
+    "Sofia sedang keramas.",
+    "Apakah kalian sudah cuci tangan?"
+   ],
+   "checks": [
+    [
+     "Kata mana yang cocok?",
+     "Ada benda dalam akusatif (die Haare), jadi: mir.",
+     "die Haare sudah menjadi akusatif. Orangnya dalam datif.",
+     "sich milik er, sie, dan Sie."
+    ],
+    [
+     "Kalimat mana yang benar?",
+     "Tidak ada benda lain dalam akusatif: dich.",
+     "warm bukan benda. Tanpa benda Anda perlu dich.",
+     "sich bukan untuk du."
+    ]
+   ],
+   "note": "Dalam bahasa Indonesia cukup “saya cuci tangan”. Dalam bahasa Jerman orangnya disebut juga, dan bagian tubuhnya memakai artikel, bukan meine: Ich wasche **mir die** Hände."
+  },
+  {
+   "title": "Was ist passiert? Setelah kecelakaan",
+   "text": "Setelah kecelakaan orang bertanya: **Was ist passiert?** Anda menjawab dalam Perfekt. Aturan mir dan mich sama.\n\n• Ich habe **mich** verletzt. Tidak ada benda lain.\n• Ich habe **mir den Arm** gebrochen. Lengan adalah bendanya.\n• Ich habe **mich** geschnitten. Kalau Anda menyebut jari dengan **in den**, keduanya terdengar: mich atau mir in den Finger geschnitten.\n\n• Ich habe **mir** wehgetan. **wehtun** selalu diikuti datif, juga tanpa benda lain.\n\nSemua kata kerja dengan sich ini memakai **haben**. Hanya fallen yang memakai sein: Ich **bin** auf der Treppe gefallen.\n\nCeritakan dalam tiga kalimat: **di mana** Anda waktu itu, **apa** yang terjadi, **apa** yang sakit sekarang. Ich war in der Küche. Ich habe mich geschnitten. Die Hand tut sehr weh.\n\nApakah terjadi di tempat kerja atau dalam perjalanan ke tempat kerja? Beri tahu dokter dan atasan pada hari yang sama. Maka asuransi kecelakaan dari perusahaan (**Berufsgenossenschaft**) yang membayar, bukan asuransi kesehatan Anda. Kalau Anda tidak bisa lanjut bekerja, Anda harus ke dokter khusus kecelakaan kerja, **Durchgangsarzt**.",
+   "head": [
+    "kata kerja",
+    "apa yang terjadi"
+   ],
+   "tableCells": [
+    [
+     "(terluka)",
+     "(teriris)",
+     "(patah lengan)",
+     "(menyakiti diri, kesakitan)",
+     "(jatuh)"
+    ]
+   ],
+   "examples": [
+    "Diego teriris di tempat kerja.",
+    "Kaki saya patah.",
+    "Ia jatuh di tangga dan terluka.",
+    "Apakah kamu terluka?"
+   ],
+   "checks": [
+    [
+     "Kalimat mana yang benar?",
+     "Ada benda dalam akusatif (den Fuß), jadi mir. Dan haben.",
+     "den Fuß adalah akusatif, jadi orangnya mir.",
+     "Kata kerja dengan sich memakai haben."
+    ],
+    [
+     "Dengarkan. Apa yang terjadi pada Oleh?",
+     "„Ich bin auf der Straße gefallen.“",
+     "Tidak ada yang berbicara tentang pisau.",
+     "Ia sedang berjalan kaki."
+    ]
+   ]
+  },
+  {
+   "title": "Berobat ke dokter",
+   "text": "Untuk sebagian besar masalah, orang pergi dulu ke **Hausarzt**, dokter keluarga. Anda bisa memilih sendiri tempat praktiknya. Untuk gigi Anda menelepon dokter gigi langsung.\n\n1. **Telepon dan buat janji temu.** Katakan kalau Anda pasien baru dan kalau mendesak (**dringend**). Mereka mungkin bertanya asuransi Anda apa: **gesetzlich** (asuransi negara, seperti kebanyakan orang) atau **privat** (swasta).\n2. **Bawa kartu Anda.** **Versichertenkarte** adalah kartu dari asuransi kesehatan Anda. Nama lainnya Gesundheitskarte.\n3. **Dokter memeriksa Anda**: untersuchen, die **Untersuchung**.\n4. **Anda mendapat yang Anda perlukan:** **Rezept** (resep) untuk apotek, **Krankmeldung** (surat keterangan sakit) untuk tempat kerja, atau **Überweisung** (surat rujukan) ke **Facharzt**, yaitu dokter spesialis, misalnya telinga atau kulit.\n\nHati-hati, dua kata punya arti kedua: Rezept juga bisa resep masakan, Überweisung juga bisa pengiriman uang.\n\nRezept biasanya elektronik, dan apotek membacanya dengan kartu Anda. Kalau Anda tidak bisa datang, batalkan janji temu lebih awal.",
+   "head": [
+    "tempat praktik",
+    "Anda"
+   ],
+   "tableCells": [
+    [
+     "(Apakah Anda sudah pernah ke sini?)",
+     "(Apakah mendesak?)",
+     "(Asuransi Anda apa?)",
+     "(Hari ini jam sebelas bisa?)",
+     "(Tolong bawa kartu asuransi Anda.)"
+    ],
+    [
+     "(Belum, saya baru.)",
+     "(Ya, saya demam tinggi.)",
+     "(Asuransi negara.)",
+     "(Ya, bisa. Apa yang harus saya bawa?)",
+     "(Ya, akan saya bawa. Terima kasih banyak!)"
+    ]
+   ],
+   "examples": [
+    "Apakah ini pertama kalinya Anda ke tempat praktik kami?",
+    "Dokter meresepkan tablet untuk saya.",
+    "Saya perlu surat rujukan ke dokter spesialis.",
+    "Pemeriksaannya hanya sepuluh menit."
+   ],
+   "checks": [
+    [
+     "Dokter keluarga tidak bisa mengatakan apa masalah telinga Anda. Apa yang Anda dapat untuk dokter berikutnya?",
+     "Surat itu mengirim Anda ke Facharzt.",
+     "Resep Anda bawa ke apotek.",
+     "Ini untuk tempat kerja Anda."
+    ],
+    [
+     "Petugas praktik bertanya: “Ist es dringend?” Jawaban mana yang cocok?",
+     "dringend = Anda tidak bisa menunggu. Sakit yang hebat adalah alasan yang kuat.",
+     "Ini menjawab pertanyaan lain: Waren Sie schon einmal bei uns?",
+     "Pertanyaannya bukan tentang kartu."
+    ]
+   ]
+  },
+  {
+   "title": "Di apotek",
+   "text": "Obat Anda dapatkan di **Apotheke**. Untuk beberapa obat Anda perlu Rezept, untuk yang lain tidak, misalnya banyak obat untuk pilek. Petugasnya juga memberi saran: **beraten**.\n\nMintalah sesuatu **gegen** (untuk melawan) keluhannya: Haben Sie ein Mittel **gegen** Schnupfen? gegen diikuti akusatif: gegen **den** Husten.\n\nLalu Anda harus memahami tiga hal:\n\n• **Berapa kali?** einmal, zweimal, dreimal **täglich** = sehari.\n• **Kapan?** **vor dem** Essen, **nach dem** Essen, **vor dem** Schlafen.\n• **Berapa lama?** nicht länger als fünf Tage.\n\nUntuk **Salbe** (salep) Anda mendengar: zweimal täglich auf den Arm.\n\nSampaikan hal penting tentang Anda: Ich bin **schwanger**. Ich bin allergisch gegen … Ich nehme noch andere Medikamente. Kalau Anda tidak paham, ulangi sebagai pertanyaan: Also dreimal täglich nach dem Essen?",
+   "head": [
+    "apotek",
+    "Anda"
+   ],
+   "tableCells": [
+    [
+     "(Selamat siang, bisa saya bantu?)",
+     "(Ya. Obat ini manjur.)",
+     "(Tiga kali sehari sesudah makan.)",
+     "(Tidak, obat ini membuat mengantuk.)",
+     "(7,80 euro. Semoga lekas sembuh!)"
+    ],
+    [
+     "(Apakah ada obat untuk pilek?)",
+     "(Berapa kali harus saya minum?)",
+     "(Sesudah itu boleh menyetir?)",
+     "(Baik. Berapa harganya?)",
+     "(Terima kasih. Sampai jumpa!)"
+    ]
+   ],
+   "examples": [
+    "Apakah Anda punya obat untuk sakit tenggorokan?",
+    "Minum tabletnya tiga kali sehari sesudah makan.",
+    "Oleskan sedikit salep di punggung pada malam hari.",
+    "Apakah saya perlu resep untuk obat ini?"
+   ],
+   "checks": [
+    [
+     "Dengarkan. Kapan tabletnya diminum?",
+     "„… immer vor dem Essen.“",
+     "Yang Anda dengar vor, bukan nach.",
+     "Orang itu berbicara tentang waktu makan."
+    ],
+    [
+     "Pertanyaan mana yang benar?",
+     "gegen + akusatif: den Husten.",
+     "Untuk sesuatu yang bekerja melawan penyakit Anda perlu gegen.",
+     "gegen diikuti akusatif, bukan datif."
+    ]
+   ]
+  },
+  {
+   "title": "112 atau 116 117?",
+   "text": "Di Jerman Anda sebaiknya hafal dua nomor. Kedua panggilan itu gratis, dan kedua nomor aktif siang dan malam.\n\n**112** adalah nomor darurat untuk **bahaya yang mengancam nyawa**: seseorang tidak bisa bernapas, tidak bisa dibangunkan, sakit dada yang sangat hebat, atau ada kecelakaan parah. Maka **Krankenwagen** (ambulans) datang. Katakan di mana Anda, apa yang terjadi, berapa orang yang perlu bantuan. Lalu tunggu: orang di ujung telepon akan bertanya dan dialah yang mengakhiri panggilan.\n\n**116 117** untuk waktu ketika tempat praktik tutup, malam hari atau akhir pekan. Anda sakit dan tidak bisa menunggu sampai Senin, tetapi tidak berbahaya. Mereka memberi tahu dokter mana di dekat Anda yang buka. Nomor yang sama juga bisa membantu Anda mendapat janji temu dengan dokter spesialis.\n\n**Notaufnahme** adalah unit gawat darurat di rumah sakit. Orang dengan masalah paling parah didahulukan, jadi dengan pilek Anda bisa menunggu berjam-jam di sana.\n\nKalau Anda tidak yakin dan mungkin berbahaya, telepon 112.",
+   "head": [
+    "siapa yang membantu",
+    "situasi"
+   ],
+   "tableCells": [
+    [
+     "(nyawa terancam)",
+     "(nyawa terancam)",
+     "(tempat praktik tutup)",
+     "(tempat praktik buka)"
+    ],
+    [
+     "(Seseorang tidak bernapas.)",
+     "(Ada kecelakaan parah.)",
+     "(Hari Minggu, demam 39 derajat)",
+     "(Hari Senin, batuk dan pilek)"
+    ]
+   ],
+   "examples": [
+    "Tolong cepat datang! Tetangga saya tidak bernapas.",
+    "Kami sudah menunggu dua jam di unit gawat darurat.",
+    "Ambulansnya sudah dalam perjalanan."
+   ],
+   "checks": [
+    [
+     "Sabtu malam. Tenggorokan Anda sakit dan suhu badan 38,5 derajat. Nomor mana yang Anda telepon?",
+     "Tempat praktik tutup, tetapi tidak berbahaya.",
+     "Nomor ini untuk bahaya yang mengancam nyawa.",
+     "Sabtu malam tempat praktik biasanya tutup."
+    ],
+    [
+     "Seorang laki-laki tergeletak di jalan dan tidak menjawab. Apa yang pertama Anda katakan di telepon?",
+     "Anda mengatakan apa yang terjadi dan di mana.",
+     "Dalam keadaan darurat Anda tidak perlu janji temu.",
+     "Laki-laki itu perlu bantuan sekarang."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Pengumuman ini tergantung di pintu sebuah tempat praktik. Lebensgefahr artinya nyawa terancam. Bacalah dan jawab pertanyaannya.",
+   "checks": [
+    [
+     "Hari Selasa, 3 Agustus, jam 10 pagi. Anda demam tinggi. Apa yang Anda lakukan?",
+     "Dr. Wolf tidak ada, dan pada siang hari Dr. Lang membantu. Anda sebaiknya menelepon dulu.",
+     "Tempat praktiknya tutup sampai 13 Agustus.",
+     "Nomor ini untuk malam hari dan akhir pekan."
+    ],
+    [
+     "Benar atau salah?",
+     "Resep hanya bisa dipesan paling lambat Jumat, 30 Juli.",
+     "Lihat baris-baris pertama: hanya sampai 30 Juli."
+    ],
+    [
+     "Kapan Anda bisa bertemu Dr. Wolf lagi?",
+     "„Ab Montag, 16. August, sind wir wieder für Sie da.“",
+     "Pada hari itu tempat praktiknya masih tutup.",
+     "Itu sebelum liburan."
+    ]
+   ]
+  },
+  {
+   "task": "Ini keterangan dalam kotak obat. Hustensaft, atau di sini disingkat der Saft, adalah obat cair untuk batuk. Ujian DTZ punya teks seperti ini di bagian membaca 4. Baca kalimatnya lalu tentukan: benar atau salah?",
+   "checks": [
+    [
+     "Benar atau salah?",
+     "„Kinder ab 6 Jahren“: anak berumur empat tahun terlalu kecil.",
+     "Lihat baris pertama: anak-anak baru boleh mulai umur 6 tahun."
+    ],
+    [
+     "Benar atau salah?",
+     "Orang dewasa minum 10 ml tiga kali sehari: 30 ml.",
+     "Tiga kali 10 ml sama dengan 30 ml."
+    ],
+    [
+     "Benar atau salah?",
+     "„Nehmen Sie den Saft nicht länger als fünf Tage.“",
+     "Sesudah lima hari Anda sebaiknya ke dokter, bukan meneruskan sendiri."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Untuk rasa di perut: mir ist. „Ich bin schlecht“ artinya Anda orang jahat atau tidak pandai dalam sesuatu.",
+  "die Hände adalah akusatif, jadi orangnya dalam datif.",
+  "den Arm adalah akusatif, jadi orangnya mir.",
+  "Sesudah sollte tidak ada zu.",
+  "Dengan Sie kata kecilnya sich. dich milik du.",
+  "Sampai sekarang masih begitu: seit + datif dan bentuk sekarang.",
+  "gegen diikuti akusatif."
+ ],
+ "cloze": {
+  "task": "Diego menulis kepada guru bahasa Jermannya. Pilih kata yang tepat untuk setiap bagian kosong.",
+  "why": [
+   "ich kann.",
+   "fallen – ist gefallen.",
+   "den Arm adalah benda dalam akusatif, jadi orangnya dalam datif.",
+   "ich soll: dokter yang mengatakannya.",
+   "Kata kerjanya wehtun: Der Arm tut weh.",
+   "schicken: orangnya dalam datif, bendanya (die Hausaufgaben) dalam akusatif."
+  ]
+ },
+ "produce": {
+  "startsTask": "Berbicaralah dulu. Baca situasinya dan jawab dengan suara keras. Lalu lihat contoh jawabannya.",
+  "startsText": [
+   "Sudah dua hari saya demam dan tenggorokan saya sakit.",
+   "Kamu sebaiknya beristirahat dan banyak minum.",
+   "Selamat siang, apakah ada obat untuk pilek?",
+   "Tangan saya terluka di dapur.",
+   "Saya sering berjalan kaki dan banyak makan buah."
+  ],
+  "task": "Sekarang tulis pesan kepada tempat praktik dokter (25 sampai 40 kata). Anda punya janji temu hari Kamis dan tidak bisa datang.",
+  "points": [
+   "Sebutkan janji temu mana yang tidak bisa Anda penuhi.",
+   "Katakan alasannya.",
+   "Minta janji temu baru."
+  ],
+  "check": [
+   "Saya sudah menulis sesuatu tentang ketiga poin.",
+   "Saya memakai Sie, bukan du.",
+   "Pertanyaan untuk janji temu baru sopan: Könnten Sie … atau Haben Sie …?",
+   "Ada salam pembuka dan penutup dengan nama lengkap saya."
+  ]
+ },
+ "words": [
+  [
+   "tenggorokan, leher",
+   "Tenggorokan saya merah sekali."
+  ],
+  [
+   "lambung, perut",
+   "Kopi tidak baik untuk lambung saya."
+  ],
+  [
+   "telinga",
+   "Telinga kiri saya kurang bisa mendengar."
+  ],
+  [
+   "punggung",
+   "Berenang baik untuk punggung."
+  ],
+  [
+   "gigi",
+   "Gigi ini rusak."
+  ],
+  [
+   "kesehatan (Gesundheit! = diucapkan setelah orang bersin)",
+   "Buah baik untuk kesehatan."
+  ],
+  [
+   "penyakit",
+   "Penyakit ini tidak berbahaya."
+  ],
+  [
+   "pilek, masuk angin",
+   "Saya pilek ringan."
+  ],
+  [
+   "flu",
+   "Rekan kerja saya kena flu dan berbaring di tempat tidur."
+  ],
+  [
+   "batuk",
+   "Batuknya paling parah pada malam hari."
+  ],
+  [
+   "batuk",
+   "Ia batuk sepanjang malam."
+  ],
+  [
+   "pilek, hidung meler",
+   "Kalau pilek, saya tidak bisa tidur nyenyak."
+  ],
+  [
+   "sedang pilek",
+   "Sofia sedang pilek dan tinggal di rumah."
+  ],
+  [
+   "pusing",
+   "Di kapal saya merasa pusing."
+  ],
+  [
+   "bugar, sehat",
+   "Sesudah liburan saya bugar lagi."
+  ],
+  [
+   "bernapas",
+   "Tolong bernapas dengan tenang."
+  ],
+  [
+   "dokter keluarga (perempuan: die Hausärztin)",
+   "Dokter keluarga saya sudah mengenal saya bertahun-tahun."
+  ],
+  [
+   "dokter spesialis (perempuan: die Fachärztin)",
+   "Untuk janji temu dengan dokter spesialis sering harus menunggu lama."
+  ],
+  [
+   "kartu asuransi kesehatan",
+   "Apakah Anda membawa kartu asuransi Anda?"
+  ],
+  [
+   "memeriksa",
+   "Dokter sedang memeriksa anak itu."
+  ],
+  [
+   "pemeriksaan",
+   "Sebelum pemeriksaan Anda tidak boleh makan apa-apa."
+  ],
+  [
+   "meresepkan",
+   "Bisakah Anda meresepkan sesuatu untuk rasa sakitnya?"
+  ],
+  [
+   "memberi saran",
+   "Di apotek saya diberi saran yang baik."
+  ],
+  [
+   "obat",
+   "Teh dengan lemon adalah obat lama untuk pilek."
+  ],
+  [
+   "salep",
+   "Salep ini untuk tangan."
+  ],
+  [
+   "terluka, cedera",
+   "Tidak ada yang terluka dalam kecelakaan itu."
+  ],
+  [
+   "memotong, teriris",
+   "Hati-hati, jangan sampai teriris!"
+  ],
+  [
+   "patah (lengan, kaki)",
+   "Jari Amina patah."
+  ],
+  [
+   "ambulans",
+   "Tolong panggil ambulans!"
+  ],
+  [
+   "unit gawat darurat",
+   "Unit gawat darurat buka siang dan malam."
+  ],
+  [
+   "hamil",
+   "Kakak perempuan saya hamil enam bulan."
+  ],
+  [
+   "berbahaya bagi kesehatan",
+   "Merokok itu berbahaya bagi kesehatan."
+  ],
+  [
+   "harus, benar-benar",
+   "Kamu benar-benar harus menonton film itu!"
+  ]
+ ],
+ "practice": [
+  [
+   "Apa keluhan pasien itu? Dengarkan dan pilih.",
+   "„Fieber habe ich nicht.“ Jadi hanya batuk dan pilek."
+  ],
+  [
+   "Pasangkan keluhan dengan kalimat yang cocok.",
+   "Pikirkan bagian tubuhnya: makan – Magen, musik – Ohren, berjalan – Füße, dokter gigi – Zahn."
+  ],
+  [
+   "Anda mual. Kalimat mana yang benar?",
+   "Orangnya dalam datif: mir ist schlecht."
+  ],
+  [
+   "Sakitnya masih ada. Tulis kata yang hilang.",
+   "Dari masa lalu sampai sekarang: seit + datif."
+  ],
+  [
+   "Beri saran. Tulis kata kerja dalam bentuk yang tepat.",
+   "Saran untuk du: du solltest."
+  ],
+  [
+   "Beri saran. Tulis kata kerja dalam bentuk yang tepat.",
+   "Saran untuk Sie: Sie sollten."
+  ],
+  [
+   "Saran mana yang benar?",
+   "ihr solltet, tanpa zu, dan infinitif di akhir."
+  ],
+  [
+   "Tulis kata yang hilang.",
+   "Dengan Sie kata kecilnya sich."
+  ],
+  [
+   "Tulis kata yang hilang.",
+   "du → dich."
+  ],
+  [
+   "Anda mencuci tangan Anda sendiri. Kalimat mana yang benar?",
+   "die Hände adalah akusatif, jadi orangnya mir."
+  ],
+  [
+   "Tulis kata yang hilang.",
+   "die Zähne adalah akusatif, jadi du → dir."
+  ],
+  [
+   "Tulis kata yang hilang.",
+   "Tidak ada benda lain dalam akusatif: mich."
+  ],
+  [
+   "Tulis kata yang hilang.",
+   "die Schuhe adalah akusatif, jadi: mir."
+  ],
+  [
+   "Kalimat mana yang benar?",
+   "Kata kerja dengan sich memakai haben, dan schneiden → geschnitten."
+  ],
+  [
+   "Kapan janji temunya? Dengarkan dan pilih.",
+   "Hari ini sudah penuh. morgen, dan Viertel nach elf = 11.15."
+  ],
+  [
+   "Pasangkan dokumen dengan kalimatnya.",
+   "Rezept – apotek, Krankmeldung – tempat kerja, Überweisung – dokter spesialis, kartu – asuransi kesehatan. damit = dengan itu."
+  ],
+  [
+   "Dengarkan dan tulis kata yang hilang.",
+   "verschreiben – hat verschrieben, tanpa ge-."
+  ],
+  [
+   "Berapa tablet yang Anda minum per hari? Dengarkan dan pilih.",
+   "Satu pada pagi hari dan dua pada malam hari: tiga."
+  ],
+  [
+   "Anda di apotek. Pertanyaan mana yang benar?",
+   "gegen + akusatif: der Schnupfen → den Schnupfen."
+  ],
+  [
+   "Tulis lawan kata dari gut.",
+   "gut ↔ schlecht. schädlich juga cocok."
+  ],
+  [
+   "Susun kata-katanya. Mulai dengan sie: Anda sebaiknya tetap di tempat tidur hari ini.",
+   "sollten di posisi 2, bleiben di akhir."
+  ],
+  [
+   "Susun kata-katanya. Mulai dengan ich: Kaki saya patah kemarin.",
+   "habe di posisi 2, lalu mir, dan gebrochen di akhir."
+  ],
+  [
+   "Buat kalimatnya lebih lembut: beri saran.",
+   "sollten, dan infinitif pindah ke akhir."
+  ],
+  [
+   "Katakan dengan Imperativ.",
+   "du → dich, langsung sesudah kata kerja."
+  ],
+  [
+   "Seorang perempuan jatuh dari tangga dan tidak bisa dibangunkan. Apa yang Anda lakukan?",
+   "Ini bahaya yang mengancam nyawa: 112."
+  ],
+  [
+   "Beri alasannya. Tulis kata yang hilang.",
+   "Kata kerja ada di akhir, dan kalimat itu memberi alasan: weil."
+  ],
+  [
+   "Bandingkan. Tulis bentuk yang tepat.",
+   "gut – besser."
+  ],
+  [
+   "Tanyakan dengan lebih sopan.",
+   "Dalam pertanyaan tidak langsung kata kerja pindah ke akhir: ist."
+  ],
+  [
+   "Tulis kata dalam bentuk yang tepat.",
+   "mit + datif: das Glas → einem Glas."
+  ],
+  [
+   "Susun kata-katanya. Mulai dengan wenn: Kalau saya demam, saya tinggal di rumah.",
+   "Kata kerja di akhir bagian wenn, lalu bleibe ich."
+  ],
+  [
+   "Ucapkan: Sudah tiga hari tenggorokan saya sakit.",
+   ""
+  ],
+  [
+   "Ucapkan: Kamu sebaiknya benar-benar ke dokter.",
+   ""
+  ]
+ ]
+}

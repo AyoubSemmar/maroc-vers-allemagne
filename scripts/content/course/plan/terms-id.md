@@ -56,3 +56,5 @@ Added with A2: der Fall (case) = kasus; Wechselpräpositionen = kata depan dua k
 10. Notes must be true for Indonesian: no articles, no cases, verbs do not change with the person, tidak / bukan. Wrong: "hampir sama" where only one word is alike.
 
 Also used in A2: indirekte Frage = pertanyaan tidak langsung (indirect question); Hauptverb = kata kerja utama; Bedingung = syarat; Aufforderung = permintaan / perintah; Anrede, Gruß = salam pembuka, salam penutup; Krankmeldung = surat keterangan sakit; Meldebescheinigung = surat keterangan pendaftaran alamat; Aufenthaltstitel = izin tinggal.
+
+Added with a2-19: Genitiv = genitif; Fundbüro = kantor barang temuan; Fundsachen = barang temuan; Besitzer = pemilik; meiner / meins (without the noun) = punya saya; WG = rumah bersama; Flohmarkt = pasar barang bekas; Anzeige = iklan.
