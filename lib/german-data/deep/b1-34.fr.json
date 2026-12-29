@@ -9,7 +9,7 @@
   "écrire une lettre de résiliation en quatre phrases"
  ],
  "dialogue": {
-  "scene": "Il y a trois semaines, Diego a acheté un nouveau téléphone portable dans un magasin du centre-ville. Il retourne maintenant au magasin. Écoutez d'abord et répondez aux questions. Lisez ensuite le texte : quelle phrase de Diego change la conversation ? **der Verkäufer** = le vendeur ; dans la loi, c'est le magasin.",
+  "scene": "Il y a trois semaines, Diego a acheté un nouveau téléphone portable dans un magasin du centre-ville. Le voilà de retour au magasin. Écoutez d'abord et répondez aux questions. Lisez ensuite le texte : quelle phrase de Diego change la conversation ? **der Verkäufer** = le vendeur ; dans la loi, c'est le magasin.",
   "lines": [
    "Bonjour ! Que puis-je faire pour vous ?",
    "Bonjour. Je voudrais faire une réclamation pour ce portable. Je l'ai acheté chez vous il y a trois semaines, et depuis hier, il ne se recharge plus.",
@@ -19,8 +19,8 @@
    "Je suis désolé, mais je ne suis pas d'accord. J'ai acheté l'appareil chez vous. C'est vous qui êtes responsables du défaut, pas le fabricant.",
    "Vous avez raison. Nous pouvons le faire réparer. Cela prend environ trois semaines.",
    "Je ne peux pas me passer de mon portable aussi longtemps. Je préférerais un appareil neuf.",
-   "Nous n'avons pas le modèle en ce moment. Nous en recevons vendredi. Est-ce que cela vous conviendrait ?",
-   "Oui, c'est une bonne offre. Pourriez-vous me l'écrire brièvement, s'il vous plaît ?"
+   "Nous n'avons pas ce modèle en ce moment. Nous en recevons vendredi. Est-ce que cela vous conviendrait ?",
+   "Oui, c'est une bonne offre. Pourriez-vous me le confirmer brièvement par écrit, s'il vous plaît ?"
   ],
   "checks": [
    [
@@ -32,7 +32,7 @@
    [
     "Que veut d'abord l'homme du magasin ?",
     "„Dann schicken Sie es bitte an den Hersteller.“",
-    "Il ne propose pas un autre modèle.",
+    "Il ne propose pas d'autre modèle.",
     "Diego l'a avec lui."
    ],
    [
@@ -46,7 +46,7 @@
  "steps": [
   {
    "title": "Avant de signer : prix, durée, préavis",
-   "text": "Avec un contrat de téléphone, d'internet ou de salle de sport, vous payez chaque mois. Un magazine, un billet ou une application peuvent fonctionner de la même façon : c'est **das Abonnement**, en abrégé **das Abo**. L'entreprise est **der Anbieter** (le fournisseur).\n\nAvant de signer, cherchez trois choses :\n\n• **le prix**, aussi après les premiers mois. Il commence souvent bas et monte plus tard.\n• **die Mindestlaufzeit** (durée minimale) : combien de temps vous devez rester. Pour une salle de sport ou un téléphone, deux ans au maximum.\n• **die Kündigungsfrist** (préavis) : combien de temps avant la fin vous devez résilier.\n\nLe petit texte à la fin s'appelle **das Kleingedruckte** (les petits caractères). Lisez-le, ou faites-le-vous expliquer.\n\n**Que se passe-t-il après la première période ?** Pour la plupart des contrats de ce genre conclus depuis mars 2022 : ils continuent sans date de fin, et vous pouvez partir **à tout moment avec un préavis d'un mois**. Avant, ils étaient souvent prolongés d'une année entière. Les contrats d'assurance ont leurs propres règles.\n\n**À la porte et dans la rue :** un représentant (ein Vertreter) ou une personne aimable avec une tablette veut votre nom « seulement pour information » ? Vous n'êtes pas obligé de signer quoi que ce soit. Dites : Ich unterschreibe nichts sofort. Geben Sie mir bitte den Vertrag mit.",
+   "text": "Avec un contrat de téléphone, d'internet ou de salle de sport, vous payez chaque mois. Un magazine, un titre de transport ou une application peuvent fonctionner de la même façon : c'est **das Abonnement**, en abrégé **das Abo**. L'entreprise est **der Anbieter** (le fournisseur).\n\nAvant de signer, cherchez trois choses :\n\n• **le prix**, y compris après les premiers mois. Il commence souvent bas et monte plus tard.\n• **die Mindestlaufzeit** (durée minimale) : combien de temps vous devez rester dans le contrat. Pour une salle de sport ou un téléphone, deux ans au maximum.\n• **die Kündigungsfrist** (préavis) : combien de temps avant la fin vous devez résilier.\n\nLe petit texte à la fin s'appelle **das Kleingedruckte** (les petits caractères). Lisez-le, ou faites-le-vous expliquer.\n\n**Que se passe-t-il après la première période ?** Pour la plupart des contrats de ce genre conclus depuis mars 2022 : ils continuent sans date de fin, et vous pouvez partir **à tout moment avec un préavis d'un mois**. Avant, ils étaient souvent prolongés d'une année entière. Les contrats d'assurance ont leurs propres règles.\n\n**À la porte et dans la rue :** un représentant (ein Vertreter) ou une personne aimable avec une tablette veut votre nom « seulement pour information » ? Vous n'êtes pas obligé de signer quoi que ce soit. Dites : Ich unterschreibe nichts sofort. Geben Sie mir bitte den Vertrag mit.",
    "head": [
     "dans le contrat",
     "ce que cela veut dire"
@@ -58,11 +58,11 @@
      "vous devez rester au moins 12 mois",
      "un mois avant de vouloir partir",
      "chaque mois, le premier du mois",
-     "vous ne le payez qu'une fois, au début"
+     "vous ne les payez qu'une fois (des frais), au début"
     ]
    ],
    "examples": [
-    "Le fournisseur a augmenté le prix sans me demander.",
+    "Le fournisseur a augmenté le prix sans me demander mon avis.",
     "J'ai pris un abonnement au journal pour six mois.",
     "La représentante était aimable, mais je n'ai rien signé."
    ],
@@ -88,8 +88,8 @@
    ]
   },
   {
-   "title": "Acheté en ligne, ou en panne : vos droits",
-   "text": "**Cas 1 : vous l'avez acheté en ligne, et cela ne vous plaît pas.** Normalement, vous avez **14 jours** à partir du jour où la marchandise arrive. Vous n'avez pas besoin de donner de raison. C'est **der Widerruf** (la rétractation). Vous devez le dire clairement au magasin : un e-mail suffit, ou le bouton prévu en ligne. Renvoyer simplement le colis sans un mot ne suffit pas. Il y a des **exceptions**, par exemple les billets de concert à une date fixe, les objets fabriqués seulement pour vous et la nourriture qui se gâte vite.\n\nDans un **magasin en ville**, vous n'avez pas ce droit. Si le magasin reprend quand même des articles, c'est par gentillesse commerciale : **aus Kulanz**.\n\n**Cas 2 : l'objet a un défaut.** Alors, peu importe que vous l'ayez acheté en ligne ou dans un magasin. (Si vous achetez à un particulier, les règles sont différentes.) Pour les objets neufs, **le vendeur** est responsable pendant **deux ans** si le défaut était là dès le début. La première année, c'est le vendeur qui doit prouver qu'il n'y était pas. C'est vous qui choisissez d'abord : **réparation ou objet neuf**. Le remboursement vient en général plus tard, si cela n'a pas marché. Si le vendeur répare un objet que vous avez acheté à partir du 31 juillet 2026, les deux ans sont prolongés d'un an, mais une seule fois.\n\n**die Garantie** (la garantie commerciale), c'est autre chose : le fabricant ou le magasin la donne s'il le veut, avec ses propres règles.\n\nSe plaindre d'un objet acheté = **etwas reklamieren**, die Reklamation. Gardez le ticket de caisse ou une photo du ticket.",
+   "title": "Acheté en ligne, ou défectueux : vos droits",
+   "text": "**Cas 1 : vous l'avez acheté en ligne, et cela ne vous plaît pas.** Normalement, vous avez **14 jours** à partir du jour où la marchandise arrive. Vous n'avez pas besoin de donner de raison. C'est **der Widerruf** (la rétractation). Vous devez le dire clairement au magasin : un e-mail suffit, ou le bouton prévu en ligne. Renvoyer simplement le colis sans un mot ne suffit pas. Il y a des **exceptions**, par exemple les billets de concert à une date fixe, les objets fabriqués seulement pour vous et la nourriture qui se gâte vite.\n\nDans un **magasin en ville**, vous n'avez pas ce droit. Si le magasin reprend quand même des articles, c'est un geste commercial : **aus Kulanz**.\n\n**Cas 2 : l'objet a un défaut.** Alors, peu importe que vous l'ayez acheté en ligne ou dans un magasin. (Si vous achetez à un particulier, les règles sont différentes.) Pour les objets neufs, **le vendeur** est responsable pendant **deux ans** si le défaut était là dès le début. La première année, c'est le vendeur qui doit prouver qu'il n'y était pas. C'est vous qui choisissez d'abord : **réparation ou objet neuf**. Le remboursement vient en général plus tard, si cela n'a pas marché. Si le vendeur répare un objet que vous avez acheté à partir du 31 juillet 2026, les deux ans sont prolongés d'un an, mais une seule fois.\n\n**die Garantie** (la garantie commerciale), c'est autre chose : le fabricant ou le magasin la donne s'il le veut, avec ses propres règles.\n\nSe plaindre d'un objet acheté = **etwas reklamieren**, die Reklamation. Gardez le ticket de caisse ou une photo du ticket.",
    "head": [
     "",
     "Widerruf",
@@ -143,7 +143,7 @@
   },
   {
    "title": "Les mots de l'argent : compte, mensualités, intérêts",
-   "text": "**Dans la main**, vous avez **das Bargeld** (l'argent liquide) : **der Schein** (le billet) et **die Münze** (la pièce). **À la banque**, vous avez un compte. Vous pouvez **einzahlen** (déposer de l'argent) ou abheben (retirer de l'argent), et la banque vire une somme d'un compte à un autre.\n\nPour un virement, il vous faut l'**IBAN**. Les anciens numéros Kontonummer et **Bankleitzahl** (code de la banque) y sont cachés. La carte bancaire s'appelle officiellement girocard, mais beaucoup de gens disent encore **ec-Karte**. Ne donnez votre code PIN à personne, pas même à « la banque » au téléphone.\n\n**Acheter à crédit, par mensualités (die Rate) :** vous payez une partie chaque mois. Cela semble facile, mais regardez la somme totale. Si vous devez payer des **Zinsen** (intérêts), l'objet devient plus cher : 12 mal 50 Euro **sind** 600 Euro, pour un canapé qui en coûte 540.\n\n**L'argent qui rentre** est **die Einnahme**, l'argent qui sort est **die Ausgabe**. Si un magasin vend bien, il fait **einen Gewinn** (un bénéfice) ; sinon **einen Verlust** (une perte).\n\nDans les prix des magasins, **die Mehrwertsteuer** (la TVA) est déjà comprise. Sur la facture, vous la voyez sur une ligne à part.\n\n**der Betrag** et **die Summe** désignent tous les deux une somme d'argent. La Summe est ce qu'on obtient quand on additionne.",
+   "text": "**Dans la main**, vous avez **das Bargeld** (l'argent liquide) : **der Schein** (le billet) et **die Münze** (la pièce). **À la banque**, vous avez un compte. Vous pouvez **einzahlen** (déposer de l'argent) ou abheben (retirer de l'argent), et la banque vire une somme d'un compte à un autre.\n\nPour un virement, il vous faut l'**IBAN**. Les anciens numéros Kontonummer et **Bankleitzahl** (code de la banque) y sont contenus. La carte bancaire s'appelle officiellement girocard, mais beaucoup de gens disent encore **ec-Karte**. Ne donnez votre code PIN à personne, pas même à « la banque » au téléphone.\n\n**Acheter à crédit, par mensualités (die Rate) :** vous payez une partie chaque mois. Cela semble facile, mais regardez la somme totale. Si vous devez payer des **Zinsen** (intérêts), l'objet devient plus cher : 12 mal 50 Euro **sind** 600 Euro, pour un canapé qui en coûte 540.\n\n**L'argent qui rentre** s'appelle **die Einnahme**, l'argent qui sort **die Ausgabe**. Si un magasin vend bien, il fait **einen Gewinn** (un bénéfice) ; sinon **einen Verlust** (une perte).\n\nDans les prix des magasins, **die Mehrwertsteuer** (la TVA) est déjà comprise. Sur la facture, vous la voyez sur une ligne à part.\n\n**der Betrag** et **die Summe** désignent tous les deux une somme d'argent. La Summe est ce qu'on obtient quand on additionne.",
    "head": [
     "verbe",
     "nom"
@@ -156,9 +156,9 @@
    "checks": [
     [
      "„Null Euro heute! Nur 24 Raten zu 45 Euro.“ Dans le magasin d'à côté, le même téléviseur coûte 899 euros. Qu'est-ce qui est vrai ?",
-     "24 × 45 = 1 080 euros.",
+     "24 × 45 = 1 080 euros.",
      "Additionnez : 24 × 45 fait plus que 899.",
-     "1 080, ce n'est pas 899."
+     "1 080, ce n'est pas 899."
     ],
     [
      "Vous voulez mettre 200 euros en liquide sur votre compte. Que dites-vous à la banque ?",
@@ -176,7 +176,7 @@
   },
   {
    "title": "Une lettre de rappel : ne l'ignorez jamais",
-   "text": "Vous avez oublié une facture. D'abord, vous recevez souvent une lettre aimable : **die Zahlungserinnerung** (rappel de paiement). Ensuite vient **die Mahnung** (mise en demeure), parfois avec des frais en plus. Que faire ? Il n'y a que trois bonnes réponses :\n\n1. **Vérifiez.** Est-ce que je connais cette entreprise ? Ai-je acheté cela ? Le montant est-il juste ? Ai-je déjà payé ? Certaines lettres sont tout simplement fausses.\n2. **C'est juste : payez**, et écrivez le numéro de la facture sur le virement. Si vous ne pouvez pas tout payer d'un coup, appelez **avant** la date et demandez à payer en plusieurs fois.\n3. **C'est faux : contestez par écrit** et dites pourquoi. Par exemple : Den Betrag habe ich bereits am 3. Mai überwiesen.\n\nLa pire réponse, c'est de la mettre au fond d'un tiroir. Si une lettre du **tribunal** arrive (der Mahnbescheid), vous n'avez que **deux semaines** pour faire opposition. Cherchez alors de l'aide tout de suite.\n\n**Avoir des dettes n'est pas un crime,** et vous n'êtes pas seul. Des centres reconnus de conseil aux personnes endettées (**die Schuldnerberatung**), ceux des villes et d'organisations comme Caritas et Diakonie, aident **gratuitement**. Il faut parfois attendre un rendez-vous, appelez donc tôt. Méfiez-vous des entreprises qui promettent sur internet une solution rapide et veulent d'abord de l'argent.",
+   "text": "Vous avez oublié une facture. D'abord, vous recevez souvent une lettre aimable : **die Zahlungserinnerung** (rappel de paiement). Ensuite vient **die Mahnung** (lettre de rappel plus ferme, mise en demeure), parfois avec des frais en plus. Que faire ? Il n'y a que trois bonnes réponses :\n\n1. **Vérifiez.** Est-ce que je connais cette entreprise ? Ai-je acheté cela ? Le montant est-il juste ? Ai-je déjà payé ? Certaines lettres sont tout simplement des arnaques.\n2. **C'est juste : payez**, et écrivez le numéro de la facture sur le virement. Si vous ne pouvez pas tout payer d'un coup, appelez **avant** la date et demandez à payer en plusieurs fois.\n3. **C'est faux : contestez par écrit** et dites pourquoi. Par exemple : Den Betrag habe ich bereits am 3. Mai überwiesen.\n\nLa pire réponse, c'est de la mettre au fond d'un tiroir. Si une lettre du **tribunal** arrive (der Mahnbescheid), vous n'avez que **deux semaines** pour faire opposition. Cherchez alors de l'aide tout de suite.\n\n**Avoir des dettes n'est pas un crime,** et vous n'êtes pas seul. Des centres reconnus de conseil aux personnes endettées (**die Schuldnerberatung**), ceux des villes et d'organisations comme Caritas et Diakonie, aident **gratuitement**. Il faut parfois attendre un rendez-vous, appelez donc tôt. Méfiez-vous des entreprises qui promettent sur internet une solution rapide et veulent d'abord de l'argent.",
    "head": [
     "situation",
     "phrase"
@@ -197,8 +197,8 @@
    ],
    "checks": [
     [
-     "Oleh reçoit une mise en demeure pour une facture qu'il a payée la semaine dernière. Que faire de mieux ?",
-     "La lettre est fausse, il la conteste donc par écrit, avec une preuve.",
+     "Oleh reçoit une lettre de rappel pour une facture qu'il a payée la semaine dernière. Que faire de mieux ?",
+     "La lettre n'est pas justifiée, il la conteste donc par écrit, avec une preuve.",
      "L'entreprise ne le sait pas. D'autres lettres peuvent arriver.",
      "Il aurait alors payé deux fois."
     ],
@@ -218,9 +218,9 @@
   },
   {
    "title": "La lettre de réclamation en cinq étapes",
-   "text": "Une bonne réclamation (**die Beschwerde**) est courte, polie et précise. Au bout d'une minute, le lecteur doit savoir ce qu'il y a à faire. Cinq étapes :\n\n1. **Objet avec un numéro :** Bestellung Nr. 4471 – Kaffeemaschine defekt\n2. **Qu'ai-je acheté, et quand ?** Am 24. Mai habe ich bei Ihnen … gekauft.\n3. **Qu'est-ce qui ne va pas ?** Leider funktioniert das Gerät, **das** ich bestellt habe, nicht richtig. Seulement des faits. Quand est-ce arrivé ? Qu'avez-vous essayé ?\n4. **Qu'est-ce que je veux ?** Ich bitte Sie, das Gerät **zu reparieren**.\n5. **Jusqu'à quand ?** bis zum 28. Juni, ou innerhalb von 14 Tagen. Une date est plus claire.\n\n**La grammaire dont vous avez besoin**, vous la connaissez déjà :\n\n• une proposition relative pour l'objet : das Gerät, das …\n• obwohl pour l'opposition : Es geht nicht an, **obwohl** ich alles richtig angeschlossen habe.\n• bitten + zu : Ich **bitte** Sie, mir das Geld **zurückzuzahlen**.\n• wegen + génitif pour la raison : **wegen eines Mangels**\n\nJoignez des copies, jamais le ticket original. Au telc B1 et au DTZ, la même lettre est demandée avec quatre points ; environ 100 mots est là aussi une bonne longueur.",
+   "text": "Une bonne réclamation (**die Beschwerde**) est courte, polie et précise. Au bout d'une minute, le lecteur doit savoir ce qu'il y a à faire. Cinq étapes :\n\n1. **Objet avec un numéro :** Bestellung Nr. 4471 – Kaffeemaschine defekt\n2. **Qu'ai-je acheté, et quand ?** Am 24. Mai habe ich bei Ihnen … gekauft.\n3. **Qu'est-ce qui ne va pas ?** Leider funktioniert das Gerät, **das** ich bestellt habe, nicht richtig. Seulement des faits. Quand est-ce arrivé ? Qu'avez-vous essayé ?\n4. **Qu'est-ce que je veux ?** Ich bitte Sie, das Gerät **zu reparieren**.\n5. **Dans quel délai ?** bis zum 28. Juni, ou innerhalb von 14 Tagen. Une date est plus claire.\n\n**La grammaire dont vous avez besoin**, vous la connaissez déjà :\n\n• une proposition relative pour l'objet : das Gerät, das …\n• obwohl pour l'opposition : Es geht nicht an, **obwohl** ich alles richtig angeschlossen habe.\n• bitten + zu : Ich **bitte** Sie, mir das Geld **zurückzuzahlen**.\n• wegen + génitif pour la raison : **wegen eines Mangels**\n\nJoignez des copies, jamais le ticket original. Au telc B1 et au DTZ, la même lettre est demandée avec quatre points ; environ 100 mots est là aussi une bonne longueur.",
    "head": [
-    "jusqu'à quand ?",
+    "dans quel délai ?",
     "cas"
    ],
    "tableCells": [
@@ -259,7 +259,7 @@
   },
   {
    "title": "Résilier en quatre phrases",
-   "text": "Une lettre de résiliation (**die Kündigung**) n'a pas besoin d'une histoire. Vous n'avez même pas à donner de raison quand vous partez à la date normale. Quatre phrases suffisent :\n\n1. **Hiermit kündige ich meinen Vertrag mit der Kundennummer 30 18 75 fristgerecht zum nächstmöglichen Termin.**\n2. **Bitte bestätigen Sie mir die Kündigung und das Datum, an dem der Vertrag endet, schriftlich.**\n3. **Ab diesem Tag dürfen Sie kein Geld mehr von meinem Konto abbuchen.**\n4. **Vielen Dank im Voraus.**\n\nfristgerecht = dans les délais. zum nächstmöglichen Termin vous aide quand vous n'êtes pas sûr de la date : c'est alors le premier jour possible qui compte.\n\n**Comment l'envoyer ?** Pour la plupart des contrats de téléphone, d'internet et de salle de sport, un e-mail suffit. Sur le site de l'entreprise, il y a souvent un bouton **Verträge hier kündigen** ; les entreprises qui vendent ces contrats en ligne doivent normalement l'avoir. Gardez la confirmation. Si aucune réponse n'arrive, envoyez la lettre en recommandé, das Einschreiben : vous pourrez alors le prouver.\n\nAttention pour **votre travail et votre logement** : ces résiliations demandent un papier et une signature à la main. Un e-mail ne compte pas.\n\nUn autre mot soutenu pour mettre fin à un contrat est **auflösen** : Wir lösen den Vertrag auf veut dire que les deux côtés sont d'accord.",
+   "text": "Dans une lettre de résiliation (**die Kündigung**), inutile de raconter une histoire. Vous n'avez même pas à donner de raison quand vous partez à la date normale. Quatre phrases suffisent :\n\n1. **Hiermit kündige ich meinen Vertrag mit der Kundennummer 30 18 75 fristgerecht zum nächstmöglichen Termin.**\n2. **Bitte bestätigen Sie mir die Kündigung und das Datum, an dem der Vertrag endet, schriftlich.**\n3. **Ab diesem Tag dürfen Sie kein Geld mehr von meinem Konto abbuchen.**\n4. **Vielen Dank im Voraus.**\n\nfristgerecht = dans les délais. zum nächstmöglichen Termin vous aide quand vous n'êtes pas sûr de la date : c'est alors le premier jour possible qui compte.\n\n**Comment l'envoyer ?** Pour la plupart des contrats de téléphone, d'internet et de salle de sport, un e-mail suffit. Sur le site de l'entreprise, il y a souvent un bouton **Verträge hier kündigen** ; les entreprises qui vendent ces contrats en ligne doivent normalement l'avoir. Gardez la confirmation. Si aucune réponse n'arrive, envoyez la lettre en recommandé, das Einschreiben : vous pourrez alors prouver l'envoi.\n\nAttention pour **votre travail et votre logement** : ces résiliations demandent un papier et une signature à la main. Un e-mail ne compte pas.\n\nUn autre mot soutenu pour mettre fin à un contrat est **auflösen** : Wir lösen den Vertrag auf veut dire que les deux parties sont d'accord.",
    "head": [
     "partie",
     "phrase"
@@ -288,7 +288,7 @@
      "Vous avez résilié par e-mail il y a deux semaines. Personne n'a répondu. Que faites-vous ?",
      "Vous pourrez maintenant prouver qu'elle est arrivée.",
      "Vous perdez alors du temps.",
-     "C'est votre preuve. Gardez-le."
+     "C'est votre preuve. Gardez l'e-mail."
     ],
     [
      "Pour quel contrat un e-mail ne suffit-il PAS ?",
@@ -300,46 +300,46 @@
   },
   {
    "title": "L'échelle du ton : aimable, ferme, jamais grossier",
-   "text": "Si vous commencez trop fort, il ne vous reste rien pour la suite. Imaginez une échelle à trois marches :\n\n1. **Aimable :** Es tut mir leid, aber da stimmt etwas nicht. / Vielleicht ist es ein Versehen.\n2. **Clair :** Ich bin damit nicht zufrieden. / Damit bin ich nicht einverstanden.\n3. **Ferme :** Ich erwarte, dass Sie das bis Freitag klären. / Sonst wende ich mich an die Verbraucherzentrale (association de défense des consommateurs).\n\nNe montez d'une marche que si la précédente n'a pas marché.\n\n**N'insultez jamais.** Parlez de la chose, pas de la personne. Pas Sie sind unfähig, mais **Das Problem ist noch nicht gelöst.** Les insultes peuvent même finir à la police.\n\n**Le ton de la voix :** parlez lentement et un peu plus bas que d'habitude. Même une phrase ferme sonne alors calme. So geht das nicht! est ferme ; dites-le une fois, pas à chaque phrase.\n\nL'autre côté aussi veut en finir. **entgegenkommen** veut dire faire un bout de chemin vers quelqu'un : Könnten Sie mir **entgegenkommen**? Proposez vous-même quelque chose : Wenn Sie die Gebühr streichen, zahle ich noch heute.\n\nEt quand c'est réglé : Vielen Dank, das ist sehr entgegenkommend.",
+   "text": "Si vous commencez trop fort, il ne vous reste rien pour la suite. Imaginez une échelle à trois marches :\n\n1. **Aimable :** Es tut mir leid, aber da stimmt etwas nicht. / Vielleicht ist es ein Versehen.\n2. **Clair :** Ich bin damit nicht zufrieden. / Damit bin ich nicht einverstanden.\n3. **Ferme :** Ich erwarte, dass Sie das bis Freitag klären. / Sonst wende ich mich an die Verbraucherzentrale (association de défense des consommateurs).\n\nNe montez d'une marche que si la précédente n'a pas marché.\n\n**N'insultez jamais.** Parlez de la chose, pas de la personne. Pas Sie sind unfähig, mais **Das Problem ist noch nicht gelöst.** Une insulte peut même vous valoir une plainte à la police.\n\n**Le ton de la voix :** parlez lentement et un peu plus bas que d'habitude. Même une phrase ferme paraît alors calme. So geht das nicht! est ferme ; dites-le une fois, pas à chaque phrase.\n\nL'autre personne aussi veut que cela se termine. **entgegenkommen** veut dire faire un bout de chemin vers quelqu'un : Könnten Sie mir **entgegenkommen**? Proposez vous-même quelque chose : Wenn Sie die Gebühr streichen, zahle ich noch heute.\n\nEt quand c'est réglé : Vielen Dank, das ist sehr entgegenkommend.",
    "head": [
     "trop fort",
     "mieux"
    ],
    "examples": [
-    "Je comprends que vous avez beaucoup à faire. Pourtant, j'ai besoin d'une solution aujourd'hui.",
+    "Je comprends que vous ayez beaucoup à faire. Mais j'ai quand même besoin d'une solution aujourd'hui.",
     "Le vendeur a fait un geste : je ne paie que la moitié.",
     "De courtes excuses m'auraient suffi."
    ],
    "checks": [
     [
-     "Vous écrivez pour la première fois, parce qu'un verre sur six est cassé. Quelle phrase est le meilleur début ?",
+     "Vous écrivez pour la première fois, parce que l'un des six verres est cassé. Quelle phrase est le meilleur début ?",
      "Marche 1 : aimable et précis.",
      "C'est la marche 3. Commencez par la marche 1.",
      "Vous attaquez des personnes. Parlez du verre."
     ],
     [
      "Quelle phrase propose un arrangement ?",
-     "Les deux côtés donnent quelque chose.",
+     "Chacun fait un pas vers l'autre.",
      "Cela dit seulement que vous êtes agacé.",
      "C'est le défaut, pas une solution."
     ],
     [
      "Écoutez la voix et les mots. Sur quelle marche de l'échelle est la personne qui appelle ?",
      "Ich erwarte … sonst … : ferme, avec une date et sans insulte.",
-     "Il n'y a ni « vielleicht » ni « leider ».",
+     "Il n'y a ni „vielleicht“ ni „leider“.",
      "Il ne parle que de lettres, de dates et d'argent."
     ]
    ]
   },
   {
    "title": "Au téléphone : des chiffres, du calme et un résultat",
-   "text": "Les mêmes cinq étapes marchent au téléphone. Posez le contrat, un stylo et un calendrier à côté de vous **avant** d'appeler.\n\n**Les chiffres.** Lisez les longs numéros **par deux** et arrêtez-vous après chaque paire : 30 18 75 → dreißig – achtzehn – fünfundsiebzig. Au téléphone, **zwei** et **drei** se ressemblent, beaucoup de gens disent donc **zwo**. Demandez pour confirmer : Ich wiederhole: …\n\n**Les montants :** 49,90 € → neunundvierzig **Euro** neunzig. 1.250 € → eintausendzweihundertfünfzig Euro. En allemand, le point des milliers ne se dit pas ; la virgule sépare les centimes.\n\n**Quand vous calculez à voix haute :** 40 **plus** 5 ist 45. 40 € + 19 % → vierzig Euro plus neunzehn Prozent.\n\n**Faites avancer la conversation :**\n\n• Mit wem spreche ich, bitte? (notez le nom)\n• Es geht um meine Rechnung vom 2. Juni.\n• Was schlagen Sie vor?\n• Damit bin ich einverstanden. / Das genügt mir leider nicht.\n• **Ich fasse zusammen:** Sie schicken mir bis Freitag ein neues Gerät.\n• Könnten Sie mir das bitte per E-Mail bestätigen?\n\nLes deux dernières sont les plus importantes. Ce que personne n'a écrit est difficile à prouver plus tard.",
+   "text": "Les cinq mêmes étapes marchent au téléphone. Posez le contrat, un stylo et un calendrier à côté de vous **avant** d'appeler.\n\n**Les chiffres.** Lisez les longs numéros **par deux** et arrêtez-vous après chaque paire : 30 18 75 → dreißig – achtzehn – fünfundsiebzig. Au téléphone, **zwei** et **drei** se ressemblent, beaucoup de gens disent donc **zwo**. Répétez pour vérifier : Ich wiederhole: …\n\n**Les montants :** 49,90 € → neunundvierzig **Euro** neunzig. 1.250 € → eintausendzweihundertfünfzig Euro. En allemand, le point des milliers ne se dit pas ; la virgule sépare les centimes.\n\n**Quand vous calculez à voix haute :** 40 **plus** 5 ist 45. 40 € + 19 % → vierzig Euro plus neunzehn Prozent.\n\n**Faites avancer la conversation :**\n\n• Mit wem spreche ich, bitte? (notez le nom)\n• Es geht um meine Rechnung vom 2. Juni.\n• Was schlagen Sie vor?\n• Damit bin ich einverstanden. / Das genügt mir leider nicht.\n• **Ich fasse zusammen:** Sie schicken mir bis Freitag ein neues Gerät.\n• Könnten Sie mir das bitte per E-Mail bestätigen?\n\nLes deux dernières sont les plus importantes. Ce que personne n'a écrit est difficile à prouver plus tard.",
    "head": [
     "vous lisez",
     "vous dites"
    ],
    "examples": [
-    "J'appelle à cause d'une facture fausse.",
+    "J'appelle à cause d'une erreur sur ma facture.",
     "Un instant, s'il vous plaît, je note votre nom.",
     "La facture a été mal calculée : ce ne sont que deux mois, pas trois."
    ],
@@ -352,7 +352,7 @@
     ],
     [
      "Que dites-vous à la fin pour que personne n'oublie ce que vous avez convenu ?",
-     "Vous répétez le résultat, et l'autre côté peut dire oui.",
+     "Vous répétez le résultat, et l'autre personne peut dire oui.",
      "Posez cette question au début.",
      "Rien n'est alors fixé."
     ],
@@ -373,7 +373,7 @@
      "Jusqu'à quand Iryna peut-elle aller à la salle ?",
      "Le contrat se termine le 31 août.",
      "Elle a résilié le 14 juin, mais le contrat continue.",
-     "Le 15 juillet est la date pour l'offre avec la pause."
+     "Le 15 juillet est la date limite pour l'offre avec la pause."
     ],
     [
      "Vrai ou faux ?",
@@ -423,7 +423,7 @@
   }
  ],
  "mistakes": [
-  "On résilie + accusatif, sans préposition.",
+  "kündigen + accusatif, sans préposition.",
   "Pronom relatif : das (= welches).",
   "bitten + accusatif.",
   "warten demande auf. Dans une lettre ferme, employez erwarten + accusatif.",
@@ -431,7 +431,7 @@
   "einzahlen = mettre de l'argent sur un compte."
  ],
  "cloze": {
-  "task": "Marek écrit à son opérateur téléphonique. Choisissez le bon mot pour chaque trou. À la partie 1 des „Sprachbausteine“ du telc B1, vous avez aussi trois possibilités pour chaque trou.",
+  "task": "Marek écrit à son opérateur téléphonique. Choisissez le bon mot pour chaque trou. À la partie 1 des „Sprachbausteine“ (éléments de langue) du telc B1, vous avez aussi trois possibilités pour chaque trou.",
   "why": [
    "die Rechnung, accusatif : Ich habe die Rechnung erhalten.",
    "Une opposition : le contrat dit autre chose. Le verbe est à la fin.",
@@ -521,7 +521,7 @@
    "Pour les réclamations, allez au premier étage, s'il vous plaît."
   ],
   [
-   "plainte, réclamation",
+   "réclamation, plainte",
    "Votre réclamation est en cours d'examen."
   ],
   [
@@ -598,7 +598,7 @@
   ],
   [
    "lettre de rappel, mise en demeure",
-   "La deuxième mise en demeure coûte cinq euros en plus."
+   "La deuxième lettre de rappel coûte cinq euros en plus."
   ],
   [
    "bénéfice ; gain",
@@ -652,7 +652,7 @@
   ],
   [
    "Écoutez. De quoi la femme se plaint-elle ?",
-   "La mauvaise couleur est arrivée : gris au lieu de vert."
+   "Ce n'est pas la bonne couleur : gris au lieu de vert."
   ],
   [
    "Écrivez le pronom relatif.",
@@ -708,11 +708,11 @@
   ],
   [
    "Écrivez le verbe au parfait (Perfekt).",
-   "behalten – hat behalten, sans un autre ge-."
+   "behalten – hat behalten, sans ge- en plus."
   ],
   [
    "Quel mot convient ? Wenn man Geld von der Bank leiht, muss man meistens ___ zahlen.",
-   "Ce que la banque prend pour prêter de l'argent."
+   "Ce que la banque prend quand elle prête de l'argent."
   ],
   [
    "Dites-le plus calmement. Commencez par „Ich möchte“.",
@@ -759,7 +759,7 @@
    "Pas réel dans le passé : deux fois hätte."
   ],
   [
-   "Dites calmement en allemand : Je suis désolé, mais je ne suis pas d'accord.",
+   "Dites calmement en allemand : Je suis désolé(e), mais je ne suis pas d'accord.",
    ""
   ],
   [

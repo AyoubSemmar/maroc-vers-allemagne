@@ -99,3 +99,9 @@ Neutral Latin American Spanish. Give the German term in brackets the first time 
 | Stadtmauer, Fähre, Gebiet, Gegend, Umgebung, Ufer | muralla, ferri, zona / territorio, zona, alrededores, orilla | |
 | Führerschein, Vorfahrt, Gehweg, Kreisverkehr, Einbahnstraße, wenden, Einfahrt | licencia de manejo, preferencia de paso, banqueta (acera), glorieta (rotonda), calle de un solo sentido, dar vuelta, entrada para autos | |
 | Konjunktiv II; real / nicht real; an deiner Stelle | Konjunktiv II (keep the German name); real / irreal; yo que tú, en tu lugar | |
+| Passiv, Aktiv (Vorgang / Zustandsresultat) | voz pasiva (Passiv), voz activa; acción / resultado | |
+| Amt, Bescheid, Frist, Widerspruch, Antrag, Unterlagen | oficina (pública), resolución, plazo, recurso (presentar un recurso), solicitud, documentos | |
+| Ausländerbehörde, Aufenthaltstitel, Bürgeramt, Standesamt | oficina de extranjería, permiso de residencia, oficina de atención al ciudadano, registro civil | |
+| Mieter, Vermieter, Hausmeister, Nebenkosten, Abrechnung, Kündigungsfrist, Übergabe, Schimmel | inquilino, casero, encargado del edificio, gastos adicionales, cuenta anual de gastos, plazo de preaviso, entrega (del departamento), moho | arrendador, conserje |
+| Treppenhaus, Hof, Flur, Klingel, Müllabfuhr, Hausordnung | escalera del edificio, patio, pasillo, timbre, servicio de basura, reglamento de la casa | |
+| Bewerbung, Anschreiben, Lebenslauf, Stelle, Ausbildung, Probezeit, Zeugnis, Stellenanzeige | solicitud de empleo, carta de presentación, currículum, puesto, formación profesional, periodo de prueba, certificado, anuncio de empleo | |

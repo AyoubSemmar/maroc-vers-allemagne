@@ -83,3 +83,7 @@ Give the German term in brackets the first time a lesson uses it: l'accusatif (A
 - B1 (check): Plusquamperfekt = le plus-que-parfait, never « le passé antérieur »; Halle in a firm = l'atelier, never « le hall »; Klinik = l'hôpital (« la clinique » is private in French).
 - B1 (check): irreal = ce qui n'est pas réel, never « le monde pas réel »; Ausbildung = la formation, never « le stage »; Arbeitstage = les jours de travail, never « jours ouvrables » (= Werktage); hochladen = déposer en ligne, never « télécharger ».
 - B1 (check): nachfragen = demander des précisions, poser des questions; at a firm: relancer; never « redemander ». sounds polite = c'est poli, never « cela sonne poli ».
+- B1 (check): Goethe/ÖSD = l'examen Goethe/ÖSD (de l'examen, à l'examen), never « du Goethe/ÖSD »; mit der Uhr = en temps limité, never « avec la montre »; raten in a test = répondre au hasard, not « deviner ».
+- B1 (check): bis wann = dans quel délai, pour quand, au plus tard quand; bis elf Uhr as a deadline = à onze heures au plus tard; never « jusqu'à quand », « avant onze heures ».
+- B1 (check): klagen (court) = intenter une action en justice, never « porter plainte » (= Anzeige erstatten); Straftat = l'infraction pénale; Briefwahl = le vote par correspondance; Mahnung = la lettre de rappel; Dolmetscher = l'interprète, never « traducteur ».
+- B1 (check): eventuell = éventuellement (no false friend in French, the English note does not fit); time word in the sentence = l'indication de temps, never « le temps » alone.
