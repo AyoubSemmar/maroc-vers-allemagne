@@ -1,0 +1,708 @@
+{
+ "title": "Sie sind krank: Was sagen Sie, und wer hilft? — Beim Arzt und in der Apotheke",
+ "intro": "Sie sind krank. Jetzt müssen Sie in einer Praxis anrufen, sagen, wo es wehtut, und die Ärztin verstehen. In dieser Lektion lernen Sie Wörter für den Körper und für Krankheiten. Sie lernen auch, mit **sollte** einen Rat zu geben (Rat = Das ist gut für Sie, tun Sie es!). Und Sie benutzen **mir** in Sätzen wie Ich wasche mir die Hände. Am Ende wissen Sie, wen Sie anrufen, wenn die Praxis zu ist.",
+ "goals": [
+  "sagen, was Ihnen fehlt: **Mir ist schlecht. Ich habe seit drei Tagen Husten.**",
+  "einen Rat verstehen und geben: **Sie sollten sich ausruhen.**",
+  "sagen, was passiert ist: **Ich habe mir den Arm gebrochen.**",
+  "einen Termin machen und Medikamente kaufen",
+  "wissen, wann man 112 anruft und wann 116 117"
+ ],
+ "dialogue": {
+  "scene": "Diego geht es nicht gut. Er ist in der Praxis von Frau Dr. Wolf. Hören Sie zuerst zu und antworten Sie auf die Fragen. Lesen Sie dann den Text: Was soll Diego tun?",
+  "lines": [
+   "Hallo, Herr Rojas. Wo tut es weh?",
+   "Ich bin seit Montag krank. Ich muss viel husten, und beim Essen habe ich oben starke Schmerzen.",
+   "Ist Ihr Körper auch heiß?",
+   "Ja, vor dem Schlafen waren es mehr als 38 Grad.",
+   "Ich möchte in Ihren Mund sehen. – Ja, alles ist rot. Holen Sie jetzt ganz viel Luft.",
+   "Habe ich etwas Schlimmes?",
+   "Nein, das ist nicht so schlimm. Bleiben Sie zu Hause, schlafen Sie viel und trinken Sie genug.",
+   "Ich bin doch Koch. Darf ich in zwölf Stunden wieder zur Arbeit?",
+   "Nein, das ist zu früh! Ich gebe Ihnen ein Papier für Ihren Chef: Diese Woche bleiben Sie zu Hause. Für den Husten gebe ich Ihnen auch etwas.",
+   "Danke schön. Soll ich noch einen Termin machen?",
+   "Nein, das ist nur nötig, wenn Sie in ein paar Tagen noch krank sind. Alles Gute!"
+  ],
+  "checks": [
+   [
+    "Was hat Diego?",
+    "„Nein, nur eine starke Erkältung.“",
+    "Das fragt er, und die Ärztin sagt nein.",
+    "Er spricht über den Hals, nicht über den Magen."
+   ],
+   [
+    "Was soll Diego tun?",
+    "„Sie sollten sich ausruhen und viel trinken.“",
+    "Die Ärztin sagt: auf keinen Fall.",
+    "Das sagt die Ärztin nicht."
+   ],
+   [
+    "Wann muss Diego wiederkommen?",
+    "Das sagt die Ärztin ganz am Ende. Wird es besser, dann muss er nicht kommen.",
+    "Freitag ist der letzte Tag von der Krankmeldung.",
+    "Das sagt niemand."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Was fehlt Ihnen? Sagen, was wehtut",
+   "text": "Die Ärztin fragt: **Was fehlt Ihnen?** oder **Was kann ich für Sie tun?** Für die Antwort gibt es vier Arten von Sätzen.\n\n1. **Mir tut** … **weh**: Mir tut der Hals weh. Plural: Mir **tun** die Ohren weh.\n2. **Ich habe** + Wort + **-schmerzen**: Ich habe Rückenschmerzen. Hier steht kein Artikel. Auch: Ich habe Husten, Schnupfen, Fieber.\n3. **Mir ist** schlecht. Mir ist schwindlig. Die Person steht im Dativ (die Form für „wem?“). **Mir ist schlecht** heißt: Mein Bauch ist nicht in Ordnung, und ich möchte nichts essen. Mir **geht es** schlecht ist allgemein: Ich bin krank oder traurig.\n4. **Ich bin** erkältet. Ich bin allergisch **gegen** Nüsse.\n\nSagen Sie auch, wie lange es schon so ist, mit **seit** und der Gegenwart: Ich **habe** seit drei Tagen Husten.\n\n**Hören Sie auf h und ch.** Am Anfang hören Sie das h, es klingt wie Luft aus dem Mund: **H**als, **h**usten. Nach einem Vokal hört man es meistens nicht, und der Vokal ist lang: Za**h**n, O**h**r. ch klingt in Bau**ch** dunkel und in schle**ch**t hell.",
+   "head": [
+    "Teil vom Körper",
+    "mit wehtun",
+    "mit haben"
+   ],
+   "tableCells": [
+    [
+     "(zwischen dem Kopf und dem Rest vom Körper)",
+     "(hinten, von oben bis unten)",
+     "(Dorthin kommt das Essen.)",
+     "(Damit hört man.)",
+     "(im Mund, weiß und hart)",
+     "(oben, mit dem Gesicht)"
+    ]
+   ],
+   "examples": [
+    "Seit einem Tag kann ich fast nichts essen, der Bauch tut weh.",
+    "Beim Aufstehen heute habe ich gedacht, dass ich falle.",
+    "Wenn ich Luft hole, habe ich hier starke Schmerzen.",
+    "Meine Nase läuft, ich huste viel, und ich bleibe im Bett."
+   ],
+   "checks": [
+    [
+     "Welcher Satz ist richtig?",
+     "Plural: tun. Und die Person steht im Dativ.",
+     "die Augen ist Plural. Darum heißt das Verb tun.",
+     "Die Augen sind das Subjekt, und die Person steht im Dativ: mir."
+    ],
+    [
+     "Vor drei Tagen haben Sie Fieber bekommen, und Sie haben es noch. Was sagen Sie?",
+     "seit + Gegenwart: Es ist jetzt noch so.",
+     "Das heißt: Das Fieber ist weg.",
+     "Bei der Zeit bis jetzt brauchen Sie seit."
+    ],
+    [
+     "Hören Sie. Was ist das Problem?",
+     "„Seit heute Nacht tut mir ein Zahn weh.“ Das h in Zahn hört man nicht.",
+     "Sie hören Zahn, nicht Bauch.",
+     "Über Husten sagt die Person nichts."
+    ]
+   ]
+  },
+  {
+   "title": "Sie sollten: ein guter Rat",
+   "text": "Für einen Rat nimmt man **sollte**, und am Ende steht der Infinitiv (die Grundform): Sie **sollten** zum Arzt **gehen**. Sie finden, das ist eine gute Idee. Aber die andere Person entscheidet selbst.\n\nDie Endungen kennen Sie von konnte und wollte: ich sollte, du solltest, er sollte. Die gleiche Form kann auch Vergangenheit sein (Gestern sollte ich arbeiten). Sprechen Sie aber über **jetzt oder später**, dann ist sollte ein Rat.\n\nVergleichen Sie mit **soll**:\n• Du **solltest** mehr schlafen. Das ist mein Rat.\n• Ich **soll** mehr schlafen. Eine andere Person hat es mir gesagt, zum Beispiel der Arzt.\n\nMit **nicht** sagen Sie, was nicht gut ist: Sie sollten heute **nicht** arbeiten. Mit **unbedingt** wird der Rat stärker: Du solltest **unbedingt** zum Arzt gehen!\n\nFragt eine Freundin **Was soll ich machen?**, dann antworten Sie mit du solltest. Das ist freundlich und klingt nicht hart.",
+   "head": [
+    "Person",
+    "sollte",
+    "Beispiel"
+   ],
+   "examples": [
+    "Warme Getränke sind jetzt gut für dich.",
+    "Mit diesen Tabletten nehmen Sie heute lieber den Bus.",
+    "Er wartet schon viel zu lange, das ist nicht gut. Er braucht einen Termin!",
+    "Ich huste die ganze Nacht. Welches Medikament hilft?"
+   ],
+   "checks": [
+    [
+     "Ihre Freundin ist erkältet. Welcher Rat ist richtig?",
+     "solltest auf Position 2, bleiben am Ende.",
+     "Der Infinitiv steht am Ende.",
+     "Nach sollte steht kein zu."
+    ],
+    [
+     "Welche Form passt?",
+     "ihr hat die Endung -t: ihr solltet.",
+     "sollten passt zu wir, sie und Sie.",
+     "solltest passt zu du."
+    ]
+   ]
+  },
+  {
+   "title": "Ruhen Sie sich aus! Sagen, was jemand tun soll",
+   "text": "Beim Arzt hören Sie oft den Imperativ (Trinken Sie!). Die drei Formen kennen Sie: Trink! Trinkt! Trinken Sie! Jetzt kommen Verben mit **sich** dazu.\n\nDas kleine Wort passt zur Person: du → **dich**, ihr → **euch**, Sie → **sich**. Es steht direkt nach dem Verb. Bei Sie steht es nach Sie: Ruhen **Sie sich** aus!\n\n**nicht** steht vor dem Teil vom Verb, der am Ende steht: Steh **nicht** auf! Gibt es keinen solchen Teil, dann steht es oft ganz am Ende: Rauchen Sie **nicht**!\n\nWie stark ist ein Satz? Oben steht der stärkste, unten der weichste:\n\n1. Sie **müssen** im Bett bleiben. Es geht nicht anders.\n2. **Bleiben Sie** im Bett! So sagt es der Arzt.\n3. Sie **sollten** im Bett bleiben. Ein guter Rat.\n4. Sie **könnten** einen Tee trinken. Nur eine Idee.\n\nBei Kollegen und Nachbarn klingen Nummer 3 und 4 am besten. Auch der Imperativ mit **bitte** ist in Ordnung.",
+   "head": [
+    "Verb",
+    "du",
+    "ihr",
+    "Sie"
+   ],
+   "tableCells": [
+    [
+     "(nichts tun, eine Pause machen)",
+     "(einen Stuhl nehmen)",
+     "(sich mit Wasser sauber machen)",
+     "(liegen, nicht aus dem Bett gehen)",
+     "(liegen oder sitzen bleiben)"
+    ]
+   ],
+   "examples": [
+    "Hier ist ein Stuhl für Sie. Ich möchte Ihren Hals ansehen.",
+    "Leg dich aufs Sofa und nimm dir ein großes Glas!",
+    "Ihr seid ganz schmutzig! Geht bitte ins Bad!",
+    "Nehmen Sie heute lieber den Bus!"
+   ],
+   "checks": [
+    [
+     "Das Taxi für Frau Klein wartet. Was sagen Sie zu ihr?",
+     "Zuerst das Verb, dann Sie, dann sich.",
+     "sich steht nach Sie, nicht davor.",
+     "dich passt zu du. Bei Sie heißt es sich."
+    ],
+    [
+     "Welcher Satz ist am weichsten?",
+     "könnten ist nur eine Idee.",
+     "müssen heißt: Es geht nicht anders.",
+     "Der Imperativ sagt klar, was die Person tun soll."
+    ]
+   ]
+  },
+  {
+   "title": "Ich wasche mir die Hände: mir oder mich?",
+   "text": "Ich wasche **mich** kennen Sie schon. Jetzt sagen Sie, welchen Teil vom Körper Sie waschen: Ich wasche **mir die Hände**.\n\nWarum wird aus mich jetzt mir? Im Satz steht schon eine Sache im Akkusativ (die Form für „wen oder was?“): die Hände. Dann steht die Person im Dativ, wie bei Ich gebe **dir das Buch**. Fragen Sie sich also: **Gibt es noch eine Sache im Akkusativ?**\n\n• nein → **mich, dich**: Ich kämme mich.\n• ja → **mir, dir**: Ich kämme mir **die Haare**.\n\nNur bei **ich** und **du** sieht man den Unterschied. sich, uns und euch sind in beiden Fällen gleich.\n\nSehen Sie jetzt auf den Artikel: Man sagt normalerweise **die** Hände, nicht „meine Hände“. Das Wort mir zeigt schon, zu wem sie gehören.\n\nSo können Sie über den ganzen Morgen sprechen: Ich putze mir die Zähne. Ich ziehe mir **eine Jacke** an. In einer Frage: Hast **du dir** die Hände gewaschen?",
+   "note": "Tipp: Zählen Sie: Steht nach dem Verb nur die Person, dann nehmen Sie mich. Steht dort die Person und noch eine Sache, dann nehmen Sie mir.",
+   "head": [
+    "Person",
+    "ohne Sache",
+    "mit Sache"
+   ],
+   "examples": [
+    "Wenn ich gegessen habe, gehe ich ins Bad und mache meinen Mund sauber.",
+    "Der Boden ist kalt, du sollst nicht ohne etwas an den Füßen laufen!",
+    "Sie steht im Bad, und auf ihrem Kopf ist Shampoo.",
+    "Wart ihr im Bad? Das Essen ist fertig!"
+   ],
+   "checks": [
+    [
+     "Welches Wort passt?",
+     "Es gibt eine Sache im Akkusativ (die Haare), also: mir.",
+     "die Haare steht schon im Akkusativ. Darum steht die Person im Dativ.",
+     "sich passt zu er, sie und Sie."
+    ],
+    [
+     "Welcher Satz ist richtig?",
+     "Es gibt keine andere Sache im Akkusativ: dich.",
+     "warm ist keine Sache. Ohne Sache brauchen Sie dich.",
+     "sich passt nicht zu du."
+    ]
+   ]
+  },
+  {
+   "title": "Was ist passiert? Nach einem Unfall",
+   "text": "Nach einem Unfall fragt jemand: **Was ist passiert?** Sie antworten im Perfekt. Die Regel für mir und mich ist gleich.\n\n• Ich habe **mich** verletzt. Es gibt keine andere Sache.\n• Ich habe **mir den Arm** gebrochen. Die Sache ist der Arm.\n• Ich habe **mich** geschnitten. Mit **in den** Finger hört man beides: mich oder mir in den Finger geschnitten.\n• Ich habe **mir** wehgetan. Bei **wehtun** steht immer der Dativ, auch ohne eine andere Sache.\n\nAlle diese Verben mit sich brauchen **haben**. Nur fallen braucht sein: Ich **bin** auf der Treppe gefallen.\n\nErzählen Sie es in drei Sätzen: **wo** Sie waren, **was** passiert ist, **was** jetzt wehtut. Ich war in der Küche. Ich habe mich geschnitten. Die Hand tut sehr weh.\n\nIst es bei der Arbeit oder auf dem Weg zur Arbeit passiert? Sagen Sie es am gleichen Tag dem Arzt und Ihrem Chef. Dann zahlt nicht Ihre Krankenkasse, sondern die Versicherung von Ihrer Firma für Unfälle (**Berufsgenossenschaft**). Können Sie nicht weiterarbeiten? Dann müssen Sie zu einem besonderen Arzt für Unfälle bei der Arbeit gehen, dem **Durchgangsarzt**.",
+   "head": [
+    "Verb",
+    "Was ist passiert?"
+   ],
+   "tableCells": [
+    [
+     "(einen Unfall haben, und etwas tut weh)",
+     "(mit einem Messer in die eigene Haut kommen)",
+     "(Der Arm ist kaputt.)",
+     "(etwas tun, und danach hat man Schmerzen)",
+     "(plötzlich auf dem Boden liegen)"
+    ]
+   ],
+   "examples": [
+    "In der Küche ist das Messer in seine Hand gekommen.",
+    "Ich kann jetzt sechs Wochen nicht laufen, der Arzt hat es fest gemacht.",
+    "Sie hat eine Stufe nicht gesehen, und jetzt braucht sie einen Arzt.",
+    "Du bist gefallen! Hast du Schmerzen?"
+   ],
+   "checks": [
+    [
+     "Welcher Satz ist richtig?",
+     "Es gibt eine Sache im Akkusativ (den Fuß), also mir. Und haben.",
+     "den Fuß ist der Akkusativ. Darum heißt die Person mir.",
+     "Verben mit sich brauchen haben."
+    ],
+    [
+     "Hören Sie. Was ist Oleh passiert?",
+     "„Ich bin auf der Straße gefallen.“",
+     "Niemand spricht über ein Messer.",
+     "Er war zu Fuß."
+    ]
+   ]
+  },
+  {
+   "title": "Der Weg zum Arzt",
+   "text": "Mit den meisten Problemen geht man zuerst zum **Hausarzt**. Er ist Ihr Arzt für alles. Sie können die Praxis selbst wählen. Bei Problemen mit den Zähnen rufen Sie direkt einen Zahnarzt an.\n\n1. **Rufen Sie an und machen Sie einen Termin.** Sagen Sie, ob Sie neu sind und ob es schnell gehen muss (**dringend**). Vielleicht fragt man Sie, wie Sie versichert sind: **gesetzlich** (in einer normalen Krankenkasse, wie die meisten Leute) oder **privat**.\n2. **Bringen Sie Ihre Karte mit.** Die **Versichertenkarte** bekommen Sie von Ihrer Krankenkasse. Sie heißt auch Gesundheitskarte.\n3. **Der Arzt sieht sich Ihren Körper an**: untersuchen, die **Untersuchung**.\n4. **Sie bekommen, was Sie brauchen:** ein **Rezept** für die Apotheke, eine **Krankmeldung** (ein Papier für die Arbeit) oder eine **Überweisung** (ein Papier für einen anderen Arzt). Sie gehen damit zum **Facharzt**. Er kennt einen Teil vom Körper besonders gut, zum Beispiel die Ohren oder die Haut.\n\nVorsicht, zwei Wörter bedeuten auch etwas anderes: Ein Rezept kann auch zum Kochen sein, und mit einer Überweisung kann man auch Geld schicken.\n\nDas Rezept ist meistens nicht mehr aus Papier. Die Apotheke liest es mit Ihrer Karte. Sie können nicht kommen? Dann sagen Sie den Termin früh ab.",
+   "head": [
+    "Praxis",
+    "Sie"
+   ],
+   "tableCells": [
+    [
+     "(Kennen wir Sie schon?)",
+     "(Muss es heute sein?)",
+     "(Welche Krankenkasse haben Sie?)",
+     "(Können Sie um elf kommen?)",
+     "(Wir brauchen die Karte von Ihrer Krankenkasse.)"
+    ],
+    [
+     "(Das ist mein erster Termin hier.)",
+     "(Ich kann nicht warten, ich habe 39,5 Grad.)",
+     "(in einer normalen Krankenkasse)",
+     "(Um elf habe ich Zeit. Was brauchen Sie von mir?)",
+     "(Gut, ich habe sie dabei.)"
+    ]
+   ],
+   "examples": [
+    "Waren Sie noch nie hier bei Dr. Wolf?",
+    "Sie hat mir ein Rezept gegeben, und jetzt gehe ich in die Apotheke.",
+    "Mein Hausarzt kann mir nicht helfen. Ich muss zu einem Arzt für die Ohren.",
+    "Um zehn sieht der Arzt Sie an, und kurz danach können Sie gehen."
+   ],
+   "checks": [
+    [
+     "Ihr Hausarzt weiß nicht, was mit Ihrem Ohr ist. Was bekommen Sie für den nächsten Arzt?",
+     "Damit gehen Sie zum Facharzt.",
+     "Mit einem Rezept gehen Sie in die Apotheke.",
+     "Dieses Papier ist für Ihre Arbeit."
+    ],
+    [
+     "Die Praxis fragt: „Ist es dringend?“ Welche Antwort passt?",
+     "dringend = Sie können nicht warten. Starke Schmerzen sind ein guter Grund.",
+     "Das ist die Antwort auf eine andere Frage: Waren Sie schon einmal bei uns?",
+     "Man fragt hier nicht nach der Karte."
+    ]
+   ]
+  },
+  {
+   "title": "In der Apotheke",
+   "text": "Medikamente bekommen Sie in der **Apotheke**. Für einige brauchen Sie ein Rezept, für andere nicht, zum Beispiel für vieles gegen eine Erkältung. Die Mitarbeiter sagen Ihnen auch, was gut für Sie ist: **beraten**.\n\nSie möchten etwas **gegen** ein Problem? Fragen Sie: Haben Sie ein Mittel **gegen** Schnupfen? Nach gegen steht der Akkusativ: gegen **den** Husten.\n\nDann müssen Sie drei Dinge verstehen:\n\n• **Wie oft?** einmal, zweimal, dreimal **täglich** = am Tag.\n• **Wann?** **vor dem** Essen, **nach dem** Essen, **vor dem** Schlafen.\n• **Wie lange?** nicht länger als fünf Tage.\n\nBei einer **Salbe** (eine Creme vom Arzt oder aus der Apotheke) hören Sie: zweimal täglich auf den Arm.\n\nSagen Sie auch, was für Sie wichtig ist: Ich bin **schwanger**. Ich bin allergisch gegen … Ich nehme noch andere Medikamente. Haben Sie etwas nicht verstanden? Dann fragen Sie noch einmal: Also dreimal täglich nach dem Essen?",
+   "head": [
+    "Apotheke",
+    "Sie"
+   ],
+   "tableCells": [
+    [
+     "(Wie kann ich Ihnen helfen?)",
+     "(Damit geht es Ihnen bald besser.)",
+     "(morgens, mittags und abends, wenn Sie gegessen haben)",
+     "(Nein, danach möchte man schlafen.)",
+     "(der Preis, und: Werden Sie schnell gesund!)"
+    ],
+    [
+     "(Meine Nase läuft, was hilft?)",
+     "(Einmal am Tag oder mehrmals?)",
+     "(Darf ich dann mit dem Auto nach Hause?)",
+     "(In Ordnung. Wie viel muss ich zahlen?)",
+     "(Vielen Dank und tschüs!)"
+    ]
+   ],
+   "examples": [
+    "Beim Trinken tut es oben weh. Welches Medikament hilft?",
+    "Morgens, mittags und abends essen Sie zuerst etwas, und dann nehmen Sie eine.",
+    "Vor dem Schlafen soll Ihnen jemand mit dieser Creme helfen, denn dort kommen Sie selbst nicht hin.",
+    "Kann ich das hier einfach kaufen, oder muss ich zuerst zum Arzt?"
+   ],
+   "checks": [
+    [
+     "Hören Sie. Wann nehmen Sie die Tabletten?",
+     "„… immer vor dem Essen.“",
+     "Sie hören vor, nicht nach.",
+     "Die Person spricht über das Essen."
+    ],
+    [
+     "Welche Frage ist richtig?",
+     "gegen + Akkusativ: den Husten.",
+     "Es soll bei einer Krankheit helfen. Dann brauchen Sie gegen.",
+     "Nach gegen steht der Akkusativ, nicht der Dativ."
+    ]
+   ]
+  },
+  {
+   "title": "112 oder 116 117?",
+   "text": "In Deutschland sollten Sie zwei Nummern immer im Kopf haben. Beide kosten nichts, und bei beiden hilft man Ihnen Tag und Nacht.\n\n**112** rufen Sie an, wenn jemand vielleicht stirbt (**Lebensgefahr**): Jemand atmet nicht, wacht nicht auf, hat sehr starke Schmerzen in der Brust, oder es gab einen schlimmen Unfall. Dann kommt der **Krankenwagen**. Sagen Sie, wo Sie sind, was passiert ist und wie viele Personen Hilfe brauchen. Warten Sie dann: Die Person am Telefon fragt noch etwas und sagt, wann Sie auflegen können.\n\n**116 117** rufen Sie an, wenn die Praxen zu sind, am Abend oder am Wochenende. Sie sind krank und können nicht bis Montag warten, aber es ist nicht gefährlich. Man sagt Ihnen, welcher Arzt in Ihrer Nähe offen hat. Diese Nummer hilft Ihnen auch, einen Termin beim Facharzt zu finden.\n\nDie **Notaufnahme** ist im Krankenhaus. Dort hilft man bei Unfällen und schlimmen Krankheiten. Die Ärzte helfen zuerst den Personen, die am schlimmsten krank sind. Mit einer Erkältung warten Sie dort viele Stunden.\n\nSie sind nicht sicher, und es ist vielleicht gefährlich? Rufen Sie 112 an.",
+   "head": [
+    "Wer hilft?",
+    "Situation"
+   ],
+   "tableCells": [
+    [
+     "(Jemand stirbt vielleicht.)",
+     "(Jemand stirbt vielleicht.)",
+     "(Die Praxis ist zu.)",
+     "(Die Praxis ist offen.)"
+    ],
+    [
+     "(Jemand holt keine Luft mehr.)",
+     "(Auf der Straße ist etwas sehr Schlimmes passiert.)",
+     "(am Wochenende ein sehr heißer Körper)",
+     "(Die Nase läuft, und die Praxis ist offen.)"
+    ]
+   ],
+   "examples": [
+    "Hilfe! Der Mann von nebenan holt keine Luft mehr!",
+    "Im Krankenhaus sind viele Leute vor uns, wir sitzen schon lange hier.",
+    "Bleiben Sie ruhig, in ein paar Minuten ist Hilfe da."
+   ],
+   "checks": [
+    [
+     "Es ist Samstagabend. Ihr Hals tut weh, und Sie haben 38,5 Grad. Welche Nummer rufen Sie an?",
+     "Die Praxen sind zu, aber es ist nicht gefährlich.",
+     "Diese Nummer ist nur, wenn jemand vielleicht stirbt.",
+     "Am Samstagabend ist die Praxis normalerweise zu."
+    ],
+    [
+     "Ein Mann liegt auf der Straße und spricht nicht. Was sagen Sie am Telefon zuerst?",
+     "Sie sagen, was passiert ist und wo.",
+     "In dieser Situation brauchen Sie keinen Termin.",
+     "Der Mann braucht jetzt Hilfe."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Dieser Zettel hängt an der Tür von einer Praxis. Lebensgefahr heißt: Jemand stirbt vielleicht. Lesen Sie den Zettel und antworten Sie auf die Fragen.",
+   "checks": [
+    [
+     "Es ist Dienstag, der 3. August, 10 Uhr. Sie haben hohes Fieber. Was tun Sie?",
+     "Dr. Wolf ist nicht da, und am Tag hilft Dr. Lang. Rufen Sie dort vorher an.",
+     "Die Praxis ist bis zum 13. August geschlossen.",
+     "Diese Nummer ist für den Abend und das Wochenende."
+    ],
+    [
+     "Richtig oder falsch?",
+     "Man kann sie nur bis Freitag, 30. Juli, bestellen.",
+     "Lesen Sie den Anfang: nur bis zum 30. Juli."
+    ],
+    [
+     "Wann können Sie wieder zu Dr. Wolf gehen?",
+     "„Ab Montag, 16. August, sind wir wieder für Sie da.“",
+     "An diesem Tag ist die Praxis noch geschlossen.",
+     "Das ist vor dem Urlaub von der Praxis."
+    ]
+   ]
+  },
+  {
+   "task": "Dieser Text liegt bei einem Medikament in der Packung. Hustensaft, hier kurz der Saft, ist ein Medikament zum Trinken gegen Husten. Solche Texte gibt es beim Lesen in Teil 4 der DTZ-Prüfung. Lesen Sie die Sätze: richtig oder falsch?",
+   "checks": [
+    [
+     "Richtig oder falsch?",
+     "„Kinder ab 6 Jahren“: Mit vier Jahren ist ein Kind zu jung.",
+     "Lesen Sie den Anfang: nur für Kinder ab 6 Jahren."
+    ],
+    [
+     "Richtig oder falsch?",
+     "Erwachsene nehmen dreimal am Tag 10 ml: Das sind 30 ml.",
+     "Dreimal 10 ml sind 30 ml."
+    ],
+    [
+     "Richtig oder falsch?",
+     "„Nehmen Sie den Saft nicht länger als fünf Tage.“",
+     "Nach fünf Tagen sollte man zum Arzt gehen und den Saft nicht allein weiternehmen."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Bei diesem Gefühl im Bauch sagt man: mir ist. „Ich bin schlecht“ heißt: Ich bin kein guter Mensch, oder ich kann etwas nicht gut.",
+  "die Hände steht im Akkusativ. Darum steht die Person im Dativ.",
+  "den Arm steht im Akkusativ. Darum heißt die Person mir.",
+  "Nach sollte steht kein zu.",
+  "Bei Sie heißt das kleine Wort sich. dich passt zu du.",
+  "Es ist jetzt noch so: seit + Dativ und die Gegenwart.",
+  "Nach gegen steht der Akkusativ."
+ ],
+ "cloze": {
+  "task": "Diego schreibt seiner Deutschlehrerin. Wählen Sie für jede Lücke das richtige Wort.",
+  "why": [
+   "ich kann.",
+   "fallen – ist gefallen.",
+   "den Arm ist die Sache im Akkusativ. Darum steht die Person im Dativ.",
+   "ich soll: Die Ärztin hat es gesagt.",
+   "Das Verb heißt wehtun: Der Arm tut weh.",
+   "schicken: Die Person steht im Dativ, die Sache (die Hausaufgaben) steht im Akkusativ."
+  ]
+ },
+ "produce": {
+  "startsTask": "Sprechen Sie zuerst. Lesen Sie die Situation und antworten Sie laut. Sehen Sie danach eine mögliche Antwort an.",
+  "startsText": [
+   "Mein Körper ist seit zwei Tagen heiß, und beim Essen habe ich oben Schmerzen.",
+   "Bleib zu Hause, schlaf viel und nimm dir oft ein Glas Wasser oder Tee!",
+   "Hallo, meine Nase läuft die ganze Zeit. Welches Medikament hilft?",
+   "Beim Kochen hatte ich einen kleinen Unfall, und jetzt kann ich nichts festhalten.",
+   "Ich nehme selten das Auto, und jeden Tag esse ich Äpfel und Bananen."
+  ],
+  "task": "Schreiben Sie jetzt eine Nachricht an eine Arztpraxis (25 bis 40 Wörter). Sie haben am Donnerstag einen Termin und können nicht kommen.",
+  "points": [
+   "Welcher Termin geht nicht?",
+   "Warum können Sie nicht kommen?",
+   "Bitten Sie um einen neuen Termin."
+  ],
+  "check": [
+   "Ich habe zu allen drei Punkten etwas geschrieben.",
+   "Ich schreibe Sie, nicht du.",
+   "Die Frage nach dem neuen Termin ist höflich: Könnten Sie … oder Haben Sie …?",
+   "Am Anfang steht ein Gruß. Am Ende stehen ein Gruß, mein Vorname und mein Nachname."
+  ]
+ },
+ "words": [
+  [
+   "der Teil vom Körper zwischen dem Kopf und den Schultern; auch: innen, wo das Essen nach unten geht",
+   "Es tut beim Essen weh, und im Spiegel sieht man es auch."
+  ],
+  [
+   "der Teil im Bauch, in den das Essen kommt",
+   "Wenn ich zu viel Kaffee trinke, tut mir der Bauch weh."
+  ],
+  [
+   "Damit hört man; man hat zwei davon.",
+   "Sprechen Sie bitte auf meiner rechten Seite, dort höre ich besser!"
+  ],
+  [
+   "die Seite hinten am Körper, zwischen Hals und Po",
+   "Sie sitzen den ganzen Tag? Dann gehen Sie oft ins Schwimmbad!"
+  ],
+  [
+   "einer von den weißen, harten Teilen im Mund; man beißt damit",
+   "Hier links kann ich nicht mehr gut beißen."
+  ],
+  [
+   "Man ist nicht krank; auch: Gesundheit! sagt man, wenn jemand niest.",
+   "Wer jeden Tag Äpfel isst, wird nicht so oft krank."
+  ],
+  [
+   "Man hat sie, wenn man nicht gesund ist.",
+   "Keine Angst, in einer Woche sind Sie wieder gesund!"
+  ],
+  [
+   "Man hustet, und die Nase läuft.",
+   "Meine Nase läuft ein bisschen, aber es ist nicht schlimm."
+  ],
+  [
+   "Man hat plötzlich hohes Fieber, und der ganze Körper tut weh.",
+   "Sie hat hohes Fieber und kann eine Woche nicht arbeiten."
+  ],
+  [
+   "Luft kommt laut und schnell aus dem Mund, weil der Hals krank ist.",
+   "Am Tag geht es, aber wenn es dunkel ist, kann ich nicht schlafen."
+  ],
+  [
+   "laut Luft aus dem Mund stoßen, weil man krank ist",
+   "Niemand konnte schlafen, denn sein Hals war krank und er war so laut."
+  ],
+  [
+   "Die Nase läuft, und man braucht viele Taschentücher.",
+   "Nachts bekomme ich keine Luft durch die Nase und liege wach."
+  ],
+  [
+   "Husten und eine Nase haben, die läuft",
+   "Sofia hustet und geht heute nicht in die Schule."
+  ],
+  [
+   "Man hat das Gefühl, dass sich alles dreht (mir ist …).",
+   "Auf dem Wasser hat sich alles gedreht."
+  ],
+  [
+   "gesund sein und viel Kraft haben",
+   "Zwei Wochen am Meer, und ich habe wieder viel Kraft!"
+  ],
+  [
+   "Luft holen",
+   "Holen Sie langsam Luft, und keine Angst!"
+  ],
+  [
+   "der Arzt, zu dem man zuerst geht (eine Frau: die Hausärztin)",
+   "Seit 2015 gehe ich immer in die gleiche Praxis, und er weiß alles über mich."
+  ],
+  [
+   "ein Arzt für einen Teil vom Körper, zum Beispiel für die Augen (eine Frau: die Fachärztin)",
+   "Ich brauche einen Termin für meine Haut, aber ich muss drei Monate warten."
+  ],
+  [
+   "die Karte von der Krankenkasse; man zeigt sie beim Arzt",
+   "Zeigen Sie mir bitte die Karte von Ihrer Krankenkasse."
+  ],
+  [
+   "den Körper genau ansehen (das macht der Arzt)",
+   "Er sieht in den Mund und in die Ohren von dem Kind."
+  ],
+  [
+   "Der Arzt sieht sich den Körper genau an.",
+   "Kommen Sie bitte ohne Frühstück in die Praxis!"
+  ],
+  [
+   "ein Rezept für ein Medikament geben (das macht der Arzt)",
+   "Es tut so weh! Geben Sie mir bitte ein Rezept."
+  ],
+  [
+   "jemandem sagen, was gut für ihn ist oder was er kaufen kann",
+   "Die Frau dort hat mir alles gut erklärt, und jetzt weiß ich, was hilft."
+  ],
+  [
+   "etwas, was gegen eine Krankheit oder ein Problem hilft",
+   "Schon meine Oma hat das getrunken, wenn sie Husten hatte."
+  ],
+  [
+   "eine Creme aus der Apotheke, zum Beispiel gegen Schmerzen",
+   "Ihre Haut an den Fingern ist rot? Dann nehmen Sie diese Creme!"
+  ],
+  [
+   "einen Unfall haben, und danach tut etwas weh oder blutet",
+   "Die Autos sind kaputt, aber alle Menschen sind gesund."
+  ],
+  [
+   "etwas mit einem Messer teilen; mit sich: mit dem Messer in die eigene Haut kommen",
+   "Pass auf deine Finger auf, das Messer ist scharf!"
+  ],
+  [
+   "einen Unfall haben, und im Arm oder im Bein ist etwas kaputt",
+   "Sie kann vier Wochen nicht schreiben, die Hand ist fest verbunden."
+  ],
+  [
+   "ein großes Auto, das kranke Menschen schnell ins Krankenhaus bringt",
+   "Er muss sofort ins Krankenhaus! Wählen Sie bitte 112!"
+  ],
+  [
+   "der Teil vom Krankenhaus, in dem man bei Unfällen sofort Hilfe bekommt",
+   "Auch um drei Uhr nachts hilft man Ihnen dort im Krankenhaus."
+  ],
+  [
+   "Die Frau bekommt ein Baby.",
+   "In drei Monaten kommt ihr Baby."
+  ],
+  [
+   "nicht gut für die Gesundheit",
+   "Zigaretten machen krank."
+  ],
+  [
+   "ganz sicher, auf jeden Fall",
+   "Geh ins Kino, er ist wirklich toll!"
+  ]
+ ],
+ "practice": [
+  [
+   "Was fehlt der Person? Hören Sie und wählen Sie.",
+   "„Fieber habe ich nicht.“ Also nur Husten und Schnupfen."
+  ],
+  [
+   "Welche Sätze gehören zusammen? Verbinden Sie.",
+   "Denken Sie an den Teil vom Körper: essen – Magen, Musik – Ohren, laufen – Füße, Zahnarzt – Zahn."
+  ],
+  [
+   "Ihr Bauch ist nicht in Ordnung, und Sie möchten nichts essen. Welcher Satz ist richtig?",
+   "Die Person steht im Dativ: mir ist schlecht."
+  ],
+  [
+   "Die Schmerzen sind noch da. Schreiben Sie das fehlende Wort.",
+   "Von früher bis jetzt: seit + Dativ."
+  ],
+  [
+   "Geben Sie einen Rat. Schreiben Sie das Verb in der richtigen Form.",
+   "Ein Rat für du: du solltest."
+  ],
+  [
+   "Geben Sie einen Rat. Schreiben Sie das Verb in der richtigen Form.",
+   "Ein Rat für Sie: Sie sollten."
+  ],
+  [
+   "Welcher Rat ist richtig?",
+   "ihr solltet, kein zu, und der Infinitiv steht am Ende."
+  ],
+  [
+   "Schreiben Sie das fehlende Wort.",
+   "Bei Sie heißt das kleine Wort sich."
+  ],
+  [
+   "Schreiben Sie das fehlende Wort.",
+   "du → dich."
+  ],
+  [
+   "Sie machen Ihre Hände sauber. Welcher Satz ist richtig?",
+   "die Hände steht im Akkusativ. Darum heißt die Person mir."
+  ],
+  [
+   "Schreiben Sie das fehlende Wort.",
+   "die Zähne steht im Akkusativ, also du → dir."
+  ],
+  [
+   "Schreiben Sie das fehlende Wort.",
+   "Es gibt keine andere Sache im Akkusativ: mich."
+  ],
+  [
+   "Schreiben Sie das fehlende Wort.",
+   "die Schuhe steht im Akkusativ, also: mir."
+  ],
+  [
+   "Welcher Satz ist richtig?",
+   "Verben mit sich brauchen haben, und schneiden → geschnitten."
+  ],
+  [
+   "Wann ist der Termin? Hören Sie und wählen Sie.",
+   "Heute ist nichts mehr frei. morgen, und Viertel nach elf = 11.15."
+  ],
+  [
+   "Verbinden Sie das Papier oder die Karte mit dem richtigen Satz.",
+   "Rezept – Apotheke, Krankmeldung – Arbeit, Überweisung – Facharzt, Karte – Krankenkasse. damit = mit dieser Sache."
+  ],
+  [
+   "Hören Sie und schreiben Sie das fehlende Wort.",
+   "verschreiben – hat verschrieben, ohne ge-."
+  ],
+  [
+   "Wie viele Tabletten nehmen Sie am Tag? Hören Sie und wählen Sie.",
+   "Morgens eine und abends zwei: zusammen drei."
+  ],
+  [
+   "Sie sind in der Apotheke. Welche Frage ist richtig?",
+   "gegen + Akkusativ: der Schnupfen → den Schnupfen."
+  ],
+  [
+   "Schreiben Sie das Gegenteil von gut.",
+   "gut ↔ schlecht. Auch schädlich passt."
+  ],
+  [
+   "Bringen Sie die Wörter in die richtige Reihenfolge. Sie geben einer kranken Kollegin einen Rat. Fangen Sie mit Sie an.",
+   "sollten auf Position 2, bleiben am Ende."
+  ],
+  [
+   "Bringen Sie die Wörter in die richtige Reihenfolge. Sie erzählen von einem Unfall. Fangen Sie mit ich an.",
+   "habe auf Position 2, dann mir, und gebrochen am Ende."
+  ],
+  [
+   "Sagen Sie es weicher: Geben Sie einen Rat.",
+   "sollten, und der Infinitiv steht am Ende."
+  ],
+  [
+   "Sagen Sie es mit dem Imperativ.",
+   "du → dich, direkt nach dem Verb."
+  ],
+  [
+   "Eine Frau ist von einer Leiter gefallen und wacht nicht auf. Was tun Sie?",
+   "Sie stirbt vielleicht: 112."
+  ],
+  [
+   "Sagen Sie den Grund. Schreiben Sie das fehlende Wort.",
+   "Das Verb steht am Ende, und der Satz sagt den Grund: weil."
+  ],
+  [
+   "Vergleichen Sie. Schreiben Sie die richtige Form.",
+   "gut – besser."
+  ],
+  [
+   "Fragen Sie höflicher.",
+   "In der indirekten Frage steht das Verb am Ende: ist."
+  ],
+  [
+   "Schreiben Sie das Wort in der richtigen Form.",
+   "mit + Dativ: das Glas → einem Glas."
+  ],
+  [
+   "Bringen Sie die Wörter in die richtige Reihenfolge. Was machen Sie, wenn Ihr Körper sehr heiß ist? Fangen Sie mit wenn an.",
+   "Das Verb steht am Ende vom Teil mit wenn, dann kommt bleibe ich."
+  ],
+  [
+   "Sprechen Sie: Vor drei Tagen hat Ihr Hals angefangen wehzutun, und es ist noch so. Benutzen Sie seit und das Wort mit -schmerzen. Fangen Sie an mit: Ich habe …",
+   ""
+  ],
+  [
+   "Sprechen Sie: Ihr Freund ist schon zwei Wochen krank und wartet nur. Geben Sie ihm einen starken Rat mit unbedingt. Fangen Sie an mit: Du …",
+   ""
+  ]
+ ]
+}
