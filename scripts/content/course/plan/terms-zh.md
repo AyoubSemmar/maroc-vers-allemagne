@@ -73,3 +73,13 @@ Proposed for A2 and B1 (not yet used in A1): Perfekt 现在完成时; Präteritu
 - "Put the words in order" = 把词排成句子; "Write the sentence about yesterday" = 把句子改成说昨天的事, not 写出关于昨天的句子.
 - "the past with haben / sein" = 用 haben / sein 的 Perfekt; job or role of a word = 作用, not 任务.
 - Every translated German example: look at du / Sie / ihr in the German line, not in the English one (English "you" hides it).
+
+## B1
+- B1: Wortfamilie 词族; Dialekt / Hochdeutsch 方言 / 标准德语; Perfekt 现在完成时 (Perfekt), Partizip 第二分词; Station (Wiederholung) 第 … 关; Aussprache 发音; Teilnehmer 学员; Intensivkurs 强化班; Prüfer 考官; Partner (exam) 搭档; Position 1 占第 1 位.
+- B1: regelmäßige / unregelmäßige / gemischte Verben 规则动词 / 不规则动词 / 混合变化动词; Märchen 童话.
+- B1: Zeitsatz 时间从句; Waschsalon 自助洗衣店; Perfekt after nachdem: keep the word Perfekt; Trennung 分手 / 分居, Scheidung 离婚.
+- B1: Plusquamperfekt 过去完成时; Einbrecher 入室窃贼, Einbruch 入室盗窃, Täter 作案人, Zeuge 目击证人, (Diebstahl) anzeigen 报案; Spur 痕迹 / 线索.
+- B1: nämlich (解释原因的小词); Hauptsatz / Nebensatz 主句 / 从句; Sprachbausteine keep German; satt 饱; Nachspeise / Dessert / Nachtisch 甜点.
+- B1: zweiteilige Wörter 成对的词; Verein 俱乐部; Probetraining / Schnupperstunde 体验课; Gegner 对手; Komparativ 比较级; Hallenbad 室内游泳馆.
+- B1: Infinitiv mit zu 带 zu 的不定式; nicht brauchen zu 不必; Zweck um … zu 目的; Versichertenkarte 医保卡.
+- B1: lassen 让 / 叫人（做）; Kostenvoranschlag 费用预估单; Werkstatt 修车厂; Änderungsschneiderei 改衣店; statt … zu 不……而是; ohne … zu 不……就; Auftrag 委托.
