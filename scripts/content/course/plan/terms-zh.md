@@ -67,7 +67,7 @@ Proposed for A2 and B1 (not yet used in A1): Perfekt 现在完成时; Präteritu
 
 ## From the strict check of A2 (valid in every level)
 
-- Umlaut = 变音; first time in a lesson 变音（字母上的两点）. Never 两点 or 两个点 alone (also "two o'clock", "two points"): 没有变音, not 不带两点. Still to change in a2-05 and a2-15.
+- Umlaut = 变音; first time in a lesson 变音（字母上的两点）. Never 两点 or 两个点 alone (also "two o'clock", "two points"): 没有变音, not 不带两点.
 - eine Freundin / meine Freundin = 朋友 (if the sex matters: 朋友（女）); 女朋友 only for a love relationship.
 - Silvester = 跨年夜（12 月 31 日）, not 除夕; Neujahr = 元旦, not 新年 / 春节.
 - "Put the words in order" = 把词排成句子; "Write the sentence about yesterday" = 把句子改成说昨天的事, not 写出关于昨天的句子.
