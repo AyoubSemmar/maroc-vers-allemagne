@@ -1,0 +1,714 @@
+{
+ "title": "Menyusuri jalan: waktu, tempat, dan arah — Die Straße entlang: Zeit, Ort und Richtung",
+ "intro": "in, nach, vor, bis, durch, gegen: kata-kata kecil ini menyatakan kapan Anda tiba dan lewat mana Anda pergi. Sebagian besar sudah Anda kenal. Di pelajaran ini Anda menatanya: waktu, jalan, dan tiga pertanyaan **wo, wohin, woher**. Anda juga belajar kata pendek yang dipakai semua orang di Jerman, seperti **raus**, **rein**, dan **runter**, serta bahasa yang diperlukan di lalu lintas, sampai kecelakaan kecil.",
+ "goals": [
+  "mengatakan dengan tepat kapan sesuatu terjadi: **in zwei Tagen**, **nach zwei Tagen**, **vor zwei Tagen**",
+  "menjelaskan jalan dengan mobil, sepeda, atau berjalan kaki",
+  "memilih kata yang benar untuk **wo, wohin**, dan **woher**",
+  "memahami dan memakai **raus, rein, runter, rauf, rüber**",
+  "menyusun waktu, alasan, cara, dan tempat dalam urutan yang baik, serta menemukan letak **nicht**"
+ ],
+ "dialogue": {
+  "scene": "Marek harus mengantar kiriman ke rumah sakit. Oleh sudah ada di sana. Marek meneleponnya dari mobil vannya. Dengarkan dulu dan jawab pertanyaannya. Lalu baca teksnya dan cari semua kata yang menunjukkan arah.",
+  "lines": [
+   "Oleh, aku tidak menemukan jalan masuk ke rumah sakit!",
+   "Kamu di mana sekarang?",
+   "Aku berhenti di seberang balai kota, tepat di belakang bundaran.",
+   "Berarti kamu sudah kelewatan. Bisa putar balik?",
+   "Tidak, ini jalan satu arah.",
+   "Baik, kalau begitu jalan terus, lewati taman dan putari gereja. Setelah itu susuri Hafenstraße sampai lampu lalu lintas.",
+   "Lalu?",
+   "Jalan masuknya di sebelah kiri, di tengah tikungan. Masuk pelan-pelan, banyak pejalan kaki.",
+   "Makasih! Lima menit lagi aku sampai.",
+   "Sip, aku turun dan bantu kamu."
+  ],
+  "checks": [
+   [
+    "Di mana Marek ketika menelepon?",
+    "Dia berkata: „Ich stehe gegenüber dem Rathaus.“",
+    "Dia sedang mencari jalan masuk ke rumah sakit.",
+    "Dia baru akan melewati taman nanti."
+   ],
+   [
+    "Mengapa Marek tidak putar balik?",
+    "Dia berada di jalan satu arah: eine Einbahnstraße.",
+    "Tidak ada yang berbicara tentang macet.",
+    "Dia tidak mengatakan apa-apa tentang waktu ketika Oleh bertanya."
+   ],
+   [
+    "Di mana Oleh sekarang?",
+    "Dia berkata „ich komme runter“. Jadi sekarang dia di atas.",
+    "Dia akan ada di sana beberapa menit lagi, tetapi belum.",
+    "Yang di dalam mobil adalah Marek, bukan Oleh."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Kapan? in, nach, vor, um, gegen",
+   "text": "Kata-kata ini sudah Anda kenal. Pasangan yang sulit adalah **in** dan **nach**, jadi mulai dari situ.\n\n**in** melihat ke depan dari sekarang: Es ist Montag. **In zwei Tagen** habe ich Prüfung. Itu hari Rabu.\n\n**nach** dipakai dalam cerita. Anda menghitung dari suatu saat di masa lalu: Er suchte lange. **Nach zwei Tagen** fand er den Schlüssel. Dengan peristiwa, nach hanya berarti lebih lambat daripada peristiwa itu, juga di masa depan: **nach der Pause**, **nach dem Essen**.\n\n**vor** dengan lama waktu melihat ke belakang dari sekarang: **Vor zwei Tagen** war ich beim Arzt. Dengan peristiwa, vor berarti lebih awal daripada peristiwa itu: **vor dem Essen**, **vor dem Unfall**.\n\nKetiganya memakai datif (Dativ): in ein**em** Monat, vor ein**er** Stunde, nach zwei Jahr**en**.\n\nUntuk jam diperlukan dua kata. **um** menyebut waktu tepat: um halb neun. **gegen** berarti kira-kira jam itu, sedikit lebih awal atau lebih lambat: gegen halb neun.\n\nBandingkan lagi: Der Bus kommt **in** zehn Minuten = saya sedang menunggu. Der Bus kam **nach** zehn Minuten = saya bercerita tentang kemarin.",
+   "note": "Dalam bahasa Indonesia “dua hari lagi” (in zwei Tagen), “dua hari kemudian” (nach zwei Tagen), dan “dua hari yang lalu” (vor zwei Tagen) juga berbeda. Dalam bahasa Jerman kata kecilnya diletakkan di depan waktu.",
+   "head": [
+    "kata",
+    "artinya",
+    "contoh"
+   ],
+   "tableCells": [
+    null,
+    [
+     "dari sekarang ke masa depan",
+     "lebih lambat daripada sesuatu, sering dalam cerita",
+     "dari sekarang ke belakang; lebih awal daripada sesuatu",
+     "waktu tepat",
+     "kira-kira jam itu"
+    ],
+    null
+   ],
+   "examples": [
+    "Sebulan lagi saya mendapat mobil baru.",
+    "Kami terjebak macet. Setelah satu jam baru jalan lagi.",
+    "Tiga tahun lalu saya belum punya SIM.",
+    "Saya sampai di rumah lagi sekitar jam enam."
+   ],
+   "checks": [
+    [
+     "Hari ini 1 Maret, dan kursus Anda mulai 8 Maret. Apa yang Anda katakan?",
+     "Anda melihat dari hari ini ke masa depan: in.",
+     "vor einer Woche ada di masa lalu.",
+     "seit berarti sudah mulai dan masih berlangsung."
+    ],
+    [
+     "Seseorang bercerita. Kata mana yang cocok?",
+     "Anda menghitung dari suatu saat dalam cerita: nach.",
+     "in menghitung dari sekarang, padahal cerita ini di masa lalu.",
+     "seit memerlukan sesuatu yang masih berlangsung."
+    ]
+   ]
+  },
+  {
+   "title": "Mulai kapan, sampai kapan, berapa lama?",
+   "text": "Lihat satu peristiwa dari tiga sisi:\n\n• **Vor** einem Jahr bin ich nach Köln gekommen. Satu saat di masa lalu.\n• **Seit** einem Jahr wohne ich hier. Mulai waktu itu dan masih berlaku, jadi kata kerjanya dalam bentuk sekarang.\n• **Ab** Mai arbeite ich im Krankenhaus. Mulai pada saat ini dan berlanjut.\n\n**bis** adalah akhirnya. Di depan hari, bulan, jam, atau kata seperti morgen ia berdiri sendiri: bis Freitag, bis morgen. Di depan artikel diperlukan **bis zu**: bis **zum** Wochenende, bis **zur** Prüfung.\n\n**von … bis** dan **zwischen … und** memerlukan kedua ujung: von acht bis zwölf, zwischen acht und zwölf. Dengan von … bis berarti seluruh waktunya. Dengan zwischen berarti terjadi pada suatu saat di dalamnya: Der Techniker kommt zwischen acht und zwölf.\n\n**innerhalb von** + datif menyebut waktu paling lama yang Anda punya: innerhalb von drei Tagen.\n\n**über** + akusatif (Akkusativ) berarti lebih dari: über **eine** Stunde. **während** + genitif sudah Anda kenal: während **der** Fahrt.",
+   "head": [
+    "kata",
+    "contoh",
+    "arti"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "mulai hari itu",
+     "mulai dulu, masih berlangsung",
+     "sampai saat itu",
+     "awal dan akhir",
+     "pada suatu saat di antaranya",
+     "dalam waktu itu atau lebih cepat",
+     "lebih lama daripada",
+     "pada waktu yang sama"
+    ]
+   ],
+   "examples": [
+    "Mulai minggu depan tidak ada bus lagi di sini.",
+    "Sampai musim gugur jalan itu menjadi lokasi proyek.",
+    "Kami menunggu polisi lebih dari dua jam.",
+    "Mohon bayar surat tilang itu dalam waktu satu minggu."
+   ],
+   "checks": [
+    [
+     "Kata mana yang cocok?",
+     "Mulai di masa lalu dan masih berlangsung: seit.",
+     "vor drei Monaten adalah satu saat di masa lalu.",
+     "ab menyebut titik awal, misalnya ab Mai."
+    ],
+    [
+     "Bentuk mana yang cocok?",
+     "Di depan artikel diperlukan bis zu + datif: die Prüfung, bis zur Prüfung.",
+     "bis tidak bisa langsung di depan die Prüfung.",
+     "zum untuk kata der dan kata das."
+    ]
+   ]
+  },
+  {
+   "title": "Jalan: vorbei, herum, entlang, durch",
+   "text": "Saat menjelaskan jalan, beberapa kata depan punya **dua bagian**. Kata bendanya berada di antaranya:\n\n• **an** der Schule **vorbei**: Anda melewati sekolah dan jalan terus. an memakai datif.\n• **um** den Park **herum**: Anda berbelok melingkar, dan taman ada di tengah. um memakai akusatif.\n• **vom** Balkon **aus**: titik tempat Anda melihat atau berangkat.\n\n**entlang** diletakkan **setelah** kata benda, dan kata bendanya dalam akusatif: **die Straße entlang**, **den Kanal entlang**. Anda juga akan mendengar am Kanal entlang. Di koran Anda membacanya di depan kata benda, biasanya dengan genitif: entlang des Kanals. Itu cukup dikenali.\n\n**durch** = masuk di satu sisi, keluar di sisi lain: durch **den** Park. **gegen** = sampai membentur sesuatu: gegen **einen** Baum. Keduanya memakai akusatif.\n\n**bis zu** = sampai: bis **zur** Kreuzung. **gegenüber** = di seberang, berhadapan: gegenüber **der** Post, atau gegenüber **von der** Post. Dengan mir, dir, ihm, kata itu diletakkan sesudahnya: Er sitzt **mir gegenüber**.\n\nDua kata kecil membuatnya lebih tepat: **mitten** auf der Kreuzung (tepat di tengah), **quer** über den Platz (dari satu sisi ke sisi lain). Dan **parallel zu** + datif berarti berdampingan ke arah yang sama: Der Weg läuft parallel zur Straße.",
+   "head": [
+    "kata depan",
+    "kasus",
+    "contoh"
+   ],
+   "examples": [
+    "Lewati rumah sakit lalu belok kanan.",
+    "Kami bersepeda mengelilingi seluruh danau.",
+    "Susuri jalan ini sampai jembatan.",
+    "Dari menara terlihat seluruh kota."
+   ],
+   "checks": [
+    [
+     "Bentuk mana yang cocok?",
+     "an … vorbei memakai datif: am Supermarkt.",
+     "Tanpa an, vorbei tidak punya bagian pertama.",
+     "um berpasangan dengan herum, bukan dengan vorbei."
+    ],
+    [
+     "Kata mana yang cocok?",
+     "entlang diletakkan setelah kata benda, dan kata bendanya dalam akusatif.",
+     "der Strand itu nominatif.",
+     "um berpasangan dengan herum, bukan dengan entlang."
+    ],
+    [
+     "Dengarkan. Apa yang dilakukan mobil itu?",
+     "gegen die Mauer: mobilnya menabrak tembok.",
+     "Itu berarti an der Mauer vorbei.",
+     "gegenüber menunjukkan tempat. Di sini mobilnya bergerak."
+    ]
+   ]
+  },
+  {
+   "title": "wo, wohin, woher: satu tempat, tiga kata",
+   "text": "Untuk setiap tempat bahasa Jerman mengajukan tiga pertanyaan: **Wohin** gehst du? **Wo** bist du? **Woher** kommst du? Kata depannya berubah menurut pertanyaannya. Baca setiap baris tabel dari kiri ke kanan.\n\nWohin dan wo sering memakai kata depan yang sama dengan kasus berbeda: **in die** Stadt, **in der** Stadt. Untuk woher aturan ini hampir selalu benar:\n\n• Kalau Anda berkata **in**, Anda datang **aus**: im Büro – **aus dem** Büro, in der Türkei – **aus der** Türkei.\n• Kalau Anda berkata **an, auf**, atau **bei**, Anda datang **von**: am Bahnhof – **vom** Bahnhof, beim Arzt – **vom** Arzt.\n\n**Orang** selalu memerlukan **zu, bei, von**: zu meiner Schwester, bei meiner Schwester, von meiner Schwester. Anda tidak bisa pergi “in den Arzt”.\n\n**Negara**: kebanyakan nama tanpa artikel: nach Marokko, in Marokko, aus Marokko. Sebagian memakai artikel, dan itu terdengar: **die** Türkei, **die** Ukraine, **die** Schweiz, **der** Iran, **der** Irak, dan jamak **die** USA. Maka Anda berkata **in die** Ukraine, **in den** Iran, **in die** USA – dan **aus der** Ukraine, **aus dem** Iran, **aus den** USA. Iran dan Irak juga Anda baca tanpa artikel: in Iran.\n\n**nach Hause, zu Hause, von zu Hause** dipelajari sebagai tiga ungkapan.",
+   "head": [
+    "wohin?",
+    "wo?",
+    "woher?"
+   ],
+   "examples": [
+    "Leila berasal dari Iran, tetangga saya dari Swiss.",
+    "Saya baru saja dari dokter gigi.",
+    "Musim panas nanti kami pergi ke Ukraina.",
+    "Kapan kamu berangkat dari rumah hari ini?"
+   ],
+   "checks": [
+    [
+     "Bentuk mana yang cocok?",
+     "Wo? Orang: bei + datif, beim Friseur.",
+     "nach untuk kota dan negara tanpa artikel.",
+     "Untuk orang tidak dipakai in."
+    ],
+    [
+     "Bentuk mana yang cocok?",
+     "in der Schule – aus der Schule. Datif setelah aus.",
+     "von memakai datif, dan di sini Anda perlu aus.",
+     "aus tidak pernah memakai akusatif."
+    ]
+   ]
+  },
+  {
+   "title": "raus, rein, rauf, runter, rüber",
+   "text": "Dua kata kecil menunjukkan arah dari sudut pandang pembicara:\n\n• **her** = ke arah saya: Komm bitte **her**!\n• **hin** = menjauh dari saya: Da ist ein Fest. Gehst du **hin**?\n\nAnda mengenalnya dari **woher** dan **wohin**. Untuk tempat yang sudah disebut dipakai **dahin**: Wie komme ich dahin? Keduanya juga bergabung dengan kata lain. Ada yang mengetuk, dan Anda di dalam: Kommen Sie **herein**! Anda berdiri di luar dan menunjukkan pintu kepada seseorang: Gehen Sie **hinein**!\n\nDalam bahasa Jerman sehari-hari tidak ada yang memikirkan ini lama-lama. Bentuk pendek diawali **r-** dan benar untuk **kedua** arah: Komm **rein**! Geh **rein**! Anda akan mendengar raus, rein, rauf, runter, rüber sepanjang hari. Bentuk panjang dipakai dalam surat, buku, dan kalimat sopan.\n\nDengan kata kerja gerak, kata-kata itu bisa dipisah: Ich **gehe** mal kurz **raus**. Er **ist** schnell **rausgegangen**. Vergiss nicht, den Müll **runterzubringen**.\n\nDengan **runter** dan **rauf**, jalan yang dilalui diletakkan di depannya dalam akusatif: Er geht **die Treppe runter**.\n\nSimak bunyi terakhirnya. **raus** berakhir dengan s dan berarti keluar. **rauf** berakhir dengan f dan berarti naik.",
+   "head": [
+    "sehari-hari",
+    "menjauh dari pembicara",
+    "ke arah pembicara"
+   ],
+   "examples": [
+    "Silakan masuk dan duduk!",
+    "Liftnya rusak, kita harus naik tangga.",
+    "Tetangga sebentar datang mampir.",
+    "Mohon jangan melempar apa pun dari balkon ke bawah!"
+   ],
+   "checks": [
+    [
+     "Dengarkan. Anak-anak harus pergi ke mana?",
+     "raus = keluar dari rumah.",
+     "Untuk ke atas Anda mendengar rauf, dengan f.",
+     "Untuk masuk ke rumah Anda mendengar rein."
+    ],
+    [
+     "Anda berada di apartemen di lantai 4. Teman Anda membunyikan bel di bawah. Apa yang Anda katakan?",
+     "Teman Anda di bawah dan harus naik: rauf.",
+     "runter adalah jalan ke bawah.",
+     "raus adalah jalan keluar dari gedung."
+    ]
+   ]
+  },
+  {
+   "title": "losfahren, tetapi überholen",
+   "text": "Ada lagi kata kecil yang bergabung dengan kata kerja gerak dan **bisa dipisah**:\n\n• **los** = mulai: Wir fahren um acht **los**. Sebagai kata sendiri: Los! Es geht los.\n• **weiter** = terus: Fahren Sie bitte **weiter**!\n• **weg** = pergi: Der Radfahrer fuhr einfach **weg**.\n• **zurück** = kembali: Wann kommst du **zurück**?\n\nKata kecilnya terdengar ditekan: **LOS**fahren, **WEI**terfahren. Perfekt-nya punya ge di tengah: losgefahren.\n\nBanyak kata kerja lalu lintas diawali **über-**. Di sini tekanan suara ada di bagian kedua, dan tidak ada yang terpisah: über**HO**len, über**QUE**ren, über**FAH**ren. Jadi **tidak ada ge** dalam Perfekt: Er hat mich **überholt**. Wir haben die Straße **überquert**. Dan zu berada di depan: Es ist verboten, hier **zu überholen**.\n\nKata kerja dengan über- juga bisa terpisah. Dengarkan bedanya: über**SET**zen = menerjemahkan, **Ü**bersetzen = menyeberangi sungai dengan perahu. Anda cukup bisa mendengarnya, tidak perlu memakainya.",
+   "head": [
+    "kata kerja",
+    "bentuk sekarang",
+    "Perfekt"
+   ],
+   "examples": [
+    "Tolong pasang sabuk pengaman, kita berangkat!",
+    "Sebelum tikungan ini tidak boleh menyalip.",
+    "Setelah istirahat kami langsung melanjutkan perjalanan.",
+    "Apakah Anda menyeberang jalan saat lampu merah?"
+   ],
+   "checks": [
+    [
+     "Bentuk mana yang benar?",
+     "über- di sini tidak ditekan, jadi tidak ada ge.",
+     "ge di tengah untuk kata kerja yang bisa dipisah seperti losfahren.",
+     "ge tidak pernah diletakkan di depan über-."
+    ],
+    [
+     "Kalimat mana yang benar?",
+     "losfahren bisa dipisah: los + ge + fahren, dengan sein.",
+     "ge diletakkan antara los dan fahren.",
+     "fahren dari satu tempat ke tempat lain memakai sein."
+    ]
+   ]
+  },
+  {
+   "title": "Urutan di tengah kalimat, dan letak nicht",
+   "text": "Anda tahu kerangka kalimat Jerman: posisi 1, kata kerja, bagian tengah, akhir. Kalau banyak yang ada di tengah, urutan ini membantu: **waktu – alasan – cara – tempat**. Kapan? Mengapa? Bagaimana? Ke mana?\n\nIni bantuan, bukan hukum. Makin penting atau makin baru sesuatu, makin **belakang** letaknya. Ich fahre morgen mit dem Zug **nach Bonn** menjawab: ke mana? Ich fahre nach Bonn **mit dem Zug** juga bisa kalau “naik kereta” adalah hal barunya. Dan Anda selalu boleh membawa satu bagian ke posisi 1: **Morgen** fahre ich …\n\n**Di mana letak nicht?**\n\n**1. Di depan** bagian yang disangkal. Di kebanyakan kalimat itu cara atau tempat: Ich fahre heute **nicht mit dem Auto**. Wir wohnen **nicht im Zentrum**. Er ist **nicht schnell** gefahren. Kata sifat dengan sein juga begitu: Die Straße ist **nicht breit**.\n\n**2. Selain itu di akhir**, tetapi sebelum bagian kedua kata kerja: Ich habe den Radfahrer **nicht gesehen**. Ich rufe ihn heute **nicht an**. Er kommt morgen **nicht**.\n\nJadi kata waktu dan objek dengan der, mein, atau nama biasanya berada di depan nicht. Dengan ein atau tanpa artikel dipakai **kein**: Ich habe kein Auto.",
+   "head": [
+    "awal",
+    "waktu",
+    "alasan",
+    "cara",
+    "tempat",
+    "akhir"
+   ],
+   "examples": [
+    "Pada hari Minggu bus tidak sampai ke pelabuhan.",
+    "Sayangnya saya tidak melihat lampu lalu lintasnya.",
+    "Hari ini dia tidak turun di alun-alun pasar."
+   ],
+   "checks": [
+    [
+     "Kalimat mana yang benar?",
+     "Objek dengan der diletakkan di depan nicht, dan partisip di akhir.",
+     "Partisip harus berada di akhir.",
+     "Kata kerja haben harus di posisi 2."
+    ],
+    [
+     "„Gehst du zu Fuß?“ Jawaban mana yang benar?",
+     "nicht menyangkal caranya, jadi diletakkan di depan zu Fuß.",
+     "zu Fuß menyebut caranya. nicht harus di depannya.",
+     "Kata kerja harus di posisi 2."
+    ]
+   ]
+  },
+  {
+   "title": "Di jalan: peraturan, dan kecelakaan kecil",
+   "text": "**Beberapa peraturan dalam kata-kata.** Di persimpangan tanpa rambu atau lampu: **rechts vor links**. Mobil dari kanan punya **Vorfahrt** (hak jalan lebih dulu). Di dalam kota batas kecepatan biasanya 50. Semua orang di mobil harus **angeschnallt** (memakai sabuk pengaman), dan pengemudi tidak boleh memegang ponsel selama mesin menyala. Anak di bawah 12 tahun yang tingginya kurang dari 1,50 m memerlukan kursi khusus (**der Sitz**, der Kindersitz).\n\n**Beberapa hal punya dua atau tiga nama.** der Gehweg juga disebut der Gehsteig atau der Bürgersteig. Di berita, mobil disebut **der Pkw**. Truk disebut **der Lkw** atau **der Laster**. Di beberapa kota, Straßenbahn disebut die Tram. Batas kecepatan di rambu adalah **die Geschwindigkeitsbeschränkung**. Dalam teks tertulis pendek, **per** berarti mit: per Bahn, per E-Mail.\n\n**Setelah kecelakaan:**\n1. Berhenti, dan amankan lokasinya. Jangan pernah langsung pergi.\n2. Menolong. Kalau ada yang terluka, telepon **112**. Nomor polisi **110**.\n3. Catat nama, alamat, **Kennzeichen** (pelat nomor), dan asuransi orang satunya. Ambil foto.\n4. Ceritakan apa yang terjadi, tetapi jangan menandatangani bahwa itu kesalahan Anda.\n\n**Surat izin mengemudi.** SIM dari negara di luar Uni Eropa biasanya hanya berlaku selama **enam bulan pertama** setelah Anda pindah ke Jerman. Setelah itu Anda memerlukan SIM Jerman, dan ini memakan waktu. Jadi tanyakan sedini mungkin ke kantor urusan SIM (die Führerscheinstelle). Untuk sebagian orang ada peraturan lain. Misalnya, SIM Ukraina diakui selama pemiliknya mendapat perlindungan sementara di Uni Eropa.",
+   "head": [
+    "yang Anda katakan",
+    "kapan"
+   ],
+   "tableCells": [
+    null,
+    [
+     "pertama-tama",
+     "menyatakan siapa yang punya hak jalan",
+     "menjelaskan apa yang terjadi",
+     "meminta data orang satunya",
+     "bertanya kepada saksi"
+    ]
+   ],
+   "examples": [
+    "Pengemudi membunyikan klakson, tetapi pejalan kaki itu tidak mendengar apa-apa.",
+    "Mobil itu keluar mundur dari jalan masuk rumah.",
+    "Untunglah tidak terjadi hal buruk."
+   ],
+   "checks": [
+    [
+     "Seorang pesepeda jatuh dan terbaring di jalan. Apa yang Anda katakan pertama kali?",
+     "Manusia dulu. Setelah itu baru bicara soal mobil dan surat-surat.",
+     "Sepeda tidak punya pelat nomor, dan itu bukan pertanyaan pertama.",
+     "Soal uang jauh belakangan."
+    ],
+    [
+     "Tidak ada rambu dan lampu. Sebuah mobil datang dari kanan. Mana yang benar?",
+     "rechts vor links: mobil dari kanan punya Vorfahrt.",
+     "Anda datang dari sebelah kiri pengemudi lain, jadi Anda menunggu.",
+     "Kecepatan tidak berpengaruh."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Jonas menjelaskan kepada Amina cara menuju acara panggang-panggang. Baca surelnya dan buat gambar kecil jalannya. Lalu jawab pertanyaannya. (entgegenkommen = datang menjemput seseorang di jalan)",
+   "checks": [
+    [
+     "Naik sepeda: apa yang ada tepat setelah jembatan?",
+     "Amina menyeberangi jembatan lalu bersepeda melewati hutan kecil.",
+     "Bundaran ada setelah hutan.",
+     "Tempat parkir ada di ujung, di seberang rumah."
+    ],
+    [
+     "Naik bus: di mana Amina harus turun?",
+     "„nicht an der Kirche …, sondern eine Haltestelle weiter“.",
+     "Dari gereja dia harus berjalan lebih dari setengah jam.",
+     "weiter berarti halte berikutnya ke arah yang sama."
+    ],
+    [
+     "Benar atau salah?",
+     "Gerbangnya terbuka, dan dia boleh langsung masuk: „Komm einfach rein!“",
+     "Dia tidak perlu menunggu siapa pun."
+    ]
+   ]
+  },
+  {
+   "task": "Halaman informasi untuk orang yang baru di Jerman. (gilt für = berlaku untuk; nachfragen = bertanya; es reicht = cukup) Baca dan jawab pertanyaannya.",
+   "checks": [
+    [
+     "Teman Oleh pindah ke sini dari Kolombia pada bulan Januari. Sampai kapan dia biasanya boleh mengemudi dengan SIM lamanya?",
+     "Enam bulan setelah pindah: dari Januari sampai Juli.",
+     "Itu jauh lebih lama daripada enam bulan.",
+     "ab berarti mulai saat itu. Pada bulan Juli waktunya sudah habis."
+    ],
+    [
+     "Mengapa orang sebaiknya bertanya ke kantor sejak awal?",
+     "Bisa perlu beberapa bulan sampai ada jadwal ujian.",
+     "Teks itu tidak mengatakan apa-apa tentang jam buka.",
+     "Teks itu tidak mengatakan apa-apa tentang biaya."
+    ],
+    [
+     "Apa yang benar tentang ujiannya?",
+     "Itu tergantung negara tempat Anda mendapat SIM.",
+     "Untuk sebagian orang cukup dengan permohonan.",
+     "Banyak orang harus mengikuti ujian."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Dari sekarang ke masa depan dipakai in. nach menghitung dari suatu saat dalam cerita.",
+  "Anda masih tinggal di sini, jadi perlu seit dan bentuk sekarang.",
+  "Untuk orang dipakai zu, bei, von. Anda pergi ke dokter (zum Arzt), bukan masuk ke dalam dokter.",
+  "in der Türkei – aus der Türkei. Setelah aus, kasusnya datif.",
+  "entlang diletakkan setelah kata benda.",
+  "überholen tidak bisa dipisah, jadi tidak ada ge.",
+  "Kata kerja tetap di posisi 2. nicht diletakkan di depan bagian yang disangkal."
+ ],
+ "cloze": {
+  "task": "Diego mengalami kecelakaan kecil dan menulis kepada teman serumahnya, Tim. Pilih kata yang benar untuk setiap celah.",
+  "why": [
+   "Satu saat di masa lalu, dihitung mundur dari sekarang: vor.",
+   "die Bahnhofstraße berdiri sendiri dalam akusatif: entlang. vorbei memerlukan an, herum memerlukan um.",
+   "Mobil itu ada di jalan masuk rumah dan keluar dari sana: aus.",
+   "Dia menabrak rambu: gegen + akusatif.",
+   "Wo? Orang: beim Arzt.",
+   "Akhir masa menunggu: bis elf Uhr.",
+   "Tempat praktiknya di lantai 5, dan Tim tetap di mobil: Diego yang turun."
+  ]
+ },
+ "produce": {
+  "startsTask": "Pertama tentang diri Anda: selesaikan kalimat ini dengan suara keras atau di kertas. Lalu lihat contoh jawabannya.",
+  "startsText": [
+   "Saya sudah dua tahun tinggal di Köln.",
+   "Sepuluh hari lagi saya cuti.",
+   "Pagi hari saya berangkat dari rumah jam setengah tujuh.",
+   "Di jalan ke tempat kerja saya melewati toko roti.",
+   "Saya tidak naik mobil, melainkan trem."
+  ],
+  "task": "Seorang teman akan datang mengunjungi Anda hari Minggu, naik kereta lalu berjalan kaki atau bersepeda. Tulis cara dari stasiun ke rumah Anda (60 sampai 90 kata).",
+  "points": [
+   "Kapan Anda menunggu teman Anda, dan sampai kapan Anda punya waktu?",
+   "Bagaimana jalan dimulai dari stasiun?",
+   "Apa yang dilewati teman Anda di jalan?",
+   "Apa yang harus dilakukan teman Anda di depan rumah?"
+  ],
+  "check": [
+   "Saya sudah menulis sesuatu tentang keempat poin.",
+   "Saya memakai in, ab, bis, atau seit untuk waktu.",
+   "vorbei dipakai dengan an + datif, entlang diletakkan setelah kata benda.",
+   "Saya memakai rauf, rein, atau raus di akhir kalimat.",
+   "Urutannya jelas: ini dulu, lalu itu."
+  ]
+ },
+ "words": [
+  [
+   "badan jalan",
+   "Ada pohon melintang di badan jalan."
+  ],
+  [
+   "trotoar",
+   "Sepeda tidak boleh di trotoar."
+  ],
+  [
+   "tikungan",
+   "Berkendaralah pelan sebelum tikungan!"
+  ],
+  [
+   "bundaran",
+   "Di bundaran, ambil jalan keluar kedua."
+  ],
+  [
+   "jalan masuk kendaraan",
+   "Mohon jangan parkir di depan jalan masuk."
+  ],
+  [
+   "pintu keluar (jalan bebas hambatan, parkir)",
+   "Pintu keluar berikutnya Bonn-Nord."
+  ],
+  [
+   "hak jalan lebih dulu",
+   "Bus punya hak jalan lebih dulu."
+  ],
+  [
+   "rambu lalu lintas",
+   "Apa arti rambu lalu lintas ini?"
+  ],
+  [
+   "pejalan kaki",
+   "Lampu untuk pejalan kaki hijau."
+  ],
+  [
+   "pesepeda",
+   "Awas, ada pesepeda datang!"
+  ],
+  [
+   "kecepatan",
+   "Dengan kecepatan seperti ini berbahaya."
+  ],
+  [
+   "laju, tempo",
+   "Lajunya terlalu cepat buat saya."
+  ],
+  [
+   "rute, ruas jalan",
+   "Rute ini saya lalui setiap hari."
+  ],
+  [
+   "jarak",
+   "Jarak ke bandara tidak jauh."
+  ],
+  [
+   "surat tilang",
+   "Saya mendapat surat tilang."
+  ],
+  [
+   "rem",
+   "Remnya sudah terlalu tua."
+  ],
+  [
+   "mengerem",
+   "Dia terlambat mengerem."
+  ],
+  [
+   "membunyikan klakson",
+   "Mengapa pria itu membunyikan klakson?"
+  ],
+  [
+   "memutar balik (dengan mobil)",
+   "Di sini tidak bisa putar balik."
+  ],
+  [
+   "menoleh, berbalik; membalik",
+   "Dia menoleh dan tertawa."
+  ],
+  [
+   "memasang sabuk pengaman",
+   "Sudahkah anak-anak kamu pasangkan sabuk pengaman?"
+  ],
+  [
+   "menyalip",
+   "Dia selalu menyalip terlalu cepat."
+  ],
+  [
+   "menyeberangi",
+   "Seberangilah jalan di lampu lalu lintas!"
+  ],
+  [
+   "melindas",
+   "Sebuah mobil melindas kucingnya."
+  ],
+  [
+   "mendekati",
+   "Kereta mendekati stasiun."
+  ],
+  [
+   "tersesat (berjalan kaki)",
+   "Kami tersesat di hutan."
+  ],
+  [
+   "berangkat",
+   "Bus sebentar lagi berangkat."
+  ],
+  [
+   "Was ist los? = ada apa?; viel los = ramai; Los! = ayo",
+   "Hari ini di sini ramai sekali."
+  ],
+  [
+   "pemberhentian",
+   "Pemberhentian berikutnya stasiun utama Köln."
+  ],
+  [
+   "berada (resmi)",
+   "Toilet berada di ruang bawah tanah."
+  ],
+  [
+   "menghambat, menghalangi",
+   "Proyek itu menghambat lalu lintas."
+  ],
+  [
+   "mendorong",
+   "Di jembatan, sepeda harus didorong."
+  ],
+  [
+   "mundur",
+   "Saya tidak suka mengemudi mundur."
+  ],
+  [
+   "ke atas",
+   "Dari sini jalannya hanya naik."
+  ],
+  [
+   "ke bawah",
+   "Liftnya turun."
+  ],
+  [
+   "di tengah-tengah",
+   "Bayinya terbangun di tengah malam."
+  ],
+  [
+   "di dalam",
+   "Di dalam, mobilnya bersih sekali."
+  ],
+  [
+   "di luar",
+   "Rumah itu di bagian luar berwarna putih."
+  ],
+  [
+   "melintang, dari satu sisi ke sisi lain",
+   "Kami berjalan melintasi seluruh kota."
+  ],
+  [
+   "berjauhan",
+   "Apartemen kami letaknya berjauhan."
+  ],
+  [
+   "ke sini",
+   "Bagaimana kamu bisa sampai ke sini?"
+  ]
+ ],
+ "practice": [
+  [
+   "Jawaban mana untuk pertanyaan yang mana?",
+   "in = dari sekarang, seit = masih berlangsung, vor = mundur dari sekarang, über = lebih lama daripada, bis = akhirnya."
+  ],
+  [
+   "Dengarkan. Ke arah mana Anda harus pergi?",
+   "rauf dengan f berarti naik. nach unten berarti runter, nach draußen berarti raus."
+  ],
+  [
+   "Anda mulai setahun yang lalu dan masih melakukannya. Kalimat mana yang benar?",
+   "Masih berlangsung: seit + datif, dengan bentuk sekarang."
+  ],
+  [
+   "Dengarkan dan tulis kata yang kurang.",
+   "zwischen … und: dia datang pada suatu saat di rentang waktu itu."
+  ],
+  [
+   "Tulis bentuk pendek kata depan dan artikelnya.",
+   "Di depan tanggal dengan artikel: bis zu + datif, bis zum 15. Mai."
+  ],
+  [
+   "Kalimat mana yang benar?",
+   "an … vorbei memakai datif: die Post, an der Post vorbei."
+  ],
+  [
+   "Tulis artikelnya dalam kasus yang benar. (der Block = kelompok rumah)",
+   "um … herum memakai akusatif: den Block."
+  ],
+  [
+   "Cari bagian kedua dari setiap kelompok.",
+   "an … vorbei, um … herum, von … aus. entlang mengikuti kata benda dalam akusatif."
+  ],
+  [
+   "Aduh. Kalimat mana yang benar?",
+   "gegen + akusatif. gegenüber berarti di seberang."
+  ],
+  [
+   "Dari mana dia berasal? Tulis kata yang kurang.",
+   "in der Schweiz – aus der Schweiz."
+  ],
+  [
+   "Tulis artikel yang kurang.",
+   "Wohin? in + akusatif. die USA itu jamak: in die USA."
+  ],
+  [
+   "Tulis bentuk pendek kata depan dan artikelnya.",
+   "bei – von: beim Zahnarzt, vom Zahnarzt."
+  ],
+  [
+   "Anda di kantor, dan ada yang mengetuk pintu. Apa yang Anda katakan?",
+   "Orang itu datang ke arah Anda dan masuk ke ruangan: her + ein."
+  ],
+  [
+   "Anda tinggal di lantai 5. Kata pendek mana yang kurang?",
+   "ke bawah = runter. Jalannya, die Treppe, diletakkan di depannya."
+  ],
+  [
+   "Dengarkan. Orang itu harus pergi ke mana?",
+   "raus dengan s berarti keluar rumah. rauf berarti naik, runter turun."
+  ],
+  [
+   "Kalimat mana yang benar?",
+   "überholen tidak terpisah, jadi Perfekt-nya tanpa ge."
+  ],
+  [
+   "Katakan dalam Perfekt.",
+   "überqueren tidak terpisah: überquert, dengan haben."
+  ],
+  [
+   "Katakan dalam Perfekt.",
+   "weiterfahren bisa dipisah: weiter + ge + fahren, dengan sein."
+  ],
+  [
+   "Anda mendengar petunjuk jalan di telepon. Di mana Anda harus berbelok?",
+   "Lewati apotek dulu. Di lampu lalu lintas berikutnya belok kiri."
+  ],
+  [
+   "Susun kata-katanya: kapan, bagaimana, ke mana. Mulai dengan ich.",
+   "Waktu (jeden Tag), cara (mit dem Rad), tempat (zur Arbeit)."
+  ],
+  [
+   "Kalimat mana yang benar?",
+   "nicht diletakkan di depan caranya. Kata kerja tetap di posisi 2."
+  ],
+  [
+   "Katakan kebalikannya dengan nicht.",
+   "Objek dengan das diletakkan di depan nicht, dan gesehen tetap di akhir."
+  ],
+  [
+   "Katakan kebalikannya dengan nicht.",
+   "nicht diletakkan di depan tempat."
+  ],
+  [
+   "Semua orang harus memasang sabuk pengaman. Kata kerja mana yang kurang?",
+   "sich anschnallen, infinitif di akhir setelah müssen."
+  ],
+  [
+   "Dengarkan dan tulis kata yang kurang.",
+   "Vorfahrt haben = boleh jalan lebih dulu."
+  ],
+  [
+   "Anda mendengar berita lalu lintas di radio. Apa penyebab macetnya?",
+   "“ein Laster quer auf der Fahrbahn”: sebuah truk melintang di jalan."
+  ],
+  [
+   "Lena, saudara perempuan Jonas, meninggalkan pesan. Dengarkan. Apa yang harus dilakukan teman-temannya?",
+   "“geht schon rein”: masuklah tanpa dia. Dia akan datang belakangan."
+  ],
+  [
+   "Campuran dengan pelajaran sebelumnya: susun kata-katanya. Mulai dengan obwohl.",
+   "Anak kalimat dengan obwohl berakhir dengan war, lalu koma. Induk kalimat dimulai dengan kata kerja fuhr."
+  ],
+  [
+   "Campuran dengan pelajaran sebelumnya: katakan tanpa weil.",
+   "wegen + genitif: ein Stau, eines Staus. Lalu kata kerja kamen."
+  ],
+  [
+   "Campuran dengan pelajaran sebelumnya: tulis kata kerjanya dalam bentuk yang benar.",
+   "Setelah vergessen diperlukan zu + infinitif."
+  ],
+  [
+   "Campuran dengan pelajaran sebelumnya: gabungkan kedua kalimat.",
+   "in + datif: in der. Kata kerja haben pindah ke akhir."
+  ],
+  [
+   "Katakan: Susuri jalan ini lalu lewati gereja.",
+   ""
+  ],
+  [
+   "Katakan: Lima menit lagi saya turun.",
+   ""
+  ]
+ ]
+}
