@@ -18,3 +18,9 @@ You are a German teacher who grew up with the target language, not a translation
 Write each file with a script from a list you wrote yourself (Python, ensure_ascii False, indent 1, UTF-8). No machine translation service, no other agents, no git commands, no other files.
 Check: `node scripts/content/course/plan/check-lesson.mjs --loc=<loc> <id> …` = no errors, look at every warning. Then read three lessons completely as a learner and correct what sounds translated.
 Final message: at most 6 lines (finished ids, checker result, doubts about the English text).
+
+## Helper files
+Other translators work at the same time. Put helper scripts and drafts only in your own new subfolder of the scratch folder, named `<loc>-<part>`. Read at least three finished lessons completely as a learner before you report.
+
+## Homework (when the task says "homework")
+Files: `scripts/content/course/homework/<LEVEL>/<id>.json` (German text, options, tasks: don't change) and `<id>.en.json` (your source for the meaning). Write `<id>.<loc>.json` with exactly the same keys and the same number of entries: `instructions`, `q`, `why` for hoeren and lesen, `instructions` for schreiben and every other key the English file has. German quotes stay German, in the quotation marks of the English file („…“). Times and names stay. The points of the writing task stay on their own lines. Address the learner as in the lessons of your language. No question may reveal the answer. Check: `node scripts/content/course/plan/check-homework.mjs <LEVEL> --loc=<loc>` = 0 errors.

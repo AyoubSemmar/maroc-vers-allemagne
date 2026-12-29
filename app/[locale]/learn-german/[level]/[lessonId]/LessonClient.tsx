@@ -58,7 +58,7 @@ function GrammarTableRenderer({ table, sound }: { table: GrammarTable; sound?: (
       {table.title && (
         <p className="text-sm font-semibold text-gray-600 mb-2"><BidiText text={table.title} /></p>
       )}
-      <div className="overflow-x-auto rounded-xl border border-gray-200 shadow-sm">
+      <div dir="ltr" className="overflow-x-auto rounded-xl border border-gray-200 shadow-sm">
         <table className="w-full text-sm border-collapse" dir="ltr">
           <thead>
             <tr>

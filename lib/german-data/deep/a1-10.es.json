@@ -1,0 +1,800 @@
+{
+ "title": "En el médico — Beim Arzt",
+ "intro": "Cuando estás enfermo, necesitas rápido las palabras correctas: por teléfono al consultorio, con el médico, en la farmacia. En una emergencia las necesitas en segundos. En esta lección aprendes a decir qué te duele y desde cuándo, a hacer una cita y a llamar al 112.",
+ "goals": [
+  "decir qué te duele: **Mir tut der Kopf weh.**",
+  "decir desde cuándo estás enfermo: **seit drei Tagen**",
+  "hacer una cita por teléfono",
+  "contar lo que el médico te manda hacer: **Ich soll viel trinken.**",
+  "llamar al 112 y decir quién, dónde y qué"
+ ],
+ "dialogue": {
+  "scene": "Oleh es chofer. Llama al consultorio del médico. Primero escucha y responde las preguntas. Después lee el texto.",
+  "lines": [
+   "Consultorio del doctor Brandt, buenos días.",
+   "Buenos días, habla Oleh Koval. Necesito una cita.",
+   "¿Qué le pasa?",
+   "Me duele la espalda. No puedo trabajar ni dormir.",
+   "Ay, lo siento. ¿Desde cuándo tiene el dolor?",
+   "Desde hace tres días.",
+   "¿Puede venir hoy a las 4 de la tarde?",
+   "Sí, está bien. ¿Qué tengo que llevar?",
+   "Solo la tarjeta del seguro médico. Hasta luego, ¡que se mejore!",
+   "¡Muchas gracias! Hasta luego."
+  ],
+  "checks": [
+   [
+    "¿Qué le duele?",
+    "Oleh dice: «Mir tut der Rücken weh.»",
+    "No dice nada de la cabeza.",
+    "No dice nada del estómago."
+   ],
+   [
+    "¿Desde cuándo tiene dolor?",
+    "Él dice: «Seit drei Tagen.» Tage son días.",
+    "Wochen son semanas. Él dice Tage.",
+    "Drei Uhr es una hora del día. Él dice Tage."
+   ],
+   [
+    "¿Qué tiene que llevar Oleh?",
+    "El consultorio dice: «Nur die Gesundheitskarte.»",
+    "Nadie pide el pasaporte.",
+    "Nadie pide un formulario."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Mir tut der Kopf weh",
+   "text": "Mira la oración **Mir tut der Kopf weh.** Palabra por palabra dice: «A mí me hace dolor la cabeza.» Así que la cabeza hace algo, no tú.\n\nLa oración tiene cuatro piezas:\n\n1. **Mir** = a mí\n2. **tut** = hace\n3. la parte del cuerpo con su artículo: **der Kopf**\n4. **weh** al final\n\nEl verbo es **weh tun** (doler). Se arma como los verbos de dos partes que conoces de anrufen: tut va en la posición 2 y weh va al final.\n\nTambién puedes empezar con la parte del cuerpo: **Mein Kopf tut weh.** Esto también es correcto. En la oración con **mir** normalmente dices der Kopf, no mein Kopf, porque mir ya muestra de quién es la cabeza.\n\nCon otra palabra al principio, tut se queda en la posición 2: **Heute** tut mir der Hals weh.",
+   "head": [
+    "parte del cuerpo",
+    "oración"
+   ],
+   "tableCells": [
+    [
+     "(cabeza)",
+     "(garganta, cuello)",
+     "(espalda)",
+     "(estómago, vientre)",
+     "(oído)",
+     "(mano)"
+    ]
+   ],
+   "examples": [
+    "Me duele el brazo.",
+    "¿Le duele el pie?",
+    "Me duele la rodilla.",
+    "Hoy no me duele la garganta."
+   ],
+   "checks": [
+    [
+     "Te duele el estómago. ¿Qué dices?",
+     "mir + tut + parte del cuerpo + weh.",
+     "Lo que duele es el estómago, no «yo». Por eso la oración necesita mir.",
+     "weh es la última palabra."
+    ],
+    [
+     "¿Qué palabra falta?",
+     "das Bein es una pierna: tut.",
+     "tue solo va con ich. Aquí lo hace das Bein.",
+     "weh ya está al final. Falta el verbo."
+    ]
+   ],
+   "note": "Funciona como «me duele la cabeza»: mir es «me» y la parte del cuerpo manda en el verbo."
+  },
+  {
+   "title": "Dos pies, y además: Ich habe Fieber",
+   "text": "Duele un pie: Mir **tut** der Fuß weh. Duelen los dos pies: Mir **tun** die Füße weh. El verbo concuerda con la parte del cuerpo: singular tut, plural tun.\n\nHay una segunda forma de hablar del dolor: **Ich habe …schmerzen**. Pones la parte del cuerpo delante y escribes una sola palabra: Kopfschmerzen, Bauchschmerzen, Halsschmerzen, Rückenschmerzen, Zahnschmerzen. Esta palabra es plural y no lleva artículo: Ich habe Kopfschmerzen.\n\nPara otras partes dices dónde está el dolor: Ich habe Schmerzen **im Arm**, **in der Hand**.\n\n**Fieber** (fiebre) y **Husten** (tos) también van con haben y sin artículo: Ich habe Fieber. Ich habe Husten.",
+   "head": [
+    "uno",
+    "dos o más",
+    "oración"
+   ],
+   "tableCells": [
+    [
+     "(ojo)",
+     "(oído)",
+     "(pierna)",
+     "(pie)",
+     "(mano)",
+     "(diente)"
+    ]
+   ],
+   "examples": [
+    "Después del trabajo me duelen los pies.",
+    "Tengo dolor de cabeza.",
+    "¿Usted también tiene fiebre?",
+    "Tengo dolor en el brazo."
+   ],
+   "checks": [
+    [
+     "¿Qué palabra falta?",
+     "die Augen es plural: tun.",
+     "tut es para un solo ojo: das Auge.",
+     "tust solo va con du."
+    ],
+    [
+     "¿Qué oración es correcta?",
+     "haben + Bauchschmerzen, sin artículo.",
+     "Bauchschmerzen es plural, así que aquí no puede ir einen.",
+     "Tienes dolor, así que necesitas haben, no sein."
+    ],
+    [
+     "Tienes 39 grados. ¿Qué dices?",
+     "haben + Fieber, sin artículo.",
+     "Aquí sein no sirve: tienes fiebre.",
+     "Solo una parte del cuerpo puede ir con weh tun."
+    ]
+   ]
+  },
+  {
+   "title": "mir, dir, ihm, ihr, Ihnen",
+   "text": "Ya conoces **Wie geht es Ihnen?** y **Wie geht es dir?** Ihnen es la palabra Sie en otra forma, y dir es la palabra du en otra forma. Esta forma se llama **dativo** (Dativ). La necesitas después de ciertos verbos. Aprende ahora estos cuatro como frases completas:\n\n• **es geht**: Mir geht es gut.\n• **weh tun**: Ihm tut der Arm weh.\n• **fehlen**: Was fehlt Ihnen? El médico pregunta esto y quiere decir: ¿qué le pasa?\n• **helfen**: Können Sie mir helfen?\n\nCuando necesitas ayuda rápido, di **Hilf mir bitte!** a un amigo y **Helfen Sie mir bitte!** a otras personas.\n\nCuidado: **Mir geht es schlecht** significa que no te sientes bien. **Mir ist schlecht** significa que tienes náuseas y quizá vayas a vomitar.\n\nCon un sustantivo usas las formas que conoces de Meine Wohnung: Meine**m** Sohn tut der Bauch weh. Meine**r** Tochter geht es besser. Las formas para wir, ihr y sie (plural) vienen en A2.",
+   "head": [
+    "persona",
+    "frase"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(Estoy bien.)",
+     "(¿Cómo estás?)",
+     "(Él no está bien.)",
+     "(A ella le duele la espalda.)",
+     "(¿Qué le pasa?)"
+    ]
+   ],
+   "examples": [
+    "¿Me puede ayudar?",
+    "¡Ayúdame, por favor!",
+    "Este es Jonas. Le duelen los dientes.",
+    "Hoy mi hija está mejor."
+   ],
+   "checks": [
+    [
+     "Sofia es una niña. ¿Qué texto es correcto?",
+     "Sofia = sie, así que la forma es ihr.",
+     "ihm es para er o es.",
+     "sie es la forma básica. Con weh tun necesitas ihr."
+    ],
+    [
+     "¿Qué palabra falta?",
+     "A Herr Keller le hablas de Sie, y la forma de Sie es Ihnen.",
+     "Después de «Wie geht es» no puede ir la forma básica Sie.",
+     "Ihr con mayúscula significa «su», por ejemplo Ihr Name."
+    ],
+    [
+     "Tienes náuseas. ¿Qué dices?",
+     "Mir ist schlecht es la frase fija.",
+     "Esto significa: soy una mala persona o soy malo en algo.",
+     "Aquí schlecht no va con haben."
+    ]
+   ]
+  },
+  {
+   "title": "Seit wann? – Seit drei Tagen",
+   "text": "El médico pregunta **Seit wann?** (¿desde cuándo?). Respondes con **seit** y el momento en que empezó, o el tiempo que ha pasado.\n\n• un día o un momento: **seit gestern**, **seit Montag**\n• un periodo de tiempo: **seit einer Woche**, **seit drei Tagen**\n\nseit lleva las mismas formas que mit o zu: ein Jahr → seit **einem** Jahr, eine Woche → seit **einer** Woche. En plural, la palabra de tiempo lleva una **-n** al final, si no la tiene todavía: drei Tage → seit drei Tage**n**, pero zwei Wochen → seit zwei Wochen.\n\nEl verbo se queda en presente, porque todavía estás enfermo: Ich **habe** seit gestern Fieber.",
+   "head": [
+    "tiempo",
+    "con seit"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(desde ayer)",
+     "(desde el lunes)",
+     "(desde hace un año)",
+     "(desde hace una semana)",
+     "(desde hace tres días)",
+     "(desde hace dos semanas)"
+    ]
+   ],
+   "examples": [
+    "¿Desde cuándo tiene fiebre?",
+    "Tengo fiebre desde ayer.",
+    "Me duele el oído desde hace una semana.",
+    "Mi hijo está enfermo desde hace dos días."
+   ],
+   "checks": [
+    [
+     "¿Qué respuesta es correcta?",
+     "seit + plural con -n: drei Tagen.",
+     "Después de seit el plural lleva -n: Tagen.",
+     "für drei Tage no responde a «desde cuándo»."
+    ],
+    [
+     "¿Qué oración es correcta?",
+     "seit va justo antes del día: seit Montag.",
+     "seit y Montag van juntos.",
+     "Es seit o am, no los dos."
+    ]
+   ],
+   "note": "Igual que en español, se usa el presente: «tengo fiebre desde ayer». seit vale tanto para «desde» como para «desde hace»."
+  },
+  {
+   "title": "Por teléfono: necesito una cita",
+   "text": "Una llamada a un consultorio tiene casi siempre las mismas partes:\n\n1. **Dices tu nombre:** Guten Tag, hier ist Oleh Koval.\n2. **Dices lo que quieres:** Ich möchte bitte einen Termin.\n3. **Dices lo que te pasa:** Mir tut der Rücken weh.\n4. **Buscan una hora:** Geht es am Dienstag? – Ja, das geht.\n5. **Te despides:** Vielen Dank. Auf Wiederhören.\n\nLa persona en el teléfono puede preguntar **Ist es eilig?** (¿es urgente?) o **Ist es dringend?** Las dos significan lo mismo. Di con sinceridad cómo te sientes, para que el consultorio sepa qué tan pronto necesitas un médico.\n\nSi la hora no te sirve, di **Leider nicht** y pide otra: Geht es auch später? Si no puedes ir a una cita, llama y cancélala, al menos un día antes.\n\nSi no entiendes algo, pide: **Noch einmal, bitte. Langsam, bitte.** Al final repite el día y la hora.\n\nLleva tu **Gesundheitskarte**, la tarjeta de tu Krankenkasse (seguro médico).",
+   "head": [
+    "pregunta",
+    "respuesta posible"
+   ],
+   "tableCells": [
+    [
+     "(¿Qué le pasa?)",
+     "(¿Es urgente?)",
+     "(¿Es paciente nuevo del consultorio?)",
+     "(¿Le queda bien el martes a las diez?)",
+     "(¿Puede venir a las ocho?)"
+    ],
+    [
+     "(Me duele el oído.)",
+     "(Sí, me siento muy mal.)",
+     "(Sí, soy nuevo.)",
+     "(Sí, está bien. Muchas gracias.)",
+     "(Lamentablemente no. ¿Se puede más tarde?)"
+    ]
+   ],
+   "examples": [
+    "Buenos días, habla Priya Nair.",
+    "Quisiera una cita, por favor.",
+    "¿Todavía tiene una cita para hoy?",
+    "Lamentablemente no puedo ir mañana. ¿También se puede el viernes?"
+   ],
+   "checks": [
+    [
+     "El consultorio pregunta esto. ¿Qué respuesta corresponde?",
+     "Was fehlt Ihnen? pregunta qué te pasa.",
+     "Esto responde a una pregunta sobre una hora.",
+     "Esto responde a «Seit wann?»"
+    ],
+    [
+     "Tienes que trabajar en la mañana. ¿Qué respuesta corresponde?",
+     "Dices que no con cortesía y pides otra hora.",
+     "Esto responde a «Seit wann?»",
+     "Esto responde a la pregunta de si eres nuevo."
+    ],
+    [
+     "Escucha. El consultorio te llama. ¿Cuándo es la nueva cita?",
+     "Oyes «am Freitag um halb zehn»: halb zehn son las 9.30.",
+     "El jueves es la cita anterior. Ya no se puede.",
+     "halb zehn es media hora antes de las diez, no después."
+    ]
+   ]
+  },
+  {
+   "title": "Lo que dice el médico: Ich soll …",
+   "text": "Conoces **sollen** de la lección sobre los verbos como können y müssen. Después de ir al médico lo necesitas todo el tiempo: con **ich soll** dices lo que otra persona quiere que hagas.\n\nEl médico dice: „Sie müssen viel trinken.“ Tú le cuentas a tu familia: **Ich soll viel trinken.** El consejo del médico también puede ser un «no»: **Ich soll nicht arbeiten.**\n\nich y er/sie tienen la misma forma: ich soll, du sollst, er/sie soll, wir sollen, ihr sollt, sie/Sie sollen. El segundo verbo va al final y no cambia.\n\nSi no puedes trabajar, llama o escribe a tu trabajo el primer día, antes de que empiece tu jornada. Pide al médico una **Krankmeldung** (constancia de incapacidad). Dice que estás enfermo y por cuánto tiempo. Si tienes seguro médico público, el consultorio la envía de forma digital a tu Krankenkasse, y tu empleador obtiene la información de ahí. Pregunta en el trabajo a partir de qué día la necesitas.",
+   "head": [
+    "el médico dice",
+    "tú le cuentas a otros"
+   ],
+   "tableCells": [
+    [
+     "(Tiene que beber mucho.)",
+     "(Tiene que quedarse en cama.)",
+     "(No puede trabajar.)",
+     "(Tiene que venir el lunes.)"
+    ]
+   ],
+   "examples": [
+    "El médico dice que debo dormir mucho.",
+    "Iryna no debe trabajar hoy.",
+    "Necesito una constancia de incapacidad.",
+    "¿Cuánto tiempo debo quedarme en casa?"
+   ],
+   "checks": [
+    [
+     "El médico dice: nada de café. ¿Qué le cuentas a tu familia?",
+     "soll está en la posición 2 de su parte, trinken al final.",
+     "trinken tiene que ir al final.",
+     "sollt va con ihr. Con ich es soll."
+    ],
+    [
+     "¿Qué palabra falta?",
+     "La Krankmeldung dice que estás enfermo y no puedes trabajar.",
+     "Una Krankenkasse es un seguro médico.",
+     "Un Krankenhaus es un hospital."
+    ]
+   ]
+  },
+  {
+   "title": "En la farmacia",
+   "text": "En Alemania los medicamentos se compran en la **Apotheke**. Un supermercado solo tiene unas pocas cosas sencillas, por ejemplo vitaminas. Para algunos medicamentos necesitas un **Rezept**. Es la receta del médico. Normalmente es digital: muestras tu Gesundheitskarte en la farmacia, y la farmacia encuentra la receta en línea.\n\nPara problemas pequeños entras sin receta y preguntas: **Haben Sie etwas gegen Husten?** etwas gegen significa «algo contra» (algo para). Apréndelo como una sola frase.\n\nDespués tienes que entender cómo tomar el medicamento:\n\n• **einmal, zweimal, dreimal am Tag** = una, dos, tres veces al día\n• **vor dem Essen** = antes de comer, **nach dem Essen** = después de comer\n• **morgens** = en las mañanas, **abends** = en las noches\n\nPregunta **Wie oft soll ich das nehmen?** y repite la respuesta. Si tomas otros medicamentos o estás embarazada, dilo antes de comprar algo.",
+   "head": [
+    "pregunta",
+    "respuesta"
+   ],
+   "tableCells": [
+    [
+     "(¿Cada cuánto?)",
+     "(¿Cuándo?)",
+     "(¿Cuándo?)",
+     "(¿Cuántas?)"
+    ],
+    [
+     "(Tres veces al día.)",
+     "(Antes de comer.)",
+     "(Después de comer.)",
+     "(Una pastilla en las mañanas.)"
+    ]
+   ],
+   "examples": [
+    "Buenos días. ¿Tiene algo para la tos?",
+    "Necesito un medicamento. Aquí está mi receta.",
+    "¿Cada cuánto debo tomar las pastillas?",
+    "Tiene que tomar las pastillas después de comer."
+   ],
+   "checks": [
+    [
+     "Te duele la cabeza. ¿Qué preguntas en la farmacia?",
+     "La frase es etwas gegen + el problema.",
+     "Con für significa que quieres ayudar al dolor.",
+     "mit significa «con». La frase necesita gegen."
+    ],
+    [
+     "¿Cuándo tomas las pastillas?",
+     "dreimal am Tag significa tres veces en un mismo día.",
+     "Estos son tres días de la semana.",
+     "Esto es una sola vez con tres pastillas."
+    ]
+   ]
+  },
+  {
+   "title": "Emergencia: 112",
+   "text": "**112** (eins, eins, zwei) es el número de la ambulancia y de los bomberos. Funciona en toda la Unión Europea y es gratis. Llama cuando la vida de alguien está en peligro o algo se está quemando: una persona no respira, tiene un dolor fuerte en el pecho o sufre un accidente grave. Si no estás seguro, llama al 112.\n\nDi estas cosas con oraciones cortas:\n\n1. **Quién** llama: Mein Name ist …\n2. **Dónde** estás: ciudad, calle, número, piso. Es la información más importante.\n3. **Qué** pasó y cuántas personas necesitan ayuda: ein Unfall, ein Feuer, eine Frau atmet nicht.\n4. **Espera las preguntas.** La otra persona dice cuándo termina la llamada.\n\nLa persona en el teléfono muchas veces pregunta primero: **Wo sind Sie?** o **Was ist passiert?** (¿qué pasó?). Aprende la segunda pregunta como una frase fija.\n\n• **110** es el número de emergencia de la policía.\n• **116 117** es para un médico en la tarde, en la noche o el fin de semana, cuando los consultorios están cerrados, no puedes esperar y la vida de nadie está en peligro. Esta llamada también es gratis.",
+   "head": [
+    "lo que necesitan saber",
+    "lo que dices"
+   ],
+   "tableCells": [
+    [
+     "(¿Quién?)",
+     "(¿Dónde?)",
+     "(¿Qué?)",
+     "(¿Preguntas?)"
+    ],
+    [
+     "(Me llamo Amina Haddad.)",
+     "(Estoy en Colonia, en la Gartenstraße 12.)",
+     "(Aquí hay un accidente. Un hombre está tirado en la calle.)",
+     "(Espero y respondo.)"
+    ]
+   ],
+   "examples": [
+    "Una mujer está tirada en la escalera. No respira.",
+    "¡Hay un incendio! El fuego está en la cocina.",
+    "Necesitamos una ambulancia.",
+    "¿Qué pasó?"
+   ],
+   "checks": [
+    [
+     "¿A qué número llamas?",
+     "La vida del hombre está en peligro, así que llamas al 112.",
+     "116 117 es solo para problemas que no ponen en peligro la vida.",
+     "110 es la policía. Necesitas una ambulancia."
+    ],
+    [
+     "¿A qué número llamas?",
+     "Necesitas un médico en domingo, pero tu vida no está en peligro.",
+     "112 es para personas cuya vida está en peligro.",
+     "110 es la policía."
+    ],
+    [
+     "Escucha esta llamada al 112. ¿Qué le falta decir a la persona?",
+     "Jonas no dice la ciudad ni el nombre de la calle. «auf der Straße» no basta: nadie puede encontrarlo.",
+     "Sí dice su nombre: Jonas Weber.",
+     "Sí lo dice: hay un accidente, y un hombre no respira."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Estás frente al consultorio y lees este letrero.",
+   "checks": [
+    [
+     "¿Cuándo puedes ir al consultorio?",
+     "El lunes, martes y jueves también abre de 15 a 18 Uhr.",
+     "El miércoles abre solo de 8 a 12.",
+     "El viernes abre solo de 8 a 12."
+    ],
+    [
+     "¿Qué es verdad hoy?",
+     "Del 3 al 14 de agosto el consultorio está geschlossen. Eso significa zu (cerrado).",
+     "En estas dos semanas no abre para nada.",
+     "En estas dos semanas no abre para nada."
+    ]
+   ]
+  },
+  {
+   "task": "Amina le escribe un correo a su jefa en el hospital.",
+   "checks": [
+    [
+     "¿Qué es correcto?",
+     "Ella escribe: «ich … kann heute nicht arbeiten.»",
+     "A las 11 está con el médico. Hoy no trabaja.",
+     "Está enferma desde ayer en la noche, no desde hace una semana."
+    ],
+    [
+     "¿Qué hace Amina después de la cita?",
+     "«Danach rufe ich Sie an»: Sie es Frau Schmitz, la jefa.",
+     "Está enferma y hoy no puede trabajar.",
+     "Ella llama. El correo es de antes de la cita."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Lo que duele es la cabeza, no «yo»: mir + tut.",
+  "Dos piernas son plural: tun.",
+  "Después de seit el plural lleva -n: drei Tagen. El tiempo normalmente va antes del dolor.",
+  "Tienes fiebre: haben, no sein.",
+  "Después de «Wie geht es» necesitas la forma Ihnen.",
+  "helfen necesita la forma ihm, no er.",
+  "Después de soll el segundo verbo va al final y no cambia: bleiben."
+ ],
+ "cloze": {
+  "task": "Diego está enfermo y le escribe a su maestra de alemán. Elige la palabra correcta para cada espacio.",
+  "why": [
+   "Es geht … gut necesita mir. Es la primera palabra, así que lleva mayúscula.",
+   "Empezó hace dos días y todavía sigue: seit.",
+   "die Ohren es plural: tun.",
+   "Con ich la forma es soll, sin terminación.",
+   "soll está en la posición 2, así que el segundo verbo va al final en infinitivo.",
+   "nach pide dem con das Essen."
+  ]
+ },
+ "produce": {
+  "startsTask": "Primero habla. Las tres primeras tarjetas son como las tarjetas de tema de la parte 2 del examen oral: haz una pregunta y da una respuesta. Las dos últimas son preguntas de una llamada al 112. Después mira una respuesta posible.",
+  "startsText": [
+   "¿Le duele la cabeza? – Sí, desde ayer.",
+   "¿Va seguido al médico? – No, no muy seguido.",
+   "¿Cuánto duerme en la noche? – Siete horas.",
+   "Estoy en Colonia, en la Blumenstraße 7, en el primer piso.",
+   "Mi papá está tirado en el baño. No puede levantarse."
+  ],
+  "task": "Mañana quieres ir al cine con una amiga, pero estás enfermo. Escribe un mensaje (de 25 a 40 palabras).",
+  "points": [
+   "Di que no puedes ir.",
+   "Escribe qué te duele y desde cuándo.",
+   "Escribe lo que dice el médico.",
+   "Pide otra fecha."
+  ],
+  "check": [
+   "Escribí algo sobre los cuatro puntos.",
+   "Usé mir tut o mir tun … weh.",
+   "Usé seit con la forma correcta.",
+   "Después de ich soll el segundo verbo está al final.",
+   "Hay un saludo y mi nombre al final."
+  ]
+ },
+ "words": [
+  [
+   "cuerpo",
+   "Mi cuerpo necesita un descanso."
+  ],
+  [
+   "cabeza",
+   "Hoy me duele la cabeza."
+  ],
+  [
+   "cabello, pelo (en alemán muchas veces en plural)",
+   "Su cabello es largo y oscuro."
+  ],
+  [
+   "ojo",
+   "Tengo los ojos cansados."
+  ],
+  [
+   "oído, oreja",
+   "Con este oído no oigo nada."
+  ],
+  [
+   "boca",
+   "¿Puede abrir la boca, por favor?"
+  ],
+  [
+   "diente",
+   "El diente me duele mucho."
+  ],
+  [
+   "garganta, cuello",
+   "Me duele la garganta."
+  ],
+  [
+   "brazo",
+   "Me duele el brazo."
+  ],
+  [
+   "mano",
+   "¿Qué tienes en la mano?"
+  ],
+  [
+   "espalda",
+   "Tengo un problema en la espalda."
+  ],
+  [
+   "estómago, vientre",
+   "A mi hijo le duele el estómago."
+  ],
+  [
+   "pierna",
+   "Después del deporte me duelen las piernas."
+  ],
+  [
+   "rodilla",
+   "Tengo la rodilla lastimada."
+  ],
+  [
+   "pie",
+   "Me duele el pie, no puedo caminar."
+  ],
+  [
+   "enfermo",
+   "Estoy enfermo y me quedo en cama."
+  ],
+  [
+   "sano, saludable",
+   "La fruta y la verdura son saludables."
+  ],
+  [
+   "doler (también se escribe wehtun)",
+   "¿Dónde le duele?"
+  ],
+  [
+   "dolor",
+   "¿Tiene dolor en la pierna?"
+  ],
+  [
+   "fiebre",
+   "Mi hija tiene fiebre."
+  ],
+  [
+   "tos",
+   "Tengo tos desde hace una semana."
+  ],
+  [
+   "faltar; Was fehlt Ihnen? = ¿Qué le pasa?",
+   "¿Qué le pasa?"
+  ],
+  [
+   "mal, malo",
+   "Hoy me siento mal."
+  ],
+  [
+   "mejor",
+   "Hoy me siento mejor."
+  ],
+  [
+   "consultorio",
+   "El consultorio está en el segundo piso."
+  ],
+  [
+   "doctor (al hablar; la profesión es der Arzt)",
+   "¿Está hoy el doctor?"
+  ],
+  [
+   "hospital",
+   "Amina trabaja en el hospital."
+  ],
+  [
+   "seguro médico",
+   "¿En qué seguro médico está?"
+  ],
+  [
+   "tarjeta del seguro médico",
+   "¿Necesita mi tarjeta del seguro médico?"
+  ],
+  [
+   "constancia de incapacidad",
+   "La incapacidad es hasta el viernes."
+  ],
+  [
+   "mucho tiempo",
+   "No tengo que esperar mucho."
+  ],
+  [
+   "farmacia",
+   "La farmacia está al lado del consultorio."
+  ],
+  [
+   "receta (también: receta de cocina)",
+   "El médico me da una receta."
+  ],
+  [
+   "medicamento",
+   "No tomo medicamentos."
+  ],
+  [
+   "pastilla, tableta",
+   "Tomo las pastillas con agua."
+  ],
+  [
+   "amargo",
+   "El medicamento es muy amargo."
+  ],
+  [
+   "tres veces al día",
+   "Tomo una pastilla tres veces al día."
+  ],
+  [
+   "¿Tiene algo para …? (contra un problema)",
+   "¿Tiene algo para el dolor de garganta?"
+  ],
+  [
+   "que te mejores",
+   "¿Estás enfermo? ¡Que te mejores!"
+  ],
+  [
+   "problema",
+   "No hay problema, está bien."
+  ],
+  [
+   "ayudar",
+   "¿Puedo ayudarle?"
+  ],
+  [
+   "ayuda",
+   "¡Necesito ayuda!"
+  ],
+  [
+   "urgente",
+   "Es urgente, necesitamos un médico."
+  ],
+  [
+   "accidente",
+   "Hay un accidente en la autopista."
+  ],
+  [
+   "llamada de emergencia",
+   "El número de emergencias es el 112."
+  ],
+  [
+   "ambulancia",
+   "La ambulancia llega en diez minutos."
+  ],
+  [
+   "fuego, incendio",
+   "Hay un incendio en la casa."
+  ],
+  [
+   "¡Fuego! ¡Se está quemando!",
+   "¡Auxilio, se está quemando!"
+  ],
+  [
+   "policía",
+   "El número de la policía es el 110."
+  ],
+  [
+   "respirar",
+   "El hombre respira. No habla."
+  ],
+  [
+   "¿Qué pasó?",
+   "¡Ay, su mano! ¿Qué pasó?"
+  ]
+ ],
+ "practice": [
+  [
+   "Te duele la rodilla. ¿Qué oración es correcta?",
+   "mir + tut + parte del cuerpo + weh."
+  ],
+  [
+   "¿Qué oración es correcta?",
+   "Las manos y los brazos son plural: tun."
+  ],
+  [
+   "Escucha. ¿Quién tiene dolor?",
+   "ihr es la forma de sie: una mujer."
+  ],
+  [
+   "Escribe el verbo que falta.",
+   "der Zahn es un solo diente: tut."
+  ],
+  [
+   "Escribe el verbo que falta.",
+   "die Ohren es plural: tun."
+  ],
+  [
+   "Escribe la forma correcta.",
+   "ich → mir. Al principio lleva mayúscula."
+  ],
+  [
+   "Escribe la forma correcta.",
+   "du → dir."
+  ],
+  [
+   "Escribe la forma correcta.",
+   "helfen pide dativo: er → ihm."
+  ],
+  [
+   "Escucha y escribe la palabra que falta.",
+   "weh tun con Sie: Ihnen."
+  ],
+  [
+   "Escribe la forma correcta.",
+   "fehlen pide dativo: Sie → Ihnen."
+  ],
+  [
+   "Une la pregunta con la respuesta.",
+   "Seit wann – un día; Was fehlt – un dolor; Wie oft – zweimal; Ihrer Tochter – ihr."
+  ],
+  [
+   "La tos empezó hace tres días y todavía sigue. ¿Qué palabra falta?",
+   "Para un tiempo que todavía sigue usas seit."
+  ],
+  [
+   "Él todavía está en el hospital. ¿Qué oración es correcta?",
+   "eine Woche → seit einer Woche. Wo? Im Krankenhaus."
+  ],
+  [
+   "Escucha. ¿A qué hora te ofrece la cita el consultorio?",
+   "Viertel nach acht son 15 minutos después de las ocho."
+  ],
+  [
+   "Ordena las palabras: A él le duelen los oídos desde ayer.",
+   "Primero va el tiempo, luego el verbo tun, y weh al final."
+  ],
+  [
+   "Dilo de otra forma con weh tun.",
+   "Kopfschmerzen = der Kopf tut weh. mein Vater = er, así que la forma es ihm."
+  ],
+  [
+   "El médico te dice esto. Cuéntale a tu familia usando sollen.",
+   "ich soll, luego lo demás, y nehmen al final."
+  ],
+  [
+   "Escribe la forma correcta.",
+   "Diego = er: er soll."
+  ],
+  [
+   "Ordena las palabras: El médico dice que no debo fumar.",
+   "nicht va antes del verbo del final."
+  ],
+  [
+   "Escucha. ¿Cómo tienes que tomar el medicamento?",
+   "zweimal am Tag y nach dem Essen."
+  ],
+  [
+   "Sale fuego por la ventana de un departamento. ¿A qué número llamas?",
+   "112 es el número de los bomberos y de la ambulancia."
+  ],
+  [
+   "Llamas al 112. Escucha la pregunta. ¿Qué respondes?",
+   "Wo pregunta por el lugar."
+  ],
+  [
+   "Escribe la forma correcta.",
+   "eine Frau = sie, y helfen pide dativo: ihr."
+  ],
+  [
+   "Di: Buenos días, quisiera una cita, por favor. Me duele el oído.",
+   ""
+  ],
+  [
+   "Escribe la forma correcta del verbo.",
+   "anrufen tiene dos partes: ich rufe … an."
+  ],
+  [
+   "¿nicht o kein? Escribe la forma correcta.",
+   "Fieber es un sustantivo sin artículo, así que usas kein."
+  ],
+  [
+   "Escribe el sustantivo en la forma correcta.",
+   "zwei necesita el plural: Tabletten."
+  ],
+  [
+   "Ahí está prohibido fumar. ¿Qué oración es correcta?",
+   "nicht dürfen = está prohibido. El verbo va en la posición 2."
+  ],
+  [
+   "Ordena las palabras: El lunes tengo que llamar al médico.",
+   "Tiempo, luego muss, luego ich, y anrufen al final."
+  ],
+  [
+   "Di: Aquí hay un accidente. Necesitamos una ambulancia.",
+   ""
+  ]
+ ]
+}

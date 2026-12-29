@@ -1,0 +1,81 @@
+{
+ "hoeren": {
+  "text": "Hallo Oleh, hier ist Frau Berger. Die Hausaufgabe ist gut. Hier sind nur zwei Fehler. Das Wort ist „Stadt“, nicht „Staat“. Das A ist kurz. Und das Wort „schön“ ist mit Ö. Bitte lesen Sie noch einmal: Die Stadt ist groß und schön.",
+  "questions": [
+   {
+    "options": [
+     "Staat",
+     "Stadt",
+     "Start"
+    ],
+    "answer": 1
+   },
+   {
+    "options": [
+     "kurz",
+     "lang",
+     "offen"
+    ],
+    "answer": 0
+   },
+   {
+    "options": [
+     "falsch",
+     "lang",
+     "gut"
+    ],
+    "answer": 2
+   },
+   {
+    "options": [
+     "noch einmal schreiben",
+     "noch einmal lesen",
+     "noch einmal hören"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "lesen": {
+  "text": "Hotel Mitte\nLindenstraße 10\n\nDas Hotel ist klein, aber die Zimmer sind groß und schön.\nDie Betten sind neu.\nTee und Wasser, Brot und Käse sind schon im Zimmer.\nDie Tür ist Tag und Nacht offen.\n\nhotel-mitte@example.com",
+  "questions": [
+   {
+    "options": [
+     "groß",
+     "klein",
+     "lang"
+    ],
+    "answer": 1
+   },
+   {
+    "options": [
+     "Brot und Fisch",
+     "Fisch und Käse",
+     "Brot und Käse"
+    ],
+    "answer": 2
+   },
+   {
+    "options": [
+     "offen",
+     "klein",
+     "neu"
+    ],
+    "answer": 0
+   },
+   {
+    "options": [
+     "die Zimmer",
+     "die Betten",
+     "die Türen"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "schreiben": {
+  "instructions": "Sie sind neu in der Stadt. Schreiben Sie eine Nachricht an Oleh:\n• Wie ist die Stadt?\n• Wie ist die Straße oder das Zimmer?\n• eine Frage mit „Ist“",
+  "minWords": 8,
+  "maxWords": 20
+ }
+}

@@ -1,0 +1,691 @@
+{
+ "title": "Mi departamento — Meine Wohnung",
+ "intro": "¿Dónde está la cocina? ¿Hay balcón? ¿Cuánto es el alquiler con todo incluido? Necesitas estas preguntas cuando buscas departamento, y en el examen A1 lees pequeños anuncios de viviendas. Esta lección también te da un paso de gramática que vuelve una y otra vez: después de palabras como in, auf o neben, el artículo cambia.",
+ "goals": [
+  "nombrar los cuartos y los muebles de un departamento",
+  "decir qué hay y qué no hay: es gibt",
+  "decir dónde está algo: **in der Küche, auf dem Tisch**",
+  "decir en qué piso vives",
+  "leer un anuncio de departamento y calcular el alquiler total"
+ ],
+ "dialogue": {
+  "scene": "Amina busca departamento en Colonia. El señor Keller le muestra uno. Primero escucha y responde las preguntas. Después lee el texto.",
+  "lines": [
+   "¡Buenos días, señor Keller! ¿Todavía está libre el departamento?",
+   "Sí, a partir del primero de junio. Aquí adelante está la sala.",
+   "¡Qué bonita, con mucha luz! ¿Y dónde está la cocina?",
+   "Al lado del baño. La estufa y el refrigerador son nuevos.",
+   "¿También hay balcón?",
+   "No, lamentablemente no. Detrás de la casa hay un jardín.",
+   "Muy bien. ¿Cuánto es el alquiler?",
+   "480 euros sin gastos. Los gastos adicionales son 120 euros.",
+   "O sea, 600 euros con todo. ¿Hay ascensor?",
+   "No. El departamento está en el segundo piso."
+  ],
+  "checks": [
+   [
+    "¿Dónde está la cocina?",
+    "Herr Keller dice: «Neben dem Bad.»",
+    "La sala está adelante. La cocina está al lado de otro cuarto.",
+    "Detrás de la casa está el jardín."
+   ],
+   [
+    "¿Qué hay?",
+    "«Hinter dem Haus gibt es einen Garten.»",
+    "Amina pregunta por un balcón, y él dice: «Nein, leider nicht.»",
+    "Ella pregunta por un ascensor, y él dice: «Nein.»"
+   ],
+   [
+    "¿Cuánto paga Amina en total cada mes?",
+    "480 + 120 = 600. Amina dice: «600 Euro warm.»",
+    "Este es solo el alquiler sin los gastos adicionales.",
+    "Estos son solo los gastos adicionales."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "¿Qué hay en el departamento?",
+   "text": "Con **es gibt** dices que algo está ahí. **Gibt es …?** es la pregunta, y **es gibt kein…** significa que no lo hay.\n\nes gibt no cambia para una cosa ni para muchas: Es gibt **ein** Zimmer. Es gibt **drei** Zimmer.\n\nDespués de es gibt usas el acusativo. Ya lo conoces del supermercado: solo **der** cambia.\n\n• der Balkon → Es gibt **einen** Balkon. Es gibt **keinen** Balkon.\n• die Küche → Es gibt **eine** Küche.\n• das Bad → Es gibt **ein** Bad.\n\nDos palabras para cuarto: **das Zimmer** es un cuarto donde vives o duermes. **der Raum** es cualquier espacio, también en una oficina o en una escuela.",
+   "head": [
+    "palabra",
+    "con es gibt"
+   ],
+   "examples": [
+    "Hay una sala y una recámara.",
+    "¿Hay ascensor aquí?",
+    "Aquí no hay jardín.",
+    "¿También hay regadera?"
+   ],
+   "checks": [
+    [
+     "¿Qué oración es correcta?",
+     "der Herd → einen Herd después de es gibt.",
+     "Herd es masculino: der. Entonces necesitas einen.",
+     "Después de es gibt necesitas el acusativo, no der."
+    ],
+    [
+     "Estás de visita en casa de alguien. ¿Qué preguntas?",
+     "Gibt es …? es la pregunta para «¿hay …?».",
+     "Para «hay» el alemán usa gibt, no ist.",
+     "Falta la palabra es."
+    ]
+   ],
+   "note": "es gibt funciona como «hay»: no cambia en plural. La diferencia es que en alemán el artículo de lo que hay va en acusativo: einen Balkon."
+  },
+  {
+   "title": "¿Dónde? in dem, in der",
+   "text": "Mira: **die** Küche, pero in **der** Küche. ¿Por qué?\n\nCuando respondes a la pregunta **Wo?** (¿dónde?), el artículo después de in cambia. Esta forma se llama **dativo** (Dativ). Solo necesitas recordar dos cosas:\n\n• **der** y **das** se vuelven **dem**\n• **die** se vuelve **der**\n\nin dem casi siempre se dice y se escribe como una sola palabra corta: **im**. Así: im Garten, im Bad, pero in der Küche.\n\nLa palabra der en «in der Küche» no hace que Küche sea masculino. Sigue siendo die Küche. Solo ves la forma de dativo de die.\n\nEsta lección responde solo a la pregunta **Wo?**: algo está en un lugar y se queda ahí. Para «entrar a la cocina» el alemán usa otra forma. La aprenderás en A2.",
+   "head": [
+    "palabra",
+    "artículo después de Wo?",
+    "Wo?"
+   ],
+   "examples": [
+    "¿Dónde está Amina? Está en la cocina.",
+    "El armario está en la recámara.",
+    "Hoy desayunamos en el jardín.",
+    "La llave está en la bolsa."
+   ],
+   "checks": [
+    [
+     "Alguien pregunta: Wo bist du? ¿Qué respuesta es correcta?",
+     "die Küche → in der Küche.",
+     "Después de Wo? die no puede quedarse. Se vuelve der.",
+     "im es in dem. Eso es solo para palabras con der y das."
+    ],
+    [
+     "¿Qué palabra corresponde?",
+     "das Wohnzimmer → in dem = im.",
+     "in der es para palabras con die. Es das Wohnzimmer.",
+     "in die no responde a Wo?, y es das Wohnzimmer."
+    ]
+   ]
+  },
+  {
+   "title": "Nueve palabritas para un lugar",
+   "text": "Hay nueve palabritas que te dicen dónde está algo. Después de la pregunta Wo? todas funcionan igual: **dem** para der y das, **der** para die.\n\nDos parejas merecen una mirada más atenta:\n\n• **auf**: encima de algo, por ejemplo auf dem Tisch.\n• **an**: en el costado de algo, o justo al lado: **an der Wand, am Fenster**. am es la forma corta de an dem.\n\n• **auf**: toca lo que está abajo.\n• **über**: está más arriba, y hay espacio en medio: Die Lampe hängt über dem Tisch.\n\n**zwischen** necesita dos cosas, y las dos van en dativo: zwischen **dem** Schrank und **der** Tür.\n\nPruébalo ahora: mira tu cuarto y haz cinco oraciones sobre las cosas que ves. Dilas en voz alta.",
+   "head": [
+    "palabra",
+    "ejemplo",
+    "significado"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "en, dentro de",
+     "en, junto a (en el costado)",
+     "sobre, encima de (tocando)",
+     "debajo de",
+     "por encima de (sin tocar)",
+     "delante de",
+     "detrás de",
+     "al lado de",
+     "entre"
+    ]
+   ],
+   "examples": [
+    "La mesa está junto a la ventana.",
+    "Los niños juegan en la calle.",
+    "La cama está entre la ventana y la puerta.",
+    "Oleh espera delante de la puerta."
+   ],
+   "checks": [
+    [
+     "¿Qué palabras corresponden?",
+     "El café está encima de la mesa: auf.",
+     "an es el costado de algo, no la parte de arriba.",
+     "in es para el interior."
+    ],
+    [
+     "¿Qué palabras corresponden?",
+     "die Tür → neben der Tür.",
+     "Después de Wo? die se vuelve der.",
+     "dem es para palabras con der y das. Es die Tür."
+    ],
+    [
+     "¿Qué palabra corresponde?",
+     "La lámpara cuelga más arriba que la cama, con espacio en medio.",
+     "auf significa que toca la cama.",
+     "unter es debajo de la cama. Una lámpara no puede colgar ahí."
+    ]
+   ],
+   "note": "En español «en» sirve para casi todo. El alemán distingue: in (dentro), an (en el costado, pegado a) y auf (encima)."
+  },
+  {
+   "title": "in einem Zimmer, in meiner Tasche",
+   "text": "Las palabras **ein, kein, mein, dein, sein** … toman las mismas últimas letras que el artículo:\n\n• de**m** → eine**m**, meine**m**, unsere**m**\n• de**r** → eine**r**, meine**r**, unsere**r**\n\nAsí que no aprendes nada nuevo. Piensa primero en el artículo: die Tasche → in de**r** Tasche → in meine**r** Tasche.\n\nin einem **no** se acorta al escribir: Ich wohne in einem Haus. (im Haus significa: en la casa.)\n\nPara más de una cosa el artículo en dativo es **den**. Se parece al den de Ich kaufe den Tisch, pero aquí es del plural. El sustantivo además lleva una **-n** extra: die Bücher → in **den** Büchern, die Bäume → zwischen **den** Bäumen. Si la palabra ya termina en -n o -s, no se agrega nada: in den Taschen, in den Autos.",
+   "head": [
+    "palabra",
+    "con der, die, das",
+    "con ein",
+    "con mein"
+   ],
+   "examples": [
+    "Vivo en un departamento en Colonia.",
+    "Mi celular está en mi bolsa.",
+    "El restaurante está en un hotel.",
+    "El carro está entre los árboles."
+   ],
+   "checks": [
+    [
+     "¿Qué palabras corresponden?",
+     "die Wohnung → der → in einer Wohnung.",
+     "eine no responde a Wo?. Después de Wo? necesitas einer.",
+     "einem es para palabras con der y das. Es die Wohnung."
+    ],
+    [
+     "¿Qué palabra corresponde?",
+     "das Schlafzimmer → dem → meinem.",
+     "meiner es para palabras con die.",
+     "Después de in y Wo? la palabra necesita su terminación: meinem."
+    ]
+   ]
+  },
+  {
+   "title": "stehen, liegen, hängen",
+   "text": "Con **sein** siempre puedes decir dónde está algo: Das Handy ist im Schlafzimmer. Pero los alemanes muchas veces eligen un verbo más exacto:\n\n• **stehen**: la cosa está de pie, muchas veces sobre patas o sobre su base. Un armario, una botella, un vaso, un carro, una bicicleta.\n• **liegen**: la cosa está acostada o plana. Un celular, un periódico, las llaves, una persona en la cama.\n• **hängen**: está sujeta por arriba. Una lámpara, una foto en la pared.\n\nUna ciudad o un país también **liegt** en algún lugar: Köln liegt am Rhein.\n\nPuedes empezar con el lugar. Entonces sigue el verbo, y después la cosa: In der Ecke **steht** ein Stuhl. Si son varias cosas, el verbo va en plural: Auf dem Tisch **stehen** eine Flasche und zwei Gläser.",
+   "head": [
+    "verbo",
+    "ejemplo",
+    "cómo"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "de pie",
+     "acostado, plano",
+     "sujeto por arriba",
+     "solo dices dónde"
+    ]
+   ],
+   "examples": [
+    "El sofá está contra la pared.",
+    "Las llaves están al lado de la computadora.",
+    "Colonia está a orillas del Rin.",
+    "En la esquina hay una silla."
+   ],
+   "checks": [
+    [
+     "¿Qué oración suena correcta?",
+     "Un armario está de pie: stehen.",
+     "liegen significaría que se cayó.",
+     "hängen significa que está sujeto por arriba y no toca el piso. Un Schrank en una esquina está parado en el piso."
+    ],
+    [
+     "¿Qué palabra corresponde?",
+     "El papel está plano en el piso: liegt.",
+     "El papel no puede quedarse parado solo.",
+     "Debajo de la mesa nada sostiene el papel por arriba."
+    ]
+   ],
+   "note": "En español basta con «está». En alemán se suele decir cómo está la cosa: steht (de pie), liegt (acostada), hängt (colgada)."
+  },
+  {
+   "title": "¿En qué piso?",
+   "text": "Cuenta con cuidado. El piso al nivel de la calle es **das Erdgeschoss**. El de arriba es **der erste Stock**. Así que «im dritten Stock» significa tres pisos por encima de la calle. Mucha gente también dice **die Etage**: in der dritten Etage.\n\nPara decir en qué piso, usa **im** y el número con **-en**, como en la fecha: am dritten Mai, **im dritten Stock**.\n\nEn el ascensor ves las letras **E** o **EG** para Erdgeschoss, y U o UG para el piso de abajo. En los anuncios **OG** (Obergeschoss) es un piso por encima de la planta baja: 3. OG = dritter Stock.\n\nCinco palabritas te ayudan cuando le muestras tu casa a alguien. Van solas, sin artículo:\n\n• **oben** (arriba) – **unten** (abajo)\n• **vorn** o **vorne** (adelante) – **hinten** (atrás)\n• **draußen** (afuera)\n\n**daneben** significa al lado: Hier ist das Bad und daneben die Küche.",
+   "head": [
+    "piso",
+    "Wo?"
+   ],
+   "examples": [
+    "Vivimos abajo, en la planta baja.",
+    "El señor Keller vive arriba, en el cuarto piso.",
+    "La recámara está atrás y es muy tranquila.",
+    "El edificio tiene cinco pisos y no tiene ascensor."
+   ],
+   "checks": [
+    [
+     "Ves estos botones en el ascensor. ¿Dónde está el departamento?",
+     "1 es el primer piso por encima de la planta baja.",
+     "La planta baja es la letra E.",
+     "El segundo piso tiene el número 2."
+    ],
+    [
+     "¿Qué palabras corresponden?",
+     "im + número con -en.",
+     "Aquí falta in dem. Necesitas im.",
+     "Para un piso el alemán usa im, no auf."
+    ]
+   ],
+   "note": "En algunos países «primer piso» es el que está al nivel de la calle. En Alemania der erste Stock está un piso más arriba."
+  },
+  {
+   "title": "Cómo leer un anuncio de departamento",
+   "text": "Los anuncios usan formas cortas. Aprende estas pocas y podrás leer casi todos.\n\n**Cuartos:** solo las salas y las recámaras cuentan como Zimmer. La cocina, el baño y el pasillo no cuentan. Así que una **2-Zimmer-Wohnung** tiene una sala y una recámara, más cocina y baño.\n\n**Dinero:** hay dos precios.\n\n• **Kaltmiete (KM)**: solo el departamento.\n• **Nebenkosten (NK)**: agua, basura, escaleras y muchas veces calefacción.\n• Kaltmiete + Nebenkosten = **Warmmiete (WM)**. Esto es lo que le pagas al casero cada mes.\n\nLa electricidad y el internet normalmente se pagan aparte. La gente también dice **500 Euro kalt** o **630 Euro warm**.\n\n**Kaution** es el dinero que pagas al principio (depósito). Te lo devuelven cuando te vas, si todo está en orden. Puede ser hasta tres meses de Kaltmiete.\n\nSi alguien te pide dinero antes de que hayas visto el departamento, no pagues.",
+   "head": [
+    "en el anuncio",
+    "en palabras",
+    "significado"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "sala y recámara",
+     "metros cuadrados",
+     "alquiler sin gastos",
+     "gastos adicionales",
+     "alquiler con gastos",
+     "en la planta baja / en el tercer piso",
+     "depósito",
+     "puedes mudarte a partir del 1 de mayo"
+    ]
+   ],
+   "examples": [
+    "El departamento tiene dos cuartos, una cocina y un baño.",
+    "¿Cuánto son los gastos adicionales?",
+    "El departamento tiene 54 metros cuadrados.",
+    "¿El departamento está libre desde mayo?"
+   ],
+   "checks": [
+    [
+     "¿Cuánto es la Warmmiete?",
+     "500 + 130 = 630.",
+     "Esto es solo la Kaltmiete.",
+     "Los Nebenkosten se suman. No se restan."
+    ],
+    [
+     "¿Qué dos cuartos son los de «2-Zi.»?",
+     "Una sala y una recámara. La cocina y el baño no cuentan.",
+     "La cocina no cuenta como Zimmer.",
+     "Estos son tres cuartos, no dos."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Lee los dos anuncios como en el examen: primero la pregunta, luego busca el lugar en el anuncio.",
+   "checks": [
+    [
+     "Oleh e Iryna tienen una hija. Necesitan dos cuartos y les gustaría tener balcón. ¿Qué anuncio les sirve?",
+     "El anuncio A tiene dos cuartos y un balcón.",
+     "El anuncio B tiene un solo cuarto y no tiene balcón."
+    ],
+    [
+     "Diego no tiene muebles y puede pagar 500 euros como máximo. ¿Qué anuncio le sirve?",
+     "El anuncio B tiene cama, armario, mesa y sillas, y cuesta 450 euros en total.",
+     "El departamento A cuesta 700 euros en total, y el anuncio no menciona cama ni armario."
+    ],
+    [
+     "¿Cuánto cuesta al mes el departamento A con los gastos adicionales?",
+     "KM 560 + NK 140 = 700.",
+     "560 es solo la Kaltmiete.",
+     "Los gastos adicionales son 140, no 280."
+    ],
+    [
+     "¿Qué tiene el departamento A?",
+     "2-Zi.-Wohnung: una sala y una recámara, más cocina y baño.",
+     "Eso sería una 3-Zi.-Wohnung.",
+     "Eso sería una 1-Zi.-Wohnung. La cocina no cuenta."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Wo? → die se vuelve der: in der Küche.",
+  "der Balkon → einen Balkon después de es gibt.",
+  "die Wohnung → in einer Wohnung.",
+  "das Zimmer → in meinem Zimmer.",
+  "Una pared tiene costado, no parte de arriba: an der Wand.",
+  "Un piso necesita im: im dritten Stock.",
+  "Wo steht das Auto? das Haus → vor dem Haus."
+ ],
+ "cloze": {
+  "task": "Iryna le escribe a una amiga sobre su nuevo departamento. Elige la palabra correcta para cada espacio.",
+  "why": [
+   "Un piso necesita im: im zweiten Stock.",
+   "zwischen + dativo: die Tür → der Tür.",
+   "El cuarto de Sofia: ihr Zimmer. Es das Zimmer, así que in ihrem Zimmer.",
+   "Las mesas y las sillas están de pie: stehen.",
+   "der Balkon → einen Balkon después de es gibt.",
+   "Estás sobre un balcón: auf dem Balkon."
+  ]
+ },
+ "produce": {
+  "startsTask": "Primero sobre ti: responde estas preguntas en voz alta. En la parte 2 del examen oral el tema puede ser Wohnen, y entonces hacen preguntas como estas. Después mira una respuesta posible.",
+  "startsText": [
+   "Vivo en un departamento en Bonn.",
+   "Vivo arriba, en el cuarto piso.",
+   "Hay dos cuartos, una cocina y un baño.",
+   "En la sala hay un sofá y una mesa.",
+   "Mi cama está al lado de la ventana."
+  ],
+  "task": "Describe tu departamento o tu cuarto a un amigo (de 30 a 55 palabras). También puede ser el departamento de tus sueños.",
+  "points": [
+   "en qué piso y en qué ciudad o calle",
+   "qué cuartos hay",
+   "dónde están dos o tres muebles",
+   "una cosa que no hay"
+  ],
+  "check": [
+   "Escribí algo sobre los cuatro puntos.",
+   "Después de in, auf, neben … puse dem o der, einem o einer.",
+   "Después de es gibt puse einen para las palabras con der.",
+   "Las mesas y las camas stehen, las lámparas hängen."
+  ]
+ },
+ "words": [
+  [
+   "departamento",
+   "Nuestro departamento es pequeño."
+  ],
+  [
+   "departamento pequeño, muchas veces amueblado",
+   "El departamento pequeño es caro."
+  ],
+  [
+   "espacio, cuarto (cualquiera)",
+   "El cuarto tiene mucha luz."
+  ],
+  [
+   "cocina",
+   "Diego cocina en la cocina."
+  ],
+  [
+   "baño",
+   "El baño no tiene ventana."
+  ],
+  [
+   "inodoro, baño",
+   "¿Dónde está el baño?"
+  ],
+  [
+   "regadera, ducha",
+   "La regadera está descompuesta."
+  ],
+  [
+   "sala",
+   "En la noche estamos en la sala."
+  ],
+  [
+   "recámara, dormitorio",
+   "La recámara está oscura."
+  ],
+  [
+   "balcón",
+   "Las flores están en el balcón."
+  ],
+  [
+   "jardín",
+   "Los niños juegan en el jardín."
+  ],
+  [
+   "puerta",
+   "Delante de la puerta hay una bicicleta."
+  ],
+  [
+   "ventana",
+   "El cuarto tiene dos ventanas."
+  ],
+  [
+   "pared",
+   "En la pared hay un reloj colgado."
+  ],
+  [
+   "muebles",
+   "Los muebles son viejos."
+  ],
+  [
+   "sofá",
+   "Mi hijo duerme en el sofá."
+  ],
+  [
+   "estufa",
+   "La estufa es nueva."
+  ],
+  [
+   "refrigerador",
+   "La leche está en el refrigerador."
+  ],
+  [
+   "alquiler, renta",
+   "El alquiler es muy alto."
+  ],
+  [
+   "gastos adicionales (agua, basura, calefacción …)",
+   "Los gastos adicionales son 110 euros."
+  ],
+  [
+   "depósito",
+   "El depósito es de 1.200 euros."
+  ],
+  [
+   "alquilar, rentar (tú pagas)",
+   "Alquilamos una casa."
+  ],
+  [
+   "alquilar, dar en alquiler (tú recibes el dinero)",
+   "La señora Klein da en alquiler dos cuartos."
+  ],
+  [
+   "casero, arrendador",
+   "El señor Keller es mi casero."
+  ],
+  [
+   "mudarse",
+   "Nos mudamos en mayo."
+  ],
+  [
+   "piso",
+   "La oficina está en el primer piso."
+  ],
+  [
+   "planta baja",
+   "La panadería está en la planta baja."
+  ],
+  [
+   "escalera",
+   "La escalera es muy larga."
+  ],
+  [
+   "ascensor, elevador",
+   "Hoy el ascensor está descompuesto."
+  ],
+  [
+   "esquina, rincón",
+   "El armario está en el rincón."
+  ],
+  [
+   "centro, medio",
+   "La mesa está en el centro."
+  ],
+  [
+   "metro cuadrado",
+   "El cuarto tiene 18 metros cuadrados."
+  ],
+  [
+   "estar (de pie)",
+   "La silla está junto a la mesa."
+  ],
+  [
+   "estar (acostado, plano)",
+   "El periódico está en el sofá."
+  ],
+  [
+   "colgar, estar colgado",
+   "La lámpara cuelga en el centro."
+  ],
+  [
+   "tranquilo",
+   "La calle es tranquila."
+  ],
+  [
+   "ruidoso, fuerte",
+   "La música está muy fuerte."
+  ],
+  [
+   "silencioso",
+   "El refrigerador es silencioso."
+  ],
+  [
+   "ancho",
+   "La cama mide dos metros de ancho."
+  ],
+  [
+   "alto",
+   "El armario es muy alto."
+  ],
+  [
+   "arriba",
+   "El baño está arriba."
+  ],
+  [
+   "abajo",
+   "Abajo vive una familia."
+  ],
+  [
+   "adelante",
+   "La oficina está adelante."
+  ],
+  [
+   "atrás",
+   "El jardín está atrás."
+  ],
+  [
+   "afuera",
+   "Los niños están afuera."
+  ],
+  [
+   "al lado",
+   "Aquí está el baño y al lado la cocina."
+  ],
+  [
+   "libre",
+   "¿Todavía está libre esta silla?"
+  ]
+ ],
+ "practice": [
+  [
+   "Escucha: ¿dónde está el periódico?",
+   "unter = debajo de la silla."
+  ],
+  [
+   "¿Qué oración es correcta?",
+   "der Tisch → auf dem Tisch después de Wo?."
+  ],
+  [
+   "Une los opuestos.",
+   "El que tiene un departamento vermietet, el que necesita uno mietet."
+  ],
+  [
+   "¿Qué oración es correcta?",
+   "der Schrank → einen Schrank después de es gibt."
+  ],
+  [
+   "Escribe el artículo correcto.",
+   "Wo? das Haus → dem Haus."
+  ],
+  [
+   "Escribe el artículo correcto.",
+   "Wo? die Treppe → der Treppe."
+  ],
+  [
+   "Escribe el artículo correcto.",
+   "Wo? der Schrank → dem Schrank."
+  ],
+  [
+   "Escribe el artículo correcto.",
+   "Wo? das Sofa → dem Sofa."
+  ],
+  [
+   "Escribe la forma correcta de ein.",
+   "das Apartment → dem → einem."
+  ],
+  [
+   "Escribe la forma correcta de la palabra entre paréntesis.",
+   "die Tasche → der → meiner."
+  ],
+  [
+   "Escribe la forma correcta de la palabra entre paréntesis.",
+   "die Tür → der → unserer."
+  ],
+  [
+   "Une las formas cortas de un anuncio con su significado.",
+   "EG = Erdgeschoss, el piso al nivel de la calle. NK = Nebenkosten."
+  ],
+  [
+   "Ordena las palabras: Hay una lámpara al lado de la cama. Empieza con el lugar.",
+   "El lugar está en la posición 1, luego viene el verbo: Neben dem Bett steht …"
+  ],
+  [
+   "Ordena las palabras: ¿Hay un jardín detrás de la casa?",
+   "Una pregunta de sí o no empieza con el verbo: Gibt es …?"
+  ],
+  [
+   "Dilo al revés.",
+   "der Balkon → neben dem Balkon."
+  ],
+  [
+   "Dilo al revés.",
+   "die Lampe → unter der Lampe."
+  ],
+  [
+   "Dilo con es gibt.",
+   "der Garten → keinen Garten después de es gibt."
+  ],
+  [
+   "Escucha y escribe la palabra que falta.",
+   "die Tür → zwischen … und der Tür."
+  ],
+  [
+   "Escucha y escribe la palabra que falta.",
+   "fünfte, después de im: fünften."
+  ],
+  [
+   "Escucha al casero. ¿Cuánto es el alquiler total?",
+   "620 + 130 = 750."
+  ],
+  [
+   "Lees: 3-Zi.-Wohnung. ¿Qué tiene el departamento?",
+   "Tres cuartos son, por ejemplo, dos recámaras y una sala. La cocina y el baño no cuentan."
+  ],
+  [
+   "¿Qué verbo corresponde? Escribe la forma correcta.",
+   "La foto está plana sobre la mesa: liegt."
+  ],
+  [
+   "¿Qué verbo corresponde? Escribe la forma correcta.",
+   "Un refrigerador está de pie: steht."
+  ],
+  [
+   "Escribe la forma corta de la palabra entre paréntesis con el artículo.",
+   "das Bad → in dem = im."
+  ],
+  [
+   "Di: El baño está al lado de la recámara.",
+   ""
+  ],
+  [
+   "¿Qué oración es correcta?",
+   "Un reloj en la pared: an, y die Wand → der Wand."
+  ],
+  [
+   "Ordena las palabras: Nos mudamos el primero de mayo. Empieza con la fecha.",
+   "umziehen tiene dos partes: ziehen en la posición 2, um al final."
+  ],
+  [
+   "Escribe la palabra correcta para «él» o «ella».",
+   "der Tisch → er."
+  ],
+  [
+   "Escribe el plural.",
+   "der Stuhl, die Stühle."
+  ],
+  [
+   "¿Qué oración es correcta?",
+   "der Balkon → keinen Balkon. nicht no va así delante de un sustantivo."
+  ],
+  [
+   "¿Cuándo viene Herr Keller?",
+   "dritten es el 3, y halb fünf son las 16:30, media hora antes de las cinco."
+  ],
+  [
+   "Di: Busco un departamento en el primer piso.",
+   ""
+  ]
+ ]
+}

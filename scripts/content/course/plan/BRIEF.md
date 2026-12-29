@@ -47,3 +47,15 @@ Mix: at least 3 hear/listen, 3 order/rewrite, 2 speak, at most 10 choice. Order:
 12. JSON must be valid UTF-8; no BOM. Write files with the Write tool or a Python heredoc; use „ “ inside German strings, not straight quotes.
 
 Before you hand in: read every German sentence once more as a native speaker, solve every exercise yourself from the text, and compare each answer with the explanation.
+
+## What the strict reviewers corrected most in A1: avoid it from the start
+- **Order exercises with a second right order** (time first, adverb moved, nicht/gern in another place). Give the first word in the task or list every right order in `also`.
+- **"Wrong" options that people really say** (Ich bin 34 Jahre; wie viel Personen; nicht gern am Abend). A wrong option must be a clear mistake for every native speaker.
+- **The answer is visible**: in the cloze text, the step title, the table directly above, or it is the only option of its kind.
+- **Rules without their limits** ("the only verb", "always", "never"): name the exceptions the learner meets soon, or write "almost always".
+- **Words and forms used before they are taught** (cases on word cards, weil in options). Check every example against the order in the frame.
+- Two options (richtig/falsch, a/b) are not mixed on the page: always richtig first; spread the right answers. The statement stands in `show`.
+- Step checks can be listening checks: `{say: "German heard", options, answer}`. Use one or two per lesson where hearing matters.
+- No internal names (a1-07) in the texts: say "the lesson about nicht and kein".
+- Nothing English in the base file, no English comparison outside `note`.
+- Dates must fit the calendar of 2027 if weekday and date stand together.

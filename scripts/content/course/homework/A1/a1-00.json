@@ -1,0 +1,81 @@
+{
+ "hoeren": {
+  "text": "Guten Tag! Hier ist Nadia Selmi. Ich lese die E-Mail: Der Vorname ist richtig. Der Familienname ist falsch. Ich buchstabiere noch einmal: S, E, L, M, I. Selmi mit S, nicht mit Z. Bitte schreiben Sie: S, E, L, M, I. Danke!",
+  "questions": [
+   {
+    "options": [
+     "ZELMI",
+     "SELMI",
+     "SEMLI"
+    ],
+    "answer": 1
+   },
+   {
+    "options": [
+     "der Vorname",
+     "die Straße",
+     "der Familienname"
+    ],
+    "answer": 2
+   },
+   {
+    "options": [
+     "S",
+     "Z",
+     "M"
+    ],
+    "answer": 1
+   },
+   {
+    "options": [
+     "den Namen schreiben",
+     "die E-Mail lesen",
+     "den Namen buchstabieren"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "lesen": {
+  "text": "Deutschkurs A1\n\nFamilienname: HADDAD\nVorname: Amina\n\nFamilienname: KOVAL\nVorname: Oleh\n\nFamilienname: NAIR\nVorname: Priya\n\nFamilienname: ROJAS\nVorname: Diego\n\nIst der Name richtig?\nNein? Bitte schreiben Sie eine E-Mail:\nkurs@example.com",
+  "questions": [
+   {
+    "options": [
+     "Koval",
+     "Priya",
+     "Rojas"
+    ],
+    "answer": 1
+   },
+   {
+    "options": [
+     "H, A, D, A, D",
+     "H, A, Doppel-D, A, T",
+     "H, A, Doppel-D, A, D"
+    ],
+    "answer": 2
+   },
+   {
+    "options": [
+     "KOVAL, LIMA, NAIR",
+     "HADDAD, LIMA, KOVAL",
+     "NAIR, LIMA, ROJAS"
+    ],
+    "answer": 0
+   },
+   {
+    "options": [
+     "den Text hören",
+     "eine E-Mail schreiben",
+     "noch einmal lesen"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "schreiben": {
+  "instructions": "Sie sind neu im Deutschkurs. Der Name auf der Liste ist falsch. Schreiben Sie eine E-Mail an den Kurs:\n• Vorname\n• Familienname\n• Buchstabieren Sie den Familiennamen.",
+  "minWords": 6,
+  "maxWords": 25
+ }
+}
