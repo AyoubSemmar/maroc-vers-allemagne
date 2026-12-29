@@ -1,0 +1,728 @@
+{
+ "title": "Politika, toplum, vatandaşlığa geçme — Politik, Gesellschaft, Einbürgerung",
+ "intro": "Okullarla ilgili kararları kim verir? Başbakanı neden halk değil de Bundestag seçer? Bir gün Alman vatandaşı olmak isterseniz ne gerekir? Bu ders, ülkenin nasıl işlediğini basit ve tarafsız kelimelerle anlatıyor. Haberlerin ve bilgi metinlerinin dilini çalışıyor, ayrıca **Leben in Deutschland** testindekilere benzeyen altı soruyu deniyorsunuz.",
+ "goals": [
+  "Almanya'da neye kimin karar verdiğini söylemek",
+  "haklardan ve görevlerden söz etmek",
+  "Alman pasaportu olmadan da nerelerde söz sahibi olabileceğinizi söylemek",
+  "birine haksızlık yapıldığında tepki vermek",
+  "vatandaşlık için aranan genel koşulları saymak"
+ ],
+ "dialogue": {
+  "scene": "Diego ile iş arkadaşı Nadja restoranın mutfağında mola veriyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun. **mitentscheiden** = karara katılmak, söz sahibi olmak.",
+  "lines": [
+   "Ne okuyorsun orada, Nadja? Yemek kitabı mı?",
+   "Hayır, “Leben in Deutschland” testinin sorularını. Alman vatandaşlığına geçmek istiyorum.",
+   "Gerçekten mi? Bunun için burada ne kadar yaşamak gerekiyor?",
+   "Normalde beş yıl. Ben altı yıldır buradayım, dil sınavım da var.",
+   "O zaman eski pasaportunu geri vermen gerekiyor mu?",
+   "Alman hukukuna göre artık gerekmiyor. Ama ülkemin de buna izin verip vermediğini daha öğrenmem lazım.",
+   "Peki bunu neden yapıyorsun? Süresiz oturma iznin var ya.",
+   "Çünkü oy kullanmak istiyorum. Burada vergi ödüyorum, o hâlde kararlara da katılmak istiyorum.",
+   "Bunu anlıyorum. Hadi, bana bir şey sor!",
+   "Tamam. Başbakanı kim seçer: halk mı, Bundestag mı?",
+   "Halk tabii!",
+   "Maalesef hayır. Gel, bulaşık yıkarken çalışmaya devam edelim."
+  ],
+  "checks": [
+   [
+    "Nadja neden Alman vatandaşı olmak istiyor?",
+    "„Weil ich wählen möchte.“",
+    "Süresiz oturma izninin bitiş tarihi yoktur, o da böyle bir şey söylemiyor.",
+    "Vergi ödüyor ve bu yüzden söz sahibi olmak istiyor."
+   ],
+   [
+    "Daha neyi öğrenmesi gerekiyor?",
+    "Alman hukuku izin veriyor, ama kendi ülkesinden emin değil.",
+    "Altı yıl yeter. Normalde beş yıl gerekir.",
+    "Dil sınavı zaten var."
+   ],
+   [
+    "Nadja'nın sorusunun doğru cevabı hangisi?",
+    "Diego “halk” diyor, Nadja ise hayır diyor. Demek ki Bundestag.",
+    "Bu Diego'nun cevabı ve yanlış.",
+    "Bunu kimse söylemiyor."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Neye kim karar verir: Bund, Land, Gemeinde",
+   "text": "Almanya'da üç düzey vardır ve her düzeyin kendi görevleri vardır. Düzeyi bilirseniz, kararı kimin verdiğini anlarsınız.\n\n• **der Bund**, bütün ülkenin devletidir. Ülkenin resmî adı **die Bundesrepublik Deutschland**'dır.\n• **das Land** ya da **das Bundesland** (eyalet): bunlardan 16 tane var. Her birinin kendi parlamentosu ve kendi hükûmeti vardır. Berlin ve Hamburg hem şehir hem de Bundesland'dır.\n• **die Gemeinde** (belediye), oturduğunuz şehir ya da köydür. Başında belediye başkanı vardır: **der Bürgermeister, die Bürgermeisterin**.\n\nBu üçünün üstünde **die Europäische Union**, kısaca **die EU** (Avrupa Birliği) vardır. Üyeleri ortak kurallar koyar, örneğin yolculuk ve ticaret için.\n\nÜlkeye yeni gelen birçok kişiyi en çok okul konusu şaşırtır. Okul, eyaletlerin görevidir. Bu yüzden tatiller, okul türleri ve bazı sınavlar bir eyaletten ötekine değişir.\n\nTablo her şeyi değil, örnekleri gösteriyor. Kuralı koyan düzey, her zaman gittiğiniz daire değildir: pasaport kurallarını Bund koyar, ama pasaport için şehrinizdeki daireye başvurursunuz. Kırsal bölgelerde çöp toplama gibi görevleri çoğu zaman Landkreis (küçük şehir ve köylerden oluşan ilçe) yapar.",
+   "head": [
+    "düzey",
+    "görevlerinden örnekler"
+   ],
+   "examples": [
+    "Almanya 16 eyaletten oluşur.",
+    "Her eyaletin kendi hükûmeti vardır.",
+    "Yeni Kita belediye tarafından planlanıyor.",
+    "Belediye başkanımız doğrudan vatandaşlar tarafından seçildi."
+   ],
+   "checks": [
+    [
+     "Kime yazarsınız?",
+     "Sokağınızdaki bir bank, belediyenin işidir.",
+     "Bundestag bütün ülke için yasa çıkarır.",
+     "Eyalet tek bir bankla değil, okullarla ve polisle ilgilenir."
+    ],
+    [
+     "Dinleyin. Bu neden oldu?",
+     "Köln ve München ayrı eyaletlerdedir, bu yüzden okul kuralları farklıdır.",
+     "Bir aile, okulun tatillerini ve kitaplarını kendisi seçemez.",
+     "Buna Bund karar verseydi tatiller ve kitaplar her yerde aynı olurdu."
+    ]
+   ]
+  },
+  {
+   "title": "Kim kimi seçer?",
+   "text": "Bir **Demokratie**'de güç halktan gelir. Ama halk her soruyu kendisi oylamaz. Kendisi adına karar veren bir parlamento seçer.\n\nTabloyu yukarıdan aşağıya izleyin:\n\n1. Vatandaşlar normalde her dört yılda bir **Bundestag**'ı seçer.\n2. Bundestag **Bundeskanzler**'i ya da **Bundeskanzlerin**'i (başbakanı) seçer. Yani halk bu kişiyi doğrudan seçmez. Testte birçok kişi bunu yanlış yapar.\n3. Başbakan **Regierung**'u (hükûmeti) yönetir ve **Minister**'leri (bakanları) önerir.\n4. **Bundespräsident** (cumhurbaşkanı) devletin başıdır. Onu özel bir kurul olan **Bundesversammlung** seçer. Bu kurulda Bundestag ile eyaletlerin üye sayısı eşittir.\n\nHâkimler (**der Richter, die Richterin**) bağımsızdır: hükûmetten hiç kimse onlara nasıl karar vereceklerini söyleyemez.\n\nPolitikayla ilgili cümlelerde sık sık **von** ile edilgen biçim (Passiv) görürsünüz: Der Kanzler wird **vom** Bundestag gewählt. Tamlayan hâli (Genitiv) de sıktır: die Mitglieder **des** Bundestages.\n\nPartiler için çoğu zaman **konservativ**, **liberal** ya da **sozial** denir. Bu kelimeler iyi ya da kötü demek değildir, bir yönü anlatır. Başka kelimeler aile hâlinde gelir: der Staat – staatlich, die Nation – national, die Politik – politisch, die Demokratie – demokratisch, der Migrant – die Migration, protestieren – der Protest, öffentlich – die Öffentlichkeit, die Integration – sich integrieren.\n\n**Nasıl söylenir:** vurgu çoğu zaman sonda ya da ortadadır: Parla**ment**, Poli**tik**, Demokra**tie**, ama Po**li**tiker, Re**gie**rung, Mi**nis**ter.",
+   "head": [
+    "kim",
+    "ne yapar"
+   ],
+   "examples": [
+    "Başbakan doğrudan halk tarafından seçilmez.",
+    "Bundestag üyeleri farklı partilerden gelir.",
+    "Herkesin konuştuğu bakan bir reform istiyor."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "Der Bundeskanzler leitet die Regierung: edilgen biçimde aynı şey.",
+     "Bundestag'ı vatandaşlar seçer.",
+     "Hâkimler bağımsızdır."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "jemandem seine Stimme geben: dişil yönelme hâli, yani der.",
+     "die özne ya da belirtme hâli olurdu, ama geben'de kişi yönelme hâlinde olur.",
+     "deren, kimin sorusuna cevap verir. Hemen ardından artikelsiz bir isim gelmesi gerekirdi."
+    ],
+    [
+     "Haberi dinleyin. Konu ne?",
+     "eine Reform des Mietrechts: hükûmet kira yasalarını değiştirmek istiyor.",
+     "Konuşan kişi bir seçimden söz etmiyor.",
+     "Haber bir hâkimle değil, hükûmetle ilgili."
+    ]
+   ]
+  },
+  {
+   "title": "Grundgesetz: haklar ve görevler",
+   "text": "**Das Grundgesetz** Almanya'nın anayasasıdır. 1949'dan beri vardır. Öteki bütün yasalar ona uygun olmalıdır. Birinci maddenin ilk cümlesi ünlüdür: „Die Würde des Menschen ist unantastbar.“ **Die Würde** (onur), her insanın yalnızca insan olduğu için taşıdığı değerdir. **unantastbar** şu demektir: ona kimse dokunamaz, devlet bile.\n\nTemel haklar en başta yer alır. Bunların çoğu yalnızca Almanlar için değil, ülkedeki **her insan** içindir. Yani hükûmet hakkında ne düşündüğünüzü yabancı pasaportla da söyleyebilirsiniz.\n\n**Her hakkın bir sınırı vardır: başka insanların hakları.** İfade özgürlüğü (**die Meinungsfreiheit**) her şeyi kapsamaz. Bir politikacıyı ya da bir yasayı eleştirebilirsiniz. Ama insanlara hakaret etmek, onları tehdit etmek ya da bir gruba karşı nefrete çağırmak suçtur, internette de.\n\nHaklarla birlikte görevler de gelir. Çocukların okula gitmesi zorunludur (**die Schulpflicht**). Yeterince kazanan kişi vergi öder. Dini ya da gelenekleri ne derse desin, herkes yasalara uymak zorundadır.\n\n**das Recht** kelimesinin iki anlamı vardır: sahip olduğum bir hak (ein Recht **auf** Bildung) ve bütün olarak hukuk (das deutsche Recht).",
+   "head": [
+    "hak ya da görev",
+    "basit kelimelerle"
+   ],
+   "examples": [
+    "Dini yüzünden kimseye daha kötü davranılamaz.",
+    "İnternette de sokaktaki yasalar geçerlidir.",
+    "Her insanın adil bir karar hakkı vardır."
+   ],
+   "checks": [
+    [
+     "Herr Kolb internette şunu yazıyor. Buna izin var mı?",
+     "Bir yasayı eleştiriyor, kimseye hakaret etmiyor ve kimseyi tehdit etmiyor.",
+     "Hükûmeti eleştirmek serbesttir. Yalnızca hakaret, tehdit ve nefret yasaktır.",
+     "İfade özgürlüğü yalnızca Almanların değil, her insanın hakkıdır."
+    ],
+    [
+     "Bu cümle hakkında ne doğru?",
+     "gleichberechtigt = eşit haklara sahip. Kadınlara aynı fırsat verilmelidir.",
+     "Patron da yasalara uymak zorundadır.",
+     "Söylemek ya da yazmak önemli değil. Kadınlara daha kötü davranıyor ve bu yasaktır."
+    ],
+    [
+     "Bir yasak, edilgen biçimde. Yan cümlenin sonuna hangi kelimeler gelir?",
+     "Edilgen mastar behandelt werden'dir. dass'lı yan cümlede kip fiili en son kelimedir: behandelt werden darf.",
+     "Bu, niemand'dan sonra ana cümledeki sıralamadır: Niemand darf … behandelt werden. Yan cümlede darf en sonda durur.",
+     "worden yalnızca edilgen Perfekt'te kullanılır: ist behandelt worden. Kip fiiliyle werden gerekir."
+    ]
+   ]
+  },
+  {
+   "title": "Seçimler ve katılmak",
+   "text": "**wählen**, kişileri ya da partileri seçmek demektir: Ich wähle eine Partei. **abstimmen über** ise bir soruyu oylamak demektir: Wir stimmen **über** den Plan ab.\n\nSeçimler özgür ve gizlidir (**geheim**): kimse sizin neye oy verdiğinizi göremez. Oy vermek bir görev değil, bir haktır. Seçimden önce belediyeden saati ve yeri bildiren bir mektup alırsınız. Postayla da oy verebilirsiniz.\n\nBundestag seçimi için Alman vatandaşı olmanız ve en az 18 yaşında olmanız gerekir. Belediye meclisi (**der Stadtrat**) seçiminde öteki AB ülkelerinden gelenler de oy kullanabilir. Bu seçimde yaş sınırı eyaletlerin çoğunda 16, ötekilerde 18'dir.\n\nAB pasaportu olmadan da birçok yolla katılabilirsiniz:\n\n• Birçok şehirde bir **Integrationsrat** (göçmenleri temsil eden kurul) vardır. Belediye meclisine danışmanlık yapar. Adı her yerde aynı değildir: **Integrationsbeirat**, **Ausländerbeirat** ya da Nordrhein-Westfalen'de Kasım 2025'ten beri **Ausschuss für Chancengerechtigkeit und Integration**.\n• Kita'da ya da okulda bütün veliler **Elternbeirat** (veliler kurulu) seçiminde oy kullanabilir ve seçilebilir.\n• Dernekler, sendikalar ve mahalledeki gruplar herkese açıktır.\n• Herkes açık alanda barışçıl biçimde (**friedlich**) protesto edebilir, yabancı pasaportu olanlar da.\n\nTablodaki **der Ort** burada şehir ya da köy demektir.",
+   "head": [
+    "nerede",
+    "kim katılabilir"
+   ],
+   "examples": [
+    "Bugün belediyede yeni bisiklet yolu oylanıyor.",
+    "Veliler kurulunda olduğumdan beri okulu çok daha iyi anlıyorum.",
+    "Yüzlerce insan hastanenin kapatılmasını barışçıl biçimde protesto etti."
+   ],
+   "checks": [
+    [
+     "Leila birçok şehirde hangi seçimde oy kullanabilir?",
+     "Bu kurul başka ülkelerden gelen insanlar adına konuşur, Alman pasaportu olmayanlar da seçimde oy kullanabilir.",
+     "Bundestag için Alman vatandaşlığı gerekir.",
+     "Belediye meclisi için Alman vatandaşlığı ya da başka bir AB ülkesinin vatandaşlığı gerekir."
+    ],
+    [
+     "Hangi edat uygun?",
+     "abstimmen über + belirtme hâli.",
+     "an, abstimmen ile kullanılmaz.",
+     "von, abstimmen ile böyle kullanılmaz."
+    ],
+    [
+     "Dinleyin. Hangisi doğru?",
+     "Almanya'da oy verip vermeyeceğinize kendiniz karar verirsiniz.",
+     "Oy vermek bir görev değil, bir haktır.",
+     "Oy vermeyenler için bir ceza yoktur."
+    ]
+   ]
+  },
+  {
+   "title": "Birlikte yaşamak ve haksızlığa karşı yapılacaklar",
+   "text": "Birçok ülkeden insan aynı binada oturur, aynı ekipte çalışır ve farklı alışkanlıkları vardır. **Respekt** (saygı) şu demektir: başkasının farklı yaşadığını kabul ediyorum ve herkesle aynı kurallara uyuyorum.\n\n**Vorurteil**, bir insanı tanımadan önce onun hakkında edinilmiş fikirdir (vor = önce, das Urteil = yargı). Herkesin böyle fikirleri vardır. Tahmin etmek yerine sormak işe yarar: Wie macht ihr das bei euch?\n\nAma bazen mesele tuhaf bir sorudan fazlasıdır: birine kökeni, dili, dini, cinsiyeti, yaşı ya da engeli yüzünden daha kötü davranılır. Buna **Diskriminierung** (ayrımcılık) denir. İş hayatında ve günlük hayattaki birçok sözleşmede bunu yasaklayan bir yasa vardır. Dört adım yardımcı olur:\n\n1. **Söyleyin:** kendinizi güvende hissediyorsanız sakince ve ich ile başlayan bir cümleyle.\n2. **Not alın:** ne zaman, nerede, kim, hangi kelimeler? Kim gördü?\n3. **Danışın.** Birçok şehirde danışma merkezleri vardır, Antidiskriminierungsstelle des Bundes'te bunların listesi bulunur.\n4. **Beklemeyin.** Bu iş yerinde ya da bir işe başvururken olduysa, talebinizi kısa bir süre içinde yazılı olarak bildirmeniz gerekir. Süre uzun yıllar iki aydı. Aralık 2026'da Bundestag dört ay için oy verdi. Şu anda hangi sürenin geçerli olduğunu danışma merkezine sorun ve acele edin.\n\nMahkemeye gitmek isteyen kişi dava açar: **klagt**. **Der Prozess** (dava) mahkemede olup bitendir, **das Urteil** (karar) ise sondaki karardır. Tehlike varsa polisi arayın: 110.",
+   "note": "Vorurteil, Türkçedeki “ön yargı” gibi kurulmuştur: vor = ön, Urteil = yargı. Böylece artikeli de kolayca bulursunuz: das Urteil, das Vorurteil.",
+   "head": [
+    "ne yapmak istiyorsunuz",
+    "ne diyebilirsiniz"
+   ],
+   "tableCells": [
+    [
+     "ne demek istediğini sormak",
+     "sınır koymak",
+     "tanık bulmak",
+     "danışma merkezinde anlatmak",
+     "başka birine yardım etmek"
+    ],
+    null
+   ],
+   "examples": [
+    "Kimlerin orada olduğunu ve neler söylendiğini not etti.",
+    "Adama hakaret edildi ve kimse ona yardım etmedi.",
+    "Firmaya dava açtı ve davayı kazandı.",
+    "Bir sosyal hizmet uzmanı bize mektup konusunda yardım etti."
+   ],
+   "checks": [
+    [
+     "Biri ülkeniz hakkında tuhaf bir cümle söylüyor. Şaka olup olmadığından emin değilsiniz. İyi bir ilk tepki hangisi?",
+     "Sakin bir soru. Karşınızdaki bunu açıklamak zorunda kalır.",
+     "Emin olmayan sizsiniz. Bu cümle uymuyor.",
+     "Bu da karşınızdakine yönelik bir ön yargı olurdu."
+    ],
+    [
+     "Dinleyin. Şimdi sorun ne?",
+     "İşverene karşı taleplerde süre kısadır: iki ay, yeni yasa yürürlüğe girince dört ay. Yarım yıl çok uzun.",
+     "Konuşan kişi tanıklardan söz etmiyor.",
+     "Geçen zamanın danışmanın ücretiyle ilgisi yok."
+    ],
+    [
+     "Hangi kelimeler uygun?",
+     "sich von jemandem beraten lassen = birine danışmak.",
+     "beraten tek başına danışmanlık yapmak demektir. Bunu siz değil, avukat yapar.",
+     "lassen + mastar yeter. werden fazladır."
+    ]
+   ]
+  },
+  {
+   "title": "Kalmak: oturma izninden vatandaşlığa",
+   "text": "AB dışından gelenler için genellikle üç basamak vardır:\n\n1. **die Aufenthaltserlaubnis** (süreli oturma izni): belli bir süre ve belli bir amaç için, örneğin iş ya da aile.\n2. **die Niederlassungserlaubnis** (süresiz oturma izni): bitiş tarihi yoktur. Onu almanın birkaç yolu vardır, çoğu zaman beş yıl sonra alınır.\n3. **die Einbürgerung** (vatandaşlığa geçme): Alman vatandaşı olursunuz. Yasalarda **die Staatsangehörigkeit** denir, günlük dilde birçok kişi **die Staatsbürgerschaft** der. Bundan önce bir Niederlassungserlaubnis her zaman gerekmez.\n\nTablo, vatandaşlık için aranan genel koşulları gösteriyor. İstisnalar vardır. **eine Straftat** bir suçtur; küçük para cezaları normalde sayılmaz. **sich bekennen zu** açıkça şunu söylemektir: bunun arkasındayım. Almanya'nın Nazi döneminin suçlarından doğan özel sorumluluğu ve Yahudi yaşamının korunması hakkında bir açıklama da bunun bir parçasıdır.\n\nSık sorulan üç soru:\n\n• **Eski pasaportumdan vazgeçmek zorunda mıyım?** Haziran 2024'ten beri Alman hukuku birden fazla vatandaşlığa izin veriyor. Ama kendi ülkenize de sorun, çünkü bazı ülkeler buna izin vermiyor.\n• **Üç yıl yeter mi?** Artık yetmiyor. Üç yıllık kural 2024'te başladı ve Ekim 2025'te kaldırıldı. Bir Alman'ın karısı ya da kocası, iki yıldır evliyseler, normalde burada yalnızca üç yıl yaşamış olmalıdır.\n• **Her oturma izni yeter mi?** Hayır. Örneğin üniversite öğrenimi için verilen izin ve Ukrayna'dan gelenlere verilen geçici koruma yetmez.\n\nYasalar değişir. Bundesamt für Migration und Flüchtlinge'nin güncel sayfasını (bamf.de) okuyun ve dairenize sorun. Bu dersteki bilgiler Aralık 2026 tarihlidir.",
+   "note": "Türkçede “vatandaşlığa geçtim” dersiniz, sanki bunu kendiniz yapmışsınız gibi. Almancada ise bunu resmî dairenin yaptığı belli olur: Ich habe mich einbürgern lassen ya da Ich bin eingebürgert worden.",
+   "head": [
+    "konu",
+    "genel koşul"
+   ],
+   "examples": [
+    "Vatandaşlığa geçmek isteyen kişinin başvuru yapması gerekir.",
+    "Marttan beri Alman vatandaşı ve eski pasaportu da hâlâ duruyor.",
+    "Oy kullanmak istediği için vatandaşlığa geçiyor."
+   ],
+   "checks": [
+    [
+     "Viktor evli değil. Başvurusu için hangi bilgi sorun olur?",
+     "Normalde beş yıl gerekir.",
+     "İstenen seviye zaten B1'dir.",
+     "Alman hukuku 2024'ten beri birden fazla vatandaşlığa izin veriyor."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "sich einbürgern lassen: bunu sizin için başkası yapar.",
+     "Bunu kendiniz yapamazsınız. Resmî daire yapar.",
+     "werden ile sich kullanılmaz: Ich möchte eingebürgert werden."
+    ],
+    [
+     "Dinleyin. Kadın için ne değişti?",
+     "Niederlassungserlaubnis'in bitiş tarihi yoktur.",
+     "İkinci bir pasaporttan değil, bir izinden söz ediyor.",
+     "Bunun için Alman vatandaşı olması gerekirdi."
+    ]
+   ]
+  },
+  {
+   "title": "Leben in Deutschland testi",
+   "text": "Bu test, Almanya'daki hukuk, toplum ve yaşam hakkında bir şeyler bildiğinizi gösterir. Entegrasyon kursunun (Integrationskurs) dil bölümünden sonra gelen **Orientierungskurs**'un (oryantasyon kursunun) sonunda yapılır. Bu kursa gitmeyenler onun yerine **Einbürgerungstest**'e girebilir. Sorular aynı listeden gelir.\n\n• 60 dakikada 33 soru, her birinde dört cevap, biri doğru.\n• 30 soru demokrasi, tarih ve toplumla, 3 soru da oturduğunuz eyaletle ilgilidir.\n• Vatandaşlık için **17** doğru cevap gerekir. Bu sayıya ulaşamazsanız testi tekrarlayabilirsiniz.\n• Olası 310 sorunun hepsi herkese açıktır: 300 genel soru ve her eyalet için 10 soru. Bunları bamf.de adresinde ücretsiz çalışabilirsiniz.\n\nAlmanya'dan bir okul diploması olan kişinin normalde teste ihtiyacı yoktur.\n\n**Sorularla nasıl çalışılır?** Soruyu sonuna kadar okuyun. **nicht**, **kein** ve **nur** gibi küçük kelimeleri işaretleyin, çünkü bunlar her şeyi tersine çevirir. Sonra doğru olamayacak cevapların üstünü çizin. Çoğu zaman iki cevabın yanlış olduğu bellidir. Cevabı bilmiyorsanız tahmin edin: yanlış cevap puan kaybettirmez.\n\nAşağıda altı alıştırma sorusu bulacaksınız. Bunları biz yazdık, resmî listeden değiller.",
+   "head": [
+    "testte",
+    "sayı"
+   ],
+   "examples": [
+    "Hangi cevap bir demokrasiye uymaz?",
+    "Vatandaşlık için 17 doğru cevap gerekir.",
+    "Üç soru, oturduğunuz eyaletle ilgilidir."
+   ],
+   "checks": [
+    [
+     "Dinleyin. Dana'nın sonucu nasıl? Bu sonuç ona vatandaşlık için gerekiyor.",
+     "18, 17'den fazladır, yani yeter.",
+     "Ancak 17'den az doğrusu olsaydı tekrarlaması gerekirdi.",
+     "Gerekenden bir puan fazlası bile var."
+    ],
+    [
+     "Sorudaki küçük kelimeye dikkat edin. Hangi cevap doğru?",
+     "Demokraside insanlar birkaç parti arasından seçim yapabilir.",
+     "Bu bir demokraside vardır, ama soru tam tersini soruyor.",
+     "Bu bir demokraside vardır, ama soru tam tersini soruyor."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Bir şehrin internet sitesinden bir metin. Önce bir kez hızlıca okuyun: şehir ne istiyor? Sonra yeniden okuyun ve cevaplayın. Goethe/ÖSD okuma modülünün 2. bölümünde bu tür sorular vardır.",
+   "checks": [
+    [
+     "Metindeki en önemli bilgi hangisi?",
+     "„Dafür suchen wir Frauen und Männer …“ Geri kalanı, bu kişilerin ne yapacağını anlatıyor.",
+     "Dil kursları yalnızca bir konu örneği.",
+     "Metin kuralları açıklıyor, ama yeni bir haktan söz etmiyor."
+    ],
+    [
+     "Integrationsrat ne yapar?",
+     "„beraten“, ama „Das letzte Wort hat der Stadtrat.“",
+     "Son sözü Integrationsrat değil, belediye meclisi söyler.",
+     "Tek tek kişilere değil, politikacılara danışmanlık yapar."
+    ],
+    [
+     "Katılmak isteyenler için ne doğru?",
+     "Mükemmel Almanca beklenmiyor.",
+     "„Politische Erfahrung ist nicht nötig.“",
+     "„Eine Anmeldung brauchen Sie nicht.“"
+    ]
+   ]
+  },
+  {
+   "task": "Dört kişi bir gazeteye yazıyor. Belediye meclisinin toplantıları internette gösterilmeli mi? Her kişi için karar verin: bundan yana mı (ja), buna karşı mı (nein)? Bu, Goethe/ÖSD okuma modülünün 4. bölümüdür. **die Sitzung** = toplantı, oturum, **betreffen** = ilgilendirmek, **der Rollstuhl** = tekerlekli sandalye.",
+   "checks": [
+    [
+     "Bundan yana mı?",
+     "Akşamları çalışıyor ve toplantıyı sonra izlemek istiyor.",
+     "Gazetenin verdiğinden daha çok bilgi istiyor."
+    ],
+    [
+     "Bundan yana mı?",
+     "Meclis üyeleri için endişeleniyor ve kameraya gerek görmüyor.",
+     "İnsanların kamera önünde farklı konuştuğunu ve isteyenin kendisinin gidebileceğini söylüyor."
+    ],
+    [
+     "Bundan yana mı?",
+     "Kendisi toplantılara gidemeyince fikrini değiştirdi.",
+     "Eskiden buna karşıydı. Şimdi farklı düşünüyor."
+    ],
+    [
+     "Bundan yana mı?",
+     "Parayı kütüphane için harcamak istiyor.",
+     "Birkaç izleyici için bunun çok pahalı olduğunu düşünüyor."
+    ]
+   ]
+  },
+  {
+   "task": "Altı soruyu gerçek testteki gibi cevaplayın. Sonra öteki cevapların neden yanlış olduğunu okuyun.",
+   "checks": [
+    [
+     "Hangisi doğru?",
+     "Basın özgürlüğü Grundgesetz'te yer alır.",
+     "Devlet, gazeteleri basılmadan önce kontrol edemez.",
+     "Gazetelerin yazıları için izne ihtiyacı yoktur.",
+     "Bu özgürlük Almanya'daki bütün gazeteler için aynıdır."
+    ],
+    [
+     "Doğru cevabı seçin.",
+     "Bütün ülkenin parlamentosudur. Birçok yasada eyaletlerin de söz hakkı vardır.",
+     "Mahkemeler yasaları uygular ve tek tek davalara karar verir.",
+     "Bir belediye başkanı tek bir şehir için çalışır.",
+     "Polis, insanların yasalara uymasını sağlar."
+    ],
+    [
+     "Hangisi doğru?",
+     "Yetişkinler evlenip evlenmeyeceklerini ve kiminle evleneceklerini özgürce seçer.",
+     "Yetişkin bir kız adına buna başka kimse karar veremez.",
+     "Bu soru için hâkim gerekmez.",
+     "Ailelerin bir fikri olabilir, ama karar verme hakları yoktur."
+    ],
+    [
+     "Doğru cevabı seçin.",
+     "İkinci Dünya Savaşı'ndan sonra yapıldı.",
+     "1871'de Alman İmparatorluğu başladı.",
+     "1919, daha eski bir anayasanın, Weimar Cumhuriyeti anayasasının yılıdır.",
+     "1990'da Doğu ve Batı Almanya yeniden tek ülke oldu. O sırada Grundgesetz zaten 41 yaşındaydı."
+    ],
+    [
+     "Bu ne demek?",
+     "Tek başınıza oy verir, kâğıdı katlar ve bir sandığa atarsınız.",
+     "Seçim günü herkesçe bilinir.",
+     "Sonuç herkese açıktır. Yalnızca her kişinin oyu gizli kalır.",
+     "Politika hakkında istediğiniz kadar konuşabilirsiniz."
+    ],
+    [
+     "Hangisi doğru?",
+     "Almanya'da okula gitme zorunluluğu (Schulpflicht) vardır.",
+     "Anne babalar birçok şeye karar verir, ama çocuğun okula gidip gitmeyeceğine karar veremez.",
+     "Okuyabilmek yetmez. Çocuk yine de okula gitmek zorundadır.",
+     "Bir öğretmen de kendi çocuğunu okula göndermek zorundadır."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "weil'den sonra fiil sona gider.",
+  "Deutsch dilin adıdır. Bir kişi ein Deutscher ya da eine Deutsche'dir.",
+  "abstimmen über + belirtme hâli.",
+  "Bunu resmî daire yapar, bu yüzden lassen gerekir, Perfekt'te iki mastarla. Ya da: Er ist eingebürgert worden.",
+  "die Politik konudur, der Politiker ise kişidir. İki kelime birbirine benzer.",
+  "Kip fiilinden sonra edilgen biçim için werden gerekir.",
+  "das Recht auf + belirtme hâli."
+ ],
+ "cloze": {
+  "task": "Dana Alman vatandaşı oldu ve bir arkadaşına yazıyor. Önce bütün mesajı okuyun, sonra seçin.",
+  "why": [
+   "Bunu Dana değil, resmî daire yaptı: Präteritum'da edilgen biçim, wurde … eingebürgert.",
+   "ein Satz, ve in burada yönelme hâliyle: in dem es um … geht.",
+   "warten auf: darauf, dass'lı bölümü önceden haber verir.",
+   "Ardından tamlayan hâlinde bir isim geliyor: trotz der langen Wartezeit.",
+   "durfte kip fiilinden sonra zu'suz mastar gelir.",
+   "einer Partei die Stimme geben: dişil yönelme hâli.",
+   "Yardım eden iş arkadaşlarıdır: özne, çoğul, yani die."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce yüksek sesle söyleyin, sonra olası cevaba bakın.",
+  "startsText": [
+   "Alman pasaportum olmadığı için Bundestag seçiminde oy kullanamıyorum. Ama okulumuzun veliler kurulunda yer alabilirim.",
+   "Normalde beş yıldır burada yaşıyor olman gerekir. B1 seviyesinde bir dil sınavına ihtiyacın var ve “Leben in Deutschland” testini geçmen gerekiyor.",
+   "İyi misiniz? Her şeyi duydum. İsterseniz yanınızda kalırım ve ne olduğunu tanık olarak anlatırım.",
+   "Bizim belediyede, eski istasyona ne olacağı herkese açık bir oylamayla belirlenmeli."
+  ],
+  "task": "İnternetteki bir tartışmada şu soruluyor: „Was hilft, damit Menschen aus verschiedenen Ländern in einer Stadt gut zusammenleben?“ 25 dakikada, yaklaşık 80 kelimeyle fikrinizi yazın. Bu, Goethe/ÖSD yazma modülünün 2. bölümü gibidir.",
+  "points": [
+   "Konunun sizin için neden ilginç ya da önemli olduğunu söyleyin.",
+   "Fikrinizi ve bir neden yazın.",
+   "Kendi hayatınızdan bir örnek anlatın.",
+   "Bir öneri ya da bir dilekle bitirin."
+  ],
+  "check": [
+   "Yaklaşık 80 kelime var ve dört maddenin hepsi yazıldı.",
+   "Fikir belirten en az iki kalıp kullandım (Meiner Meinung nach …, Ich bin überzeugt, dass …, einerseits … andererseits).",
+   "En az üç cümle weil, denn, deshalb, damit ya da bir ilgi cümlesiyle bağlandı.",
+   "İnsan gruplarını değil, düşünceleri ve sorunları eleştiriyorum.",
+   "Meiner Meinung nach ve Deshalb'dan sonra fiil 2. konumda."
+  ]
+ },
+ "words": [
+  [
+   "devlet",
+   "Devlet okulların parasını vergilerimizle ödüyor."
+  ],
+  [
+   "vatandaş (kadın: die Bürgerin)",
+   "Vatandaşlar bir toplantıya davet edildi."
+  ],
+  [
+   "nüfus, halk",
+   "Şehrin nüfusu her yıl artıyor."
+  ],
+  [
+   "hükûmet",
+   "Hükûmet planı değiştirdi."
+  ],
+  [
+   "başbakan, şansölye (kadın: die Bundeskanzlerin)",
+   "Başbakan bugün Paris'te."
+  ],
+  [
+   "cumhurbaşkanı (kadın: die Bundespräsidentin)",
+   "Cumhurbaşkanı Noel'de bir konuşma yapar."
+  ],
+  [
+   "Almanya'nın parlamentosu",
+   "Bundestag Berlin'dedir."
+  ],
+  [
+   "parlamento, meclis",
+   "Parlamento gece yarılarına kadar tartıştı."
+  ],
+  [
+   "bakan (kadın: die Ministerin)",
+   "Bakan (kadın) bütün soruları cevapladı."
+  ],
+  [
+   "(politik) parti",
+   "Komşum bir partinin üyesi."
+  ],
+  [
+   "seçim; seçme",
+   "Seçimden önce her yerde afişler asılı."
+  ],
+  [
+   "oylamak, oy vermek (bir konuda)",
+   "Hadi oylayalım: pizza mı, çorba mı?"
+  ],
+  [
+   "politika, siyaset",
+   "Yemekte hiç politika konuşmayız."
+  ],
+  [
+   "politikacı (kadın: die Politikerin)",
+   "Politikacı bakım personeliyle uzun uzun konuştu."
+  ],
+  [
+   "yasa, kanun",
+   "Yeni yasa ocaktan itibaren geçerli."
+  ],
+  [
+   "hak; hukuk",
+   "Mola hakkınız var."
+  ],
+  [
+   "adil, haklı",
+   "Onun daha az kazanmasını adil bulmuyorum."
+  ],
+  [
+   "hâkim (kadın: die Richterin)",
+   "Hâkim iki tarafı da dinledi."
+  ],
+  [
+   "(mahkeme) karar, hüküm; yargı",
+   "Karar ancak gelecek hafta çıkacak."
+  ],
+  [
+   "demokrasi",
+   "Demokraside özgür seçimler normaldir."
+  ],
+  [
+   "belediye, yerleşim yeri; kilise cemaati",
+   "Bu yerleşim yerinin yalnızca 900 nüfusu var."
+  ],
+  [
+   "belediye başkanı (kadın: die Bürgermeisterin)",
+   "Belediye başkanı (kadın) şenliği açtı."
+  ],
+  [
+   "toplum; şirket",
+   "Toplumumuz giderek yaşlanıyor."
+  ],
+  [
+   "herkese açık, kamuya ait",
+   "Pazar yerinde umumi tuvaletler var."
+  ],
+  [
+   "uyum, entegrasyon",
+   "Bir spor kulübü uyum sağlamaya yardımcı olabilir."
+  ],
+  [
+   "eşit haklara sahip",
+   "Ekibimizde herkes eşit haklara sahip."
+  ],
+  [
+   "hoşgörülü",
+   "Büyükannem ve büyükbabam çok hoşgörülüydü."
+  ],
+  [
+   "saygı",
+   "İşine büyük saygı duyuyorum."
+  ],
+  [
+   "din",
+   "Formda dininizi belirtmeniz gerekmiyor."
+  ],
+  [
+   "protesto etmek",
+   "Kiracılar yüksek fiyatları protesto ediyor."
+  ],
+  [
+   "reform",
+   "Reform üzerine uzun süre tartışıldı."
+  ],
+  [
+   "sosyal, insanlara yardımla ilgili",
+   "Sosyal alanda bir meslek seçti."
+  ],
+  [
+   "göçmen (kadın: die Migrantin)",
+   "Birçok göçmen birkaç dil konuşuyor."
+  ],
+  [
+   "dava; süreç",
+   "Dava iki yıl sürdü."
+  ],
+  [
+   "sığınma, iltica",
+   "Aile sığınma başvurusu yaptı."
+  ],
+  [
+   "dava açmak; (über ile) yakınmak",
+   "Şoför, işten çıkarılmasına karşı dava açmak istiyor."
+  ],
+  [
+   "yasa dışı",
+   "Ormana çöp atmak yasa dışıdır."
+  ],
+  [
+   "tanrı; Tanrı",
+   "Eski Yunanlar birçok tanrıya inanıyordu."
+  ],
+  [
+   "vatandaşlığa geçme",
+   "Vatandaşlığa geçmek için bütün belgeleri topluyor."
+  ],
+  [
+   "vatandaşlık",
+   "Çocuklarının iki vatandaşlığı var."
+  ],
+  [
+   "Almanya'nın anayasası",
+   "Kursta anayasanın birinci maddesini okuduk."
+  ],
+  [
+   "ifade özgürlüğü",
+   "İfade özgürlüğü için birçok insan mücadele etti."
+  ],
+  [
+   "süresiz oturma izni",
+   "Onun oturma izninin bitiş tarihi yok."
+  ]
+ ],
+ "practice": [
+  [
+   "Kim ne yapar?",
+   "Parlamento yasa yapar, bir hâkim karar verir, bir belediye başkanı belediyeyi yönetir, bir parti oy ister, veliler de okulla birlikte çalışır."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Edilgen biçim: wird + ortaç. das Gesetz tekildir, bu yüzden wird."
+  ],
+  [
+   "Dinleyin. Hangisi doğru?",
+   "Bir Kita yapılıyor ve parasını belediye ödüyor."
+  ],
+  [
+   "Eksik kelimeyi yazın: von + artikel.",
+   "Edilgen biçimde von + yönelme hâli: das Parlament → von dem, kısaca vom."
+  ],
+  [
+   "Artikeli doğru biçimde yazın.",
+   "Kimin görevleri? das Parlament'in tamlayan hâli: des Parlaments."
+  ],
+  [
+   "Eksik kelimeyi yazın. Kimin adı?",
+   "Çoğul ve kimin: deren. Ardından gelen isim artikel almaz."
+  ],
+  [
+   "Fiilden isim yapın.",
+   "urteilen → das Urteil, büyük harfle."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "die Bevölkerung: bir yerde yaşayan bütün insanlar."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Bir erkek: Deutscher, önünde der olmadığı için -er ile. Deutsch dilin adıdır."
+  ],
+  [
+   "Eksik fiili yazın.",
+   "Bunu resmî daire yapar: sich einbürgern lassen."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Im Verein“ ile başlayın.",
+   "1. konumdan sonra wird gelir, ortaç sonda durur. abstimmen über birlikte kullanılır."
+  ],
+  [
+   "Cümleyi edilgen biçimde söyleyin.",
+   "Belirtme hâlindeki kelime özne olur: wird … gehört. Bunu yapan kişi von'dan sonra gelir."
+  ],
+  [
+   "Dinleyin. Hangisi doğru?",
+   "Veliler kurulunda yer alıyor ve orada fikrini söyleyebiliyor."
+  ],
+  [
+   "Hangi cümle sert bir eleştiridir, ama hakaret değildir?",
+   "Kişiyi değil, öneriyi eleştiriyor."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "wegen + tamlayan hâli, die Hautfarbe: seiner."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "Präteritum'da edilgen biçim: wurde … verurteilt, ge- olmadan."
+  ],
+  [
+   "Cümleyi edilgen biçimde söyleyin.",
+   "Kip fiili + ortaç + werden."
+  ],
+  [
+   "Kişi hangi hakkı kullanıyor?",
+   "Bir fikir, dinî bir bayram, işte aynı fırsatlar, gazetede bir haber."
+  ],
+  [
+   "Cümleyi tamamlayın: Mit einer Niederlassungserlaubnis darf man …",
+   "Bitiş tarihi yoktur. Bundestag'ı yalnızca Alman vatandaşları seçer."
+  ],
+  [
+   "Mesajı dinleyin. Frau Petrova'nın ne yapması gerekiyor?",
+   "Diplomasına ve gelirini (das Einkommen) gösteren bir belgeye ihtiyacı var. Test onun için gerekli değil."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "einbürgern'den die Einbürgerung gelir."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Jeder“ ile başlayın.",
+   "was'lı yan cümle sondadır, son kelimesi de will'dir."
+  ],
+  [
+   "Eksik edatı yazın.",
+   "der Respekt vor + yönelme hâli."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Yan cümlenin fiili sonda, virgülden hemen sonra da ana cümlenin fiili."
+  ],
+  [
+   "Cümleleri bir ilgi cümlesiyle birleştirin.",
+   "bei ihm → yan cümlenin başında bei dem; habe sona gider."
+  ],
+  [
+   "Aynı şeyi obwohl ile söyleyin.",
+   "obwohl, lebt fiilini sona gönderir. Virgülden sonra darf gelir."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "Gerçek olmayan geçmiş: gewusst hätte."
+  ],
+  [
+   "Kısa bir röportaj dinleyin. Frau Adler kütüphanenin kapatılması hakkında ne düşünüyor?",
+   "Paranın az olduğunu anlıyor, ama çocukları düşünüyor ve başka bir çözüm istiyor."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Wer“ ile başlayın.",
+   "Önce wer'li yan cümle, sonra sollte gelir. beraten lassen sonda durur."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "weder … noch, fazladan nicht olmadan."
+  ],
+  [
+   "Almanca söyleyin: Beş yıldır burada yaşıyorum ve vatandaşlığa geçmek istiyorum.",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Bu konu herkese açık biçimde tartışılmalı.",
+   ""
+  ]
+ ]
+}

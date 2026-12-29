@@ -1,0 +1,692 @@
+{
+ "title": "Ne olacak? Planlar, sözler, tahminler — Was wird kommen? Pläne, Versprechen, Vermutungen",
+ "intro": "Yarın yağmur yağacak mı? İş arkadaşınız nerede, önümüzdeki beş yıl için planlarınız neler? Bu derste gelecekten, ama kesin bilmediğiniz şeylerden de söz ediyorsunuz. **werden** fiilini A2'den biliyorsunuz. Yeni olanlar: şu anla ilgili tahmin, uzun cümlelerde sıralama ve ne kadar emin olduğunuzu gösteren küçük kelimeler.",
+ "goals": [
+  "söz vermek ve bir öngörüde bulunmak",
+  "şu anda ne olduğunu tahmin etmek: **Er wird wohl …**",
+  "**eventuell**'den **auf jeden Fall**'a kadar ne kadar emin olduğunuzu söylemek",
+  "planlarınızı iyi bir sırayla anlatmak",
+  "yirmi yıl sonraki yaşam hakkında bir forum yazısı yazmak"
+ ],
+ "dialogue": {
+  "scene": "Pazartesi sabahı, nakliye firması. Oleh, patronu Frau Sommer ile yeni kamyonlar hakkında konuşuyor. Öteki şoför Marek Nowak henüz gelmedi. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun. **die Schulung** = kısa eğitim, kurs.",
+  "lines": [
+   "Günaydın Herr Koval! Herr Nowak'ın nerede olduğunu biliyor musunuz?",
+   "Hayır. Herhâlde trafikte kalmıştır.",
+   "Muhtemelen. O zaman biz başlayalım. Yakında üç elektrikli kamyonumuz olacak.",
+   "Gerçekten mi? Peki bataryası Aachen'e gidip dönmeye yeter mi?",
+   "Evet, bunu kontrol ettik. Yalnızca tarihi henüz kesin değil. Martta gelmeleri bekleniyor.",
+   "Peki yeni tekniği bize kim gösterecek?",
+   "Bir eğitim olacak. Size söz veriyorum, kimse bu konuda yalnız kalmayacak.",
+   "İyi. Bir gün kamyonlar herhâlde biz olmadan gidecek.",
+   "Ben öyle düşünmüyorum. Hatta şimdilik bir şoför daha arıyorum!",
+   "Özür dilerim! Bir saat trafikte kaldım."
+  ],
+  "checks": [
+   [
+    "Oleh, Marek'in nerede olduğunu biliyor mu?",
+    "„Er wird wohl im Stau stehen“ bir tahmindir.",
+    "Oleh bir telefondan söz etmiyor.",
+    "„Nein“ diyor ve yalnızca tahmin ediyor."
+   ],
+   [
+    "Henüz kesin olmayan ne?",
+    "„Nur der Zeitpunkt steht noch nicht fest.“",
+    "Bunu çoktan kontrol ettiler.",
+    "Bu kesin: „Wir werden bald drei … bekommen.“"
+   ],
+   [
+    "Frau Sommer'in planı ne?",
+    "„Zunächst suche ich sogar noch einen Fahrer!“",
+    "Tam tersi. Bir şoför daha arıyor.",
+    "Eğitimi kimin vereceğini söylemiyor."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Bildiğiniz konu ve werden'in üç kullanımı",
+   "text": "**werden + mastar** yapısını A2'den biliyorsunuz: Ich **werde** dich **anrufen**. Mastar sonda durur, zu almaz. Biçimleri: ich werde, du **wirst**, er **wird**, wir werden, ihr werdet, sie werden.\n\nAlmancada gelecek için çoğu zaman özel bir biçim gerekmediğini de biliyorsunuz. Bir zaman kelimesi bunu gösteriyorsa şimdiki zaman (Präsens) yeter: **Morgen fahre ich nach Bonn.** Kesin randevular ve tarifeler için normal olan budur.\n\nPeki werden ne işe yarar? Üç kullanımı vardır:\n\n1. **Söz verme:** Ich **werde** dir **helfen**. Ich helfe dir'den daha güçlüdür.\n2. **Öngörü** ya da duyuru: In zehn Jahren **wird** es hier anders **aussehen**.\n3. **Şu anla ilgili tahmin:** Er **wird** wohl **schlafen**. Bu, gelecekle hiç ilgili değildir. Anlamı şudur: sanırım uyuyor. Bir sonraki bölüm bunu anlatıyor.\n\nYalnızca anlamanız gereken bir kullanım daha vardır: çok kesin bir emir. „Du **wirst** jetzt ins Bett **gehen**!“ Anne babalar sabırları tükenince böyle der. Yetişkinlere söylenirse kaba olur.",
+   "head": [
+    "ne için",
+    "örnek"
+   ],
+   "tableCells": [
+    [
+     "(söz)",
+     "(öngörü)",
+     "(şu anla ilgili tahmin)",
+     "(kesin tarih)"
+    ],
+    null
+   ],
+   "examples": [
+    "Gelecekte birçok insan evden çalışacak.",
+    "Doğum gününü bir daha asla unutmayacağım!",
+    "Konser cumartesi saat sekizde başlıyor.",
+    "Yeni hat mayısta açılacak."
+   ],
+   "checks": [
+    [
+     "Yarın saat üçte dişçiye gidiyorsunuz. Randevu kesin. Ne dersiniz?",
+     "Kesin bir randevu için şimdiki zaman normaldir.",
+     "will yalnızca bir randevu istediğinizi söyler.",
+     "werden'den sonra zu gelmez."
+    ],
+    [
+     "Dinleyin. Kadın ne yapıyor?",
+     "Ich werde + mastar, kendisi hakkında: söz veriyor.",
+     "Tahmin etmiyor. Kendisinin ne yapacağını söylüyor.",
+     "befehlen = emretmek. Kimseye ne yapacağını söylemiyor."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "du wirst: bir öngörü.",
+     "werde, ich ile kullanılır.",
+     "würdest gerçek olmayan ya da çok kibar bir anlatımdır. Konuşan kişi ise emin."
+    ]
+   ]
+  },
+  {
+   "title": "Er wird wohl im Stau stehen: şu anla ilgili tahmin",
+   "text": "İş arkadaşınız ortada yok. Nedenini bilmiyorsunuz, ama bir tahmininiz var. Almancada bunu söylemenin kısa bir yolu vardır: **werden + wohl + mastar**.\n\n• Er **wird wohl** im Stau **stehen**. = Sanırım **şu anda** trafikte.\n• Es klingelt. Das **wird** die Post **sein**. = Herhâlde postacıdır.\n\nKarşılaştırın:\n\n• Er **steht** im Stau. Bunu biliyorum. Beni aradı.\n• Er **wird** im Stau **stehen**. Bilmiyorum, öyle tahmin ediyorum.\n\nKüçük **wohl** kelimesi bunun bir tahmin olduğunu açıkça gösterir. Başka kelimeler de aynı işi görür: wahrscheinlich, vermutlich, sicher, bestimmt. Günlük dilde werden'i kullanmayabilirsiniz de: Er steht **wohl** im Stau. Er steht **wahrscheinlich** im Stau.\n\nCümlenin şu anı mı, geleceği mi anlattığını nasıl anlarsınız? Zamana bakın. **morgen** ya da **nächstes Jahr** varsa öngörüdür. **jetzt**, **gerade** ya da **wohl** varsa çoğunlukla şu anla ilgili bir tahmindir. Böyle bir kelime yoksa duruma bakılır: Es klingelt. Das wird die Post sein. ich ile ise neredeyse her zaman bir plan ya da sözdür: Ich werde dir helfen.\n\nwohl cümlenin ortasında, fiilden ve zamirlerden sonra durur: Sie wird **es wohl** wissen.",
+   "note": "Türkçede bunu “herhâlde” ve -dir ile söylersiniz: “Herhâlde evdedir.” = Er wird wohl zu Hause sein. Türkçede burada -ecek kullanılmaz, bu yüzden wird'i görünce hemen gelecek zaman sanmayın.",
+   "head": [
+    "ne kadar emin?",
+    "cümle"
+   ],
+   "tableCells": [
+    [
+     "(Bunu biliyorum.)",
+     "(Tahmin ediyorum.)",
+     "(Tahmin ediyorum.)",
+     "(Bilmiyorum.)"
+    ],
+    null
+   ],
+   "examples": [
+    "Işık yanıyor. Herhâlde evdedirler.",
+    "Herhâlde haklısın.",
+    "Patron ofisinde değil, herhâlde şu anda yemektedir.",
+    "Anahtarım nerede? – Herhâlde ceketindedir."
+   ],
+   "checks": [
+    [
+     "Bu cümle ne demek?",
+     "Şu anla ilgili tahmin: werden + wohl + sein.",
+     "Bilseydiniz şöyle derdiniz: Sie ist krank.",
+     "krank wird = hastalanıyor. Cümlede ise krank sein var."
+    ],
+    [
+     "Dinleyin. Adam ne düşünüyor?",
+     "Arkadaşının şu anda duş aldığını tahmin ediyor.",
+     "gerade, yarını değil şu anı gösterir.",
+     "Bir istekten söz etmiyor."
+    ],
+    [
+     "Hangi cümle şu anla ilgili bir tahmindir?",
+     "gerade = şu anda, wohl da tahmini gösterir.",
+     "morgen geleceği gösterir.",
+     "nächste Woche geleceği gösterir."
+    ]
+   ]
+  },
+  {
+   "title": "Ne kadar eminim? eventuell'den auf jeden Fall'a",
+   "text": "Küçük bir kelime ne kadar emin olduğunuzu gösterir. Sınavda bir şey planlarken ve iş yerinde işe yarar, çünkü karşınızdaki size güvenip güvenemeyeceğini bilmek ister.\n\nTablo, emin olmayandan çok emin olana doğru gidiyor. İki kelimeye dikkat edin:\n\n• **eventuell**, **belki** demektir. Bir şeyin sonunda olacağını söylemez. Ich komme **eventuell** = belki gelirim, belki gelmem.\n• **bestimmt** ve **sicher** çok kesin görünür, ama bir tahminde anlamları şudur: neredeyse eminim. „Er kommt **bestimmt** noch“ cümlesini birinin içini rahatlatmak için söylersiniz.\n\n**voraussichtlich** duyuruların ve haberlerin kelimesidir: Der Zug kommt **voraussichtlich** um 9.20 Uhr an. = Şu anda beklenen budur.\n\nTersini söylemek için **nicht** ekleyin: Er kommt **wahrscheinlich nicht**. En güçlü hayır **auf keinen Fall**'dır.\n\nBu kelimeler ortada ya da 1. konumda durabilir. 1. konumdaysa hemen ardından fiil gelir: **Wahrscheinlich kommt** er später. Yalnızca wohl, tahmin anlattığında tek başına 1. konumda durmaz.",
+   "note": "Ich komme eventuell, Türkçedeki “gelebilirim, belli olmaz” gibidir. “Geleceğim” demek istiyorsanız eventuell kullanmayın, yoksa karşınızdaki size güvenemez.",
+   "head": [
+    "kelime",
+    "örnek"
+   ],
+   "tableCells": [
+    [
+     "(belki, 50 %)",
+     "(büyük olasılıkla, 70 ila 80 %)",
+     "(neredeyse kesin, 90 %)",
+     "(100 %)"
+    ],
+    null
+   ],
+   "examples": [
+    "Belki Hamburg'a taşınırız, ama henüz kesin değil.",
+    "Yolun mayısa kadar kapalı kalması bekleniyor.",
+    "Yeni yazılım muhtemelen pazartesi günü yüklenecek.",
+    "Kesinlikle geliyorum, bana güvenebilirsin."
+   ],
+   "checks": [
+    [
+     "Bu ne demek?",
+     "eventuell = belki. Kesin değil.",
+     "Bunun için bestimmt ya da auf jeden Fall gerekirdi.",
+     "Cümle nasıl ya da ne zaman geldiğini söylemiyor."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "1. konumda wahrscheinlich, sonra fiil, sonra ich.",
+     "Fiil 2. konumda durmalıdır.",
+     "Fiil ancak yan cümlede, örneğin dass'tan sonra sona gider. Burada 2. konumda durmalıdır."
+    ],
+    [
+     "Dinleyin. Yardım edeceği ne kadar kesin?",
+     "„Darauf kannst du dich verlassen“ = buna güvenebilirsin.",
+     "Bunu vielleicht'ten çok daha güçlü söylüyor.",
+     "auf keinen Fall kesin bir hayır olurdu."
+    ]
+   ]
+  },
+  {
+   "title": "Fiil nereye gider? müssen ile werden, yan cümlede werden",
+   "text": "İki sıralama sınavda puan kazandırır.\n\n**1. Kip fiiliyle werden.** Bu durumda sonda iki mastar vardır, kip fiili en sondadır:\n\n• Ich **muss** länger **arbeiten**. → Ich **werde** länger **arbeiten müssen**.\n• Wir **können** im Garten **sitzen**. → Wir **werden** im Garten **sitzen können**.\n\nİki mastar da zu almaz.\n\n**2. Yan cümlede werden.** dass, weil, ob ya da bir soru kelimesinden sonra werden'in biçimi en sona gider:\n\n• Es **wird** regnen. → Ich glaube, dass es **regnen wird**.\n• Wann **wird** er kommen? → Ich weiß nicht, wann er **kommen wird**.\n\nPeki ikisi birden, hem yan cümle **hem de** kip fiili? O zaman üç fiil yan yana gelirdi. İşi kolaylaştırın ve şimdiki zamanı kullanın: Ich glaube, dass ich morgen länger **arbeiten muss**. Bu doğrudur ve kulağa daha iyi gelir.\n\nEdilgen biçimin (Passiv) gelecek zamanını yalnızca anlamanız yeter: Die Brücke **wird** 2030 **gebaut werden**. Çoğunlukla şöyle denir: Die Brücke **wird** 2030 **gebaut**.",
+   "head": [
+    "başlangıç",
+    "sıralama"
+   ],
+   "examples": [
+    "Ehliyetsiz bu işi alamayacaksın.",
+    "Yakında her yerde akıllı telefonla ödeme yapılabilecek.",
+    "Her şeyle ilgileneceğine söz veriyor.",
+    "Ekonominin nasıl gelişeceğini kimse bilmiyor."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "Önce asıl fiil, sonra kip fiili.",
+     "werden'den sonra zu gelmez.",
+     "İki mastar sonda yan yana durur."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "die Heizung: wird, yan cümlenin de sonunda durur.",
+     "werden; wir, sie (çoğul) ya da Sie içindir. Kalorifer ise tekildir.",
+     "würde burada kullanılmaz. Konuşan kişi gerçek bir şey umuyor."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "2. konumda werden, sonra iki mastar.",
+     "kann zaten kişiye göre değişmiş biçimdir. können mastarı gerekir.",
+     "werden 2. konumda, können ise sonda durmalıdır."
+    ]
+   ]
+  },
+  {
+   "title": "werden olmadan planlar: ich habe vor, ich plane, ich will",
+   "text": "Kendi planlarınızdan söz ederken werden gerekmez. Şu biçimler daha doğaldır:\n\n• **Ich habe vor,** im Herbst umzuziehen. **vorhaben** iki parçalı bir fiildir, ardından zu + mastar gelir.\n• **Ich plane,** mein Diplom anerkennen zu lassen.\n• **Ich habe die Absicht,** die Stelle zu wechseln. Bu daha resmîdir.\n• **Ich will** den Führerschein machen. Güçlü, kişisel bir istek.\n\n**will mi, wird mi?** Bu ikisi sık sık karıştırılır. **will**, **wollen**'den gelir: biri bir şey istiyor. **wird**, **werden**'den gelir. Hava ve fiyatlar bir şey istemez: Es **wird** regnen. Die Preise **werden** steigen.\n\nPlanınızı zaman kelimeleriyle sıraya koyun:\n\n• **zunächst** = ilk önce. Ardından danach ya da später gelir.\n• **vorläufig** = şimdilik. Bu değişebilir.\n• **spätestens** = en geç: spätestens am Freitag.\n• **irgendwann** = bir gün, ne zaman olduğu belli değil.\n\nSınavda sıralı bir plan, bir listeden çok daha iyi görünür: **Zunächst** möchte ich B1 schaffen. **Danach** habe ich vor, eine Ausbildung zu beginnen. **Spätestens** in fünf Jahren will ich in meinem Beruf arbeiten.",
+   "note": "Kolay bir test: Türkçede “istiyor” diyorsanız will, “-ecek” diyorsanız wird kullanın. Sie will kommen = Gelmek istiyor. Sie wird kommen = Gelecek.",
+   "head": [
+    "fiil ya da kalıp",
+    "örnek"
+   ],
+   "examples": [
+    "İlk önce öğrenmeye devam ediyorum, sonra iş arayacağım.",
+    "Gelecek yıl kendi işini kurmayı planlıyor.",
+    "Şimdilik hâlâ annemle babamın yanında oturuyoruz.",
+    "Hafta sonu ne yapmayı planlıyorsunuz (arkadaşlara)?"
+   ],
+   "checks": [
+    [
+     "Hava tahmini. Hangi cümle doğru?",
+     "werden: bir öngörü. Burada werden tek başına yeter, çünkü sonnig bir sıfattır.",
+     "Hava bir şey isteyemez, ayrıca fiil eksik.",
+     "wollen istekler içindir. Havanın isteği olmaz."
+    ],
+    [
+     "Diego hayalinden söz ediyor. Hangi kelimeler uygun?",
+     "vorhaben + zu + mastar.",
+     "vorhaben'den sonra zu gerekir.",
+     "dass ile bir özne ve kişiye göre değişen bir fiil gerekirdi."
+    ],
+    [
+     "Dinleyin. Hangisi doğru?",
+     "spätestens am Freitag = cuma günü ya da daha önce, ama daha sonra değil.",
+     "Cumadan önce de olur.",
+     "Tarih belli."
+    ]
+   ]
+  },
+  {
+   "title": "Cumaya kadar bitmiş olacak",
+   "text": "Patronunuz soruyor: Wann ist der Bericht fertig? Cuma günü her şeyin bitmiş olacağını söylemek istiyorsunuz. Almancada bunun için **Perfekt** (haben / sein ile kurulan geçmiş zaman), gelecekteki bir zamanla birlikte kullanılır:\n\n• **Bis Freitag habe** ich den Bericht **geschrieben**.\n• **In einer Stunde sind** wir **angekommen**.\n\nBu birçok kişiyi şaşırtır, çünkü Perfekt'i geçmişten biliyorsunuz. Ama zaman kelimesi, sonraki bir andan söz edildiğini gösterir: o anda iş bitmiştir.\n\nKitaplarda ve resmî metinlerde daha uzun bir biçim de görebilirsiniz. Onu yalnızca **anlamanız** yeter: **werden + ortaç (Partizip II) + haben ya da sein**.\n\n• Bis Freitag **werde** ich den Bericht **geschrieben haben**.\n\nAnlamı aynıdır. Bu biçim wohl ya da bestimmt ile geçmiş hakkında bir tahmindir: Er **wird** den Bus **verpasst haben**. = Herhâlde otobüsü kaçırmıştır. Bunu konuşmalarda gerçekten duyarsınız.\n\n**bis mi, in mi?** **bis Freitag** sonu gösterir: en geç cuma günü iş bitmiştir. **in drei Tagen** bugünden sayar. Yan cümle için bis ya da sobald gerekir: **Sobald** ich das **erledigt habe**, rufe ich an.",
+   "note": "Türkçede bu anlam için “yazmış olacağım” denir. Almancada günlük dilde yalnızca Perfekt yeter: Bis Freitag habe ich den Bericht geschrieben.",
+   "head": [
+    "Almanca",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Bu akşama kadar bu işi bitirmiş olacağım.",
+     "Mektup pazartesiye kadar gelmiş olacak.",
+     "Hazirana kadar okulu yenilemiş olacaklar.",
+     "aynısı, ama resmî: yalnızca anlamak için"
+    ]
+   ],
+   "examples": [
+    "Yaza kadar yeterince para biriktirmiş olacağım.",
+    "Birazdan başarmış olacağız!",
+    "Teknisyen her şeyi onarır onarmaz internet yeniden çalışacak."
+   ],
+   "checks": [
+    [
+     "Yarına temiz bir ev sözü veriyorsunuz. Hangi cümle doğru?",
+     "Gelecekteki bir zamanla Perfekt: yarın iş bitmiş olur.",
+     "bis morgen'dan sonra hemen fiil gelmelidir.",
+     "hatte, geçmişteki başka bir olaydan daha önce olanı anlatır."
+    ],
+    [
+     "Bir mektuptaki bu cümle ne demek?",
+     "gebaut haben + werden: o gün iş bitmiş olur.",
+     "İnşaat çok daha önce başlar.",
+     "Tarih gelecekte."
+    ]
+   ]
+  },
+  {
+   "title": "Bir fiil, üç görev: werden",
+   "text": "Aynı kelime çok farklı cümlelerde kullanılır. werden'in **yanında** ne olduğuna bakın, görevini anlarsınız:\n\n1. **bir sıfat ya da isimle:** bir şey değişir. Es **wird dunkel**. Sie **wird Ärztin**. Geçmiş: Es **wurde** dunkel.\n2. **bir mastarla:** gelecek, söz ya da tahmin. Sie **wird kommen**.\n3. **bir ortaçla:** edilgen biçim. Bir şey yapılır. Der Brief **wird geschrieben**. Geçmiş: Der Brief **wurde** geschrieben.\n\nGelecek zaman birinci görevle birleşebilir, o zaman werden iki kez kullanılır: Sie **wird** Ärztin **werden**. Bu doğrudur. Ama burada çoğunlukla şimdiki zaman kullanılır: Sie wird Ärztin.\n\n**wurde, würde, wird:** w**u**rde geçmiştir, w**ü**rde gerçek değildir ya da kibardır, w**i**rd şimdi ya da sonradır. Bunları arka arkaya yavaşça söyleyin ve dudaklarınıza dikkat edin: u ve ü'de yuvarlak, i'de yayvandır.\n\n**Zukunft ile kurulan uzun kelimeler.** İki parça arasında bir **s** vardır: die Zukunft**s**angst, die Zukunft**s**pläne. Vurgu ilk parçadadır: **ZU**kunftspläne. İş yerinde gelecekten konuşulurken kısa uluslararası kelimeler de duyarsınız: **global**, **virtuell**, **mobil**, die Software, der Chip, etwas **checken** (= prüfen, konuşma dilinde).",
+   "head": [
+    "görev",
+    "örnek"
+   ],
+   "tableCells": [
+    [
+     "(değişiklik: + isim ya da sıfat)",
+     "(gelecek ya da tahmin: + mastar)",
+     "(edilgen biçim: + ortaç)"
+    ],
+    null
+   ],
+   "examples": [
+    "Otobüsümüz bir bilgisayar tarafından yönlendiriliyor.",
+    "Ocakta hava çok soğudu, şimdi yine ılıman.",
+    "Bu kriz bir gün geçecek.",
+    "Gelecek planlarım henüz tam belli değil."
+   ],
+   "checks": [
+    [
+     "Bu cümlede werden'in görevi ne?",
+     "wird + ortaç = edilgen biçim: biri evi satıyor.",
+     "Değişiklik için bir sıfat ya da isim görürdünüz: Das Haus wird alt.",
+     "Tahmin için bir mastar görürdünüz: Das Haus wird leer sein."
+    ],
+    [
+     "Dinleyin. Bu ne zaman oluyor?",
+     "u ile wurde duyuyorsunuz: geçmiş.",
+     "Bunun için wird duyardınız.",
+     "Bunun için ü ile würde duyardınız."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "werden fiiliyle bir öngörü: wird + werden mastarı.",
+     "geworden ortaçtır. Mastar gerekir.",
+     "worden yalnızca edilgen biçimde, ist ya da war ile kullanılır."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Yerel bir gazeteden bir haber. Durmadan bir kez okuyun, sonra cevaplayın. **die Fachleute** = uzmanlar, **teilen** = paylaşmak. Goethe/ÖSD okuma modülünün 2. bölümünde ve telc B1 okuma sınavının 2. bölümünde böyle metinler vardır.",
+   "checks": [
+    [
+     "Judith Kern ne diyor?",
+     "„Auf dem Land … wird man noch lange eines brauchen.“",
+     "Arabanın ortadan kalkacağına inanmıyor.",
+     "Orada daha az araba bekliyor, çünkü insanlar arabaları paylaşıyor."
+    ],
+    [
+     "Paul Roth için hangi soru hâlâ açık?",
+     "„Wer bezahlt, wenn ein Unfall passiert?“",
+     "Teknik artık en büyük sorun değil.",
+     "Onun otobüsleri şoförsüz gidiyor, bu yüzden bundan söz etmiyor."
+    ],
+    [
+     "71 yaşındaki kadın ne istiyor?",
+     "Onun için önemli olan, saat sekizden sonra bir otobüsün gelmesi.",
+     "Kimin sürdüğü onun için fark etmiyor.",
+     "İnsan ya da robot, ikisinin de onun için aynı olduğunu söylüyor."
+    ],
+    [
+     "Şehir önce ne yapacak?",
+     "„zunächst prüfen, auf welchen Strecken abends Busse fehlen“",
+     "Sonbaharda yeni otobüsler değil, sonuçlar olacak.",
+     "Metin başka bir toplantıdan söz etmiyor."
+    ]
+   ]
+  },
+  {
+   "task": "Diego ve ev arkadaşı Tim birbirine yazıyor. Ne söz verildi, ne oldu?",
+   "checks": [
+    [
+     "Sorun ne?",
+     "Banyoyu en geç dün temizleyeceğine söz vermişti.",
+     "Bu Diego'nun değil, Tim'in işiydi.",
+     "Banyoyu hiç temizlemedi."
+    ],
+    [
+     "Diego bu kez ne istiyor?",
+     "„Diesmal brauche ich einen festen Zeitpunkt.“",
+     "Yemek yapmaktan değil, mutfağı temizlemekten söz ediyorlar.",
+     "Temiz bir banyo ona yeter."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Fiyatlar bir şey istemez. Öngörü için werden gerekir.",
+  "werden'den sonra mastar zu almaz.",
+  "İki mastar sonda durur, kip fiili en sondadır.",
+  "Yan cümlede werden'in biçimi en sona gider.",
+  "vorhaben'den sonra zu gerekir, burada fiilin içinde.",
+  "bis morgen 1. konumdadır, bu yüzden hemen sonra fiil gelir.",
+  "die Zukunft dişildir, in Zukunft kalıbı da artikelsizdir."
+ ],
+ "cloze": {
+  "task": "Mateus planlarını bir arkadaşına yazıyor. Önce bütün mesajı okuyun, sonra seçin.",
+  "why": [
+   "Kesin bir plan: şimdiki zaman, ich ile.",
+   "dass'lı yan cümle, özne ich: sonda werde.",
+   "vorhaben + zu: ich habe vor, … zu beginnen.",
+   "1 Temmuz'dan sonra değil. mindestens miktarlar içindir: mindestens zwei Stunden.",
+   "wird'den sonra zu'suz mastar gelir.",
+   "Bis Freitag + Perfekt: cuma günü iş bitmiş olur.",
+   "Şu anla ilgili tahmin: du wirst wohl … haben."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun. Her duruma bir iki cümleyle tepki verin, sonra olası cevaba bakın.",
+  "startsText": [
+   "Beş yıl sonra umarım elektrikçi olarak çalışıyor olacağım. Ama ilk önce Almancamı ilerletmem gerekiyor.",
+   "Herhâlde iştedir. Ya da telefonunu evde unutmuştur.",
+   "Özür dilerim, paketi tamamen unuttum. Yarın sabah alacağıma söz veriyorum.",
+   "Üç firmaya başvurmayı planlıyorum. Belki ondan önce bir staj daha yaparım.",
+   "Cumartesi büyük olasılıkla yağış olmayacak, ama pazar günü kesinlikle yağmur yağacak."
+  ],
+  "task": "Bir forumda şu soruyu okuyorsunuz: „Wie werden wir in 20 Jahren leben?“ 25 dakikada, yaklaşık 80 kelimeyle fikrinizi yazın. Bu, Goethe/ÖSD yazma modülünün 2. bölümü gibidir.",
+  "points": [
+   "Sizce neyin değişeceğini söyleyin.",
+   "Ne kadar emin olduğunuzu söyleyin (vermutlich, wahrscheinlich, auf jeden Fall).",
+   "İşinizden ya da günlük hayatınızdan bir örnek verin.",
+   "Neye sevindiğinizi ya da sizi neyin kaygılandırdığını söyleyin."
+  ],
+  "check": [
+   "Yaklaşık 80 kelime, bir başlangıç ve bir son var.",
+   "Öngörüler için wollen değil, werden + mastar kullandım.",
+   "dass'lı yan cümlelerde werden'in biçimi sonda duruyor.",
+   "Ne kadar emin olduğumu gösteren en az iki kelime kullandım.",
+   "En az iki cümle weil, deshalb, obwohl ya da einerseits … andererseits ile bağlandı."
+  ]
+ },
+ "words": [
+  [
+   "gelecek (isim)",
+   "Geleceği pek dert etmiyor."
+  ],
+  [
+   "gelecekteki; bundan sonra",
+   "Gelecekteki patronum (kadın) çok nazik."
+  ],
+  [
+   "beklendiğine göre, tahminen",
+   "Onarımın üç gün sürmesi bekleniyor."
+  ],
+  [
+   "muhtemelen",
+   "Muhtemelen mesajını okumadı."
+  ],
+  [
+   "belki, olabilir ki",
+   "Belki on dakika geç gelirim."
+  ],
+  [
+   "hava tahmini",
+   "Hava tahminine göre pazar günü rüzgâr esecek."
+  ],
+  [
+   "eğilim",
+   "Eğilim daha küçük evlere doğru."
+  ],
+  [
+   "değişiklik",
+   "Lütfen adresinizdeki her değişikliği bize bildirin."
+  ],
+  [
+   "hareketlilik, bir yerden bir yere gidebilme",
+   "Elektrikli bisiklet onun için daha çok hareket özgürlüğü demek."
+  ],
+  [
+   "dijital",
+   "Başvuru dijital olarak da yapılabilir."
+  ],
+  [
+   "ekonomi",
+   "Ekonomi bu yıl neredeyse hiç büyümedi."
+  ],
+  [
+   "kriz",
+   "Krizden sonra birçok kişi yeniden iş buldu."
+  ],
+  [
+   "dünya çapında",
+   "Firmanın dünya çapında 5.000 çalışanı var."
+  ],
+  [
+   "gerçekleştirmek",
+   "Sonunda hayalimizi gerçekleştirebiliriz."
+  ],
+  [
+   "devam ettirmek, sürdürmek",
+   "Moladan sonra görüşmeye devam ediyoruz."
+  ],
+  [
+   "devam, devam bölümü",
+   "Dizinin devamı sonbaharda geliyor."
+  ],
+  [
+   "önce, ilk önce",
+   "Önce çok sessizdi, sonra çok şey anlattı."
+  ],
+  [
+   "en geç",
+   "En geç saat yedide yola çıkmamız gerekiyor."
+  ],
+  [
+   "geçici, şimdilik",
+   "Bu yalnızca geçici bir plan."
+  ],
+  [
+   "(belli bir) an, zaman",
+   "Bir görüşme için bu iyi bir zaman değil."
+  ],
+  [
+   "her zaman, istediğiniz anda",
+   "Beni istediğiniz zaman arayabilirsiniz."
+  ],
+  [
+   "bir gün, günün birinde",
+   "Bir gün dağları görmek istiyorum."
+  ],
+  [
+   "bugünkü (yalnızca ismin önünde)",
+   "Bugünkü gazetede bu konuda bir şey yok."
+  ],
+  [
+   "şimdi, artık",
+   "Taşınma bitti, artık dinlenebiliriz."
+  ],
+  [
+   "bu kez, bu sefer",
+   "Bu kez yanıma şemsiye alıyorum."
+  ],
+  [
+   "kesin olmak, belli olmak",
+   "Randevu kesin: pazartesi saat dokuz."
+  ],
+  [
+   "etken, faktör",
+   "Fiyat önemli bir etken."
+  ],
+  [
+   "olmak, başa gelmek, rastlanmak",
+   "Böyle hatalara seyrek rastlanır."
+  ],
+  [
+   "ihtiyaç",
+   "Bakım personeline büyük ihtiyaç var."
+  ],
+  [
+   "yetmek; uzatmak, vermek",
+   "Ekmek herkese yetmiyor."
+  ],
+  [
+   "yıldız",
+   "Bu gece çok yıldız görünüyor."
+  ],
+  [
+   "başlamak, kalkmak (uçak); başlatmak",
+   "Uçak zamanında kalktı."
+  ],
+  [
+   "mutlaka, kesin",
+   "Uzun yolculuktan sonra mutlaka açsındır."
+  ],
+  [
+   "yapay zekâ",
+   "Yapay zekâ çeviri yaparken yardımcı oluyor."
+  ],
+  [
+   "robot",
+   "Robot her gece yeri temizliyor."
+  ]
+ ],
+ "practice": [
+  [
+   "Cümleleri eşleştirin.",
+   "Şu anla ilgili bir tahmin, bir söz, bir öngörü ve şimdiki zamanla söylenen kesin bir tarih."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "du wirst, mastar da zu olmadan."
+  ],
+  [
+   "werden'in doğru biçimini yazın.",
+   "ihr werdet: bir öngörü."
+  ],
+  [
+   "Bir tahmin. werden'in doğru biçimini yazın.",
+   "die Kinder çoğuldur: werden. wohl tahmini gösterir."
+  ],
+  [
+   "Dinleyin. Adam ne demek istiyor?",
+   "Zaman kelimesi olmadan werden + mastar: şu anla ilgili bir tahmin."
+  ],
+  [
+   "Bir piknik düzenliyorsunuz. Geleceğinden en çok emin olabileceğiniz kişi hangisi?",
+   "auf jeden Fall = 100 %. wahrscheinlich = büyük olasılıkla, eventuell = belki."
+  ],
+  [
+   "Dinleyin. Hangisi doğru?",
+   "eventuell = belki, bu da yeni işe bağlı."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Morgen“ ile başlayın.",
+   "2. konumda werde, sonra ich. İki mastar sonda durur, kip fiili en sondadır."
+  ],
+  [
+   "Bu mümkün olacak. Eksik kip fiilini yazın.",
+   "werden + mastar + sonda können."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "dass'lı yan cümlede werden'in biçimi en sonda durur."
+  ],
+  [
+   "Aynı tahmini werden ve wohl ile söyleyin.",
+   "2. konumda wird, ortada wohl, sonda haben."
+  ],
+  [
+   "Aynı şeyi vorhaben ile söyleyin.",
+   "vorhaben iki parçalıdır. zu + mastar kalır."
+  ],
+  [
+   "Hangi cümle doğru bir öngörüdür?",
+   "werden + zu'suz mastar. wollen insanların istekleri içindir."
+  ],
+  [
+   "Yarın sabah iş bitmiş olacak. Fiili doğru biçimde yazın.",
+   "Gelecekteki bir zamanla Perfekt. übersetzen'in ortacı ge- almaz."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "voraussichtlich = şu anda beklenen."
+  ],
+  [
+   "Ünlüye dikkat ederek dinleyin ve eksik kelimeyi yazın.",
+   "Umlautsuz u: werden'in geçmişi. Kadın, firmanın patronu oldu."
+  ],
+  [
+   "Hangi cümlede werden geleceği gösterir?",
+   "wird + mastar. geputzt bir ortaçtır (edilgen biçim), warm ise bir sıfattır (değişiklik)."
+  ],
+  [
+   "Parantez içindeki kelimeden uygun zaman kelimesini kurun.",
+   "spätestens = cuma günü ya da daha önce, daha sonra değil."
+  ],
+  [
+   "Fiilden isim yapın.",
+   "ändern → die Änderung, büyük harfle."
+  ],
+  [
+   "Hava tahminini dinleyin. Hangisi doğru?",
+   "Güneyde önce yağış yok, yağmur en geç akşam geliyor."
+  ],
+  [
+   "Trafik haberini dinleyin. Hangisi doğru?",
+   "A3 akşam altıya kadar kapalı kalacak gibi görünüyor, bu yüzden sürücüler A45'ten gitmeli."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Ich verspreche“ ile başlayın.",
+   "dass'lı yan cümlede mastar, werde'den önce gelir."
+  ],
+  [
+   "werden ile söz verin.",
+   "2. konumda werde, sonda tek kelime olarak abholen mastarı."
+  ],
+  [
+   "Şunu okuyorsunuz: „Bis Montag werde ich das Buch gelesen haben.“ Bu ne demek?",
+   "werden + ortaç + haben: pazartesi günü iş bitmiş olur."
+  ],
+  [
+   "Bunu bilerek yapmadınız. Eksik ismi yazın.",
+   "die Absicht haben + zu = bir şeyi yapmaya niyet etmek."
+  ],
+  [
+   "Bunu şu anda birileri yapıyor. Eksik fiili yazın.",
+   "Şimdiki zamanda edilgen biçim: wird + ortaç."
+  ],
+  [
+   "Cümleleri wenn ile birleştirin.",
+   "Gerçek bir koşul: şimdiki zaman. Virgülden sonra önce fiil gelir."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "obwohl + sonda fiil. trotz'tan sonra tamlayan hâlinde bir isim gerekir: trotz der Krise."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Irgendwann“ ile başlayın.",
+   "Hemen sonra fiil, ardından özne gelir. Mastar sonda durur."
+  ],
+  [
+   "Dinleyin. Ne oldu?",
+   "En geç cuma günü yardım geleceğine söz verdi, ama pazartesi günü ev hâlâ soğuk."
+  ],
+  [
+   "Almanca söyleyin: Herhâlde hâlâ ofistedir. (erkek, werden ile)",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Bunu aklımda tutacağıma sana söz veriyorum. (dass ve denken ile)",
+   ""
+  ]
+ ]
+}
