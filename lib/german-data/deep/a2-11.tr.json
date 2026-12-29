@@ -1,0 +1,709 @@
+{
+ "title": "Doktorda ve eczanede — Beim Arzt und in der Apotheke",
+ "intro": "Hastasınız ve şimdi bir muayenehaneyi aramanız, nerenizin ağrıdığını anlatmanız ve doktorun söylediklerini anlamanız gerekiyor. Bu derste vücut ve şikâyetler için gereken kelimeleri, bunlar için gereken iki dil bilgisi konusunu da öğreneceksiniz: **sollte** ile öğüt vermek ve Ich wasche mir die Hände gibi cümlelerdeki **mir**. Muayenehane kapalıyken kimi arayacağınızı da öğreneceksiniz.",
+ "goals": [
+  "neyiniz olduğunu söylemek: **Mir ist schlecht. Ich habe seit drei Tagen Husten.**",
+  "öğüt anlamak ve vermek: **Sie sollten sich ausruhen.**",
+  "ne olduğunu anlatmak: **Ich habe mir den Arm gebrochen.**",
+  "randevu almak ve ilaç almak",
+  "ne zaman 112'nin, ne zaman 116 117'nin arandığını bilmek"
+ ],
+ "dialogue": {
+  "scene": "Diego kendini iyi hissetmiyor. Doktorda, Frau Dr. Wolf'un yanında. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve öğütleri arayın.",
+  "lines": [
+   "İyi günler, Herr Rojas. Neyiniz var?",
+   "Üç gündür öksürüyorum ve boğazım ağrıyor.",
+   "Ateşiniz de var mı?",
+   "Evet, dün akşam 38,5'ti.",
+   "Ağzınızı açın, lütfen. – Evet, boğazınız kıpkırmızı. Şimdi de derin nefes alın, lütfen.",
+   "Grip mi?",
+   "Hayır, yalnızca ağır bir soğuk algınlığı. Dinlenmeli ve bol bol sıvı içmelisiniz.",
+   "Yarın yine mutfakta çalışabilir miyim?",
+   "Hayır, kesinlikle olmaz. Cumaya kadar rapor alıyorsunuz. Size öksürüğe karşı bir ilaç da yazıyorum.",
+   "Çok teşekkür ederim. Bir daha gelmem gerekiyor mu?",
+   "Yalnızca iyileşmezse. Geçmiş olsun!"
+  ],
+  "checks": [
+   [
+    "Diego'nun nesi var?",
+    "„Nein, nur eine starke Erkältung.“",
+    "Bunu o soruyor, doktor ise hayır diyor.",
+    "Midesinden değil, boğazından söz ediyor."
+   ],
+   [
+    "Diego ne yapmalı?",
+    "„Sie sollten sich ausruhen und viel trinken.“",
+    "Doktor diyor ki: auf keinen Fall.",
+    "Doktor bunu söylemiyor."
+   ],
+   [
+    "Diego ne zaman yeniden gelmek zorunda?",
+    "Bunlar doktorun son sözleri. İyileşirse gelmesi gerekmiyor.",
+    "Cuma, raporun son günü.",
+    "Bunu hiç kimse söylemiyor."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Was fehlt Ihnen? Neyiniz olduğunu söyleyin",
+   "text": "Doktor sorar: **Was fehlt Ihnen?** ya da **Was kann ich für Sie tun?** Cevap için dört kalıp vardır.\n\n1. **Mir tut** … **weh**: Mir tut der Hals weh. Çoğul: Mir **tun** die Ohren weh.\n2. **Ich habe** + kelime + **-schmerzen**: Ich habe Rückenschmerzen. Kelime burada artikelsizdir. Şunlar da böyledir: Ich habe Husten, Schnupfen, Fieber.\n3. **Mir ist** schlecht. Mir ist schwindlig. Kişi yönelme hâlindedir (Dativ). **Mir ist schlecht** midenizin bulandığını söyler. Mir **geht es** schlecht daha geneldir: iyi değilim.\n4. **Ich bin** erkältet. Ich bin allergisch **gegen** Nüsse.\n\nNe zamandan beri sürdüğünü **seit** ve şimdiki zamanla (Präsens) ekleyin: Ich **habe** seit drei Tagen Husten.\n\n**h ve ch seslerini dinleyin.** Başta h bir nefes gibi duyulur: **H**als, **h**usten. Ünlüden sonra genellikle okunmaz, ünlü ise uzun olur: Za**h**n, O**h**r. ch, Bau**ch** kelimesinde koyu, schle**ch**t kelimesinde açık okunur.",
+   "head": [
+    "vücudun bölümü",
+    "wehtun ile",
+    "haben ile"
+   ],
+   "tableCells": [
+    [
+     "(boğaz, boyun)",
+     "(sırt, bel)",
+     "(mide)",
+     "(kulak)",
+     "(diş)",
+     "(baş)"
+    ]
+   ],
+   "examples": [
+    "Dünden beri midem ağrıyor.",
+    "Bu sabahtan beri başım dönüyor.",
+    "Nefes alınca buram ağrıyor.",
+    "Çok üşüttüm."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "Çoğul: tun. Kişi de yönelme hâlinde.",
+     "die Augen çoğuldur, bu yüzden fiil tun olur.",
+     "Özne gözlerdir, kişi ise yönelme hâlindedir: mir."
+    ],
+    [
+     "Üç gün önce ateşiniz çıktı ve hâlâ var. Ne dersiniz?",
+     "seit + şimdiki zaman: şimdi hâlâ öyle.",
+     "Bu, ateşin geçtiğini söyler.",
+     "Şimdiye kadar süren zaman için seit gerekir."
+    ],
+    [
+     "Dinleyin. Sorun ne?",
+     "„Seit heute Nacht tut mir ein Zahn weh.“ Zahn kelimesindeki h okunmaz.",
+     "Bauch değil, Zahn duyuyorsunuz.",
+     "Kişi öksürükten hiç söz etmiyor."
+    ]
+   ]
+  },
+  {
+   "title": "Sie sollten: iyi bir öğüt",
+   "text": "Almancada öğüt için **sollte** ve sonda mastar kullanılır: Sie **sollten** zum Arzt **gehen**. Size göre bu iyi bir fikirdir, ama kararı karşınızdaki verir.\n\nEkler konnte ve wollte'den bildiğiniz eklerdir: ich sollte, du solltest, er sollte. Aynı biçim başka bir cümlede geçmiş zaman olabilir (Gestern sollte ich arbeiten). Ama **şimdiden ya da sonradan** söz ediyorsanız sollte bir öğüttür.\n\n**soll** ile karşılaştırın:\n• Du **solltest** mehr schlafen. Bu benim öğüdüm.\n• Ich **soll** mehr schlafen. Bunu bana biri söyledi, örneğin doktor.\n\n**nicht** ile bir şeyi yapmamayı öğütlersiniz: Sie sollten heute **nicht** arbeiten. **unbedingt** (mutlaka) öğüdü güçlendirir: Du solltest **unbedingt** zum Arzt gehen!\n\nArkadaşlarınız size **Was soll ich machen?** diye sorarsa du solltest ile cevap verin. Bu naziktir ve emir değildir.",
+   "note": "Türkçedeki “gitmelisiniz” hem öğüt hem zorunluluk olabilir. Almanca bunları ayırır: Sie sollten gehen (gitseniz iyi olur), Sie müssen gehen (gitmek zorundasınız).",
+   "head": [
+    "kişi",
+    "sollte",
+    "örnek"
+   ],
+   "examples": [
+    "Bol bol çay içmelisin.",
+    "Bugün araba kullanmamalısınız.",
+    "Mutlaka bir doktorla konuşmalı. (O: erkek)",
+    "Öksürüğe karşı ne alsam iyi olur?"
+   ],
+   "checks": [
+    [
+     "Arkadaşınız üşütmüş. Hangi öğüt doğru?",
+     "solltest 2. konumda, bleiben sonda.",
+     "Mastar sonda durur.",
+     "sollte'den sonra zu gelmez."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "ihr, -t alır: ihr solltet.",
+     "sollten, wir, sie ve Sie içindir.",
+     "solltest, du içindir."
+    ]
+   ]
+  },
+  {
+   "title": "Ruhen Sie sich aus! Birine ne yapacağını söyleyin",
+   "text": "Doktor sık sık emir biçimini (Imperativ) kullanır. Üç biçimi biliyorsunuz: Trink! Trinkt! Trinken Sie! Şimdi **sich** ile kullanılan fiilleri ekliyoruz.\n\nKüçük kelime kişiye uyar: du → **dich**, ihr → **euch**, Sie → **sich**. Hemen fiilden sonra durur. Sie kullanıyorsanız Sie'den sonra gelir: Ruhen **Sie sich** aus!\n\n**nicht**, fiilin sonda duran parçasından önce gelir: Steh **nicht** auf! Böyle bir parça yoksa çoğu zaman en sonda durur: Rauchen Sie **nicht**!\n\nBir cümle ne kadar güçlüdür? Güçlüden yumuşağa:\n\n1. Sie **müssen** im Bett bleiben. Başka seçenek yoktur.\n2. **Bleiben Sie** im Bett! Açık bir talimat.\n3. Sie **sollten** im Bett bleiben. İyi bir öğüt.\n4. Sie **könnten** einen Tee trinken. Yalnızca bir fikir.\n\nBir iş arkadaşına ya da komşuya 3 ya da 4 en uygun olanıdır. **bitte** ile emir biçimi de olur.",
+   "head": [
+    "fiil",
+    "du",
+    "ihr",
+    "Sie"
+   ],
+   "tableCells": [
+    [
+     "(dinlenmek)",
+     "(oturmak)",
+     "(yıkanmak)",
+     "(yatakta kalmak)",
+     "(kalkmamak)"
+    ]
+   ],
+   "examples": [
+    "Lütfen oturun ve ağzınızı açın.",
+    "Dinlen ve bol su iç!",
+    "Çocuklar, yıkanın lütfen!",
+    "Bugün araba kullanmayın!"
+   ],
+   "checks": [
+    [
+     "Frau Klein'ı taksi bekliyor. Ona ne dersiniz?",
+     "Önce fiil, sonra Sie, sonra sich.",
+     "sich, Sie'den önce değil, sonra durur.",
+     "dich, du içindir. Sie ile sich kullanılır."
+    ],
+    [
+     "Hangi cümle en yumuşak?",
+     "könnten yalnızca bir fikirdir.",
+     "müssen seçenek bırakmaz.",
+     "Emir biçimi açık bir talimattır."
+    ]
+   ]
+  },
+  {
+   "title": "Ich wasche mir die Hände: mir mi, mich mi?",
+   "text": "Ich wasche **mich** cümlesini biliyorsunuz. Şimdi neyi yıkadığınızı söylüyorsunuz: Ich wasche **mir die Hände**.\n\nNeden mich yerine mir geliyor? Cümlede artık belirtme hâlinde (Akkusativ) bir nesne var: die Hände. Kişiye yönelme hâli kalır, tıpkı Ich gebe **dir das Buch** cümlesindeki gibi. Yani kendinize sorun: **Belirtme hâlinde başka bir nesne var mı?**\n\n• hayır → **mich, dich**: Ich kämme mich.\n• evet → **mir, dir**: Ich kämme mir **die Haare**.\n\nFarkı yalnızca **ich** ve **du** gösterir. sich, uns ve euch iki hâlde de aynıdır.\n\nŞimdi artikele bakın: Almancada normalde „meine Hände“ değil, **die** Hände denir. Ellerin kimin olduğunu zaten mir kelimesi gösterir.\n\nBu, bütün sabah işleri için geçerlidir: Ich putze mir die Zähne. Ich ziehe mir **eine Jacke** an. Soruda: Hast **du dir** die Hände gewaschen?",
+   "note": "Türkçede ellerin kimin olduğunu ek gösterir: “ellerimi yıkıyorum”. Almancada bunu mir gösterir, ismin önünde ise yalnızca artikel durur: Ich wasche **mir die** Hände.",
+   "head": [
+    "kişi",
+    "nesne yok",
+    "nesne var"
+   ],
+   "examples": [
+    "Yemekten sonra dişlerimi fırçalıyorum.",
+    "Sıcak tutan çoraplar giy, lütfen!",
+    "Sofia şu anda saçlarını yıkıyor.",
+    "Ellerinizi yıkadınız mı? (arkadaşlara)"
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "Belirtme hâlinde bir nesne var (die Haare), yani: mir.",
+     "die Haare zaten belirtme hâlinde. Kişi yönelme hâlindedir.",
+     "sich, er, sie ve Sie içindir."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "Belirtme hâlinde başka bir nesne yok: dich.",
+     "warm bir nesne değildir. Nesne yoksa dich gerekir.",
+     "sich, du ile kullanılmaz."
+    ]
+   ]
+  },
+  {
+   "title": "Was ist passiert? Bir kazadan sonra",
+   "text": "Bir kazadan sonra biri sorar: **Was ist passiert?** Perfekt ile cevap verirsiniz. mir ve mich kuralı aynıdır.\n\n• Ich habe **mich** verletzt. Başka nesne yok.\n• Ich habe **mir den Arm** gebrochen. Kol, nesnedir.\n• Ich habe **mich** geschnitten. Parmağı **in den** ile söylerseniz ikisini de duyarsınız: mich ya da mir in den Finger geschnitten.\n\n• Ich habe **mir** wehgetan. **wehtun** her zaman yönelme hâli ister, başka bir nesne olmasa da.\n\nsich ile kullanılan bu fiillerin hepsi **haben** ile kurulur. Yalnızca fallen, sein ile kurulur: Ich **bin** auf der Treppe gefallen.\n\nBunu üç cümleyle anlatın: **nerede** olduğunuzu, **ne** olduğunu, şimdi **neyin** ağrıdığını. Ich war in der Küche. Ich habe mich geschnitten. Die Hand tut sehr weh.\n\nBu, iş yerinde ya da işe giderken mi oldu? Aynı gün doktora ve patronunuza söyleyin. O zaman sağlık sigortanız değil, işvereninizin kaza sigortası (**Berufsgenossenschaft**) öder. İşe devam edemiyorsanız iş kazalarına bakan özel bir doktora, yani **Durchgangsarzt**'a gitmeniz gerekir.",
+   "head": [
+    "fiil",
+    "ne oldu"
+   ],
+   "tableCells": [
+    [
+     "(yaralanmak)",
+     "(bir yerini kesmek)",
+     "(kolunu kırmak)",
+     "(bir yerini incitmek)",
+     "(düşmek)"
+    ]
+   ],
+   "examples": [
+    "Diego işte bir yerini kesti.",
+    "Bacağımı kırdım.",
+    "Merdivende düştü ve yaralandı. (O: kadın)",
+    "Bir yerini incittin mi?"
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "Belirtme hâlinde bir nesne (den Fuß), bu yüzden mir. Bir de haben.",
+     "den Fuß belirtme hâlindedir, bu yüzden kişi mir olur.",
+     "sich ile kullanılan fiiller haben ile kurulur."
+    ],
+    [
+     "Dinleyin. Oleh'e ne oldu?",
+     "„… ich bin auf der Straße gefallen.“",
+     "Hiç kimse bir bıçaktan söz etmiyor.",
+     "Yaya gidiyordu."
+    ]
+   ]
+  },
+  {
+   "title": "Doktora giden yol",
+   "text": "İnsanlar çoğu sorun için önce **Hausarzt**'a, yani aile hekimine gider. Muayenehaneyi kendiniz seçebilirsiniz. Dişleriniz için doğrudan bir diş doktorunu ararsınız.\n\n1. **Arayın ve randevu alın.** Yeni hasta olup olmadığınızı ve acil (**dringend**) olup olmadığını söyleyin. Size nasıl sigortalı olduğunuzu sorabilirler: **gesetzlich** (yasal sağlık sigortası, çoğu insan gibi) ya da **privat** (özel sigorta).\n2. **Kartınızı götürün.** **Versichertenkarte**, sağlık sigortanızın verdiği karttır. Öteki adı Gesundheitskarte'dir.\n3. **Doktor sizi muayene eder**: untersuchen, die **Untersuchung**.\n4. **Size gerekeni alırsınız:** eczane için bir **Rezept** (reçete), iş yeriniz için bir **Krankmeldung** (hastalık raporu) ya da bir **Facharzt** için **Überweisung** (sevk kâğıdı). Facharzt, kulak ya da cilt gibi tek bir alanın uzman doktorudur.\n\nDikkat, iki kelimenin ikinci bir anlamı vardır: Rezept yemek tarifi de olabilir, Überweisung ise para havalesi de.\n\nReçete artık çoğunlukla elektroniktir, eczane onu kartınızla okur. Gelemeyecekseniz randevuyu erkenden iptal edin.",
+   "head": [
+    "muayenehane",
+    "siz"
+   ],
+   "tableCells": [
+    [
+     "(Daha önce bize geldiniz mi?)",
+     "(Acil mi?)",
+     "(Nasıl sigortalısınız?)",
+     "(Bugün on bir olur mu?)",
+     "(Lütfen sigorta kartınızı getirin.)"
+    ],
+    [
+     "(Hayır, yeniyim.)",
+     "(Evet, ateşim yüksek.)",
+     "(Yasal sağlık sigortasıyla.)",
+     "(Evet, uyar. Ne getireyim?)",
+     "(Evet, getiririm. Çok teşekkürler!)"
+    ]
+   ],
+   "examples": [
+    "Muayenehanemize ilk kez mi geliyorsunuz?",
+    "Doktor (kadın) bana hap yazdı.",
+    "Uzman doktor için bir sevk kâğıdına ihtiyacım var.",
+    "Muayene yalnızca on dakika sürüyor."
+   ],
+   "checks": [
+    [
+     "Aile hekimi kulağınızın nesi olduğunu söyleyemiyor. Bir sonraki doktor için ne alırsınız?",
+     "Onunla bir Facharzt'a gidersiniz.",
+     "Reçeteyi eczaneye götürürsünüz.",
+     "Bu, iş yeriniz içindir."
+    ],
+    [
+     "Muayenehane soruyor: „Ist es dringend?“ Hangi cevap uygun?",
+     "dringend = bekleyemezsiniz. Şiddetli ağrı iyi bir nedendir.",
+     "Bu, başka bir soruya cevap verir: Waren Sie schon einmal bei uns?",
+     "Soru kartla ilgili değil."
+    ]
+   ]
+  },
+  {
+   "title": "Eczanede",
+   "text": "İlaçları **Apotheke**'den alırsınız. Bazıları için Rezept gerekir, bazıları için gerekmez, örneğin soğuk algınlığı ilaçlarının birçoğu için. Oradaki kişiler size öğüt de verir: **beraten**.\n\nSoruna **gegen** (karşı) bir şey isteyin: Haben Sie ein Mittel **gegen** Schnupfen? gegen belirtme hâli ister: gegen **den** Husten.\n\nSonra üç şeyi anlamanız gerekir:\n\n• **Ne sıklıkta?** einmal, zweimal, dreimal **täglich** = günde bir, iki, üç kez.\n• **Ne zaman?** **vor dem** Essen, **nach dem** Essen, **vor dem** Schlafen.\n• **Ne kadar süre?** nicht länger als fünf Tage.\n\nBir **Salbe** (merhem) için şunu duyarsınız: zweimal täglich auf den Arm.\n\nSizinle ilgili önemli şeyleri söyleyin: Ich bin **schwanger**. Ich bin allergisch gegen … Ich nehme noch andere Medikamente. Anlamadıysanız duyduğunuzu soru olarak tekrar edin: Also dreimal täglich nach dem Essen?",
+   "head": [
+    "eczane",
+    "siz"
+   ],
+   "tableCells": [
+    [
+     "(İyi günler, sizin için ne yapabilirim?)",
+     "(Evet. Bu ilaç iyi gelir.)",
+     "(Günde üç kez yemekten sonra.)",
+     "(Hayır, uyku yapar.)",
+     "(7 euro 80. Geçmiş olsun!)"
+    ],
+    [
+     "(Nezleye karşı bir şeyiniz var mı?)",
+     "(Ne sıklıkta almam gerekiyor?)",
+     "(Ondan sonra araba kullanabilir miyim?)",
+     "(Tamam. Ne kadar?)",
+     "(Teşekkürler. Hoşça kalın!)"
+    ]
+   ],
+   "examples": [
+    "Boğaz ağrısına karşı bir ilacınız var mı?",
+    "Hapları günde üç kez yemekten sonra alın.",
+    "Akşamları sırtınıza biraz merhem sürün.",
+    "Bu ilaç için reçete gerekiyor mu?"
+   ],
+   "checks": [
+    [
+     "Dinleyin. Hapları ne zaman alırsınız?",
+     "„… immer vor dem Essen.“",
+     "nach değil, vor duyuyorsunuz.",
+     "Kişi yemeklerden söz ediyor."
+    ],
+    [
+     "Hangi soru doğru?",
+     "gegen + belirtme hâli: den Husten.",
+     "Bir hastalığa karşı etkili olan şey için gegen gerekir.",
+     "gegen yönelme hâli değil, belirtme hâli ister."
+    ]
+   ]
+  },
+  {
+   "title": "112 mi, 116 117 mi?",
+   "text": "Almanya'da iki numarayı ezbere bilmelisiniz. İkisi de ücretsizdir ve gece gündüz çalışır.\n\n**112**, **hayati tehlike** için acil çağrı numarasıdır: biri nefes alamıyor, uyanmıyor, göğsünde çok şiddetli bir ağrı var ya da ağır bir kaza oldu. O zaman **Krankenwagen** (ambulans) gelir. Nerede olduğunuzu, ne olduğunu ve kaç kişinin yardıma ihtiyacı olduğunu söyleyin. Sonra bekleyin: karşınızdaki kişi soru sorar ve konuşmayı o bitirir.\n\n**116 117**, muayenehanelerin kapalı olduğu zamanlar içindir, yani akşamları ya da hafta sonları. Hastasınız ve pazartesiye kadar bekleyemiyorsunuz, ama durum tehlikeli değil. Size yakında hangi doktorun açık olduğunu söylerler. Aynı numara uzman doktor randevusu bulmanıza da yardım edebilir.\n\n**Notaufnahme**, hastanenin acil durumlar için olan bölümüdür (acil servis). Durumu en ağır olanlar önce alınır, bu yüzden soğuk algınlığıyla orada saatlerce bekleyebilirsiniz.\n\nEmin değilseniz ve durum tehlikeli olabilirse 112'yi arayın.",
+   "head": [
+    "kim yardım eder",
+    "durum"
+   ],
+   "tableCells": [
+    [
+     "(hayati tehlike)",
+     "(hayati tehlike)",
+     "(muayenehane kapalı)",
+     "(muayenehane açık)"
+    ],
+    [
+     "(Biri nefes almıyor.)",
+     "(Ağır bir kaza oldu.)",
+     "(Pazar, 39 derece ateş)",
+     "(Pazartesi, öksürük ve nezle)"
+    ]
+   ],
+   "examples": [
+    "Lütfen çabuk gelin! Komşum nefes almıyor.",
+    "İki saattir acil serviste bekliyoruz.",
+    "Ambulans yola çıktı bile."
+   ],
+   "checks": [
+    [
+     "Cumartesi akşamı. Boğazınız ağrıyor ve ateşiniz 38,5. Hangi numarayı ararsınız?",
+     "Muayenehaneler kapalı, ama durum tehlikeli değil.",
+     "Bu numara hayati tehlike içindir.",
+     "Cumartesi akşamı muayenehane normalde kapalıdır."
+    ],
+    [
+     "Bir adam sokakta yerde yatıyor ve cevap vermiyor. Telefonda önce ne dersiniz?",
+     "Ne olduğunu ve nerede olduğunu söylersiniz.",
+     "Acil durumda randevu gerekmez.",
+     "Adamın hemen yardıma ihtiyacı var."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Bu duyuru bir muayenehanenin kapısında asılı. Lebensgefahr, hayati tehlike demektir. Okuyun ve soruları cevaplayın.",
+   "checks": [
+    [
+     "Bugün 3 Ağustos Salı, saat sabah 10. Ateşiniz yüksek. Ne yaparsınız?",
+     "Dr. Wolf yok, gündüz Dr. Lang yardım ediyor. Önce telefon etmelisiniz.",
+     "Muayenehane 13 Ağustos'a kadar kapalı.",
+     "Bu numara akşamlar ve hafta sonları içindir."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Reçeteler yalnızca 30 Temmuz Cuma gününe kadar istenebilir.",
+     "İlk satırlara bakın: yalnızca 30 Temmuz'a kadar."
+    ],
+    [
+     "Dr. Wolf'a yeniden ne zaman gidebilirsiniz?",
+     "„Ab Montag, 16. August, sind wir wieder für Sie da.“",
+     "O gün muayenehane hâlâ kapalı.",
+     "O, izinden önceki bir gün."
+    ]
+   ]
+  },
+  {
+   "task": "Bu, bir ilaç kutusundan çıkan bilgi kâğıdı. Hustensaft, burada kısaca der Saft, öksürük şurubudur. DTZ okuma sınavının 4. bölümünde böyle metinler vardır. Cümleleri okuyun ve karar verin: doğru mu, yanlış mı?",
+   "checks": [
+    [
+     "Doğru mu, yanlış mı?",
+     "„Kinder ab 6 Jahren“: dört yaşındaki bir çocuk bunun için çok küçük.",
+     "İlk satıra bakın: çocuklar ancak 6 yaşından itibaren alabilir."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Yetişkinler günde üç kez 10 ml alır: 30 ml.",
+     "Üç kez 10 ml, 30 ml eder."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "„Nehmen Sie den Saft nicht länger als fünf Tage.“",
+     "Beş günden sonra kendi başınıza devam etmemeli, doktora gitmelisiniz."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Mide bulantısı için mir ist denir. „Ich bin schlecht“, kötü bir insan olduğunuzu ya da bir işte kötü olduğunuzu söyler.",
+  "die Hände belirtme hâlindedir, bu yüzden kişi yönelme hâlinde olur.",
+  "den Arm belirtme hâlindedir, bu yüzden kişi mir olur.",
+  "sollte'den sonra zu gelmez.",
+  "Sie ile küçük kelime sich olur. dich, du içindir.",
+  "Şimdi hâlâ öyle: seit + yönelme hâli ve şimdiki zaman.",
+  "gegen belirtme hâli ister."
+ ],
+ "cloze": {
+  "task": "Diego, Almanca öğretmenine yazıyor. Her boşluk için doğru kelimeyi seçin.",
+  "why": [
+   "ich kann.",
+   "fallen – ist gefallen.",
+   "den Arm belirtme hâlindeki nesnedir, bu yüzden kişi yönelme hâlindedir.",
+   "ich soll: bunu doktor söyledi.",
+   "Fiil wehtun'dur: Der Arm tut weh.",
+   "schicken: kişi yönelme hâlinde, nesne (die Hausaufgaben) belirtme hâlinde durur."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun. Durumu okuyun ve yüksek sesle cevap verin. Sonra örnek cevaba bakın.",
+  "startsText": [
+   "İki gündür ateşim var ve boğazım ağrıyor.",
+   "Dinlenmeli ve bol bol sıvı içmelisin.",
+   "İyi günler, nezleye karşı bir ilacınız var mı?",
+   "Mutfakta elimi yaraladım.",
+   "Sık sık yürürüm ve çok meyve yerim."
+  ],
+  "task": "Şimdi bir muayenehaneye mesaj yazın (25 ila 40 kelime). Perşembe günü randevunuz var ve gelemiyorsunuz.",
+  "points": [
+   "Hangi randevuya gelemeyeceğinizi söyleyin.",
+   "Nedenini söyleyin.",
+   "Yeni bir randevu rica edin."
+  ],
+  "check": [
+   "Üç maddenin hepsi hakkında bir şey yazdım.",
+   "du değil, Sie kullanıyorum.",
+   "Yeni randevu için sorduğum soru kibar: Könnten Sie … ya da Haben Sie …?",
+   "Bir selamlama, bir de adım ve soyadımla birlikte bir kapanış var."
+  ]
+ },
+ "words": [
+  [
+   "boğaz, boyun",
+   "Boğazım kıpkırmızı."
+  ],
+  [
+   "mide",
+   "Kahve mideme iyi gelmiyor."
+  ],
+  [
+   "kulak",
+   "Sol kulağım iyi duymuyor."
+  ],
+  [
+   "sırt; bel de olabilir",
+   "Yüzmek sırta iyi gelir."
+  ],
+  [
+   "diş",
+   "Bu diş çürük."
+  ],
+  [
+   "sağlık (Gesundheit! = Çok yaşa!)",
+   "Meyve sağlığa iyi gelir."
+  ],
+  [
+   "hastalık",
+   "Bu hastalık tehlikeli değil."
+  ],
+  [
+   "soğuk algınlığı",
+   "Hafif bir soğuk algınlığım var."
+  ],
+  [
+   "grip",
+   "İş arkadaşım (kadın) grip oldu ve yatakta yatıyor."
+  ],
+  [
+   "öksürük",
+   "Öksürük özellikle geceleri kötü oluyor."
+  ],
+  [
+   "öksürmek",
+   "Bütün gece öksürdü. (O: erkek)"
+  ],
+  [
+   "nezle, burun akıntısı",
+   "Nezleyken iyi uyuyamıyorum."
+  ],
+  [
+   "üşütmüş olmak, soğuk algınlığı olmak",
+   "Sofia üşütmüş ve evde kalıyor."
+  ],
+  [
+   "başı dönen (mir ist schwindlig = başım dönüyor)",
+   "Gemide başım döndü."
+  ],
+  [
+   "zinde olmak, iyi durumda olmak",
+   "Tatilden sonra yine zindeyim."
+  ],
+  [
+   "nefes almak",
+   "Çok sakin nefes alın, lütfen."
+  ],
+  [
+   "aile hekimi (kadın: die Hausärztin)",
+   "Aile hekimim beni yıllardır tanıyor."
+  ],
+  [
+   "uzman doktor (kadın: die Fachärztin)",
+   "Uzman doktorda randevu için çoğu zaman uzun süre beklemek gerekir."
+  ],
+  [
+   "sağlık sigortası kartı",
+   "Sigorta kartınız yanınızda mı?"
+  ],
+  [
+   "muayene etmek",
+   "Doktor çocuğu muayene ediyor."
+  ],
+  [
+   "muayene; tetkik",
+   "Muayeneden önce bir şey yemeniz yasak."
+  ],
+  [
+   "(ilaç) yazmak",
+   "Bana ağrıya karşı bir şey yazabilir misiniz?"
+  ],
+  [
+   "öğüt vermek, bilgi vermek",
+   "Eczanede bana çok iyi bilgi verdiler."
+  ],
+  [
+   "ilaç, çare",
+   "Limonlu çay, soğuk algınlığına karşı eski bir çaredir."
+  ],
+  [
+   "merhem",
+   "Bu merhem eller için."
+  ],
+  [
+   "yaralanmak",
+   "Kazada hiç kimse yaralanmadı."
+  ],
+  [
+   "kesmek; sich schneiden = bir yerini kesmek",
+   "Dikkat et, bir yerini kesme!"
+  ],
+  [
+   "bir yerini kırmak (kol, bacak)",
+   "Amina parmağını kırdı."
+  ],
+  [
+   "ambulans",
+   "Lütfen bir ambulans çağırın!"
+  ],
+  [
+   "acil servis",
+   "Acil servis gece gündüz açık."
+  ],
+  [
+   "hamile",
+   "Kız kardeşim hamileliğinin altıncı ayında."
+  ],
+  [
+   "zararlı",
+   "Sigara içmek zararlıdır."
+  ],
+  [
+   "mutlaka, kesinlikle",
+   "Bu filmi mutlaka görmelisin!"
+  ]
+ ],
+ "practice": [
+  [
+   "Hastanın nesi var? Dinleyin ve seçin.",
+   "„Fieber habe ich nicht.“ Yani yalnızca öksürük ve nezle."
+  ],
+  [
+   "Sorunu ona uyan cümleyle eşleştirin.",
+   "Vücudun bölümünü düşünün: yemek – Magen, müzik – Ohren, yürümek – Füße, diş doktoru – Zahn."
+  ],
+  [
+   "Mideniz bulanıyor. Hangi cümle doğru?",
+   "Kişi yönelme hâlindedir: mir ist schlecht."
+  ],
+  [
+   "Ağrı hâlâ var. Eksik kelimeyi yazın.",
+   "Geçmişten şimdiye kadar: seit + yönelme hâli."
+  ],
+  [
+   "Öğüt verin. Fiili doğru biçimde yazın.",
+   "du için öğüt: du solltest."
+  ],
+  [
+   "Öğüt verin. Fiili doğru biçimde yazın.",
+   "Sie için öğüt: Sie sollten."
+  ],
+  [
+   "Hangi öğüt doğru?",
+   "ihr solltet, zu yok, mastar da sonda."
+  ],
+  [
+   "Eksik kelimeyi yazın.",
+   "Sie ile küçük kelime sich olur."
+  ],
+  [
+   "Eksik kelimeyi yazın.",
+   "du → dich."
+  ],
+  [
+   "Kendi ellerinizi yıkıyorsunuz. Hangi cümle doğru?",
+   "die Hände belirtme hâlindedir, bu yüzden kişi mir olur."
+  ],
+  [
+   "Eksik kelimeyi yazın.",
+   "die Zähne belirtme hâlindedir, yani du → dir."
+  ],
+  [
+   "Eksik kelimeyi yazın.",
+   "Belirtme hâlinde başka bir nesne yok: mich."
+  ],
+  [
+   "Eksik kelimeyi yazın.",
+   "die Schuhe belirtme hâlindedir, yani: mir."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "sich ile kullanılan fiiller haben ile kurulur, schneiden de → geschnitten."
+  ],
+  [
+   "Randevu ne zaman? Dinleyin ve seçin.",
+   "Bugün boş yer yok. morgen, Viertel nach elf de = 11.15."
+  ],
+  [
+   "Belgeyi ve cümleyi eşleştirin.",
+   "Rezept – eczane, Krankmeldung – iş yeri, Überweisung – uzman doktor, kart – sağlık sigortası. damit = onunla."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "verschreiben – hat verschrieben, ge- olmadan."
+  ],
+  [
+   "Günde kaç hap alırsınız? Dinleyin ve seçin.",
+   "Sabah bir, akşam iki: üç."
+  ],
+  [
+   "Eczanedesiniz. Hangi soru doğru?",
+   "gegen + belirtme hâli: der Schnupfen → den Schnupfen."
+  ],
+  [
+   "gut kelimesinin karşıtını yazın.",
+   "gut ↔ schlecht. schädlich de olur."
+  ],
+  [
+   "Kelimeleri sıraya koyun. sie ile başlayın: Bugün yatakta kalmalısınız.",
+   "sollten 2. konumda, bleiben sonda."
+  ],
+  [
+   "Kelimeleri sıraya koyun. ich ile başlayın: Dün bacağımı kırdım.",
+   "habe 2. konumda, sonra mir, gebrochen de sonda."
+  ],
+  [
+   "Cümleyi yumuşatın: öğüt verin.",
+   "sollten, mastar da sona gider."
+  ],
+  [
+   "Bunu emir biçimiyle söyleyin.",
+   "du → dich, hemen fiilden sonra."
+  ],
+  [
+   "Bir kadın el merdiveninden düştü ve uyanmıyor. Ne yaparsınız?",
+   "Bu hayati tehlikedir: 112."
+  ],
+  [
+   "Nedeni söyleyin. Eksik kelimeyi yazın.",
+   "Fiil sonda duruyor ve cümle nedeni söylüyor: weil."
+  ],
+  [
+   "Karşılaştırın. Doğru biçimi yazın.",
+   "gut – besser."
+  ],
+  [
+   "Daha kibar sorun.",
+   "Dolaylı soruda (indirekte Frage) fiil sona gider: ist."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "mit + yönelme hâli: das Glas → einem Glas."
+  ],
+  [
+   "Kelimeleri sıraya koyun. wenn ile başlayın: Ateşim olduğunda evde kalırım.",
+   "wenn'li bölümün sonunda fiil, sonra bleibe ich."
+  ],
+  [
+   "Almanca söyleyin: Üç gündür boğaz ağrım var.",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Mutlaka doktora gitmelisin.",
+   ""
+  ]
+ ]
+}

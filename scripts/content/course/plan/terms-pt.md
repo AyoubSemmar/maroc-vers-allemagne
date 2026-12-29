@@ -31,7 +31,7 @@ Give the German term in brackets the first time a lesson uses it: dativo (Dativ)
 | Wohnung, Miete, Handy | apartamento, aluguel, celular | telemóvel |
 | Praxis, Termin, Krankmeldung | consultório, consulta / horário, atestado | |
 | Listen! (task) | Escute | Ouça |
-| Hauptsatz, Nebensatz; Perfekt, Partizip II; reflexive Verben; Umlaut dots | oração principal, oração subordinada (Nebensatz); passado com haben / sein (Perfekt), particípio (Partizip II); verbo reflexivo; “os dois pontos” | trema |
+| Hauptsatz, Nebensatz; Perfekt, Partizip II; reflexive Verben | oração principal, oração subordinada (Nebensatz); passado com haben / sein (Perfekt), particípio (Partizip II); verbo reflexivo | |
 | Relativsatz; Genitiv; Kita | oração relativa (Relativsatz); genitivo (Genitiv); creche (Kita) | |
 
 ## Writing
@@ -59,3 +59,6 @@ Give the German term in brackets the first time a lesson uses it: dativo (Dativ)
 | Umlaut (ä, ö, ü): the two dots | trema; first time in a lesson: o trema (os dois pontinhos sobre a vogal); "ganha trema", "sem trema" | os dois pontos (= the colon) |
 | German sentence quoted in a reason (A2) | „Am Montag habe ich …“ with German quotation marks | “Am Montag …” |
 | Dorf; als Kind; Werkstatt / Workshop | vilarejo; quando criança; oficina / workshop | aldeia (= indigenous village in Brazil); em criança (Portugal) |
+| table heads and cells in English (word, noun, verb, adjective, example, practice, answer) | always translated: palavra, substantivo, verbo, adjetivo, exemplo, prática, resposta | left in English |
+| um 14 Uhr, bis 22 Uhr; die PIN | às 14 horas, até as 22 horas; o PIN | às 14 Uhr, a PIN |
+| a reason about the German word „um“ | „um“ in quotation marks (Depois de „um“ …) | um without marks (= the article um) |

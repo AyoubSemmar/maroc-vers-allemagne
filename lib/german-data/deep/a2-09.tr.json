@@ -1,0 +1,673 @@
+{
+ "title": "Yolda: biletler, gecikme, yol tarifi — Unterwegs: Tickets, Verspätung, Wegbeschreibung",
+ "intro": "Treniniz iptal oldu ve anons on saniyede bitti. Ya da sokakta biri size yol soruyor. Bu derste bir bilet alacak, panoları ve anonsları anlayacak, bir yolu adım adım anlatacaksınız. Ne zaman nach, in, an, auf ya da zu denildiğini ve **werden** ile nasıl söz verildiğini de öğreneceksiniz.",
+ "goals": [
+  "gişede bilet almak ve soruları cevaplamak",
+  "gecikmeler, peronlar ve iptal edilen trenlerle ilgili anonsları anlamak",
+  "yol sormak ve yolu tarif etmek: **an der Kirche vorbei, die Straße entlang**",
+  "nereye gittiğinizi söylemek: **nach Bonn, ans Meer, in die Schweiz**",
+  "**werden** ile söz vermek: Ich werde dich anrufen"
+ ],
+ "dialogue": {
+  "scene": "Diego, Köln'de bilet gişesinde. Bir arkadaşını ziyaret etmek istiyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve biletle ilgili kelimeleri arayın.",
+  "lines": [
+   "İyi günler! Hamburg'a bir bilet, lütfen. Gidiş dönüş.",
+   "Ne zaman gitmek istiyorsunuz?",
+   "Cuma günü dokuza doğru. Dönüş de pazar akşamı.",
+   "9.10'da bir ICE var. Onda aktarma yapmanız gerekmiyor.",
+   "Çok iyi. Ne kadar?",
+   "İkinci sınıfta 89 euro. Yer ayırtmak ister misiniz?",
+   "Evet, lütfen. Pencere kenarında bir yer.",
+   "O zaman 99 euro ediyor.",
+   "Peki tren hangi perondan kalkıyor?",
+   "5. perondan. Biletiniz burada. İyi yolculuklar!"
+  ],
+  "checks": [
+   [
+    "Diego ne zaman dönüyor?",
+    "„Und am Sonntagabend zurück.“",
+    "Cuma günü Hamburg'a gidiyor.",
+    "Pazar günü dönüyor, ama sabah değil."
+   ],
+   [
+    "Kadın tren hakkında ne söylüyor?",
+    "„Da müssen Sie nicht umsteigen.“",
+    "Hiç kimse bir gecikmeden söz etmiyor.",
+    "nicht umsteigen: aynı trende kalabilir."
+   ],
+   [
+    "Diego sonunda ne kadar ödüyor?",
+    "Ayırttığı yerlerle birlikte 99 euro ediyor.",
+    "Bu, yer ayırtmadan önceki fiyat.",
+    "Bu sayı konuşmada geçmiyor."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Gişede: Einmal nach Hamburg, bitte",
+   "text": "İstasyonda gişeden, makineden ya da bir uygulamadan bilet alabilirsiniz. Gişede kısa bir cümle yeter: sayı, şehir, gün. **Einmal nach Hamburg, bitte** bir bilet, **zweimal** ise iki bilet demektir.\n\nSonra gişedeki kişi sorar. Şu kelimeler her seferinde geçer:\n\n• **einfach** = tek yön; **hin und zurück** = gidiş dönüş. Gidiş yolculuğu die **Hinfahrt**, dönüş yolculuğu die **Rückfahrt** olur.\n• **erste** ya da **zweite Klasse**. İkinci sınıf daha ucuzdur.\n• **mit Reservierung**: biraz daha fazla ödersiniz ve bir yer size ayrılır.\n\nOtobüs, tramvay ve S-Bahn için **Tageskarte** (bir gün) ve **Monatskarte** (bir ay) vardır. Bütün Almanya için de aylık bir bilet vardır: Deutschlandticket. Bu bir aboneliktir. Onu otobüslerde, tramvaylarda ve bölge trenlerinde kullanabilirsiniz, ama ICE gibi hızlı uzun yol trenlerinde kullanamazsınız.\n\nBiletinizi binmeden önce alın. Trenlerin çoğunda artık bilet alamazsınız.",
+   "head": [
+    "gişede",
+    "siz"
+   ],
+   "tableCells": [
+    [
+     "(Nereye gitmek istiyorsunuz?)",
+     "(Tek yön mü, gidiş dönüş mü?)",
+     "(Birinci sınıf mı, ikinci sınıf mı?)",
+     "(Yer ayırtmak ister misiniz?)",
+     "(Nasıl ödemek istiyorsunuz?)"
+    ],
+    [
+     "(Hamburg'a bir bilet, lütfen.)",
+     "(Gidiş dönüş, lütfen.)",
+     "(İkinci sınıf, lütfen.)",
+     "(Evet, lütfen. Koridor tarafında bir yer.)",
+     "(Kartla, lütfen.)"
+    ]
+   ],
+   "examples": [
+    "Bonn'a iki bilet, lütfen. Yalnızca gidiş.",
+    "Pencere kenarında bir yer rica ediyorum.",
+    "Aylık bilet otobüste de geçerli mi?",
+    "Aktarma yapmam gerekiyor mu?"
+   ],
+   "checks": [
+    [
+     "Bugün Leipzig'e gidiyor, yarın dönüyorsunuz. Ne alırsınız?",
+     "hin und zurück = gidiş dönüş.",
+     "Günlük bilet bir yerdeki otobüsler ve tramvaylar için bir gün geçerlidir.",
+     "O zaman dönüş için biletiniz olmaz."
+    ],
+    [
+     "Soruyu dinleyin. Hangi cevap uygun?",
+     "„Erste oder zweite Klasse?“ – „Zweite, bitte.“",
+     "Soru şehirle değil, sınıfla ilgili.",
+     "Soru yerle değil, sınıfla ilgili."
+    ]
+   ]
+  },
+  {
+   "title": "Anonslar: üç şeyi dinleyin",
+   "text": "Anons hızlı ve gürültülüdür, üstelik onu çoğu zaman yalnızca bir kez duyarsınız. Her kelimeyi anlamanız gerekmiyor. Üç şeyi dinleyin: **hangi tren, hangi saat ya da peron, bugün ne farklı**.\n\nSıra hemen hemen hep aynıdır: önce tren ve şehir, sonra normal saat, sonra haber. Haber en sonda gelir: „… hat heute etwa 20 Minuten Verspätung.“\n\nPlanınızı değiştiren kelimeler:\n• **Verspätung**: tren daha geç geliyor. **etwa** = yaklaşık.\n• **fällt aus** (ausfallen fiilinden): tren hiç gelmiyor.\n• **heute von Gleis 8**: başka bir peron.\n• **der nächste Zug**: onun yerine binebileceğiniz tren.\n\nNeden çoğu zaman **wegen** ile başlar: wegen einer Störung, wegen eines Unfalls. Yazıda wegen'den sonra tamlayan hâli (Genitiv) gelir, konuşmada sık sık yönelme hâli (Dativ) duyarsınız. Şimdilik **wegen einer Störung** kalıbını bütün olarak öğrenin. Tekil die kelimelerinde ikisi de aynıdır: einer Störung.\n\nPanolar aynı haberi kısaca gösterir: **fällt aus**, **20 Min. später**, **heute Gleis 8**.",
+   "head": [
+    "anons",
+    "sizin için anlamı"
+   ],
+   "tableCells": [
+    null,
+    [
+     "yaklaşık 10.34'e kadar beklersiniz",
+     "treniniz gelmiyor",
+     "nedeni bir arıza",
+     "başka bir perona gidin",
+     "10.45'te başka bir tren var"
+    ]
+   ],
+   "examples": [
+    "Bonn treni bugün iptal.",
+    "S-Bahn bir arıza yüzünden gecikmeli.",
+    "Aktarma trenimi kaçırdım.",
+    "Bu tren merkez istasyonu yönüne mi gidiyor?"
+   ],
+   "checks": [
+    [
+     "Trier'e gitmek istiyorsunuz. Dinleyin. Ne yaparsınız?",
+     "„… heute von Gleis 12.“",
+     "Tren gecikmeli değil. Başka bir perondan kalkıyor.",
+     "O, her zamanki peron, ama bugün değil."
+    ],
+    [
+     "Panoda şunu okuyorsunuz: „14.05 Regionalzug nach Trier: fällt aus“. Bu ne demek?",
+     "ausfallen = tren sefer yapmıyor.",
+     "O zaman 5 Min. später yazardı. 14.05 kalkış saatidir.",
+     "aussteigen başka bir fiildir: inmek."
+    ]
+   ]
+  },
+  {
+   "title": "Wohin? nach, in, an, auf, zu",
+   "text": "Nereye gittiğinizi söylerken beş küçük kelimeden birini seçersiniz. Buna yerin türü karar verir.\n\n• **nach**: şehirler ve artikelsiz ülkeler: nach Wien, nach Spanien. Ayrıca nach Hause.\n• **in** + belirtme hâli (Akkusativ): artikelli ülkeler ve içine girdiğiniz odalar ya da binalar: in die Schweiz, ins Hotel.\n• **an** + belirtme hâli: su kenarı: ans Meer, an den See, an die Küste.\n• **auf** + belirtme hâli: adalar ve bazı açık yerler: auf die Insel, auf den Markt. Ama artikelsiz bir ada adı nach ister: nach Mallorca.\n• **zu** + yönelme hâli (Dativ): kişiler ve hedef olarak bir yer: zum Arzt, zum Bahnhof.\n\nOradaysanız soru **Wo?** olur. O zaman nach yerine **in** gelir (ama: nach Hause → **zu** Hause, nach Mallorca → **auf** Mallorca), zum Arzt yerine **beim** Arzt, zum Bahnhof yerine **am** Bahnhof denir. in, an, auf şimdi yönelme hâli ister: Wir sind **am** Meer.\n\nBazen ikisi de mümkündür: **zur** Bank yalnızca yönü söyler, **in die** Bank ise içeri girdiğinizi söyler.\n\nDikkat: **der See** göldür, **die See** ise denizdir, das Meer gibi.",
+   "note": "Türkçede “nereye?” sorusunun cevabı her zaman “-e / -a” ekini alır: denize, otele. Buna kanıp Almancada her yerde yönelme hâli kullanmayın: Wohin? sorusunda in, an, auf belirtme hâli ister (ans Meer, ins Hotel).",
+   "head": [
+    "kelime",
+    "Wohin?",
+    "Wo?"
+   ],
+   "examples": [
+    "Temmuzda uçakla Fas'a gidiyoruz.",
+    "Diego arkadaşlarıyla deniz kıyısına gidiyor.",
+    "Turistler bu adaya gitmeyi seviyor.",
+    "Benimle kütüphaneye geliyor musun?"
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "Italien artikelsizdir: nach.",
+     "zu kişiler ve şehir içindeki bir hedef içindir, ülkeler için değildir.",
+     "auf adalar ve bazı açık yerler içindir."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "das Meer ve Wohin? an + das = ans.",
+     "ins Meer “suyun içine” demektir.",
+     "nach şehirler ve artikelsiz ülkeler içindir."
+    ]
+   ]
+  },
+  {
+   "title": "Yol tarifi: kilisenin önünden, cadde boyunca",
+   "text": "geradeaus, links, rechts ve an der Ampel kelimelerini biliyorsunuz. Birkaç kalıpla her yolu tarif edebilirsiniz.\n\n• **bis zu** + yönelme hâli: bis zur Kreuzung, bis zum Park. Oraya kadar gider ve durursunuz.\n• **über** + belirtme hâli: über die Brücke, über den Platz. Bir yandan öbür yana geçersiniz.\n• **durch** + belirtme hâli: durch den Park. İçine girer ve öbür taraftan çıkarsınız.\n• **an** … **vorbei** + yönelme hâli: an der Kirche vorbei. Kilise yanınızdadır, siz yürümeye devam edersiniz.\n• **entlang** + belirtme hâli genellikle isimden **sonra** durur: die Straße entlang, den Fluss entlang. Onu an + yönelme hâliyle de duyarsınız: **am** Fluss **entlang**.\n• **um die Ecke**: köşeden dönersiniz.\n\n**abbiegen** dönmek demektir: Biegen Sie an der Ampel links **ab**. Arabayla da yürürken de aynı kelime kullanılır.\n\nBiri size yolu tarif ederse kısa kelimelerle tekrar edin: Also, geradeaus, dann links. Böylece bir şey eksikse hemen fark edersiniz. Anlamadıysanız: Können Sie das bitte noch einmal sagen?",
+   "head": [
+    "kelime",
+    "örnek"
+   ],
+   "tableCells": [
+    [
+     "(-e kadar)",
+     "(üzerinden, karşıya)",
+     "(içinden)",
+     "(önünden, yanından geçerek)",
+     "(boyunca)",
+     "(etrafından, köşeden)",
+     "(dönmek)"
+    ]
+   ],
+   "examples": [
+    "Pazar meydanından geçin, sonra Bahnhofstraße boyunca yürüyün.",
+    "İkinci kavşaktan sağa dönün.",
+    "Fırının önünden geçersin, hemen orada.",
+    "Eczane hemen köşeyi dönünce."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "an + yönelme hâli, vorbei da sonda.",
+     "Yer yönelme hâlindedir ve vorbei sonda durur.",
+     "an … vorbei yönelme hâli ister: an der Post."
+    ],
+    [
+     "Yol tarifini dinleyin. Kişi nerede sola dönüyor?",
+     "Önce köprüden, sonra sola.",
+     "Kişi trafik ışıklarında düz gidiyor.",
+     "Kişi en sonda kilisenin önünden geçiyor."
+    ]
+   ]
+  },
+  {
+   "title": "hin ve her: benden uzağa, bana doğru",
+   "text": "**hin** ve **her** yön gösteren iki küçük kelimedir. Konuşan kişiyi düşünün.\n\n• **hin**: benden uzağa, başka bir yere. Ich gehe **hin**.\n• **her**: bana doğru. Komm **her**!\n\nOnları zaten biliyorsunuz: wo**hin** hedefi sorar, wo**her** birinin nereden geldiğini sorar, **hin** und zurück ise gidiş ve dönüştür. wohin kelimesini ikiye de bölerler: **Wo** gehst du **hin**?\n\nBaşka küçük kelimelerle de birleşirler: **heraus** (dışarı, bana doğru), **herein** (içeri, bana doğru). Öteki yön hinaus, hinein olur. Bir kapıyı çaldığınızda **Herein!** (Girin!) duyarsınız.\n\nKonuşmada bu kelimeler kısaltılır ve her iki yön için kullanılır: **raus** (dışarı), **rein** (içeri), **rauf** (yukarı), **runter** (aşağı). Wir gehen **raus**. Komm **rein**! Resmî bir mektupta uzun biçimleri kullanın.\n\nHepsi iki parçalı bir fiilin ilk parçası gibi davranır: sonda dururlar. Ich gehe jetzt **raus**.",
+   "head": [
+    "uzun",
+    "konuşmada",
+    "örnek"
+   ],
+   "tableCells": [
+    [
+     "(dışarı)",
+     "(içeri)",
+     "(yukarı)",
+     "(aşağı)"
+    ],
+    null,
+    [
+     "(Dışarı gel, güneş açtı!)",
+     "(İçeri gel, hava soğuk!)",
+     "(Yukarı gel, üçüncü kattayım.)",
+     "(Aşağı gel, taksi geldi!)"
+    ]
+   ],
+   "examples": [
+    "Konser şehir parkında. Sen de oraya gidiyor musun?",
+    "Frau Berger büroda. Lütfen içeri girin.",
+    "Hava güzel. Dışarı çıkalım mı?",
+    "Asansör bozuk. Yukarı yürüyerek çıkmamız gerekiyor."
+   ],
+   "checks": [
+    [
+     "Bir ziyaretçi kapıyı çalıyor. Siz odanın içindesiniz. Ne dersiniz?",
+     "Ziyaretçi içeri, size doğru geliyor: herein.",
+     "Bu, ziyaretçiyi dışarı gönderir.",
+     "hin “sizden uzağa” demektir."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "Buradan uzağa, partiye: hin.",
+     "her konuşan kişiye doğrudur. Parti başka bir yerde.",
+     "rein “bir odanın içine” demektir."
+    ]
+   ]
+  },
+  {
+   "title": "Mit welchem Zug? Üç hâlde welch-",
+   "text": "**Welcher?** birkaç şeyden birini sorar: üç tren var, hangisini kastediyorsunuz? **der, die, das** ile aynı ekleri alır. Yani onları zaten biliyorsunuz.\n\n• der Zug → **Welcher** Zug fährt nach Kiel? (yalın hâl)\n• den Zug → **Welchen** Zug nimmst du? (belirtme hâli)\n• mit dem Zug → Mit **welchem** Zug kommst du? (yönelme hâli)\n\nEdat (Präposition) welch-'in önünde, sorunun başında durur: **Von welchem** Gleis …? **In welche** Richtung …? **An welcher** Haltestelle …? Sorunun sonunda tek başına duramaz.\n\nCevapta artikeli ya da dies- kelimesini kullanırsınız: Mit **dem** Zug um neun. In **diese** Richtung.\n\nŞehirde her gün gereken iki soru: **Mit welcher Linie** komme ich zum Zoo? **An welcher Haltestelle** muss ich aussteigen?",
+   "note": "Türkçede “hangi” hiç değişmez, eki isim alır: hangi tren, hangi treni, hangi trenle. Almancada ise welch- değişir ve mit en başta durur: Mit welchem Zug?",
+   "head": [
+    "isim",
+    "yalın hâl",
+    "belirtme hâli",
+    "yönelme hâli"
+   ],
+   "examples": [
+    "Berlin'e giden ICE hangi perondan kalkıyor?",
+    "Hangi otobüse binmemiz gerekiyor?",
+    "Hangi sokakta oturuyorsun?",
+    "İşe hangi hatla gidiyorsunuz?"
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "in + yönelme hâli (Wo?): die Stadt → in welcher Stadt.",
+     "Bu, yalın hâl ya da belirtme hâlidir. in + Wo? yönelme hâli ister.",
+     "welchem, der ve das kelimeleri içindir. Doğrusu die Stadt."
+    ],
+    [
+     "Hangi soru doğru?",
+     "Önce mit, sonra yönelme hâlinde welch-: der Bus → welchem Bus.",
+     "mit başta, welchem'in önünde durmalıdır.",
+     "mit yönelme hâli ister: welchem."
+    ]
+   ]
+  },
+  {
+   "title": "Ich werde dich anrufen: gelecek için bir söz",
+   "text": "Almancada gelecekten genellikle **şimdiki zaman** (Präsens) ve bir zaman kelimesiyle söz edersiniz: **Morgen fahre** ich nach Bonn. **Nächste Woche beginnt** der Kurs. Bu, konuşmada, mesajlarda ve sınavda normaldir.\n\nAsıl bir gelecek zaman biçimi de vardır: **werden + mastar**. werden 2. konumda, mastar sonda durur: Ich **werde** dich morgen **anrufen**. du **wirst** ve er **wird** biçimlerine bakın: ünlü değişir.\n\nBu biçim ne zaman kullanılır?\n• bir söz: Ich **werde** pünktlich **sein**.\n• kesin bir plan: Wir **werden** im Herbst **umziehen**.\n• bir anons: Wir **werden** in wenigen Minuten Köln **erreichen**.\n\nYani bu biçimi sık kullanmak zorunda değilsiniz, ama anlamanız gerekir. İki parçalı fiil sonda bir bütün olarak durur: anrufen, umziehen.\n\nOnu wollen ile karıştırmayın: Ich **will** kommen ne istediğimi söyler. Ich **werde** kommen ise bunun olacağını söyler.",
+   "head": [
+    "kişi",
+    "werden",
+    "örnek"
+   ],
+   "examples": [
+    "Sana istasyondan mesaj yazacağım.",
+    "Pazartesi günü yine çalışacak mısın?",
+    "İki saat sonra Hamburg'dayız.",
+    "Tren 18.40'ta Köln'e varacak."
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "der Kurs = er: er wird.",
+     "werdet, ihr içindir.",
+     "werde, ich içindir."
+    ],
+    [
+     "Bugün pazar. Yarından normalde nasıl söz edilir?",
+     "Bir zaman kelimesi ve şimdiki zaman yeter.",
+     "morgen'den sonra hemen fiil gelmelidir.",
+     "Bu geçmiş zamandır."
+    ]
+   ]
+  },
+  {
+   "title": "Yolda: radyoda trafik haberleri",
+   "text": "Oleh şoför. Kamyonda günde birkaç kez trafik haberlerini duyuyor. Burada da üç şeyi dinlersiniz: **hangi otoyol, nerede, sorun ne**.\n\nOtoyolların bir A harfi ve bir numarası vardır: **A3**. Yer **zwischen** … **und** ile söylenir. Sonra sorun gelir:\n\n• **der Stau**: arabalar duruyor ya da çok yavaş gidiyor. Uzunluğu kilometreyle söylenir.\n• **die Baustelle**: orada yol çalışması var, bu yüzden yol dar.\n• **die Umleitung**: başka bir yoldan gitmek zorundasınız.\n• **gesperrt**: trafiğe kapalı. Bunu yalnızca anlamanız yeter.\n\n**vorwärts** “ileri” demektir. Stau'da ancak çok yavaş vorwärts gidersiniz.\n\nDinleme sınavında böyle bir metni ve onunla ilgili tek bir soru duyarsınız. Dinlemeden önce soruyu okuyun ve size gereken kelimeyi dinleyin: bir sayı, bir yer ya da **Fahren Sie bitte** … gibi bir öğüt.",
+   "head": [
+    "kelime",
+    "radyoda"
+   ],
+   "tableCells": [
+    [
+     "(trafik sıkışıklığı)",
+     "(yol çalışması, inşaat)",
+     "(geçici yol)",
+     "(kaza)"
+    ],
+    [
+     "(A3'te beş kilometrelik trafik sıkışıklığı.)",
+     "(Köln ile Bonn arasında yol çalışması.)",
+     "(Lütfen Siegburg üzerinden geçen geçici yolu kullanın.)",
+     "(Bir kazadan sonra yol kapalı.)"
+    ]
+   ],
+   "examples": [
+    "A3'te bir yol çalışması yüzünden trafik sıkışık.",
+    "Geçici yol şehir merkezinden geçiyor.",
+    "Ancak yavaş yavaş ilerleniyor.",
+    "Cuma öğleden sonraları trafik her zaman yoğundur."
+   ],
+   "checks": [
+    [
+     "Radyoyu dinleyin. Trafik kuyruğu ne kadar uzun?",
+     "„… acht Kilometer Stau.“",
+     "A3 otoyolun adıdır.",
+     "achtzehn değil, acht duyuyorsunuz."
+    ],
+    [
+     "„Umleitung“ tabelasını görüyorsunuz. Ne anlama geliyor?",
+     "Normal yoldan çıkar ve tabelaları izlersiniz.",
+     "O, Parkplatz tabelası olurdu.",
+     "Tabela ne kadar hızlı gidebileceğiniz hakkında bir şey söylemiyor."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Bu duyuru tramvay durağında asılı. Fahrgäste, otobüse ya da trene binen yolculardır. Duyuruyu okuyun ve soruları cevaplayın.",
+   "checks": [
+    [
+     "Amina 10 Ekim'de merkez istasyonundan hastaneye gitmek istiyor. Neye biner?",
+     "„Zwischen Hauptbahnhof und Krankenhaus fahren Busse.“",
+     "Tramvay yalnızca merkez istasyonuna kadar gidiyor.",
+     "Duyuru S-Bahn hakkında bir şey söylemiyor."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "„Ihre Fahrkarten sind auch in den Bussen gültig.“",
+     "Son satırlara bakın: biletler otobüslerde de geçerli."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Pazartesiden cumaya kadar saatte altı kez, hafta sonu yalnızca iki kez.",
+     "sechsmal ve zweimal pro Stunde ifadelerini karşılaştırın."
+    ]
+   ]
+  },
+  {
+   "task": "Jonas dairesine giden yolu anlatıyor. Okurken yolu bir kâğıda çizin. Sonra soruları cevaplayın.",
+   "checks": [
+    [
+     "Diego U-Bahn'dan (metrodan) nerede iniyor?",
+     "„An der Haltestelle Stadtpark steigst du aus.“",
+     "Richtung Zoo yalnızca metronun yönünü gösterir.",
+     "Orada biniyor."
+    ],
+    [
+     "Diego köprüden sonra ne yapıyor?",
+     "„Nach der Brücke biegst du links ab.“",
+     "Park, köprüden önce geliyor.",
+     "O daha sonra, kiliseden sonra geliyor."
+    ],
+    [
+     "Daire nerede?",
+     "„… direkt neben einer Bäckerei.“",
+     "Kilisenin önünden geçiyor, sonra sağa dönüyor.",
+     "Hayvanat bahçesi yalnızca yönün adında geçiyor: Richtung Zoo."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Şehirler ve artikelsiz ülkeler: nach.",
+  "Artikelli ülkeler: in + belirtme hâli.",
+  "an … vorbei yönelme hâli ister.",
+  "entlang isimden sonra durur.",
+  "mit + yönelme hâli: der Zug → welchem Zug.",
+  "ausfallen iki parçalıdır: aus sona gider.",
+  "werden'den sonra mastar zu olmadan durur."
+ ],
+ "cloze": {
+  "task": "Priya istasyondan kocasına yazıyor. Her boşluk için doğru kelimeyi seçin.",
+  "why": [
+   "Peronda duruyor: am Bahnsteig.",
+   "aus cümlenin sonunda duruyor: ausfallen, der Zug fällt aus.",
+   "Verspätung haben denir.",
+   "muss'tan sonra mastar sonda durur.",
+   "ich werde + mastar: bir söz.",
+   "Arjun onu oradan alıp eve götürüyor: vom Hauptbahnhof abholen."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun. Kart size durumu gösterir. Bir ya da iki cümle söyleyin, sonra örnek cevaba bakın.",
+  "startsText": [
+   "İyi günler! Cuma günü için Berlin'e bir bilet, lütfen. Gidiş dönüş.",
+   "Affedersiniz, postaneye nasıl giderim?",
+   "Trafik ışıklarına kadar düz gidin, sonra sola dönün.",
+   "Trenimin yirmi dakika gecikmesi var. Daha geç geleceğim.",
+   "Yarın trenle kız kardeşime gidiyorum."
+  ],
+  "task": "Şimdi bir mesaj yazın (25 ila 40 kelime). Bir arkadaşınız sizi ziyarete otobüsle ya da trenle geliyor. Duraktan evinize giden yolu anlatın. Sokak adlarını uydurabilirsiniz.",
+  "points": [
+   "Arkadaşınız nerede iniyor?",
+   "Oradan nasıl yürüyor?",
+   "Evinizin yanında ne var?"
+  ],
+  "check": [
+   "Üç maddenin hepsi hakkında bir şey yazdım.",
+   "Şunlardan en az üçünü kullandım: bis zu, über, durch, an … vorbei, entlang, abbiegen.",
+   "bis zu ve an … vorbei ile yönelme hâli, über ve durch'tan sonra belirtme hâli var.",
+   "Bir selamlama ve adımla birlikte bir kapanış var."
+  ]
+ },
+ "words": [
+  [
+   "sefer tarifesi (kalkış saatleri)",
+   "Sefer tarifesi durakta asılı."
+  ],
+  [
+   "ulaşım aracı",
+   "En çok hangi ulaşım aracını kullanmayı seversiniz?"
+  ],
+  [
+   "trafik",
+   "Sabahları burada trafik çok yoğun."
+  ],
+  [
+   "merkez istasyonu, ana gar",
+   "Otobüs merkez istasyonuna gidiyor."
+  ],
+  [
+   "hızlı uzun yol treni (Intercity-Express)",
+   "ICE her şehirde durmaz."
+  ],
+  [
+   "hat (otobüs, tramvay)",
+   "5 numaralı hat hastaneye gidiyor."
+  ],
+  [
+   "gidiş (yolculuğu)",
+   "Gidişte uyudum."
+  ],
+  [
+   "dönüş (yolculuğu)",
+   "Dönüş pazar akşamı."
+  ],
+  [
+   "rezervasyon, yer ayırtma",
+   "Rezervasyonsuz yer bulamadık."
+  ],
+  [
+   "uçuş, uçak yolculuğu",
+   "Kazablanka uçuşu neredeyse dört saat sürüyor."
+  ],
+  [
+   "kaçırmak (treni, otobüsü)",
+   "Çabuk, otobüsü kaçıracağız!"
+  ],
+  [
+   "iptal olmak, yapılmamak",
+   "Dün ders yapılmadı."
+  ],
+  [
+   "arıza, aksaklık",
+   "Metroda bir arıza var."
+  ],
+  [
+   "yüzünden, nedeniyle",
+   "Yol çalışması yüzünden cadde kapalı."
+  ],
+  [
+   "inşaat (yeri), yol çalışması",
+   "Evimizin önünde bir inşaat var."
+  ],
+  [
+   "trafik sıkışıklığı",
+   "Bir saat trafikte sıkışıp kaldık."
+  ],
+  [
+   "geçici yol, güzergâh değişikliği",
+   "Otobüs bugün başka bir güzergâhtan gidiyor."
+  ],
+  [
+   "yön",
+   "Hangi yöne gitmemiz gerekiyor?"
+  ],
+  [
+   "(sola, sağa) dönmek, sapmak",
+   "Burada sola dönmek yasak."
+  ],
+  [
+   "boyunca",
+   "Cadde boyunca yavaş yavaş yürüyoruz."
+  ],
+  [
+   "önünden, yanından (geçip)",
+   "Otobüs hayvanat bahçesinin önünden geçiyor."
+  ],
+  [
+   "ileri, ileriye",
+   "Sıkışık trafikte ancak yavaş yavaş ilerlenir."
+  ],
+  [
+   "şehir haritası, şehir planı",
+   "Sizde Köln'ün şehir haritası var mı?"
+  ],
+  [
+   "turist (kadın: die Touristin)",
+   "Yazın burada çok turist var."
+  ],
+  [
+   "gezi turu (yürüyerek)",
+   "Eski şehirdeki gezi turu saat ikide başlıyor."
+  ],
+  [
+   "tur, gezi",
+   "Bisikletle bir tur yaptık."
+  ],
+  [
+   "kalacak yer, konaklama yeri",
+   "Ucuz bir kalacak yer arıyoruz."
+  ],
+  [
+   "sırt çantası",
+   "Pasaportum sırt çantasında."
+  ],
+  [
+   "deniz (der See = göl)",
+   "Yazın birçok insan deniz kıyısına gider."
+  ]
+ ],
+ "practice": [
+  [
+   "Bilet ne kadar? Dinleyin ve seçin.",
+   "achtundsiebzig: önce sekiz, sonra yetmiş."
+  ],
+  [
+   "Bilet gişesindesiniz. Hangi cümle doğru?",
+   "Şehirler: nach."
+  ],
+  [
+   "Kelimeyi anlamıyla eşleştirin.",
+   "hin = gidiş, zurück = dönüş. Stau'da arabalar durur, Umleitung'da başka bir yoldan gidersiniz."
+  ],
+  [
+   "Tren bugün ne zaman kalkıyor? Dinleyin ve seçin.",
+   "13.27 artı yaklaşık 30 dakika, yaklaşık 14 Uhr eder."
+  ],
+  [
+   "Aachen'a gitmek istiyorsunuz. Bir sonraki tren hangi perondan kalkıyor?",
+   "4. perondaki tren iptal. Bir sonraki tren Gleis 9'dan kalkıyor."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "ausfallen: er fällt … aus."
+  ],
+  [
+   "Hangi cümle tatilde nereye gidildiğini doğru söylüyor?",
+   "Su kenarı ve Wohin?: an + das = ans."
+  ],
+  [
+   "Eksik kelimeyi yazın.",
+   "Bu ülkenin artikeli var: in + belirtme hâli."
+  ],
+  [
+   "Eksik kelimeyi yazın.",
+   "Artikelsiz bir ülke: nach."
+  ],
+  [
+   "Artikeli doğru biçimde yazın.",
+   "Karşıya geçerken über + belirtme hâli: der Platz → den Platz."
+  ],
+  [
+   "Artikeli doğru biçimde yazın.",
+   "an … vorbei + yönelme hâli: die Bank → der Bank."
+  ],
+  [
+   "Artikeli doğru biçimde yazın.",
+   "durch + belirtme hâli: der Park → den Park."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Belirtme hâli, entlang da isimden sonra."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "die Kreuzung: orada iki cadde kesişir (kavşak)."
+  ],
+  [
+   "Kelimeleri sıraya koyun. Fiille başlayın: Köprüden sonra sola dönün.",
+   "abbiegen: Biegen Sie başta gelir, ab sonda durur."
+  ],
+  [
+   "Kelimeyi doğru ekle yazın.",
+   "mit + yönelme hâli: die Straßenbahn → welcher."
+  ],
+  [
+   "Kelimeyi doğru ekle yazın.",
+   "aus + yönelme hâli: das Land → welchem."
+  ],
+  [
+   "Siz bahçedesiniz, arkadaşınız hâlâ evin içinde. Hangi cümle uygun?",
+   "Arkadaşınız evden dışarı, size geliyor: raus."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "Bir söz: ich werde + mastar."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "ihr werdet."
+  ],
+  [
+   "werden ile söz verin.",
+   "werden 2. konumda, schicken sonda."
+  ],
+  [
+   "Bunu tek bir cümleyle söyleyin.",
+   "wegen einer Störung bir kalıptır."
+  ],
+  [
+   "Oleh, Dortmund yolunda radyo dinliyor. Ne yapması gerekiyor?",
+   "Sorun A1'de. Öğüt sonda geliyor: über die A3."
+  ],
+  [
+   "Kelimeleri sıraya koyun. wir ile başlayın: Son otobüsü kaçırdık.",
+   "haben 2. konumda, verpasst sonda."
+  ],
+  [
+   "Dünle ilgili hangi cümle doğru?",
+   "Bir yerden başka bir yere: sein, fliegen de → geflogen."
+  ],
+  [
+   "Karşılaştırın. Doğru biçimi yazın.",
+   "schnell – schneller als."
+  ],
+  [
+   "Daha kibar sorun.",
+   "Dolaylı soruda (indirekte Frage) fiil sona gider: ist."
+  ],
+  [
+   "Kelimeleri sıraya koyun. weil ile başlayın: Trenin gecikmesi olduğu için daha geç geliyorum.",
+   "weil'den sonra fiil sonda durur. Hemen ardından ana cümlenin fiili gelir: komme ich."
+  ],
+  [
+   "Almanca söyleyin: Affedersiniz, merkez istasyonuna nasıl giderim?",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Trenimin otuz dakika gecikmesi var.",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,680 @@
+{
+ "title": "Hava soğuyor: hava durumu ve doğa — Es wird kalt: Wetter und Natur",
+ "intro": "“Yanına şemsiye al, hava soğuyor ve rüzgâr çıkıyor.” Ne giyeceğinize, işe nasıl gideceğinize ve pazar günü ne yapacağınıza hava karar verir. Bir komşuyla konuşurken ilk konu da odur. Bu derste Almancanın küçük **es** kelimesini nasıl kullandığını, bir şeyin değiştiğini nasıl söyleyeceğinizi ve radyodaki hava durumunu nasıl anlayacağınızı öğreneceksiniz.",
+ "goals": [
+  "havanın nasıl olduğunu söylemek: **Es regnet. Es ist windig.**",
+  "bir şeyin değiştiğini söylemek: **Es wird kalt.**",
+  "radyodaki hava durumunu anlamak",
+  "**wenn** ile iyi ve kötü hava için plan yapmak",
+  "hava hakkında kısa bir sohbet başlatmak ve cevap vermek"
+ ],
+ "dialogue": {
+  "scene": "Ocak ayında bir sabah. Priya otobüs durağında bekliyor. Komşusu Herr Schmitt de bekliyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun; **es** ve **wird** kelimelerini arayın.",
+  "lines": [
+   "Günaydın, Frau Nair! Bugün hava ne kadar soğuk!",
+   "Evet, çok! Radyoda söylediler: eksi üç derece.",
+   "Daha da soğuyacak. Hafta sonu kar yağacak.",
+   "Gerçekten mi? Hindistan'daki şehrimde hiç kar yağmaz.",
+   "O zaman pazar günü mutlaka parka gitmelisiniz. Çok güzel olur!",
+   "İyi fikir! Pazar günü hava güneşli de olacak mı?",
+   "Sabah hava hâlâ bulutlu, ama öğleden sonra güneş açıyor.",
+   "O zaman öğleden sonra kocamla yürüyüşe çıkarım.",
+   "Ama dikkat, yollar kaygan olabilir! Ah, otobüsüm geliyor. İyi günler!",
+   "Teşekkürler, size de!"
+  ],
+  "checks": [
+   [
+    "Bu sabah hava kaç derece?",
+    "„Im Radio haben sie gesagt: minus drei Grad.“",
+    "Sayıdan önce küçük bir kelime var: minus.",
+    "dreizehn değil, drei duyuyorsunuz."
+   ],
+   [
+    "Pazar öğleden sonra hava nasıl olacak?",
+    "„… aber am Nachmittag scheint die Sonne.“",
+    "Hiç kimse yağmurdan söz etmiyor.",
+    "O, sabahki hava."
+   ],
+   [
+    "Priya neden dikkatli olmalı?",
+    "Yollar glatt olabilir: buz tutmuştur ve insan kayar.",
+    "Otobüs konuşmanın sonunda geliyor.",
+    "Bunu Priya Hindistan'daki şehri için söylüyor."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Es regnet: anlamı olmayan es",
+   "text": "Hemen her Almanca cümle bir özne ister. Peki kim yağıyor? Hiç kimse. Bu yüzden Almanca küçük **es** kelimesini koyar. Burada hiçbir anlamı yoktur.\n\n• fiil: Es **regnet**. Es **schneit**. (schneien = kar yağmak)\n• sein + sıfat: Es **ist kalt**.\n• es gibt + belirtme hâli (Akkusativ): Es **gibt** ein Gewitter.\n• derece: Es **sind** 25 Grad. Birden fazla derecede fiil çoğuldur.\n\nBaşta başka bir kelime durursa es fiilin arkasına geçer, ama **kalır**: Heute regnet **es**. Im Winter ist **es** kalt. En sık yapılan hata budur, çünkü cümle es olmadan da tamamlanmış gibi gelir.\n\nweil, dass ve wenn'den sonra es hemen bağlacın arkasında durur: Ich bleibe hier, weil **es** regnet.\n\nPerfekt, haben ile kurulur: Es **hat** geregnet. Es **hat** geschneit.",
+   "note": "Türkçede “yağmur yağıyor” dersiniz: yağan şeyi, yani yağmuru söylersiniz. Almancada es regnet derken yağmurun adı geçmez; onun yerinde es durur ve atılamaz.",
+   "head": [
+    "es başta",
+    "başta başka bir şey"
+   ],
+   "tableCells": [
+    [
+     "(Yağmur yağıyor.)",
+     "(Kar yağıyor.)",
+     "(Hava çok sıcak.)",
+     "(Gök gürültülü fırtına var.)",
+     "(Hava 25 derece.)"
+    ]
+   ],
+   "examples": [
+    "Ocakta dağlarda sık sık kar yağar.",
+    "Bu akşam gök gürültülü fırtına var.",
+    "Dışarısı yalnızca beş derece.",
+    "Otobüsle gidiyoruz, çünkü çok yağmur yağıyor."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "es fiilin arkasına geçer, ama kalır.",
+     "Özne eksik: ist es kalt.",
+     "Fiil 2. konumda, es'ten önce durmalıdır."
+    ],
+    [
+     "Dinleyin. Hava nasıl?",
+     "„… weil es so stark regnet.“",
+     "schneit değil, regnet duyuyorsunuz.",
+     "Kişi hava yüzünden evde kalıyor."
+    ]
+   ]
+  },
+  {
+   "title": "Sonne, sonnig: isimden sıfata",
+   "text": "Hava ile ilgili birçok sıfat bir isimden gelir. **-ig** eklersiniz: der Wind → wind**ig**. Bazen kelime kısalır: die Sonn**e** → sonnig, der Neb**e**l → neblig. **bewölkt** farklıdır, onu ezberlemeniz gerekir: die Wolke → bewölkt. (wolkig de duyabilirsiniz.)\n\nYani aynı şeyi iki yolla söyleyebilirsiniz:\n\n• **es** ve sıfatla: **Es** ist windig.\n• **gerçek bir özneyle**, yani isimle: **Der Wind** ist stark. Burada özne rüzgârdır, bu yüzden es yoktur.\n\nİkisini birlikte özne yapmayın: „Es der Wind ist stark“ yanlıştır.\n\n**ei ve ie seslerini dinleyin:** schn**ei**en kelimesinde dr**ei** kelimesindeki sesi, fr**ie**ren kelimesinde ise v**ie**l kelimesindeki gibi uzun bir i duyarsınız. n'den önceki sch tek bir yumuşak sestir (ş), araya ünlü girmez: **schn**eit.\n\n**Kelimenin sonunu dinleyin:** standart Almancada -ig, **-ich** gibi okunur: sonnig, windig, neblig. Güneyde birçok kişi -ik der. Arkasına ek gelince gerçek bir g duyarsınız: ein sonni**g**er Tag.\n\nSıcaklık **heiß** (30 derece) ile başlar, sonra warm, **kühl** (serin) ve kalt gelir. **nass** ıslak demektir, **trocken** (kuru) onun karşıtıdır.",
+   "head": [
+    "isim",
+    "sıfat",
+    "cümle"
+   ],
+   "tableCells": [
+    [
+     "(güneş)",
+     "(rüzgâr)",
+     "(sis)",
+     "(bulut)"
+    ]
+   ],
+   "examples": [
+    "Gökyüzü bulutlu, ama hava yağışsız.",
+    "Sabahları otoyoldaki sis tehlikelidir.",
+    "Güneşli bir gündü.",
+    "Islak ayakkabılarını çıkar!"
+   ],
+   "checks": [
+    [
+     "Sokakta neredeyse hiçbir şey görmüyorsunuz, her şey gri. Hangi kelime uygun?",
+     "der Nebel → neblig.",
+     "Güneşli bir günde çok iyi görürsünüz.",
+     "Rüzgâr ağaçları sallar. Yine de iyi görürsünüz."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "Özne Der Wind, bu yüzden es yok.",
+     "İki özne fazla gelir: ya es ya da der Wind.",
+     "Es ist'ten sonra sıfat gerekir: windig."
+    ]
+   ]
+  },
+  {
+   "title": "Es geht, es klappt: es ile başka kalıplar",
+   "text": "es kelimesini uzun zamandır kuralını bilmeden kullanıyorsunuz. İşte kalıplar bir arada. İki tür vardır.\n\n**1. es her zaman kalır.** Es gibt …, Es ist acht Uhr, Es geht mir gut. Başta başka bir şey durabilir, ama es yine oradadır: Heute geht **es** mir besser. Wie spät ist **es**?\n\n**2. es yalnızca adını söylemediğiniz bir şeyin yerini tutar.** Adını söylerseniz es kaybolur: **Es** klappt. → **Der Plan** klappt. **Es** tut weh. → **Mein Fuß** tut weh.\n\nBir kalıp özeldir. **Siz** üşüyorsanız kişi yönelme hâlinde (Dativ) durur ve es genellikle söylenmez: **Mir ist kalt.** Ist **dir** warm? „Ich bin kalt“ burada yanlıştır: karakterinizi ya da bir nesne gibi vücudunuzu anlatırdı.\n\nBunun için bir fiil de vardır: **frieren**. Ich friere = Mir ist kalt.",
+   "note": "Türkçede “Üşüyorum” dersiniz, özne sizsiniz. Bu yüzden “Ich bin kalt” demek kolay gelir, ama doğrusu Mir ist kalt ya da Ich friere cümlesidir.",
+   "head": [
+    "es başta",
+    "başta başka bir şey"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(es kalır)",
+     "(es kalır)",
+     "(es kalır)",
+     "(es kaybolur)",
+     "(es kaybolur)"
+    ]
+   ],
+   "examples": [
+    "Nasılsın? – Bugün iyiyim.",
+    "Randevu işi yolunda gitti mi?",
+    "Üşüyorum. Pencereyi kapatabilir misin, lütfen?",
+    "Burada kışın çok kar olur mu?"
+   ],
+   "checks": [
+    [
+     "Kalorifer açık ve pencereyi açmak istiyorsunuz. Ne dersiniz?",
+     "yönelme hâlindeki kişi + ist + warm.",
+     "Hissettiğiniz şey için kişi yönelme hâlinde durur: mir.",
+     "mich belirtme hâlidir. Yönelme hâli gerekir: mir."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "es hemen fiilden sonra ve mir'den önce durur.",
+     "Burada es her zaman kalır: geht es mir besser.",
+     "Fiil 2. konumda durmalıdır."
+    ]
+   ]
+  },
+  {
+   "title": "Es wird kalt: bir şey değişiyor",
+   "text": "**sein** bir şeyin nasıl olduğunu anlatır. **werden** ise nasıl değiştiğini anlatır.\n\n• Es **ist** kalt. Hava şimdi soğuk.\n• Es **wird** kalt. Önce daha sıcaktı, şimdi değişiyor (hava soğuyor).\n\nwerden'den sonraki sıfat, sein'dan sonra olduğu gibi ek almaz. Bir kişi de değişebilir: Ich **werde** müde. **Wirst** du krank? İsim de kullanılabilir: Diego **wird** Koch.\n\nArkasından çoğu zaman bir karşılaştırma biçimi (Komparativ) gelir, çünkü önceki durumla karşılaştırırız: Es wird **wärmer**. Es wird **immer kälter** = gittikçe daha soğuk oluyor.\n\nwerden bir değişim olduğu için Perfekt'i **sein** ile kurulur: Es **ist** kalt **geworden**. Ich **bin** müde **geworden**.\n\nGeçmiş zaman biçimi **wurde** haberlerde ve hikâyelerde geçer: Es wurde dunkel. Şimdilik onu yalnızca anlayın, kendiniz ist geworden deyin.",
+   "note": "Türkçede değişim için çoğu zaman tek bir fiil vardır: soğumak, kararmak, yorulmak. Almanca werden ile bir sıfat kullanır: kalt werden, dunkel werden, müde werden.",
+   "head": [
+    "kişi",
+    "werden",
+    "örnek"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "(Yoruluyorum.)",
+     "(Islanıyorsun!)",
+     "(Hava soğuyor.)",
+     "(Gittikçe daha iyi oluyoruz.)",
+     "(Hasta mı oluyorsunuz?)",
+     "(Günler kısalıyor.)"
+    ]
+   ],
+   "examples": [
+    "Sonbaharda hava erken kararır.",
+    "Ceket giy, yoksa hasta olursun.",
+    "Mayısta günler uzar.",
+    "Dün hava birdenbire çok soğudu."
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "es = üçüncü kişi: es wird.",
+     "werde, ich içindir.",
+     "werden, wir ve çoğul içindir."
+    ],
+    [
+     "Şemsiyemiz yoktu. Hangi cümle doğru?",
+     "sein + geworden.",
+     "werden bir değişim gösterir, bu yüzden sein ile kurulur.",
+     "Ortaç (Partizip II) geworden olur."
+    ]
+   ]
+  },
+  {
+   "title": "Bir fiil, üç görev: werden",
+   "text": "werden ile artık üç kez karşılaştınız. Hangisi olduğunu nasıl anlarsınız? Onunla **birlikte kullanılan**, çoğu zaman sonda duran kelimeye bakın.\n\n• **sıfat ya da isim** → bir şey değişiyor: Es wird **dunkel**.\n• **mastar** → gelecek: Ich werde dich **anrufen**.\n• **ortaç** (gebaut, repariert) → bunu biri yapıyor ve kim olduğu önemli değil: Hier wird **gebaut**. Bunu binadaki duyurulardan biliyorsunuz.\n\nÜçüncüsünü yalnızca anlamanız yeter.\n\nYarınki havayı iki şekilde duyarsınız. **Morgen wird es kalt** cümlesinde bir sıfat vardır: değişim. **Morgen wird es regnen** cümlesinde bir mastar vardır: gelecek. Konuşmada burada da şimdiki zaman yeter: Morgen regnet es.\n\nYani wird okuduğunuzda önce cümlenin sonuna kadar gidin. Ne anlama geldiğine ancak ondan sonra karar verin.",
+   "head": [
+    "cümle",
+    "birlikte kullanılan kelime",
+    "görevi"
+   ],
+   "tableCells": [
+    [
+     "(Hava kararıyor.)",
+     "(Seni arayacağım.)",
+     "(Burada inşaat var.)"
+    ],
+    [
+     "= sıfat",
+     "= mastar",
+     "= ortaç"
+    ],
+    [
+     "değişim",
+     "gelecek, söz",
+     "bunu biri yapıyor"
+    ]
+   ],
+   "examples": [
+    "Yağmurdan sonra gökyüzü yeniden mavi oldu.",
+    "Hafta sonu çok kar yağacak.",
+    "Yol bugün onarılıyor."
+   ],
+   "checks": [
+    [
+     "Cümle ne anlama geliyor?",
+     "wird + geputzt ortacı: bunu biri yapıyor.",
+     "Bunun için bir sıfat gerekirdi, örneğin schön.",
+     "Cümle merdivenin görünüşünü değil, temizliği anlatıyor."
+    ],
+    [
+     "Hangi cümle bir değişimi anlatıyor?",
+     "heiß bir sıfattır: su soğuktu, şimdi değişiyor.",
+     "helfen bir mastardır: bir söz.",
+     "gebaut bir ortaçtır: birileri bir ev yapıyor."
+    ]
+   ]
+  },
+  {
+   "title": "Hava durumu",
+   "text": "Hava durumu, yani der **Wetterbericht**, her zaman aynı bilgileri verir: **nerede, ne zaman, ne, kaç derece**.\n\n**Nerede:** im Norden, im Süden, im Osten, im Westen, an der **Küste**, in den Bergen.\n\n**Ne zaman:** am Morgen, am Tag, in der Nacht, ab Mittag, am Wochenende.\n\n**Ne kadar sıcak:** **bis zu** 25 Grad = en yüksek sayı 25'tir. **minus** 3 Grad = sıfırın altında üç derece. 3 Grad unter null da duyabilirsiniz.\n\nSınavda genellikle bir yer ya da bir gün hakkında tek bir soru duyarsınız. Bu yüzden kendi kelimenizi bekleyin. Soru kuzeyle ilgiliyse güneydeki güneş sizi ilgilendirmez. Sıra **im Norden** bölümüne gelene kadar dinlemeye devam edin.\n\nUyarılarda çoğu zaman kann geçer: **Es kann glatt sein.** glatt, yerin kayıp düşecek kadar kaygan olduğunu söyler; kışın bunun nedeni buz ya da kardır. Yavaş sürün ve evden daha erken çıkın.",
+   "head": [
+    "hava durumu",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    [
+     "kuzeyde bulutlu",
+     "kıyıda rüzgârlı",
+     "dağlarda kar",
+     "en yüksek sıcaklık 25 derece",
+     "gece sıfırın altında üç derece",
+     "yarın bugünden daha sıcak"
+    ]
+   ],
+   "examples": [
+    "Akşam kıyıda fırtına var.",
+    "Gündüz sıcaklık otuz dereceye kadar çıkıyor.",
+    "Gece hava daha da soğuyor, eksi beş dereceye kadar düşüyor.",
+    "Dikkat, yollar buzlu olabilir!"
+   ],
+   "checks": [
+    [
+     "Kuzeyde oturuyorsunuz. Radyoyu dinleyin. Yarın hava nasıl olacak?",
+     "„Im Norden … regnet es den ganzen Tag und es ist sehr windig.“",
+     "O, güneydeki hava.",
+     "Hava durumu kar hakkında bir şey söylemiyor."
+    ],
+    [
+     "Dinleyin. Gece hava kaç derece olacak?",
+     "„In der Nacht … minus drei Grad.“",
+     "13 Grad gündüz sıcaklığıdır.",
+     "minus “sıfırın altında” demektir."
+    ]
+   ]
+  },
+  {
+   "title": "Dört mevsim: wenn ile planlar",
+   "text": "Almanya'da dört mevsim, yani dört **Jahreszeiten** vardır ve her biri farklıdır. Aralıkta öğleden sonra dört buçuk civarında hava karanlıktır. Haziranda akşam neredeyse ona kadar aydınlıktır. Temmuzda bile hava serin ve yağmurlu olabilir.\n\nBu yüzden birçok kişi iki plan yapar ve **wenn** kullanır: **Wenn** es am Sonntag trocken **ist**, **grillen** wir. **Wenn** es **regnet**, **gehen** wir ins Kino. wenn'li bölümde fiil sondadır. Sonra hemen ana cümlenin fiili gelir.\n\nKışın birkaç kat ince kıyafet, tek bir kalın kazaktan daha iyidir. Sıcak odalarda bir şeyi çıkarabilirsiniz. İyi ayakkabılar giyin, çünkü yer ıslak ya da glatt olabilir.\n\nİnsanlar dışarıda ne yapar: im Winter **Ski** fahren, im Frühling wandern, im Sommer am See baden ya da **surfen**. Ski fahren, Perfekt'te sein ile kurulur: Ich **bin** Ski gefahren.",
+   "head": [
+    "mevsim",
+    "aylar",
+    "hava"
+   ],
+   "tableCells": [
+    [
+     "(ilkbahar)",
+     "(yaz)",
+     "(sonbahar)",
+     "(kış)"
+    ],
+    null,
+    [
+     "(Hava ısınıyor.)",
+     "(Hava çoğu zaman çok sıcak.)",
+     "(Hava çoğu zaman sisli ve rüzgârlı.)",
+     "(Hava erken kararıyor.)"
+    ]
+   ],
+   "examples": [
+    "Rüzgâr güçlüyse burada iyi sörf yapılır.",
+    "Hava çok sıcaksa çok su içerim.",
+    "Gök gürültülü fırtına varsa evde kal!",
+    "Bere takmayınca hep üşürüm."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "wenn'li bölümün sonunda fiil, sonra hemen ana cümlenin fiili.",
+     "wenn'li bölümde ist fiili sonda durmalıdır.",
+     "Virgülden sonra hemen fiil gelir: ziehe ich."
+    ],
+    [
+     "Hangi tepki uygun?",
+     "Yağmurda Schirm sizi ıslanmaktan korur.",
+     "Bunun için insanlar sıcak havayı bekler.",
+     "15 derecede su donmaz."
+    ]
+   ]
+  },
+  {
+   "title": "Havadan sudan sohbet: Schönes Wetter heute!",
+   "text": "Asansörde, otobüs durağında, kurs başlamadan önce: hava, iyi tanımadığınız insanlarla konuşmak için iyi bir konudur. Kimse kendisine özel bir şey sorulduğunu düşünmez ve herkes bir şey söyleyebilir.\n\nİlk cümle kısadır, çoğu zaman fiilsizdir: **Schönes Wetter heute!** Ya da sonuna **oder?** (değil mi?) gelir: Heute ist es kalt, **oder?** Bu küçük oder? karşınızdakini size katılmaya davet eder.\n\nCevabınızın iki bölümü vardır. **Önce katılın**: Ja, wirklich! / Ja, endlich! / Ja, furchtbar! **Sonra bir şey ekleyin** ya da siz sorun: Am Wochenende wird es noch wärmer. Fahren Sie weg?\n\nYalnızca „Ja“ demek yanlış değildir, ama konuşmak istemiyormuşsunuz gibi gelir.\n\nSonunda şöyle diyebilirsiniz: **Schönen Tag noch!** – **Danke, Ihnen auch!** Bir arkadaşa şöyle dersiniz: Dir auch!",
+   "head": [
+    "bir kişi",
+    "öteki kişi"
+   ],
+   "tableCells": [
+    [
+     "(Bugün hava ne güzel!)",
+     "(Bugün hava soğuk, değil mi?)",
+     "(Ne yağmur ama!)",
+     "(İyi günler!)"
+    ],
+    [
+     "(Evet, sonunda yine güneş!)",
+     "(Evet, gerçekten! Hem de çok rüzgârlı.)",
+     "(Evet, berbat! Umarım yakında düzelir.)",
+     "(Teşekkürler, size de!)"
+    ]
+   ],
+   "examples": [
+    "Sonunda yine güneş açtı!",
+    "Umarım hava böyle kalır.",
+    "Ne yağmur ama! Yanınızda şemsiye yok mu?"
+   ],
+   "checks": [
+    [
+     "Komşunuz diyor ki: „Heute ist es kalt, oder?“ Hangi cevap nazik?",
+     "Ona katılıyor ve bir şey ekliyorsunuz.",
+     "Bu kulağa kaba gelir. O yalnızca ona katılmanızı istiyor.",
+     "Hissettiğiniz şey için şöyle dersiniz: Mir ist kalt."
+    ],
+    [
+     "Tanımadığınız bir kadınla asansör bekliyorsunuz. Hangi cümle iyi bir başlangıçtır?",
+     "Hava rahat bir konudur, oder? da onu cevap vermeye davet eder.",
+     "Para özel bir konudur.",
+     "Bunu sonda söylersiniz."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Bu, bir gazetedeki hava durumu. Önce soruları okuyun. Sonra doğru yeri ve doğru günü arayın.",
+   "checks": [
+    [
+     "Cumartesi günü güneşte yürüyüş yapmak istiyorsunuz. Nereye gidersiniz?",
+     "„Im Süden scheint lange die Sonne.“",
+     "Orası çok rüzgârlı ve yalnızca 8 derece.",
+     "Doğuda güneş ancak pazar günü çıkıyor."
+    ],
+    [
+     "Pazar günü çok erken saatte doğuda arabayla işe gidiyorsunuz. Neye dikkat etmeniz gerekiyor?",
+     "„Auf den Straßen kann es dort glatt sein.“",
+     "O, cumartesi sabahı kuzeyde.",
+     "Hava durumu fırtına hakkında bir şey söylemiyor."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "„Im Westen gibt es Regen und Wind.“",
+     "Pazar gününe bakın: batıda yağmur var."
+    ]
+   ]
+  },
+  {
+   "task": "Iryna ailesiyle kısa bir tatilde. Mesajı okuyun ve soruları cevaplayın. Sonra içinde **es** ve hava ile ilgili bir kelime olan üç cümle bulun.",
+   "checks": [
+    [
+     "Aile cuma günü ne yaptı?",
+     "İlk gün yalnızca yağmur yağdı: „… und wir sind im Hotel geblieben.“",
+     "Oleh cumartesi günü kayak yaptı.",
+     "Onu bugün yapıyorlar."
+    ],
+    [
+     "Iryna ile Sofia neden üşüdü?",
+     "„… weil unsere Schuhe nass waren.“",
+     "Sis bugün var. Cumartesi günü gökyüzü maviydi.",
+     "Kafede sıcak çikolata içtiler."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Başta başka bir kelime durursa da es kalır.",
+  "Hisseden kişi yönelme hâlinde durur.",
+  "Fiil 2. konumda durur, es ondan sonra gelir.",
+  "werden bir değişim gösterir ve sein ile kurulur.",
+  "Değişim için werden kullanılır. bekommen “bir şey almak” demektir.",
+  "es ist'ten sonra sıfat gerekir.",
+  "wenn'li bölümden sonra hemen ana cümlenin fiili gelir."
+ ],
+ "cloze": {
+  "task": "Oleh, Jonas'a hafta sonu hakkında yazıyor. Her boşluk için doğru kelimeyi seçin.",
+  "why": [
+   "sein ile sorarsınız: Wie ist das Wetter?",
+   "es = üçüncü kişi, yağmur da hâlâ yağıyor: şimdiki zaman.",
+   "Bir değişim: es wird schön.",
+   "bis zu 22 Grad: en yüksek sayı 22'dir.",
+   "Bahçede mangal için yağışsız hava gerekir.",
+   "Fiil bir özne ister: anlamı olmasa da es."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun. Soruyu ya da cümlenin başını okuyun ve yüksek sesle cevap verin. Sonra örnek cevaba bakın.",
+  "startsText": [
+   "Bugün hava bulutlu ve serin, ama yağmur yağmıyor.",
+   "En çok ilkbaharı beğeniyorum, çünkü o zaman hava ısınıyor.",
+   "Hafta sonu yağmur yağarsa evde kalıp kitap okurum.",
+   "Memleketimde kışın hava buradaki kadar soğuk değil.",
+   "Evet, sonunda! Umarım böyle kalır."
+  ],
+  "task": "Şimdi başka bir şehirdeki bir arkadaşınıza mesaj yazın (25 ila 40 kelime). Ona oturduğunuz yerdeki havayı anlatın.",
+  "points": [
+   "Bugün hava nasıl?",
+   "Hava nasıl değişecek?",
+   "Bu hava yüzünden ne yapıyorsunuz?"
+  ],
+  "check": [
+   "Üç maddenin hepsi hakkında bir şey yazdım.",
+   "Hava ile ilgili her cümlede es ya da die Sonne gibi gerçek bir özne var.",
+   "Değişim için werden kullandım.",
+   "Bir selamlama ve adımla birlikte bir kapanış var."
+  ]
+ },
+ "words": [
+  [
+   "mevsim",
+   "Sonbahar güzel bir mevsimdir."
+  ],
+  [
+   "hava durumu (haberi)",
+   "Hava durumunu dinledin mi?"
+  ],
+  [
+   "sıcaklık",
+   "Bugün sıcaklık 20 derece civarında."
+  ],
+  [
+   "eksi, sıfırın altında",
+   "Bu sabah hava eksi sekiz dereceydi."
+  ],
+  [
+   "gökyüzü",
+   "Gökyüzü bugün masmavi."
+  ],
+  [
+   "bulut",
+   "Gökyüzünde hiç bulut yok."
+  ],
+  [
+   "bulutlu",
+   "Öğleden sonra hava bulutlu."
+  ],
+  [
+   "güneşli, güneş alan",
+   "Balkonumuz çok güneş alıyor."
+  ],
+  [
+   "rüzgârlı",
+   "Köprünün üstü her zaman rüzgârlıdır."
+  ],
+  [
+   "sis",
+   "Siste yavaş sürmek gerekir."
+  ],
+  [
+   "sisli",
+   "Kasımda hava çoğu zaman sislidir."
+  ],
+  [
+   "gök gürültülü fırtına",
+   "Köpek, gök gürleyip şimşek çakınca korkar."
+  ],
+  [
+   "fırtına",
+   "Fırtına birçok ağaca zarar verdi."
+  ],
+  [
+   "kar yağmak",
+   "Bütün gece kar yağdı."
+  ],
+  [
+   "çok sıcak",
+   "Dikkat, çay çok sıcak!"
+  ],
+  [
+   "sıcak (isim), aşırı sıcak hava",
+   "Bu sıcakta uyuyamıyorum."
+  ],
+  [
+   "serin",
+   "Akşamları hava serinliyor."
+  ],
+  [
+   "üşümek; donmak",
+   "Üşüyorum. Kaloriferi açabilir misin?"
+  ],
+  [
+   "ıslak",
+   "Saçlarım hâlâ ıslak."
+  ],
+  [
+   "kuru; hava için: yağışsız",
+   "Çamaşırlar kurudu mu?"
+  ],
+  [
+   "kaygan, buzlu; ayrıca: düz, pürüzsüz",
+   "Dikkatli sür, yol buzlu!"
+  ],
+  [
+   "kıyı, sahil",
+   "Tatilimizi kıyıda geçiriyoruz."
+  ],
+  [
+   "ay (gökyüzündeki)",
+   "Bu gece ay çok iyi görünüyor."
+  ],
+  [
+   "kayak; Ski fahren = kayak yapmak",
+   "Kışın birçok insan kayak yapar."
+  ],
+  [
+   "sörf yapmak; ayrıca: internette gezinmek",
+   "Diego yazın denizde sörf yapmak istiyor."
+  ]
+ ],
+ "practice": [
+  [
+   "Yarın hava nasıl olacak? Dinleyin ve seçin.",
+   "neblig bugün için. aber morgen değişimi gösterir: sonnig."
+  ],
+  [
+   "İsmi ve sıfatı eşleştirin.",
+   "Sıfatların çoğu -ig ile biter. Yalnızca bewölkt farklıdır."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "es kalır ve fiilin arkasında durur."
+  ],
+  [
+   "Eksik kelimeyi yazın.",
+   "schneien özne olarak her zaman es ister."
+  ],
+  [
+   "Sıfatı yazın.",
+   "die Wolke → bewölkt. wolkig de doğrudur."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Es ist + sıfat."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "ihr werdet."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "du wirst."
+  ],
+  [
+   "Sabah hava serindi. Şimdi değil. Hangi cümle doğru?",
+   "werden, sein ile kurulur: ist … geworden."
+  ],
+  [
+   "Gündüz hava kaç derece olacak? Dinleyin ve seçin.",
+   "neunzehn = 19. Dokuz derece gece içindir."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "glatt = insanın kayıp düşebileceği kadar kaygan, burada buz yüzünden."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "Hisseden kişi yönelme hâlinde durur: mir."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Bu kalıpta es her zaman kalır, hem de hemen fiilden sonra."
+  ],
+  [
+   "Hangi cümleyi duyuyorsunuz? Ünlüye dikkat edin.",
+   "frieren kelimesinde ie vardır: uzun bir i. feiern kelimesinde drei'daki gibi ei vardır. fahren kelimesinde uzun bir a vardır."
+  ],
+  [
+   "Doğuda oturuyorsunuz. Cumartesi günü hava nasıl? Dinleyin ve seçin.",
+   "im Osten bölümünü bekleyin: trocken, aber kalt."
+  ],
+  [
+   "Havayı ve öğüdü eşleştirin.",
+   "Soğuk – ceket, yağmur – Schirm, sıcak – su. Yol glatt ise yavaş sürün."
+  ],
+  [
+   "Hangi cümle bir tamirhanenin tabelasında yazabilir?",
+   "werden + ortaç: burada bunu biri yapıyor."
+  ],
+  [
+   "Kelimeleri sıraya koyun. Zamanla başlayın: Hafta sonu hava daha da ısınıyor.",
+   "Zaman, wird, es, sonra sıfat."
+  ],
+  [
+   "Kelimeleri sıraya koyun. wenn ile başlayın: Kar yağarsa otobüsle gideriz.",
+   "wenn'li bölümün sonunda fiil, sonra fahren wir."
+  ],
+  [
+   "Zamanla başlayın.",
+   "Fiil 2. konumda kalır, ardından es gelir."
+  ],
+  [
+   "wenn ile yarın için bir plan yapın.",
+   "scheint sona gider, sonra gehen wir gelir."
+  ],
+  [
+   "Dün hava değişti. Cümleyi werden ile yazın.",
+   "Perfekt'te değişim: ist … geworden."
+  ],
+  [
+   "Komşunuz diyor ki: „Schönes Wochenende!“ Ne cevap verirsiniz?",
+   "Ich wünsche Ihnen …: yönelme hâli."
+  ],
+  [
+   "Karşılaştırın. Doğru biçimi yazın.",
+   "kalt – kälter, ä ile."
+  ],
+  [
+   "Sıfatı doğru ekle yazın.",
+   "meine + çoğul: sıfat -en alır."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "weil'den sonra fiil sonda durur."
+  ],
+  [
+   "Ortacı (Partizip II) yazın.",
+   "fahren → gefahren, sein ile."
+  ],
+  [
+   "Kelimeleri sıraya koyun. ich ile başlayın: Yarın yağmur yağıp yağmayacağını bilmiyorum.",
+   "ob'dan sonra fiil sonda durur."
+  ],
+  [
+   "Almanca söyleyin: Yarın hava güneşli ve sıcak olacak.",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Yağmur yağarsa evde kalırız.",
+   ""
+  ]
+ ]
+}
