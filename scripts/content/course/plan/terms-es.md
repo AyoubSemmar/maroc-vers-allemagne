@@ -58,3 +58,14 @@ Neutral Latin American Spanish. Give the German term in brackets the first time 
 | Genitiv | genitivo (Genitiv) | |
 | Präposition, Wechselpräposition | preposición; preposiciones de dos casos (Wechselpräpositionen) | |
 | comparative, superlative (Komparativ, Superlativ) | comparativo, superlativo | |
+| bis Freitag (deadline) | a más tardar el viernes | antes del viernes |
+| erst um zehn | no antes de las diez, no … hasta las diez | (llega / empieza) hasta las diez |
+| am Ende, verb at the end | el verbo va al final | va hasta el final |
+| heute Abend, gestern Abend | esta noche, anoche | hoy en la noche, ayer en la noche |
+| Uhr in a Spanish sentence | a las 15 horas, a las tres | a las 15 Uhr |
+| questions and orders to ihr | ustedes (¿Podrían…?) | tú, podrías |
+| "This asks about …" | Así se pregunta por … | Esta pregunta por … |
+| Auto, Tomate, Gericht (food) | auto, tomate, plato | coche, jitomate, platillo |
+| Jacke, Dusche, Briefmarke | chaqueta, ducha, estampilla | chamarra, regadera, timbre |
+| Miete, Gespräch, Schnupfen, Lust haben | alquiler, charla / conversación, catarro, tener ganas | renta, plática, escurrimiento, se te antoja |
+- Umlaut = la diéresis (first time in a lesson: la diéresis, los dos puntos sobre la vocal); never only "dos puntos" (= Doppelpunkt)
