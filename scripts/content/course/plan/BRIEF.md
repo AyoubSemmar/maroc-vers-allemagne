@@ -60,3 +60,15 @@ Before you hand in: read every German sentence once more as a native speaker, so
 - No internal names (a1-07) in the texts: say "the lesson about nicht and kein".
 - Nothing English in the base file, no English comparison outside `note`.
 - Dates must fit the calendar of 2027 if weekday and date stand together.
+
+## What the reviewers corrected most in A2, and what is new in B1
+- **Two right answers in the gap or cloze**: ob/wann, war/ist gekommen, deine/eure, wenn/weil. Put in the word that makes only one possible, or list the others in `also`.
+- **The answer stands directly above** (check after a table with the same verb). Use a verb or noun that the step did not show.
+- **"Wrong" options that are real German** in another sense (sich freuen an, bedanken bei). Look it up before you call it wrong.
+- **Reasons that don't fit** their option, or a wrong case name in the reason (der längste Fluss is nominative).
+- **Facts about people**: check the persons list and the A1/A2 lessons; an only child has no brothers and sisters. In B1 several months have passed: Sofia goes to school, Amina is in the second year of training, Priya has a job in an office (she started after A2), Leila waits for the recognition of her profession. Keep to it.
+- **Facts about law, offices, money, exams**: only what the frame names, compared with an official page (gesetze-im-internet.de, bamf.de, arbeitsagentur.de, verbraucherzentrale.de) on the day of writing. No amounts that change every year. Exam facts only from ../audit/official.md.
+- **B1 texts must carry the level**: from b1-28 on a real text of 120 to 220 words (letter, notice, mail, article, phone call) in the lesson, with questions about meaning, not about finding the same word again. Model texts for writing: about 80 words, with greeting and closing where the exam wants them.
+- **Listening**: 4 to 7 hear/listen items per lesson; longer listening texts are heard as a whole, so the question must be answerable from meaning.
+- **Spoken German next to written German**: name it where people speak differently (weil with the verb second, wegen dem, Präteritum in the north); mark it as spoken, never as the exam form.
+- B1 explanations stay in plain English; the learner reads them in the mother tongue. Difficult grammar gets one more example instead of one more term.
