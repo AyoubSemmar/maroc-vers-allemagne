@@ -193,21 +193,21 @@
    "checks": [
     {
      "options": [
-      "gewart",
-      "gewarten",
-      "gewartet"
+      "geantwort",
+      "geantworten",
+      "geantwortet"
      ],
-     "show": "Wir haben zwanzig Minuten ___ . (warten)",
-     "answer": "gewartet"
+     "show": "Frau Lang hat noch nicht ___ . (antworten)",
+     "answer": "geantwortet"
     },
     {
      "options": [
-      "geöffnet",
-      "geöffnt",
-      "geöffnen"
+      "gefilmet",
+      "gefilmt",
+      "gefilmen"
      ],
-     "show": "Der Kiosk hat um acht Uhr ___ . (öffnen)",
-     "answer": "geöffnet"
+     "show": "Wer hat die Party ___ ? (filmen)",
+     "answer": "gefilmt"
     }
    ]
   },
@@ -469,12 +469,12 @@
     },
     {
      "options": [
-      "angerufen",
-      "geanrufen",
-      "angeruft"
+      "abgeholt",
+      "geabholt",
+      "abgeholen"
      ],
-     "show": "Amina hat mich gestern ___ . (anrufen)",
-     "answer": "angerufen"
+     "show": "Amina hat mich gestern ___ . (abholen)",
+     "answer": "abgeholt"
     }
    ]
   },
@@ -529,21 +529,21 @@
    "checks": [
     {
      "options": [
-      "geverkauft",
-      "vergekauft",
-      "verkauft"
+      "gebesucht",
+      "begesucht",
+      "besucht"
      ],
-     "show": "Meine Eltern haben ihr Haus ___ . (verkaufen)",
-     "answer": "verkauft"
+     "show": "Wir haben am Sonntag unsere Oma ___ . (besuchen)",
+     "answer": "besucht"
     },
     {
      "options": [
-      "repariert",
-      "gerepariert",
-      "reparieren"
+      "studiert",
+      "gestudiert",
+      "studieren"
      ],
-     "show": "Jonas hat sein Fahrrad ___ . (reparieren)",
-     "answer": "repariert"
+     "show": "Meine Schwester hat in Köln ___ . (studieren)",
+     "answer": "studiert"
     }
    ]
   },
@@ -583,7 +583,7 @@
    },
    "examples": [
     "Warum hast du mich nicht geweckt?",
-    "Vorgestern hat Priya kein Fleisch gegessen und gestern auch nicht.",
+    "Vorgestern hat Jonas kein Fleisch gegessen und gestern auch nicht.",
     "Habt ihr schon den Müll weggebracht?"
    ],
    "checks": [
@@ -610,7 +610,7 @@
   {
    "kind": "note",
    "titleDe": "Zettel in der Küche",
-   "de": "Hallo Diego,\nich bin bis Sonntag bei meinen Eltern. Vorher habe ich noch die Küche geputzt und den Müll weggebracht. Deine Wäsche habe ich auch gewaschen, aber leider nicht gebügelt. Das Geschirr in der Spülmaschine ist sauber.\nHerr Keller hat angerufen: Er kommt am Freitag um neun und repariert die Heizung. Bist du dann zu Hause?\nUnd noch etwas: Ich habe meinen Schlüssel verloren! Ich habe zwei Stunden gesucht, aber ich habe ihn nicht gefunden. Hast du ihn vielleicht gesehen?\nViele Grüße\nBen",
+   "de": "Hallo Diego,\nich bin bis Sonntag bei meinen Eltern. Vorher habe ich noch die Küche geputzt und den Müll weggebracht. Deine Wäsche habe ich auch gewaschen, aber leider nicht gebügelt. Das Geschirr in der Spülmaschine ist sauber.\nUnser Vermieter hat angerufen: Er kommt am Freitag um neun und repariert die Heizung. Bist du dann zu Hause?\nUnd noch etwas: Ich habe meinen Schlüssel verloren! Ich habe zwei Stunden gesucht, aber ich habe ihn nicht gefunden. Hast du ihn vielleicht gesehen?\nViele Grüße\nTim",
    "checks": [
     {
      "options": [
@@ -625,7 +625,7 @@
       "richtig",
       "falsch"
      ],
-     "show": "Ben hat Diegos Wäsche gewaschen.",
+     "show": "Tim hat Diegos Wäsche gewaschen.",
      "answer": "richtig"
     },
     {
@@ -754,8 +754,8 @@
   ]
  },
  "produce": {
-  "min": 25,
-  "max": 40,
+  "min": 20,
+  "max": 30,
   "starts": [
    [
     "Am Samstag habe ich …",
@@ -778,7 +778,7 @@
     "Leider habe ich keinen Sport gemacht."
    ]
   ],
-  "model": "Hallo Lina,\nich habe heute die Küche geputzt und das Bad aufgeräumt. Den Müll habe ich noch nicht weggebracht. Kannst du das bitte machen? Ich habe auch Brot und Käse gekauft. Bis Sonntag!\nViele Grüße\nJan"
+  "model": "Hallo Lina,\nich habe heute die Küche geputzt und das Bad aufgeräumt. Den Müll habe ich noch nicht weggebracht. Kannst du das bitte machen? Bis Sonntag!\nViele Grüße\nJan"
  },
  "words": [
   [

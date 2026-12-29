@@ -1,0 +1,912 @@
+{
+ "id": "a2-2",
+ "level": "A2",
+ "title": "Übungstest Deutsch A2, Test 2",
+ "pass": "In der echten Prüfung brauchen Sie 36 von 60 Punkten. Das sind 60 Prozent.",
+ "parts": [
+  {
+   "skill": "hoeren",
+   "nr": 1,
+   "title": "Hören, Teil 1",
+   "minutes": 7,
+   "points": 1,
+   "kind": "form",
+   "instruction": "Sie hören fünf Ansagen am Telefon. Zu jedem Text gibt es eine Aufgabe. Ergänzen Sie die Telefonnotizen. Sie hören jeden Text zweimal.",
+   "audio": [
+    {
+     "n": "1",
+     "twice": true,
+     "lines": [
+      {
+       "s": "f1",
+       "text": "Guten Tag! Sie haben die Tanzschule Bolero angerufen. Achtung, wir sind umgezogen und haben eine neue Telefonnummer. Die Vorwahl ist gleich geblieben: null eins zwei drei. Die neue Nummer ist vier sieben, neun acht, fünf eins. Ich wiederhole: vier sieben, neun acht, fünf eins. Wir freuen uns auf Ihren Anruf!"
+      }
+     ]
+    },
+    {
+     "n": "2",
+     "twice": true,
+     "lines": [
+      {
+       "s": "m1",
+       "text": "Hallo Aylin, hier ist Viktor. Wir wollten uns doch am Sonntag an der Haltestelle treffen. Das geht nicht, dort ist jetzt eine Baustelle. Warte bitte vor der Post auf mich, die ist gleich um die Ecke. Ich bin um elf Uhr da, wie wir gesagt haben. Tschüss, bis Sonntag!"
+      }
+     ]
+    },
+    {
+     "n": "3",
+     "twice": true,
+     "lines": [
+      {
+       "s": "m2",
+       "text": "Guten Tag, Herr Owusu, hier ist die Fahrradwerkstatt Speiche. Ihr Rad ist fertig. Wir mussten auch noch einen neuen Reifen kaufen. Deshalb kostet die Reparatur jetzt nicht fünfundvierzig, sondern dreiundsechzig Euro. Sie können das Rad heute bis achtzehn Uhr abholen. Auf Wiederhören!"
+      }
+     ]
+    },
+    {
+     "n": "4",
+     "twice": true,
+     "lines": [
+      {
+       "s": "f2",
+       "text": "Guten Tag, Frau Petrova, hier ist die Praxis Doktor Aslan. Sie haben am Mittwoch um fünfzehn Uhr einen Termin. Leider ist Doktor Aslan am Mittwochnachmittag nicht in der Praxis. Können Sie auch am Vormittag kommen, um Viertel nach elf? Ich habe Sie schon eingetragen. Wenn das nicht geht, rufen Sie uns bitte an."
+      }
+     ]
+    },
+    {
+     "n": "5",
+     "twice": true,
+     "lines": [
+      {
+       "s": "f1",
+       "text": "Guten Tag, Herr Santos, hier ist Jana Voigt aus dem Personalbüro. Morgen ist ja Ihr erster Arbeitstag bei uns. Die Arbeitskleidung und die Schuhe bekommen Sie hier. Auch eine Kopie von Ihrem Pass haben wir schon. Wir brauchen nur noch ein Foto von Ihnen. Bringen Sie das bitte morgen mit. Vielen Dank!"
+      }
+     ]
+    }
+   ],
+   "task": "Hören Sie die Ansagen 1 bis 5 und schreiben Sie in jede Notiz die Information, die fehlt.",
+   "formTitle": "Telefonnotizen",
+   "fields": [
+    {
+     "label": "Notiz 1",
+     "value": "Tanzschule Bolero, Vorwahl: 0123"
+    },
+    {
+     "label": "Neue Nummer",
+     "n": 1,
+     "answers": [
+      "479851",
+      "0123 479851",
+      "47 98 51",
+      "0123 47 98 51",
+      "479 851",
+      "0123 479 851",
+      "47 9851",
+      "0123 47 9851",
+      "4798 51",
+      "0123 4798 51",
+      "4 7 9 8 5 1",
+      "0123 4 7 9 8 5 1",
+      "0123479851"
+     ],
+     "why": "Sie hören zweimal: vier sieben, neun acht, fünf eins."
+    },
+    {
+     "label": "Notiz 2",
+     "value": "Viktor treffen, Sonntag, 11 Uhr"
+    },
+    {
+     "label": "Treffpunkt",
+     "n": 2,
+     "answers": [
+      "vor der Post",
+      "Post",
+      "die Post",
+      "der Post",
+      "bei der Post",
+      "an der Post",
+      "vor Post",
+      "vor die Post",
+      "Sonntag vor der Post",
+      "vor der Post, um die Ecke"
+     ],
+     "why": "Viktor sagt: Warte bitte vor der Post auf mich. An der Haltestelle ist eine Baustelle."
+    },
+    {
+     "label": "Notiz 3",
+     "value": "Fahrradwerkstatt Speiche: Rad abholen, heute bis 18 Uhr"
+    },
+    {
+     "label": "Preis",
+     "n": 3,
+     "answers": [
+      "63 Euro",
+      "63",
+      "63 €",
+      "63€",
+      "€ 63",
+      "63 EUR",
+      "63,00 Euro",
+      "63,00 €",
+      "63,00",
+      "63 Euros",
+      "dreiundsechzig Euro",
+      "dreiundsechzig"
+     ],
+     "why": "Der Mann sagt: Die Reparatur kostet nicht fünfundvierzig, sondern dreiundsechzig Euro."
+    },
+    {
+     "label": "Notiz 4",
+     "value": "Praxis Dr. Aslan: neuer Termin am Mittwoch"
+    },
+    {
+     "label": "Uhrzeit",
+     "n": 4,
+     "answers": [
+      "11.15 Uhr",
+      "11.15",
+      "11 Uhr 15",
+      "um 11.15 Uhr",
+      "um 11.15",
+      "Viertel nach elf",
+      "um Viertel nach elf",
+      "Viertel nach 11",
+      "um Viertel nach 11",
+      "elf Uhr fünfzehn",
+      "11.15 h",
+      "11.15 Uhr vormittags",
+      "vormittags 11.15 Uhr",
+      "Mittwoch 11.15 Uhr",
+      "am Mittwoch um 11.15 Uhr"
+     ],
+     "why": "Die Frau fragt: Können Sie auch am Vormittag kommen, um Viertel nach elf?"
+    },
+    {
+     "label": "Notiz 5",
+     "value": "Morgen erster Arbeitstag, Frau Voigt"
+    },
+    {
+     "label": "Mitbringen",
+     "n": 5,
+     "answers": [
+      "ein Foto",
+      "Foto",
+      "das Foto",
+      "1 Foto",
+      "ein Foto von mir",
+      "Foto von mir",
+      "ein Passfoto",
+      "Passfoto",
+      "ein Foto mitbringen",
+      "Foto mitbringen"
+     ],
+     "why": "Frau Voigt sagt: Wir brauchen nur noch ein Foto von Ihnen."
+    }
+   ]
+  },
+  {
+   "skill": "hoeren",
+   "nr": 2,
+   "title": "Hören, Teil 2",
+   "minutes": 5,
+   "points": 1,
+   "kind": "choice",
+   "instruction": "Sie hören fünf Informationen aus dem Radio. Zu jedem Text gibt es eine Aufgabe. Was ist richtig: a, b oder c? Sie hören jeden Text nur einmal.",
+   "audio": [
+    {
+     "n": "6",
+     "twice": false,
+     "lines": [
+      {
+       "s": "m2",
+       "text": "Achtung, liebe Autofahrer! Die Bundesstraße zwischen Hohenfeld und Lindental ist im Moment geschlossen. Ein Lastwagen hat dort sein Obst verloren, und jetzt liegen viele hundert Kilo Äpfel auf der Straße. Dem Fahrer geht es gut. Bitte fahren Sie bis heute Mittag über Waldau."
+      }
+     ]
+    },
+    {
+     "n": "7",
+     "twice": false,
+     "lines": [
+      {
+       "s": "f2",
+       "text": "Und so wird das Wetter: Heute Abend regnet es noch. In der Nacht wird es trocken, aber sehr kalt, minus drei Grad. Morgen Vormittag scheint dann lange die Sonne. Am Nachmittag kommt der erste Schnee. Fahren Sie also vorsichtig, wenn Sie morgen von der Arbeit nach Hause kommen!"
+      }
+     ]
+    },
+    {
+     "n": "8",
+     "twice": false,
+     "lines": [
+      {
+       "s": "m1",
+       "text": "Unser Tipp für den Sonntag: In Lindental findet wieder das große Straßenfest statt. Autos dürfen an diesem Tag nicht ins Zentrum. Auch auf den Parkplätzen am Rathaus kann man nicht parken. Das ist aber kein Problem, denn für Busse und Straßenbahnen braucht man am Sonntag keine Fahrkarte. Auf dem Fest kann man Essen und Getränke aus zwanzig Ländern kaufen."
+      }
+     ]
+    },
+    {
+     "n": "9",
+     "twice": false,
+     "lines": [
+      {
+       "s": "f1",
+       "text": "Frau Engel aus Waldau hat uns angerufen und braucht Ihre Hilfe. Ihr Papagei Coco ist gestern aus dem Fenster geflogen. Er ist grün und hat einen roten Kopf. Sie haben Coco gesehen? Fangen Sie ihn bitte nicht selbst, denn er hat Angst vor fremden Menschen. Geben Sie ihm auch nichts zu essen. Rufen Sie einfach hier bei uns im Studio an!"
+      }
+     ]
+    },
+    {
+     "n": "10",
+     "twice": false,
+     "lines": [
+      {
+       "s": "m2",
+       "text": "Haben Sie manchmal ein bisschen Zeit? Das Seniorenheim Rosengarten sucht Leute, die mit den Bewohnern spazieren gehen, spielen oder ihnen etwas vorlesen. Sie müssen dafür keine Ausbildung haben, und Geld gibt es leider auch nicht. Aber Sie sollten jede Woche kommen, weil sich die alten Menschen auf Sie freuen. Rufen Sie das Heim doch einfach an!"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "n": 6,
+     "q": "Was ist passiert?",
+     "options": [
+      "Ein Fahrer hat sich verletzt.",
+      "Auf der Straße liegt Obst.",
+      "Die Straße nach Waldau ist geschlossen."
+     ],
+     "answer": 1,
+     "why": "Im Radio hören Sie: Viele hundert Kilo Äpfel liegen auf der Straße. Dem Fahrer geht es gut."
+    },
+    {
+     "n": 7,
+     "q": "Wie wird das Wetter morgen Nachmittag?",
+     "options": [
+      "Es regnet.",
+      "Die Sonne scheint.",
+      "Es schneit."
+     ],
+     "answer": 2,
+     "why": "Im Radio hören Sie: Am Nachmittag kommt der erste Schnee. Die Sonne scheint nur am Vormittag."
+    },
+    {
+     "n": 8,
+     "q": "Was kostet am Sonntag nichts?",
+     "options": [
+      "Fahrten mit Bus und Straßenbahn.",
+      "Parken am Rathaus.",
+      "Essen auf dem Fest."
+     ],
+     "answer": 0,
+     "why": "Für Busse und Straßenbahnen braucht man am Sonntag keine Fahrkarte."
+    },
+    {
+     "n": 9,
+     "q": "Was soll man tun, wenn man den Papagei sieht?",
+     "options": [
+      "Ihm etwas zu essen geben.",
+      "Beim Radio anrufen.",
+      "Ihn zu Frau Engel bringen."
+     ],
+     "answer": 1,
+     "why": "Die Frau sagt: Rufen Sie einfach hier bei uns im Studio an!"
+    },
+    {
+     "n": 10,
+     "q": "Die Leute, die im Seniorenheim helfen,",
+     "options": [
+      "bekommen dafür Geld.",
+      "brauchen eine Ausbildung.",
+      "sollen jede Woche kommen."
+     ],
+     "answer": 2,
+     "why": "Der Mann sagt: Sie sollten jede Woche kommen. Geld gibt es nicht, und eine Ausbildung ist nicht nötig."
+    }
+   ]
+  },
+  {
+   "skill": "hoeren",
+   "nr": 3,
+   "title": "Hören, Teil 3",
+   "minutes": 8,
+   "points": 1,
+   "kind": "match",
+   "instruction": "Sie hören ein Gespräch. Zwei Nachbarn planen ein Fest im Hof. Wer macht was? Ordnen Sie zu: Welcher Buchstabe a bis i passt zu den Personen 11 bis 15? Vier Buchstaben bleiben übrig. Sie hören den Text zweimal.",
+   "audio": [
+    {
+     "n": "11-15",
+     "twice": true,
+     "lines": [
+      {
+       "s": "f2",
+       "text": "So, Tobias, am Samstag ist unser Hoffest. Wissen wir jetzt, wer uns hilft?"
+      },
+      {
+       "s": "m1",
+       "text": "Ja, ich habe mit allen gesprochen. Zuerst mit Jelena. Sie hat ja im letzten Jahr die Getränke gekauft."
+      },
+      {
+       "s": "f2",
+       "text": "Macht sie das wieder?"
+      },
+      {
+       "s": "m1",
+       "text": "Nein, sie hat gerade kein Auto. Aber sie bringt ihre Gitarre mit und spielt am Abend ein paar Lieder für uns."
+      },
+      {
+       "s": "f2",
+       "text": "Wie schön! Und wer kümmert sich um die Getränke?"
+      },
+      {
+       "s": "m1",
+       "text": "Das macht Kwame. Er arbeitet doch im Supermarkt und bekommt sie billiger."
+      },
+      {
+       "s": "f2",
+       "text": "Super! Und Frau Albrecht grillt wieder, oder? Ihre Würste waren so lecker."
+      },
+      {
+       "s": "m1",
+       "text": "Leider nicht. Sie hat gesagt, dass ihr das am Feuer zu heiß ist. Aber sie bringt zwei Kuchen mit. Die backt sie am Freitag."
+      },
+      {
+       "s": "f2",
+       "text": "Kuchen ist immer gut. Und wer steht dann am Grill?"
+      },
+      {
+       "s": "m1",
+       "text": "Ich! Das kann ich nämlich auch."
+      },
+      {
+       "s": "f2",
+       "text": "Na, da bin ich gespannt. Haben wir auch jemanden für die Kinder? Im letzten Jahr war ihnen so langweilig."
+      },
+      {
+       "s": "m1",
+       "text": "Ja, Luca. Er setzt sich mit ihnen an einen Tisch, und dann malen und basteln sie zusammen."
+      },
+      {
+       "s": "f2",
+       "text": "Luca? Ich dachte, er macht die Fotos."
+      },
+      {
+       "s": "m1",
+       "text": "Das müssen wir selbst mit dem Handy machen. Seine Kamera ist kaputt."
+      },
+      {
+       "s": "f2",
+       "text": "In Ordnung. Und Farida? Sie wollte doch auch etwas tun."
+      },
+      {
+       "s": "m1",
+       "text": "Sie muss am Samstag bis sechs arbeiten. Deshalb kann sie uns am Vormittag nicht mit den Tischen helfen. Aber sie bleibt bis zum Schluss und räumt dann mit uns auf."
+      },
+      {
+       "s": "f2",
+       "text": "Das ist die schlimmste Arbeit! Und die Tische?"
+      },
+      {
+       "s": "m1",
+       "text": "Die stellen wir beide um zehn Uhr in den Hof."
+      },
+      {
+       "s": "f2",
+       "text": "Gut. Dann brauchen wir nur noch schönes Wetter!"
+      }
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "n": 11,
+     "text": "Jelena"
+    },
+    {
+     "n": 12,
+     "text": "Kwame"
+    },
+    {
+     "n": 13,
+     "text": "Frau Albrecht"
+    },
+    {
+     "n": 14,
+     "text": "Luca"
+    },
+    {
+     "n": 15,
+     "text": "Farida"
+    }
+   ],
+   "options": [
+    {
+     "k": "a",
+     "text": "nach dem Fest aufräumen"
+    },
+    {
+     "k": "b",
+     "text": "Fotos machen"
+    },
+    {
+     "k": "c",
+     "text": "Getränke kaufen"
+    },
+    {
+     "k": "d",
+     "text": "Würste grillen"
+    },
+    {
+     "k": "e",
+     "text": "Lampen aufhängen"
+    },
+    {
+     "k": "f",
+     "text": "Kuchen backen"
+    },
+    {
+     "k": "g",
+     "text": "mit den Kindern basteln"
+    },
+    {
+     "k": "h",
+     "text": "Musik machen"
+    },
+    {
+     "k": "i",
+     "text": "Tische in den Hof stellen"
+    }
+   ],
+   "answers": {
+    "11": {
+     "k": "h",
+     "why": "Jelena bringt ihre Gitarre mit und spielt ein paar Lieder. Die Getränke hat sie letztes Jahr gekauft."
+    },
+    "12": {
+     "k": "c",
+     "why": "Kwame kümmert sich um die Getränke. Er bekommt sie im Supermarkt billiger."
+    },
+    "13": {
+     "k": "f",
+     "why": "Frau Albrecht bringt zwei Kuchen mit. Grillen möchte sie nicht mehr."
+    },
+    "14": {
+     "k": "g",
+     "why": "Luca malt und bastelt mit den Kindern. Seine Kamera ist kaputt."
+    },
+    "15": {
+     "k": "a",
+     "why": "Farida bleibt bis zum Schluss und räumt dann mit auf. Am Vormittag muss sie arbeiten."
+    }
+   }
+  },
+  {
+   "skill": "lesen",
+   "nr": 1,
+   "title": "Lesen, Teil 1",
+   "minutes": 7,
+   "points": 1,
+   "kind": "choice",
+   "instruction": "Sie sind in einem Möbelhaus. Lesen Sie die Aufgaben 16 bis 20 und die Information. In welches Stockwerk gehen Sie? Was ist richtig: a, b oder c?",
+   "text": "Möbelhaus Reimann: Was finden Sie wo?\n\n4. Stock\nRestaurant, Toiletten, Spielzimmer für Kinder ab drei Jahren, Personalbüro (Stellen und Bewerbungen)\n\n3. Stock\nBetten und Schränke, Möbel für das Kinderzimmer, Kissen und Decken, Handtücher\n\n2. Stock\nSofas und Sessel, Regale, Teppiche, Fernseher und Radios\n\n1. Stock\nKüchen: Verkauf und Beratung, Esstische und Stühle, Geschirr und Töpfe, Kühlschränke und Waschmaschinen\n\nErdgeschoss\nEingang, Information, Kundenkarte, Lampen, Bilder, Blumen und Pflanzen, Kasse, Café\n\nUntergeschoss\nUmtausch und Reparatur, Gartenmöbel, Abholung: Hier bekommen Sie Ihre bezahlten Möbel, Parkplätze",
+   "items": [
+    {
+     "n": 16,
+     "q": "Ihnen sind zwei Teller kaputtgegangen. Sie möchten neue kaufen.",
+     "options": [
+      "Erdgeschoss",
+      "1. Stock",
+      "anderes Stockwerk"
+     ],
+     "answer": 1,
+     "why": "Teller sind Geschirr. Das Geschirr ist im 1. Stock."
+    },
+    {
+     "n": 17,
+     "q": "Sie haben hier vor zwei Wochen ein Radio gekauft. Jetzt funktioniert es nicht mehr.",
+     "options": [
+      "Erdgeschoss",
+      "2. Stock",
+      "anderes Stockwerk"
+     ],
+     "answer": 2,
+     "why": "Umtausch und Reparatur sind im Untergeschoss. Im 2. Stock kann man Radios nur kaufen."
+    },
+    {
+     "n": 18,
+     "q": "In Ihrem Wohnzimmer ist es abends zu dunkel. Sie brauchen dort mehr Licht.",
+     "options": [
+      "Erdgeschoss",
+      "2. Stock",
+      "anderes Stockwerk"
+     ],
+     "answer": 0,
+     "why": "Sie brauchen eine Lampe. Die Lampen sind im Erdgeschoss."
+    },
+    {
+     "n": 19,
+     "q": "Sie sind Verkäufer und möchten gern in diesem Möbelhaus arbeiten.",
+     "options": [
+      "1. Stock",
+      "4. Stock",
+      "anderes Stockwerk"
+     ],
+     "answer": 1,
+     "why": "Im 4. Stock ist das Personalbüro. Dort gibt es Informationen zu Stellen und Bewerbungen."
+    },
+    {
+     "n": 20,
+     "q": "Sie haben einen Schrank gekauft und an der Kasse bezahlt. Sie möchten ihn jetzt mitnehmen.",
+     "options": [
+      "Erdgeschoss",
+      "3. Stock",
+      "anderes Stockwerk"
+     ],
+     "answer": 2,
+     "why": "Bezahlte Möbel bekommen Sie bei der Abholung im Untergeschoss."
+    }
+   ]
+  },
+  {
+   "skill": "lesen",
+   "nr": 2,
+   "title": "Lesen, Teil 2",
+   "minutes": 8,
+   "points": 1,
+   "kind": "choice",
+   "instruction": "Lesen Sie den Text aus der Zeitung und die Aufgaben 21 bis 25. Sind die Aussagen richtig oder falsch?",
+   "text": "Mit 68 Jahren ins tiefe Wasser\n\nBirkheim. Rosa Teixeira steht im Schwimmbad und lacht. Vor einem Jahr hatte sie hier noch große Angst, denn die 68-Jährige konnte nicht schwimmen. „Ich komme aus einem Dorf in den Bergen“, erzählt sie. „Dort gab es keinen See und kein Schwimmbad.“\n\nMit 23 Jahren kam sie nach Deutschland und arbeitete viele Jahre in einer Fabrik. Für einen Kurs hatte sie nie Zeit. Auch im Urlaub am Meer blieb sie immer am Strand. „Mein Mann und meine Kinder sind geschwommen, und ich habe auf die Handtücher aufgepasst“, sagt sie.\n\nDann kam ihr Enkel Davi in die dritte Klasse und lernte dort schwimmen. Er sagte zu ihr: „Oma, das kannst du auch!“ Zuerst wollte Rosa Teixeira nicht, aber der Junge fragte jede Woche wieder. Also hat sie sich angemeldet. Im Kurs waren acht Erwachsene, und sie war die Älteste. Zweimal pro Woche hat sie trainiert. Heute schwimmt sie schon 200 Meter ohne Pause.\n\nIm August fährt die ganze Familie wieder ans Meer. „Dieses Mal können die anderen auf die Handtücher aufpassen“, sagt Rosa Teixeira.",
+   "items": [
+    {
+     "n": 21,
+     "q": "Rosa Teixeira ist als Kind oft im See geschwommen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": 1,
+     "why": "Sie sagt: In meinem Dorf gab es keinen See und kein Schwimmbad."
+    },
+    {
+     "n": 22,
+     "q": "Sie hat in Deutschland in einer Fabrik gearbeitet.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": 0,
+     "why": "Im zweiten Absatz steht: Sie kam nach Deutschland und arbeitete viele Jahre in einer Fabrik."
+    },
+    {
+     "n": 23,
+     "q": "Im Urlaub war ihre Familie früher ohne sie im Wasser.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": 0,
+     "why": "Ihr Mann und ihre Kinder sind geschwommen, und sie blieb am Strand."
+    },
+    {
+     "n": 24,
+     "q": "Ihr Mann hatte die Idee, dass sie schwimmen lernt.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": 1,
+     "why": "Es war die Idee von ihrem Enkel Davi. Er sagte: Oma, das kannst du auch!"
+    },
+    {
+     "n": 25,
+     "q": "In dem Kurs waren alle anderen jünger als sie.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": 0,
+     "why": "Im dritten Absatz steht: Sie war die Älteste."
+    }
+   ]
+  },
+  {
+   "skill": "lesen",
+   "nr": 3,
+   "title": "Lesen, Teil 3",
+   "minutes": 10,
+   "points": 1,
+   "kind": "match",
+   "none": true,
+   "instruction": "Lesen Sie die Anzeigen a bis h und die Aufgaben 26 bis 30. Welche Anzeige passt zu welcher Situation? Für eine Aufgabe gibt es keine Lösung. Wählen Sie dann x.",
+   "texts": [
+    {
+     "n": 26,
+     "text": "Sie werden 40 und möchten mit 50 Gästen feiern. Ihre Wohnung ist dafür zu klein."
+    },
+    {
+     "n": 27,
+     "text": "Sie brauchen Ihr Sofa nicht mehr. Es ist noch gut, und Sie möchten es verschenken. Sie haben aber kein Auto."
+    },
+    {
+     "n": 28,
+     "text": "Ihre Waschmaschine ist kaputt. Sie möchten keine neue kaufen, sondern suchen jemanden für die Reparatur."
+    },
+    {
+     "n": 29,
+     "text": "Sie möchten nach der Arbeit tanzen lernen. Sie haben keinen Partner."
+    },
+    {
+     "n": 30,
+     "text": "Sie sind am Samstagabend bei Freunden eingeladen. Sie suchen jemanden, der auf Ihre vierjährige Tochter aufpasst."
+    }
+   ],
+   "options": [
+    {
+     "k": "a",
+     "text": "Tanzschule Mambo\nSalsa für verliebte Paare! Immer donnerstags um 20 Uhr. Bitte melden Sie sich zu zweit an. Kein Unterricht für einzelne Personen."
+    },
+    {
+     "k": "b",
+     "text": "Kaufhaus für alle\nSie haben Möbel, die noch schön sind? Wir holen sie kostenlos bei Ihnen ab. Familien mit wenig Geld können sie dann bei uns für ein paar Euro kaufen."
+    },
+    {
+     "k": "c",
+     "text": "Party-Service Olive\nSie feiern, wir kochen! Warme und kalte Gerichte für 20 bis 200 Gäste. Wir bringen alles pünktlich zu Ihnen nach Hause."
+    },
+    {
+     "k": "d",
+     "text": "Elektro Blitz\nWaschmaschinen, Kühlschränke und Herde, neu und gebraucht. Wir liefern in 24 Stunden und nehmen Ihr altes Gerät mit. Reparaturen machen wir leider nicht."
+    },
+    {
+     "k": "e",
+     "text": "Studentin, 22 Jahre\nIch habe drei kleine Brüder und viel Erfahrung mit Kindern. Am Wochenende passe ich gern auch abends auf Ihr Kind auf, 14 Euro pro Stunde."
+    },
+    {
+     "k": "f",
+     "text": "Garten-Café Rosa\nUnseren großen Raum mit Terrasse können Sie für Ihr Fest mieten. Platz für 60 Personen, Tische und Stühle sind da. Essen und Musik bringen Sie selbst mit."
+    },
+    {
+     "k": "g",
+     "text": "Kindergarten Regenbogen\nAb August haben wir noch Plätze für Kinder ab drei Jahren. Wir sind von Montag bis Freitag zwischen 7 und 16.30 Uhr für Ihr Kind da."
+    },
+    {
+     "k": "h",
+     "text": "Tango für Anfänger\nJeden Dienstag von 19.30 bis 21 Uhr in der Stadthalle. Kommen Sie allein oder mit Freunden. Bei uns tanzen alle mit allen. Die erste Stunde kostet nichts."
+    }
+   ],
+   "answers": {
+    "26": {
+     "k": "f",
+     "why": "Das Garten-Café hat einen Raum für 60 Personen. Der Party-Service (c) kocht nur und hat keinen Raum."
+    },
+    "27": {
+     "k": "b",
+     "why": "Das Kaufhaus für alle holt Möbel, die noch schön sind, kostenlos ab."
+    },
+    "28": {
+     "k": "x",
+     "why": "Elektro Blitz (d) verkauft Waschmaschinen, macht aber keine Reparaturen."
+    },
+    "29": {
+     "k": "h",
+     "why": "Zum Tango kann man allein kommen. Die Tanzschule Mambo (a) nimmt nur Paare."
+    },
+    "30": {
+     "k": "e",
+     "why": "Die Studentin passt am Wochenende auch abends auf Kinder auf. Der Kindergarten (g) ist am Samstag geschlossen."
+    }
+   }
+  },
+  {
+   "skill": "schreiben",
+   "nr": 1,
+   "title": "Schreiben, Teil 1",
+   "minutes": 8,
+   "points": 1,
+   "kind": "form",
+   "instruction": "In dem Formular fehlen fünf Informationen. Lesen Sie den Text und füllen Sie das Formular aus.",
+   "task": "Ihr Kollege Andile Khumalo möchte beim Stadtlauf in Lindental mitmachen und muss sich im Internet anmelden. Er bittet Sie um Hilfe.\n\nAndile ist am 8. März 1991 in Durban geboren. Das ist eine große Stadt in Südafrika. Seit zwei Jahren wohnt er im Mühlenweg 14 in Lindental. Er arbeitet als Elektriker und läuft zweimal pro Woche nach der Arbeit im Park, immer fünf Kilometer. Zehn Kilometer sind für ihn noch zu viel, sagt er. Jeder Läufer bekommt beim Stadtlauf ein T-Shirt. Andile ist fast zwei Meter groß. Größe L ist ihm zu klein, er braucht XL.\n\nSchreiben Sie die fünf Informationen in das Formular.",
+   "formTitle": "Stadtlauf Lindental – Anmeldung",
+   "fields": [
+    {
+     "label": "Familienname",
+     "value": "Khumalo"
+    },
+    {
+     "label": "Vorname",
+     "value": "Andile"
+    },
+    {
+     "label": "Geburtsdatum",
+     "n": 31,
+     "answers": [
+      "8. März 1991",
+      "8.3.1991",
+      "8.03.1991",
+      "8. März 91",
+      "8.3.91",
+      "8.03.91",
+      "08. März 1991",
+      "08.3.1991",
+      "08.03.1991",
+      "08. März 91",
+      "08.3.91",
+      "08.03.91",
+      "am 8. März 1991",
+      "am 8.3.1991",
+      "am 8.03.1991",
+      "am 8. März 91",
+      "am 8.3.91",
+      "am 8.03.91",
+      "am 08. März 1991",
+      "am 08.3.1991",
+      "am 08.03.1991",
+      "am 08. März 91",
+      "am 08.3.91",
+      "am 08.03.91"
+     ],
+     "why": "Im Text steht: Andile ist am 8. März 1991 geboren."
+    },
+    {
+     "label": "Geburtsort",
+     "n": 32,
+     "answers": [
+      "Durban",
+      "in Durban",
+      "Durban, Südafrika",
+      "Durban in Südafrika",
+      "Durban (Südafrika)"
+     ],
+     "why": "Im Text steht: Er ist in Durban geboren."
+    },
+    {
+     "label": "Straße, Hausnummer",
+     "value": "Mühlenweg 14"
+    },
+    {
+     "label": "Wohnort",
+     "value": "Lindental"
+    },
+    {
+     "label": "Wie viele Kilometer möchten Sie laufen? (5, 10 oder 21)",
+     "n": 33,
+     "answers": [
+      "5",
+      "5 km",
+      "5 Kilometer",
+      "fünf",
+      "fünf Kilometer",
+      "fünf km",
+      "5km",
+      "5 Kilometern"
+     ],
+     "why": "Andile läuft immer fünf Kilometer. Zehn Kilometer sind für ihn noch zu viel."
+    },
+    {
+     "label": "Größe für das T-Shirt (S, M, L oder XL)",
+     "n": 34,
+     "answers": [
+      "XL",
+      "Größe XL",
+      "Gr. XL",
+      "X L"
+     ],
+     "why": "Größe L ist ihm zu klein. Er braucht XL."
+    },
+    {
+     "label": "Wie oft trainieren Sie pro Woche?",
+     "n": 35,
+     "answers": [
+      "zweimal",
+      "2-mal",
+      "2x",
+      "2 x",
+      "2",
+      "zwei",
+      "zwei Mal",
+      "2mal",
+      "zweimal pro Woche",
+      "2-mal pro Woche",
+      "2x pro Woche",
+      "2 x pro Woche",
+      "zwei Mal pro Woche",
+      "zweimal die Woche",
+      "2x die Woche",
+      "zweimal in der Woche",
+      "2-mal in der Woche"
+     ],
+     "why": "Im Text steht: Er läuft zweimal pro Woche nach der Arbeit im Park."
+    },
+    {
+     "label": "Unterschrift",
+     "value": "Andile Khumalo"
+    }
+   ]
+  },
+  {
+   "skill": "schreiben",
+   "nr": 2,
+   "title": "Schreiben, Teil 2",
+   "minutes": 17,
+   "points": 10,
+   "kind": "write",
+   "instruction": "Hier finden Sie vier Punkte. Wählen Sie drei Punkte aus. Schreiben Sie zu jedem dieser drei Punkte ein bis zwei Sätze, zusammen ungefähr 40 Wörter. Vergessen Sie die Anrede und den Gruß nicht.",
+   "task": "Sie waren am Wochenende bei Ihren Freunden Ines und Paul zu Besuch. Jetzt sind Sie wieder zu Hause. Schreiben Sie den beiden eine E-Mail.",
+   "points4": [
+    "Dank",
+    "Fahrt nach Hause",
+    "etwas vergessen",
+    "Einladung"
+   ],
+   "sample": "Liebe Ines, lieber Paul,\nvielen Dank für das schöne Wochenende bei euch! Das Essen war super. Leider habe ich meine blaue Jacke vergessen. Könntet ihr sie mir bitte schicken? Im Mai möchte ich euch gern zu mir nach Kiel einladen. Habt ihr Zeit?\nLiebe Grüße\nSoraya",
+   "tips": [
+    "Wählen Sie die drei Punkte, zu denen Ihnen sofort etwas einfällt. Der vierte Punkt gibt keine Extrapunkte.",
+    "Sie schreiben an zwei Freunde. Benutzen Sie „ihr“, „euch“ und „euer“, nicht „du“ oder „Sie“.",
+    "Zu „etwas vergessen“ können Sie schreiben: Was haben Sie vergessen? Was sollen Ihre Freunde tun?",
+    "Es gibt 3 Punkte für jedes Thema und 1 Punkt für Anrede und Gruß."
+   ]
+  },
+  {
+   "skill": "sprechen",
+   "nr": 1,
+   "title": "Sprechen, Teil 1: Sich vorstellen",
+   "minutes": 3,
+   "points": 3,
+   "kind": "speak",
+   "instruction": "In der echten Prüfung sprechen meistens zwei Personen zusammen. Es gibt keine Zeit zum Vorbereiten. In Teil 1 stellen Sie sich vor. Danach stellt Ihnen die Prüferin oder der Prüfer zwei Fragen.",
+   "task": "Stellen Sie sich bitte vor. Die Wörter auf der Karte helfen Ihnen.",
+   "cards": [
+    "Name?\nAlter?\nLand?\nWohnort?\nSprachen?\nBeruf?\nHobby?",
+    "Mögliche Fragen des Prüfers:\nSeit wann lernen Sie Deutsch?\nWas gefällt Ihnen an Ihrem Wohnort?"
+   ],
+   "sample": "Prüfer: Stellen Sie sich bitte vor.\nA: Guten Tag, ich heiße Thu Pham. Ich bin 29 Jahre alt und komme aus Vietnam. Seit zwei Jahren wohne ich mit meinem Mann in Rostock. Ich spreche Vietnamesisch, Englisch und Deutsch. Im Moment mache ich eine Ausbildung zur Köchin. In meiner Freizeit fotografiere ich gern.\nPrüfer: Vielen Dank. Seit wann lernen Sie Deutsch?\nA: Seit drei Jahren. Ich habe schon in Vietnam einen Kurs gemacht.\nPrüfer: Und was gefällt Ihnen an Rostock?\nA: Mir gefällt, dass das Meer so nah ist. Im Sommer sind wir oft am Strand.",
+   "tips": [
+    "Sagen Sie zu jedem Wort einen Satz. Sie dürfen auch noch mehr über sich erzählen.",
+    "Auf die Fragen antworten Sie am besten mit zwei Sätzen.",
+    "Sie haben die Frage nicht verstanden? Sagen Sie: „Können Sie das bitte wiederholen?“"
+   ]
+  },
+  {
+   "skill": "sprechen",
+   "nr": 2,
+   "title": "Sprechen, Teil 2: Ein Alltagsgespräch führen",
+   "minutes": 4,
+   "points": 6,
+   "kind": "speak",
+   "instruction": "Sie sprechen mit Ihrer Partnerin oder Ihrem Partner über ein Thema. Jede Person nimmt drei Karten und stellt damit drei Fragen. Die andere Person antwortet. Mit der Karte „…?“ dürfen Sie frei fragen.",
+   "task": "Thema: Einkaufen. Stellen Sie drei Fragen zu diesem Thema und antworten Sie auf drei Fragen.",
+   "cards": [
+    "Thema: Einkaufen\nWo …?",
+    "Thema: Einkaufen\nWann …?",
+    "Thema: Einkaufen\nWas …?",
+    "Thema: Einkaufen\nWie oft …?",
+    "Thema: Einkaufen\nMit wem …?",
+    "Thema: Einkaufen\n…?"
+   ],
+   "sample": "A: Wo kaufen Sie meistens Lebensmittel?\nB: Im Supermarkt in meiner Straße. Der ist nicht teuer, und ich kann zu Fuß gehen. Wie oft gehen Sie einkaufen?\nA: Zweimal pro Woche. Am Samstag kaufe ich viel ein und am Mittwoch nur Milch und Brot. Mit wem kaufen Sie gern Kleidung?\nB: Mit meiner Schwester, weil sie mir immer sagt, was gut aussieht. Wann gehen Sie auf den Markt?\nA: Nie, weil der Markt nur am Vormittag ist. Da arbeite ich. Kaufen Sie manchmal im Internet ein?\nB: Ja, aber nur Bücher und Dinge für mein Handy. Was haben Sie zuletzt gekauft?\nA: Einen neuen Koffer für den Urlaub.",
+   "tips": [
+    "Ihre Frage muss mit dem Wort auf der Karte anfangen und zum Thema „Einkaufen“ passen.",
+    "Antworten Sie mit ein bis zwei Sätzen und sagen Sie auch, warum.",
+    "Bei der Karte „…?“ ist eine Ja-Nein-Frage am einfachsten: „Kaufen Sie gern …?“"
+   ]
+  },
+  {
+   "skill": "sprechen",
+   "nr": 3,
+   "title": "Sprechen, Teil 3: Etwas aushandeln",
+   "minutes": 4,
+   "points": 6,
+   "kind": "speak",
+   "instruction": "Sie planen etwas zusammen. Jede Person hat eigene Ideen auf ihrer Karte und darf auch neue Ideen nennen. Sprechen Sie miteinander und finden Sie eine Lösung.",
+   "task": "Ihre Kollegin Yara arbeitet nur noch bis Freitag in Ihrer Firma. Sie möchten zusammen etwas für sie organisieren. Was machen Sie? Wann? Warum? Warum nicht? Finden Sie zwei passende Ideen.",
+   "cards": [
+    "Karte A\nzusammen ins Restaurant gehen\nBlumen kaufen\nein Lied singen\n?",
+    "Karte B\nim Büro frühstücken\nein Buch mit Fotos machen\nKino\n?"
+   ],
+   "sample": "A: Yara arbeitet am Freitag zum letzten Mal hier. Wollen wir mit allen ins Restaurant gehen?\nB: Die Idee ist gut, aber das ist für viele zu teuer. Wir könnten am Freitag alle zusammen im Büro frühstücken.\nA: Ja, das finde ich besser. Dann kann jeder etwas mitbringen. Wann fangen wir an?\nB: Um neun Uhr, da sind alle da. Und was schenken wir ihr?\nA: Ich möchte ihr Blumen kaufen.\nB: Blumen sind schön, aber sie sind schnell kaputt. Wie findest du ein Buch mit Fotos von uns allen?\nA: Super! Darüber freut sie sich bestimmt. Hast du denn Fotos?\nB: Ja, viele. Ich kann das Buch bis Donnerstag machen. Kannst du die anderen fragen, was sie zum Frühstück mitbringen?\nA: Ja, das mache ich heute noch. Also, am Freitag um neun frühstücken wir, und dann bekommt sie das Buch.\nB: Genau, so machen wir es!",
+   "tips": [
+    "Sagen Sie immer, warum Sie eine Idee gut oder nicht so gut finden.",
+    "Nützliche Sätze: „Wir könnten …“, „Wie findest du …?“, „Das finde ich besser, weil …“",
+    "Hören Sie zu und antworten Sie auf die Idee von der anderen Person, bevor Sie Ihre Idee nennen.",
+    "Am Ende wiederholen Sie kurz: Was machen Sie, wann, und wer macht was?"
+   ]
+  }
+ ]
+}
