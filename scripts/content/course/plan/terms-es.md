@@ -74,3 +74,16 @@ Neutral Latin American Spanish. Give the German term in brackets the first time 
 | durfte, durfte nicht (past) | me dejaron / me dejaban, no me permitían | pudo, no podía (= konnte) |
 | denn; weil | pues; porque | the two swapped |
 | Kita; Kindergarten | guardería; jardín de niños | |
+| Betonung, betont (stress) | el acento; "la parte fuerte", "va fuerte" | |
+| indirekte Frage; Adjektivendung | pregunta indirecta; terminación del adjetivo | |
+| Vokal, Konsonant, lang / kurz (vowel length) | vocal, consonante, larga / corta | |
+| Märchen "Es war einmal" | cuento; "Érase una vez" | |
+| Zeitsatz; Nebensatzwort (bevor, weil ...) | oración temporal; "palabra que une / abre la oración" | |
+| Plusquamperfekt | pluscuamperfecto (Plusquamperfekt); Zweck: "un paso más atrás" | |
+| Einbrecher, Täter, Zeuge, Opfer | ladrón (que entra en casa), autor / culpable, testigo, víctima; anzeigen = denunciar | |
+| nämlich; zwar …, aber | es que (after the verb in German); es verdad que …, pero / …, sí, pero | |
+| Sahne, Schlagsahne, Pilze, Karotte, Herd, Aprikose, Hackfleisch | crema, crema batida, hongos, zanahoria, estufa, albaricoque, carne molida | nata, fogón, chabacano |
+| zweiteilige Konnektoren (je … desto, weder … noch) | pares de palabras; "palabras en dos partes"; la pareja | |
+| Verein, Probetraining, Gegner | club (Verein), entrenamiento de prueba, rival | asociación deportiva |
+| Infinitiv mit zu; Modalverb; Bescheid geben | infinitivo con zu; verbo modal; avisar | |
+| lassen (+ Infinitiv); Kostenvoranschlag, Werkstatt, Reifen | mandar (a) hacer algo / hacer que alguien lo haga; presupuesto, taller, llantas | neumáticos |
