@@ -24,3 +24,6 @@ Other translators work at the same time. Put helper scripts and drafts only in y
 
 ## Homework (when the task says "homework")
 Files: `scripts/content/course/homework/<LEVEL>/<id>.json` (German text, options, tasks: don't change) and `<id>.en.json` (your source for the meaning). Write `<id>.<loc>.json` with exactly the same keys and the same number of entries: `instructions`, `q`, `why` for hoeren and lesen, `instructions` for schreiben and every other key the English file has. German quotes stay German, in the quotation marks of the English file („…“). Times and names stay. The points of the writing task stay on their own lines. Address the learner as in the lessons of your language. No question may reveal the answer. Check: `node scripts/content/course/plan/check-homework.mjs <LEVEL> --loc=<loc>` = 0 errors.
+
+## Floors
+If your country counts the ground floor as the first floor (Russian, Ukrainian, Chinese and others), convert the floor in the translation and explain the difference once in the note (a1-06).
