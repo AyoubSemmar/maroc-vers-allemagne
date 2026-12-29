@@ -67,3 +67,6 @@ Give the German term in brackets the first time a lesson uses it. After that onl
 | Umlaut (A2) | умлаут (Umlaut); при первом упоминании: две точки — умлаут | "с точками" |
 | richtig / falsch in reading tasks (A2) | Верно или неверно? | "Правильно или неправильно?" |
 | Liebe Grüße (translation of a letter) | Всего хорошего | "С приветом" |
+| a verb takes sein / haben / the dative | глагол требует sein / haben / дательного падежа | "берёт sein" |
+| person (= subject) in word-order rules | подлежащее | "лицо" ("потом лицо, потом глагол") |
+| the second part of the past form | причастие | "вторая часть формы прошедшего времени" |

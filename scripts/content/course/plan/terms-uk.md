@@ -72,3 +72,5 @@ Give the German term in brackets the first time a lesson uses it. After that onl
 - stress: "наголос падає на …", not "голос сильний"; an unstressed prefix is ненаголошений, not "слабкий".
 - Perfekt: "вживають із sein / haben", not "має sein".
 - Maschine (factory) = верстат, "машина" reads as a car. the same meaning: "означає те саме", not "каже те саме".
+- du solltest / Sie sollten = варто, слід, not "треба" (that is müssen). Past forms for both genders: "міг (могла)", "був (була)", "зберіг (зберегла)", never "міг(-ла)".
+- a verb or preposition "потребує" / "вживають із" / "після нього стоїть", never "бере auf / haben". Zug = потяг, not "поїзд". After "Скажіть:" and "Почніть із …:" the sentence starts with a capital letter.
