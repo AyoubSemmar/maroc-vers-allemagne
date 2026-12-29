@@ -79,7 +79,7 @@ Give the German term in brackets the first time a lesson uses it: कर्म �
 | duty rota (Dienstplan) | ड्यूटी चार्ट | not योजना |
 | reading task about one letter | X ने … को लिखा है | not "लिखता है" |
 | "says no" | जवाब है „Nein“ / ना कहना | not "मना करता है" (forbids) |
-| erst um zehn | दस बजे से पहले नहीं | not "दस बजे ही" |
+| erst um zehn | दस बजे से पहले नहीं | not "दस बजे ही" (that means "already at ten"); "तीसरी कोशिश में जाकर" for erst beim dritten Mal |
 | "a possible answer" | एक संभव जवाब | |
 
 ## New in B1 (append only, one line per term)
