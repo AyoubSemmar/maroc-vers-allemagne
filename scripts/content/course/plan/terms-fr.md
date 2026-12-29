@@ -1,0 +1,55 @@
+# French terms for the course (settled with the A1 lessons, use them in every level)
+
+Give the German term in brackets the first time a lesson uses it: l'accusatif (Akkusativ). Many readers are from Morocco and other African countries: French that is understood everywhere, no slang of France.
+
+| Idea | French | Not |
+|---|---|---|
+| noun, article, gender | le nom, l'article, le genre; in explanations: les mots en der / die / das | |
+| singular, plural | le singulier, le pluriel | |
+| nominative, accusative, dative | le nominatif, l'accusatif, le datif | |
+| subject, object | le sujet, le complément d'objet | COD, COI |
+| "needs a case / the plural" | helfen demande le datif; zwei demande le pluriel | |
+| infinitive | l'infinitif (first time: la forme du dictionnaire) | la forme de base |
+| stem, ending | le radical, la terminaison | la racine |
+| position in the sentence | en position 1, en position 2, à la fin | 2e position, deuxième position, place numéro 2 |
+| modal verb | le verbe de modalité (Modalverb) | verbe modal |
+| separable verb | le verbe en deux parties; first time also: verbe à particule séparable (trennbares Verb) | |
+| W-word | le mot en W; first time also: mot interrogatif | |
+| yes/no question | la question à réponse oui ou non | |
+| imperative | l'impératif (Imperativ), then: la demande | l'ordre |
+| polite form (Sie) | la forme de politesse | la forme polie |
+| past in A1 | le passé; compare with « le passé composé » only as French grammar | |
+| new from A2 (proposal, not in A1) | le parfait (Perfekt), le participe passé (Partizip II), le prétérit (Präteritum), l'auxiliaire, la subordonnée, la préposition, le possessif, le verbe réfléchi, le comparatif, le superlatif | l'imparfait for Präteritum |
+| take an exam, pass it | passer l'examen, réussir l'examen (bestehen) | passer for bestehen |
+| ankreuzen | cocher | |
+| richtig / falsch | vrai ou faux ?; a sentence is juste or correcte | Juste ou faux ? |
+| Hören, Lesen, Schreiben, Sprechen | compréhension orale, compréhension écrite, production écrite, production orale (l'oral); partie 1 / 2 / 3 | |
+| Antwortbogen, practice exam | la feuille de réponses, l'examen d'entraînement | |
+| take a course | suivre un cours | faire un cours |
+| Krankmeldung, Krankenkasse | l'arrêt de travail, la caisse d'assurance maladie | |
+| Chefin, Handy | la cheffe, le portable | la chef |
+
+## How things are written
+
+- Learner: vous. A translation follows the German: du = tu, ihr = vous (first time: « à des amis », « à plusieurs personnes »), Sie = vous.
+- Names: Frau Berger, Herr Keller in tasks, reasons, stories. Only when a person is spoken to in a translated sentence: Bonjour, madame Berger ! / monsieur Keller (small letter; capital only at the start of the sentence).
+- Quotation marks: „…“ around German, « … » around French words and sounds. „Am Freitag.“ but « elle est petite ».
+- Space before ? ! : ; » and after «: best a no-break space, so that the sign does not go to a new line. A1 is mixed.
+- Floors: Erdgeschoss = le rez-de-chaussée, erster Stock = le premier étage. Same counting as in French.
+- Times: 10 h 30, not 10.30. Cities: Cologne, Munich, Mayence, Trèves in translations.
+- Verb cards: infinitive (« prêter ; emprunter »), several meanings with ; and limits in brackets. Nouns without article. Reflexive: s'asseoir.
+- Women: Amina, Priya, Iryna, Sofia, Frau … (née, allée, contente). Men: Diego, Oleh, Jonas, Arjun, Reza.
+- Notes: only what is true for French, at most two of your own in a lesson.
+
+## The ten worst traps
+
+1. Tut Ihnen der Kopf weh? is not « Tu as mal à la tête ? » but « Vous avez mal à la tête ? ». The other way round too: Möchtest du …? = Tu veux … ?
+2. Mir ist schlecht: not « mal au cœur » (many understand heart pain) but « envie de vomir (la nausée) ».
+3. nicht müssen = ne pas être obligé de, ne pas avoir besoin de. nicht dürfen = ne pas avoir le droit de, il est interdit de. « Vous ne devez pas » means forbidden.
+4. bis Montag: not « avant lundi » but « d'ici lundi », « jusqu'à lundi ».
+5. Am Wochenende sind wir … geblieben (once): not « Le week-end » (every weekend) but « Ce week-end ».
+6. fragen: not « Amina demande à son père » but « Amina pose une question à son père ». A calque too: « Une personne demande zu » → « Avec une personne, on utilise zu ».
+7. wissen with a thing: not « Connaissez-vous le numéro ? » but « Savez-vous quel est le numéro ? ». kennen = connaître.
+8. Das ist …: not « Ceci est l'exercice un » but « Voici l'exercice un », « C'est … ».
+9. Husten, hängen, vermieten word for word: « J'ai une toux », « La lampe pend », « Mme Klein loue » (rents or lets?) → « Je tousse », « La lampe est accrochée », « Frau Klein met en location ».
+10. A comparison that is not true: « je sais bien cuisiner » does not show that French verbs stay together; use « je veux acheter une voiture ». Try every French example before you write the note.
