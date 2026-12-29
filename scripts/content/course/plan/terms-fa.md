@@ -74,6 +74,7 @@ Give the German term in brackets the first time a lesson uses it. After that use
 | einfach (ticket); Hinfahrt, Rückfahrt; Bahnsteig, Gleis; Störung; fällt aus; Stau; Baustelle; Umleitung; abbiegen (A2) | یک‌طرفه; مسیر رفت، مسیر برگشت; سکو; اختلال; لغو شده; ترافیک سنگین، راه‌بندان; محل ساخت‌وساز؛ (در راه) تعمیر جاده; مسیر جایگزین; پیچیدن | |
 | Zukunft werden + Infinitiv (A2) | شکل آینده با werden | |
 | exam: Partner; Prüfer; Übungsprüfung; Prüfungszentrum; Stichwort; Im Vordergrund / Hintergrund (A2) | طرف مقابل; ممتحن; امتحان آزمایشی; مرکز امتحان; کلمهٔ راهنما; جلوی تصویر / پس‌زمینه | |
+| Guten Abend; Gute Nacht (A2) | عصر بخیر; شب بخیر | شب بخیر for "Guten Abend" |
 | Wetterbericht; bewölkt; neblig; Gewitter; Sturm; glatt; mir ist kalt / frieren (A2) | گزارش هواشناسی; ابری; مه‌آلود; رعدوبرق; توفان; لغزنده، لیز; سردم است | |
 | soll / sollte (Ratschlag); mir ist schlecht; Erkältung; Grippe; Schnupfen; Hausarzt; Facharzt; Überweisung (Arzt); Untersuchung; Salbe; Notaufnahme; Berufsgenossenschaft (A2) | کسی گفته است / توصیه; حالت تهوع دارم; سرماخوردگی; آنفولانزا; آبریزش بینی; پزشک خانواده; پزشک متخصص; ارجاع به متخصص; معاینه; پماد; اورژانس; بیمهٔ حوادث کار | |
 
