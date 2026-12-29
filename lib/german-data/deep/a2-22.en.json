@@ -9,14 +9,14 @@
   "understand notices and house rules in the building"
  ],
  "dialogue": {
-  "scene": "Diego has read an ad and calls the landlord, Herr Keller. Listen first and answer the questions. Then read the call and write down all the numbers.",
+  "scene": "Luca has read an ad and calls the landlord, Herr Keller. Listen first and answer the questions. Then read the call and write down all the numbers.",
   "lines": [
    "Keller, hello.",
-   "Hello, Mr Keller. This is Diego Rojas. I’ve read your ad. Is the flat still available?",
+   "Hello, Mr Keller. This is Luca Marino. I’ve read your ad. Is the flat still available?",
    "Yes. How many people is it for?",
    "Just for me. I’m a trainee in a restaurant.",
    "Good. The flat is small, 38 square metres, but modern.",
-   "That suits me. How much is the rent?",
+   "That’s fine. How much is the rent?",
    "The rent without extra costs is 430 euros, and the extra costs are 110 euros.",
    "So 540 euros all together. And the deposit?",
    "Two months’ rent without extra costs, that’s 860 euros.",
@@ -26,7 +26,7 @@
   ],
   "checks": [
    [
-    "How much does Diego pay each month?",
+    "How much does Luca pay each month?",
     "430 + 110: “Also 540 Euro warm.”",
     "This is only the Kaltmiete. The Nebenkosten come on top.",
     "This is the deposit. He pays it once."
@@ -38,7 +38,7 @@
     "Herr Keller is the landlord."
    ],
    [
-    "When can Diego see the flat?",
+    "When can Luca see the flat?",
     "halb sechs = 17.30 Uhr.",
     "halb sechs is half an hour before six.",
     "halb sechs is half an hour before six, not before five."
@@ -92,7 +92,7 @@
   },
   {
    "title": "Cold rent, warm rent, deposit",
-   "text": "The **Kaltmiete** is the money for the flat alone. The **Nebenkosten** are extra costs, for example for water, rubbish and cleaning the stairs, and in many houses also for the heating. Both together are the **Warmmiete**. This is what you pay every month.\n\nBefore you say yes, ask what is included. **Strom** and internet you usually pay yourself. In some flats **Gas** is extra too.\n\nThe **Kaution** is money that the landlord keeps while you live there. By law it is at most **three** Kaltmieten, and you may pay it in three parts. If everything is in order when you move out, you get it back.\n\nOne question works for all sums: **Wie hoch ist …?** With Nebenkosten it is **Wie hoch sind …?**",
+   "text": "The **Kaltmiete** is the money for the flat alone. The **Nebenkosten** are extra costs, for example for water, rubbish and cleaning the stairs, and in many houses also for the heating. Both together are the **Warmmiete**. This is what you pay every month.\n\nBefore you say yes, ask what is included. **Strom** and internet you usually pay yourself. In some flats **Gas** is extra too.\n\nThe **Kaution** is money that the landlord keeps while you live there. By law it is at most **three** Kaltmieten, and you may pay it in three equal parts: the first when the rental starts, the other two with the next two rents. If everything is in order when you move out, you get it back.\n\nOne question works for all sums: **Wie hoch ist …?** With Nebenkosten it is **Wie hoch sind …?**",
    "head": [
     "word",
     "example",
@@ -201,7 +201,7 @@
   },
   {
    "title": "Contract, deposit, keys",
-   "text": "The safe order stands in the table: first read, then sign, then pay, then get the keys.\n\n**Never pay a deposit before you have seen the flat and signed the contract.** Some ads are false. The rent is very low, the “landlord” is abroad, and he promises to send the key when you have paid. Don’t send money, and stop answering.\n\nThe **Mietvertrag** is a contract between the **Mieter** (you) and the **Vermieter**. Take it home and read it in peace. Ask somebody to help you if you don’t understand it.\n\nWhen you get the keys, walk through the flat together. Write down every damage and take photos. Then nobody can say later that it was you.\n\nTo leave, you have to **kündigen**: in writing, with your signature, usually three months before.",
+   "text": "The safe order stands in the table: first read, then sign, then pay, then get the keys.\n\n**Never pay a deposit before you have seen the flat and signed the contract.** Some ads are false. The rent is very low, the “landlord” is abroad, and he promises to send the key when you have paid. Don’t send money, and stop answering.\n\nThe **Mietvertrag** is a contract between the **Mieter** (you) and the **Vermieter**. Take it home and read it in peace. Ask somebody to help you if you don’t understand it.\n\nWhen you get the keys, walk through the flat together. Write down every damage and take photos. Then nobody can say later that it was you.\n\nTo leave, you have to **kündigen**: in a letter with your signature, an e-mail is not enough. A tenant normally has three months’ notice. The letter must reach the landlord by the third working day of a month, then this month still counts.",
    "head": [
     "step",
     "what?",
@@ -241,7 +241,7 @@
   },
   {
    "title": "Something is broken: reporting damage",
-   "text": "Is the heating cold in winter? Tell the **Hausmeister** or the landlord at once. A phone call is quick, but also write a message with a photo and the date.\n\nSay three things and ask for help:\n\n1. **What** is the problem? Die Heizung funktioniert nicht.\n2. **Where?** Im Schlafzimmer, dritter Stock.\n3. **Since when?** Seit gestern Abend.\n4. Können Sie bitte einen Handwerker schicken?\n\n**funktioniert nicht**, **geht nicht** and **ist kaputt** mean almost the same. For water, electricity and gas people say **Es kommt kein Wasser**, **Es gibt keinen Strom**.\n\nIt smells of gas? Then this is an emergency. Open the windows, don’t touch any light switch, leave the house and call 112 from outside.",
+   "text": "Is the heating cold in winter? Tell the **Hausmeister** or the landlord at once. A phone call is quick, but also write a message with a photo and the date.\n\nSay three things and ask for help:\n\n1. **What** is the problem? Die Heizung funktioniert nicht.\n2. **Where?** Im Schlafzimmer, dritter Stock.\n3. **Since when?** Seit gestern Abend.\n4. Können Sie bitte einen Handwerker schicken?\n\n**funktioniert nicht**, **geht nicht** and **ist kaputt** mean almost the same. For water, electricity and gas people say **Es kommt kein Wasser**, **Es gibt keinen Strom**.\n\nIt smells of gas? Then this is an emergency. Open the windows, make no fire and don’t touch any light switch or doorbell. Leave the house and phone only from outside: 112 or the emergency number of the gas company.",
    "head": [
     "problem",
     "request"
@@ -283,7 +283,7 @@
   },
   {
    "title": "Die Heizung wird repariert: reading notices",
-   "text": "In the hall you see notices like this: **Die Heizung wird am Montag repariert.**\n\nThis sentence doesn’t say **who** does it. That isn’t important here. Important is **what happens** and **when**. Somebody will come on Monday and repair the heating.\n\nYou recognise the form by two parts:\n\n• **wird** (one thing) or **werden** (several things) in position 2\n• a form such as **repariert, geputzt, kontrolliert** at the end. You know it from the past with haben.\n\nCompare: Der Techniker **repariert** die Heizung. Now you know who does it.\n\nDon’t mix it up with werden + job: Diego **wird** Koch. There is no second verb.\n\nYou only need to **understand** this form at the moment. When you write, say it the other way: Ein Techniker repariert die Heizung.",
+   "text": "In the hall you see notices like this: **Die Heizung wird am Montag repariert.**\n\nThis sentence doesn’t say **who** does it. That isn’t important here. Important is **what happens** and **when**. Somebody will come on Monday and repair the heating.\n\nYou recognise the form by two parts:\n\n• **wird** (one thing) or **werden** (several things) in position 2\n• a form such as **repariert, geputzt, kontrolliert** at the end. You know it from the past with haben.\n\nCompare: Der Techniker **repariert** die Heizung. Now you know who does it.\n\nDon’t mix it up with werden + job: Luca **wird** Koch. There is no second verb.\n\nYou only need to **understand** this form at the moment. When you write, say it the other way: Ein Techniker repariert die Heizung.",
    "head": [
     "notice",
     "what happens"
@@ -294,7 +294,7 @@
      "Somebody repairs the heating on Monday.",
      "Somebody cleans the stairs every week.",
      "Somebody cleans the windows.",
-     "Somebody checks the electricity."
+     "Somebody repairs the lamp in the cellar."
     ]
    ],
    "examples": [
@@ -320,7 +320,7 @@
   },
   {
    "title": "House rules: quiet hours and rubbish",
-   "text": "The **Hausordnung** often hangs near the front door. These words help you:\n\n• **ist erlaubt**: you may do it\n• **ist verboten**: you must not do it\n• a verb at the end, without a person: Fahrräder in den Keller **stellen**. This is a request to everybody.\n\n**Quiet hours** are usually from 22 to 6 o’clock. In many houses it should also be quiet on Sundays and public holidays. During this time no loud music and no drilling. Is a neighbour too loud? First talk to him or her in a friendly way.\n\n**Rubbish** is separated. In most towns there are different bins for paper, for food waste (Bio), for packaging, and for the rest. The colours are not the same everywhere, so ask your neighbours. Glass goes into large containers in the street.",
+   "text": "The **Hausordnung** often hangs near the front door. These words help you:\n\n• **ist erlaubt**: you may do it\n• **ist verboten**: you must not do it\n• a verb at the end, without a person: Fahrräder in den Keller **stellen**. This is a request to everybody.\n\n**Quiet hours** are usually from 22 to 6 o’clock, in some houses until 7. On Sundays and public holidays it should be quiet all day. During this time no loud music and no drilling. Is a neighbour too loud? First talk to him or her in a friendly way.\n\n**Rubbish** is separated. In most towns there are different bins for paper, for food waste (Bio), for packaging, and for the rest. The colours are not the same everywhere, so ask your neighbours. Glass bottles and jars mostly go into large containers in the street.",
    "head": [
     "rule",
     "meaning"
@@ -374,7 +374,7 @@
      "It has only one room, and pets are not allowed."
     ],
     [
-     "Diego can pay 500 euros a month in total. He has no furniture for the kitchen. Which ad fits?",
+     "Luca can pay 500 euros a month in total. He has no furniture for the kitchen. Which ad fits?",
      "WM 480 € is the full price, and EBK is a fitted kitchen.",
      "520 + 130 = 650 euros. That is too much.",
      "640 + 140 = 780 euros. That is too much."

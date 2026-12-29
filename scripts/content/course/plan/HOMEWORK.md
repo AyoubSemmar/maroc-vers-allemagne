@@ -20,3 +20,8 @@ Two files per lesson in `scripts/content/course/homework/<LEVEL>/`: `<id>.json` 
 - People and life: adults from many countries, the course's people from BRIEF.md may appear, facts consistent with the lessons. No real brands, no real phone numbers. Life in Germany correct in 2027. No emojis, no clichés.
 - Task language neutral and simple, no comparison with English.
 Check with `node scripts/content/course/plan/check-homework.mjs <LEVEL> [<id> ...]`, then solve everything yourself once from the texts and read the German as a strict teacher.
+
+## Length per level
+- **A2:** listening 80 to 130 words (first four lessons 60 to 90), reading 90 to 140 words, 5 questions each. Writing: message of 20 to 30 or 30 to 45 words with three points. The kinds of text of the exams: announcement, radio, voice message, short report of a person; e-mail, ads, information board, notice of the house management, newspaper text in easy words, letter from an office.
+- **B1:** listening 130 to 200 words, reading 150 to 230 words, 6 questions each (also opinion and reason). Writing 60 to 90 words (personal mail, forum post, half-formal mail) with three or four points.
+- **Lessons from the review of A1:** check persons against BRIEF.md (nobody lives in two towns), prices and opening hours against the weekday in the question, no numbers or words before they are taught, no question that two options answer, the points of the writing task on their own lines in both files.
