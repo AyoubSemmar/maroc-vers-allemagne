@@ -11,13 +11,13 @@
  "dialogue": {
   "scene": "Priya perdió su bolsa. Va a la oficina de objetos perdidos. Primero escucha y responde las preguntas. Después lee el texto y busca palabras cortas como **meine** y **welche** que van solas, sin sustantivo.",
   "lines": [
-   "¡Buenos días! ¿En qué puedo ayudarle?",
+   "¡Buenos días! ¿En qué puedo ayudarla?",
    "¡Buenos días! Ayer perdí mi bolsa en el tranvía.",
    "¿Cómo es la bolsa?",
    "Es pequeña y negra. En la bolsa también había una billetera y una cámara.",
    "Aquí hay tres bolsas negras. ¿Alguna es suya?",
    "No, la mía es más pequeña.",
-   "Entonces tengo también esta. En la cámara dice “Arjun Nair”.",
+   "Entonces tengo también esta. En la cámara dice „Arjun Nair“.",
    "¡Sí, es la mía! Y esa es la cámara de Arjun. Él es mi esposo.",
    "¿Todavía está todo?",
    "La billetera está. Pero mis guantes desaparecieron. ¿Encontraron algunos?",
@@ -118,7 +118,7 @@
    ],
    "checks": [
     [
-     "Alguien pregunta: “Wem gehört der Schirm?” ¿Qué respuesta es correcta?",
+     "Alguien pregunta: „Wem gehört der Schirm?“ ¿Qué respuesta es correcta?",
      "Después de gehören la persona va en dativo: meinem Chef.",
      "mein Chef es la forma para el sujeto. Aquí necesitas el dativo.",
      "Después de gehören no va von."
@@ -234,7 +234,7 @@
    "checks": [
     [
      "¿Qué palabra corresponde?",
-     "En la oficina trabaja una persona: niemand.",
+     "En una oficina trabajan personas, por eso: niemand (nadie).",
      "nichts es para cosas.",
      "nirgends es para lugares."
     ],
@@ -268,7 +268,7 @@
   },
   {
    "title": "Perdí algo: describir una cosa",
-   "text": "En muchas ciudades hay un **Fundbüro**. La gente lleva ahí cosas que encontró en la calle, en un autobús o en un parque. Estas cosas se llaman **Fundsachen**.\n\nCuando pierdas algo, ve ahí o llama por teléfono. Las preguntas son casi siempre las mismas, así que puedes preparar tus respuestas en este orden:\n\n1. ¿Qué es? Ich habe **einen Rucksack** verloren. (acusativo)\n2. ¿Dónde y cuándo? **gestern Abend im Bus**\n3. ¿Cómo es? Color, tamaño, viejo o nuevo: Er ist **blau und ziemlich groß**.\n4. ¿Qué había dentro? **Im Rucksack waren** …\n5. ¿Tiene un nombre?\n\nLleva tu pasaporte o tu documento de identidad cuando vayas a recoger la cosa.\n\nSi nunca la encuentras, busca en un mercado de pulgas. Ahí puedes comprar cosas **gebrauchte** por poco dinero, o dos personas **tauschen** algo **aus**: Wir tauschen unsere Comics aus.",
+   "text": "En muchas ciudades hay un **Fundbüro**. La gente lleva ahí cosas que encontró en la calle, en un autobús o en un parque. Estas cosas se llaman **Fundsachen**.\n\nCuando pierdas algo, ve ahí o llama por teléfono. Las preguntas son casi siempre las mismas, así que puedes preparar tus respuestas en este orden:\n\n1. ¿Qué es? Ich habe **einen Rucksack** verloren. (acusativo)\n2. ¿Dónde y cuándo? **gestern Abend im Bus**\n3. ¿Cómo es? Color, tamaño, viejo o nuevo: Er ist **blau und ziemlich groß**.\n4. ¿Qué había dentro? **Im Rucksack waren** …\n5. ¿Tiene un nombre?\n\nLleva tu pasaporte o tu documento de identidad cuando vayas a recoger la cosa.\n\nSi nunca la encuentras, busca en un mercado de pulgas. Ahí puedes comprar cosas usadas (**gebrauchte** Sachen) por poco dinero, o dos personas **tauschen** algo **aus**: Wir tauschen unsere Comics aus.",
    "head": [
     "pregunta",
     "respuesta"
@@ -281,7 +281,7 @@
    ],
    "checks": [
     [
-     "El empleado pregunta: “Wie sieht die Jacke aus?” ¿Qué respuesta corresponde?",
+     "El empleado pregunta: „Wie sieht die Jacke aus?“ ¿Qué respuesta corresponde?",
      "Wie sieht … aus? pregunta por el color, el tamaño y la forma.",
      "Esto responde a Wem gehört die Jacke?",
      "Esto responde a Wo war die Jacke?"
@@ -309,7 +309,7 @@
      "¿Qué anuncio le sirve?",
      "La persona de B colecciona cómics, pasa a recogerlos y paga.",
      "El mercado de pulgas tiene ropa, vajilla y bicicletas. B es mucho mejor.",
-     "B le sirve: “Haben Sie welche im Keller?”"
+     "B le sirve: „Haben Sie welche im Keller?“"
     ],
     [
      "¿Qué anuncio le sirve?",
@@ -324,20 +324,20 @@
    "checks": [
     [
      "¿De quién es la olla grande?",
-     "Tim escribe: “das ist meiner”.",
+     "Tim escribe: „das ist meiner“.",
      "Lena solo pregunta de quién es.",
      "La olla de Diego es más pequeña."
     ],
     [
      "¿Qué tomó Lena?",
-     "“Da habe ich deine genommen”: deine = deine Milch.",
+     "„Da habe ich deine genommen“: deine = deine Milch.",
      "La olla todavía está en la cocina.",
      "El guante está en el cuarto de Tim."
     ],
     [
      "¿Correcto o incorrecto?",
      "El guante está en el cuarto de Tim y es de Diego.",
-     "Diego escribe “Mir!”: el guante es suyo."
+     "Diego escribe „Mir!“: el guante es suyo."
     ]
    ]
   }
@@ -512,7 +512,7 @@
    "Después de gehören el nombre va sin -s y sin von."
   ],
   [
-   "Dilo sin gehören. Empieza con “Das ist”.",
+   "Dilo sin gehören. Empieza con „Das ist“.",
    "Lukas termina en s: solo un apóstrofo. das Klavier von Lukas también es correcto."
   ],
   [
@@ -564,7 +564,7 @@
    "das Auto → ein eigenes Auto."
   ],
   [
-   "Ordena las palabras. Empieza con “Das ist”: Esta es la bicicleta de mi compañero de departamento.",
+   "Ordena las palabras. Empieza con „Das ist“: Esta es la bicicleta de mi compañero de departamento.",
    "Primero la cosa, luego von + el dueño en dativo."
   ],
   [
@@ -588,7 +588,7 @@
    "Después de mit dem el adjetivo lleva -en."
   ],
   [
-   "Ordena las palabras. Empieza con “Ich bin”: Estoy enojado porque mi celular desapareció.",
+   "Ordena las palabras. Empieza con „Ich bin“: Estoy enojado porque mi celular desapareció.",
    "Después de weil el verbo va al final: verschwunden ist."
   ],
   [
