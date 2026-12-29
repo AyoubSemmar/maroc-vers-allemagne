@@ -1,0 +1,730 @@
+{
+ "title": "Surat dari kantor pemerintah: keputusan, tenggat, keberatan — Post vom Amt: Bescheid, Frist, Widerspruch",
+ "intro": "Surat dari kantor pemerintah sering tampak sulit: kata-kata panjang, kalimat pasif, dan tenggat waktu di suatu tempat di tengah. Tetapi sebagian besar surat ini hanya mengatakan empat hal: siapa yang menulis, apa yang mereka minta dari Anda, sampai kapan, dan apa yang terjadi kalau Anda tidak menjawab. Dalam pelajaran ini Anda belajar menemukan empat hal itu dengan cepat, menjawab secara tertulis, dan bertanya di loket sampai benar-benar mengerti. Pelajaran ini mengajarkan bahasanya. Ini bukan nasihat hukum.",
+ "goals": [
+  "menemukan pengirim, tugas, tenggat, dan akibatnya dalam surat resmi",
+  "mengubah kalimat kantor seperti **Die Unterlagen sind einzureichen** menjadi bahasa Jerman biasa",
+  "menjelaskan kasus yang rumit di loket dan meminta penjelasan yang sederhana",
+  "meminta tambahan waktu dan konfirmasi tertulis",
+  "menulis pesan resmi dengan empat poin, seperti dalam ujian DTZ"
+ ],
+ "dialogue": {
+  "scene": "Priya ingin memperpanjang izin tinggalnya, tetapi satu dokumen kurang. Bu Arslan bekerja di kantor urusan orang asing. Dengarkan dulu dan jawab pertanyaannya. Lalu baca teksnya dan tandai kalimat-kalimat yang dipakai Priya untuk bertanya balik.",
+  "lines": [
+   "Selamat pagi, Bu Nair. Apa yang bisa saya bantu?",
+   "Selamat pagi! Izin tinggal saya hanya berlaku sampai 20 Agustus, dan saya ingin memperpanjangnya.",
+   "Bagus Anda datang sedini ini. Apakah Anda membawa formulir dan paspor yang masih berlaku?",
+   "Formulirnya ya. Tetapi kasus saya agak rumit: paspor saya sebentar lagi tidak berlaku, dan yang baru datang delapan minggu lagi.",
+   "Apakah Anda punya tanda terima dari konsulat?",
+   "Ya, ini surat konfirmasinya. Apakah itu cukup?",
+   "Untuk hari ini cukup. Paspor barunya serahkan belakangan. Sampai saat itu Anda akan mendapat „Fiktionsbescheinigung“ dari kami.",
+   "Maaf, saya tidak kenal kata itu. Bisakah Anda menjelaskannya dengan cara yang lebih sederhana?",
+   "Tentu. Itu surat yang mengatakan: izin tinggal lama Anda tetap berlaku sampai kami memutuskan.",
+   "Terima kasih, sekarang sudah jelas. Dan bisakah Anda menuliskan untuk saya apa saja yang masih kurang?"
+  ],
+  "checks": [
+   [
+    "Mengapa kasus Priya rumit?",
+    "Paspornya segera habis, dan yang baru datang baru delapan minggu lagi.",
+    "Ia membawa formulirnya: „Das Formular ja.“",
+    "Bu Arslan senang ia datang sedini ini."
+   ],
+   [
+    "Apa yang Priya dapatkan hari ini?",
+    "Itu penjelasan sederhana yang diberikan Bu Arslan.",
+    "Paspor barunya belum jadi. Konfirmasinya berasal dari konsulat.",
+    "Kantor belum memutuskan, jadi hari ini belum ada izin baru."
+   ],
+   [
+    "Apa yang dilakukan Priya ketika tidak mengerti suatu kata?",
+    "„Könnten Sie mir das bitte einfacher erklären?“",
+    "Ia mengatakan terus terang bahwa ia tidak kenal kata itu.",
+    "Ia tetap di loket dan bertanya balik."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Siapa mengurus apa?",
+   "text": "Pertanyaan pertama selalu: **kantor mana yang berwenang?** Namanya tidak sama di setiap kota. Bürgeramt bisa juga disebut Bürgerbüro atau Einwohnermeldeamt, dan Ausländerbehörde kadang merupakan bagian dari Landratsamt. Jadi cari **tugasnya**, bukan hanya namanya.\n\nDua kantor sering tertukar:\n\n• **die Agentur für Arbeit**: di sana Anda mendaftar sebagai penganggur dan mendapat saran tentang pekerjaan dan pelatihan. Kalau Anda sudah cukup lama bekerja dan membayar asuransi, uang untuk masa ini juga berasal dari sana.\n• **das Jobcenter**: membantu orang yang tidak punya cukup uang untuk hidup, juga kalau mereka sudah punya pekerjaan kecil.\n\nDi Jerman, **das Konsulat** dan **die Botschaft** bukan kantor Jerman. Masing-masing milik negara lain. Anda pergi ke kantor negara asal Anda untuk urusan paspor, dan kadang untuk akta kelahiran (**die Geburtsurkunde**).\n\nKalau Anda di tempat yang salah, tanyakan: **Wer ist dafür zuständig?**",
+   "head": [
+    "kantor",
+    "urusan di sana",
+    "dalam bahasa Indonesia"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "mendaftarkan alamat, mengambil kartu identitas",
+     "memperpanjang izin tinggal",
+     "mendaftar sebagai penganggur",
+     "mengajukan tunjangan biaya hidup",
+     "mengajukan tunjangan anak",
+     "menikah, memperoleh akta kelahiran",
+     "mengajukan paspor baru"
+    ]
+   ],
+   "examples": [
+    "Sesudah lahir, anak itu memerlukan akta kelahiran dari kantor catatan sipil.",
+    "Saya punya janji temu di Jobcenter karena upah saya tidak cukup.",
+    "Untuk pertanyaan ini, bagian administrasi di balai kota yang berwenang."
+   ],
+   "checks": [
+    [
+     "Di mana Samuel harus mendaftar?",
+     "sich arbeitslos melden: dilakukan di Agentur für Arbeit.",
+     "Familienkasse membayar tunjangan anak.",
+     "Standesamt untuk kelahiran, pernikahan, dan kematian."
+    ],
+    [
+     "Dengarkan. Di mana pria ini?",
+     "Di Jerman orang menikah di Standesamt, dan di sana menanyakan dokumen apa yang diperlukan.",
+     "Familienkasse datang belakangan, kalau sudah ada anak.",
+     "Kantor ini mengurus izin tinggal. Ia tidak menikahkan orang."
+    ],
+    [
+     "Kata mana yang cocok?",
+     "der Wohnsitz = tempat Anda tinggal secara resmi.",
+     "der Stempel adalah cap yang diberikan kantor pada dokumen.",
+     "der Beleg adalah dokumen yang membuktikan sesuatu, misalnya bahwa Anda sudah membayar."
+    ]
+   ]
+  },
+  {
+   "title": "Membaca surat resmi: empat pertanyaan",
+   "text": "Ambil pulpen dan baca suratnya hanya untuk empat pertanyaan ini:\n\n1. **Siapa** yang menulis? Lihat bagian atas. Di sana juga ada **Aktenzeichen**, nomor kasus Anda. Anda memerlukannya di setiap jawaban.\n2. **Apa** yang mereka inginkan? Garisi kata kerjanya: einreichen, vorlegen, angeben, mitbringen.\n3. **Sampai kapan?** Garisi tanggalnya.\n4. **Apa yang terjadi kalau tidak?** Cari wenn, falls, sonst, atau **andernfalls** (= kalau tidak).\n\nKantor suka kata benda pendek dan bentuk pasif. Ubahlah menjadi kalimat biasa dengan **ich** atau **Sie**.\n\nSatu bentuk baru, dan Anda hanya perlu **memahaminya**: **sein + zu + kata kerja**. Die Unterlagen **sind** bis zum 5. Mai **einzureichen** = Anda **harus** menyerahkannya. Kelihatannya tidak berbahaya, tetapi itu perintah. Pada kata kerja dua bagian, zu berada di tengah: vor**zu**legen, aus**zu**füllen. Kadang bentuk yang sama berarti sesuatu mungkin dilakukan: Das Amt **ist** gut **zu erreichen**. Dalam surat dengan tenggat, artinya hampir selalu harus.",
+   "head": [
+    "dalam surat",
+    "dalam bahasa Jerman biasa"
+   ],
+   "examples": [
+    "Formulir harus diisi lengkap.",
+    "Di sini tidak tertulis apa yang terjadi kalau tenggatnya terlewat.",
+    "Sesudah semua dokumen diterima (der Eingang = di sini: kedatangan), Anda akan mendapat surat keputusan."
+   ],
+   "checks": [
+    [
+     "Apa arti kalimat ini?",
+     "ist … zu + kata kerja = harus dilakukan.",
+     "Untuk itu kalimatnya: ist unterschrieben worden. zu menunjukkan bahwa masih harus dilakukan.",
+     "Formulir menyatakan apa yang perlu, bukan apa yang diinginkan orang."
+    ],
+    [
+     "Apa yang diinginkan kantor itu?",
+     "die Angabe berasal dari angeben: Anda memberikan atau menuliskan informasi.",
+     "Mereka ingin nomornya, bukan telepon.",
+     "Kalau sudah punya, mereka tidak akan memintanya."
+    ],
+    [
+     "Apa yang terjadi sesudah 14 Juni kalau Anda tidak mengirim apa pun? (**nach Aktenlage** = hanya berdasarkan dokumen yang sudah ada)",
+     "Mereka hanya memakai yang sudah ada. Sering itu merugikan Anda.",
+     "Kalimat itu tidak mengatakan apa-apa tentang tambahan waktu.",
+     "Tidak ada yang otomatis menguntungkan Anda. Kantor melihat dokumen yang mereka punya."
+    ]
+   ]
+  },
+  {
+   "title": "Mengajukan permohonan dan mengirim dokumen",
+   "text": "Mengajukan sesuatu hampir selalu terdiri dari empat langkah yang sama:\n\n1. **Isi formulirnya.** Di bagian atas ada **Personalien**: nama, tanggal lahir, alamat. Menulis sesuatu di formulir adalah **eintragen**: Tragen Sie hier Ihren Namen ein. Kalau suatu pertanyaan tidak menyangkut Anda, tulis **entfällt** atau beri garis, supaya mereka melihat bahwa Anda tidak melupakannya.\n2. **Lampirkan bukti.** **Nachweis** atau **Beleg** menunjukkan bahwa keterangan Anda benar. Buat daftar (**die Liste**) dan centang yang sudah ada. Kirim salinan. Simpan yang asli, dan tunjukkan hanya kalau kantor memintanya.\n3. **Simpan salinan** dari semuanya, juga formulirnya, beserta tanggal. Satu map (**der Ordner**) untuk semua kantor sudah cukup.\n4. **Tanda tangani.** Tanpa tanda tangan banyak permohonan tidak sah.\n\nAda dokumen yang kurang? Jangan menunggu sampai semuanya lengkap. Kalau menunggu, Anda bisa melewatkan tenggat. Kirim yang sudah ada, katakan **apa yang kurang**, **mengapa**, dan **kapan akan dikirim**. Kata kerjanya **nachreichen** = menyerahkan belakangan.\n\n**Anbei** artinya „bersama surat ini“. Dalam surel Anda juga bisa menulis: Im Anhang finden Sie …",
+   "head": [
+    "yang ingin Anda lakukan",
+    "yang Anda tulis"
+   ],
+   "tableCells": [
+    [
+     "mengatakan apa yang Anda kirim",
+     "mengatakan apa yang kurang",
+     "mengatakan kapan akan datang",
+     "menawarkan informasi lebih lanjut",
+     "meminta konfirmasi"
+    ],
+    null
+   ],
+   "examples": [
+    "Saya melampirkan dua tanda terima pada permohonan.",
+    "Data pribadi saya tidak berubah, hanya alamatnya.",
+    "Dokumen itu masih harus diterjemahkan."
+   ],
+   "checks": [
+    [
+     "Apa yang paling baik?",
+     "Kantor melihat bahwa Anda bertindak tepat waktu, dan tahu kapan sisanya datang.",
+     "Kalau begitu Anda melewatkan tenggat untuk keempatnya.",
+     "Katakan terus terang. Kalau tidak, kantor mengira Anda melupakannya."
+    ],
+    [
+     "Kata kerja mana yang cocok?",
+     "nachreichen = menyerahkan belakangan.",
+     "nachgeben adalah kata kerja lain: berhenti melawan dan menerima kemauan orang lain.",
+     "nachschreiben berarti mengikuti tes belakangan."
+    ],
+    [
+     "Anda ingin konfirmasi. Kalimat mana yang benar?",
+     "dass, dan haben paling akhir.",
+     "Dalam bagian dengan dass, haben harus ke akhir.",
+     "haben paling akhir, tetapi bekommen harus tepat sebelumnya."
+    ]
+   ]
+  },
+  {
+   "title": "Di loket: menjelaskan dan bertanya balik",
+   "text": "Petugas di loket memakai kata-kata panjang, karena mereka mengucapkannya lima puluh kali sehari. Anda berhak bertanya sampai jelas. Banyak orang hanya mengangguk, lalu di rumah tidak tahu harus berbuat apa. Lebih baik memakai rencana kecil ini:\n\n1. **Katakan dalam satu kalimat mengapa Anda datang:** Es geht um meinen Antrag vom 3. Mai.\n2. **Jelaskan yang khusus:** Mein Fall ist etwas kompliziert: …\n3. **Bertanya balik dengan pertanyaan tidak langsung.** Terdengar sopan, dan kata kerja ke akhir: Ich möchte wissen, **ob** das **ausreicht**.\n4. **Ulangi dengan kata-kata Anda sendiri:** Habe ich Sie richtig verstanden, dass …?\n5. **Minta secara tertulis:** Können Sie mir das bitte schriftlich geben?\n\nBahasa resminya bahasa Jerman. Sebagian kantor menyediakan juru bahasa (**der Dolmetscher**, **die Dolmetscherin**), banyak yang tidak. Tanyakan saat membuat janji temu. (**der Übersetzer** menerjemahkan dokumen, der Dolmetscher menerjemahkan ucapan.) Anda juga boleh membawa seseorang.\n\nKalau orang lain pergi **menggantikan** Anda, biasanya ia memerlukan **eine Vollmacht**: surat dengan kedua nama, tugasnya, tanggalnya, dan tanda tangan **Anda**.",
+   "head": [
+    "yang ingin Anda lakukan",
+    "yang Anda katakan"
+   ],
+   "tableCells": [
+    [
+     "mengatakan mengapa Anda datang",
+     "meminta penjelasan yang sederhana",
+     "memeriksa apakah Anda sudah mengerti",
+     "meminta juru bahasa",
+     "bertanya apakah boleh membawa seseorang",
+     "mendapatkannya secara tertulis"
+    ],
+    null
+   ],
+   "examples": [
+    "Dengan ini saya memberi kuasa kepada saudara saya, Karim Naji, untuk mengambil kartu identitas saya.",
+    "Saya tidak tahu apakah saya memenuhi semua syaratnya.",
+    "Bisakah Anda mencari tahu mengapa berkas saya tidak ada?"
+   ],
+   "checks": [
+    [
+     "Anda ingin tahu berapa lama prosesnya. Pertanyaan mana yang benar?",
+     "Pertanyaan tidak langsung: kata kerja ke akhir.",
+     "Kata kerja harus ke akhir sesudah Können Sie mir sagen.",
+     "ob hanya untuk pertanyaan ya/tidak. Di sini Anda bertanya dengan wie lange."
+    ],
+    [
+     "Dengarkan pesannya. Mana yang benar?",
+     "Dengan surat kuasa ia boleh mengambilnya.",
+     "Ia boleh melakukannya, tetapi hanya dengan surat itu.",
+     "Seseorang harus mengambilnya mulai hari Senin."
+    ],
+    [
+     "Apa yang Anda katakan?",
+     "Anda mengulangi apa yang Anda pahami, dan orang lain bisa memperbaikinya.",
+     "Kalau begitu Anda pulang tanpa tahu apa yang harus dilakukan.",
+     "Itu teguran. Mintalah bantuan: Könnten Sie bitte etwas langsamer sprechen?"
+    ]
+   ]
+  },
+  {
+   "title": "Tenggat: sebelum terlambat",
+   "text": "**die Frist** adalah jangka waktu yang Anda punya. **der Termin** adalah waktu tertentu dengan tanggal dan jam. Kalau Anda melewatkan Frist, Anda bisa kehilangan uang atau hak.\n\n**bis zum 14. Juni** berarti: pada tanggal 14 Juni jawaban Anda harus **sudah sampai**. Tidak cukup mengirimnya lewat pos pada hari itu.\n\nAnda perlu waktu lebih? Tulislah **sebelum** tenggatnya berakhir:\n\n1. Ich bitte **um** eine Verlängerung der Frist **bis zum** …\n2. alasannya dalam satu kalimat\n3. Bitte bestätigen Sie mir die neue Frist **schriftlich**.\n\nKantor boleh menyetujui, tetapi tidak wajib. Selama Anda belum mendapat konfirmasi, tanggal lama yang berlaku.\n\n**Izin tinggal** mirip. Ajukan perpanjangan **sebelum** yang lama habis. Biasanya izin itu tetap berlaku sampai kantor memutuskan, dan Anda mendapat surat yang menyatakannya, die **sogenannte** (= yang disebut) Fiktionsbescheinigung dari dialog tadi. Ini tidak berlaku untuk visa jangka pendek. Kalau Anda mengajukan terlambat, perlindungan ini bisa tidak ada. Di sebagian kantor antreannya panjang, jadi mintalah janji temu beberapa bulan sebelumnya.",
+   "head": [
+    "kalimat",
+    "artinya"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Tenggatnya berakhir tanggal 14 Juni.",
+     "Saya mohon perpanjangan tenggat sampai 28 Juni.",
+     "Alasannya, pemilik rumah sewa saya masih berlibur.",
+     "Mohon konfirmasikan tenggat baru kepada saya secara tertulis."
+    ]
+   ],
+   "examples": [
+    "Walaupun saya menulis tepat waktu, belum ada jawaban.",
+    "Visa saya masih berlaku berapa lama?",
+    "Dalam kasus pengecualian, tenggatnya bisa diperpanjang."
+   ],
+   "checks": [
+    [
+     "Apa artinya ini?",
+     "bis zum = paling lambat pada hari ini harus sudah sampai.",
+     "Kalau begitu sampainya 10 April atau lebih lambat. Itu terlambat.",
+     "bis adalah akhir jangka waktu, bukan awalnya."
+    ],
+    [
+     "Kata depan mana yang cocok?",
+     "bitten um + akusatif.",
+     "bitten punya pasangan tetap um. für dipakai dengan danken: Ich danke Ihnen für die Hilfe.",
+     "nach dipakai dengan fragen: Ich frage nach dem Termin."
+    ],
+    [
+     "Apa ide yang baik?",
+     "Permohonannya sudah masuk sebelum izin lama habis.",
+     "Pada hari terakhir Anda bahkan mungkin tidak bisa masuk tanpa janji temu.",
+     "Anda harus bertindak sendiri. Anda tidak bisa bergantung pada surat dari kantor."
+    ]
+   ]
+  },
+  {
+   "title": "„Tidak“ belum tentu akhir segalanya",
+   "text": "**der Bescheid** adalah keputusan resmi secara tertulis. (Jangan tertukar dengan **jemandem Bescheid sagen** = memberi kabar kepada seseorang: Sag mir bitte Bescheid!) Isinya bisa ya: Ihr Antrag wurde **genehmigt**, atau **bewilligt**, kata yang dipakai kantor terutama untuk uang. Bisa juga tidak: Ihr Antrag wurde **abgelehnt**.\n\nBaca halaman terakhir. Di sana kantor wajib memberi tahu apa yang bisa Anda lakukan terhadap keputusan itu, **di mana** dan **sampai kapan**. Sering itu **der Widerspruch**, dan sering Anda punya **satu bulan** sesudah keputusan diterima. Sebagian surat menyebut cara lain, misalnya Einspruch atau Klage. Jadi ikuti apa yang tertulis di surat **Anda**. Surat lewat pos biasanya dianggap sampai empat hari sesudah dikirim, jadi catat juga tanggal pada surat.\n\nYang diperlukan Widerspruch:\n\n1. tanggal dan nomor keputusan\n2. kalimat: **Gegen den Bescheid vom … lege ich Widerspruch ein.**\n3. tanda tangan Anda di kertas. Surel biasa umumnya tidak cukup.\n\nAlasannya boleh menyusul: **Die Begründung reiche ich nach.** Kirim sebagai Einschreiben, atau serahkan langsung dan minta cap pada salinan Anda. Kantor tidak bisa begitu saja memperpanjang jangka satu bulan ini.\n\nCari nasihat sejak dini. **Die Migrationsberatung** untuk orang dewasa gratis, begitu juga **Jugendmigrationsdienst** untuk orang di bawah 27 tahun.",
+   "head": [
+    "yang ingin Anda lakukan",
+    "yang Anda tulis"
+   ],
+   "tableCells": [
+    [
+     "mengajukan keberatan atas keputusan",
+     "mengatakan alasan menyusul",
+     "mengatakan Anda tidak setuju",
+     "meminta pemeriksaan ulang",
+     "mendapat bukti"
+    ],
+    null
+   ],
+   "examples": [
+    "Permohonan Anda disetujui. Keputusan itu berlaku dua tahun.",
+    "Ia (perempuan) tidak berhak atas uang ini karena penghasilannya terlalu besar.",
+    "Sebelum menandatangani sesuatu, saya pergi ke pusat konsultasi."
+   ],
+   "checks": [
+    [
+     "Apa yang dikatakan kantor itu?",
+     "dem Antrag nicht entsprechen adalah cara sopan untuk ablehnen.",
+     "leider dan nicht menunjukkan bahwa jawabannya tidak.",
+     "Ini sudah keputusannya."
+    ],
+    [
+     "Kata kerja mana yang cocok?",
+     "Ungkapan tetapnya Widerspruch einlegen.",
+     "eingeben berarti mengetikkan sesuatu ke komputer atau mesin.",
+     "Orang mengatakan einen Antrag stellen, tetapi tidak Widerspruch einstellen. einstellen berarti mempekerjakan seseorang, atau menghentikan sesuatu."
+    ],
+    [
+     "Mengapa pria itu melakukannya seperti ini?",
+     "Keberatan harus sampai tepat waktu. Alasannya boleh menyusul.",
+     "Kalau begitu ia tidak akan mengajukan keberatan.",
+     "Ia punya alasan, tetapi perlu waktu lebih untuk menuliskannya."
+    ]
+   ]
+  },
+  {
+   "title": "Kata panjang, nama, dan nomor di telepon",
+   "text": "**Kata kantor yang panjang** tidak sulit diucapkan kalau dipecah menjadi bagian-bagian. Ucapkan satu bagian, lalu dua, lalu semuanya. Hanya satu bagian yang ditekan, biasanya yang pertama: der **AUF**enthaltstitel, die **MEL**debescheinigung. Tetapi ge- dan be- tidak pernah ditekan: die Ge**BURTS**urkunde. -s- penghubung yang pendek diucapkan cepat.\n\n**Mengeja.** Di telepon banyak huruf terdengar mirip: b dan p, m dan n, d dan t. Karena itu orang menambahkan sebuah kata: **N wie Nordpol, A wie Anton, I wie Ida, R wie Richard**. Ada daftar resmi, tetapi kata apa pun yang dikenal semua orang boleh dipakai.\n\n**Nomor.** Ucapkan satu per satu atau berpasangan, pelan-pelan. Banyak orang mengatakan **zwo** untuk zwei di telepon, karena zwei dan drei terdengar sangat mirip. Untuk tanda dalam nomor berkas, orang mengatakan:\n\n• **/** = Schrägstrich\n• **-** = Strich atau Bindestrich\n\nSelalu ulangi yang Anda dengar: **Ich wiederhole: 47 Schrägstrich 209.** Kalau tidak yakin, tanyakan: **Fünfzehn oder fünfzig?**",
+   "head": [
+    "kata",
+    "per bagian"
+   ],
+   "examples": [
+    "Nama saya Nair: N seperti Nordpol, A seperti Anton, I seperti Ida, R seperti Richard.",
+    "Nomor berkasnya 318 strip 507.",
+    "Bisakah Anda menyebut nomornya sekali lagi dengan pelan?"
+   ],
+   "checks": [
+    [
+     "Dengarkan. Nomor mana yang Anda dengar?",
+     "zwo adalah bentuk yang jelas dari zwei.",
+     "drei akan terdengar berbeda. zwo selalu 2.",
+     "Angka pertama empat, lalu tujuh."
+    ],
+    [
+     "Dengarkan. Apa namanya?",
+     "B wie Berta, dan M wie Martha di akhir.",
+     "P akan menjadi: P wie Paula.",
+     "N akan menjadi: N wie Nordpol."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Daniel Costa mengajukan bantuan di Jobcenter. Baca surat itu dengan empat pertanyaan: siapa, apa, sampai kapan, kalau tidak apa? Lalu jawab. Pertanyaannya menanyakan arti, bukan kata-kata yang sama. **zum Teil** = sebagian, **Im Auftrag** = orang ini menandatangani atas nama kantor.",
+   "checks": [
+    [
+     "Mengapa kantor itu menulis kepada Daniel?",
+     "„… reichen Ihre Angaben jedoch noch nicht aus.“",
+     "Penolakan baru mungkin belakangan, kalau ia tidak menjawab.",
+     "Kontrak sewa hanya salah satu dari beberapa dokumen, dan surat itu tidak menjanjikan apa pun."
+    ],
+    [
+     "Apa yang harus ia kirim?",
+     "Tanpa dokumen asli, dan nomor berkas pada setiap salinan.",
+     "Ia tidak akan mendapatkannya kembali.",
+     "Ia juga bisa mengunggahnya atau mengirimnya lewat pos."
+    ],
+    [
+     "Apa yang Daniel lupa isi di formulir?",
+     "„… seit wann Ihre Schwester bei Ihnen wohnt.“",
+     "Surat itu tidak menanyakan namanya.",
+     "Surat itu meminta gaji Daniel, bukan gaji kakaknya."
+    ],
+    [
+     "Apa yang harus ia lakukan?",
+     "Kalau ia menulis tepat waktu, tenggatnya bisa diperpanjang.",
+     "Permohonan lama masih berjalan.",
+     "Tanpa kabar sebelum 21 Mei, permohonannya bisa ditolak."
+    ]
+   ]
+  },
+  {
+   "task": "Teks ini ada di halaman terakhir sebuah keputusan. Apakah kalimat-kalimatnya benar atau salah?",
+   "checks": [
+    [
+     "Benar atau salah?",
+     "Seseorang di Jobcenter bisa menuliskannya untuk Anda.",
+     "Anda bisa datang ke sana dan memintanya dituliskan: aufschreiben lassen."
+    ],
+    [
+     "Benar atau salah?",
+     "„… nachdem Sie ihn bekommen haben.“",
+     "Teks itu menghitung sejak hari Anda menerima surat."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "bitten um + akusatif. für dipakai dengan danken.",
+  "Dalam pertanyaan tidak langsung, kata kerja ke akhir.",
+  "Pertanyaan ya/tidak memakai ob, bukan wenn.",
+  "Permohonan itu tidak melakukan apa-apa sendiri. Kantor yang melakukannya, jadi Anda memerlukan pasif.",
+  "der Anspruch punya pasangan tetap auf + akusatif.",
+  "um … zu: kata kerja dengan zu berada paling akhir.",
+  "Pasif: wird + partisip II. Sebelum tanggal dengan hari dipakai bis zum."
+ ],
+ "cloze": {
+  "task": "Daniel menjawab Jobcenter. Pilih kata yang benar untuk setiap bagian kosong. Dalam bagian 5 ujian membaca DTZ Anda juga mendapat surat resmi dengan celah dan tiga kata untuk setiap celah.",
+  "why": [
+   "der Brief, in + datif (di mana tertulis?): in dem.",
+   "Salinan siapa? Genitif: des Mietvertrags → meines Mietvertrags.",
+   "Itu alasannya, dan kata kerja ada di akhir: da. Sesudah deshalb kata kerja langsung muncul, dan damit menyatakan tujuan.",
+   "Mulai bulan Februari dan masih berlaku: seit + datif.",
+   "vergessen + zu. Pada kata kerja dua bagian angeben, zu berada di tengah.",
+   "bitten um + akusatif.",
+   "Ia belum tahu jawabannya: ya atau tidak? Jadi ob."
+  ]
+ },
+ "produce": {
+  "startsTask": "Pertama berbicara. Apa yang Anda katakan dalam situasi ini? Jawab dengan suara keras. Lalu lihat contoh jawaban.",
+  "startsText": [
+   "Maaf, apa arti kata ini? Bisakah Anda menjelaskannya kepada saya dengan cara yang lebih sederhana?",
+   "Halo, saya ingin tahu apakah permohonan saya tanggal 3 Mei sudah sampai.",
+   "Sayangnya paspor saya masih di konsulat. Ini konfirmasinya. Akan saya serahkan begitu sudah ada.",
+   "Sayangnya saya tidak bisa datang pada hari itu. Bolehkah kakak perempuan saya mengambil dokumen itu dengan surat kuasa?",
+   "Terima kasih banyak! Bisakah Anda mengonfirmasikannya secara singkat lewat surel?"
+  ],
+  "task": "Sekarang tulis, seperti dalam ujian menulis DTZ: pesan resmi dengan empat poin, sekitar 30 menit. Anda sudah mengajukan tunjangan anak. Familienkasse meminta akta kelahiran putra Anda beserta terjemahan bahasa Jerman paling lambat 31 Mei. Terjemahannya belum selesai. Tulis sesuatu tentang keempat poin, sekitar 80 sampai 100 kata.",
+  "points": [
+   "Mengapa Anda menulis? (surat, tanggal, nomor berkas)",
+   "Apa yang Anda kirim sekarang?",
+   "Apa yang masih kurang, dan mengapa?",
+   "Minta tambahan waktu dan konfirmasi tertulis."
+  ],
+  "check": [
+   "Saya sudah menulis sesuatu tentang keempat poin, dengan salam pembuka dan penutup.",
+   "Nomor berkas dan tanggal surat sudah ada.",
+   "Saya sudah memakai Sie, Ihnen, Ihr dengan huruf kapital sepanjang pesan.",
+   "bitten dipakai dengan um atau dengan zu + kata kerja.",
+   "Paling sedikit satu kalimat memakai weil, da, falls, atau sobald, dengan kata kerja di akhir."
+  ]
+ },
+ "words": [
+  [
+   "dokumen",
+   "Tanggal pada dokumen ini tidak ada."
+  ],
+  [
+   "surat keterangan resmi, akta",
+   "Sesudah ujian, semua mendapat sertifikat."
+  ],
+  [
+   "bukti",
+   "Apakah Anda punya bukti kursus bahasa Jerman Anda?"
+  ],
+  [
+   "tanda terima, bukti tertulis",
+   "Simpan tanda terima itu di tempat yang aman!"
+  ],
+  [
+   "cap, stempel",
+   "Dokumen itu tidak berlaku tanpa cap."
+  ],
+  [
+   "data pribadi",
+   "Polisi mencatat data pribadinya."
+  ],
+  [
+   "tempat tinggal resmi",
+   "Tempat tinggal resminya sekarang di Bremen."
+  ],
+  [
+   "masa tinggal",
+   "Selama kami tinggal di Wina, hujan terus."
+  ],
+  [
+   "berada, tinggal; menahan",
+   "Anda tidak boleh lama berada di ruang tangga."
+  ],
+  [
+   "administrasi",
+   "Bibi saya bekerja di bagian administrasi."
+  ],
+  [
+   "Jobcenter (kantor untuk orang dengan penghasilan tidak cukup)",
+   "Jobcenter buka lebih lama pada hari Kamis."
+  ],
+  [
+   "konsulat",
+   "Konsulat terdekat ada di Frankfurt."
+  ],
+  [
+   "kedutaan besar",
+   "Kedutaan tutup pada hari libur."
+  ],
+  [
+   "menyebutkan, memberikan (informasi)",
+   "Anda juga harus menyebutkan tempat lahir di formulir."
+  ],
+  [
+   "informasi, keterangan",
+   "Semua keterangan harus benar."
+  ],
+  [
+   "menerbitkan (dokumen)",
+   "Balai kota sudah menerbitkan kartu identitas baru untuk saya."
+  ],
+  [
+   "menyerahkan",
+   "Mohon serahkan permohonan paling lambat hari Jumat."
+  ],
+  [
+   "menyerahkan belakangan",
+   "Anda bisa menyerahkan fotonya minggu depan."
+  ],
+  [
+   "menyetujui",
+   "Atasan saya sudah menyetujui cuti saya."
+  ],
+  [
+   "mengabulkan",
+   "Jobcenter mengabulkan kursus komputer untuknya."
+  ],
+  [
+   "menolak",
+   "Sayangnya ia menolak undangan kami."
+  ],
+  [
+   "hak",
+   "Setiap karyawan berhak atas cuti."
+  ],
+  [
+   "keberatan",
+   "Keberatan Anda sampai tepat waktu."
+  ],
+  [
+   "surat kuasa",
+   "Saya tidak boleh memberikan surat itu kepada Anda tanpa surat kuasa."
+  ],
+  [
+   "diperlukan",
+   "Pendaftaran tidak diperlukan."
+  ],
+  [
+   "memerlukan, menuntut",
+   "Pekerjaan ini memerlukan banyak waktu."
+  ],
+  [
+   "prasyarat",
+   "Penguasaan bahasa Jerman yang baik adalah prasyarat untuk pekerjaan itu."
+  ],
+  [
+   "syarat",
+   "Saya akan membantumu, tetapi hanya dengan satu syarat!"
+  ],
+  [
+   "pengecualian",
+   "Anak di bawah enam tahun dikecualikan, mereka tidak membayar."
+  ],
+  [
+   "konfirmasi",
+   "Konfirmasinya datang lewat surel."
+  ],
+  [
+   "meminta secara resmi, menyuruh",
+   "Sopir meminta semua orang mengencangkan sabuk pengaman."
+  ],
+  [
+   "permintaan resmi",
+   "Sesudah permintaan yang ketiga, ia akhirnya membayar."
+  ],
+  [
+   "konsultasi, nasihat",
+   "Konsultasinya gratis dan memakan waktu setengah jam."
+  ],
+  [
+   "pribadi, secara langsung",
+   "Saya lebih suka berbicara dengan Anda secara langsung."
+  ],
+  [
+   "resmi",
+   "Hasil resminya keluar minggu depan."
+  ],
+  [
+   "benar",
+   "Apakah alamat saya sudah benar seperti ini?"
+  ],
+  [
+   "kesabaran",
+   "Terima kasih atas kesabaran Anda!"
+  ],
+  [
+   "rumit",
+   "Petunjuknya terlalu rumit."
+  ],
+  [
+   "menjernihkan, menyelesaikan",
+   "Pertanyaan ini masih harus kami jernihkan."
+  ],
+  [
+   "dapat diakses",
+   "Tempat parkir itu hanya bisa dimasuki karyawan."
+  ],
+  [
+   "berlaku",
+   "Aturan ini berlaku untuk semua orang."
+  ],
+  [
+   "cukup",
+   "Dua botol air tidak cukup untuk perjalanan itu."
+  ],
+  [
+   "melapor",
+   "Kecelakaan harus segera dilaporkan."
+  ],
+  [
+   "kasus",
+   "Dalam hal ini, mohon telepon saya."
+  ],
+  [
+   "menetapkan",
+   "Tanggalnya belum kami tetapkan."
+  ]
+ ],
+ "practice": [
+  [
+   "Kantor mana yang cocok dengan urusan mana?",
+   "Lihat tugas kantornya. Namanya bisa berbeda dari kota ke kota."
+  ],
+  [
+   "Surat itu mengatakan: „Der Antrag ist persönlich abzugeben.“ Apa artinya?",
+   "ist … abzugeben = harus diserahkan, dan persönlich = Anda sendiri."
+  ],
+  [
+   "Kalimat mana yang kabar baik?",
+   "genehmigen = menyetujui, ablehnen = menolak. Dengan prüfen, kantor belum memutuskan."
+  ],
+  [
+   "Dengarkan pesannya. Mana yang benar?",
+   "Hari Kamis, bukan hari Rabu: statt am Mittwoch. Janji temunya masih ada."
+  ],
+  [
+   "Tulis kata kerja dalam bentuk yang benar.",
+   "Masih berlaku hari ini, jadi bentuk sekarang. gelten berubah vokalnya: er gilt."
+  ],
+  [
+   "Tulis kata kerja dalam bentuk yang benar.",
+   "Perfekt dari kata kerja dua bagian: an-ge-geben."
+  ],
+  [
+   "Tulis kata sifat yang berasal dari kata kerja itu.",
+   "erfordern → erforderlich = perlu."
+  ],
+  [
+   "Tulis kata yang kurang.",
+   "Pertanyaan ya/tidak di dalam kalimat lain dimulai dengan ob."
+  ],
+  [
+   "Tulis kata dalam bentuk yang benar.",
+   "Salinan siapa? Genitif, der Ausweis: Ihres Ausweises."
+  ],
+  [
+   "Dengarkan dan tulis kata yang kurang.",
+   "ausreichen adalah kata kerja dua bagian: es reicht … aus."
+  ],
+  [
+   "Dengarkan. Nomor berkas yang mana?",
+   "zwo = 2. Ulangi nomornya dengan suara keras, seperti di telepon."
+  ],
+  [
+   "Susun kata-katanya. Mulai dengan „Können“.",
+   "Sesudah koma: kata tanya, subjek, kata kerja di akhir."
+  ],
+  [
+   "Buat pertanyaannya lebih sopan.",
+   "Dalam pertanyaan tidak langsung, kata kerja ke akhir."
+  ],
+  [
+   "Katakan dalam bahasa Jerman biasa.",
+   "ist … zu bezahlen = harus dibayar."
+  ],
+  [
+   "Katakan dalam bentuk pasif.",
+   "Pasif dengan kata kerja modal: muss + partisip II + werden."
+  ],
+  [
+   "Tulis kata depannya.",
+   "der Anspruch auf + akusatif."
+  ],
+  [
+   "Anda perlu waktu lebih. Kalimat mana yang benar?",
+   "bitten + akusatif (Sie) + um + akusatif."
+  ],
+  [
+   "Tulis kata kerja dalam bentuk yang benar.",
+   "Bentuk sekarang, die Frist = sie: endet. Sesudah weil, kata kerja di akhir."
+  ],
+  [
+   "Dengarkan percakapannya. Mana yang benar?",
+   "Permohonan bisa dikirim lewat internet, tetapi fotonya tidak: trotzdem persönlich."
+  ],
+  [
+   "Tulis katanya. Dimulai dengan V.",
+   "Dengan die Vollmacht, orang lain boleh bertindak atas nama Anda."
+  ],
+  [
+   "Tulis kata benda dalam bentuk yang benar.",
+   "unter welchen: jamak, datif. Kata benda dengan -ung mendapat -en."
+  ],
+  [
+   "Dengarkan dan tulis kata yang kurang.",
+   "eine Ausnahme machen adalah ungkapan tetap."
+  ],
+  [
+   "Di loket seseorang berkata: „Sie brauchen kein Visum.“ Anda ingin mendapatkannya secara tertulis. Kalimat mana yang sopan dan jelas?",
+   "Könnten Sie … bitte: sopan, dan tetap mengatakan persis apa yang Anda inginkan. Dua lainnya terdengar seperti serangan."
+  ],
+  [
+   "Susun kata-katanya. Mulai dengan „Falls“.",
+   "Bagian dengan falls di depan, lalu kata kerja langsung menyusul."
+  ],
+  [
+   "Tulis kata benda yang berasal dari kata kerja itu.",
+   "widersprechen → der Widerspruch. Ungkapan tetapnya Widerspruch einlegen."
+  ],
+  [
+   "Dengarkan. Apa yang masih kurang?",
+   "Ia menggambarkan kata itu: nama Anda, ditulis tangan = die Unterschrift."
+  ],
+  [
+   "Lengkapi kalimat dengan dua kata.",
+   "vergessen + zu. unterschreiben bukan kata kerja dua bagian, jadi zu berada di depannya."
+  ],
+  [
+   "Tulis kata ganti relatifnya.",
+   "mit + datif, die Mitarbeiterin: mit der."
+  ],
+  [
+   "Tulis kata dalam bentuk yang benar.",
+   "Herr termasuk deklinasi n: mit Herrn Lindner."
+  ],
+  [
+   "Katakan bagaimana seharusnya terjadinya berbeda.",
+   "Tidak nyata, di masa lampau: hätte + partisip II di kedua bagian."
+  ],
+  [
+   "Katakan dalam bahasa Jerman: Bisakah Anda menjelaskannya kepada saya dengan kata-kata sederhana?",
+   ""
+  ],
+  [
+   "Katakan dalam bahasa Jerman: Saya ingin tahu apakah permohonan saya sudah disetujui.",
+   ""
+  ]
+ ]
+}

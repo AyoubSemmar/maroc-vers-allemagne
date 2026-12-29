@@ -1,0 +1,740 @@
+{
+ "title": "Pemanasnya rusak: tempat tinggal dan tetangga Anda — Die Heizung ist kaputt: Wohnen und Nachbarn",
+ "intro": "Anda sudah menemukan tempat tinggal. Sekarang dimulailah kehidupan sehari-hari di gedung apartemen di Jerman: kontrak berhalaman-halaman, daftar aturan di ruang tangga, pemanas yang mati di bulan Januari, dan tetangga yang memutar musik tengah malam. Dalam pelajaran ini Anda belajar membaca aturan dan kontrak, melaporkan kerusakan supaya benar-benar ditangani, dan berbicara dengan tetangga secara ramah tetapi jelas.",
+ "goals": [
+  "memahami kata-kata terpenting dalam kontrak sewa",
+  "membaca tata tertib gedung dan mengatakan dengan kata-kata sendiri apa yang diizinkan",
+  "melaporkan kerusakan lewat telepon dan tertulis: apa, sejak kapan, apa yang Anda minta, sampai kapan",
+  "mengeluh soal kebisingan dengan sopan, dan lebih tegas kalau tidak membantu",
+  "menggambarkan tempat tinggal Anda dan membandingkan dua tempat tinggal"
+ ],
+ "dialogue": {
+  "scene": "Saat itu bulan Januari. Oleh menelepon pemilik rumah sewanya, Pak Keller. Dengarkan dulu dan jawab pertanyaannya. Lalu baca teksnya dan kumpulkan semua yang dikatakan Oleh tentang masalahnya: apa, sejak kapan, dan apa akibatnya.",
+  "lines": [
+   "Keller, halo!",
+   "Halo, Pak Keller, ini Oleh Koval. Pemanas kami rusak lagi.",
+   "Menjengkelkan sekali! Sejak kapan?",
+   "Sejak Minggu malam. Di kamar anak sekarang hanya 15 derajat, dan karena dingin, kami semua sekarang tidur di ruang tamu.",
+   "Apakah Anda sudah berbicara dengan penjaga gedung?",
+   "Sudah, kemarin ia ke sini. Tetapi walaupun sudah memeriksa semuanya, ia tidak menemukan kesalahannya.",
+   "Kalau begitu, besok saya suruh teknisi datang. Apakah ada orang di rumah?",
+   "Pagi hari istri saya ada. Dan satu hal lagi: dinding di dekat tempat tidur kami cukup lembap. Saya khawatir akan jadi jamur.",
+   "Itu harus saya lihat. Tolong ambil foto, dan tulis semuanya secara singkat kepada saya lewat surel.",
+   "Akan saya lakukan sekarang juga. Terima kasih banyak, Pak Keller!"
+  ],
+  "checks": [
+   [
+    "Mengapa anak perempuan Oleh saat ini tidak tidur di kamarnya sendiri?",
+    "Hanya 15 derajat, dan „wegen der Kälte schlafen wir jetzt alle im Wohnzimmer“.",
+    "Tidak ada yang berbicara tentang kebisingan.",
+    "Tidak ada yang direnovasi. Pemanasnya tidak berfungsi."
+   ],
+   [
+    "Apa yang akan dilakukan Pak Keller besok?",
+    "„Dann lasse ich morgen einen Techniker kommen.“ Orang lain yang melakukannya untuknya.",
+    "Ia menyuruh teknisi mengerjakannya.",
+    "Penjaga gedung sudah datang dan tidak menemukan kesalahannya."
+   ],
+   [
+    "Apa yang diinginkan Pak Keller dari Oleh?",
+    "Sebuah foto dan surel singkat.",
+    "Tidak ada yang mengatakan itu. Pak Keller ingin melihatnya dulu.",
+    "Mereka tidak berbicara tentang uang sewa."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Kontraknya, kata demi kata",
+   "text": "Anda sudah mengenal **Kaltmiete**, **Warmmiete**, dan **Kaution**. Kontrak sewa punya lebih banyak kata seperti ini. Jangan terburu-buru: Anda boleh membawa kontrak pulang dan membacanya sebelum menandatangani.\n\n• **der Mieter, die Mieterin** membayar uang sewa. **der Vermieter, die Vermieterin** menyewakan tempat tinggal. **der Hausmeister, die Hausmeisterin** mengurus gedung.\n• **die Nebenkosten** adalah perkiraan. Anda membayar jumlah yang sama setiap bulan. Setahun sekali pemilik menghitung apa yang benar-benar terpakai. Surat ini disebut **die Abrechnung**. Sesudahnya Anda membayar kekurangan, atau mendapat uang kembali.\n• **inklusive** dan **einschließlich** (+ genitif) = sudah termasuk dalam harga. Dalam percakapan orang mengatakan: Das ist mit **drin**.\n• **pauschal** = satu harga tetap, tanpa perhitungan belakangan.\n• **fällig** = pada hari itu uangnya harus sudah masuk.\n• **die Kündigungsfrist** = waktu antara surat Anda dan berakhirnya kontrak.\n\nSebelum tanda tangan, periksa empat hal: apa saja persisnya yang termasuk dalam Nebenkosten? Apakah kontrak berakhir pada tanggal tetap? Apa yang tertulis tentang perbaikan kecil dan pengecatan? Apakah setiap janji ada di kontrak? Sesuatu yang hanya diucapkan sulit dibuktikan nanti.\n\nKalau Anda menemukan tempat tinggal lewat **ein Makler**, biasanya orang yang memberinya tugas yang membayarnya.",
+   "head": [
+    "di kontrak atau iklan",
+    "artinya"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Uang sewa harus sudah masuk paling lambat hari kerja ketiga.",
+     "dengan semua biaya tambahan sudah termasuk dalam harga",
+     "pemanas termasuk dalam harga, listrik tambahan",
+     "Perhitungannya datang sekali setahun.",
+     "Uang jaminan Anda terima kembali sesudah pindah keluar, kalau tidak ada yang rusak dan tidak ada tunggakan.",
+     "Sejak surat penyewa sampai berakhir, butuh tiga bulan."
+    ]
+   ],
+   "examples": [
+    "Apakah pemanas sudah termasuk dalam uang sewa?",
+    "Tempat tinggal itu harganya 720 euro termasuk biaya tambahan.",
+    "Kami menemukan tempat tinggal itu tanpa makelar."
+   ],
+   "checks": [
+    [
+     "Apa artinya ini?",
+     "pauschal = satu harga tetap untuk semuanya.",
+     "Dengan pauschal tidak ada perhitungan tambahan.",
+     "Itu harga per bulan, seperti setiap uang sewa."
+    ],
+    [
+     "Kata mana yang cocok?",
+     "drin = ada di dalamnya, sudah termasuk dalam harga.",
+     "übrig = yang tersisa.",
+     "fällig = harus dibayar sekarang. Dipakai untuk tagihan."
+    ],
+    [
+     "Dengarkan. Mana yang benar?",
+     "Ia membayar terlalu banyak, jadi uangnya kembali kepadanya.",
+     "Itu akan begitu kalau pemakaiannya lebih banyak.",
+     "Itu hanya tentang tahun lalu. Pesannya tidak menyebut apa pun tentang uang sewa yang baru."
+    ]
+   ]
+  },
+  {
+   "title": "Tata tertib gedung: apa yang harus, boleh, dan tidak boleh dilakukan",
+   "text": "**die Hausordnung** sering digantung di ruang tangga (**das Treppenhaus**), atau menjadi bagian dari kontrak Anda. Aturan suka memakai pasif dengan kata kerja modal, karena berlaku untuk semua orang:\n\n• **muss … werden** = semua orang harus melakukannya: Der Müll muss getrennt werden.\n• **darf nicht / kein … werden** = dilarang.\n• **kann … werden** = bisa atau diizinkan.\n• **ist … zu + kata kerja** = harus: Die Haustür ist nachts geschlossen zu halten.\n\nKatakan dengan kata-kata Anda sendiri dengan **man** atau **ich**, maka jadi jelas: Ich darf mein Rad nicht in den Flur stellen.\n\n**Rücksicht nehmen auf** + akusatif berarti Anda memikirkan orang lain sebelum berbuat sesuatu. Itulah gagasan utama di balik sebagian besar aturan.\n\n**Jam tenang** (die Ruhezeiten) biasanya dari jam 22 sampai 6, dan pada hari Minggu serta hari libur sepanjang hari. Sebagian gedung juga punya waktu tenang di siang hari. Kehidupan biasa, misalnya bayi menangis, tidak melanggar aturan.\n\nMemanggang di balkon dan hewan peliharaan besar berbeda dari gedung ke gedung. Lihat aturannya, dan tanyakan sebelum membeli.",
+   "head": [
+    "aturan",
+    "dengan kata-kata Anda sendiri"
+   ],
+   "examples": [
+    "Halaman bukan tempat parkir.",
+    "Penghuni di lantai dasar punya teras kecil.",
+    "Anak-anak boleh bermain di halaman, dan boleh juga berisik."
+   ],
+   "checks": [
+    [
+     "Apa yang dikatakan aturan itu?",
+     "Tidak boleh ada apa pun di sana.",
+     "Aturan itu mengatakan di mana sepatu tidak boleh diletakkan. Ia tidak menyebut apa pun tentang melepas sepatu.",
+     "Ini hanya tentang tempat di depan pintu."
+    ],
+    [
+     "Kata depan mana yang cocok?",
+     "Rücksicht nehmen auf + akusatif.",
+     "für tidak dipakai dengan ungkapan ini.",
+     "mit tidak dipakai dengan Rücksicht nehmen."
+    ],
+    [
+     "Apa yang dikatakan aturan itu?",
+     "sind … zu + kata kerja = harus dilakukan.",
+     "zu schließen masih harus dikerjakan. Ada yang harus pergi ke sana.",
+     "Ini bukan tentang apa yang bisa, tetapi apa yang harus Anda lakukan."
+    ]
+   ]
+  },
+  {
+   "title": "Ada yang rusak: gambarkan masalahnya",
+   "text": "Teknisi hanya bisa membawa suku cadang yang tepat kalau tahu apa yang rusak. Katakan empat hal, sebaiknya dalam urutan ini:\n\n1. **Apa** itu, dan **di mana**? Die Heizung im Kinderzimmer wird nicht warm.\n2. **Sejak kapan?** **Seit** Sonntagabend. Dengan seit Anda memakai bentuk sekarang, karena masih berlaku.\n3. **Apa akibatnya?** Pakai **wegen** + kata benda atau **weil** + kalimat: **Wegen** der Kälte schläft das Kind schlecht. = Das Kind schläft schlecht, **weil** es so kalt ist. Saat berbicara Anda juga mendengar wegen dem Lärm, dengan datif. Dalam surat tulis wegen **des** Lärms.\n4. **Apa yang sudah Anda lakukan?** Obwohl wir alle Fenster geschlossen haben, zieht es.\n\nKalimat berguna untuk kerusakan:\n\n• Sesuatu **funktioniert nicht**, **geht nicht an**, **geht nicht mehr aus**.\n• Air **tropft** (jatuh menetes) atau **läuft**.\n• Dinding **feucht** (agak basah). Sesudah beberapa waktu muncul **Schimmel**: bercak gelap yang berbau dan bisa membuat sakit. Laporkan sejak awal.",
+   "head": [
+    "masalahnya",
+    "dalam bahasa Indonesia"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Air menetes dari langit-langit di kamar mandi.",
+     "Pemanasnya tidak bisa dinaikkan.",
+     "Belnya tidak berfungsi, tamu harus mengetuk.",
+     "Air di bak mandi tidak mau mengalir keluar.",
+     "Ada jamur di sudut di belakang lemari."
+    ]
+   ],
+   "examples": [
+    "Sudah tiga hari kami hanya punya air dingin.",
+    "Karena kuncinya rusak, siapa saja bisa masuk ke gedung.",
+    "Walaupun setiap hari saya menyalakan pemanas, kamarnya tetap dingin."
+   ],
+   "checks": [
+    [
+     "Kata mana yang cocok?",
+     "Sesudahnya ada kata benda: wegen + genitif.",
+     "weil memerlukan kalimat utuh dengan kata kerja di akhir.",
+     "obwohl juga memerlukan kalimat utuh, dan artinya pertentangan."
+    ],
+    [
+     "Liftnya mati hari Senin. Masih rusak. Kalimat mana yang benar?",
+     "seit + bentuk sekarang: mulai hari Senin dan masih berlaku.",
+     "Bentuk lampau berarti sudah selesai. Untuk hal yang masih berlaku, bahasa Jerman memakai bentuk sekarang sesudah seit.",
+     "vor Montag = sebelum hari Senin."
+    ],
+    [
+     "Dengarkan. Apa masalahnya?",
+     "Air keluar di bagian bawah dan lantainya basah.",
+     "Ada air, tetapi di tempat yang salah.",
+     "Ia berkata: „Unsere Waschmaschine läuft.“"
+    ]
+   ]
+  },
+  {
+   "title": "Minta perbaikan: sampai kapan?",
+   "text": "Anda tidak memperbaiki pemanas sendiri, dan pemilik juga tidak. Ia **menyuruh orang memperbaikinya**: Er **lässt** die Heizung **reparieren**. Jadi permintaan Anda berbunyi begini:\n\n**Ich bitte Sie, die Heizung bis Freitag reparieren zu lassen.**\n\nUrutan di akhir tetap: reparieren **zu lassen**. Tanggalnya penting. Tanpa **bis Freitag** tidak ada yang tahu kapan sudah terlambat.\n\nTiga aturan melindungi Anda:\n\n1. **Laporkan kerusakan segera.** Undang-undang menghendakinya. Kalau Anda menunggu dan kerusakannya membesar, Anda mungkin harus membayar sebagiannya.\n2. **Lakukan secara tertulis**, dengan foto dan tanggal, juga sesudah menelepon. Maka nanti bisa dibuktikan.\n3. **Jangan begitu saja mengurangi uang sewa.** Pada masalah serius, sewa lebih rendah dimungkinkan menurut hukum. Tetapi kalau potongannya terlalu banyak, Anda berisiko kehilangan tempat tinggal. Minta nasihat dulu dari **Mieterverein**, perkumpulan yang membantu penyewa soal hukum. Anggota membayar iuran tahunan.\n\nDalam keadaan darurat, misalnya ketika air keluar dari pipa, teleponlah segera, juga pada malam hari.",
+   "head": [
+    "kalimat",
+    "nada"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(ramah)",
+     "(sangat sopan)",
+     "(jelas, dengan tenggat)",
+     "(kedua kalinya)"
+    ]
+   ],
+   "examples": [
+    "Pemilik sudah menyuruh orang mengganti jendela tahun lalu.",
+    "Saya akan senang kalau Anda bisa segera menanganinya.",
+    "Dalam keadaan darurat, mohon telepon pengelola gedung."
+   ],
+   "checks": [
+    [
+     "Kalimat mana yang benar?",
+     "Kata kerja utama dulu, lalu zu lassen paling akhir.",
+     "zu menempel pada kata kerja terakhir: zu lassen.",
+     "lassen harus ada di akhir, dengan zu di depannya."
+    ],
+    [
+     "Apa yang pertama Anda lakukan?",
+     "Cepat, dan dengan bukti tertulis.",
+     "Kerusakan harus segera dilaporkan.",
+     "Itu berisiko. Minta nasihat sebelum membayar lebih sedikit."
+    ]
+   ]
+  },
+  {
+   "title": "Kebisingan: dari ramah ke tegas",
+   "text": "Kebanyakan tetangga tidak tahu bahwa mereka berisik. Jadi mulailah dengan **ramah** dan secara langsung. Bunyikan bel, katakan siapa Anda, dan katakan masalahnya. Lalu katakan yang Anda harapkan.\n\nPakai kalimat dengan **ich**, seperti sesudah bertengkar: **Ich** kann nicht schlafen. Itu lebih mudah diterima daripada Sie sind zu laut!\n\nKalau tidak ada perubahan, Anda bisa naik bertahap. Lihat tabelnya: pertanyaan sopan Könnten Sie …? berubah menjadi pernyataan: **Ich habe Sie schon zweimal gebeten, …** Anda tetap sopan, tetapi jelas. Langkah terakhir adalah surat kepada pemilik. Catat **kapan** berisiknya dan **berapa lama**.\n\nDan kalau **Anda** yang berisik? Minta maaf tanpa alasan panjang, dan tawarkan sesuatu: **Das tut mir leid. Ich habe nicht gewusst, dass man das bei Ihnen so gut hört. Ab zehn mache ich die Musik aus.**\n\nPenyelesaian terbaik adalah aturan untuk kedua pihak: Er darf bis acht üben, **dafür** ist es danach ruhig.\n\n**Suara Anda** sama menentukannya dengan kata-katanya. Bicara pelan dan turunkan nada di akhir. Kalau setiap kata ditekan kuat, terdengar marah, walaupun dengan bitte.",
+   "head": [
+    "tahap",
+    "yang Anda katakan"
+   ],
+   "examples": [
+    "Maaf atas kebisingannya, sebentar lagi kami selesai.",
+    "Bisakah kita mencari jalan keluar bersama?",
+    "Setiap Sabtu televisi tetangga terdengar sampai ke kamar tidur kami."
+   ],
+   "checks": [
+    [
+     "Apa yang Anda katakan?",
+     "Pertama kali: ramah, dengan alasan dan usul.",
+     "Itu terlalu keras untuk pertama kali.",
+     "Itu tidak benar. Ini pertama kalinya."
+    ],
+    [
+     "Bentuk mana yang benar?",
+     "bitten – bat – hat gebeten.",
+     "geboten berasal dari bieten = menawarkan.",
+     "gebetet berasal dari beten = berdoa."
+    ],
+    [
+     "Dengarkan. Bagaimana reaksi perempuan itu?",
+     "Ia merasa tidak enak dan langsung mengecilkan musiknya.",
+     "Ia tidak marah kepada tetangganya, ia merasa malu.",
+     "Ia langsung mengerti: „Ich mache sofort leiser.“"
+    ]
+   ]
+  },
+  {
+   "title": "Pindah keluar",
+   "text": "Kalau ingin pindah, Anda sendiri yang mengakhiri kontrak: **Ich kündige den Mietvertrag.** Untuk penyewa, **Kündigungsfrist** yang biasa adalah **tiga bulan**, berapa pun lamanya Anda sudah tinggal di sana.\n\nSurat harus diterima pemilik **paling lambat hari kerja ketiga bulan itu**. Maka bulan itu masih dihitung. Contoh: surat sampai tanggal 2 Maret. Kontrak berakhir 31 Mei. Kalau sampai tanggal 20 Maret, berakhirnya 30 Juni.\n\n**Bentuknya** ketat: di kertas, dengan tanda tangan tulisan tangan. Surel, foto, atau pesan **tidak** cukup. Kalau dua orang menandatangani kontrak, keduanya harus menandatangani surat itu. Kalau kontrak Anda punya tanggal berakhir tetap, atau menyatakan bahwa tidak boleh diputus di tahun pertama, minta nasihat dulu.\n\nLalu datang **die Übergabe**: Anda dan pemilik memeriksa tempat tinggal yang sudah kosong dan mencatat keadaannya (**der Zustand**), kerusakan, angka di meteran, dan berapa kunci yang Anda kembalikan. Daftar ini disebut **das Protokoll**. Baca sebelum menandatanganinya.\n\n**Siapa yang harus mengecat?** Lihat kontraknya. Tetapi tidak setiap aturan di sana sah. Kalau terasa tidak adil, tanyakan Mieterverein sebelum membeli cat.",
+   "head": [
+    "yang ingin Anda lakukan",
+    "yang Anda tulis"
+   ],
+   "tableCells": [
+    [
+     "mengakhiri kontrak",
+     "meminta konfirmasi",
+     "membuat janji untuk serah terima",
+     "mendapatkan kembali uang jaminan"
+    ],
+    null
+   ],
+   "examples": [
+    "Sebelum pindah keluar, kami membersihkan tempat tinggal dengan teliti.",
+    "Dalam berita acara tertulis bahwa lantainya ada noda.",
+    "Tempat tinggal itu dalam keadaan baik."
+   ],
+   "checks": [
+    [
+     "Mana yang benar?",
+     "Di kertas, ditandatangani, dan tepat waktu: paling lambat hari kerja ketiga bulan Maret.",
+     "Surel tidak sah untuk mengakhiri kontrak sewa.",
+     "Kalau begitu sudah sangat terlambat. Tiga bulannya baru mulai saat itu."
+    ],
+    [
+     "Kata kerja mana yang cocok?",
+     "einen Vertrag kündigen = mengakhiri kontrak.",
+     "Anda bisa entlassen seseorang, misalnya pekerja. Itu tidak bisa dilakukan pada kontrak.",
+     "beschließen = memutuskan. Ia tidak mengakhiri kontrak."
+    ]
+   ]
+  },
+  {
+   "title": "Menggambarkan dan membandingkan tempat tinggal",
+   "text": "Saat menggambarkan tempat tinggal, Anda memerlukan tiga hal dari pelajaran sebelumnya.\n\n**1. Di mana letaknya, atau ke mana diletakkan?** Der Tisch **steht am** Fenster (di mana? datif). Ich **stelle** ihn **ans** Fenster (ke mana? akusatif).\n\n**2. Anak kalimat relatif.** Ia menggabungkan dua fakta: Das ist die Küche, **in der** wir auch essen. Wir haben einen Balkon, **auf dem** genau zwei Stühle Platz haben.\n\n**3. Membandingkan.** Die Wohnung in der Stadt ist zwar **kleiner als** die andere, **aber** sie liegt zentraler. Je größer die Wohnung ist, desto mehr kostet das Heizen.\n\nRuang di belakang pintu Anda disebut **der Flur**. Sebagian orang mengatakan **der Gang** atau **der Korridor**. Banyak iklan memakai singkatan untuk lantai: **UG** (Untergeschoss, di bawah tanah), **EG** (Erdgeschoss), **1. OG** (Obergeschoss). **die Etage** adalah kata lain untuk der Stock, dan **der Lift** untuk der Aufzug.\n\n**möbliert** berarti perabotnya sudah termasuk. **einrichten** adalah apa yang Anda lakukan sendiri: memilih perabot, menggantung gambar, membuatnya nyaman.\n\nKamar untuk satu orang disebut **ein Einzelzimmer**. Dan di Jerman selatan banyak orang mengatakan **heim** untuk nach Hause: Ich gehe heim.\n\nKatakan apa yang penting **bagi Anda**: Mir ist wichtig, dass es ruhig ist.",
+   "head": [
+    "hal",
+    "tempat tinggal A",
+    "tempat tinggal B"
+   ],
+   "tableCells": [
+    [
+     "(ukuran)",
+     "(lokasi)",
+     "(uang sewa)",
+     "(gedung)",
+     "(keadaan)"
+    ],
+    null,
+    null
+   ],
+   "examples": [
+    "Walaupun tempat tinggal B lebih mahal, saya akan mengambilnya.",
+    "Lorongnya begitu sempit sehingga lemari tidak muat.",
+    "Rak yang kamu cari sekarang ada di ruang bawah tanah."
+   ],
+   "checks": [
+    [
+     "Kata ganti relatif mana yang cocok?",
+     "Di mana mereka bermain? in + datif, das Zimmer: in dem.",
+     "das akan menjawab ke mana: in das wir gehen.",
+     "den adalah akusatif untuk kata der. Ini das Zimmer."
+    ],
+    [
+     "Lihat tabelnya. Tempat tinggal mana yang cocok untuk Renate?",
+     "Lantai dasar, dengan teras.",
+     "Lantai 5 tanpa lift: ia harus naik tangga.",
+     "Tempat tinggal A punya banyak tangga dan tidak disebut soal balkon."
+    ]
+   ],
+   "note": "Perhatikan lantainya: 4. Etage dan 4. Stock dalam bahasa Jerman sama dengan lantai 5 di Indonesia."
+  },
+  {
+   "title": "Bunyi: h, dan ch dalam feucht",
+   "text": "**h di awal** kata atau bagian kata adalah embusan napas yang jelas: **H**aus, **H**eizung, **H**of, Treppen**h**aus, ab**h**olen, be**h**alten. Dekatkan tangan di depan mulut. Anda harus merasakan udaranya. Kalau dihilangkan, **Haus** menjadi **aus**, dan tidak ada yang mengerti.\n\n**h sesudah vokal** tidak dibunyikan. Ia hanya membuat vokalnya panjang: Ru**h**e, wo**h**nen, se**h**r, Stu**h**l. h ini tidak diucapkan.\n\n**ch punya dua bunyi.** Sesudah a, o, u, dan au, bunyinya dari belakang mulut: Na**ch**bar, Lo**ch**, Bu**ch**, au**ch**. Sesudah semua huruf lain bunyinya lembut dan dari depan: i**ch**, Kü**ch**e, ni**ch**t, mö**ch**te, eu**ch**. Dalam **feucht** Anda mendengar eu, jadi itu yang lembut: feu**ch**t. Kalau sulit, ucapkan **ja** tanpa suara, hanya dengan udara. (Dalam **sechs** dan **wechseln**, chs berbunyi seperti ks.)\n\n**-ig** di akhir bagi banyak penutur berbunyi seperti -ich, dan itu pelafalan baku: ruh**ig**, fäll**ig**. Di selatan sering terdengar -ik.\n\nBaca kalimat ini tiga kali: **Herr Hoffmann heizt nicht, deshalb ist die Küche feucht.**",
+   "head": [
+    "kata",
+    "yang Anda dengar"
+   ],
+   "tableCells": [
+    null,
+    [
+     "h adalah embusan napas yang jelas",
+     "h tidak dibunyikan, vokalnya panjang",
+     "ch lembut, dari depan",
+     "ch keras, dari belakang"
+    ]
+   ],
+   "examples": [
+    "Di belakang gedung ada halaman yang tenang.",
+    "Pada malam hari pun cukup lembap.",
+    "Saya ingin mengunjungi kalian hari ini juga."
+   ],
+   "checks": [
+    [
+     "Dengarkan. Kata mana yang Anda dengar?",
+     "Anda mendengar embusan h di awal, lalu s-t.",
+     "Auto tidak punya h dan berakhir dengan o.",
+     "Außen tidak punya h dan punya dua suku kata."
+    ],
+    [
+     "Kata mana yang punya ch yang sama dengan feucht? Ucapkan dengan suara keras.",
+     "Sesudah ei, ch berbunyi lembut, seperti sesudah eu.",
+     "Sesudah o, bunyinya dari belakang mulut.",
+     "Sesudah a, bunyinya dari belakang mulut."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Bagian 5 ujian membaca Goethe/ÖSD B1 memberi Anda teks berisi aturan seperti ini dan empat pertanyaan dengan tiga jawaban. Baca dulu pertanyaannya, lalu cari bagian teks yang tepat. **die Kohle** = bahan hitam untuk api.",
+   "checks": [
+    [
+     "Akhiran kalimat mana yang benar?",
+     "„Wer einmal länger feiern möchte, sollte die anderen einige Tage vorher informieren.“",
+     "Pada hari Minggu justru harus lebih tenang.",
+     "Sesekali boleh, asal yang lain tahu."
+    ],
+    [
+     "Akhiran kalimat mana yang benar?",
+     "Sebuah perusahaan yang mengerjakannya, dan biayanya ada dalam Nebenkosten.",
+     "Tidak ada penyewa yang harus membersihkan. Perusahaan yang datang.",
+     "Penjaga gedung di sini hanya bertanggung jawab atas kerusakan."
+    ],
+    [
+     "Akhiran kalimat mana yang benar?",
+     "Perabot tidak boleh ditaruh di halaman. Anda menelepon Müllabfuhr, walaupun hanya satu barang.",
+     "„Möbel … dürfen dort nicht abgestellt werden.“",
+     "Anda menemuinya kalau ada yang rusak."
+    ],
+    [
+     "Akhiran kalimat mana yang benar?",
+     "Diperlukan izin tertulis, dan sebelum anjingnya datang.",
+     "Izinnya dari pemilik, bukan dari penjaga gedung.",
+     "Aturan itu tidak meminta persetujuan tetangga."
+    ]
+   ]
+  },
+  {
+   "task": "Apakah tempat tinggal ini cocok untuk orang-orang ini? Baca iklan dan kalimat-kalimatnya.",
+   "checks": [
+    [
+     "Benar atau salah?",
+     "Tempat tinggal itu hanya untuk dua tahun, sampai pemiliknya kembali.",
+     "„Die Wohnung wird für zwei Jahre vermietet.“"
+    ],
+    [
+     "Benar atau salah?",
+     "möbliert = perabotnya sudah ada.",
+     "Lihat kata pertama iklan itu."
+    ],
+    [
+     "Benar atau salah?",
+     "Pemanas dan air sudah termasuk, tetapi listrik dan internet dibayar terpisah.",
+     "„Strom und Internet extra.“"
+    ]
+   ]
+  },
+  {
+   "task": "Catatan ini ditempel di dekat pintu depan. **rüber** = ke tempat kami.",
+   "checks": [
+    [
+     "Apa yang harus Anda lakukan kalau pestanya terlalu berisik?",
+     "„… klopfen Sie bitte einfach.“",
+     "Kalau begitu sudah terlambat, dan ia tidak menyarankan itu.",
+     "Ia ingin menyelesaikannya langsung dengan para tetangga."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "wegen hanya dipakai dengan kata benda. Dengan kalimat utuh pakai weil, dengan kata kerja di akhir.",
+  "zu menempel pada kata kerja terakhir: reparieren zu lassen.",
+  "Masih berlaku, jadi bahasa Jerman memakai bentuk sekarang sesudah seit.",
+  "stehen menanyakan di mana: am + datif. ans dipakai dengan stellen.",
+  "Tempat tidur berdiri di dekat dinding. Kata depan harus berada di depan kata ganti relatif.",
+  "bitten – gebeten. geboten termasuk bieten.",
+  "Rücksicht nehmen auf + akusatif."
+ ],
+ "cloze": {
+  "task": "Sesudah menelepon, Oleh menulis kepada Pak Keller. Pilih kata yang benar untuk setiap celah. Begitulah bentuk celah di DTZ (membaca, bagian 5) dan di ujian telc B1 (Sprachbausteine, bagian 1).",
+  "why": [
+   "Mulai Minggu malam dan masih begitu: seit. ab mengarah ke masa depan.",
+   "Sebelum kata benda, dan itu alasannya: wegen + genitif.",
+   "Ia datang, tetapi tidak ada perubahan: pertentangan, dengan kata kerja di akhir.",
+   "Tempat tidurnya berdiri di dekat dinding: an + datif: an der.",
+   "Pak Keller menyuruh orang memperbaikinya: bitten … reparieren zu lassen.",
+   "jemand adalah subjek anak kalimat relatif: jemand, der … öffnet.",
+   "Pertanyaan tidak langsung tentang waktu: wann."
+  ]
+ },
+ "produce": {
+  "startsTask": "Pertama berbicara. Tanggapi situasi ini dengan suara keras. Lalu lihat contoh jawaban.",
+  "startsText": [
+   "Selamat malam, saya tinggal di sebelah. Bisakah Anda mengecilkan sedikit musiknya? Besok saya harus bangun pagi.",
+   "Saya sudah dua kali meminta Anda supaya lebih tenang sesudah jam sepuluh. Bisakah kita mencari jalan keluar?",
+   "Maaf, saya tidak tahu itu. Saya akan memasang karpet di lorong.",
+   "Tempat tinggal saya terang dan punya balkon, tempat saya suka sarapan. Sayangnya kamar mandinya sangat kecil.",
+   "Apa saja yang termasuk dalam biaya tambahan? Dan berapa perhitungan terakhirnya?"
+  ],
+  "task": "Sekarang tulis surel kepada pemilik rumah sewa Anda, Bu Peters. Air menetes dari langit-langit kamar mandi. Tulis sekitar 80 sampai 100 kata dan katakan sesuatu tentang keempat poin. Dalam DTZ Anda punya 30 menit untuk pesan seperti ini.",
+  "points": [
+   "Apa yang rusak, dan sejak kapan?",
+   "Apa akibatnya?",
+   "Apa yang harus dilakukan Bu Peters, dan sampai kapan?",
+   "Kapan teknisi bisa datang?"
+  ],
+  "check": [
+   "Saya sudah menulis sesuatu tentang keempat poin, dengan salam pembuka dan penutup.",
+   "Jelas apa yang rusak, di mana, dan sejak kapan.",
+   "Satu kalimat memakai … zu lassen, dengan tanggal.",
+   "Saya memakai wegen dengan kata benda atau weil dengan kata kerja di akhir.",
+   "Saya tetap sopan, tetapi permintaan saya jelas."
+  ]
+ },
+ "words": [
+  [
+   "penghuni",
+   "Para penghuni gedung itu saling mengenal dengan baik."
+  ],
+  [
+   "keadaan, kondisi",
+   "Bagaimana keadaan kamar mandinya?"
+  ],
+  [
+   "ruang tangga",
+   "Lampu di ruang tangga rusak."
+  ],
+  [
+   "lorong",
+   "Silakan gantung jaket Anda di lorong!"
+  ],
+  [
+   "halaman",
+   "Di halaman ada pohon tua."
+  ],
+  [
+   "teras",
+   "Kalau cuacanya bagus, kami makan di teras."
+  ],
+  [
+   "bak mandi",
+   "Sesudah kerja saya suka berendam di bak mandi."
+  ],
+  [
+   "bel pintu",
+   "Tolong tekan bel dua kali."
+  ],
+  [
+   "membunyikan bel",
+   "Belnya berbunyi, bisakah kamu membuka pintunya?"
+  ],
+  [
+   "mengetuk",
+   "Ketuklah dulu sebelum masuk."
+  ],
+  [
+   "masuk",
+   "Silakan masuk, pintunya terbuka!"
+  ],
+  [
+   "kebisingan",
+   "Kebisingan di proyek bangunan mulai jam tujuh."
+  ],
+  [
+   "tenang, sunyi",
+   "Pada malam hari di sini sunyi sekali."
+  ],
+  [
+   "pertimbangan, tenggang rasa",
+   "Terima kasih atas tenggang rasa Anda!"
+  ],
+  [
+   "lembap",
+   "Handuknya masih lembap."
+  ],
+  [
+   "jamur",
+   "Jamur di kamar mandi harus segera kita laporkan."
+  ],
+  [
+   "memanaskan, menyalakan pemanas",
+   "Kami hanya sedikit memanaskan kamar tidur."
+  ],
+  [
+   "pendingin udara",
+   "Di musim panas AC di kantor terlalu dingin."
+  ],
+  [
+   "berperabot",
+   "Untuk tahun pertama saya mencari kamar berperabot."
+  ],
+  [
+   "perabotan; lembaga",
+   "Perlengkapan dapur itu milik pemilik rumah sewa."
+  ],
+  [
+   "melengkapi, menata",
+   "Dia menata kamarnya dengan sangat bagus."
+  ],
+  [
+   "menghias",
+   "Kami menghias ruangan dengan bunga."
+  ],
+  [
+   "biaya",
+   "Pemilik rumah sewa membayar biaya perbaikan."
+  ],
+  [
+   "perhitungan, rincian biaya",
+   "Apakah Anda sudah menerima rincian untuk tahun lalu?"
+  ],
+  [
+   "termasuk",
+   "Sarapan sudah termasuk."
+  ],
+  [
+   "termasuk, sampai dengan",
+   "Toko tutup sampai dengan hari Sabtu."
+  ],
+  [
+   "jatuh tempo",
+   "Pembayaran berikutnya jatuh tempo 1 April."
+  ],
+  [
+   "ada di dalamnya",
+   "Di tas itu tidak ada apa-apa lagi."
+  ],
+  [
+   "pengangkutan sampah",
+   "Petugas sampah datang setiap hari Selasa."
+  ],
+  [
+   "pemanggang",
+   "Taruh dua sosis lagi di pemanggang!"
+  ],
+  [
+   "rapi",
+   "Di tempat Tim jarang rapi."
+  ],
+  [
+   "teliti",
+   "Bacalah kontraknya dengan teliti!"
+  ],
+  [
+   "tersisa",
+   "Apakah masih ada sup?"
+  ],
+  [
+   "satuan, terpisah",
+   "Apakah kursinya juga bisa dibeli satuan?"
+  ],
+  [
+   "pondok",
+   "Saat liburan kami menginap di pondok di pegunungan."
+  ],
+  [
+   "penyewaan",
+   "Menyewakan kepada turis dilarang di sini."
+  ],
+  [
+   "makelar properti",
+   "Makelar menunjukkan tiga tempat tinggal kepada kami."
+  ],
+  [
+   "tenggang waktu pemutusan kontrak",
+   "Berapa lama tenggang pemutusan dalam kontrak Anda?"
+  ]
+ ],
+ "practice": [
+  [
+   "Mana yang cocok satu sama lain?",
+   "vermitteln = mempertemukan dua pihak, di sini: penyewa dan pemilik."
+  ],
+  [
+   "Di papan tertulis: „Im Flur dürfen keine Sachen abgestellt werden.“ Apa artinya?",
+   "dürfen + kein = dilarang."
+  ],
+  [
+   "Dengarkan pesannya. Mana yang benar?",
+   "Tidak ada air dari jam delapan sampai dua belas. Listrik berjalan seperti biasa."
+  ],
+  [
+   "Tulis katanya. Dimulai dengan f.",
+   "feucht = agak basah. Ucapkan dengan ch yang lembut."
+  ],
+  [
+   "Tulis katanya. Dimulai dengan R.",
+   "Rücksicht nehmen auf + akusatif = memikirkan orang lain."
+  ],
+  [
+   "Tulis katanya. Dimulai dengan f.",
+   "fällig = pada hari itu uangnya harus sudah masuk."
+  ],
+  [
+   "Tulis kata dalam bentuk yang benar.",
+   "Dalam tulisan: wegen + genitif, der Umzug → des Umzugs. Saat berbicara banyak orang mengatakan wegen dem Umzug."
+  ],
+  [
+   "Dengarkan dan tulis kata yang kurang.",
+   "heizen, dengan h yang jelas di awal."
+  ],
+  [
+   "Bel itu rusak sejak kemarin, dan masih belum berfungsi. Kalimat mana yang benar?",
+   "seit + bentuk sekarang untuk hal yang masih berlaku."
+  ],
+  [
+   "Tulis kata kerja dalam bentuk yang benar.",
+   "Orang lain melakukannya untuk saya: ich lasse … reparieren."
+  ],
+  [
+   "Susun kata-katanya. Mulai dengan „Ich“.",
+   "Di akhir: reparieren zu lassen."
+  ],
+  [
+   "Gabungkan dua kalimat.",
+   "Alasannya ada di bagian dengan weil. Sesudah koma, kata kerja langsung muncul."
+  ],
+  [
+   "Katakan seperti aturan, dengan bentuk pasif.",
+   "darf + nicht + partisip II + werden. Di sini tidak ada subjek."
+  ],
+  [
+   "Katakan aturannya dalam bahasa Jerman biasa.",
+   "sind … zu schließen = harus ditutup."
+  ],
+  [
+   "Dengarkan dua tetangga. Mana yang benar?",
+   "Tetangga yang lain punya listrik. Jadi kesalahannya hanya di satu tempat tinggal."
+  ],
+  [
+   "Tulis kata ganti relatifnya.",
+   "Di mana? auf + datif, der Balkon: auf dem."
+  ],
+  [
+   "Tulis kata dalam bentuk yang benar.",
+   "Ke mana? in + akusatif: in den Flur."
+  ],
+  [
+   "Anda ingin tegas tetapi sopan. Kalimat mana yang benar?",
+   "bitten + akusatif (Sie), lalu zu + kata kerja."
+  ],
+  [
+   "Susun kata-katanya. Mulai dengan „Könnten Sie bitte“.",
+   "Kata kerja machen ada di akhir."
+  ],
+  [
+   "Dengarkan. Kapan kontraknya berakhir?",
+   "Mei, Juni, dan Juli dihitung. Kontrak berakhir pada hari terakhir bulan Juli."
+  ],
+  [
+   "Tulis kata yang kurang.",
+   "Anda menyebut hari terakhir: zum + tanggal."
+  ],
+  [
+   "Dengarkan dan tulis kata yang kurang.",
+   "gründlich = Anda membersihkan setiap sudut."
+  ],
+  [
+   "Tulis katanya. Dimulai dengan ü.",
+   "übrig sein = tersisa."
+  ],
+  [
+   "Anda membandingkan dua kamar. Kalimat mana yang benar?",
+   "Komparatif + als. Dalam bahasa Jerman baku, wie hanya dipakai sesudah so … : so groß wie."
+  ],
+  [
+   "Tulis kata yang kurang.",
+   "je + komparatif, lalu desto atau umso + komparatif."
+  ],
+  [
+   "Buat satu kalimat dengan anak kalimat relatif.",
+   "an + datif: an der. Anak kalimat berada di antara dua koma."
+  ],
+  [
+   "Tulis kata kerja dalam bentuk yang benar.",
+   "Tidak nyata, di masa lampau: kommen memakai sein, jadi gekommen wäre."
+  ],
+  [
+   "Lengkapi kalimat dengan dua kata.",
+   "nicht brauchen + zu = tidak perlu."
+  ],
+  [
+   "Tulis kata dalam bentuk yang benar.",
+   "der Student termasuk deklinasi n: mit einem Studenten."
+  ],
+  [
+   "Gabungkan dua kalimat.",
+   "Fakta yang seharusnya menghalangi mereka ada di bagian dengan obwohl."
+  ],
+  [
+   "Katakan dalam bahasa Jerman: Pemanas di kamar tidur kami tidak berfungsi sejak hari Senin.",
+   ""
+  ],
+  [
+   "Katakan dalam bahasa Jerman: Bisakah Anda mengirim seseorang yang memperbaiki kuncinya? (memperbaiki = repariert)",
+   ""
+  ]
+ ]
+}
