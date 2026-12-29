@@ -28,6 +28,11 @@ Give the German term in brackets the first time a lesson uses it. After that onl
 | Punkte / a point of the task | бали / пункт | |
 | ankreuzen, Antwortbogen, Formular | позначити хрестиком, бланк відповідей, анкета | "бланк", "формуляр" for Formular |
 | Termin | прийом (doctor, office), зустріч (work) | "термін" |
+| participle (Perfekt) | дієприкметник (Partizip) | |
+| Präteritum / helping verb (Hilfsverb) | претерит (das Präteritum) / допоміжне дієслово | |
+| indirect question | непряме запитання; пряме запитання | |
+| greeting / subject line / attachment (A2 letters) | звертання (Anrede), тема листа (Betreff), додаток (Anlage) | |
+| Ausbildung / Azubi / Amt | професійне навчання / учень на професійному навчанні / установа | |
 
 ## How things are written
 
