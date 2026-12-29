@@ -62,3 +62,22 @@ Give the German term in brackets the first time a lesson uses it. After that the
 - main clause (Hauptsatz) = fjalia kryesore; subordinate clause (Nebensatz) = fjali e varur
 - Perfekt = e kryera (Perfekt); past tense in general = koha e shkuar; auxiliary = folja ndihmëse
 - participle (Partizip) = pjesorja; regular / irregular verb = folje e rregullt / e parregullt; housework = punët e shtëpisë
+- genitive (Genitiv) = rasa gjinore; Fundbüro = zyra e sendeve të humbura; WG = banesë e përbashkët; Mitbewohner = shok banese; Flohmarkt = treg pleshtash
+- indirect / direct question = pyetje e tërthortë / e drejtpërdrejtë; question mark = pikëpyetje; full stop = pikë; Umlaut = dy pika
+- Azubi/Ausbildung = nxënësi i formimit profesional / formim profesional; Berufsschule = shkollë profesionale; Abschluss = diplomë
+- Amt = zyrë (shtetërore); Rathaus = bashki; Ausländerbehörde = zyra për të huajt; Aufenthaltstitel = leje qëndrimi; sich anmelden = regjistroj adresën; Meldebescheinigung = vërtetim vendbanimi; Antrag = kërkesë; Unterlagen = dokumente; Frist = afat; Gebühr = tarifë
+- simple past (Präteritum) = e shkuara e thjeshtë; school subject = lëndë; school mark = notë; head teacher = drejtor shkolle
+- damit (purpose) = që të; um … zu = për të; App = aplikacion; Link = lidhje; Datei = skedar; herunter-/hochladen = shkarkoj / ngarkoj; Passwort = fjalëkalim; Akku = bateria
+- preposition (Präposition) = parafjala
+- relative clause (Relativsatz) = fjali lidhore; relative pronoun = the "small word"; crime story/film = policor
+- reflexive verb (reflexives Verb) = folje vetvetore
+- Klassenlehrerin = kujdestarja e klasës; Erzieherin = edukatore; Sprechstunde = orari i pritjes; Sekretariat = sekretaria; Abschnitt = fletëza; Taschengeld = para xhepi; Eingewöhnung = periudha e përshtatjes
+- work: Schicht = turn; Frühschicht/Nachtschicht = turni i mëngjesit / i natës; Dienstplan = orari i turneve; Überstunden = orë shtesë; Krankmeldung = vërtetim mjekësor; sich krankmelden = njoftoj se jam sëmurë; Feierabend = fundi i punës; Lohn/Gehalt = pagë/rrogë; Lohnabrechnung = fletëpagesë; brutto/netto = bruto/neto
+- preposition (Präposition) = parafjala; Probetraining = stërvitje prove; Mitgliedsbeitrag = pagesa e anëtarësisë; Mannschaft = skuadër; Ehrenamt = punë vullnetare
+- two-way prepositions (Wechselpräpositionen) = parafjalët me dy rasa
+- letters: Anrede = përshëndetja; Gruß am Ende = mbyllja; Betreff = tema; Anlage = bashkëngjitje; deshalb/trotzdem/sonst/außerdem = prandaj / prapëseprapë / ndryshe / përveç kësaj; absagen/zusagen = anuloj / pranoj
+- superlative = shkalla sipërore; comparative = shkalla krahasore; "bis Freitag" (deadline) = më së voni të premten; Station (review) = stacioni
+- Prüfer = provuesi; Antwortbogen = fleta e përgjigjeve; Zertifikat = certifikatë; "erst um zehn" = jo para orës dhjetë
+- flat: Kaltmiete = qiraja pa shpenzime shtesë; Warmmiete = qiraja me shpenzime shtesë; Nebenkosten = shpenzimet shtesë; Kaution = depozita; Besichtigung = vizita në banesë; Hausmeister = kujdestari i pallatit; Anzeige = njoftimi; Aushang = lajmërimi; Hausordnung = rregullorja e shtëpisë; einziehen / umziehen = hyj (në banesë të re) / shpërngulem
+- comparative (Komparativ) = shkalla krahasore, shkurt krahasorja; superlative (Superlativ) = shkalla sipërore, shkurt sipërorja (a2-05)
+- genitive (Genitiv) = rasa gjinore; indirect question = pyetje e tërthortë; future = e ardhmja (a2-09)

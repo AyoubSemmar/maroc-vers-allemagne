@@ -1,0 +1,715 @@
+{
+ "title": "Të gjesh një banesë — Eine Wohnung finden",
+ "intro": "Kërkimi i banesës kërkon kohë, dhe shumë njerëz i përgjigjen të njëjtit njoftim. Ju ndihmon nëse i lexoni dot shkurtesat, e dini çfarë është qiraja me dhe pa shpenzime shtesë, dhe shkruani një mesazh të shkurtër e të plotë. Në këtë mësim ndiqni gjithë rrugën: njoftimi, telefonata, vizita në banesë, kontrata, pastaj riparimet dhe rregullat e shtëpisë. Mësoni edhe të kuptoni lajmërime si „Die Heizung wird repariert“.",
+ "goals": [
+  "të lexoni njoftime banesash me shkurtesa si 2 ZKB, KM, NK, EBK",
+  "të pyesni për qiranë, depozitën dhe vizitën në banesë",
+  "t’i shkruani pronarit të banesës një mesazh të shkurtër me katër pika",
+  "të lajmëroni një defekt: **Die Heizung funktioniert nicht**",
+  "të kuptoni lajmërimet dhe rregullat e shtëpisë në pallat"
+ ],
+ "dialogue": {
+  "scene": "Luka ka lexuar një njoftim dhe i telefonon pronarit, zotit Keller. Së pari dëgjoni dhe përgjigjuni pyetjeve. Pastaj lexoni telefonatën dhe shënoni të gjithë numrat.",
+  "lines": [
+   "Keller, mirëdita.",
+   "Mirëdita, zoti Keller. Jam Luka Marino. E lexova njoftimin tuaj. A është ende e lirë banesa?",
+   "Po. Për sa vetë kërkoni?",
+   "Vetëm për mua. Jam nxënës praktikant në një restorant.",
+   "Mirë. Banesa është e vogël, 38 metra katrorë, por moderne.",
+   "Më shkon për shtat. Sa është qiraja?",
+   "Qiraja pa shpenzime shtesë është 430 euro, dhe shpenzimet shtesë janë 110 euro.",
+   "Pra 540 euro gjithsej. Po depozita?",
+   "Dy qira pa shpenzime shtesë, që bëjnë 860 euro.",
+   "Mirë. Kur mund ta shoh banesën?",
+   "A ju shkon të enjten në pesë e gjysmë?",
+   "Po, shumë mirë. Faleminderit shumë dhe mirupafshim të enjten!"
+  ],
+  "checks": [
+   [
+    "Sa paguan Luka çdo muaj?",
+    "430 + 110: „Also 540 Euro warm.“",
+    "Kjo është vetëm Kaltmiete. Nebenkosten shtohen përsipër.",
+    "Kjo është depozita. E paguan një herë."
+   ],
+   [
+    "Kush do të banojë në banesë?",
+    "„Nur für mich.“",
+    "Ai thotë se po kërkon vetëm për vete.",
+    "Zoti Keller është pronari i banesës."
+   ],
+   [
+    "Kur mund ta shohë Luka banesën?",
+    "halb sechs = ora 17.30.",
+    "halb sechs është gjysmë ore para gjashtës.",
+    "halb sechs është gjysmë ore para gjashtës, jo para pesës."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "2 ZKB, EG, EBK: gjuha e njoftimeve",
+   "text": "Njoftimet për banesa janë të shkurtra dhe plot shkurtesa. Tabela tregon ato që i shihni më shpesh.\n\n**2 ZKB** do të thotë dy dhoma **plus** kuzhina dhe banja. Në Gjermani numërohen vetëm dhomat e ndenjes dhe të gjumit: një „Zweizimmerwohnung“ ka dhomë ndenjeje dhe një dhomë gjumi.\n\n**Einbauküche** do të thotë se kuzhina e montuar është tashmë aty. Pa EBK kuzhina mund të jetë bosh, dhe duhet të sillni furrën dhe dollapët tuaj.\n\nKatet: **Erdgeschoss** është në nivelin e rrugës. **1. OG** ose **erster Stock** është një kat më lart. Një fjalë tjetër për der Stock është **das Stockwerk**.\n\n**ab sofort** do të thotë se mund të hyni që tani. **ab 1.7.** do të thotë nga 1 korriku. Mund të lexoni edhe **bis 31. Mai gültig**: oferta vlen deri atë ditë.",
+   "head": [
+    "në njoftim",
+    "fjala",
+    "kuptimi"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "dy dhoma, kuzhinë, banjë",
+     "kati përdhes",
+     "kati i tretë",
+     "sipërfaqja në metra katrorë",
+     "qiraja pa / me shpenzime shtesë",
+     "shpenzimet shtesë",
+     "kuzhinë e montuar",
+     "depozita",
+     "mund të hyni që tani"
+    ]
+   ],
+   "examples": [
+    "Banesa ka dy dhoma, një kuzhinë dhe një banjë.",
+    "Ajo është në katin e tretë dhe ka ballkon.",
+    "Banesa jonë është në katin përdhes.",
+    "Oferta vlen deri më 31 maj."
+   ],
+   "checks": [
+    [
+     "Çfarë thotë njoftimi?",
+     "2. OG është kati i dytë.",
+     "1 ZKB: një dhomë, kuzhinë, banjë. Numri 2 i përket katit.",
+     "ab 1.9.: nga 1 shtatori."
+    ],
+    [
+     "Çfarë thotë njoftimi?",
+     "EBK = Einbauküche: kuzhina është e montuar.",
+     "Kuzhina nuk numërohet. Janë tri dhoma.",
+     "EG është kati përdhes."
+    ]
+   ]
+  },
+  {
+   "title": "Qiraja pa dhe me shpenzime, depozita",
+   "text": "**Kaltmiete** janë paratë vetëm për banesën. **Nebenkosten** janë shpenzime shtesë, p.sh. për ujin, plehrat dhe pastrimin e shkallëve, dhe në shumë shtëpi edhe për ngrohjen. Të dyja bashkë janë **Warmmiete**. Këtë paguani çdo muaj.\n\nPara se të thoni po, pyesni çfarë përfshihet. **Strom** (rrymën) dhe internetin zakonisht i paguani vetë. Në disa banesa edhe **Gas** paguhet veç.\n\n**Kaution** (depozita) janë para që pronari i mban derisa banoni aty. Sipas ligjit është më së shumti **tri** Kaltmieten, dhe mund ta paguani në tri pjesë të barabarta: të parën kur fillon qiraja, dy të tjerat me dy qiratë e ardhshme. Nëse gjithçka është në rregull kur dilni, i merrni paratë mbrapsht.\n\nNjë pyetje vlen për të gjitha shumat: **Wie hoch ist …?** Me Nebenkosten është **Wie hoch sind …?**",
+   "head": [
+    "fjala",
+    "shembulli",
+    "kur?"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "çdo muaj",
+     "çdo muaj",
+     "çdo muaj: 600 + 150",
+     "një herë: këtu dy Kaltmieten"
+    ]
+   ],
+   "examples": [
+    "Sa janë shpenzimet shtesë?",
+    "Qiraja me shpenzime shtesë është 750 euro në muaj.",
+    "Rryma dhe interneti nuk përfshihen në qira.",
+    "A përfshihet ngrohja në shpenzimet shtesë?"
+   ],
+   "checks": [
+    [
+     "KM 500 €, NK 120 €. Sa paguani çdo muaj?",
+     "500 + 120: Warmmiete.",
+     "Kjo është vetëm Kaltmiete.",
+     "Nebenkosten shtohen. Nuk zbriten."
+    ],
+    [
+     "Kaltmiete është 400 euro. Sa depozitë e lejon ligji?",
+     "Më së shumti tri Kaltmieten: 3 × 400.",
+     "Kjo është më shumë se tri Kaltmieten.",
+     "Këto janë katër Kaltmieten. Është tepër."
+    ]
+   ]
+  },
+  {
+   "title": "Mesazhi i parë: katër pika",
+   "text": "Pronarët e banesave marrin shumë mesazhe. Një mesazh i mirë është i shkurtër, i sjellshëm dhe i plotë. Katër pika janë të rëndësishme:\n\n1. **Kush** jeni?\n2. **Sa vetë** do të banojnë aty?\n3. Çfarë **pune** bëni?\n4. **Kur** mund ta shihni banesën?\n\nPërdorni vetëm fjali kryesore, një mendim në çdo fjali. Filloni me **Sehr geehrte Frau …** ose **Sehr geehrter Herr …** dhe mbyllni me **Mit freundlichen Grüßen**. Shkruani Sie, Ihnen dhe Ihre me shkronjë të madhe.\n\nNë telefon thoni së pari emrin. Pastaj pyesni: Ist die Wohnung noch frei?\n\nNë mesazhin e parë mos dërgoni kopje të pasaportës ose të dhënat e bankës. Pronarit i duhen dokumente, si dëshmia e të ardhurave, vetëm më vonë, kur e doni vërtet banesën.",
+   "head": [
+    "pika",
+    "fjalia"
+   ],
+   "examples": [
+    "Mirëdita, e lexova njoftimin tuaj.",
+    "Jemi tre vetë dhe nuk kemi kafshë shtëpiake.",
+    "Prej dy vjetësh punoj në një firmë në Këln.",
+    "Mund të më telefononi pas orës 17."
+   ],
+   "checks": [
+    [
+     "Në këtë mesazh mungon një nga katër pikat. Cila?",
+     "Ajo nuk pyet kur mund ta shohë banesën.",
+     "„Wir sind drei Personen.“",
+     "„Mein Mann arbeitet als Fahrer.“"
+    ],
+    [
+     "Po i telefononi një pronari banese. Çfarë thoni së pari?",
+     "Së pari emrin, pastaj pyetjen më të rëndësishme.",
+     "du dhe mënyra urdhërore këtu nuk janë të sjellshme.",
+     "Kjo pyetje vjen shumë më vonë, pas kontratës."
+    ]
+   ]
+  },
+  {
+   "title": "Gjatë vizitës: pyetje për banesën dhe zonën",
+   "text": "Gjatë **Besichtigung** (vizitës në banesë) shikoni gjithçka dhe bëni pyetje. Është normale të pyesni shumë. Hapni dritaret, lëshoni ujin, hidhni një sy në bodrum.\n\nTabela jep pyetje dhe përgjigje tipike.\n\nPër zonën ju duhen këto fjalë:\n\n• **in der Nähe**: jo larg. Me emër: in der Nähe **von der** Schule, in der Nähe **vom** Park (von + rasa dhanore).\n• **nebenan**: në banesën ose shtëpinë ngjitur.\n• **außerhalb**: jo brenda qytetit, por jashtë tij. außerhalb **von** Köln.\n\nMe katet përdorni im: **im** Erdgeschoss, **im** ersten Stock, **im** dritten Stock.\n\nPyesni edhe kush lyen dhe riparon para se të hyni. Nëse pronari premton diçka, ajo duhet të shkruhet në kontratë.",
+   "head": [
+    "pyetja",
+    "përgjigjja"
+   ],
+   "tableCells": [
+    [
+     "(A ka banesa edhe një bodrum?)",
+     "(A është qetë këtu?)",
+     "(Kush e rinovon banesën?)",
+     "(Kur mund të hyj?)"
+    ],
+    [
+     "(Po, dhe një vend në garazh.)",
+     "(Po, vetëm në mëngjes ka pak zhurmë.)",
+     "(Këtë e bëjmë para se të hyni.)",
+     "(Nga 1 marsi.)"
+    ]
+   ],
+   "examples": [
+    "A ka ndonjë supermarket afër?",
+    "Ngjitur banon një familje me dy fëmijë.",
+    "Banesa ka çmim të mirë, por është jashtë qytetit.",
+    "Kur e keni rinovuar banjën?"
+   ],
+   "checks": [
+    [
+     "Cila fjalë përshtatet?",
+     "in der Nähe von + rasa dhanore: von dem = vom.",
+     "in der Nähe shkon me von, jo me zu.",
+     "Mungon von."
+    ],
+    [
+     "Çfarë do të thotë kjo fjali?",
+     "nebenan = në banesën ose shtëpinë ngjitur.",
+     "nebenan është shumë afër.",
+     "Atëherë ajo do të banonte një kat më poshtë."
+    ]
+   ]
+  },
+  {
+   "title": "Kontrata, depozita, çelësat",
+   "text": "Radha e sigurt është në tabelë: së pari lexoni, pastaj nënshkruani, pastaj paguani, pastaj merrni çelësat.\n\n**Mos paguani kurrë depozitë para se ta keni parë banesën dhe të keni nënshkruar kontratën.** Disa njoftime janë të rreme. Qiraja është shumë e ulët, „pronari“ është jashtë shtetit dhe premton ta dërgojë çelësin kur të keni paguar. Mos dërgoni para dhe mos u përgjigjni më.\n\n**Mietvertrag** (kontrata e qirasë) lidhet mes **Mieter** (qiramarrësit, pra jush) dhe **Vermieter** (pronarit). Merreni në shtëpi dhe lexojeni me qetësi. Nëse nuk e kuptoni, kërkoni dikë t’ju ndihmojë.\n\nKur të merrni çelësat, kalojeni banesën bashkë. Shënoni çdo dëmtim dhe bëni foto. Atëherë askush nuk mund të thotë më vonë se e keni bërë ju.\n\nPër t’u larguar, duhet të bëni **kündigen** (ta prishni kontratën): me letër të nënshkruar, një e-mail nuk mjafton. Qiramarrësi zakonisht ka afat njoftimi tre muaj. Letra duhet t’i arrijë pronarit deri në ditën e tretë të punës të muajit, atëherë ky muaj ende llogaritet.",
+   "head": [
+    "hapi",
+    "çfarë?",
+    "kuptimi"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "lexoni me kujdes kontratën",
+     "nënshkruani kontratën",
+     "dërgoni depozitën me bankë",
+     "merrni çelësat",
+     "fotografoni të gjitha dëmtimet"
+    ]
+   ],
+   "examples": [
+    "Dëshiroj ta lexoj kontratën me qetësi në shtëpi.",
+    "A mund të caktojmë një takim për çelësat?",
+    "I kemi fotografuar të gjitha dëmtimet.",
+    "Ai e prishi kontratën e banesës së tij në mars."
+   ],
+   "checks": [
+    [
+     "Nuk e keni parë banesën. Merrni këtë mesazh. Çfarë bëni?",
+     "Pa vizitë dhe pa kontratë: asnjë pagesë.",
+     "Paratë tuaja me siguri do të humbisnin. Së pari shihni banesën dhe nënshkruani.",
+     "Mos i dërgoni dokumente një njeriu që nuk e njihni."
+    ],
+    [
+     "Cila folje përshtatet?",
+     "kündigen e mbyll kontratën.",
+     "einziehen është për banesën e re. Nuk mund ta thoni me eine Wohnung si kundrinë.",
+     "Vetëm makinat ose sendet mund të funktionieren."
+    ]
+   ]
+  },
+  {
+   "title": "Diçka është prishur: si të lajmëroni një defekt",
+   "text": "A nuk ngroh ngrohja në dimër? Tregojani menjëherë **Hausmeister** (kujdestarit të pallatit) ose pronarit. Një telefonatë është e shpejtë, por shkruani edhe një mesazh me foto dhe datë.\n\nThoni tri gjëra dhe kërkoni ndihmë:\n\n1. **Cili** është problemi? Die Heizung funktioniert nicht.\n2. **Ku?** Im Schlafzimmer, dritter Stock.\n3. **Prej kur?** Seit gestern Abend.\n4. Können Sie bitte einen Handwerker schicken?\n\n**funktioniert nicht**, **geht nicht** dhe **ist kaputt** do të thonë pothuajse njësoj. Për ujin, rrymën dhe gazin njerëzit thonë **Es kommt kein Wasser**, **Es gibt keinen Strom**.\n\nA ndihet erë gazi? Atëherë është rast urgjent. Hapni dritaret, mos ndizni zjarr dhe mos prekni asnjë çelës drite apo zile. Dilni nga shtëpia dhe telefononi vetëm nga jashtë: 112 ose numrin e urgjencës së kompanisë së gazit.",
+   "head": [
+    "problemi",
+    "kërkesa"
+   ],
+   "tableCells": [
+    [
+     "(Ngrohja është prishur.)",
+     "(Nuk vjen ujë i ngrohtë.)",
+     "(Në bodrum nuk ka rrymë.)",
+     "(Dritarja nuk mbyllet.)"
+    ],
+    [
+     "(A mund të vini sot, ju lutem?)",
+     "(Ju lutem, dërgoni një teknik.)",
+     "(A mund ta kontrolloni, ju lutem?)",
+     "(Kur mund të vijë mjeshtri?)"
+    ]
+   ],
+   "examples": [
+    "Ngrohja në banjë nuk punon prej të hënës.",
+    "A mund të dërgoni një teknik, ju lutem?",
+    "Kujdestari i pallatit e ka riparuar tashmë llambën.",
+    "Kur ju përshtatet? Jam në shtëpi pas orës 16."
+   ],
+   "checks": [
+    [
+     "Cila fjali është e saktë?",
+     "Folja është në vendin 2, dhe nicht është në fund.",
+     "kein kërkon një emër. Pas foljes përdorni nicht.",
+     "Folja duhet të jetë në vendin 2."
+    ],
+    [
+     "Kujdestari pyet: „Seit wann?“ Çfarë përgjigjeni?",
+     "Problemi filloi të hënën dhe vazhdon ende.",
+     "bis tregon deri kur.",
+     "Kjo është në të ardhmen."
+    ]
+   ]
+  },
+  {
+   "title": "Die Heizung wird repariert: si të lexoni lajmërimet",
+   "text": "Në hyrje të pallatit shihni lajmërime si ky: **Die Heizung wird am Montag repariert.**\n\nKjo fjali nuk thotë **kush** e bën. Kjo këtu nuk ka rëndësi. E rëndësishme është **çfarë ndodh** dhe **kur**. Dikush do të vijë të hënën dhe do ta riparojë ngrohjen.\n\nKëtë formë e njihni nga dy pjesë:\n\n• **wird** (një send) ose **werden** (disa sende) në vendin 2\n• një formë si **repariert, geputzt, kontrolliert** në fund. E njihni nga e shkuara me haben.\n\nKrahasoni: Der Techniker **repariert** die Heizung. Tani e dini kush e bën.\n\nMos e ngatërroni me werden + profesion: Luca **wird** Koch. Aty nuk ka folje të dytë.\n\nPër tani mjafton ta **kuptoni** këtë formë. Kur shkruani, thojeni ndryshe: Ein Techniker repariert die Heizung.",
+   "head": [
+    "lajmërimi",
+    "çfarë ndodh"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Dikush e riparon ngrohjen të hënën.",
+     "Dikush i pastron shkallët çdo javë.",
+     "Dikush i pastron dritaret.",
+     "Dikush e riparon llambën në bodrum."
+    ]
+   ],
+   "examples": [
+    "Të martën kontrollohet uji në pallat.",
+    "Kazanët e plehrave merren të premten.",
+    "Në verë rinovohen të gjitha ballkonet.",
+    "Këtu plehrat ndahen."
+   ],
+   "checks": [
+    [
+     "Çfarë do të thotë lajmërimi?",
+     "Ashensori kontrollohet. Lajmërimi nuk thotë kush e bën.",
+     "Ashensori nuk bën asgjë. Diçka bëhet me të.",
+     "Lajmërimi nuk kërkon nga ju ta bëni."
+    ],
+    [
+     "Çfarë do të thotë lajmërimi?",
+     "Dikush do ta rinovojë javën e ardhshme.",
+     "wird … renoviert: nuk ka mbaruar. Ndodh javën e ardhshme.",
+     "Lajmërimi nuk thotë kush e bën, dhe nuk është kërkesë."
+    ]
+   ]
+  },
+  {
+   "title": "Rregullat e shtëpisë: orët e qetësisë dhe plehrat",
+   "text": "**Hausordnung** (rregullorja e shtëpisë) shpesh është e varur pranë derës së hyrjes. Këto fjalë ju ndihmojnë:\n\n• **ist erlaubt**: lejohet\n• **ist verboten**: ndalohet\n• një folje në fund, pa veten: Fahrräder in den Keller **stellen**. Kjo është kërkesë për të gjithë.\n\n**Orët e qetësisë** zakonisht janë nga ora 22 deri në 6, në disa shtëpi deri në 7. Të dielave dhe ditëve të festave duhet të ketë qetësi gjithë ditën. Gjatë kësaj kohe nuk lejohet muzikë e lartë as shpime me trapan. A bën shumë zhurmë një fqinj? Së pari flisni me të miqësisht.\n\n**Plehrat** ndahen. Në shumicën e qyteteve ka kazanë të ndryshëm për letrën, për mbetjet ushqimore (Bio), për ambalazhet dhe për pjesën tjetër. Ngjyrat nuk janë kudo të njëjta, prandaj pyesni fqinjët. Shishet dhe kavanozët e qelqit zakonisht hidhen në kontejnerë të mëdhenj në rrugë.",
+   "head": [
+    "rregulli",
+    "kuptimi"
+   ],
+   "tableCells": [
+    null,
+    [
+     "pa zhurmë nga ora 22 deri në 6",
+     "pa skarë në ballkon",
+     "lejohen mace dhe qen",
+     "biçikletën vendoseni në bodrum, ju lutem",
+     "hidhni letrën, mbetjet ushqimore e kështu me radhë në kazanë të ndryshëm"
+    ]
+   ],
+   "examples": [
+    "Ju lutem, ndani letrën, mbetjet ushqimore dhe qelqin.",
+    "Pas orës 22 nuk lejohet t’i shqetësoni fqinjët.",
+    "A lejohen kafshët shtëpiake në banesë?",
+    "Kazanët e plehrave janë prapa shtëpisë."
+   ],
+   "checks": [
+    [
+     "Çfarë do të thotë ky rregull?",
+     "ist verboten = man darf nicht.",
+     "nicht müssen do të thotë vetëm se nuk është e nevojshme.",
+     "Do të thotë të kundërtën."
+    ],
+    [
+     "Orët e qetësisë janë nga 22 deri në 6. Çfarë është problem?",
+     "Është pas orës 22 dhe është me zhurmë të lartë.",
+     "Leximi nuk shqetëson askënd.",
+     "Kjo është në mëngjes, jashtë orëve të qetësisë."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Kjo i ngjan pjesës 4 të leximit në provimin Goethe: njerëzit kërkojnë diçka, dhe ju zgjidhni njoftimin. Për njërin person nuk përshtatet asnjë njoftim.",
+   "checks": [
+    [
+     "Një familje me një fëmijë dhe një veturë kërkon banesë. Cili njoftim përshtatet?",
+     "Tri dhoma, garazh dhe kopsht fëmijësh ngjitur.",
+     "Nuk ka garazh, dhe ka vetëm dy dhoma.",
+     "Ka vetëm dy dhoma dhe asgjë për veturën."
+    ],
+    [
+     "Zoti Lang është 80 vjeç. Ka një qen dhe nuk mund t’i ngjitë shkallët. I duhen dy dhoma. Cili njoftim përshtatet?",
+     "Kati përdhes, dy dhoma, „Hunde erlaubt“.",
+     "Kati i tretë pa ashensor: tepër shkallë.",
+     "Ka vetëm një dhomë, dhe kafshët shtëpiake nuk lejohen."
+    ],
+    [
+     "Luka mund të paguajë gjithsej 500 euro në muaj. Nuk ka mobile për kuzhinën. Cili njoftim përshtatet?",
+     "WM 480 € është çmimi i plotë, dhe EBK është kuzhinë e montuar.",
+     "520 + 130 = 650 euro. Është tepër.",
+     "640 + 140 = 780 euro. Është tepër."
+    ],
+    [
+     "Dy miq kërkojnë tri dhoma në qendër të qytetit. Cili njoftim përshtatet?",
+     "Asnjë banesë nuk i ka të dyja: tri dhoma dhe qendrën.",
+     "Është në qendër, por ka vetëm dy dhoma.",
+     "Ka tri dhoma, por është jashtë qytetit."
+    ]
+   ]
+  },
+  {
+   "task": "Ky lajmërim është i varur pranë ashensorit. Lajmërimet e administratës së pallatit janë pjesë e provimit DTZ. Lexojeni dhe përgjigjuni pyetjeve. (die Hausverwaltung = zyra që e administron pallatin)",
+   "checks": [
+    [
+     "Çfarë duhet të bëjnë qiramarrësit të hënën?",
+     "Tekniku vjen në çdo banesë mes orës 8 dhe 12.",
+     "Ngrohjen e kontrollon tekniku. Qiramarrësit vetëm hapin derën.",
+     "Kjo vlen për të mërkurën, kur riparohet ashensori."
+    ],
+    [
+     "E saktë apo e gabuar?",
+     "„Der Aufzug wird repariert. Bitte benutzen Sie die Treppe.“",
+     "Këtë ditë riparohet ashensori."
+    ],
+    [
+     "E saktë apo e gabuar?",
+     "Garazhi po rinovohet, prandaj veturat duhet të jenë në rrugë.",
+     "Shikoni të premten: „Bitte parken Sie an diesem Tag auf der Straße.“"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "suchen merr drejtpërdrejt rasën kallëzore, pa für.",
+  "Njerëzit i vizitoni (besuchen). Banesën e shikoni (besichtigen).",
+  "in + dem = im. Nyja nuk mund të hiqet.",
+  "Folja mbetet në vendin 2.",
+  "Wo? Rasa dhanore: in der Nähe.",
+  "Është der Termin, dhe vereinbaren merr rasën kallëzore: einen.",
+  "Shkoni në një vend të ri: Wohin? + rasa kallëzore."
+ ],
+ "cloze": {
+  "task": "Amina i shkruan pronares së një banese. Zgjidhni fjalën e duhur për çdo vend bosh.",
+  "why": [
+   "Një Anzeige (njoftim) e lexoni në internet.",
+   "noch frei = askush nuk e ka marrë ende.",
+   "zwei → shumës: die Personen.",
+   "Ku punon ajo? In einem Krankenhaus.",
+   "Për një shumë parash pyesni me Wie hoch …?",
+   "Banesën e shikoni: besichtigen. vereinbaren shkon me Termin."
+  ]
+ },
+ "produce": {
+  "startsTask": "Së pari flisni. Një pronar banese ju bën këto pyetje në telefon. Përgjigjuni për veten tuaj. Pastaj shikoni një përgjigje të mundshme.",
+  "startsText": [
+   "Për dy vetë, për burrin tim dhe mua.",
+   "Punoj si shitëse në një supermarket.",
+   "Jo, nuk kemi kafshë shtëpiake.",
+   "Me dëshirë në qershor.",
+   "Të shtunën pas orës dhjetë."
+  ],
+  "task": "Keni lexuar një njoftim për një banesë. Shkruajini pronares, zonjës Lang (30 deri në 40 fjalë). Në pjesën 2 të provimit me shkrim Goethe shkruani gjithashtu një mesazh formal si ky.",
+  "points": [
+   "Kush jeni?",
+   "Sa vetë jeni?",
+   "Çfarë pune bëni?",
+   "Kur mund ta shihni banesën?"
+  ],
+  "check": [
+   "Kam shkruar diçka për të katër pikat.",
+   "Kam përdorur vetëm fjali kryesore, me foljen në vendin 2.",
+   "I kam shkruar Sie, Ihnen ose Ihre me shkronjë të madhe.",
+   "Fillon me Sehr geehrte Frau Lang dhe mbaron me Mit freundlichen Grüßen dhe emrin tim."
+  ]
+ },
+ "words": [
+  [
+   "hyj (në banesë të re)",
+   "Hyjmë në banesën e re në maj."
+  ],
+  [
+   "shpërngulja (në banesë tjetër)",
+   "Miqtë po na ndihmojnë me shpërnguljen."
+  ],
+  [
+   "rinovoj",
+   "Po e rinovojmë banjën."
+  ],
+  [
+   "kati përdhes",
+   "Ordinanca është në katin përdhes."
+  ],
+  [
+   "bodrum",
+   "Në bodrum ka një lavatriçe."
+  ],
+  [
+   "garazh",
+   "Vetura është në garazh."
+  ],
+  [
+   "kontratë",
+   "Kontrata vlen një vit."
+  ],
+  [
+   "prish kontratën (me njoftim)",
+   "Ajo e ka prishur kontratën e banesës."
+  ],
+  [
+   "caktoj, merrem vesh",
+   "Dëshiroj të caktoj një takim."
+  ],
+  [
+   "mjeshtër (grua: die Handwerkerin)",
+   "Mjeshtri vjen në orën tetë."
+  ],
+  [
+   "teknik (grua: die Technikerin)",
+   "Tekniku po e riparon ashensorin."
+  ],
+  [
+   "kontrolloj",
+   "Ju lutem, kontrollojeni faturën."
+  ],
+  [
+   "shqetësoj",
+   "A po ju shqetësoj tani?"
+  ],
+  [
+   "qetësi; pushim",
+   "Kam nevojë për pak qetësi."
+  ],
+  [
+   "afërsi; in der Nähe = afër",
+   "A ka ndonjë farmaci këtu afër?"
+  ],
+  [
+   "ngjitur",
+   "Ngjitur ka një kopsht fëmijësh."
+  ],
+  [
+   "jashtë (një qyteti)",
+   "Ata banojnë jashtë Bonit."
+  ],
+  [
+   "i ngushtë",
+   "Banja është shumë e ngushtë."
+  ],
+  [
+   "modern",
+   "Kuzhina është moderne."
+  ],
+  [
+   "me çmim të mirë, jo i shtrenjtë",
+   "Restoranti është i mirë dhe jo i shtrenjtë."
+  ],
+  [
+   "qiraja pa shpenzime shtesë",
+   "Qiraja pa shpenzime shtesë është 450 euro."
+  ],
+  [
+   "qiraja me shpenzime shtesë",
+   "Sa është qiraja me shpenzime shtesë?"
+  ],
+  [
+   "depozita",
+   "Depozitën e merrni mbrapsht më vonë."
+  ],
+  [
+   "kontratë qiraje",
+   "E kemi nënshkruar kontratën e qirasë."
+  ],
+  [
+   "qiramarrës (grua: die Mieterin)",
+   "Qiramarrësi në katin e parë është shumë i këndshëm."
+  ],
+  [
+   "vizitë për të parë banesën",
+   "Vizita është të shtunën në orën njëmbëdhjetë."
+  ],
+  [
+   "kujdestar pallati (grua: die Hausmeisterin)",
+   "Kujdestari i pallatit ka një çelës të bodrumit."
+  ],
+  [
+   "rregullat e shtëpisë",
+   "Rregullat e shtëpisë janë të varura pranë hyrjes."
+  ],
+  [
+   "rrymë",
+   "Rryma është e shtrenjtë."
+  ],
+  [
+   "gaz",
+   "Ne gatuajmë me gaz."
+  ],
+  [
+   "ndaj",
+   "Ne i ndajmë letrën dhe qelqin."
+  ],
+  [
+   "kazan plehrash",
+   "Kazani është tashmë plot."
+  ],
+  [
+   "dëmtim",
+   "E fotografova dëmtimin."
+  ],
+  [
+   "funksionoj, punoj",
+   "Furra po punon përsëri."
+  ]
+ ],
+ "practice": [
+  [
+   "Lidhni shkurtesën me fjalën.",
+   "EBK është kuzhina, EG është kati. Tri të tjerat kanë të bëjnë me para."
+  ],
+  [
+   "Sa është Kaltmiete? Dëgjoni dhe zgjidhni.",
+   "fünfhundertsechzig = 560. 140 euro janë Nebenkosten."
+  ],
+  [
+   "Sa e madhe është banesa? Dëgjoni dhe zgjidhni.",
+   "fünfundsechzig: së pari 5, pastaj 60."
+  ],
+  [
+   "Një njoftim thotë „ab 1.7.“ Çfarë do të thotë?",
+   "ab = nga kjo ditë e tutje: nga 1 korriku."
+  ],
+  [
+   "Uji, plehrat, pastrimi: shkruani fjalën.",
+   "Kaltmiete + Nebenkosten = Warmmiete."
+  ],
+  [
+   "Dëgjoni dhe shkruani fjalën që mungon.",
+   "der Handwerker riparon gjëra në shtëpi."
+  ],
+  [
+   "Renditni fjalët. Filloni me wir: Ne kërkojmë një banesë me tri dhoma.",
+   "suchen + rasa kallëzore. Pas mit: Zimmern, me -n."
+  ],
+  [
+   "Renditni fjalët e pyetjes: A mund të caktojmë një takim nesër?",
+   "Folja können vjen e para, vereinbaren qëndron në fund."
+  ],
+  [
+   "Cila fjali është e saktë?",
+   "Wo? in der Nähe, pastaj von + dem = vom."
+  ],
+  [
+   "Shkruani formën e shkurtër.",
+   "in + dem = im."
+  ],
+  [
+   "Po lajmëroni një problem. Cila fjali është e saktë?",
+   "Folja është në vendin 2, nicht është në fund."
+  ],
+  [
+   "Paratë që pronari i mban derisa banoni aty: shkruani fjalën.",
+   "die Kaution: më së shumti tri Kaltmieten."
+  ],
+  [
+   "Një lajmërim thotë „Am Montag werden die Fenster geputzt.“ Çfarë do të thotë?",
+   "Thotë çfarë ndodh. Nuk thotë kush e bën."
+  ],
+  [
+   "Një lajmërim thotë „Der Keller wird im Juni renoviert.“ Çfarë do të thotë?",
+   "wird … renoviert: dikush e bën në qershor."
+  ],
+  [
+   "Një rregull thotë „Grillen ist nur im Garten erlaubt.“ Çfarë do të thotë?",
+   "nur im Garten: në të gjitha vendet e tjera është e ndaluar."
+  ],
+  [
+   "Thojeni si në një rregullore shtëpie.",
+   "man darf nicht = ist verboten."
+  ],
+  [
+   "Thojeni me funktionieren.",
+   "er funktioniert, dhe nicht në fund."
+  ],
+  [
+   "Shkruani foljen në formën e duhur.",
+   "einziehen ka dy pjesë: ein qëndron në fund."
+  ],
+  [
+   "Shkruani foljen: „shqetësoj“.",
+   "jemanden stören = shqetësoj dikë."
+  ],
+  [
+   "Kur është vizita? Dëgjoni mesazhin dhe zgjidhni.",
+   "Jo të mërkurën. 17 Uhr 30 = halb sechs."
+  ],
+  [
+   "Shkruani foljen në formën e duhur.",
+   "man merr të njëjtën formë si er: man trennt."
+  ],
+  [
+   "Renditni fjalët. Filloni me im Keller: Prej djeshit nuk ka dritë në bodrum.",
+   "Shprehja e vendit është në vendin 1, pastaj vjen gibt es."
+  ],
+  [
+   "Dokumenti me të gjitha rregullat për banesën dhe qiranë: shkruani fjalën.",
+   "der Mietvertrag: lexojeni para se ta nënshkruani."
+  ],
+  [
+   "Cila fjali është e saktë?",
+   "Vend i ri: stellen + rasa kallëzore."
+  ],
+  [
+   "Shkruani fjalën në formën e duhur.",
+   "gefallen + rasa dhanore: uns."
+  ],
+  [
+   "I kujt është çelësi? Shkruani fjalën që mungon.",
+   "von + rasa dhanore tregon kujt i përket."
+  ],
+  [
+   "Përdorni fjalën e shkurtër për foton.",
+   "Sendi (es) vjen para personit."
+  ],
+  [
+   "Shkruani formën e duhur.",
+   "umziehen shkon nga A në B: sind."
+  ],
+  [
+   "Thoni: Mirëdita, a është ende e lirë banesa?",
+   ""
+  ],
+  [
+   "Thoni: Prej djeshit nuk vjen ujë i ngrohtë.",
+   ""
+  ]
+ ]
+}
