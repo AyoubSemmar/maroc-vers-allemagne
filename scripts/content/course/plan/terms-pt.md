@@ -62,3 +62,8 @@ Give the German term in brackets the first time a lesson uses it: dativo (Dativ)
 | table heads and cells in English (word, noun, verb, adjective, example, practice, answer) | always translated: palavra, substantivo, verbo, adjetivo, exemplo, prática, resposta | left in English |
 | um 14 Uhr, bis 22 Uhr; die PIN | às 14 horas, até as 22 horas; o PIN | às 14 Uhr, a PIN |
 | a reason about the German word „um“ | „um“ in quotation marks (Depois de „um“ …) | um without marks (= the article um) |
+| indirect question, stressed syllable (B1) | pergunta indireta; sílaba forte, "forte na primeira parte" | |
+| clause word (weil, dass ...) (B1) | conjunção que manda o verbo para o fim | palavra de oração |
+| sich duzen / siezen (B1) | tratar-se por du / por Sie | |
+| time clause, adverb (B1) | oração de tempo; advérbio | |
+| Plusquamperfekt (B1) | mais-que-perfeito (Plusquamperfekt), "tinha aberto" | |
