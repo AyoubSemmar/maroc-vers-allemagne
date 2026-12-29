@@ -1,0 +1,672 @@
+{
+ "title": "Rrugës: bileta, vonesa, udhëzime për rrugën — Unterwegs: Tickets, Verspätung, Wegbeschreibung",
+ "intro": "Treni juaj anulohet, dhe njoftimi mbaron pas dhjetë sekondash. Ose dikush në rrugë ju pyet për rrugën. Në këtë mësim blini një biletë, kuptoni tabelat dhe njoftimet dhe e shpjegoni rrugën hap pas hapi. Mësoni edhe kur thuhet nach, in, an, auf ose zu, dhe si bëni një premtim me **werden**.",
+ "goals": [
+  "të blini një biletë në sportel dhe t’u përgjigjeni pyetjeve",
+  "të kuptoni njoftimet për vonesa, binarë dhe trena të anuluar",
+  "të pyesni për rrugën dhe ta shpjegoni: **an der Kirche vorbei, die Straße entlang**",
+  "të thoni ku po shkoni: **nach Bonn, ans Meer, in die Schweiz**",
+  "të bëni një premtim me **werden**: Ich werde dich anrufen"
+ ],
+ "dialogue": {
+  "scene": "Diego është në sportelin e biletave në Këln. Do të vizitojë një mik. Së pari dëgjoni dhe përgjigjuni pyetjeve. Pastaj lexoni tekstin dhe kërkoni fjalët për biletën.",
+  "lines": [
+   "Mirëdita! Një biletë për në Hamburg, ju lutem. Vajtje-ardhje.",
+   "Kur doni të udhëtoni?",
+   "Të premten rreth orës nëntë. Dhe të dielën në mbrëmje kthim.",
+   "Ka një ICE në orën 9.10. Me atë nuk keni pse të ndërroni tren.",
+   "Shumë mirë. Sa kushton?",
+   "Në klasën e dytë 89 euro. Doni të rezervoni një vend?",
+   "Po, ju lutem. Një vend te dritarja.",
+   "Atëherë bëhen 99 euro.",
+   "Dhe nga cili binar niset treni?",
+   "Nga binari 5. Ja bileta juaj. Udhëtim të mbarë!"
+  ],
+  "checks": [
+   [
+    "Kur kthehet Diego?",
+    "„Und am Sonntagabend zurück.“",
+    "Të premten ai shkon në Hamburg.",
+    "Kthehet të dielën, por jo në mëngjes."
+   ],
+   [
+    "Çfarë thotë gruaja për trenin?",
+    "„Da müssen Sie nicht umsteigen.“",
+    "Për vonesë nuk flet askush.",
+    "nicht umsteigen: ai mund të qëndrojë në të njëjtin tren."
+   ],
+   [
+    "Sa paguan Diego në fund?",
+    "Me vendin e rezervuar janë 99 euro.",
+    "Ky është çmimi pa rezervim.",
+    "Ky numër nuk është në bisedë."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Në sportel: Einmal nach Hamburg, bitte",
+   "text": "Në stacion mund të blini biletë në sportel, te makina ose në një aplikacion. Në sportel mjafton një fjali e shkurtër: numri, qyteti, dita. **Einmal nach Hamburg, bitte** do të thotë një biletë, **zweimal** do të thotë dy.\n\nPastaj njeriu në sportel pyet. Këto fjalë vijnë çdo herë:\n\n• **einfach** = vetëm një drejtim; **hin und zurück** = vajtje-ardhje. Udhëtimi i parë është die **Hinfahrt**, i dyti die **Rückfahrt**.\n• **erste** ose **zweite Klasse**. Klasa e dytë është më e lirë.\n• **mit Reservierung**: paguani pak më shumë, dhe një vend është juaji.\n\nPër autobus, tramvaj dhe S-Bahn ka **Tageskarte** (një ditë) dhe **Monatskarte** (një muaj). Ka edhe një biletë mujore për gjithë Gjermaninë, Deutschlandticket. Është abonim. Mund ta përdorni në autobusë, tramvaje dhe trena rajonalë, por jo në trenat e shpejtë të distancave të gjata si ICE.\n\nBlijeni biletën para se të hipni. Në shumicën e trenave nuk mund ta blini më.",
+   "head": [
+    "në sportel",
+    "ju"
+   ],
+   "tableCells": [
+    [
+     "(Ku doni të udhëtoni?)",
+     "(Vetëm vajtje apo vajtje-ardhje?)",
+     "(Klasa e parë apo e dytë?)",
+     "(Doni të rezervoni një vend?)",
+     "(Si doni të paguani?)"
+    ],
+    [
+     "(Një biletë për në Hamburg, ju lutem.)",
+     "(Vajtje-ardhje, ju lutem.)",
+     "(Klasa e dytë, ju lutem.)",
+     "(Po, ju lutem. Një vend te korridori.)",
+     "(Me kartë, ju lutem.)"
+    ]
+   ],
+   "examples": [
+    "Dy bileta për në Bon, ju lutem. Vetëm vajtje.",
+    "Do të doja një vend te dritarja.",
+    "A vlen bileta mujore edhe në autobus?",
+    "A duhet të ndërroj tren?"
+   ],
+   "checks": [
+    [
+     "Sot udhëtoni për në Lajpcig dhe nesër ktheheni. Çfarë blini?",
+     "hin und zurück = vajtje-ardhje.",
+     "Një biletë ditore është për autobusë dhe tramvaje në një vend, për një ditë.",
+     "Atëherë nuk keni biletë për kthim."
+    ],
+    [
+     "Dëgjoni pyetjen. Cila përgjigje shkon?",
+     "„Erste oder zweite Klasse?“ – „Zweite, bitte.“",
+     "Pyetja është për klasën, jo për qytetin.",
+     "Pyetja është për klasën, jo për vendin."
+    ]
+   ]
+  },
+  {
+   "title": "Njoftimet: kushtojini vëmendje tri gjërave",
+   "text": "Një njoftim është i shpejtë dhe i fortë, dhe shpesh e dëgjoni vetëm një herë. Nuk ju duhet çdo fjalë. Kushtojini vëmendje tri gjërave: **cili tren, cila orë ose cili binar, çfarë është ndryshe sot**.\n\nRadha është pothuajse gjithmonë e njëjtë: së pari treni dhe qyteti, pastaj ora e zakonshme, pastaj lajmi. Lajmi vjen në fund: „… hat heute etwa 20 Minuten Verspätung.“\n\nFjalë që ju ndryshojnë planin:\n• **Verspätung**: treni vjen më vonë. **etwa** = rreth.\n• **fällt aus** (nga ausfallen): treni nuk vjen fare.\n• **heute von Gleis 8**: një binar tjetër.\n• **der nächste Zug**: treni që mund të merrni në vend të tij.\n\nArsyeja shpesh fillon me **wegen**: wegen einer Störung, wegen eines Unfalls. Me shkrim pas wegen vjen rasa gjinore (Genitiv); në bisedë shpesh dëgjohet rasa dhanore. Për tani mësojeni **wegen einer Störung** si një shprehje. Te fjalët me die në njëjës të dyja tingëllojnë njësoj: einer Störung.\n\nTabelat tregojnë të njëjtat lajme shkurt: **fällt aus**, **20 Min. später**, **heute Gleis 8**.",
+   "head": [
+    "njoftimi",
+    "çfarë do të thotë për ju"
+   ],
+   "tableCells": [
+    null,
+    [
+     "prisni deri rreth orës 10.34",
+     "treni juaj nuk vjen",
+     "arsyeja është një defekt",
+     "shkoni te një binar tjetër",
+     "ka një tren tjetër në orën 10.45"
+    ]
+   ],
+   "examples": [
+    "Treni për në Bon anulohet sot.",
+    "S-Bahn ka vonesë për shkak të një defekti.",
+    "E humba lidhjen me trenin tjetër.",
+    "A shkon ky tren në drejtim të stacionit qendror?"
+   ],
+   "checks": [
+    [
+     "Doni të shkoni në Trier. Dëgjoni. Çfarë bëni?",
+     "„… heute von Gleis 12.“",
+     "Treni nuk ka vonesë. Niset nga një binar tjetër.",
+     "Ai është binari i zakonshëm, por jo sot."
+    ],
+    [
+     "Lexoni në tabelë: “14.05 Regionalzug nach Trier: fällt aus”. Çfarë do të thotë?",
+     "ausfallen = treni nuk niset.",
+     "Ajo do të ishte 5 Min. später. 14.05 është ora e nisjes.",
+     "aussteigen është një folje tjetër: të zbresësh."
+    ]
+   ]
+  },
+  {
+   "title": "Wohin? nach, in, an, auf, zu",
+   "text": "Kur thoni ku po shkoni, zgjidhni mes pesë fjalëve të vogla. Lloji i vendit vendos.\n\n• **nach**: qytete dhe shtete pa nyjë: nach Wien, nach Spanien. Edhe nach Hause.\n• **in** + rasa kallëzore: shtete me nyjë dhe dhoma ose ndërtesa ku hyni: in die Schweiz, ins Hotel.\n• **an** + rasa kallëzore: ujë: ans Meer, an den See, an die Küste.\n• **auf** + rasa kallëzore: ishuj dhe disa vende të hapura: auf die Insel, auf den Markt. Por emri i një ishulli pa nyjë merr nach: nach Mallorca.\n• **zu** + rasa dhanore: njerëz, dhe një vend si synim: zum Arzt, zum Bahnhof.\n\nKur jeni atje, pyetja është **Wo?** Atëherë nach bëhet **in** (por: nach Hause → **zu** Hause, nach Mallorca → **auf** Mallorca), zum Arzt bëhet **beim** Arzt, zum Bahnhof bëhet **am** Bahnhof. in, an, auf tani kërkojnë rasën dhanore: Wir sind **am** Meer.\n\nNdonjëherë janë të mundshme dy: **zur** Bank është vetëm drejtimi, **in die** Bank do të thotë që hyni brenda.\n\nKujdes: **der See** është liqen, **die See** është deti, si das Meer.",
+   "head": [
+    "fjala",
+    "Wohin?",
+    "Wo?"
+   ],
+   "examples": [
+    "Në korrik fluturojmë për në Marok.",
+    "Diego shkon me miq në det.",
+    "Turistët shkojnë me kënaqësi në këtë ishull.",
+    "A vjen me mua në bibliotekë?"
+   ],
+   "checks": [
+    [
+     "Cila fjali është e saktë?",
+     "Italien nuk ka nyjë: nach.",
+     "zu është për njerëz dhe për një synim në qytet, jo për shtete.",
+     "auf është për ishuj dhe disa vende të hapura."
+    ],
+    [
+     "Cilat fjalë shkojnë?",
+     "das Meer, dhe Wohin? an + das = ans.",
+     "ins Meer do të thotë brenda në ujë.",
+     "nach është për qytete dhe shtete pa nyjë."
+    ]
+   ]
+  },
+  {
+   "title": "Udhëzime për rrugën: pranë kishës, përgjatë rrugës",
+   "text": "Ju njihni geradeaus, links, rechts dhe an der Ampel. Me disa shprehje të tjera mund të përshkruani çdo rrugë.\n\n• **bis zu** + rasa dhanore: bis zur Kreuzung, bis zum Park. Shkoni deri atje dhe ndaleni.\n• **über** + rasa kallëzore: über die Brücke, über den Platz. E kaloni.\n• **durch** + rasa kallëzore: durch den Park. Hyni dhe dilni përsëri.\n• **an** … **vorbei** + rasa dhanore: an der Kirche vorbei. Kisha është pranë jush dhe ju vazhdoni.\n• **entlang** + rasa kallëzore zakonisht qëndron **pas** emrit: die Straße entlang, den Fluss entlang. Dëgjohet edhe an + rasa dhanore me të: **am** Fluss **entlang**.\n• **um die Ecke**: ktheheni në qoshe.\n\n**abbiegen** do të thotë të kthehesh: Biegen Sie an der Ampel links **ab**. Me makinë dhe në këmbë është e njëjta fjalë.\n\nKur dikush ju shpjegon rrugën, përsëriteni me fjalë të shkurtra: Also, geradeaus, dann links. Kështu e vini re menjëherë nëse mungon diçka. Nëse jo: Können Sie das bitte noch einmal sagen?",
+   "head": [
+    "fjala",
+    "shembull"
+   ],
+   "tableCells": [
+    [
+     "(deri te)",
+     "(përmbi, matanë)",
+     "(përmes)",
+     "(pranë, duke kaluar)",
+     "(përgjatë)",
+     "(pas qoshes)",
+     "(të kthehesh)"
+    ]
+   ],
+   "examples": [
+    "Kaloni sheshin e tregut dhe pastaj ecni përgjatë Bahnhofstraße.",
+    "Në kryqëzimin e dytë kthehuni djathtas.",
+    "Kaloni pranë furrës, dhe keni arritur.",
+    "Farmacia është sapo ktheni qoshen."
+   ],
+   "checks": [
+    [
+     "Cila fjali është e saktë?",
+     "an + rasa dhanore, dhe vorbei në fund.",
+     "Vendi merr rasën dhanore, dhe vorbei qëndron në fund.",
+     "an … vorbei kërkon rasën dhanore: an der Post."
+    ],
+    [
+     "Dëgjoni rrugën. Ku kthehet majtas ky njeri?",
+     "Së pari përmbi urë, pastaj majtas.",
+     "Te semafori njeriu shkon drejt.",
+     "Në fund njeriu kalon pranë kishës."
+    ]
+   ]
+  },
+  {
+   "title": "hin dhe her: larg meje, drejt meje",
+   "text": "**hin** dhe **her** janë dy fjalë të vogla për drejtimin. Mendoni për njeriun që flet.\n\n• **hin**: larg meje, te një vend tjetër. Ich gehe **hin**.\n• **her**: drejt meje. Komm **her**!\n\nI njihni tashmë: wo**hin** pyet për synimin, wo**her** pyet nga vjen dikush, dhe **hin** und zurück është vajtja dhe kthimi. Njerëzit e ndajnë edhe wohin: **Wo** gehst du **hin**?\n\nAto bashkohen edhe me fjalë të tjera të vogla: **heraus** (jashtë, drejt meje), **herein** (brenda, drejt meje). Drejtimi tjetër është hinaus, hinein. Kur trokitni në një derë, dëgjoni **Herein!**\n\nNë bisedë njerëzit i shkurtojnë këto fjalë dhe i përdorin për të dy drejtimet: **raus** (jashtë), **rein** (brenda), **rauf** (lart), **runter** (poshtë). Wir gehen **raus**. Komm **rein**! Në një letër zyrtare përdorni fjalët e gjata.\n\nTë gjitha funksionojnë si pjesa e parë e një foljeje me dy pjesë: qëndrojnë në fund. Ich gehe jetzt **raus**.",
+   "head": [
+    "e gjatë",
+    "në bisedë",
+    "shembull"
+   ],
+   "tableCells": [
+    [
+     "(jashtë)",
+     "(brenda)",
+     "(lart)",
+     "(poshtë)"
+    ],
+    null,
+    [
+     "(Dil jashtë, ka diell!)",
+     "(Hyr brenda, është ftohtë!)",
+     "(Ngjitu lart, jam në katin e tretë.)",
+     "(Zbrit poshtë, taksia erdhi!)"
+    ]
+   ],
+   "examples": [
+    "Koncerti është në parkun e qytetit. A do të shkosh edhe ti atje?",
+    "Zonja Berger është në zyrë. Ju lutem, hyni.",
+    "Moti është i bukur. A të dalim jashtë?",
+    "Ashensori është prishur. Duhet të ngjitemi në këmbë."
+   ],
+   "checks": [
+    [
+     "Një vizitor troket. Ju jeni brenda në dhomë. Çfarë thoni?",
+     "Vizitori hyn drejt jush: herein.",
+     "Kjo e nxjerr vizitorin jashtë.",
+     "hin do të thotë larg jush."
+    ],
+    [
+     "Cila fjalë shkon?",
+     "Larg nga këtu, te festa: hin.",
+     "her është drejt njeriut që flet. Festa është diku tjetër.",
+     "rein do të thotë brenda në një dhomë."
+    ]
+   ]
+  },
+  {
+   "title": "Mit welchem Zug? welch- në tri rasa",
+   "text": "**Welcher?** pyet për një nga disa: ka tre trena, cilin keni parasysh? Merr të njëjtat mbaresa si **der, die, das**. Pra i njihni tashmë.\n\n• der Zug → **Welcher** Zug fährt nach Kiel? (rasa emërore)\n• den Zug → **Welchen** Zug nimmst du? (rasa kallëzore)\n• mit dem Zug → Mit **welchem** Zug kommst du? (rasa dhanore)\n\nParafjala qëndron para welch-, në fillim të pyetjes: **Von welchem** Gleis …? **In welche** Richtung …? **An welcher** Haltestelle …? Nuk mund të qëndrojë vetëm në fund të pyetjes.\n\nPërgjigjeni me nyjën ose me dies-: Mit **dem** Zug um neun. In **diese** Richtung.\n\nDy pyetje që ju duhen çdo ditë në qytet: **Mit welcher Linie** komme ich zum Zoo? **An welcher Haltestelle** muss ich aussteigen?",
+   "note": "Në shqip thoni „në cilën rrugë banon?“. Edhe në gjermanisht parafjala vjen e para: **In** welcher Straße wohnst du?",
+   "head": [
+    "emri",
+    "rasa emërore",
+    "rasa kallëzore",
+    "rasa dhanore"
+   ],
+   "examples": [
+    "Nga cili binar niset ICE për në Berlin?",
+    "Cilin autobus duhet të marrim?",
+    "Në cilën rrugë banon?",
+    "Me cilën linjë shkoni në punë?"
+   ],
+   "checks": [
+    [
+     "Cila formë shkon këtu?",
+     "in + rasa dhanore (Wo?): die Stadt → in welcher Stadt.",
+     "Kjo është rasa emërore ose kallëzore. Pas in + Wo? ju duhet rasa dhanore.",
+     "welchem i përket der dhe das. Është die Stadt."
+    ],
+    [
+     "Cila pyetje është e saktë?",
+     "Së pari mit, pastaj welch- në rasën dhanore: der Bus → welchem Bus.",
+     "mit duhet të qëndrojë në fillim, para welchem.",
+     "mit kërkon rasën dhanore: welchem."
+    ]
+   ]
+  },
+  {
+   "title": "Ich werde dich anrufen: një premtim për më vonë",
+   "text": "Në gjermanisht zakonisht flitet për të ardhmen me **kohën e tashme** dhe një fjalë kohe: **Morgen fahre** ich nach Bonn. **Nächste Woche beginnt** der Kurs. Kjo është e zakonshme në bisedë, në mesazhe dhe në provim.\n\nKa edhe një formë të vërtetë të së ardhmes: **werden + paskajore**. werden qëndron në vendin 2, paskajorja në fund: Ich **werde** dich morgen **anrufen**. Shikoni du **wirst** dhe er **wird**: zanorja ndryshon.\n\nKur përdoret?\n• një premtim: Ich **werde** pünktlich **sein**.\n• një plan i sigurt: Wir **werden** im Herbst **umziehen**.\n• një njoftim: Wir **werden** in wenigen Minuten Köln **erreichen**.\n\nPra nuk keni pse ta përdorni shpesh këtë formë, por duhet ta kuptoni. Folja me dy pjesë mbetet e plotë në fund: anrufen, umziehen.\n\nMos e ngatërroni me wollen: Ich **will** kommen tregon çfarë dua. Ich **werde** kommen tregon se do të ndodhë.",
+   "head": [
+    "veta",
+    "werden",
+    "shembull"
+   ],
+   "examples": [
+    "Do të të shkruaj një mesazh nga stacioni.",
+    "A do të punosh përsëri të hënën?",
+    "Pas dy orësh do të jemi në Hamburg.",
+    "Treni do të mbërrijë në Këln në orën 18.40."
+   ],
+   "checks": [
+    [
+     "Cila formë shkon këtu?",
+     "der Kurs = er: er wird.",
+     "werdet i përket ihr.",
+     "werde i përket ich."
+    ],
+    [
+     "Është e diel. Çfarë thonë zakonisht njerëzit për të nesërmen?",
+     "Mjaftojnë një fjalë kohe dhe koha e tashme.",
+     "Pas morgen folja duhet të vijë menjëherë.",
+     "Kjo është koha e shkuar."
+    ]
+   ]
+  },
+  {
+   "title": "Në rrugë: trafiku në radio",
+   "text": "Olehu është shofer. Në kamion ai dëgjon lajmet e trafikut disa herë në ditë. Edhe këtu kushtojini vëmendje tri gjërave: **cila autostradë, ku, cili është problemi**.\n\nAutostradat kanë një A dhe një numër: **A3**. Vendi jepet me **zwischen** … **und**. Pastaj vjen problemi:\n\n• **der Stau**: makinat qëndrojnë ose ecin shumë ngadalë. Gjatësia është në kilometra.\n• **die Baustelle**: dikush po ndërton atje, prandaj rruga është e ngushtë.\n• **die Umleitung**: duhet të merrni një rrugë tjetër.\n• **gesperrt**: e mbyllur për trafikun. Kjo është vetëm për ta kuptuar.\n\n**vorwärts** do të thotë përpara. Në një Stau ecni vorwärts vetëm shumë ngadalë.\n\nNë pjesën e dëgjimit në provim dëgjoni një tekst të tillë me një pyetje. Lexojeni pyetjen para se të dëgjoni dhe kushtojini vëmendje fjalës që ju duhet: një numër, një vend, një këshillë si **Fahren Sie bitte** …",
+   "head": [
+    "fjala",
+    "në radio"
+   ],
+   "tableCells": [
+    [
+     "(bllokim trafiku)",
+     "(punime, kantier)",
+     "(rrugë anësore)",
+     "(aksident)"
+    ],
+    [
+     "(Pesë kilometra bllokim në A3.)",
+     "(Punime mes Këlnit dhe Bonit.)",
+     "(Ju lutem, merrni rrugën anësore përmes Siegburg.)",
+     "(Rruga është e mbyllur pas një aksidenti.)"
+    ]
+   ],
+   "examples": [
+    "Në A3 ka bllokim trafiku për shkak të punimeve.",
+    "Rruga anësore kalon përmes qendrës së qytetit.",
+    "Po ecim përpara vetëm ngadalë.",
+    "Të premten pasdite ka gjithmonë shumë trafik."
+   ],
+   "checks": [
+    [
+     "Dëgjoni radion. Sa i gjatë është bllokimi?",
+     "„… acht Kilometer Stau.“",
+     "A3 është emri i autostradës.",
+     "Ju dëgjoni acht, jo achtzehn."
+    ],
+    [
+     "Shihni tabelën “Umleitung”. Çfarë do të thotë?",
+     "Lini rrugën e zakonshme dhe ndiqni tabelat.",
+     "Ajo do të ishte tabela për një Parkplatz.",
+     "Tabela nuk thotë asgjë për shpejtësinë tuaj."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Ky njoftim është varur te stacioni i tramvajit. Fahrgäste janë njerëzit që përdorin autobus ose tren. Lexoni njoftimin dhe përgjigjuni pyetjeve.",
+   "checks": [
+    [
+     "Amina do të shkojë nga stacioni qendror në spital më 10 tetor. Çfarë merr?",
+     "„Zwischen Hauptbahnhof und Krankenhaus fahren Busse.“",
+     "Tramvaji shkon vetëm deri te stacioni qendror.",
+     "Njoftimi nuk thotë asgjë për S-Bahn."
+    ],
+    [
+     "E saktë apo e gabuar?",
+     "„Ihre Fahrkarten sind auch in den Bussen gültig.“",
+     "Shikoni rreshtat e fundit: biletat vlejnë edhe në autobusë."
+    ],
+    [
+     "E saktë apo e gabuar?",
+     "Gjashtë herë në orë nga e hëna në të premte, vetëm dy herë në fundjavë.",
+     "Krahasoni sechsmal dhe zweimal pro Stunde."
+    ]
+   ]
+  },
+  {
+   "task": "Jonasi shpjegon rrugën për në banesën e tij. Vizatojeni rrugën në një fletë ndërsa lexoni. Pastaj përgjigjuni pyetjeve.",
+   "checks": [
+    [
+     "Ku zbret Diego nga U-Bahn?",
+     "„An der Haltestelle Stadtpark steigst du aus.“",
+     "Richtung Zoo tregon vetëm drejtimin e trenit.",
+     "Atje ai hipën."
+    ],
+    [
+     "Çfarë bën Diego pas urës?",
+     "„Nach der Brücke biegst du links ab.“",
+     "Parku vjen para urës.",
+     "Kjo vjen më vonë, pas kishës."
+    ],
+    [
+     "Ku është banesa?",
+     "„… direkt neben einer Bäckerei.“",
+     "Ai kalon pranë kishës dhe pastaj kthehet djathtas.",
+     "Kopshti zoologjik është vetëm në emrin e drejtimit: Richtung Zoo."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Qytete dhe shtete pa nyjë: nach.",
+  "Shtete me nyjë: in + rasa kallëzore.",
+  "an … vorbei kërkon rasën dhanore.",
+  "entlang qëndron pas emrit.",
+  "mit + rasa dhanore: der Zug → welchem Zug.",
+  "ausfallen ka dy pjesë: aus shkon në fund.",
+  "Pas werden paskajorja qëndron pa zu."
+ ],
+ "cloze": {
+  "task": "Priya i shkruan burrit nga stacioni. Zgjidhni fjalën e duhur për çdo vend bosh.",
+  "why": [
+   "Jeni në peron: am Bahnsteig.",
+   "aus qëndron në fund të fjalisë: ausfallen, der Zug fällt aus.",
+   "Thuhet Verspätung haben.",
+   "Pas muss paskajorja qëndron në fund.",
+   "ich werde + paskajore: një premtim.",
+   "Arjuni e merr atje dhe e çon në shtëpi: vom Hauptbahnhof abholen."
+  ]
+ },
+ "produce": {
+  "startsTask": "Së pari flisni. Karta ju tregon situatën. Thoni një ose dy fjali, pastaj shikoni një përgjigje të mundshme.",
+  "startsText": [
+   "Mirëdita! Një biletë për në Berlin të premten, ju lutem. Vajtje-ardhje.",
+   "Më falni, si shkohet te posta?",
+   "Ecni drejt deri te semafori dhe pastaj kthehuni majtas.",
+   "Treni im ka njëzet minuta vonesë. Do të vij më vonë.",
+   "Nesër shkoj me tren te motra ime."
+  ],
+  "task": "Tani shkruani një mesazh (25 deri në 40 fjalë). Një mik po ju vjen për vizitë me autobus ose tren. Shpjegoni rrugën nga stacioni deri te shtëpia juaj. Emrat e rrugëve mund t’i shpikni.",
+  "points": [
+   "Ku zbret miku juaj?",
+   "Si ecën miku juaj nga atje?",
+   "Çfarë është pranë shtëpisë suaj?"
+  ],
+  "check": [
+   "Kam shkruar diçka për të tria pikat.",
+   "Kam përdorur të paktën tri nga këto: bis zu, über, durch, an … vorbei, entlang, abbiegen.",
+   "Pas bis zu dhe an … vorbei vjen rasa dhanore, pas über dhe durch rasa kallëzore.",
+   "Ka një përshëndetje në fillim dhe një mbyllje me emrin tim."
+  ]
+ },
+ "words": [
+  [
+   "orar (i autobusëve, trenave)",
+   "Orari është varur te stacioni."
+  ],
+  [
+   "mjet transporti",
+   "Cilin mjet transporti ju pëlqen më shumë të përdorni?"
+  ],
+  [
+   "trafik",
+   "Këtu në mëngjes ka shumë trafik."
+  ],
+  [
+   "stacion qendror",
+   "Autobusi shkon te stacioni qendror."
+  ],
+  [
+   "tren i shpejtë për distanca të gjata (Intercity-Express)",
+   "ICE nuk ndalet në çdo qytet."
+  ],
+  [
+   "linjë (autobusi, tramvaji)",
+   "Linja 5 shkon te spitali."
+  ],
+  [
+   "udhëtim vajtje",
+   "Gjatë vajtjes fjeta."
+  ],
+  [
+   "udhëtim kthimi",
+   "Kthimi është të dielën në mbrëmje."
+  ],
+  [
+   "rezervim",
+   "Pa rezervim nuk gjetëm vend."
+  ],
+  [
+   "fluturim",
+   "Fluturimi për në Kazablankë zgjat pothuajse katër orë."
+  ],
+  [
+   "humb (trenin, autobusin)",
+   "Shpejt, do ta humbim autobusin!"
+  ],
+  [
+   "anulohet",
+   "Kursi u anulua dje."
+  ],
+  [
+   "defekt, ndërprerje",
+   "Në U-Bahn ka një defekt."
+  ],
+  [
+   "për shkak të",
+   "Rruga është e mbyllur për shkak të punimeve."
+  ],
+  [
+   "kantier, punime",
+   "Para shtëpisë sonë ka punime."
+  ],
+  [
+   "bllokim trafiku",
+   "Qëndruam një orë në bllokim trafiku."
+  ],
+  [
+   "rrugë anësore",
+   "Sot autobusi shkon me rrugë anësore."
+  ],
+  [
+   "drejtim",
+   "Në cilin drejtim duhet të shkojmë?"
+  ],
+  [
+   "kthehem (majtas, djathtas)",
+   "Këtu nuk lejohet të ktheheni majtas."
+  ],
+  [
+   "përgjatë",
+   "Po ecim ngadalë përgjatë rrugës."
+  ],
+  [
+   "pranë, duke kaluar",
+   "Autobusi kalon pranë kopshtit zoologjik."
+  ],
+  [
+   "përpara",
+   "Në bllokim ecet përpara vetëm ngadalë."
+  ],
+  [
+   "hartë qyteti",
+   "A keni një hartë të Këlnit?"
+  ],
+  [
+   "turist (një grua: die Touristin)",
+   "Në verë këtu ka shumë turistë."
+  ],
+  [
+   "shëtitje me radhë, tur në këmbë",
+   "Turi në qytetin e vjetër fillon në dy."
+  ],
+  [
+   "tur, udhëtim i shkurtër",
+   "Bëmë një tur me biçikletë."
+  ],
+  [
+   "vendqëndrim për të fjetur",
+   "Po kërkojmë një vendqëndrim të lirë."
+  ],
+  [
+   "çantë shpine",
+   "Pasaporta ime është në çantën e shpinës."
+  ],
+  [
+   "det (der See = liqen)",
+   "Në verë shumë njerëz shkojnë në det."
+  ]
+ ],
+ "practice": [
+  [
+   "Sa kushton bileta? Dëgjoni dhe zgjidhni.",
+   "achtundsiebzig: së pari tetë, pastaj shtatëdhjetë."
+  ],
+  [
+   "Jeni në sportelin e biletave. Cila fjali është e saktë?",
+   "Qytete: nach."
+  ],
+  [
+   "Lidhni fjalën me kuptimin.",
+   "hin = vajtje, zurück = kthim. Në një Stau makinat qëndrojnë, me një Umleitung merrni një rrugë tjetër."
+  ],
+  [
+   "Kur niset treni sot? Dëgjoni dhe zgjidhni.",
+   "13.27 plus rreth 30 minuta është rreth orës 14."
+  ],
+  [
+   "Doni të shkoni në Aachen. Nga cili binar niset treni tjetër?",
+   "Treni në binarin 4 është anuluar. Treni tjetër niset nga Gleis 9."
+  ],
+  [
+   "Shkruani foljen në formën e duhur.",
+   "ausfallen: er fällt … aus."
+  ],
+  [
+   "Cila fjali tregon ku shkon udhëtimi i pushimeve?",
+   "Ujë, dhe Wohin?: an + das = ans."
+  ],
+  [
+   "Shkruani fjalën që mungon.",
+   "Shteti ka nyjë: in + rasa kallëzore."
+  ],
+  [
+   "Shkruani fjalën që mungon.",
+   "Një shtet pa nyjë: nach."
+  ],
+  [
+   "Shkruani nyjën në formën e duhur.",
+   "über + rasa kallëzore kur kaloni diçka: der Platz → den Platz."
+  ],
+  [
+   "Shkruani nyjën në formën e duhur.",
+   "an … vorbei + rasa dhanore: die Bank → der Bank."
+  ],
+  [
+   "Shkruani nyjën në formën e duhur.",
+   "durch + rasa kallëzore: der Park → den Park."
+  ],
+  [
+   "Cila fjali është e saktë?",
+   "Rasa kallëzore, dhe entlang pas emrit."
+  ],
+  [
+   "Dëgjoni dhe shkruani fjalën që mungon.",
+   "die Kreuzung: aty takohen dy rrugë."
+  ],
+  [
+   "Renditni fjalët. Filloni me foljen: Kthehuni majtas pas urës.",
+   "abbiegen: Biegen Sie vjen i pari, ab qëndron në fund."
+  ],
+  [
+   "Shkruani fjalën me mbaresën e duhur.",
+   "mit + rasa dhanore: die Straßenbahn → welcher."
+  ],
+  [
+   "Shkruani fjalën me mbaresën e duhur.",
+   "aus + rasa dhanore: das Land → welchem."
+  ],
+  [
+   "Ju jeni në kopsht, miku është ende në shtëpi. Cila fjali shkon?",
+   "Miku del nga shtëpia drejt jush: raus."
+  ],
+  [
+   "Shkruani foljen në formën e duhur.",
+   "Një premtim: ich werde + paskajore."
+  ],
+  [
+   "Shkruani foljen në formën e duhur.",
+   "ihr werdet."
+  ],
+  [
+   "Bëni një premtim me werden.",
+   "werden në vendin 2, schicken në fund."
+  ],
+  [
+   "Thojeni në një fjali.",
+   "wegen einer Störung është një shprehje."
+  ],
+  [
+   "Olehu është rrugës për në Dortmund dhe dëgjon radion. Çfarë duhet të bëjë?",
+   "Problemi është në A1. Këshilla vjen në fund: über die A3."
+  ],
+  [
+   "Renditni fjalët. Filloni me wir: E humbëm autobusin e fundit.",
+   "haben në vendin 2, verpasst në fund."
+  ],
+  [
+   "Cila fjali për djeshmen është e saktë?",
+   "Nga një vend te një tjetër: sein, dhe fliegen → geflogen."
+  ],
+  [
+   "Krahasoni. Shkruani formën e duhur.",
+   "schnell – schneller als."
+  ],
+  [
+   "Pyetni me më shumë mirësjellje.",
+   "Në pyetjen e tërthortë folja shkon në fund: ist."
+  ],
+  [
+   "Renditni fjalët. Filloni me weil: Meqë treni ka vonesë, do të vij më vonë.",
+   "Pas weil folja qëndron në fund. Pastaj menjëherë vjen folja kryesore: komme ich."
+  ],
+  [
+   "Thoni: Më falni, si shkohet te stacioni qendror?",
+   ""
+  ],
+  [
+   "Thoni: Treni im ka tridhjetë minuta vonesë.",
+   ""
+  ]
+ ]
+}
