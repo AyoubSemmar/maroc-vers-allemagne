@@ -70,3 +70,8 @@ Give the German term in brackets the first time a lesson uses it. After that onl
 | a verb takes sein / haben / the dative | глагол требует sein / haben / дательного падежа | "берёт sein" |
 | person (= subject) in word-order rules | подлежащее | "лицо" ("потом лицо, потом глагол") |
 | the second part of the past form | причастие | "вторая часть формы прошедшего времени" |
+| das Märchen / Präteritum in stories (B1) | сказка; Präteritum: простое прошедшее время (B1); это не вид глагола | «совершенный / несовершенный вид» |
+| Plusquamperfekt (B1) | предпрошедшее время (Plusquamperfekt): hatte / war + причастие (B1) | «плюсквамперфект» alone |
+| zweiteilige Konnektoren: sowohl … als auch, je … desto (B1) | слова из двух частей, пара; первая / вторая часть пары | «парные коррелятивы» |
+| lassen + Infinitiv (B1) | отдать сделать (кто-то делает это для меня); разрешать; оставлять | «каузатив» |
+| Komparativ (B1 lessons) | сравнительная степень | «компаратив» |
