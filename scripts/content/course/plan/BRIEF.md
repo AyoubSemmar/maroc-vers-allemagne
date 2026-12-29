@@ -72,3 +72,5 @@ Before you hand in: read every German sentence once more as a native speaker, so
 - **Listening**: 4 to 7 hear/listen items per lesson; longer listening texts are heard as a whole, so the question must be answerable from meaning.
 - **Spoken German next to written German**: name it where people speak differently (weil with the verb second, wegen dem, Präteritum in the north); mark it as spoken, never as the exam form.
 - B1 explanations stay in plain English; the learner reads them in the mother tongue. Difficult grammar gets one more example instead of one more term.
+
+Helper scripts and notes only in your own folder scripts/content/course/plan/tmp-<your first lesson id>/ (never directly in a shared scratch folder: others use the same names). Delete only this folder when you are done.
