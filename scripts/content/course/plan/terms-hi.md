@@ -71,3 +71,14 @@ Give the German term in brackets the first time a lesson uses it: कर्म �
 | Genitiv | संबंध कारक (Genitiv) | |
 | future tense (Futur) | भविष्य काल (Futur) | |
 | relative clause (Relativsatz) | संबंधवाचक उपवाक्य (Relativsatz) | |
+| umlaut (ä, ö, ü) | उमलाउट (Umlaut); पहली बार: स्वर के ऊपर दो बिंदु: ä, ö, ü | not only "दो बिंदु" (that is also the colon) |
+| past form in rules and tasks | बीता समय, बीते समय का रूप | "भूतकाल" only in the name Präteritum (सादा भूतकाल) |
+| woman | महिला | not औरत |
+| empty, free (seat, gap) | ख़ाली | not खाली |
+| pharmacy (Apotheke) | दवा की दुकान | not दवाख़ाना |
+| armchair (Sessel) | आरामकुर्सी | |
+| duty rota (Dienstplan) | ड्यूटी चार्ट | not योजना |
+| reading task about one letter | X ने … को लिखा है | not "लिखता है" |
+| "says no" | जवाब है „Nein“ / ना कहना | not "मना करता है" (forbids) |
+| erst um zehn | दस बजे से पहले नहीं | not "दस बजे ही" |
+| "a possible answer" | एक संभव जवाब | |
