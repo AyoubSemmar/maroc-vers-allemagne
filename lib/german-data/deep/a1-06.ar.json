@@ -2,16 +2,16 @@
  "title": "شقتي — Meine Wohnung",
  "intro": "أين المطبخ؟ هل توجد شرفة؟ كم الإيجار مع كل التكاليف؟ تحتاج إلى هذه الأسئلة عندما تبحث عن شقة، وفي امتحان A1 تقرأ إعلانات صغيرة عن شقق. هذا الدرس يعطيك أيضاً خطوة في القواعد تعود مرة بعد مرة: بعد كلمات مثل in أو auf أو neben تتغير أداة التعريف.",
  "goals": [
-  "تسمّي الغرف والأثاث في الشقة",
-  "تقول ما يوجد وما لا يوجد: es gibt",
-  "تقول أين يوجد الشيء: **in der Küche, auf dem Tisch**",
-  "تقول في أي طابق تسكن",
-  "تقرأ إعلان شقة وتحسب الإيجار كاملاً"
+  "أن تسمّي الغرف والأثاث في الشقة",
+  "أن تقول ما يوجد وما لا يوجد: es gibt",
+  "أن تقول أين يوجد الشيء: **in der Küche, auf dem Tisch**",
+  "أن تقول في أي طابق تسكن",
+  "أن تقرأ إعلان شقة وتحسب الإيجار كاملاً"
  ],
  "dialogue": {
-  "scene": "Amina تبحث عن شقة في كولونيا. Herr Keller يريها شقة. استمع أولاً وأجب عن الأسئلة. ثم اقرأ النص.",
+  "scene": "Amina تبحث عن شقة في كولونيا. السيد Keller يريها شقة. استمع أولاً وأجب عن الأسئلة. ثم اقرأ النص.",
   "lines": [
-   "مرحباً يا Herr Keller! هل الشقة ما زالت متاحة؟",
+   "مرحباً يا سيد Keller! هل الشقة ما زالت متاحة؟",
    "نعم، من الأول من يونيو. هنا في الأمام غرفة المعيشة.",
    "جميلة ومضيئة! وأين المطبخ؟",
    "بجانب الحمّام. الموقد والثلاجة جديدان.",
@@ -25,7 +25,7 @@
   "checks": [
    [
     "أين المطبخ؟",
-    "Herr Keller يقول: „Neben dem Bad.“",
+    "السيد Keller يقول: „Neben dem Bad.“",
     "غرفة المعيشة في الأمام. أما المطبخ فبجانب غرفة أخرى.",
     "خلف البيت توجد الحديقة."
    ],
@@ -46,8 +46,8 @@
  "steps": [
   {
    "title": "ماذا يوجد في الشقة؟",
-   "text": "بـ **es gibt** تقول إن شيئاً موجود. **Gibt es …?** هو السؤال، و**es gibt kein…** معناها أنه غير موجود.\n\nes gibt تبقى كما هي مع شيء واحد ومع أشياء كثيرة: Es gibt **ein** Zimmer. Es gibt **drei** Zimmer.\n\nبعد es gibt تستعمل المفعول به (Akkusativ). تعرفه من درس السوبرماركت: **der** وحدها تتغير.\n\n• der Balkon → Es gibt **einen** Balkon. Es gibt **keinen** Balkon.\n• die Küche → Es gibt **eine** Küche.\n• das Bad → Es gibt **ein** Bad.\n\nكلمتان للغرفة: **das Zimmer** غرفة تسكن أو تنام فيها. **der Raum** أي غرفة أو قاعة، في مكتب أو مدرسة أيضاً.",
-   "note": "في العربية يتغير الفعل: „توجد غرفة“ و„يوجد مصعد“. في الألمانية es gibt لا تتغير أبداً، لكن أداة المذكر بعدها تصير einen.",
+   "text": "بـ **es gibt** تقول إن شيئاً موجود. **Gibt es …?** هو السؤال، و **es gibt kein…** معناها أنه غير موجود.\n\nes gibt تبقى كما هي مع شيء واحد ومع أشياء كثيرة: Es gibt **ein** Zimmer. Es gibt **drei** Zimmer.\n\nبعد es gibt تستعمل حالة النصب (Akkusativ). تعرفه من درس السوبرماركت: **der** وحدها تتغير.\n\n• der Balkon → Es gibt **einen** Balkon. Es gibt **keinen** Balkon.\n• die Küche → Es gibt **eine** Küche.\n• das Bad → Es gibt **ein** Bad.\n\nكلمتان للغرفة: **das Zimmer** غرفة تسكن أو تنام فيها. **der Raum** أي غرفة أو قاعة، في مكتب أو مدرسة أيضاً.",
+   "note": "في العربية يتغير الفعل: «توجد غرفة» و«يوجد مصعد». في الألمانية es gibt لا تتغير أبداً، لكن أداة المذكر بعدها تصير einen.",
    "head": [
     "الكلمة",
     "مع es gibt"
@@ -61,21 +61,21 @@
    "checks": [
     [
      "أي جملة صحيحة؟",
-     "der Herd ← einen Herd بعد es gibt.",
+     "der Herd → einen Herd بعد es gibt.",
      "Herd اسم مذكر: der. لذلك تحتاج إلى einen.",
      "بعد es gibt تحتاج إلى Akkusativ، لا إلى der."
     ],
     [
      "أنت تزور شخصاً. ماذا تسأل؟",
-     "Gibt es …? هو السؤال بمعنى „هل يوجد …؟“.",
-     "للتعبير عن „هل يوجد“ تستعمل الألمانية gibt، لا ist.",
+     "Gibt es …? هو السؤال بمعنى «هل يوجد …؟».",
+     "للتعبير عن «هل يوجد» تستعمل الألمانية gibt، لا ist.",
      "الكلمة es ناقصة."
     ]
    ]
   },
   {
    "title": "أين؟ in dem، in der",
-   "text": "انظر: **die** Küche، لكن in **der** Küche. لماذا؟\n\nعندما تجيب عن السؤال **Wo?** (أين؟) تتغير أداة التعريف بعد in. هذه الصيغة تسمى **Dativ**. يكفي أن تحفظ شيئين:\n\n• **der** و**das** تصيران **dem**\n• **die** تصير **der**\n\nin dem تُنطق وتُكتب تقريباً دائماً كلمة قصيرة واحدة: **im**. إذن: im Garten, im Bad، لكن in der Küche.\n\nكلمة der في „in der Küche“ لا تجعل Küche مذكراً. ما زالت die Küche. أنت ترى فقط صيغة Dativ من die.\n\nهذا الدرس يجيب عن السؤال **Wo?** فقط: الشيء في مكان ويبقى فيه. أما „إلى داخل المطبخ“ فلها في الألمانية صيغة أخرى. تتعلمها في A2.",
+   "text": "انظر: **die** Küche، لكن in **der** Küche. لماذا؟\n\nعندما تجيب عن السؤال **Wo?** (أين؟) تتغير أداة التعريف بعد in. هذه الصيغة تسمى **Dativ** (حالة الجر). يكفي أن تحفظ شيئين:\n\n• **der** و **das** تصيران **dem**\n• **die** تصير **der**\n\nin dem تُنطق وتُكتب تقريباً دائماً كلمة قصيرة واحدة: **im**. إذن: im Garten, im Bad، لكن in der Küche.\n\nكلمة der في „in der Küche“ لا تجعل Küche مذكراً. ما زالت die Küche. أنت ترى فقط صيغة Dativ من die.\n\nهذا الدرس يجيب عن السؤال **Wo?** فقط: الشيء في مكان ويبقى فيه. أما «إلى داخل المطبخ» فلها في الألمانية صيغة أخرى. تتعلمها في A2.",
    "note": "في العربية الجر يغيّر آخر الاسم. في الألمانية تتغير أداة التعريف قبل الاسم: die Küche → in der Küche.",
    "head": [
     "الكلمة",
@@ -91,13 +91,13 @@
    "checks": [
     [
      "يسأل شخص: Wo bist du? أي جواب صحيح؟",
-     "die Küche ← in der Küche.",
+     "die Küche → in der Küche.",
      "بعد Wo? لا تبقى die كما هي. تصير der.",
-     "im هي in dem. وهذه لكلمات der وdas فقط."
+     "im هي in dem. وهذه لكلمات der و das فقط."
     ],
     [
      "أي كلمة تناسب؟",
-     "das Wohnzimmer ← in dem = im.",
+     "das Wohnzimmer → in dem = im.",
      "in der لكلمات die. أما هذه فهي das Wohnzimmer.",
      "in die لا تجيب عن Wo?، والكلمة هي das Wohnzimmer."
     ]
@@ -105,8 +105,8 @@
   },
   {
    "title": "تسع كلمات صغيرة للمكان",
-   "text": "هناك تسع كلمات صغيرة تخبرك أين يوجد الشيء. بعد السؤال Wo? تعمل كلها بالطريقة نفسها: **dem** لـ der وdas، و**der** لـ die.\n\nزوجان يحتاجان إلى نظرة أدق:\n\n• **auf**: فوق شيء ويلمسه، مثلاً auf dem Tisch.\n• **an**: على جانب شيء، أو ملاصق له: **an der Wand, am Fenster**. am اختصار an dem.\n\n• **auf**: يلمس الشيء الذي تحته.\n• **über**: أعلى منه، وبينهما فراغ: Die Lampe hängt über dem Tisch.\n\n**zwischen** تحتاج إلى شيئين، وكلاهما في Dativ: zwischen **dem** Schrank und **der** Tür.\n\nجرّب الآن: انظر حولك في غرفتك وكوّن خمس جمل عن أشياء تراها. قلها بصوت عالٍ.",
-   "note": "العربية تقول „على“ للطاولة وللجدار. الألمانية تفرّق: auf dem Tisch، لكن an der Wand.",
+   "text": "هناك تسع كلمات صغيرة تخبرك أين يوجد الشيء. بعد السؤال Wo? تعمل كلها بالطريقة نفسها: **dem** لـ der و das، و **der** لـ die.\n\nزوجان يحتاجان إلى نظرة أدق:\n\n• **auf**: فوق شيء ويلمسه، مثلاً auf dem Tisch.\n• **an**: على جانب شيء، أو ملاصق له: **an der Wand, am Fenster**. am اختصار an dem.\n\n• **auf**: يلمس الشيء الذي تحته.\n• **über**: أعلى منه، وبينهما فراغ: Die Lampe hängt über dem Tisch.\n\n**zwischen** تحتاج إلى شيئين، وكلاهما في Dativ: zwischen **dem** Schrank und **der** Tür.\n\nجرّب الآن: انظر حولك في غرفتك وكوّن خمس جمل عن أشياء تراها. قلها بصوت عالٍ.",
+   "note": "العربية تقول «على» للطاولة وللجدار. الألمانية تفرّق: auf dem Tisch، لكن an der Wand.",
    "head": [
     "الكلمة",
     "مثال",
@@ -142,9 +142,9 @@
     ],
     [
      "أي كلمات تناسب؟",
-     "die Tür ← neben der Tür.",
+     "die Tür → neben der Tür.",
      "بعد Wo? تصير die هي der.",
-     "dem لكلمات der وdas. والكلمة هي die Tür."
+     "dem لكلمات der و das. والكلمة هي die Tür."
     ],
     [
      "أي كلمة تناسب؟",
@@ -172,13 +172,13 @@
    "checks": [
     [
      "أي كلمات تناسب؟",
-     "die Wohnung ← der ← in einer Wohnung.",
+     "die Wohnung → der → in einer Wohnung.",
      "eine لا تجيب عن Wo?. بعد Wo? تحتاج إلى einer.",
-     "einem لكلمات der وdas. والكلمة هي die Wohnung."
+     "einem لكلمات der و das. والكلمة هي die Wohnung."
     ],
     [
      "أي كلمة تناسب؟",
-     "das Schlafzimmer ← dem ← meinem.",
+     "das Schlafzimmer → dem → meinem.",
      "meiner لكلمات die.",
      "بعد in والسؤال Wo? تحتاج الكلمة إلى نهايتها: meinem."
     ]
@@ -225,15 +225,15 @@
   },
   {
    "title": "في أي طابق؟",
-   "text": "عُدّ بانتباه. الطابق الذي في مستوى الشارع هو **das Erdgeschoss**. والطابق الذي فوقه هو **der erste Stock**. إذن „im dritten Stock“ تعني ثلاثة طوابق فوق الشارع. ويقول كثير من الناس أيضاً **die Etage**: in der dritten Etage.\n\nلتقول في أي طابق، استعمل **im** والعدد بنهاية **-en**، كما في التاريخ: am dritten Mai, **im dritten Stock**.\n\nفي المصعد ترى الحرفين **E** أو **EG** لـ Erdgeschoss، وU أو UG للطابق الذي تحته. وفي الإعلانات **OG** (Obergeschoss) طابق فوق الطابق الأرضي: 3. OG = dritter Stock.\n\nخمس كلمات صغيرة تساعدك حين تُري شخصاً بيتك. تقف وحدها بلا أداة:\n\n• **oben** (في الأعلى) – **unten** (في الأسفل)\n• **vorn** أو **vorne** (في الأمام) – **hinten** (في الخلف)\n• **draußen** (في الخارج)\n\n**daneben** معناها بجانبه: Hier ist das Bad und daneben die Küche.",
-   "note": "العدّ كما تعرفه: الطابق الأرضي ثم الأول. لكن الألمانية تقول im dritten Stock، حرفياً „في“ الطابق.",
+   "text": "عُدّ بانتباه. الطابق الذي في مستوى الشارع هو **das Erdgeschoss**. والطابق الذي فوقه هو **der erste Stock**. إذن „im dritten Stock“ تعني ثلاثة طوابق فوق الشارع. ويقول كثير من الناس أيضاً **die Etage**: in der dritten Etage.\n\nلتقول في أي طابق، استعمل **im** والعدد بنهاية **-en**، كما في التاريخ: am dritten Mai, **im dritten Stock**.\n\nفي المصعد ترى الحرفين **E** أو **EG** لـ Erdgeschoss، و U أو UG للطابق الذي تحته. وفي الإعلانات **OG** (Obergeschoss) طابق فوق الطابق الأرضي: 3. OG = dritter Stock.\n\nخمس كلمات صغيرة تساعدك حين تُري شخصاً بيتك. تقف وحدها بلا أداة:\n\n• **oben** (في الأعلى) – **unten** (في الأسفل)\n• **vorn** أو **vorne** (في الأمام) – **hinten** (في الخلف)\n• **draußen** (في الخارج)\n\n**daneben** معناها بجانبه: Hier ist das Bad und daneben die Küche.",
+   "note": "العدّ كما تعرفه: الطابق الأرضي ثم الأول. لكن الألمانية تقول im dritten Stock، حرفياً «في» الطابق.",
    "head": [
     "الطابق",
     "Wo?"
    ],
    "examples": [
     "نسكن في الأسفل، في الطابق الأرضي.",
-    "Herr Keller يسكن في الأعلى، في الطابق الرابع.",
+    "السيد Keller يسكن في الأعلى، في الطابق الرابع.",
     "غرفة النوم في الخلف وهادئة جداً.",
     "في المبنى خمسة طوابق ولا يوجد مصعد."
    ],
@@ -301,7 +301,7 @@
    "task": "اقرأ الإعلانين كما في الامتحان: السؤال أولاً، ثم ابحث عن الموضع في الإعلان.",
    "checks": [
     [
-     "Oleh وIryna عندهما ابنة. يحتاجان إلى غرفتين ويريدان شرفة. أي إعلان يناسبهما؟",
+     "Oleh و Iryna عندهما ابنة. يحتاجان إلى غرفتين ويريدان شرفة. أي إعلان يناسبهما؟",
      "الإعلان A فيه غرفتان وشرفة.",
      "الإعلان B فيه غرفة واحدة فقط وبلا شرفة."
     ],
@@ -326,22 +326,22 @@
   }
  ],
  "mistakes": [
-  "Wo? ← die تصير der: in der Küche.",
-  "der Balkon ← einen Balkon بعد es gibt.",
-  "die Wohnung ← in einer Wohnung.",
-  "das Zimmer ← in meinem Zimmer.",
+  "Wo? → die تصير der: in der Küche.",
+  "der Balkon → einen Balkon بعد es gibt.",
+  "die Wohnung → in einer Wohnung.",
+  "das Zimmer → in meinem Zimmer.",
   "الجدار له جانب لا سطح: an der Wand.",
   "الطابق يحتاج إلى im: im dritten Stock.",
-  "Wo steht das Auto? das Haus ← vor dem Haus."
+  "Wo steht das Auto? das Haus → vor dem Haus."
  ],
  "cloze": {
   "task": "Iryna تكتب إلى صديقة عن الشقة الجديدة. اختر الكلمة الصحيحة لكل فراغ.",
   "why": [
    "الطابق يحتاج إلى im: im zweiten Stock.",
-   "zwischen + Dativ: die Tür ← der Tür.",
+   "zwischen + Dativ: die Tür → der Tür.",
    "غرفة Sofia: ihr Zimmer. الكلمة das Zimmer، إذن in ihrem Zimmer.",
    "الطاولات والكراسي منتصبة: stehen.",
-   "der Balkon ← einen Balkon بعد es gibt.",
+   "der Balkon → einen Balkon بعد es gibt.",
    "أنت على الشرفة: auf dem Balkon."
   ]
  },
@@ -363,7 +363,7 @@
   ],
   "check": [
    "كتبت شيئاً عن النقاط الأربع كلها.",
-   "بعد in وauf وneben … عندي dem أو der، أو einem أو einer.",
+   "بعد in و auf و neben … عندي dem أو der، أو einem أو einer.",
    "بعد es gibt عندي einen مع كلمات der.",
    "الطاولات والأسرّة stehen، والمصابيح hängen."
   ]
@@ -459,11 +459,11 @@
   ],
   [
    "يؤجّر",
-   "Frau Klein تؤجّر غرفتين."
+   "السيدة Klein تؤجّر غرفتين."
   ],
   [
    "صاحب البيت (المؤجّر)",
-   "Herr Keller هو صاحب بيتي."
+   "السيد Keller هو صاحب بيتي."
   ],
   [
    "ينتقل (إلى شقة جديدة)",
@@ -565,7 +565,7 @@
   ],
   [
    "أي جملة صحيحة؟",
-   "der Tisch ← auf dem Tisch بعد Wo?."
+   "der Tisch → auf dem Tisch بعد Wo?."
   ],
   [
    "صِل الكلمات المتضادة.",
@@ -573,35 +573,35 @@
   ],
   [
    "أي جملة صحيحة؟",
-   "der Schrank ← einen Schrank بعد es gibt."
+   "der Schrank → einen Schrank بعد es gibt."
   ],
   [
    "اكتب أداة التعريف الصحيحة.",
-   "Wo? das Haus ← dem Haus."
+   "Wo? das Haus → dem Haus."
   ],
   [
    "اكتب أداة التعريف الصحيحة.",
-   "Wo? die Treppe ← der Treppe."
+   "Wo? die Treppe → der Treppe."
   ],
   [
    "اكتب أداة التعريف الصحيحة.",
-   "Wo? der Schrank ← dem Schrank."
+   "Wo? der Schrank → dem Schrank."
   ],
   [
    "اكتب أداة التعريف الصحيحة.",
-   "Wo? das Sofa ← dem Sofa."
+   "Wo? das Sofa → dem Sofa."
   ],
   [
    "اكتب الصيغة الصحيحة من ein.",
-   "das Apartment ← dem ← einem."
+   "das Apartment → dem → einem."
   ],
   [
    "اكتب الصيغة الصحيحة من الكلمة التي بين القوسين.",
-   "die Tasche ← der ← meiner."
+   "die Tasche → der → meiner."
   ],
   [
    "اكتب الصيغة الصحيحة من الكلمة التي بين القوسين.",
-   "die Tür ← der ← unserer."
+   "die Tür → der → unserer."
   ],
   [
    "صِل اختصارات الإعلان بمعانيها.",
@@ -609,7 +609,7 @@
   ],
   [
    "رتّب الكلمات: بجانب السرير مصباح. ابدأ بالمكان.",
-   "المكان في الموقع 1، ثم يأتي الفعل: Neben dem Bett steht …"
+   "المكان في المكان 1، ثم يأتي الفعل: Neben dem Bett steht …"
   ],
   [
    "رتّب الكلمات: هل توجد حديقة خلف البيت؟",
@@ -617,19 +617,19 @@
   ],
   [
    "قلها بالعكس.",
-   "der Balkon ← neben dem Balkon."
+   "der Balkon → neben dem Balkon."
   ],
   [
    "قلها بالعكس.",
-   "die Lampe ← unter der Lampe."
+   "die Lampe → unter der Lampe."
   ],
   [
    "قلها باستعمال es gibt.",
-   "der Garten ← keinen Garten بعد es gibt."
+   "der Garten → keinen Garten بعد es gibt."
   ],
   [
    "استمع واكتب الكلمة الناقصة.",
-   "die Tür ← zwischen … und der Tür."
+   "die Tür → zwischen … und der Tür."
   ],
   [
    "استمع واكتب الكلمة الناقصة.",
@@ -653,7 +653,7 @@
   ],
   [
    "اكتب الصيغة المختصرة من الكلمة التي بين القوسين مع أداة التعريف.",
-   "das Bad ← in dem = im."
+   "das Bad → in dem = im."
   ],
   [
    "قل: الحمّام بجانب غرفة النوم.",
@@ -661,15 +661,15 @@
   ],
   [
    "أي جملة صحيحة؟",
-   "الساعة على الجدار: an، وdie Wand ← der Wand."
+   "الساعة على الجدار: an، و die Wand → der Wand."
   ],
   [
    "رتّب الكلمات: سننتقل في الأول من مايو. ابدأ بالتاريخ.",
-   "umziehen له جزآن: ziehen في الموقع 2، وum في الآخر."
+   "umziehen له جزآن: ziehen في المكان 2، و um في الآخر."
   ],
   [
    "اكتب الضمير المناسب.",
-   "der Tisch ← er."
+   "der Tisch → er."
   ],
   [
    "اكتب صيغة الجمع.",
@@ -677,11 +677,11 @@
   ],
   [
    "أي جملة صحيحة؟",
-   "der Balkon ← keinen Balkon. لا توضع nicht أمام اسم كهذا."
+   "der Balkon → keinen Balkon. لا توضع nicht أمام اسم كهذا."
   ],
   [
-   "متى يأتي Herr Keller؟",
-   "dritten تعني 3، وhalb fünf هي 16:30، أي نصف ساعة قبل الخامسة."
+   "متى يأتي السيد Keller؟",
+   "dritten تعني 3، و halb fünf هي 16:30، أي نصف ساعة قبل الخامسة."
   ],
   [
    "قل: أبحث عن شقة في الطابق الأول.",

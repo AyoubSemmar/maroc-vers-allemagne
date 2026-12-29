@@ -5,7 +5,7 @@ import { toolTexts } from '@/lib/toolTexts'
 import Icon from '@/components/ui/Icon'
 import { EXAMS } from '@/app/[locale]/tools/german-practice-test/exams'
 
-const BY_LEVEL: Record<string, string[]> = { A1: ['a1', 'a1-2', 'a1-3'], B1: ['b1', 'dtz'], B2: ['b2'] }
+const BY_LEVEL: Record<string, string[]> = { A1: ['a1', 'a1-2', 'a1-3'], A2: ['a2', 'a2-2', 'dtz'], B1: ['b1', 'dtz'], B2: ['b2'] }
 
 /** Links to the full practice exams of a level. */
 export default function PracticeExams({ level, locale }: { level: string; locale: AppLocale }) {
