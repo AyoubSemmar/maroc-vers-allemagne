@@ -76,3 +76,8 @@ Urdu vocabulary, not Hindi in Arabic letters. Give the German term in brackets t
 | comparative, superlative | تفضیلِ بعض (Komparativ)، تفضیلِ کل (Superlativ) | |
 | umlaut (ä, ö, ü) | املاؤٹ (Umlaut); explain once: حرف کے اوپر دو نقطے | only “دو نقطے” |
 | Quittung, umtauschen, zurückgeben, kündigen | رسید، بدلوانا، واپس کرنا، (معاہدہ) ختم کرنا | |
+| genitive (Genitiv) | اضافی حالت (Genitiv) | |
+| Fundbüro, Fundsachen; apostrophe | گمشدہ سامان کا دفتر، ملی ہوئی چیزیں؛ اپوسٹروف | |
+| relative clause (Relativsatz), Krimi | موصولہ جملہ (Relativsatz)، کرائم کہانی / فلم | |
+| Praxis, Rezept, Krankmeldung, Überweisung | کلینک، (ڈاکٹر کا) نسخہ، بیماری کا سرٹیفکیٹ، ریفرل (ماہر ڈاکٹر کے نام پرچی) | |
+| Kita, Elternabend, Sprechstunde, Schulpflicht | Kita (ڈے کیئر)، والدین کی میٹنگ، استاد سے ملاقات کے اوقات، لازمی تعلیم | |
