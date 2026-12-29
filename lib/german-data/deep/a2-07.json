@@ -1,0 +1,1206 @@
+{
+ "id": "a2-07",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Ich freue mich: reflexive Verben",
+ "dialogue": {
+  "titleDe": "Wir wollten uns um sechs treffen!",
+  "lines": [
+   [
+    "Priya",
+    "Arjun, wo warst du? Wir wollten uns um sechs treffen!"
+   ],
+   [
+    "Arjun",
+    "Ich weiß, jetzt ist es schon sieben. Ärgerst du dich sehr?"
+   ],
+   [
+    "Priya",
+    "Ja! Ich habe mich so beeilt, und dann warst du nicht da."
+   ],
+   [
+    "Arjun",
+    "Es tut mir leid. Ich musste noch mit dem Chef sprechen."
+   ],
+   [
+    "Priya",
+    "Und warum hast du nicht angerufen?"
+   ],
+   [
+    "Arjun",
+    "Mein Handy war aus. Das war blöd von mir."
+   ],
+   [
+    "Priya",
+    "Ich war nicht nur sauer. Ich hatte auch Angst."
+   ],
+   [
+    "Arjun",
+    "Das verstehe ich. Ich möchte mich entschuldigen."
+   ],
+   [
+    "Priya",
+    "Na gut. Aber jetzt bin ich müde und fühle mich nicht so gut."
+   ],
+   [
+    "Arjun",
+    "Dann fahren wir nach Hause. Du ruhst dich aus, und ich koche."
+   ],
+   [
+    "Priya",
+    "Das ist lieb. Siehst du? Jetzt freue ich mich wieder!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Arjun hat das Essen vergessen.",
+     "Arjun ist zu spät gekommen.",
+     "Arjun muss morgen arbeiten."
+    ],
+    "answer": "Arjun ist zu spät gekommen."
+   },
+   {
+    "options": [
+     "Er hatte keine Zeit.",
+     "Er war sauer.",
+     "Sein Handy war aus."
+    ],
+    "answer": "Sein Handy war aus."
+   },
+   {
+    "options": [
+     "Sie fahren nach Hause.",
+     "Sie gehen ins Restaurant.",
+     "Sie gehen zum Arzt."
+    ],
+    "answer": "Sie fahren nach Hause."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "ich",
+      "wasche",
+      "mich"
+     ],
+     [
+      "du",
+      "wäschst",
+      "dich"
+     ],
+     [
+      "er, sie, es",
+      "wäscht",
+      "sich"
+     ],
+     [
+      "wir",
+      "waschen",
+      "uns"
+     ],
+     [
+      "ihr",
+      "wascht",
+      "euch"
+     ],
+     [
+      "sie, Sie",
+      "waschen",
+      "sich"
+     ]
+    ],
+    "say": [
+     "ich wasche mich",
+     "du wäschst dich",
+     "er wäscht sich",
+     "wir waschen uns",
+     "ihr wascht euch",
+     "Sie waschen sich"
+    ]
+   },
+   "examples": [
+    "Ich freue mich so!",
+    "Sofia wäscht sich allein.",
+    "Fühlen Sie sich gut?",
+    "Wir beeilen uns."
+   ],
+   "checks": [
+    {
+     "show": "Meine Frau und ich freuen ___ sehr.",
+     "options": [
+      "sich",
+      "euch",
+      "uns"
+     ],
+     "answer": "uns"
+    },
+    {
+     "say": "Warum beeilt ihr euch nicht?",
+     "options": [
+      "wir",
+      "ihr",
+      "du"
+     ],
+     "answer": "ihr"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich wasche mich.",
+      "Ich wasche das Auto."
+     ],
+     [
+      "Er zieht sich an.",
+      "Er zieht das Baby an."
+     ],
+     [
+      "Wir setzen uns.",
+      "Wir setzen das Kind auf den Stuhl."
+     ],
+     [
+      "Sie schminkt sich.",
+      "Sie schminkt ihre Freundin."
+     ]
+    ],
+    "say": [
+     "Ich wasche mich. Ich wasche das Auto.",
+     "Er zieht sich an. Er zieht das Baby an.",
+     "Wir setzen uns. Wir setzen das Kind auf den Stuhl.",
+     "Sie schminkt sich. Sie schminkt ihre Freundin."
+    ]
+   },
+   "examples": [
+    "Zuerst dusche ich, dann ziehe ich mich an.",
+    "Diego rasiert sich jeden Morgen.",
+    "Iryna kämmt ihre Tochter.",
+    "Ich setze mich ans Fenster."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Er zieht sich um.",
+      "Er zieht um.",
+      "Er zieht ihn um."
+     ],
+     "answer": "Er zieht sich um."
+    },
+    {
+     "options": [
+      "Iryna zieht sich an.",
+      "Iryna zieht sie an.",
+      "Iryna zieht an."
+     ],
+     "answer": "Iryna zieht sie an."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "sich freuen",
+      "Ich freue mich.",
+      ""
+     ],
+     [
+      "sich ärgern",
+      "Ich ärgere mich.",
+      ""
+     ],
+     [
+      "sich fühlen",
+      "Ich fühle mich gut.",
+      ""
+     ],
+     [
+      "sich beeilen",
+      "Ich beeile mich.",
+      ""
+     ],
+     [
+      "sich ausruhen",
+      "Ich ruhe mich aus.",
+      ""
+     ],
+     [
+      "sich langweilen",
+      "Ich langweile mich.",
+      ""
+     ],
+     [
+      "sich verlieben",
+      "Ich verliebe mich oft.",
+      ""
+     ],
+     [
+      "sich unterhalten",
+      "Wir unterhalten uns.",
+      ""
+     ],
+     [
+      "sich streiten",
+      "Wir streiten uns.",
+      ""
+     ],
+     [
+      "sich entschuldigen",
+      "Ich entschuldige mich.",
+      ""
+     ],
+     [
+      "sich kümmern",
+      "Ich kümmere mich um die Kinder.",
+      ""
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich ärgere mich, weil der Bus nicht kommt.",
+    "Am Sonntag ruhen wir uns aus.",
+    "Fühlst du dich heute besser?",
+    "Oleh kümmert sich heute allein um Sofia."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich fühle heute sehr müde.",
+      "Ich fühle sich heute sehr müde.",
+      "Ich fühle mich heute sehr müde."
+     ],
+     "answer": "Ich fühle mich heute sehr müde."
+    },
+    {
+     "show": "Die Nachbarn sitzen zwei Stunden im Garten und ___ sich. Das machen sie gern.",
+     "options": [
+      "unterhalten",
+      "ärgern",
+      "beeilen"
+     ],
+     "answer": "unterhalten"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Ich beeile",
+      "mich",
+      "heute."
+     ],
+     [
+      "",
+      "Heute beeile ich",
+      "mich.",
+      "–"
+     ],
+     [
+      "",
+      "Beeilst du",
+      "dich",
+      "heute?"
+     ],
+     [
+      "",
+      "Ich muss",
+      "mich",
+      "heute beeilen."
+     ],
+     [
+      "",
+      "Heute muss ich",
+      "mich",
+      "beeilen."
+     ],
+     [
+      "",
+      "…, weil ich",
+      "mich",
+      "beeile."
+     ]
+    ],
+    "say": [
+     "Ich beeile mich heute.",
+     "Heute beeile ich mich.",
+     "Beeilst du dich heute?",
+     "Ich muss mich heute beeilen.",
+     "Heute muss ich mich beeilen.",
+     "Weil ich mich beeile."
+    ]
+   },
+   "examples": [
+    "Am Morgen rasiert er sich.",
+    "Warum ärgert ihr euch?",
+    "Können wir uns kurz unterhalten?",
+    "Ich weiß, dass du dich langweilst."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Heute fühle mich ich gut.",
+      "Heute ich fühle mich gut.",
+      "Heute fühle ich mich gut."
+     ],
+     "answer": "Heute fühle ich mich gut."
+    },
+    {
+     "show": "Er spricht nicht, ___ .",
+     "options": [
+      "weil er ärgert sich",
+      "weil er sich ärgert",
+      "weil sich ärgert er"
+     ],
+     "answer": "weil er sich ärgert"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "sich beeilen",
+      "Beeil dich!",
+      "Beeilt euch!",
+      "Beeilen Sie sich!"
+     ],
+     [
+      "sich setzen",
+      "Setz dich!",
+      "Setzt euch!",
+      "Setzen Sie sich!"
+     ],
+     [
+      "sich ausruhen",
+      "Ruh dich aus!",
+      "Ruht euch aus!",
+      "Ruhen Sie sich aus!"
+     ],
+     [
+      "sich beruhigen",
+      "Beruhige dich!",
+      "Beruhigt euch!",
+      "Beruhigen Sie sich!"
+     ]
+    ],
+    "say": [
+     "Beeil dich! Beeilt euch! Beeilen Sie sich!",
+     "Setz dich! Setzt euch! Setzen Sie sich!",
+     "Ruh dich aus! Ruht euch aus! Ruhen Sie sich aus!",
+     "Beruhige dich! Beruhigt euch! Beruhigen Sie sich!"
+    ]
+   },
+   "examples": [
+    "Setz dich bitte zu mir!",
+    "Zieht euch warm an!",
+    "Beruhigen Sie sich bitte, alles ist gut."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Beeilt euch!",
+      "Beeil dich!",
+      "Beeilt sich!"
+     ],
+     "answer": "Beeilt euch!"
+    },
+    {
+     "options": [
+      "Setzen sich Sie, bitte!",
+      "Setzen Sie sich, bitte!",
+      "Setzen Sie, bitte!"
+     ],
+     "answer": "Setzen Sie sich, bitte!"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "sich freuen",
+      "ich habe mich gefreut"
+     ],
+     [
+      "sich ärgern",
+      "ich habe mich geärgert"
+     ],
+     [
+      "sich anziehen",
+      "ich habe mich angezogen"
+     ],
+     [
+      "sich ausruhen",
+      "ich habe mich ausgeruht"
+     ],
+     [
+      "sich beeilen",
+      "ich habe mich beeilt"
+     ],
+     [
+      "sich verlieben",
+      "ich habe mich verliebt"
+     ],
+     [
+      "sich streiten",
+      "wir haben uns gestritten"
+     ],
+     [
+      "sich unterhalten",
+      "wir haben uns unterhalten"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Hast du dich gut ausgeruht?",
+    "Wir haben uns lange unterhalten.",
+    "Er hat sich in Köln verliebt.",
+    "Ich bin müde, weil ich mich so beeilt habe."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich bin mich gestern geärgert.",
+      "Ich habe gestern geärgert.",
+      "Ich habe mich gestern geärgert."
+     ],
+     "answer": "Ich habe mich gestern geärgert."
+    },
+    {
+     "options": [
+      "Amina ist umgezogen.",
+      "Amina hat sich umgezogen.",
+      "Amina ist sich umgezogen."
+     ],
+     "answer": "Amina ist umgezogen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich kenne dich. Du kennst mich.",
+      "Wir kennen uns."
+     ],
+     [
+      "Du triffst Lena. Lena trifft dich.",
+      "Ihr trefft euch."
+     ],
+     [
+      "Er küsst sie. Sie küsst ihn.",
+      "Sie küssen sich."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Wir sehen uns am Montag im Kurs.",
+    "Kennt ihr euch schon lange?",
+    "Meine Schwester und ich verstehen uns gut.",
+    "Sie haben sich in der Schule kennengelernt."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wann treffen wir?",
+      "Wann treffen wir sich?",
+      "Wann treffen wir uns?"
+     ],
+     "answer": "Wann treffen wir uns?"
+    },
+    {
+     "options": [
+      "Sie lieben uns.",
+      "Sie lieben sich.",
+      "Sie liebt sich."
+     ],
+     "answer": "Sie lieben sich."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "traurig",
+      ""
+     ],
+     [
+      "sauer",
+      ""
+     ],
+     [
+      "wütend",
+      ""
+     ],
+     [
+      "nervös",
+      ""
+     ],
+     [
+      "enttäuscht",
+      ""
+     ],
+     [
+      "glücklich",
+      ""
+     ],
+     [
+      "wach",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Ich bin traurig, weil mein Bruder so weit weg ist.",
+    "Vor der Prüfung war ich sehr nervös.",
+    "Wir haben uns gestritten, aber jetzt ist alles wieder gut."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich bin enttäuscht.",
+      "Ich bin verliebt.",
+      "Ich bin wach."
+     ],
+     "answer": "Ich bin enttäuscht."
+    },
+    {
+     "options": [
+      "Ich möchte dich entschuldigen.",
+      "Ich möchte mich entschuldigen.",
+      "Ich möchte entschuldigen."
+     ],
+     "answer": "Ich möchte mich entschuldigen."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Mein Tag: Amina Haddad",
+   "de": "Ich arbeite oft früh. Um halb fünf stehe ich auf. Zuerst dusche ich, dann ziehe ich mich an und kämme mich. Ich schminke mich nicht, weil ich mich beeilen muss. Um Viertel nach fünf fährt mein Bus.\n\nIm Krankenhaus ziehe ich mich um. Die Arbeit ist manchmal stressig, aber ich verstehe mich gut mit den Kollegen. In der Pause setzen wir uns zusammen und unterhalten uns.\n\nAm Nachmittag ruhe ich mich eine Stunde aus. Danach lerne ich für die Berufsschule. Am Abend telefoniere ich oft mit meiner Schwester. Aber um halb zehn bin ich nicht mehr wach!",
+   "checks": [
+    {
+     "options": [
+      "Sie darf das im Krankenhaus nicht.",
+      "Sie mag das nicht.",
+      "Sie hat wenig Zeit."
+     ],
+     "answer": "Sie hat wenig Zeit."
+    },
+    {
+     "options": [
+      "Sie zieht sich um.",
+      "Sie duscht.",
+      "Sie frühstückt mit den Kollegen."
+     ],
+     "answer": "Sie zieht sich um."
+    },
+    {
+     "show": "Amina geht spät ins Bett.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  },
+  {
+   "kind": "chat",
+   "titleDe": "Die Küche",
+   "de": "Lukas: Diego, ich bin echt sauer! Die Küche ist schon wieder schmutzig.\nDiego: Oh nein. Ich wollte gestern spülen, aber dann bin ich eingeschlafen.\nLukas: Das Geschirr ist mir egal. Ich ärgere mich, weil du nie etwas sagst.\nDiego: Du hast recht. Ich habe im Moment viel Stress im Restaurant. Aber das ist kein Grund. Entschuldige!\nLukas: Schon gut. Wollen wir uns heute Abend in die Küche setzen und einen Plan machen?\nDiego: Gute Idee! Ich beeile mich und bin um acht da. Und ich spüle sofort!",
+   "checks": [
+    {
+     "options": [
+      "Diego kocht zu viel.",
+      "Diego ist zu laut.",
+      "Diego sagt nichts."
+     ],
+     "answer": "Diego sagt nichts."
+    },
+    {
+     "show": "Diego hat gestern Abend gespült.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "show": "Heute Abend wollen Lukas und Diego sprechen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich freue, dass du da bist.",
+   "Ich freue mich, dass du da bist."
+  ],
+  [
+   "Wir haben sich gestritten.",
+   "Wir haben uns gestritten."
+  ],
+  [
+   "Heute ärgere mich ich.",
+   "Heute ärgere ich mich."
+  ],
+  [
+   "Ich bin mich beeilt.",
+   "Ich habe mich beeilt."
+  ],
+  [
+   "Ich muss beeilen mich.",
+   "Ich muss mich beeilen."
+  ],
+  [
+   "Ich fühle nicht gut.",
+   "Ich fühle mich nicht gut."
+  ],
+  [
+   "Setzen Sie, bitte!",
+   "Setzen Sie sich, bitte!"
+  ]
+ ],
+ "cloze": {
+  "text": "Liebe Amina,\ngestern war alles stressig! Wir sind zu spät aufgestanden, und ich musste {0} sehr beeilen. Sofia wollte sich nicht {1} und hat geweint. Dann {2} sich Oleh geärgert, weil der Autoschlüssel nicht da war. Zum Glück war er nicht lange {3}. Am Abend haben wir {4} ausgeruht und zusammen gelacht. Und wie fühlst du {5}? Bist du wieder gesund?\nLiebe Grüße\nIryna",
+  "gaps": [
+   [
+    [
+     "sich",
+     "mich",
+     "uns"
+    ],
+    "mich"
+   ],
+   [
+    [
+     "anziehen",
+     "angezogen",
+     "zieht an"
+    ],
+    "anziehen"
+   ],
+   [
+    [
+     "ist",
+     "war",
+     "hat"
+    ],
+    "hat"
+   ],
+   [
+    [
+     "sauer",
+     "Angst",
+     "weinen"
+    ],
+    "sauer"
+   ],
+   [
+    [
+     "uns",
+     "sich",
+     "euch"
+    ],
+    "uns"
+   ],
+   [
+    [
+     "dir",
+     "sich",
+     "dich"
+    ],
+    "dich"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 40,
+  "starts": [
+   [
+    "Am Morgen …",
+    "Am Morgen dusche ich und ziehe mich an."
+   ],
+   [
+    "Nach der Arbeit …",
+    "Nach der Arbeit ruhe ich mich ein bisschen aus."
+   ],
+   [
+    "Ich ärgere mich oft, weil …",
+    "Ich ärgere mich oft, weil der Zug zu spät kommt."
+   ],
+   [
+    "Gestern habe ich mich gefreut, weil …",
+    "Gestern habe ich mich gefreut, weil meine Mutter angerufen hat."
+   ],
+   [
+    "Karte: „Wochenende“",
+    "Wo treffen Sie sich am Wochenende mit Freunden?"
+   ]
+  ],
+  "model": "Liebe Amina,\nich möchte mich entschuldigen. Gestern war ich nervös, weil ich viel Stress hatte. Das war blöd von mir. Ich fühle mich heute nicht gut. Können wir uns am Samstag treffen? Ich lade dich ein!\nPriya"
+ },
+ "words": [
+  [
+   "sich umziehen",
+   "verb",
+   "Ich ziehe mich schnell um.",
+   "",
+   "zieht sich um, hat sich umgezogen"
+  ],
+  [
+   "sich rasieren",
+   "verb",
+   "Mein Mann rasiert sich nicht jeden Tag.",
+   "",
+   "hat sich rasiert"
+  ],
+  [
+   "sich schminken",
+   "verb",
+   "Sie schminkt sich vor der Party.",
+   "",
+   "hat sich geschminkt"
+  ],
+  [
+   "sich kämmen",
+   "verb",
+   "Kämm dich bitte noch!",
+   "",
+   "hat sich gekämmt"
+  ],
+  [
+   "das Gesicht",
+   "noun",
+   "Das Baby hat Schokolade im Gesicht.",
+   "die Gesichter",
+   ""
+  ],
+  [
+   "wach",
+   "adjective",
+   "Um sechs Uhr bin ich schon wach.",
+   "",
+   ""
+  ],
+  [
+   "sich beeilen",
+   "verb",
+   "Am Morgen beeilt er sich nie.",
+   "",
+   "hat sich beeilt"
+  ],
+  [
+   "sich ausruhen",
+   "verb",
+   "Nach dem Essen ruht er sich aus.",
+   "",
+   "ruht sich aus, hat sich ausgeruht"
+  ],
+  [
+   "sich fühlen",
+   "verb",
+   "Wie fühlen Sie sich heute?",
+   "",
+   "hat sich gefühlt"
+  ],
+  [
+   "das Gefühl",
+   "noun",
+   "Ich kenne dieses Gefühl.",
+   "die Gefühle",
+   ""
+  ],
+  [
+   "sich ärgern",
+   "verb",
+   "Warum ärgerst du dich?",
+   "",
+   "hat sich geärgert"
+  ],
+  [
+   "sich beruhigen",
+   "verb",
+   "Das Kind hat sich beruhigt.",
+   "",
+   "hat sich beruhigt"
+  ],
+  [
+   "sich langweilen",
+   "verb",
+   "Im Urlaub habe ich mich gelangweilt.",
+   "",
+   "hat sich gelangweilt"
+  ],
+  [
+   "sich unterhalten",
+   "verb",
+   "Sie unterhalten sich auf Spanisch.",
+   "",
+   "unterhält sich, hat sich unterhalten"
+  ],
+  [
+   "sich verlieben",
+   "verb",
+   "Ich habe mich verliebt!",
+   "",
+   "hat sich verliebt"
+  ],
+  [
+   "romantisch",
+   "adjective",
+   "Das Essen am Fluss war romantisch.",
+   "",
+   ""
+  ],
+  [
+   "sich streiten",
+   "verb",
+   "Die Kinder streiten sich schon wieder.",
+   "",
+   "hat sich gestritten"
+  ],
+  [
+   "schimpfen",
+   "verb",
+   "Der Nachbar schimpft, weil wir so laut sind.",
+   "",
+   "hat geschimpft"
+  ],
+  [
+   "lügen",
+   "verb",
+   "Ich glaube, dass er lügt.",
+   "",
+   "hat gelogen"
+  ],
+  [
+   "die Lüge",
+   "noun",
+   "Seine Lüge hat mich sehr geärgert.",
+   "die Lügen",
+   ""
+  ],
+  [
+   "weinen",
+   "verb",
+   "Warum weint das Baby?",
+   "",
+   "hat geweint"
+  ],
+  [
+   "traurig",
+   "adjective",
+   "Der Film war sehr traurig.",
+   "",
+   ""
+  ],
+  [
+   "sauer",
+   "adjective",
+   "Bist du noch sauer?",
+   "",
+   ""
+  ],
+  [
+   "wütend",
+   "adjective",
+   "Er ist wütend weggegangen.",
+   "",
+   ""
+  ],
+  [
+   "enttäuscht",
+   "adjective",
+   "Wir waren enttäuscht, weil niemand gekommen ist.",
+   "",
+   ""
+  ],
+  [
+   "nervös",
+   "adjective",
+   "Vor dem Gespräch bin ich nervös.",
+   "",
+   ""
+  ],
+  [
+   "die Angst",
+   "noun",
+   "Meine Tochter hat Angst in der Nacht.",
+   "die Ängste",
+   "Angst haben"
+  ],
+  [
+   "der Stress",
+   "noun",
+   "Im Moment habe ich viel Stress.",
+   "",
+   ""
+  ],
+  [
+   "stressig",
+   "adjective",
+   "Die Woche war stressig.",
+   "",
+   ""
+  ],
+  [
+   "blöd",
+   "adjective",
+   "Das ist blöd, der Zug ist weg.",
+   "",
+   ""
+  ]
+ ],
+ "also": {
+  "15": [
+   "Lena, beruhig dich, bitte",
+   "Lena, bitte beruhige dich",
+   "Lena, bitte beruhig dich"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Diego beeilt sich, weil sein Zug in fünf Minuten abfährt.",
+   [
+    "eine Stunde",
+    "sehr wenig",
+    "viel"
+   ],
+   "sehr wenig"
+  ],
+  [
+   "match",
+   [
+    [
+     "Ich beeile",
+     "mich."
+    ],
+    [
+     "Du beeilst",
+     "dich."
+    ],
+    [
+     "Priya beeilt",
+     "sich."
+    ],
+    [
+     "Wir beeilen",
+     "uns."
+    ],
+    [
+     "Ihr beeilt",
+     "euch."
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Ich fühle mich in Köln gut.",
+    "Ich fühle in Köln gut.",
+    "Ich fühle sich in Köln gut."
+   ],
+   "Ich fühle mich in Köln gut."
+  ],
+  [
+   "gap",
+   "Meine Eltern freuen ___ , weil ich sie besuche.",
+   "sich"
+  ],
+  [
+   "gap",
+   "Ruhen Sie ___ bitte aus, Frau Berger!",
+   "sich"
+  ],
+  [
+   "gap",
+   "Wir müssen ___ beeilen, der Film beginnt gleich.",
+   "uns"
+  ],
+  [
+   "gap",
+   "Warum streitet ihr ___ schon wieder?",
+   "euch"
+  ],
+  [
+   "choice",
+   [
+    "Morgen treffen uns wir am Bahnhof.",
+    "Morgen treffen wir uns am Bahnhof.",
+    "Morgen wir treffen uns am Bahnhof."
+   ],
+   "Morgen treffen wir uns am Bahnhof."
+  ],
+  [
+   "listen",
+   "Im Zug langweile ich mich nie.",
+   "Im Zug ___ ich mich nie.",
+   "langweile"
+  ],
+  [
+   "hear",
+   "Jonas und Amina sitzen in der Küche und unterhalten sich.",
+   [
+    "Sie kochen.",
+    "Sie streiten sich.",
+    "Sie sprechen."
+   ],
+   "Sie sprechen."
+  ],
+  [
+   "order",
+   "Am Samstag können wir uns ausruhen"
+  ],
+  [
+   "order",
+   "Sie lacht, weil sie sich so freut"
+  ],
+  [
+   "rewrite",
+   "Ich beeile mich. → Gestern …",
+   "Gestern habe ich mich beeilt."
+  ],
+  [
+   "rewrite",
+   "Wir streiten uns nicht. → Am Wochenende …",
+   "Am Wochenende haben wir uns nicht gestritten."
+  ],
+  [
+   "rewrite",
+   "Beruhigen Sie sich, bitte. → Lena, …",
+   "Lena, beruhige dich, bitte."
+  ],
+  [
+   "choice",
+   [
+    "Wir sind im Mai nach Bonn umgezogen.",
+    "Wir haben uns im Mai nach Bonn umgezogen.",
+    "Wir sind uns im Mai nach Bonn umgezogen."
+   ],
+   "Wir sind im Mai nach Bonn umgezogen."
+  ],
+  [
+   "gap",
+   "Nach der Arbeit ziehe ich ___ um und gehe joggen.",
+   "mich"
+  ],
+  [
+   "choice",
+   [
+    "Wir sehen sich am Freitag.",
+    "Ihr seht uns am Freitag.",
+    "Wir sehen uns am Freitag."
+   ],
+   "Wir sehen uns am Freitag."
+  ],
+  [
+   "gap",
+   "Hast du dich am Sonntag gut ___ ? (ausruhen)",
+   "ausgeruht"
+  ],
+  [
+   "match",
+   [
+    [
+     "Ich habe die Stelle leider nicht bekommen.",
+     "Ich bin enttäuscht."
+    ],
+    [
+     "Ich schlafe schlecht, weil ich bald eine Prüfung habe.",
+     "Ich bin nervös."
+    ],
+    [
+     "Der Film dauert drei Stunden, und nichts passiert.",
+     "Ich langweile mich."
+    ],
+    [
+     "Morgen kommt endlich meine Schwester!",
+     "Ich freue mich."
+    ]
+   ]
+  ],
+  [
+   "hear",
+   "Mein Nachbar hat schon wieder mein Fahrrad genommen, und er hat mich nicht gefragt!",
+   [
+    "Sie ist verliebt.",
+    "Sie ist sauer.",
+    "Sie hat Angst."
+   ],
+   "Sie ist sauer."
+  ],
+  [
+   "gap",
+   "Das stimmt nicht! Das ist eine ___ !",
+   "Lüge"
+  ],
+  [
+   "choice",
+   [
+    "Zieht euch bitte an!",
+    "Zieh dich bitte an!",
+    "Ziehen euch bitte an!"
+   ],
+   "Zieht euch bitte an!"
+  ],
+  [
+   "gap",
+   "Sie war traurig, weil ihre Freundin nicht kommen ___ . (können)",
+   "konnte"
+  ],
+  [
+   "choice",
+   [
+    "Ich weiß nicht, ob freut er sich.",
+    "Ich weiß nicht, ob er sich freut.",
+    "Ich weiß nicht, dass er sich freut."
+   ],
+   "Ich weiß nicht, ob er sich freut."
+  ],
+  [
+   "gap",
+   "Ich möchte mich bei ___ entschuldigen. (du)",
+   "dir"
+  ],
+  [
+   "rewrite",
+   "Warum ärgert er sich? → Ich weiß nicht, …",
+   "Ich weiß nicht, warum er sich ärgert."
+  ],
+  [
+   "order",
+   "Ich freue mich, dass du gekommen bist"
+  ],
+  [
+   "speak",
+   "Meine Tochter fühlt sich heute nicht gut."
+  ],
+  [
+   "speak",
+   "Ich muss mich beeilen, weil der Bus gleich kommt."
+  ]
+ ]
+}

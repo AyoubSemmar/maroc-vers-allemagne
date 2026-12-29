@@ -1,0 +1,1125 @@
+{
+ "id": "a2-16",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Worauf freust du dich? Verben mit Präposition",
+ "dialogue": {
+  "titleDe": "An der Haltestelle",
+  "lines": [
+   [
+    "Jonas",
+    "Hallo Amina! Worauf wartest du?"
+   ],
+   [
+    "Amina",
+    "Auf die Straßenbahn. Ich fahre heute zum Probetraining!"
+   ],
+   [
+    "Jonas",
+    "Toll! Für welchen Sport interessierst du dich denn?"
+   ],
+   [
+    "Amina",
+    "Für Volleyball. In Marokko habe ich in einer Mannschaft gespielt. Daran denke ich oft."
+   ],
+   [
+    "Jonas",
+    "Und wie hast du den Verein hier gefunden?"
+   ],
+   [
+    "Amina",
+    "Priya hat mir davon erzählt. Sie spielt dort seit einem Jahr Tennis."
+   ],
+   [
+    "Jonas",
+    "Musst du heute schon etwas bezahlen?"
+   ],
+   [
+    "Amina",
+    "Nein, das Probetraining ist kostenlos. Der Mitgliedsbeitrag ist zwölf Euro im Monat."
+   ],
+   [
+    "Jonas",
+    "Kennst du dort schon jemanden?"
+   ],
+   [
+    "Amina",
+    "Nur Priya. Aber ich freue mich auf die neuen Leute."
+   ],
+   [
+    "Jonas",
+    "Da kommt deine Bahn. Viel Spaß, und erzähl mir morgen vom Training!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "auf ihre Freundin",
+     "auf die Straßenbahn",
+     "auf Jonas"
+    ],
+    "answer": "auf die Straßenbahn"
+   },
+   {
+    "options": [
+     "von Priya",
+     "aus dem Internet",
+     "von Jonas"
+    ],
+    "answer": "von Priya"
+   },
+   {
+    "options": [
+     "zwölf Euro",
+     "zwei Euro",
+     "nichts"
+    ],
+    "answer": "nichts"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "warten",
+      "auf + Akkusativ",
+      "Wir warten auf den Arzt."
+     ],
+     [
+      "sich freuen",
+      "auf + Akkusativ",
+      "Ich freue mich auf den Sommer."
+     ],
+     [
+      "aufpassen",
+      "auf + Akkusativ",
+      "Kannst du auf meinen Sohn aufpassen?"
+     ],
+     [
+      "denken",
+      "an + Akkusativ",
+      "Er denkt oft an seinen Bruder."
+     ],
+     [
+      "sich erinnern",
+      "an + Akkusativ",
+      "Sie erinnert sich an den ersten Tag."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Ich warte seit zehn Minuten auf dich.",
+    "Passen Sie bitte auf Ihren Koffer auf!",
+    "Denkst du an den Termin morgen?",
+    "Ich erinnere mich gern an meine Kindheit."
+   ],
+   "checks": [
+    {
+     "options": [
+      "auf",
+      "für",
+      "an"
+     ],
+     "show": "Alle warten ___ den Trainer.",
+     "answer": "auf"
+    },
+    {
+     "options": [
+      "Ich denke oft an meinem Vater.",
+      "Ich denke oft auf meinen Vater.",
+      "Ich denke oft an meinen Vater."
+     ],
+     "answer": "Ich denke oft an meinen Vater."
+    },
+    {
+     "options": [
+      "auf die Reise",
+      "auf den Besuch",
+      "auf das Wochenende bei der Schwester"
+     ],
+     "say": "Am Samstag muss ich nicht arbeiten. Ich freue mich so auf meine Schwester! Sie besucht mich und bleibt zwei Tage.",
+     "answer": "auf den Besuch"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "sich interessieren",
+      "für + Akkusativ",
+      "Priya interessiert sich für diesen Kurs."
+     ],
+     [
+      "danken, sich bedanken",
+      "für + Akkusativ",
+      "Ich danke dir für den Brief."
+     ],
+     [
+      "sich kümmern",
+      "um + Akkusativ",
+      "Oleh kümmert sich um den Garten."
+     ],
+     [
+      "bitten",
+      "um + Akkusativ",
+      "Sie bittet um einen neuen Termin."
+     ],
+     [
+      "sich bewerben",
+      "um + Akkusativ",
+      "Diego bewirbt sich um eine Stelle."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Interessieren Sie sich für Musik?",
+    "Wir möchten uns für die Einladung bedanken.",
+    "Wer kümmert sich heute um das Essen?",
+    "Darf ich Sie um Ihre Telefonnummer bitten?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "für",
+      "um",
+      "auf"
+     ],
+     "show": "Meine Schwester kümmert sich ___ unseren Hund.",
+     "answer": "um"
+    },
+    {
+     "options": [
+      "Ich interessiere für alte Filme.",
+      "Ich interessiere mich in alte Filme.",
+      "Ich interessiere mich für alte Filme."
+     ],
+     "answer": "Ich interessiere mich für alte Filme."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "sprechen, reden",
+      "über + Akkusativ",
+      "Wir reden über den neuen Chef."
+     ],
+     [
+      "sich ärgern",
+      "über + Akkusativ",
+      "Er ärgert sich über den Stau."
+     ],
+     [
+      "sich freuen",
+      "über + Akkusativ",
+      "Sie freut sich über den Brief von Oma."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Können wir kurz über den Dienstplan sprechen?",
+    "Ich habe mich sehr über deine Nachricht gefreut.",
+    "Ärgere dich nicht über das Wetter!",
+    "Die Kinder freuen sich schon auf die Ferien."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich freue mich auf die Party am Freitag.",
+      "Ich freue mich über die Party am Freitag.",
+      "Ich freue mich für die Party am Freitag."
+     ],
+     "answer": "Ich freue mich auf die Party am Freitag."
+    },
+    {
+     "options": [
+      "dem",
+      "der",
+      "den"
+     ],
+     "show": "Herr Keller ärgert sich über ___ Drucker im Büro.",
+     "answer": "den"
+    },
+    {
+     "options": [
+      "Die Reise ist schon vorbei.",
+      "Die Reise kommt noch.",
+      "Er ist gerade auf der Reise."
+     ],
+     "say": "Ich freue mich so auf die Reise!",
+     "answer": "Die Reise kommt noch."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "teilnehmen",
+      "an + Dativ",
+      "Zehn Personen nehmen an der Prüfung teil."
+     ],
+     [
+      "sprechen, telefonieren",
+      "mit + Dativ",
+      "Ich telefoniere mit meinem Bruder."
+     ],
+     [
+      "sich treffen",
+      "mit + Dativ",
+      "Amina trifft sich mit einer Freundin."
+     ],
+     [
+      "anfangen, aufhören",
+      "mit + Dativ",
+      "Wir fangen mit dem ersten Teil an."
+     ],
+     [
+      "erzählen",
+      "von + Dativ",
+      "Sie erzählt von ihrer Reise."
+     ],
+     [
+      "träumen",
+      "von + Dativ",
+      "Er träumt von einem eigenen Restaurant."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Möchtest du am Ausflug teilnehmen?",
+    "Haben Sie schon mit der Lehrerin gesprochen?",
+    "Er hat uns von seiner Heimat erzählt.",
+    "Um vier hören wir mit der Arbeit auf."
+   ],
+   "checks": [
+    {
+     "options": [
+      "einem",
+      "einen",
+      "ein"
+     ],
+     "show": "Unsere Mannschaft nimmt an ___ Wettbewerb teil.",
+     "answer": "einem"
+    },
+    {
+     "options": [
+      "Ich spreche mit den Arzt über die Tabletten.",
+      "Ich spreche mit dem Arzt über die Tabletten.",
+      "Ich spreche über dem Arzt mit die Tabletten."
+     ],
+     "answer": "Ich spreche mit dem Arzt über die Tabletten."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Worauf wartest du?",
+      "Auf den Bus.",
+      "Darauf warte ich auch."
+     ],
+     [
+      "Wofür interessiert ihr euch?",
+      "Für Musik.",
+      "Dafür interessieren wir uns auch."
+     ],
+     [
+      "Worüber redet ihr?",
+      "Über das Spiel.",
+      "Darüber reden wir auch."
+     ],
+     [
+      "Woran denkst du?",
+      "An die Prüfung.",
+      "Daran denke ich auch."
+     ],
+     [
+      "Wovon träumst du?",
+      "Von einer Reise.",
+      "Davon träume ich auch."
+     ]
+    ],
+    "say": [
+     "Worauf wartest du? Auf den Bus. Darauf warte ich auch.",
+     "Wofür interessiert ihr euch? Für Musik. Dafür interessieren wir uns auch.",
+     "Worüber redet ihr? Über das Spiel. Darüber reden wir auch.",
+     "Woran denkst du? An die Prüfung. Daran denke ich auch.",
+     "Wovon träumst du? Von einer Reise. Davon träume ich auch."
+    ]
+   },
+   "examples": [
+    "Womit fangen wir heute an?",
+    "Worum kümmert sich der Hausmeister?",
+    "Die Miete ist wieder höher. Darüber ärgere ich mich sehr.",
+    "Der Kurs beginnt im Mai. Möchtest du daran teilnehmen?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Worüber",
+      "Wofür",
+      "Woüber"
+     ],
+     "show": "___ ärgerst du dich? – Über die laute Musik.",
+     "answer": "Worüber"
+    },
+    {
+     "options": [
+      "Daran hast du mir schon erzählt.",
+      "Darvon hast du mir schon erzählt.",
+      "Davon hast du mir schon erzählt."
+     ],
+     "answer": "Davon hast du mir schon erzählt."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Worauf wartet er? – Auf den Zug.",
+      "Auf wen wartet er? – Auf seine Schwester."
+     ],
+     [
+      "Woran denkst du? – An die Arbeit.",
+      "An wen denkst du? – An meinen Mann."
+     ],
+     [
+      "Worüber ärgert sie sich? – Über das Wetter.",
+      "Über wen ärgert sie sich? – Über ihren Chef."
+     ],
+     [
+      "Wovon erzählt er? – Von seiner Reise.",
+      "Von wem erzählt er? – Von seinen Kindern."
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Mit wem triffst du dich heute Abend?",
+    "Um wen kümmert sie sich? – Um ihre Oma.",
+    "Kennst du Diego? Wir reden gerade über ihn.",
+    "Unsere Freunde sind weit weg, aber wir denken oft an sie."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Mit wem",
+      "Mit wen",
+      "Womit"
+     ],
+     "show": "___ hast du so lange telefoniert? – Mit meiner Tante.",
+     "answer": "Mit wem"
+    },
+    {
+     "options": [
+      "Ich warte schon eine Stunde darauf.",
+      "Ich warte schon eine Stunde auf ihm.",
+      "Ich warte schon eine Stunde auf ihn."
+     ],
+     "show": "Wo ist Jonas? ___",
+     "answer": "Ich warte schon eine Stunde auf ihn."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Worauf freust du dich?",
+      ""
+     ],
+     [
+      "Darauf freue ich mich!",
+      ""
+     ],
+     [
+      "Ich freue mich darauf.",
+      ""
+     ],
+     [
+      "Ich freue mich darauf, dass du kommst.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Wofür brauchst du das denn?",
+    "Nächste Woche beginnt das Training. Darauf freue ich mich sehr.",
+    "Ich denke daran, dass du morgen früh aufstehen musst."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Sie hat das Spiel gewonnen.",
+      "Ihre Freunde kommen zum Spiel.",
+      "Sie besucht ihre Freunde zu Hause."
+     ],
+     "say": "Heute Abend spielen wir. Ich freue mich darauf, dass meine Freunde zum Spiel kommen.",
+     "answer": "Ihre Freunde kommen zum Spiel."
+    },
+    {
+     "options": [
+      "darauf",
+      "daran",
+      "davon"
+     ],
+     "say": "Oh nein, der Termin! Ich habe nicht mehr daran gedacht.",
+     "answer": "daran"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Ich interessiere mich sehr für Tennis."
+     ],
+     [
+      "",
+      "Ich mache gern Sport, weil ich mich danach gut fühle."
+     ],
+     [
+      "",
+      "Und wofür interessieren Sie sich?"
+     ],
+     [
+      "",
+      "Kann ich zum Probetraining kommen?"
+     ],
+     [
+      "",
+      "Wie hoch ist der Mitgliedsbeitrag?"
+     ],
+     [
+      "",
+      "Ich möchte freiwillig helfen. Wo kann ich mitmachen?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Seit wann trainierst du in diesem Club?",
+    "Früher war ich sehr aktiv, aber jetzt habe ich wenig Zeit.",
+    "Wir suchen noch Spieler für unsere Mannschaft."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Und für wen interessieren Sie sich?",
+      "Und wofür Sie interessieren sich?",
+      "Und wofür interessieren Sie sich in Ihrer Freizeit?"
+     ],
+     "answer": "Und wofür interessieren Sie sich in Ihrer Freizeit?"
+    },
+    {
+     "options": [
+      "Er bekommt kein Geld dafür.",
+      "Er arbeitet im Rathaus.",
+      "Er ist von Beruf Trainer."
+     ],
+     "answer": "Er bekommt kein Geld dafür."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "ad",
+   "titleDe": "Sportverein Sonnenhof: Mach mit!",
+   "de": "Interessierst du dich für Sport? Möchtest du neue Leute kennenlernen? Dann komm zu uns! Bei uns kannst du Volleyball, Basketball und Tennis spielen. Das Training für Erwachsene ist immer dienstags und donnerstags von 19 bis 20.30 Uhr. Du hast lange keinen Sport gemacht? Kein Problem, wir fangen langsam an.\nZwei Probetrainings sind kostenlos. Danach bezahlst du 14 Euro im Monat, als Azubi oder Student nur 9 Euro.\nWir suchen auch Personen, die sich freiwillig um unsere Kindergruppe kümmern.\nHast du Fragen? Dann ruf Herrn Yilmaz an: 0221 000000 (nur abends).",
+   "checks": [
+    {
+     "options": [
+      "14 Euro",
+      "nichts",
+      "9 Euro"
+     ],
+     "answer": "9 Euro"
+    },
+    {
+     "options": [
+      "mit dem Büro",
+      "mit der Kindergruppe",
+      "mit dem Training für Erwachsene"
+     ],
+     "answer": "mit der Kindergruppe"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Man muss vor dem ersten Training den Mitgliedsbeitrag bezahlen.",
+     "answer": "Falsch"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Diego hat seit Jahren keinen Sport gemacht. Er kann trotzdem mitmachen.",
+     "answer": "Richtig"
+    }
+   ]
+  },
+  {
+   "kind": "chat",
+   "titleDe": "Nachricht von Oleh",
+   "de": "Hallo Diego,\nam Samstag gehe ich mit Sofia ins Stadion. Unsere Mannschaft spielt gegen Bonn! Sofia freut sich schon sehr darauf und redet den ganzen Tag über Fußball. Iryna kommt nicht mit, weil sie sich nicht dafür interessiert. Deshalb haben wir noch ein Ticket. Hast du Lust?\nDas Spiel beginnt um halb vier. Wir treffen uns schon um drei vor dem Eingang. Um das Essen musst du dich nicht kümmern, das mache ich. Aber denk bitte an eine warme Jacke!\nIch warte auf deine Antwort.\nOleh",
+   "checks": [
+    {
+     "options": [
+      "Seine Frau interessiert sich nicht für Fußball.",
+      "Sofia möchte lieber zu Hause bleiben.",
+      "Seine Frau muss am Samstag arbeiten."
+     ],
+     "answer": "Seine Frau interessiert sich nicht für Fußball."
+    },
+    {
+     "options": [
+      "etwas zu essen",
+      "etwas Warmes zum Anziehen",
+      "sein Ticket"
+     ],
+     "answer": "etwas Warmes zum Anziehen"
+    },
+    {
+     "options": [
+      "um 15 Uhr",
+      "um 15.30 Uhr",
+      "um 16.30 Uhr"
+     ],
+     "answer": "um 15 Uhr"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich warte für den Bus.",
+   "Ich warte auf den Bus."
+  ],
+  [
+   "Ich interessiere mich in Computer.",
+   "Ich interessiere mich für Computer."
+  ],
+  [
+   "Ich denke oft an meiner Mutter.",
+   "Ich denke oft an meine Mutter."
+  ],
+  [
+   "Ich nehme an den Kurs teil.",
+   "Ich nehme am Kurs teil."
+  ],
+  [
+   "Danke für die Kette! Ich freue mich sehr auf sie.",
+   "Danke für die Kette! Ich freue mich sehr über sie."
+  ],
+  [
+   "Das ist Frau Klein. Ich spreche oft damit.",
+   "Das ist Frau Klein. Ich spreche oft mit ihr."
+  ],
+  [
+   "Woauf wartest du?",
+   "Worauf wartest du?"
+  ]
+ ],
+ "cloze": {
+  "text": "Sehr geehrter Herr Yilmaz,\nich habe Ihre Anzeige gelesen und interessiere mich {0} das Ehrenamt in Ihrem Verein. In Indien habe ich drei Jahre lang eine Kindergruppe trainiert. Ich erinnere mich gern {1} diese Zeit. Mittwochs und freitags habe ich ab 15 Uhr frei und kann mich {2} die Kinder kümmern. Ich helfe auch gern am Wochenende, wenn die Gruppe an {3} Wettbewerb teilnimmt. Ich habe noch ein paar Fragen. Können wir am Telefon {4} sprechen? Ich warte {5} Ihre Antwort.\nMit freundlichen Grüßen\nPriya Nair",
+  "gaps": [
+   [
+    [
+     "für",
+     "an",
+     "über"
+    ],
+    "für"
+   ],
+   [
+    [
+     "auf",
+     "von",
+     "an"
+    ],
+    "an"
+   ],
+   [
+    [
+     "um",
+     "für",
+     "auf"
+    ],
+    "um"
+   ],
+   [
+    [
+     "einen",
+     "ein",
+     "einem"
+    ],
+    "einem"
+   ],
+   [
+    [
+     "worüber",
+     "darüber",
+     "damit"
+    ],
+    "darüber"
+   ],
+   [
+    [
+     "für",
+     "auf",
+     "an"
+    ],
+    "auf"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 40,
+  "starts": [
+   [
+    "Worauf freuen Sie sich in diesem Jahr?",
+    "Ich freue mich auf den Sommer, weil mich dann meine Schwester besucht."
+   ],
+   [
+    "Wofür interessieren Sie sich in Ihrer Freizeit?",
+    "Ich interessiere mich für Musik. Ich spiele seit zwei Jahren Gitarre."
+   ],
+   [
+    "Worüber ärgern Sie sich manchmal?",
+    "Ich ärgere mich manchmal über den Verkehr am Morgen."
+   ],
+   [
+    "An wen denken Sie oft?",
+    "Ich denke oft an meine Großeltern. Wir telefonieren jeden Sonntag."
+   ],
+   [
+    "Thema Freizeit, Karte „Verein“ (Sie fragen.)",
+    "Sind Sie Mitglied in einem Verein?"
+   ]
+  ],
+  "model": "Hallo Herr Yilmaz,\nmein Name ist Amina Haddad und ich interessiere mich für Volleyball. Kann ich nächste Woche zum Probetraining kommen? Wie hoch ist der Mitgliedsbeitrag für Auszubildende? Ich freue mich auf Ihre Antwort.\nViele Grüße\nAmina Haddad"
+ },
+ "words": [
+  [
+   "sich erinnern",
+   "verb",
+   "Erinnerst du dich an unsere erste Wohnung?",
+   "",
+   "an + Akkusativ; hat sich erinnert"
+  ],
+  [
+   "sich interessieren",
+   "verb",
+   "Iryna interessiert sich für Kunst.",
+   "",
+   "für + Akkusativ; hat sich interessiert"
+  ],
+  [
+   "das Interesse",
+   "noun",
+   "Haben Sie Interesse an einem Tanzkurs?",
+   "die Interessen",
+   "an + Dativ"
+  ],
+  [
+   "worauf",
+   "adverb",
+   "Worauf wartet ihr noch?",
+   "",
+   ""
+  ],
+  [
+   "worüber",
+   "adverb",
+   "Worüber lacht ihr?",
+   "",
+   ""
+  ],
+  [
+   "reden",
+   "verb",
+   "Wir haben lange über das Problem geredet.",
+   "",
+   "mit + Dativ, über + Akkusativ; hat geredet"
+  ],
+  [
+   "zuhören",
+   "verb",
+   "Hören Sie bitte gut zu!",
+   "",
+   "+ Dativ; hört zu, hat zugehört"
+  ],
+  [
+   "trainieren",
+   "verb",
+   "Sie trainiert dreimal pro Woche.",
+   "",
+   "hat trainiert"
+  ],
+  [
+   "das Training",
+   "noun",
+   "Das Training fällt heute aus.",
+   "die Trainings",
+   ""
+  ],
+  [
+   "das Probetraining",
+   "noun",
+   "Das erste Probetraining kostet nichts.",
+   "die Probetrainings",
+   ""
+  ],
+  [
+   "der Trainer",
+   "noun",
+   "Unser Trainer ist streng, aber nett.",
+   "die Trainer",
+   "die Trainerin"
+  ],
+  [
+   "der Spieler",
+   "noun",
+   "Eine Mannschaft beim Volleyball hat sechs Spieler.",
+   "die Spieler",
+   "die Spielerin"
+  ],
+  [
+   "die Mannschaft",
+   "noun",
+   "Die Mannschaft hat gestern gewonnen.",
+   "die Mannschaften",
+   ""
+  ],
+  [
+   "der Basketball",
+   "noun",
+   "Diego spielt gern Basketball.",
+   "",
+   ""
+  ],
+  [
+   "der Volleyball",
+   "noun",
+   "Im Sommer spielen wir Volleyball am Strand.",
+   "",
+   ""
+  ],
+  [
+   "das Tennis",
+   "noun",
+   "Für Tennis braucht man mindestens zwei Personen.",
+   "",
+   ""
+  ],
+  [
+   "der Club",
+   "noun",
+   "Der Club hat über 200 Mitglieder.",
+   "die Clubs",
+   ""
+  ],
+  [
+   "der Mitgliedsbeitrag",
+   "noun",
+   "Den Mitgliedsbeitrag bezahlt man einmal im Jahr.",
+   "die Mitgliedsbeiträge",
+   ""
+  ],
+  [
+   "der Sportplatz",
+   "noun",
+   "Der Sportplatz liegt hinter der Schule.",
+   "die Sportplätze",
+   ""
+  ],
+  [
+   "das Stadion",
+   "noun",
+   "Das Stadion war gestern ganz voll.",
+   "die Stadien",
+   ""
+  ],
+  [
+   "der Wettbewerb",
+   "noun",
+   "Beim Wettbewerb hat sie den ersten Platz gewonnen.",
+   "die Wettbewerbe",
+   ""
+  ],
+  [
+   "aktiv",
+   "adjective",
+   "Meine Oma ist 75 und noch sehr aktiv.",
+   "",
+   ""
+  ],
+  [
+   "freiwillig",
+   "adjective",
+   "Niemand muss mitmachen, das ist freiwillig.",
+   "",
+   ""
+  ],
+  [
+   "das Ehrenamt",
+   "noun",
+   "Viele Rentner haben ein Ehrenamt.",
+   "die Ehrenämter",
+   ""
+  ]
+ ],
+ "also": {
+  "7": [
+   "von"
+  ],
+  "12": [
+   "Auf was"
+  ],
+  "13": [
+   "Von was"
+  ],
+  "16": [
+   "drüber"
+  ],
+  "21": [
+   "Er hat sich für die Hilfe bei mir bedankt"
+  ],
+  "23": [
+   "Worüber sprecht ihr gerade",
+   "Worüber sprecht ihr denn"
+  ],
+  "24": [
+   "Ich bitte Sie um einen Termin",
+   "Ich bitte dich um einen Termin"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "denken",
+     "an den Urlaub"
+    ],
+    [
+     "sich interessieren",
+     "für Tennis"
+    ],
+    [
+     "träumen",
+     "von einem Haus"
+    ],
+    [
+     "sich kümmern",
+     "um die Kinder"
+    ],
+    [
+     "telefonieren",
+     "mit dem Trainer"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Ich warte für eine Nachricht vom Club.",
+    "Ich warte an eine Nachricht vom Club.",
+    "Ich warte auf eine Nachricht vom Club."
+   ],
+   "Ich warte auf eine Nachricht vom Club."
+  ],
+  [
+   "hear",
+   "An wen denkst du gerade?",
+   [
+    "An meine Großmutter.",
+    "An die Prüfung.",
+    "Daran."
+   ],
+   "An meine Großmutter."
+  ],
+  [
+   "hear",
+   "Wofür interessiert sich Ihre Tochter?",
+   [
+    "Über Basketball.",
+    "Mit Basketball.",
+    "Für Basketball."
+   ],
+   "Für Basketball."
+  ],
+  [
+   "gap",
+   "Kannst du kurz ___ meine Tasche aufpassen?",
+   "auf"
+  ],
+  [
+   "gap",
+   "Hast du dich schon ___ die Blumen bedankt?",
+   "für"
+  ],
+  [
+   "gap",
+   "Ich habe lange ___ meiner Chefin gesprochen.",
+   "mit"
+  ],
+  [
+   "gap",
+   "Oleh trifft sich am Abend mit ___ Bruder. (sein)",
+   "seinem"
+  ],
+  [
+   "gap",
+   "Erinnerst du dich an ___ Geburtstag vor zwei Jahren? (mein)",
+   "meinen"
+  ],
+  [
+   "gap",
+   "Wir nehmen im Herbst an ___ Tanzkurs teil. (ein)",
+   "einem"
+  ],
+  [
+   "choice",
+   [
+    "Vielen Dank! Ich freue mich sehr auf das Buch.",
+    "Vielen Dank! Ich freue mich sehr über das Buch.",
+    "Vielen Dank! Ich freue mich sehr an dem Buch."
+   ],
+   "Vielen Dank! Ich freue mich sehr über das Buch."
+  ],
+  [
+   "gap",
+   "___ freust du dich? – Auf das Wochenende.",
+   "Worauf"
+  ],
+  [
+   "gap",
+   "___ träumst du? – Von einer großen Reise.",
+   "Wovon"
+  ],
+  [
+   "gap",
+   "Über ___ redet ihr? – Über unsere neue Kollegin.",
+   "wen"
+  ],
+  [
+   "gap",
+   "Unsere Mannschaft hat gewonnen! ___ haben wir lange gewartet. (auf)",
+   "Darauf"
+  ],
+  [
+   "gap",
+   "Das Konzert war toll. Wir sprechen noch heute ___ . (über)",
+   "darüber"
+  ],
+  [
+   "choice",
+   [
+    "Das ist Frau Klein. Von ihr habe ich dir schon erzählt.",
+    "Das ist Frau Klein. Davon habe ich dir schon erzählt.",
+    "Das ist Frau Klein. Von sie habe ich dir schon erzählt."
+   ],
+   "Das ist Frau Klein. Von ihr habe ich dir schon erzählt."
+  ],
+  [
+   "listen",
+   "Mein Mann möchte nicht darüber reden.",
+   "Mein Mann möchte nicht ___ reden.",
+   "darüber"
+  ],
+  [
+   "listen",
+   "Am Sonntag haben wir einen Wettbewerb auf dem Sportplatz.",
+   "Am Sonntag haben wir einen ___ auf dem Sportplatz.",
+   "Wettbewerb"
+  ],
+  [
+   "order",
+   "Worüber hast du dich heute so geärgert"
+  ],
+  [
+   "order",
+   "Er hat sich bei mir für die Hilfe bedankt"
+  ],
+  [
+   "rewrite",
+   "Diego wartet auf den Trainer. → Auf wen …?",
+   "Auf wen wartet Diego?"
+  ],
+  [
+   "rewrite",
+   "Wir sprechen über den neuen Film. → Worüber …? (ihr)",
+   "Worüber sprecht ihr?"
+  ],
+  [
+   "rewrite",
+   "Ich möchte einen Termin haben. → Ich bitte …",
+   "Ich bitte um einen Termin."
+  ],
+  [
+   "hear",
+   "Frau Klein, Sie trainieren jede Woche dreißig Kinder. Wie viel verdienen Sie damit? – Nichts, das ist ein Ehrenamt. Ich mache das, weil ich mich für Sport interessiere und gern mit Kindern arbeite.",
+   [
+    "Frau Klein möchte mehr Geld verdienen.",
+    "Frau Klein arbeitet dort ohne Geld.",
+    "Frau Klein sucht dreißig Kinder für ihre Gruppe."
+   ],
+   "Frau Klein arbeitet dort ohne Geld."
+  ],
+  [
+   "rewrite",
+   "Wir trainieren viel. Wir wollen am Wettbewerb teilnehmen. (weil) → Wir trainieren viel, …",
+   "Wir trainieren viel, weil wir am Wettbewerb teilnehmen wollen."
+  ],
+  [
+   "gap",
+   "Letztes Jahr haben zwanzig Personen am Kurs ___ . (teilnehmen)",
+   "teilgenommen"
+  ],
+  [
+   "gap",
+   "Das ist die Spielerin, ___ gestern so gut war.",
+   "die"
+  ],
+  [
+   "choice",
+   [
+    "Basketball gefällt mir besser als Tennis.",
+    "Basketball gefällt mir mehr gut als Tennis.",
+    "Basketball gefällt mir am besten als Tennis."
+   ],
+   "Basketball gefällt mir besser als Tennis."
+  ],
+  [
+   "order",
+   "Wenn du Lust hast, kannst du mitspielen"
+  ],
+  [
+   "speak",
+   "Ich interessiere mich für Basketball und Tennis."
+  ],
+  [
+   "speak",
+   "Worauf freust du dich am meisten?"
+  ]
+ ]
+}

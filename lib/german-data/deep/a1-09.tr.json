@@ -1,0 +1,711 @@
+{
+ "title": "Kıyafetler ve renkler — Kleidung und Farben",
+ "intro": "Bir kışlık monta ihtiyacınız var, ama ilki çok büyük, ikincisi de çok pahalı. Bu derste mağazada ne istediğinizi söylemeyi, bedeninizi sormayı, bir şeyi denemeyi, ödemeyi ve geri getirmeyi öğreneceksiniz. Ayrıca tek bir şeyi göstermeyi de öğreneceksiniz: onu değil, bunu.",
+ "goals": [
+  "kıyafetlerin ve renklerin adlarını söylemek",
+  "bir şeyi göstermek: **diese Jacke**, **diesen Rock**",
+  "**Welche Größe?** ve **Welchen Mantel?** diye sormak",
+  "bir şeyin çok büyük veya çok pahalı olduğunu söylemek: **zu groß, zu teuer**",
+  "neyi beğendiğinizi ve neyin size uyduğunu söylemek: **gefällt mir, passt mir**"
+ ],
+ "dialogue": {
+  "scene": "Priya büyük bir mağazada. Bir satış görevlisi ona yardım ediyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun.",
+  "lines": [
+   "İyi günler! Size yardımcı olabilir miyim?",
+   "Evet, lütfen. Bir ceket arıyorum. Buradaki bu ceketi beğendim.",
+   "Kaç beden giyiyorsunuz?",
+   "38 beden. Ceketi deneyebilir miyim?",
+   "Tabii, arka tarafta. … Peki? Ceket oldu mu?",
+   "Hayır, çok büyük. Ceketin 36 bedeni de var mı?",
+   "Evet, ama sadece yeşili var.",
+   "Oh, yeşil bana yakışıyor! Ceketin fiyatı ne kadar?",
+   "59 avro. İndirimli fiyat.",
+   "Güzel, ceketi alıyorum. Kartla ödeyebilir miyim?"
+  ],
+  "checks": [
+   [
+    "İlk cekette sorun ne?",
+    "Priya şöyle diyor: „sie ist zu groß.“",
+    "Ona daha küçük beden lazım, yani ceket küçük değil.",
+    "Fiyat için böyle bir şey söylemiyor."
+   ],
+   [
+    "Priya ne satın alıyor?",
+    "36 bedende sadece yeşil ceket var ve onu alıyor.",
+    "38 ona büyük. 36 alıyor.",
+    "Şöyle diyor: „ich nehme die Jacke.“"
+   ],
+   [
+    "Nasıl ödemek istiyor?",
+    "Şöyle soruyor: „Kann ich mit Karte zahlen?“",
+    "bar, kağıt ve madeni parayla demektir.",
+    "Şimdi ödemek istiyor."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Kıyafetler ve renkler",
+   "text": "Her kıyafeti artikeliyle birlikte öğrenin: **der** Pullover, **die** Hose, **das** Hemd. eine Hose tek parçadır, bu yüzden fiil tekildir: Die Hose **ist** blau. Ayakkabılar çoğunlukla iki tanedir: Die Schuhe **sind** schwarz.\n\nRenk sein fiilinden sonra gelir ve burada hiç ek almaz. İsim der, die, das veya çoğul olsun, fark etmez: rot yine **rot** kalır. Bu kuralı groß ve klein gibi kelimelerden biliyorsunuz.\n\n**dunkel** (koyu) ve **hell** (açık) ile tek kelimelik yeni renkler yaparsınız: dunkelblau, hellgrün.\n\nMağazada bir renk sorarken **in** + renk deyin: Haben Sie den Pullover auch **in Grau**? Burada renk bir isimdir, bu yüzden büyük harfle yazılır: Die Hose ist **blau**, ama eine Hose in **Blau**.",
+   "head": [
+    "kıyafet",
+    "cümle"
+   ],
+   "tableCells": [
+    [
+     "(kazak)",
+     "(palto)",
+     "(pantolon)",
+     "(bluz)",
+     "(gömlek)",
+     "(ayakkabılar)"
+    ],
+    [
+     "(kırmızı)",
+     "(gri)",
+     "(mavi)",
+     "(sarı)",
+     "(beyaz)",
+     "(siyah)"
+    ]
+   ],
+   "note": "Türkçede “ayakkabılar siyah” derken fiil ek almaz. Almancada ise özne çoğulsa fiil de çoğul olur: Die Schuhe **sind** schwarz.",
+   "examples": [
+    "Ayakkabılarım kahverengi.",
+    "Etek koyu mavi.",
+    "Elbise ne renk? – Yeşil.",
+    "Kazağın grisi de var mı?"
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "sein fiilinden sonra renk ek almaz: weiß.",
+     "sein fiilinden sonra ek gelmez.",
+     "die Bluse tek parçadır: ist."
+    ],
+    [
+     "Hangi kelimeler uyar?",
+     "in + renk ile sorulur; renk büyük harfle yazılır ve ek almaz.",
+     "Renk burada ek almaz.",
+     "Kalıp in Schwarz şeklindedir, mit ile değil."
+    ]
+   ]
+  },
+  {
+   "title": "dieser, diese, dieses: buradaki bu",
+   "text": "Mağazada çoğu zaman bir şeyi gösterirsiniz. O zaman der, die, das yerine **dies-** kullanırsınız. Ekin harfi, artikelden bildiğiniz harfin aynısıdır:\n\n• de**r** Rock → diese**r** Rock\n• di**e** Jacke → dies**e** Jacke\n• da**s** Kleid → diese**s** Kleid\n• çoğul: di**e** Schuhe → dies**e** Schuhe\n\nBelirtme halinde (Akkusativ) sadece **der**'in değiştiğini de biliyorsunuz. nehmen, kaufen, möchten veya haben fiillerinden sonra der, den olur. dieser de aynısını yapar: Ich nehme de**n** Rock. Ich nehme diese**n** Rock. diese ve dieses olduğu gibi kalır.\n\nYani kendinize iki soru sorun: İsmin artikeli ne? İsim belirtme halinde mi?",
+   "head": [
+    "isim",
+    "yalın hal: bu … (öyle)",
+    "belirtme hali: bu …-i alıyorum"
+   ],
+   "tableCells": [
+    [
+     "(etek)",
+     "(ceket)",
+     "(elbise)",
+     "(ayakkabılar)"
+    ]
+   ],
+   "examples": [
+    "Bu gömlek yeni.",
+    "Bu ayakkabılar ne kadar?",
+    "Bu paltoyu satın almak istiyorum.",
+    "Bu renk çok güzel."
+   ],
+   "checks": [
+    [
+     "Hangi biçim uyar?",
+     "der Mantel → dieser Mantel. Palto öznedir, yani yalın haldedir.",
+     "diese, die ile kullanılır.",
+     "dieses, das ile kullanılır."
+    ],
+    [
+     "Hangi biçim uyar?",
+     "der Pullover; nehmen de belirtme hali ister: diesen.",
+     "dieser sadece yalın halde kullanılır.",
+     "dieses, das ile kullanılır."
+    ],
+    [
+     "Hangi biçim uyar?",
+     "das T-Shirt → dieses T-Shirt.",
+     "dieser, der ile kullanılır.",
+     "diese, die ile ve çoğulla kullanılır."
+    ]
+   ]
+  },
+  {
+   "title": "welcher, welche, welches: hangisi?",
+   "text": "İki palto var. Satış görevlisi hangisini kastettiğinizi öğrenmek ister ve **welch-** ile sorar. Ekler dies- ile aynıdır:\n\n• der Mantel → Welche**r** Mantel ist neu?\n• die Bluse → Welch**e** Bluse ist neu?\n• das Hemd → Welche**s** Hemd ist neu?\n• die Schuhe → Welch**e** Schuhe sind neu?\n\nBelirtme halinde der yine değişir: Welche**n** Mantel nehmen Sie?\n\nİsmi söylemeden de cevap verebilirsiniz: **Diesen hier.** Soru ve cevap aynı eki alır: Welch**en** …? – Dies**en** hier.\n\nHer mağazada duyacağınız iki soru: **Welche Größe haben Sie?** ve **Welche Farbe möchten Sie?** İki isim de die ile kullanılır, bu yüzden welche denir.",
+   "head": [
+    "soru",
+    "cevap"
+   ],
+   "tableCells": [
+    [
+     "(Hangi palto yeni?)",
+     "(Hangi paltoyu alıyorsunuz?)",
+     "(Hangi bluzu alıyorsunuz?)",
+     "(Hangi gömleği alıyorsunuz?)",
+     "(Hangi ayakkabıları alıyorsunuz?)"
+    ],
+    [
+     "(Buradaki.)",
+     "(Buradakini.)",
+     "(Buradakini.)",
+     "(Buradakini.)",
+     "(Buradakileri.)"
+    ]
+   ],
+   "examples": [
+    "Kaç beden giyiyorsunuz?",
+    "Hangi rengi istersiniz?",
+    "Hangi elbise ucuz?",
+    "Bugün hangi eteği giyiyorsun?"
+   ],
+   "checks": [
+    [
+     "Hangi biçim uyar?",
+     "die Farbe → welche Farbe.",
+     "welcher, der ile kullanılır.",
+     "welches, das ile kullanılır."
+    ],
+    [
+     "Hangi biçim uyar?",
+     "der Rock; onu istiyorsunuz: belirtme hali, yani welchen.",
+     "welcher sadece yalın halde kullanılır.",
+     "welches, das ile kullanılır."
+    ]
+   ]
+  },
+  {
+   "title": "sehr, so, zu: çok güzel mi, fazla mı?",
+   "text": "Bu küçük kelimeler sıfattan önce gelir ve onu güçlendirir veya zayıflatır:\n\n• **sehr** = çok. Der Mantel ist sehr schön. Memnunsunuz.\n• **so** bir duygu gösterir: Das Kleid ist so schön!\n• **nicht so** = pek değil: Die Schuhe sind nicht so teuer.\n• **zu** = sizin için iyi olandan daha fazla. Bir sorun var: Der Pullover ist zu groß. Onu giyemezsiniz.\n\nYani zu ile sehr farklıdır. **Sehr teuer**, fiyat yüksek ama belki yine de alırsınız demektir. **Zu teuer** ise almıyorsunuz demektir.\n\n**viel zu** ile daha güçlü söylersiniz: viel zu klein.\n\nBu zu'nun zum Arzt veya zur Kasse ile ilgisi yoktur. Sıfattan önce gelir ve asla zum veya zur olmaz.",
+   "head": [
+    "kelime",
+    "cümle"
+   ],
+   "tableCells": [
+    [
+     "(çok)",
+     "(öyle, ne kadar)",
+     "(pek değil)",
+     "(fazla, aşırı)"
+    ],
+    [
+     "(Palto çok güzel.)",
+     "(Elbise öyle güzel ki!)",
+     "(Ayakkabılar o kadar pahalı değil.)",
+     "(Kazak fazla büyük.)"
+    ]
+   ],
+   "note": "Türkçede “çok” hem sehr hem de zu anlamında kullanılır: “çok pahalı”. Almancada ayırın: almayacaksanız **zu teuer** deyin.",
+   "examples": [
+    "Pantolon fazla uzun.",
+    "70 avro mu? Bu fazla pahalı.",
+    "Ayakkabılar fazlasıyla küçük.",
+    "Dükkan o kadar büyük değil."
+   ],
+   "checks": [
+    [
+     "Elbise 200 avro. Sizde sadece 80 avro var. Ne dersiniz?",
+     "Fiyat ödeyebileceğinizden yüksek: zu teuer.",
+     "200 avro sizdeki paradan fazla, yani sizin için ucuz değil.",
+     "Bu, fiyatın uygun olduğu anlamına gelir."
+    ],
+    [
+     "Ceketten memnunsunuz ve onu almak istiyorsunuz. Ne dersiniz?",
+     "sehr schön iyi bir şeydir.",
+     "zu schön bir sorun olduğunu söyler.",
+     "Bu, ceketi pek beğenmediğiniz anlamına gelir."
+    ]
+   ]
+  },
+  {
+   "title": "gefällt mir, passt mir, steht mir",
+   "text": "mir, dir ve Ihnen biçimlerini Mir tut der Kopf weh cümlesinden biliyorsunuz. Aynı biçimler kıyafetler için gereken dört fiille de kullanılır. Eşya öznedir, kişi ise yönelme halindedir (Dativ):\n\n• **gefallen** = hoşa gitmek: Die Jacke gefällt mir. Ceketi beğeniyorum.\n• **passen** = bedeni uymak.\n• **stehen** = birine yakışmak.\n• **gehören** = birine ait olmak.\n\nFiil eşyaya göre çekilir: **die Jacke gefällt** mir, **die Schuhe gefallen** mir. Sorularda fiil başta gelir: Gefällt Ihnen die Farbe?\n\n**finden** ile fikrinizi başka bir yoldan söylersiniz. Burada özne ich, eşya ise belirtme halindedir: **Ich finde den Mantel schön.** Sıfat ek almaz.\n\nmir kelimesi zu + sıfat ile de kullanılır: Die Hose ist **mir** zu kurz. (bana fazla kısa)\n\nfinden, aradığınız bir şeyi bulmak anlamına da gelebilir.",
+   "note": "Türkçede “Ceketi beğeniyorum” dersiniz. Almancada ise ceket özne olur: “Ceket hoşuma gidiyor” diye düşünün: **Die Jacke** gefällt mir.",
+   "head": [
+    "bir tane",
+    "iki veya daha fazla",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "onu / onları beğeniyorum",
+     "bedeni bana uyuyor",
+     "bana yakışıyor",
+     "bana ait"
+    ]
+   ],
+   "examples": [
+    "Rengi beğendiniz mi?",
+    "Kazak sana çok yakışmış!",
+    "Maalesef pantolon bana olmuyor.",
+    "Gömleği nasıl buluyorsunuz? – Bence gömlek güzel."
+   ],
+   "checks": [
+    [
+     "Elbiseyi beğeniyorsunuz. Hangi cümle doğru?",
+     "Elbise öznedir, siz ise mir olursunuz.",
+     "Elbise sizin hoşunuza gider, tersi değil.",
+     "gefallen fiilinden sonra mir biçimi gerekir."
+    ],
+    [
+     "Hangi fiil uyar?",
+     "die Schuhe çoğuldur: gefallen.",
+     "gefällt tek bir şey içindir.",
+     "finden ile şöyle dersiniz: Ich finde die Schuhe schön, mir kullanılmaz."
+    ],
+    [
+     "Bedeniniz 42, ceket ise 38. Ne dersiniz?",
+     "passen bedenle ilgilidir.",
+     "Bu sizin zevkinizle ilgili, bedenle değil.",
+     "Bu, ceketin başka birine ait olduğu anlamına gelir."
+    ]
+   ]
+  },
+  {
+   "title": "Mağazada: bakmaktan ödemeye",
+   "text": "Bu cümleler her kıyafet mağazasında işinize yarar. İlk cümlede kendi kıyafetinizi ve renginizi kullanın. **anprobieren** ve **umtauschen** fiilleri iki parçalıdır. kann ve möchte'den sonra bölünmeden en sona gelir.\n\n**oder** “veya” demektir. **Bar oder mit Karte?** sorusu neredeyse her kasada sorulur. Bazı küçük dükkanlarda sadece nakit ödenir, o yüzden önceden sorun.\n\n**Kassenbon**'u (fişi) saklayın. Bir şeyi sadece beğenmediyseniz dükkan onu geri almak zorunda değildir. Birçok dükkan bunu birkaç gün veya hafta boyunca yapar, ama yalnızca fişle. Eşya satın aldığınızda bozuksa durum farklıdır: o zaman yasal haklarınız vardır. İnternetten alışveriş yaparsanız ürünü normalde 14 gün içinde geri gönderebilirsiniz.",
+   "head": [
+    "ne istiyorsunuz",
+    "cümle"
+   ],
+   "tableCells": [
+    [
+     "ihtiyacınızı söylemek",
+     "beden sormak",
+     "bir şeyi denemek",
+     "aldığınızı söylemek",
+     "ödemek",
+     "bir şeyi geri verip başkasını almak"
+    ]
+   ],
+   "examples": [
+    "Nakit mi ödüyorsunuz, kartla mı?",
+    "Kasa birinci katta.",
+    "Fişiniz var mı?",
+    "Bu indirimli mi?"
+   ],
+   "checks": [
+    [
+     "Ayakkabıların olup olmadığını öğrenmek istiyorsunuz. Ne sorarsınız?",
+     "anprobieren = giyip olup olmadığına bakmak.",
+     "umtauschen = daha önce aldığınız bir şeyi geri verip değiştirmek.",
+     "anbieten = teklif etmek, ikram etmek."
+    ],
+    [
+     "Dün bir ceket aldınız, ama çok küçük. Ne dersiniz?",
+     "umtauschen = geri verip başkasını almak.",
+     "Olmadığını zaten biliyorsunuz.",
+     "Bunu bir şey satın alırken söylersiniz."
+    ]
+   ]
+  },
+  {
+   "title": "Was für ein …? ve sadece tanımanız yeten ekler",
+   "text": "**Welcher …?** sizden orada olan şeyler arasından seçmenizi ister. **Was für ein …?** ise nasıl bir şey istediğinizi sorar: Was für eine Jacke suchen Sie? – Eine Jacke in Rot. ein, bildiğiniz gibi değişir: was für **ein** Pullover, was für **eine** Hose, was für **einen** Mantel suchen Sie?\n\nBir renk ya da başka bir sıfat isimden **önce** gelirse ek alır: ein rot**er** Pullover, eine rot**e** Jacke. Tabloya bir kez bakın ve rahat olun: bu ekleri şimdi öğrenmek zorunda değilsiniz. Okurken veya duyarken eki atın, neredeyse her zaman bildiğiniz kelimeyi bulursunuz: rot. teuer ve dunkel ortadaki bir e harfini de kaybeder: eine teure Jacke, eine dunkle Hose.\n\nŞimdilik aynı şeyi ek kullanmadan söyleyebilirsiniz:\n\n• Ich suche eine Jacke **in Rot**.\n• Die Jacke ist **rot**.\n\nŞu iki kalıbı olduğu gibi öğrenin: **eine andere Farbe** (başka bir renk) ve **das beste Angebot** (en iyi teklif).",
+   "head": [
+    "ein ile veya artikelsiz",
+    "der, die, das ile"
+   ],
+   "tableCells": [
+    [
+     "(kırmızı bir kazak)",
+     "(kırmızı bir ceket)",
+     "(kırmızı bir elbise)",
+     "(kırmızı ayakkabılar)"
+    ]
+   ],
+   "examples": [
+    "Nasıl bir ceket arıyorsunuz? – Kırmızı bir ceket.",
+    "Nasıl paltolarınız var? – Siyah bir palto.",
+    "Başka rengi de var mı?",
+    "Bu bugünün en iyi teklifi."
+   ],
+   "checks": [
+    [
+     "Yeşil olan ne?",
+     "einen grünen Pullover: eki atınca grün kalır.",
+     "die Hose siyah: schwarz.",
+     "die Schuhe kahverengi: braun."
+    ],
+    [
+     "Hangi cevap uyar?",
+     "Was für eine …? türü sorar: renk, beden, kumaş.",
+     "Bu, „Welche Bluse?“ sorusunun cevabıdır.",
+     "Bu, bedenin uyduğunu söyler."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Bir mağazanın önünde bu reklamı görüyorsunuz. ab 49 € şu demek: en ucuzu 49 avro.",
+   "checks": [
+    [
+     "Kızınıza ayakkabı lazım. O altı yaşında. Nereye gidersiniz?",
+     "Kinder: Schuhe, 3. Stock.",
+     "Birinci katta kadın ürünleri var.",
+     "İkinci katta erkek ürünleri var."
+    ],
+    [
+     "Hangisi doğru?",
+     "zwei Stück nur 30 € = iki gömlek birlikte 30 avro.",
+     "Fiyat iki gömlek içindir.",
+     "30 avro zaten iki gömleğin fiyatı."
+    ]
+   ]
+  },
+  {
+   "task": "Bu levha kasada asılı. der Umtausch, umtauschen fiilinin isim halidir.",
+   "checks": [
+    [
+     "Priya üç gün önce indirimli bir ceket aldı. Fişi var. Ceketi değiştirebilir mi?",
+     "Levhada şöyle yazıyor: „Angebote können wir leider nicht umtauschen.“",
+     "Sadece fiş yetmez. İndirimli ürünler değiştirilmez.",
+     "14 günü var, yani üç gün sorun değil. Sorun, ürünün indirimli olması."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "sein fiilinden sonra renk ek almaz.",
+  "der Rock, nehmen fiilinden sonra değişir: den, diesen.",
+  "Ceket öznedir, kişi ise mir olur.",
+  "die Schuhe çoğuldur: gefallen.",
+  "Sıfattan önce “fazla” zu ile söylenir. viel zu klein olur, viel klein olmaz.",
+  "der Pullover → welcher Pullover.",
+  "möchte ile ikinci fiil en sona gelir."
+ ],
+ "cloze": {
+  "task": "Iryna mağazada ve Priya'ya yazıyor. Her boşluk için doğru kelimeyi seçin.",
+  "why": [
+   "das Kleid tek bir şey: gefällt.",
+   "die Größe tekil: passt.",
+   "Fiyat sorun: zu teuer. viel doğrudan teuer'den önce gelemez.",
+   "das Kleid → welches Kleid.",
+   "der Mantel; finden belirtme hali ister: diesen.",
+   "sein fiilinden sonra renk ek almaz."
+  ]
+ },
+ "produce": {
+  "startsTask": "Sınavın konuşma bölümünde üzerinde bir kelime veya resim olan kartlar alırsınız. Önce konuşun: her kart için bir soru sorun ve bir cevap verin. Sonra örnek cevaba bakın.",
+  "startsText": [
+   "Ceketin siyahı da var mı? – Hayır, maalesef sadece kahverengisi var.",
+   "Ayakkabıları deneyebilir miyim? – Evet, tabii. Kaç numara giyiyorsunuz?",
+   "Kredi kartıyla ödeyebilir miyim? – Hayır, maalesef sadece nakit.",
+   "Hangi rengi seversiniz? – Maviyi severim.",
+   "İşte ne giyiyorsunuz? – Gömlek ve pantolon giyiyorum."
+  ],
+  "task": "Bir mağazadasınız ve bir arkadaşınıza mesaj yazıyorsunuz (25 ila 40 kelime).",
+  "points": [
+   "Ne satın alıyorsunuz? Rengini ve fiyatını yazın.",
+   "Size oluyor mu?",
+   "Neyi beğeniyorsunuz ama çok pahalı veya çok küçük?",
+   "Arkadaşınıza cumartesi günü sizinle gelip gelmeyeceğini sorun."
+  ],
+  "check": [
+   "Dört maddenin hepsi hakkında bir şey yazdım.",
+   "sein fiilinden sonraki renk ek almadı.",
+   "gefällt veya gefallen fiilini mir ile kullandım.",
+   "Bir sorun için zu + sıfat kullandım.",
+   "Başta selamlama, sonda adım var."
+  ]
+ },
+ "words": [
+  [
+   "giysi, kıyafet",
+   "Dükkan kıyafet ve ayakkabı satıyor."
+  ],
+  [
+   "kazak",
+   "Kazak İtalya'dan."
+  ],
+  [
+   "ceket, mont",
+   "Ceketim yırtık."
+  ],
+  [
+   "palto",
+   "Kışın palto giyerim."
+  ],
+  [
+   "pantolon (tek parça: tekil)",
+   "Bu pantolon fazla kısa."
+  ],
+  [
+   "gömlek",
+   "Kocamın iki gömleğe ihtiyacı var."
+  ],
+  [
+   "bluz",
+   "Priya bugün bir bluz giyiyor."
+  ],
+  [
+   "tişört",
+   "Yazın tişört giymeyi severim."
+  ],
+  [
+   "elbise",
+   "Elbise size çok yakışmış."
+  ],
+  [
+   "etek",
+   "Etek o kadar pahalı değil."
+  ],
+  [
+   "ayakkabı",
+   "Ayakkabılarım nerede?"
+  ],
+  [
+   "renk",
+   "Hangi rengi istersiniz?"
+  ],
+  [
+   "siyah",
+   "Kahvem siyah, sütsüz."
+  ],
+  [
+   "beyaz",
+   "Kağıt beyaz."
+  ],
+  [
+   "gri",
+   "Kanepemiz gri."
+  ],
+  [
+   "kırmızı",
+   "Domatesler kırmızı."
+  ],
+  [
+   "sarı",
+   "Muzlar sarı."
+  ],
+  [
+   "yeşil",
+   "Marul yeşil."
+  ],
+  [
+   "mavi",
+   "Oleh'in arabası mavi."
+  ],
+  [
+   "kahverengi",
+   "Köpeğim kahverengi."
+  ],
+  [
+   "beden, numara",
+   "Pantolon 42 beden."
+  ],
+  [
+   "giymek; taşımak",
+   "Ofiste gömlek giyer."
+  ],
+  [
+   "tatmak; denemek",
+   "Peynirin tadına bakmak ister misiniz?"
+  ],
+  [
+   "üstünde denemek",
+   "Ayakkabıları deniyorum."
+  ],
+  [
+   "(bedeni) uymak, olmak",
+   "Ayakkabılar bana olmuyor."
+  ],
+  [
+   "yakışmak (ayrıca: ayakta durmak)",
+   "Kırmızı sana yakışıyor."
+  ],
+  [
+   "hoşa gitmek; gefällt mir = beğeniyorum",
+   "Köln hoşuma gidiyor."
+  ],
+  [
+   "bulmak; bir şeyin … olduğunu düşünmek",
+   "Rengi nasıl buluyorsun?"
+  ],
+  [
+   "ait olmak",
+   "Bu gözlük size mi ait?"
+  ],
+  [
+   "başka, diğer",
+   "Başka ayakkabılarınız da var mı?"
+  ],
+  [
+   "en iyi",
+   "Bu benim en iyi arkadaşım."
+  ],
+  [
+   "tam, tam olarak",
+   "Pantolon tam oldu."
+  ],
+  [
+   "dükkan",
+   "Dükkan bugün kapalı."
+  ],
+  [
+   "büyük mağaza",
+   "Mağaza garın yanında."
+  ],
+  [
+   "satmak",
+   "Oleh arabasını satıyor."
+  ],
+  [
+   "teklif, indirimli ürün",
+   "Bu hafta çok indirim var."
+  ],
+  [
+   "teklif etmek, ikram etmek",
+   "İş arkadaşım bana kahve ikram ediyor."
+  ],
+  [
+   "kasa",
+   "Şurada öndeki kasada ödeyebilirsiniz."
+  ],
+  [
+   "nakit",
+   "Nakit ödüyorum."
+  ],
+  [
+   "kredi kartı",
+   "Kredi kartı da alıyor musunuz?"
+  ],
+  [
+   "fiş",
+   "Fiş çantada."
+  ],
+  [
+   "değiştirmek, geri verip başkasını almak",
+   "Bu ayakkabılar değiştirilemez."
+  ]
+ ],
+ "practice": [
+  [
+   "Dinleyin. Etek ne renk?",
+   "Başta br, sonda n duyuyorsunuz: braun."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "die Hemden çoğuldur: sind. sein fiilinden sonra renk ek almaz."
+  ],
+  [
+   "dies- kelimesini doğru ekle yazın.",
+   "das Kleid → dieses."
+  ],
+  [
+   "dies- kelimesini doğru ekle yazın.",
+   "der Rock belirtme halinde → diesen."
+  ],
+  [
+   "dies- kelimesini doğru ekle yazın.",
+   "die Hose → diese."
+  ],
+  [
+   "dies- kelimesini doğru ekle yazın.",
+   "der Mantel yalın halde → dieser."
+  ],
+  [
+   "welch- kelimesini doğru ekle yazın.",
+   "die Schuhe, çoğul → welche."
+  ],
+  [
+   "welch- kelimesini doğru ekle yazın.",
+   "der Mantel belirtme halinde → welchen."
+  ],
+  [
+   "Bir arkadaşınıza soruyorsunuz. Hangi soru doğru?",
+   "Kazak öznedir: welcher. Kişi ise dir olur."
+  ],
+  [
+   "Palto 400 avro. Sizde 150 avro var. Ne dersiniz?",
+   "Fiyat sorun: zu teuer."
+  ],
+  [
+   "Fiilin doğru biçimini yazın.",
+   "die Farbe tek bir şey: gefällt, ä ile."
+  ],
+  [
+   "Ayakkabıların numarasını soruyorsunuz. Hangi soru doğru?",
+   "die Schuhe çoğuldur: passen. Kişi ise dir olur."
+  ],
+  [
+   "gefallen fiiliyle başka türlü söyleyin.",
+   "Etek özne olur, ich ise mir olur."
+  ],
+  [
+   "Aynı şeyi gehören fiiliyle sorun.",
+   "Çanta öznedir, kişi ise Ihnen olur."
+  ],
+  [
+   "Kelimeleri sıraya koyun. Soruyorsunuz: Bu paltoyu deneyebilir miyim?",
+   "Kann en başta, anprobieren bölünmeden en sonda."
+  ],
+  [
+   "Kelimeleri sıraya koyun. Soruyorsunuz: Ayakkabıların 41 numarası da var mı?",
+   "Bu soruda fiil başta gelir. in Größe 41 en sonda durur."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "das Hemd tek bir şey: steht. İçinde güzel göründüğünüz anlamına gelir."
+  ],
+  [
+   "Dinleyin. Bluz ne kadar?",
+   "neununddreißig = 39, sonra 50 sent."
+  ],
+  [
+   "Dinleyin. Sorun ne?",
+   "passt nicht = beden yanlış."
+  ],
+  [
+   "Soruyu cevabıyla eşleştirin.",
+   "Größe – bir sayı; gehört – bir kişi; wo – bir yer; was für eine – tür; bar – mit Karte."
+  ],
+  [
+   "Gömlek ve fiş çantanızda. Gömlek çok küçük. Mağazada ne sorarsınız?",
+   "umtauschen = satın aldığınız şeyi geri verip değiştirmek."
+  ],
+  [
+   "Dinleyin. Kırmızı olan ne?",
+   "Eki atın: rote = rot, ve Jacke'den önce geliyor."
+  ],
+  [
+   "Söyleyin: Bu bluzun 38 bedeni de var mı?",
+   ""
+  ],
+  [
+   "Kelimeleri sıraya koyun: Maalesef bu pantolon bana fazla uzun.",
+   "Özne, fiil, mir leider, en sonda zu + sıfat."
+  ],
+  [
+   "Hangi kelime paltonun yerini tutar?",
+   "der Mantel → er. Eşyalar için de er, sie veya es kullanılır."
+  ],
+  [
+   "İsmi doğru biçimde yazın.",
+   "drei çoğul ister: Hemden."
+  ],
+  [
+   "Doğru biçimi yazın.",
+   "Tasche artikelsiz bir isimdir, bu yüzden kein kullanılır. die Tasche → keine."
+  ],
+  [
+   "Fiilin doğru biçimini yazın.",
+   "die Füße çoğuldur: tun."
+  ],
+  [
+   "Bu kimin kazağı? Doğru kelimeyi yazın.",
+   "Jonas erkek: sein. der Pullover → sein ek almaz."
+  ],
+  [
+   "Söyleyin: Kazağı beğendim. O kadar pahalı değil.",
+   ""
+  ]
+ ]
+}

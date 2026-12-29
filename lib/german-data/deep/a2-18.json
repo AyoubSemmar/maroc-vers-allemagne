@@ -1,0 +1,1085 @@
+{
+ "id": "a2-18",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Der Film, den ich mag: Relativsätze",
+ "dialogue": {
+  "titleDe": "Die neue Serie",
+  "lines": [
+   [
+    "Jonas",
+    "Priya, kennst du die Serie, die gestern angefangen hat?"
+   ],
+   [
+    "Priya",
+    "Nein. Ist das ein Krimi? Krimis mag ich nicht."
+   ],
+   [
+    "Jonas",
+    "Nein, es geht um eine Frau, die in einer kleinen Stadt ein altes Kino kauft."
+   ],
+   [
+    "Priya",
+    "Das ist mal etwas anderes! Und wer spielt die Frau?"
+   ],
+   [
+    "Jonas",
+    "Eine Schauspielerin, die aus Köln kommt. Ihren Namen habe ich vergessen."
+   ],
+   [
+    "Priya",
+    "Ist das die Frau, die wir im Museum gesehen haben?"
+   ],
+   [
+    "Jonas",
+    "Genau! Und der Mann, der ihren Bruder spielt, ist ein bekannter Sänger."
+   ],
+   [
+    "Priya",
+    "Ist die Serie spannend?"
+   ],
+   [
+    "Jonas",
+    "Ja, und auch sehr witzig. Heute um acht kommt der zweite Teil."
+   ],
+   [
+    "Priya",
+    "Und wo kann ich den ersten Teil ansehen, den ich verpasst habe?"
+   ],
+   [
+    "Jonas",
+    "Online. Ich schicke dir den Link, den ich gespeichert habe."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "einen Krimi in Köln",
+     "eine Frau und ein Kino",
+     "einen Sänger im Museum"
+    ],
+    "answer": "eine Frau und ein Kino"
+   },
+   {
+    "options": [
+     "im Museum",
+     "im Kino",
+     "in einem Café"
+    ],
+    "answer": "im Museum"
+   },
+   {
+    "options": [
+     "den zweiten Teil",
+     "ein Interview",
+     "den ersten Teil"
+    ],
+    "answer": "den ersten Teil"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "der Mann",
+      "der",
+      "Das ist der Mann, der hier arbeitet."
+     ],
+     [
+      "die Frau",
+      "die",
+      "Das ist die Frau, die nebenan wohnt."
+     ],
+     [
+      "das Kind",
+      "das",
+      "Das ist das Kind, das immer lacht."
+     ],
+     [
+      "die Leute (Plural)",
+      "die",
+      "Das sind die Leute, die oben wohnen."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Ich habe einen Kollegen, der sehr witzig ist.",
+    "Wo ist der Bus, der zum Museum fährt?",
+    "Kennst du die Band, die heute spielt?",
+    "Das sind Fans, die aus Berlin gekommen sind."
+   ],
+   "checks": [
+    {
+     "show": "Ich kenne eine Schauspielerin, ___ in Köln wohnt.",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "die"
+    },
+    {
+     "options": [
+      "Das ist der Sänger, wer in Wien wohnt.",
+      "Das ist der Sänger, in Wien wohnt.",
+      "Das ist der Sänger, der in Wien wohnt."
+     ],
+     "answer": "Das ist der Sänger, der in Wien wohnt."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Das ist ein Sänger. Er kommt aus Wien.",
+      "Das ist ein Sänger, der aus Wien kommt."
+     ],
+     [
+      "Ich habe eine Freundin. Sie arbeitet am Theater.",
+      "Ich habe eine Freundin, die am Theater arbeitet."
+     ],
+     [
+      "Wir suchen ein Hotel. Es ist nicht teuer.",
+      "Wir suchen ein Hotel, das nicht teuer ist."
+     ],
+     [
+      "Hier sind zwei Briefe. Sie sind heute gekommen.",
+      "Hier sind zwei Briefe, die heute gekommen sind."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich brauche eine Tasche, die nicht so schwer ist.",
+    "Das ist ein Junge, der gut singen kann.",
+    "Ich nehme den Zug, der um acht ankommt."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Das ist eine Band, die heute Abend spielt.",
+      "Das ist eine Band, der heute Abend spielt.",
+      "Das ist eine Band, sie heute Abend spielt."
+     ],
+     "answer": "Das ist eine Band, die heute Abend spielt."
+    },
+    {
+     "show": "Hier ist das Buch, ___ .",
+     "options": [
+      "es gestern gekommen ist",
+      "das gestern ist gekommen",
+      "das gestern gekommen ist"
+     ],
+     "answer": "das gestern gekommen ist"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Film",
+      "…, der neu ist",
+      "…, den ich mag"
+     ],
+     [
+      "die Serie",
+      "…, die neu ist",
+      "…, die ich mag"
+     ],
+     [
+      "das Buch",
+      "…, das neu ist",
+      "…, das ich mag"
+     ],
+     [
+      "die Lieder (Plural)",
+      "…, die neu sind",
+      "…, die ich mag"
+     ]
+    ],
+    "say": [
+     "der Film, der neu ist. der Film, den ich mag.",
+     "die Serie, die neu ist. die Serie, die ich mag.",
+     "das Buch, das neu ist. das Buch, das ich mag.",
+     "die Lieder, die neu sind. die Lieder, die ich mag."
+    ]
+   },
+   "examples": [
+    "Der Pullover, den du trägst, ist schön.",
+    "Das ist das Schloss, das wir besucht haben.",
+    "Hier ist die Rechnung, die Sie gesucht haben."
+   ],
+   "checks": [
+    {
+     "show": "Wie heißt der Roman, ___ du gerade liest?",
+     "options": [
+      "der",
+      "den",
+      "ihn"
+     ],
+     "answer": "den"
+    },
+    {
+     "show": "Wo ist die Zeitschrift, ___ ich gestern gekauft habe?",
+     "options": [
+      "den",
+      "sie",
+      "die"
+     ],
+     "answer": "die"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Mann, der mich kennt",
+      "Er kennt mich."
+     ],
+     [
+      "der Mann, den ich kenne",
+      "Ich kenne ihn."
+     ],
+     [
+      "der Star, der viele Fans hat",
+      "Er hat viele Fans."
+     ],
+     [
+      "der Star, den alle lieben",
+      "Alle lieben ihn."
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Der Arzt, der mich untersucht hat, war sehr nett.",
+    "Der Arzt, den ich angerufen habe, hat heute keine Zeit.",
+    "Das ist der Autor, den ich meine."
+   ],
+   "checks": [
+    {
+     "say": "Das ist der Sänger, den meine Schwester kennt.",
+     "options": [
+      "Die Schwester kennt den Sänger.",
+      "Der Sänger kennt die Schwester.",
+      "Die Schwester kennt den Sänger nicht."
+     ],
+     "answer": "Die Schwester kennt den Sänger."
+    },
+    {
+     "show": "Das ist der Künstler, ___ dieses Bild gemalt hat.",
+     "options": [
+      "den",
+      "das",
+      "der"
+     ],
+     "answer": "der"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Die Frau ist Musikerin. Sie wohnt nebenan.",
+      "Die Frau, die nebenan wohnt, ist Musikerin."
+     ],
+     [
+      "Der Film war spannend. Wir haben ihn gesehen.",
+      "Der Film, den wir gesehen haben, war spannend."
+     ],
+     [
+      "Das Museum ist sehr alt. Es liegt am Fluss.",
+      "Das Museum, das am Fluss liegt, ist sehr alt."
+     ],
+     [
+      "Die Karten waren teuer. Ich habe sie gekauft.",
+      "Die Karten, die ich gekauft habe, waren teuer."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Der Zug, der jetzt kommt, fährt nach Bonn.",
+    "Das Hemd, das du mir geschenkt hast, passt gut.",
+    "Alle Leute, die ich hier kenne, sprechen Deutsch."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Der Mann, der dort sitzt er ist Autor.",
+      "Der Mann, der dort sitzt, ist Autor.",
+      "Der Mann, der dort sitzt, er Autor ist."
+     ],
+     "answer": "Der Mann, der dort sitzt, ist Autor."
+    },
+    {
+     "say": "Der Kollege, der Amina das Buch geliehen hat, ist heute krank.",
+     "options": [
+      "Amina",
+      "niemand",
+      "der Kollege"
+     ],
+     "answer": "der Kollege"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Das ist ein Lied, das jeder kennt.",
+      ""
+     ],
+     [
+      "Wo ist das Handy, das hier war?",
+      ""
+     ],
+     [
+      "Ich glaube, dass er Musiker ist.",
+      ""
+     ],
+     [
+      "Ich weiß, dass der Film lang ist.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Das ist das Lied, das ich so mag.",
+    "Ich hoffe, dass dir das Lied gefällt.",
+    "Das ist der Ort, wo wir geheiratet haben."
+   ],
+   "checks": [
+    {
+     "show": "Er liest ein E-Book, ___ er online gekauft hat.",
+     "options": [
+      "das",
+      "dass",
+      "den"
+     ],
+     "answer": "das"
+    },
+    {
+     "show": "Ich weiß, ___ das Museum am Montag geschlossen ist.",
+     "options": [
+      "das",
+      "dass",
+      "was"
+     ],
+     "answer": "dass"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "eine Person",
+      "Das ist eine Person, die Bücher schreibt.",
+      "der Autor"
+     ],
+     [
+      "ein Gerät",
+      "Das ist ein Gerät, das Kaffee kocht.",
+      "die Kaffeemaschine"
+     ],
+     [
+      "ein Ding",
+      "Das ist ein Ding, das man zum Schreiben braucht.",
+      "der Stift"
+     ],
+     [
+      "ein Tier",
+      "Das ist ein Tier, das im Wasser lebt.",
+      "der Fisch"
+     ],
+     [
+      "ein Ort",
+      "Das ist ein Ort, wo man Bücher leihen kann.",
+      "die Bibliothek"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ein Vermieter ist eine Person, die Wohnungen vermietet.",
+    "Das ist ein Gerät, das die Wäsche wäscht.",
+    "Wie heißt das Ding, das man bei Regen braucht?"
+   ],
+   "checks": [
+    {
+     "show": "Das ist eine Person, die Lieder singt.",
+     "options": [
+      "der Journalist",
+      "der Sänger",
+      "der Fan"
+     ],
+     "answer": "der Sänger"
+    },
+    {
+     "show": "Eine Spülmaschine ist ein Gerät, ___ das Geschirr spült.",
+     "options": [
+      "die",
+      "der",
+      "das"
+     ],
+     "answer": "das"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Was ist das?",
+      "Ein Krimi, der in Hamburg spielt."
+     ],
+     [
+      "Was passiert?",
+      "Es geht um einen Mann, der seinen Bruder sucht."
+     ],
+     [
+      "Wer spielt mit?",
+      "Ein Schauspieler, den ich sehr mag."
+     ],
+     [
+      "Wie findest du den Film?",
+      "Spannend, weil man lange nichts weiß."
+     ]
+    ],
+    "say": [
+     "Was ist das? Ein Krimi, der in Hamburg spielt.",
+     "Was passiert? Es geht um einen Mann, der seinen Bruder sucht.",
+     "Wer spielt mit? Ein Schauspieler, den ich sehr mag.",
+     "Wie findest du den Film? Spannend, weil man lange nichts weiß."
+    ]
+   },
+   "examples": [
+    "Es geht um zwei Freunde, die ein Café öffnen.",
+    "Der Roman, den ich gerade lese, ist sehr aufregend.",
+    "Das Ende war traurig, aber die Musik war toll."
+   ],
+   "checks": [
+    {
+     "show": "In dem Roman geht es um ___ , die ihren Vater sucht.",
+     "options": [
+      "eine junge Frau",
+      "einer jungen Frau",
+      "einen jungen Frau"
+     ],
+     "answer": "eine junge Frau"
+    },
+    {
+     "options": [
+      "Sie kommt am Montag um acht Uhr.",
+      "Sie hat zehn Teile, die alle kurz sind.",
+      "Es geht um einen Arzt, der auf einer Insel lebt."
+     ],
+     "answer": "Es geht um einen Arzt, der auf einer Insel lebt."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Kulturtag im Schloss",
+   "de": "Samstag, 12. Juni\n\n10 Uhr, Garten: Bilder von Künstlern, die in unserer Stadt leben. Eintritt frei.\n\n12 Uhr, Raum 3: Die Autorin Eva Lorenz liest aus ihrem neuen Roman und beantwortet Fragen.\n\n14 Uhr, Raum 1: Workshop für alle, die gern malen. Bitte bis Freitag anmelden!\n\n16 Uhr, Halle: Der Film „Nachtzug“, ein Krimi für Zuschauer ab 16 Jahren.\n\n20 Uhr, Halle: Konzert mit der Band „Blaue Stunde“. Karten gibt es nur online.",
+   "checks": [
+    {
+     "show": "Diego möchte selbst ein Bild malen.",
+     "options": [
+      "in den Garten",
+      "in Raum 1",
+      "in Raum 3"
+     ],
+     "answer": "in Raum 1"
+    },
+    {
+     "show": "Priya liest viel und möchte eine Autorin kennenlernen.",
+     "options": [
+      "in Raum 3",
+      "in den Garten",
+      "in die Halle"
+     ],
+     "answer": "in Raum 3"
+    },
+    {
+     "options": [
+      "Ja, um 16 Uhr.",
+      "Ja, aber nur mit Karten aus dem Internet.",
+      "Nein, Sofia ist zu jung."
+     ],
+     "answer": "Nein, Sofia ist zu jung."
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Aus der Zeitschrift: Vom Krankenhaus auf die Bühne",
+   "de": "Nura Stein singt in der Band „Blaue Stunde“. Die Lieder, die sie schreibt, hört man heute oft im Radio. Früher hat sie als Krankenschwester gearbeitet. „Das war ein Beruf, der mir sehr gefallen hat“, sagt sie. „Aber ich hatte keine Zeit für meine Musik.“\nDas erste Konzert, das die Band gegeben hat, war in einem kleinen Café. „Da waren zwölf Leute, und vier waren aus meiner Familie“, erzählt sie und lacht. Heute hat die Band Fans, die für ein Konzert 300 Kilometer fahren.\nUnd was macht der Star in der Freizeit? „Ich gehe in den Wald. Das ist ein Ort, wo mich niemand kennt.“",
+   "checks": [
+    {
+     "options": [
+      "Der Beruf hat ihr nicht gefallen.",
+      "Sie war lange krank.",
+      "Sie wollte mehr Musik machen."
+     ],
+     "answer": "Sie wollte mehr Musik machen."
+    },
+    {
+     "show": "Beim ersten Konzert war das Publikum klein.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    },
+    {
+     "options": [
+      "Dort kennt sie alle Leute.",
+      "Dort ist sie kein Star.",
+      "Dort schreibt sie Lieder."
+     ],
+     "answer": "Dort ist sie kein Star."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Das ist der Mann, wer hier arbeitet.",
+   "Das ist der Mann, der hier arbeitet."
+  ],
+  [
+   "Der Film, der ich gesehen habe, war gut.",
+   "Der Film, den ich gesehen habe, war gut."
+  ],
+  [
+   "Ich kenne eine Frau, sie aus Indien kommt.",
+   "Ich kenne eine Frau, die aus Indien kommt."
+  ],
+  [
+   "Das ist das Lied, ich mag.",
+   "Das ist das Lied, das ich mag."
+  ],
+  [
+   "Ich suche ein Buch, dass nicht teuer ist.",
+   "Ich suche ein Buch, das nicht teuer ist."
+  ],
+  [
+   "Der Roman, den ich habe gelesen, war lang.",
+   "Der Roman, den ich gelesen habe, war lang."
+  ],
+  [
+   "Die Frau, die nebenan wohnt, sie ist Ärztin.",
+   "Die Frau, die nebenan wohnt, ist Ärztin."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo Amina,\ngestern war ich im Kino. Der Film, {0} ich gesehen habe, heißt „Nordwind“. Es geht um einen Koch, {1} auf einem Schiff arbeitet. Die Schauspielerin, {2} seine Chefin spielt, ist fantastisch! Das Ende, {3} ich natürlich nicht erzähle, ist traurig. Ich glaube, {4} dir der Film gefällt. Die Karten, die ich online {5}, waren auch nicht teuer.\nViele Grüße\nDiego",
+  "gaps": [
+   [
+    [
+     "der",
+     "den",
+     "das"
+    ],
+    "den"
+   ],
+   [
+    [
+     "der",
+     "den",
+     "wer"
+    ],
+    "der"
+   ],
+   [
+    [
+     "der",
+     "sie",
+     "die"
+    ],
+    "die"
+   ],
+   [
+    [
+     "dass",
+     "das",
+     "den"
+    ],
+    "das"
+   ],
+   [
+    [
+     "das",
+     "die",
+     "dass"
+    ],
+    "dass"
+   ],
+   [
+    [
+     "gekauft habe",
+     "habe gekauft",
+     "gekauft bin"
+    ],
+    "gekauft habe"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 40,
+  "starts": [
+   [
+    "Ein Fan ist eine Person, die …",
+    "Ein Fan ist eine Person, die einen Star oder eine Band liebt."
+   ],
+   [
+    "Ein Kühlschrank ist ein Gerät, das …",
+    "Ein Kühlschrank ist ein Gerät, das Lebensmittel kühl hält."
+   ],
+   [
+    "Ich mag Filme, die …",
+    "Ich mag Filme, die witzig sind."
+   ],
+   [
+    "Der letzte Film, den ich gesehen habe, …",
+    "Der letzte Film, den ich gesehen habe, war sehr spannend."
+   ],
+   [
+    "Ich habe einen Freund oder eine Freundin, …",
+    "Ich habe eine Freundin, die in Spanien lebt."
+   ]
+  ],
+  "model": "Hallo Jonas,\nich habe eine Serie gesehen, die dir sicher gefällt. Es geht um drei Freunde, die ein Restaurant kaufen. Der Schauspieler, den ich am besten finde, kommt aus Köln. Sieh sie dir mal an!\nViele Grüße\nAmina"
+ },
+ "words": [
+  [
+   "es geht um",
+   "phrase",
+   "Es geht um eine Reise nach Indien.",
+   "",
+   "+ Akkusativ"
+  ],
+  [
+   "der Star",
+   "noun",
+   "Der Star gibt heute keine Interviews.",
+   "die Stars",
+   ""
+  ],
+  [
+   "der Schauspieler",
+   "noun",
+   "Der Schauspieler ist noch sehr jung.",
+   "die Schauspieler",
+   ""
+  ],
+  [
+   "der Sänger",
+   "noun",
+   "Der Sänger ist heute krank.",
+   "die Sänger",
+   ""
+  ],
+  [
+   "der Künstler",
+   "noun",
+   "Der Künstler verkauft seine Bilder selbst.",
+   "die Künstler",
+   ""
+  ],
+  [
+   "der Autor",
+   "noun",
+   "Der Autor lebt in Zürich.",
+   "die Autoren",
+   ""
+  ],
+  [
+   "der Journalist",
+   "noun",
+   "Der Journalist stellt viele Fragen.",
+   "die Journalisten",
+   "den, dem Journalisten"
+  ],
+  [
+   "die Band",
+   "noun",
+   "Die Band übt im Keller.",
+   "die Bands",
+   ""
+  ],
+  [
+   "der Fan",
+   "noun",
+   "Die Fans warten vor dem Hotel.",
+   "die Fans",
+   ""
+  ],
+  [
+   "der Krimi",
+   "noun",
+   "Ich lese abends gern Krimis.",
+   "die Krimis",
+   ""
+  ],
+  [
+   "die Serie",
+   "noun",
+   "Die Serie hat acht Teile.",
+   "die Serien",
+   ""
+  ],
+  [
+   "der Roman",
+   "noun",
+   "Der Roman hat 400 Seiten.",
+   "die Romane",
+   ""
+  ],
+  [
+   "der Titel",
+   "noun",
+   "Der Titel ist sehr kurz.",
+   "die Titel",
+   ""
+  ],
+  [
+   "die Rolle",
+   "noun",
+   "Sie spielt eine kleine Rolle.",
+   "die Rollen",
+   ""
+  ],
+  [
+   "die Bühne",
+   "noun",
+   "Die Band kommt auf die Bühne.",
+   "die Bühnen",
+   ""
+  ],
+  [
+   "das Publikum",
+   "noun",
+   "Das Publikum lacht.",
+   "",
+   "nur Singular"
+  ],
+  [
+   "spannend",
+   "adjective",
+   "Das Spiel war spannend.",
+   "",
+   ""
+  ],
+  [
+   "aufregend",
+   "adjective",
+   "Meine erste Woche in Köln war aufregend.",
+   "",
+   ""
+  ],
+  [
+   "ansehen",
+   "verb",
+   "Wir sehen uns die Bilder an.",
+   "",
+   "sieht an, hat angesehen; oft: sich etwas ansehen"
+  ],
+  [
+   "die Sendung",
+   "noun",
+   "Die Sendung beginnt um neun.",
+   "die Sendungen",
+   ""
+  ],
+  [
+   "das Programm",
+   "noun",
+   "Was steht heute auf dem Programm?",
+   "die Programme",
+   ""
+  ],
+  [
+   "die Nachrichten",
+   "noun",
+   "Wir sehen jeden Abend die Nachrichten.",
+   "",
+   "in dieser Bedeutung nur Plural"
+  ],
+  [
+   "das Interview",
+   "noun",
+   "Das Interview dauert zehn Minuten.",
+   "die Interviews",
+   ""
+  ],
+  [
+   "die Zeitschrift",
+   "noun",
+   "Beim Arzt liegen immer Zeitschriften.",
+   "die Zeitschriften",
+   ""
+  ],
+  [
+   "der Artikel",
+   "noun",
+   "Hast du den Artikel gelesen?",
+   "die Artikel",
+   ""
+  ],
+  [
+   "die Kunst",
+   "noun",
+   "Moderne Kunst gefällt mir.",
+   "die Künste",
+   ""
+  ],
+  [
+   "die Kultur",
+   "noun",
+   "In Köln gibt es viel Kultur.",
+   "die Kulturen",
+   ""
+  ],
+  [
+   "das Museum",
+   "noun",
+   "Das Museum hat bis 18 Uhr offen.",
+   "die Museen",
+   ""
+  ],
+  [
+   "das Schloss",
+   "noun",
+   "Das Schloss hat 80 Zimmer.",
+   "die Schlösser",
+   ""
+  ]
+ ],
+ "practice": [
+  [
+   "hear",
+   "Siehst du den Mann, der dort an der Kasse steht? Das ist ein bekannter Schauspieler.",
+   [
+    "auf der Bühne",
+    "an der Kasse",
+    "im Publikum"
+   ],
+   "an der Kasse"
+  ],
+  [
+   "choice",
+   [
+    "Das ist die Journalistin, die das Interview gemacht hat.",
+    "Das ist die Journalistin, der das Interview gemacht hat.",
+    "Das ist die Journalistin, sie das Interview gemacht hat."
+   ],
+   "Das ist die Journalistin, die das Interview gemacht hat."
+  ],
+  [
+   "gap",
+   "Ich habe einen Freund, ___ in einer Band spielt.",
+   "der"
+  ],
+  [
+   "gap",
+   "Ein Drucker ist ein Gerät, ___ Texte auf Papier bringt.",
+   "das"
+  ],
+  [
+   "gap",
+   "Wo sind die Fotos, ___ Oleh gemacht hat?",
+   "die"
+  ],
+  [
+   "gap",
+   "Wie heißt der Krimi, ___ du mir empfohlen hast?",
+   "den"
+  ],
+  [
+   "match",
+   [
+    [
+     "der Autor",
+     "eine Person, die Romane schreibt"
+    ],
+    [
+     "der Fan",
+     "eine Person, die einen Star liebt"
+    ],
+    [
+     "das Museum",
+     "ein Ort, wo man Kunst sehen kann"
+    ],
+    [
+     "das Publikum",
+     "die Leute, die im Theater sitzen"
+    ],
+    [
+     "der Herd",
+     "ein Gerät, das man zum Kochen braucht"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Das ist ein Sänger, den alle Fans lieben.",
+    "Das ist ein Sänger, der alle Fans lieben.",
+    "Das ist ein Sänger, das alle Fans lieben."
+   ],
+   "Das ist ein Sänger, den alle Fans lieben."
+  ],
+  [
+   "hear",
+   "Das ist der Nachbar, den mein Hund nicht mag.",
+   [
+    "Der Nachbar mag den Hund nicht.",
+    "Der Nachbar hat keinen Hund.",
+    "Der Hund mag den Nachbarn nicht."
+   ],
+   "Der Hund mag den Nachbarn nicht."
+  ],
+  [
+   "rewrite",
+   "Das ist eine Künstlerin. Sie kommt aus Indien. → Das ist eine Künstlerin, …",
+   "Das ist eine Künstlerin, die aus Indien kommt."
+  ],
+  [
+   "rewrite",
+   "Ich suche ein Geschenk. Es ist nicht zu teuer. → Ich suche ein Geschenk, …",
+   "Ich suche ein Geschenk, das nicht zu teuer ist."
+  ],
+  [
+   "rewrite",
+   "Das ist der Rucksack. Ich habe ihn gestern verloren. → Das ist der Rucksack, …",
+   "Das ist der Rucksack, den ich gestern verloren habe."
+  ],
+  [
+   "listen",
+   "Der Artikel, den ich gelesen habe, war sehr interessant.",
+   "Der Artikel, ___ ich gelesen habe, war sehr interessant.",
+   "den"
+  ],
+  [
+   "choice",
+   [
+    "Das Buch, das ich habe gelesen, war langweilig.",
+    "Das Buch, das ich gelesen habe, war langweilig.",
+    "Das Buch, das ich gelesen, war langweilig habe."
+   ],
+   "Das Buch, das ich gelesen habe, war langweilig."
+  ],
+  [
+   "rewrite",
+   "Die Nachbarin heißt Eva. Sie spielt Klavier. → Die Nachbarin, die …",
+   "Die Nachbarin, die Klavier spielt, heißt Eva."
+  ],
+  [
+   "rewrite",
+   "Der Kuchen war lecker. Du hast ihn gebacken. → Der Kuchen, den …",
+   "Der Kuchen, den du gebacken hast, war lecker."
+  ],
+  [
+   "order",
+   "Das ist die Zeitschrift, die ich immer lese"
+  ],
+  [
+   "order",
+   "Der Schauspieler, der die Rolle spielt, ist berühmt"
+  ],
+  [
+   "choice",
+   [
+    "Er hat ein Lied geschrieben, dass sehr traurig ist.",
+    "Er hat ein Lied geschrieben, den sehr traurig ist.",
+    "Er hat ein Lied geschrieben, das sehr traurig ist."
+   ],
+   "Er hat ein Lied geschrieben, das sehr traurig ist."
+  ],
+  [
+   "gap",
+   "Ich hoffe, ___ die Ausstellung noch geöffnet ist.",
+   "dass"
+  ],
+  [
+   "hear",
+   "Das ist eine Person, die Interviews macht und Artikel für die Zeitung schreibt.",
+   [
+    "der Autor",
+    "der Journalist",
+    "der Künstler"
+   ],
+   "der Journalist"
+  ],
+  [
+   "gap",
+   "Im Theater ist das der Ort, wo die Schauspieler spielen: die ___ .",
+   "Bühne"
+  ],
+  [
+   "gap",
+   "Es geht um ___ Koch, der ein kleines Restaurant hat. (ein)",
+   "einen"
+  ],
+  [
+   "hear",
+   "Und hier das Programm für heute Abend: Um 19 Uhr kommen die Nachrichten, um 19 Uhr 30 das Interview mit einer jungen Autorin und um 20 Uhr 15 der Krimi.",
+   [
+    "um 19 Uhr",
+    "um 19 Uhr 30",
+    "um 20 Uhr 15"
+   ],
+   "um 20 Uhr 15"
+  ],
+  [
+   "choice",
+   [
+    "eine Person, die Wohnungen repariert",
+    "eine Person, die eine Wohnung mietet",
+    "eine Person, die eine Wohnung vermietet"
+   ],
+   "eine Person, die eine Wohnung mietet"
+  ],
+  [
+   "rewrite",
+   "Sie geht ins Museum. Sie will die neuen Bilder sehen. → Sie geht ins Museum, um …",
+   "Sie geht ins Museum, um die neuen Bilder zu sehen."
+  ],
+  [
+   "gap",
+   "Ich kaufe die Karten heute, ___ wir gute Plätze bekommen. (um / damit)",
+   "damit"
+  ],
+  [
+   "gap",
+   "Wir haben gestern einen alten Film ___ . (ansehen)",
+   "angesehen"
+  ],
+  [
+   "order",
+   "Ich finde die Serie spannender als den Film"
+  ],
+  [
+   "speak",
+   "Das ist die Kollegin, die mir geholfen hat."
+  ],
+  [
+   "speak",
+   "Der Film, den wir gesehen haben, war toll."
+  ]
+ ]
+}

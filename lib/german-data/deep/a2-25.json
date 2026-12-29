@@ -1,0 +1,1122 @@
+{
+ "id": "a2-25",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Sehr geehrte Frau Berger: Nachrichten und Briefe",
+ "dialogue": {
+  "titleDe": "Drei Nachrichten",
+  "lines": [
+   [
+    "Diego",
+    "Priya, hast du kurz Zeit? Ich muss heute drei Nachrichten schreiben."
+   ],
+   [
+    "Priya",
+    "Drei? Was ist denn passiert?"
+   ],
+   [
+    "Diego",
+    "Am Donnerstag muss ich länger arbeiten. Deshalb kann ich nicht zum Kurs kommen."
+   ],
+   [
+    "Priya",
+    "Dann schreib Frau Berger eine E-Mail."
+   ],
+   [
+    "Diego",
+    "Die habe ich schon: „Hallo, ich komme nicht. Tschüss, Diego.“"
+   ],
+   [
+    "Priya",
+    "Das ist zu kurz! Erstens fehlt der Grund. Zweitens passt „Tschüss“ hier nicht."
+   ],
+   [
+    "Diego",
+    "Stimmt. Außerdem habe ich am Donnerstag einen Termin bei der Behörde."
+   ],
+   [
+    "Priya",
+    "Den musst du schriftlich absagen. Sonst gibt es Probleme."
+   ],
+   [
+    "Diego",
+    "Und Oleh? Wir wollten am Abend ins Kino gehen."
+   ],
+   [
+    "Priya",
+    "Oleh ist dein Freund. Da ist eine SMS genug."
+   ],
+   [
+    "Diego",
+    "Ich bin müde. Trotzdem schreibe ich alles noch heute. Danke, Priya!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Er ist müde.",
+     "Er muss arbeiten.",
+     "Er geht ins Kino."
+    ],
+    "answer": "Er muss arbeiten."
+   },
+   {
+    "options": [
+     "der Grund",
+     "der Name",
+     "das Wort „Hallo“"
+    ],
+    "answer": "der Grund"
+   },
+   {
+    "options": [
+     "einen Brief",
+     "eine E-Mail",
+     "eine SMS"
+    ],
+    "answer": "eine SMS"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "du",
+      "Kannst du mir helfen?"
+     ],
+     [
+      "",
+      "Sie",
+      "Können Sie mir helfen?"
+     ],
+     [
+      "",
+      "Sie",
+      "Könnten Sie mir bitte helfen?"
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Hast du am Samstag Zeit?",
+    "Haben Sie am Montag Sprechstunde?",
+    "Wie geht es Ihnen und Ihrer Familie?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Kannst du mir bitte helfen?",
+      "Können Sie mir bitte helfen?",
+      "Können du mir bitte helfen?"
+     ],
+     "answer": "Können Sie mir bitte helfen?"
+    },
+    {
+     "options": [
+      "Vielen Dank für ihren Brief.",
+      "Vielen Dank für Ihrer Brief.",
+      "Vielen Dank für Ihren Brief."
+     ],
+     "answer": "Vielen Dank für Ihren Brief."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Hallo Oleh, / Liebe Priya, / Lieber Jonas,",
+      "Liebe Grüße"
+     ],
+     [
+      "",
+      "Liebe Frau Berger, / Guten Tag, Herr Keller,",
+      "Viele Grüße"
+     ],
+     [
+      "",
+      "Sehr geehrte Frau Berger, / Sehr geehrter Herr Keller,",
+      "Mit freundlichen Grüßen"
+     ],
+     [
+      "",
+      "Sehr geehrte Damen und Herren,",
+      "Mit freundlichen Grüßen"
+     ]
+    ],
+    "say": [
+     "Hallo Oleh! Liebe Priya! Lieber Jonas! Liebe Grüße!",
+     "Liebe Frau Berger! Guten Tag, Herr Keller! Viele Grüße!",
+     "Sehr geehrte Frau Berger! Sehr geehrter Herr Keller! Mit freundlichen Grüßen!",
+     "Sehr geehrte Damen und Herren! Mit freundlichen Grüßen!"
+    ]
+   },
+   "examples": [
+    "Sehr geehrter Herr Doktor Klein, ich habe eine Frage zu meiner Rechnung.",
+    "Guten Tag, Frau Berger, vielen Dank für Ihre Hilfe!",
+    "Bis Samstag! Liebe Grüße von Iryna und Oleh"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Sehr geehrte Herr Yilmaz,",
+      "Sehr geehrter Herr Yilmaz,",
+      "Sehr geehrten Herr Yilmaz,"
+     ],
+     "answer": "Sehr geehrter Herr Yilmaz,"
+    },
+    {
+     "options": [
+      "Mit freundlichen Grüßen\nDiego Rojas",
+      "Mit freundlichen Grüßen,\nDiego Rojas",
+      "Mit freundlichen Grüße\nDiego Rojas"
+     ],
+     "answer": "Mit freundlichen Grüßen\nDiego Rojas"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Tut mir leid, am Donnerstag kann ich nicht."
+     ],
+     [
+      "",
+      "Leider kann ich am Donnerstag nicht zum Kurs kommen."
+     ],
+     [
+      "",
+      "Leider muss ich meinen Termin am Donnerstag, dem 15. April, absagen."
+     ],
+     [
+      "",
+      "Geht es auch am Samstag?"
+     ],
+     [
+      "",
+      "Können Sie mir bitte die Hausaufgaben schicken?"
+     ],
+     [
+      "",
+      "Könnten Sie mir bitte einen Termin im Mai geben?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich muss am Donnerstag länger arbeiten.",
+    "Leider habe ich an diesem Tag keine Zeit.",
+    "Könnten Sie mir bitte bis Freitag antworten?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Könnten Sie mir bitte das Formular schicken?",
+      "Schick mir mal das Formular!",
+      "Hey, wo ist mein Formular?"
+     ],
+     "answer": "Könnten Sie mir bitte das Formular schicken?"
+    },
+    {
+     "options": [
+      "Komme zehn Minuten später. LG Priya",
+      "Sehr geehrte Amina, leider komme ich später.",
+      "Könnten Sie bitte zehn Minuten warten?"
+     ],
+     "answer": "Komme zehn Minuten später. LG Priya"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Mein Kind ist krank.",
+      "Deshalb",
+      "kann",
+      "ich nicht kommen."
+     ],
+     [
+      "Ich habe Kopfschmerzen.",
+      "Trotzdem",
+      "gehe",
+      "ich zur Arbeit."
+     ],
+     [
+      "Ich muss jetzt gehen.",
+      "Sonst",
+      "komme",
+      "ich zu spät."
+     ]
+    ],
+    "say": [
+     "Mein Kind ist krank. Deshalb kann ich nicht kommen.",
+     "Ich habe Kopfschmerzen. Trotzdem gehe ich zur Arbeit.",
+     "Ich muss jetzt gehen. Sonst komme ich zu spät."
+    ]
+   },
+   "examples": [
+    "Das Hotel ist teuer. Deshalb bleiben wir nur eine Nacht.",
+    "Es regnet, trotzdem gehen wir spazieren.",
+    "Schreib den Termin auf, sonst vergisst du ihn."
+   ],
+   "checks": [
+    {
+     "show": "Ich bin sehr müde. ___ kann ich nicht schlafen.",
+     "options": [
+      "Trotzdem",
+      "Deshalb",
+      "Sonst"
+     ],
+     "answer": "Trotzdem"
+    },
+    {
+     "show": "Nimm den Schlüssel mit! ___ kannst du die Tür nicht aufmachen.",
+     "options": [
+      "Deshalb",
+      "Trotzdem",
+      "Sonst"
+     ],
+     "answer": "Sonst"
+    },
+    {
+     "options": [
+      "Das Auto ist alt. Trotzdem es fährt gut.",
+      "Das Auto ist alt. Trotzdem fährt es gut.",
+      "Das Auto ist alt. Trotzdem es gut fährt."
+     ],
+     "answer": "Das Auto ist alt. Trotzdem fährt es gut."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Zuerst schreibe ich die Anrede."
+     ],
+     [
+      "",
+      "Dann schreibe ich zwei Sätze zu jedem Punkt."
+     ],
+     [
+      "",
+      "Außerdem stelle ich eine Frage."
+     ],
+     [
+      "",
+      "Zum Schluss kommt der Gruß."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Zuerst lese ich die Aufgabe, dann mache ich Notizen.",
+    "Die Wohnung ist hell. Außerdem ist die Miete nicht hoch.",
+    "Ich komme nicht mit: Erstens habe ich keine Zeit, zweitens ist das Ticket zu teuer."
+   ],
+   "checks": [
+    {
+     "show": "Der Kurs ist sehr gut. ___ kostet er nicht viel.",
+     "options": [
+      "Außerdem",
+      "Sonst",
+      "Trotzdem"
+     ],
+     "answer": "Außerdem"
+    },
+    {
+     "options": [
+      "Zum Schluss ich korrigiere den Text.",
+      "Zum Schluss den Text ich korrigiere.",
+      "Zum Schluss korrigiere ich den Text."
+     ],
+     "answer": "Zum Schluss korrigiere ich den Text."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "weil",
+      "Ich schreibe Ihnen, weil ich eine Frage habe.",
+      ""
+     ],
+     [
+      "denn",
+      "Ich schreibe Ihnen, denn ich habe eine Frage.",
+      ""
+     ],
+     [
+      "deshalb",
+      "Ich habe eine Frage. Deshalb schreibe ich Ihnen.",
+      ""
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich nehme die Bahn, denn mein Auto ist kaputt.",
+    "Ich nehme die Bahn, weil mein Auto kaputt ist.",
+    "Mein Auto ist kaputt, deshalb nehme ich die Bahn."
+   ],
+   "checks": [
+    {
+     "show": "Ich rufe an, ___ ich brauche einen Termin.",
+     "options": [
+      "weil",
+      "denn",
+      "deshalb"
+     ],
+     "answer": "denn"
+    },
+    {
+     "show": "Ich habe keine Zeit, weil ich viel Arbeit habe.",
+     "options": [
+      "Ich habe viel Arbeit, weil ich keine Zeit habe.",
+      "Ich habe keine Zeit. Deshalb habe ich viel Arbeit.",
+      "Ich habe viel Arbeit. Deshalb habe ich keine Zeit."
+     ],
+     "answer": "Ich habe viel Arbeit. Deshalb habe ich keine Zeit."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Entschuldigung, dass ich so spät antworte."
+     ],
+     [
+      "",
+      "Leider muss ich den Termin absagen."
+     ],
+     [
+      "",
+      "Haben Sie nächste Woche noch einen Termin frei?"
+     ],
+     [
+      "",
+      "Vielen Dank für Ihre Nachricht."
+     ],
+     [
+      "",
+      "Danke für die Einladung! Ich komme gern."
+     ],
+     [
+      "",
+      "Ich kann leider nicht kommen, weil ich Besuch habe."
+     ],
+     [
+      "",
+      "Bitte melden Sie sich, wenn Sie Fragen haben."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Vielen Dank für deine Postkarte aus Italien!",
+    "Ich möchte mich bei Ihnen bedanken.",
+    "Ich sage den Termin am Montag gern zu."
+   ],
+   "checks": [
+    {
+     "say": "Hallo Diego, hier ist Amina. Danke für die Einladung! Am Samstag habe ich auf jeden Fall Zeit. Ich bringe einen Salat mit.",
+     "options": [
+      "Sie sagt zu.",
+      "Sie sagt ab.",
+      "Sie möchte den Tag ändern."
+     ],
+     "answer": "Sie sagt zu."
+    },
+    {
+     "options": [
+      "Ich komme auf keinen Fall.",
+      "Ich kann leider nicht kommen, weil ich arbeiten muss.",
+      "Ich komme auf jeden Fall."
+     ],
+     "answer": "Ich kann leider nicht kommen, weil ich arbeiten muss."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ca.",
+      "circa",
+      "Es dauert ca. zwei Wochen."
+     ],
+     [
+      "z. B.",
+      "zum Beispiel",
+      "Wir brauchen eine Kopie, z. B. vom Pass."
+     ],
+     [
+      "d. h.",
+      "das heißt",
+      "Die Frist ist kurz, d. h. bis Freitag."
+     ],
+     [
+      "usw.",
+      "und so weiter",
+      "Stifte, Papier usw. sind im Schrank."
+     ]
+    ],
+    "say": [
+     "Es dauert circa zwei Wochen.",
+     "Wir brauchen eine Kopie, zum Beispiel vom Pass.",
+     "Die Frist ist kurz, das heißt bis Freitag.",
+     "Stifte, Papier und so weiter sind im Schrank."
+    ]
+   },
+   "examples": [
+    "Meine Kundennummer ist 40718.",
+    "Die Kopie von meinem Pass finden Sie in der Anlage.",
+    "Bringen Sie Ihre Unterlagen mit, z. B. Ausweis und Mietvertrag."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Hallo, ich habe eine Frage",
+      "Termin am 3. Mai, Nummer 2215",
+      "Bitte schnell lesen"
+     ],
+     "answer": "Termin am 3. Mai, Nummer 2215"
+    },
+    {
+     "show": "Am Wochenende, d. h. am Samstag und Sonntag, ist das Büro zu.",
+     "options": [
+      "zum Beispiel",
+      "und so weiter",
+      "das heißt"
+     ],
+     "answer": "das heißt"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "chat",
+   "titleDe": "SMS an Oleh",
+   "de": "Hallo Oleh, tut mir leid, am Donnerstag kann ich nicht ins Kino mitkommen. Ich muss bis zehn Uhr arbeiten. Geht es auch am Samstag? Da habe ich frei. LG Diego",
+   "checks": [
+    {
+     "options": [
+      "Er möchte am Samstag ins Kino gehen.",
+      "Er möchte am Donnerstag später kommen.",
+      "Er möchte nicht mehr ins Kino gehen."
+     ],
+     "answer": "Er möchte am Samstag ins Kino gehen."
+    },
+    {
+     "options": [
+      "Geht es auch …?",
+      "LG",
+      "Donnerstag"
+     ],
+     "answer": "LG"
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "E-Mail an Frau Berger",
+   "de": "Liebe Frau Berger,\nleider kann ich am Donnerstag nicht am Kurs teilnehmen, weil ich länger arbeiten muss. Könnten Sie mir bitte die Hausaufgaben schicken? Außerdem habe ich eine Frage: Kann ich den Test am Montag schreiben?\nVielen Dank für Ihre Hilfe!\nViele Grüße\nDiego Rojas",
+   "checks": [
+    {
+     "options": [
+      "Er ist krank.",
+      "Er hat den Test vergessen.",
+      "Er kann nicht zum Kurs kommen."
+     ],
+     "answer": "Er kann nicht zum Kurs kommen."
+    },
+    {
+     "options": [
+      "die Hausaufgaben und eine Antwort",
+      "ein Buch und den Test",
+      "einen Termin am Donnerstag"
+     ],
+     "answer": "die Hausaufgaben und eine Antwort"
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Termin am 15. April, Nummer 40718",
+   "de": "Sehr geehrte Damen und Herren,\nich habe am Donnerstag, dem 15. April, um 16 Uhr einen Termin in der Ausländerbehörde. Leider muss ich diesen Termin absagen, weil ich an diesem Tag bis 22 Uhr arbeite.\nMein Aufenthaltstitel ist nur noch bis zum 30. Juni gültig. Deshalb brauche ich bald einen Termin. Haben Sie im Mai noch etwas frei? Am Montag habe ich immer Zeit, am Dienstag nur bis 14 Uhr.\nDie Kopien von meinem Pass und meinem Arbeitsvertrag finden Sie in der Anlage.\nMit freundlichen Grüßen\nDiego Rojas",
+   "checks": [
+    {
+     "show": "Diego kann am 15. April nicht zum Termin gehen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    },
+    {
+     "show": "Diego braucht den Termin erst im Juli.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "show": "Am Montag um 16 Uhr hat Diego Zeit.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Trotzdem ich gehe zur Arbeit.",
+   "Trotzdem gehe ich zur Arbeit."
+  ],
+  [
+   "Ich bin krank. Weil kann ich nicht kommen.",
+   "Ich bin krank. Deshalb kann ich nicht kommen."
+  ],
+  [
+   "Sehr geehrte Herr Keller, …",
+   "Sehr geehrter Herr Keller, …"
+  ],
+  [
+   "Können sie mir bitte helfen?",
+   "Können Sie mir bitte helfen?"
+  ],
+  [
+   "Liebe Frau Berger, Ich habe eine Frage.",
+   "Liebe Frau Berger, ich habe eine Frage."
+  ],
+  [
+   "Ich danke Sie für Ihre E-Mail.",
+   "Ich danke Ihnen für Ihre E-Mail."
+  ],
+  [
+   "Ich nehme an den Kurs teil.",
+   "Ich nehme am Kurs teil."
+  ]
+ ],
+ "cloze": {
+  "text": "Sehr {0} Frau Weiß,\nvielen Dank für Ihre E-Mail und die Fotos. Am Samstag muss ich arbeiten. {1} kann ich leider nicht zur Besichtigung kommen. Ich möchte die Wohnung {2} gern sehen. Geht es auch am Montag? {3} habe ich noch eine Frage: Wie hoch ist die Kaution?\nBitte antworten Sie mir bis Freitag, {4} muss ich eine andere Wohnung suchen. Meine Telefonnummer finden {5} unten.\nMit freundlichen {6}\nPriya Nair",
+  "gaps": [
+   [
+    [
+     "geehrter",
+     "geehrten",
+     "geehrte"
+    ],
+    "geehrte"
+   ],
+   [
+    [
+     "Deshalb",
+     "Trotzdem",
+     "Weil"
+    ],
+    "Deshalb"
+   ],
+   [
+    [
+     "sonst",
+     "trotzdem",
+     "deshalb"
+    ],
+    "trotzdem"
+   ],
+   [
+    [
+     "Weil",
+     "Sonst",
+     "Außerdem"
+    ],
+    "Außerdem"
+   ],
+   [
+    [
+     "deshalb",
+     "weil",
+     "sonst"
+    ],
+    "sonst"
+   ],
+   [
+    [
+     "sie",
+     "Sie",
+     "du"
+    ],
+    "Sie"
+   ],
+   [
+    [
+     "Grüßen",
+     "Grüße",
+     "Gruß"
+    ],
+    "Grüßen"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 30,
+  "max": 40,
+  "starts": [
+   [
+    "Mein Bus kommt nicht. Deshalb …",
+    "Mein Bus kommt nicht. Deshalb nehme ich das Rad."
+   ],
+   [
+    "Ich habe heute viel Stress. Trotzdem …",
+    "Ich habe heute viel Stress. Trotzdem lerne ich am Abend."
+   ],
+   [
+    "Wir müssen uns beeilen. Sonst …",
+    "Wir müssen uns beeilen. Sonst fährt der Zug ohne uns ab."
+   ],
+   [
+    "Vielen Dank für …",
+    "Vielen Dank für das Geschenk! Es gefällt mir sehr."
+   ],
+   [
+    "SMS an Amina: Du kommst 20 Minuten später ins Café. Warum? Wo soll sie warten?",
+    "Hallo Amina, mein Zug hat Verspätung. Deshalb komme ich erst um halb vier. Warte bitte im Café, draußen ist es kalt. Bis gleich! LG Diego"
+   ]
+  ],
+  "model": "Liebe Frau Berger,\nvielen Dank für die Einladung! Leider kann ich am Samstag nicht kommen, weil meine Eltern mich besuchen. Trotzdem möchte ich gern helfen. Soll ich am Freitag einen Kuchen mitbringen?\nViele Grüße\nPriya Nair"
+ },
+ "words": [
+  [
+   "geehrt-",
+   "adjective",
+   "Sehr geehrte Frau Berger, ich habe eine Frage.",
+   "",
+   ""
+  ],
+  [
+   "der Betreff",
+   "noun",
+   "Schreib das Datum in den Betreff.",
+   "die Betreffe",
+   ""
+  ],
+  [
+   "die Anlage",
+   "noun",
+   "In der Anlage finden Sie das Formular.",
+   "die Anlagen",
+   ""
+  ],
+  [
+   "die Kundennummer",
+   "noun",
+   "Die Kundennummer steht oben auf der Rechnung.",
+   "die Kundennummern",
+   ""
+  ],
+  [
+   "der Punkt",
+   "noun",
+   "Schreiben Sie zu jedem Punkt einen Satz.",
+   "die Punkte",
+   ""
+  ],
+  [
+   "die SMS",
+   "noun",
+   "Schick mir einfach eine SMS!",
+   "die SMS",
+   ""
+  ],
+  [
+   "die Postkarte",
+   "noun",
+   "Diese Postkarte ist aus Spanien.",
+   "die Postkarten",
+   ""
+  ],
+  [
+   "die Mailbox",
+   "noun",
+   "Ich habe auf deine Mailbox gesprochen.",
+   "die Mailboxen",
+   ""
+  ],
+  [
+   "der Kontakt",
+   "noun",
+   "Ich habe noch Kontakt zu meinen Kollegen in Indien.",
+   "die Kontakte",
+   ""
+  ],
+  [
+   "trotzdem",
+   "adverb",
+   "Es ist kalt, trotzdem joggt sie im Park.",
+   "",
+   ""
+  ],
+  [
+   "sonst",
+   "adverb",
+   "Iss etwas, sonst hast du später Hunger.",
+   "",
+   ""
+  ],
+  [
+   "außerdem",
+   "adverb",
+   "Er spricht Arabisch und außerdem Türkisch.",
+   "",
+   ""
+  ],
+  [
+   "zum Schluss",
+   "phrase",
+   "Zum Schluss schreibst du deinen Namen.",
+   "",
+   ""
+  ],
+  [
+   "(sich) bedanken",
+   "verb",
+   "Hast du dich bei Oma bedankt?",
+   "",
+   "hat sich bedankt, bei + Dativ"
+  ],
+  [
+   "(sich) melden",
+   "verb",
+   "Melde dich, wenn du da bist!",
+   "",
+   "hat sich gemeldet"
+  ],
+  [
+   "mitteilen",
+   "verb",
+   "Bitte teilen Sie uns Ihre Adresse mit.",
+   "",
+   "teilt mit, hat mitgeteilt"
+  ],
+  [
+   "zusagen",
+   "verb",
+   "Zehn Gäste haben schon zugesagt.",
+   "",
+   "sagt zu, hat zugesagt"
+  ],
+  [
+   "teilnehmen",
+   "verb",
+   "Alle nehmen am Ausflug teil.",
+   "",
+   "nimmt teil, hat teilgenommen, an + Dativ"
+  ],
+  [
+   "berichten",
+   "verb",
+   "Er berichtet von seiner Arbeit.",
+   "",
+   "hat berichtet, von + Dativ"
+  ],
+  [
+   "beschreiben",
+   "verb",
+   "Können Sie den Mann beschreiben?",
+   "",
+   "hat beschrieben"
+  ],
+  [
+   "korrigieren",
+   "verb",
+   "Frau Berger korrigiert unsere Texte.",
+   "",
+   "hat korrigiert"
+  ],
+  [
+   "auf jeden Fall",
+   "phrase",
+   "Ich rufe dich auf jeden Fall an.",
+   "",
+   ""
+  ],
+  [
+   "auf keinen Fall",
+   "phrase",
+   "Geben Sie auf keinen Fall Ihr Geld ab!",
+   "",
+   ""
+  ],
+  [
+   "die Ferien",
+   "noun",
+   "In den Ferien fahren wir nach Italien.",
+   "die Ferien",
+   ""
+  ],
+  [
+   "privat",
+   "adjective",
+   "Diese Telefonnummer ist privat.",
+   "",
+   ""
+  ],
+  [
+   "deutlich",
+   "adjective",
+   "Bitte schreiben Sie deutlich!",
+   "",
+   ""
+  ]
+ ],
+ "also": {
+  "13": [
+   "weil der Zug Verspätung hat"
+  ],
+  "14": [
+   "Deshalb bleibe ich im Bett.",
+   "Ich bin krank, deshalb bleibe ich im Bett."
+  ],
+  "16": [
+   "Dann rufe ich an.",
+   "Zuerst schreibe ich die E-Mail, dann rufe ich an."
+  ],
+  "21": [
+   "Deshalb kann ich am Kurs nicht teilnehmen"
+  ],
+  "22": [
+   "Ich muss leider den Termin absagen"
+  ],
+  "28": [
+   "Ich möchte wissen, ob am Montag das Büro offen hat."
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "eine Freundin",
+     "Liebe Amina,"
+    ],
+    [
+     "ein Freund",
+     "Lieber Jonas,"
+    ],
+    [
+     "eine Ärztin",
+     "Sehr geehrte Frau Doktor Klein,"
+    ],
+    [
+     "ein Vermieter",
+     "Sehr geehrter Herr Keller,"
+    ],
+    [
+     "eine Firma",
+     "Sehr geehrte Damen und Herren,"
+    ]
+   ]
+  ],
+  [
+   "hear",
+   "Guten Tag, hier ist die Praxis Doktor Klein. Ihren Termin am Montag müssen wir leider absagen. Bitte melden Sie sich bis Freitag, sonst haben wir diese Woche nichts mehr frei.",
+   [
+    "Sie rufen bis Freitag an.",
+    "Sie gehen am Montag in die Praxis.",
+    "Sie bekommen einen Brief."
+   ],
+   "Sie rufen bis Freitag an."
+  ],
+  [
+   "hear",
+   "Danke für die Einladung. Am Sonntag kann ich auf keinen Fall, weil ich den ganzen Tag arbeite.",
+   [
+    "Die Person sagt zu.",
+    "Die Person sagt ab.",
+    "Die Person weiß es noch nicht."
+   ],
+   "Die Person sagt ab."
+  ],
+  [
+   "choice",
+   [
+    "Das Wetter ist schlecht. Trotzdem wir machen einen Ausflug.",
+    "Das Wetter ist schlecht. Trotzdem machen wir einen Ausflug.",
+    "Das Wetter ist schlecht. Trotzdem einen Ausflug wir machen."
+   ],
+   "Das Wetter ist schlecht. Trotzdem machen wir einen Ausflug."
+  ],
+  [
+   "gap",
+   "Die Wohnung ist zu teuer. ___ nehmen wir sie nicht.",
+   "Deshalb"
+  ],
+  [
+   "gap",
+   "Der Film war langweilig. ___ sind wir bis zum Ende geblieben.",
+   "Trotzdem"
+  ],
+  [
+   "gap",
+   "Fahr bitte langsam! ___ passiert ein Unfall.",
+   "Sonst"
+  ],
+  [
+   "gap",
+   "Der Laden ist günstig. ___ sind die Verkäufer sehr nett.",
+   "Außerdem"
+  ],
+  [
+   "match",
+   [
+    [
+     "Es kostet ca.",
+     "20 Euro."
+    ],
+    [
+     "Wir brauchen Obst, z. B.",
+     "Äpfel und Bananen."
+    ],
+    [
+     "Er hat Nachtschicht, d. h.",
+     "er schläft am Tag."
+    ],
+    [
+     "Tische, Stühle, Lampen",
+     "usw."
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Sehr ___ Herr Doktor Yilmaz, vielen Dank für Ihren Anruf. (geehrt-)",
+   "geehrter"
+  ],
+  [
+   "gap",
+   "Wir danken ___ für Ihre Antwort. (Sie)",
+   "Ihnen"
+  ],
+  [
+   "gap",
+   "Vielen Dank für ___ Brief! (dein)",
+   "deinen"
+  ],
+  [
+   "rewrite",
+   "Der Zug hat Verspätung, deshalb komme ich später. → Ich komme später, weil …",
+   "Ich komme später, weil der Zug Verspätung hat."
+  ],
+  [
+   "rewrite",
+   "Ich bleibe im Bett, weil ich krank bin. → Ich bin krank. Deshalb …",
+   "Ich bin krank. Deshalb bleibe ich im Bett."
+  ],
+  [
+   "rewrite",
+   "Kannst du mir bitte deine Adresse schicken? → Können …",
+   "Können Sie mir bitte Ihre Adresse schicken?"
+  ],
+  [
+   "rewrite",
+   "Zuerst schreibe ich die E-Mail. Ich rufe an. → Zuerst schreibe ich die E-Mail. Dann …",
+   "Zuerst schreibe ich die E-Mail. Dann rufe ich an."
+  ],
+  [
+   "choice",
+   [
+    "Bitte antworten du mir bis morgen.",
+    "Bitte antworte mir bis morgen.",
+    "Bitte antwortest du mir bis morgen."
+   ],
+   "Bitte antworte mir bis morgen."
+  ],
+  [
+   "choice",
+   [
+    "Ich komme nicht, denn habe ich keine Zeit.",
+    "Ich komme nicht, denn ich keine Zeit habe.",
+    "Ich komme nicht, denn ich habe keine Zeit."
+   ],
+   "Ich komme nicht, denn ich habe keine Zeit."
+  ],
+  [
+   "listen",
+   "Bitte sprechen Sie langsam und deutlich.",
+   "Bitte sprechen Sie langsam und ___ .",
+   "deutlich"
+  ],
+  [
+   "listen",
+   "Kannst du meinen Text kurz korrigieren?",
+   "Kannst du meinen Text kurz ___ ?",
+   "korrigieren"
+  ],
+  [
+   "order",
+   "Deshalb kann ich nicht am Kurs teilnehmen"
+  ],
+  [
+   "order",
+   "Ich muss den Termin leider absagen"
+  ],
+  [
+   "order",
+   "Melden Sie sich bitte, wenn Sie Zeit haben"
+  ],
+  [
+   "speak",
+   "Vielen Dank für die Einladung. Ich komme auf jeden Fall."
+  ],
+  [
+   "speak",
+   "Ich kann leider nicht kommen. Geht es auch am Montag?"
+  ],
+  [
+   "gap",
+   "Ich war sehr froh, ___ Ihr Brief endlich gekommen ist.",
+   "als"
+  ],
+  [
+   "gap",
+   "Vielen Dank für die Blumen! Sie gefallen ___ sehr. (wir)",
+   "uns"
+  ],
+  [
+   "rewrite",
+   "Hat das Büro am Montag offen? → Ich möchte wissen, …",
+   "Ich möchte wissen, ob das Büro am Montag offen hat."
+  ],
+  [
+   "gap",
+   "Wir möchten ___ für Ihre Hilfe bedanken. (sich)",
+   "uns"
+  ],
+  [
+   "gap",
+   "Den Brief habe ich gestern Abend ___ . (schreiben)",
+   "geschrieben"
+  ],
+  [
+   "order",
+   "Ich glaube, dass dieser Brief sehr wichtig ist"
+  ]
+ ]
+}

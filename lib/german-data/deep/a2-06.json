@@ -1,0 +1,1129 @@
+{
+ "id": "a2-06",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Ich glaube, dass …: weil und dass",
+ "dialogue": {
+  "titleDe": "Wie gefällt es dir hier?",
+  "lines": [
+   [
+    "Diego",
+    "Priya, wie gefällt es dir in Köln?"
+   ],
+   [
+    "Priya",
+    "Eigentlich gut. Ich glaube, dass die Leute hier sehr nett sind."
+   ],
+   [
+    "Diego",
+    "Wirklich? Ich finde, dass sie wenig sprechen. Im Bus ist es immer so ruhig."
+   ],
+   [
+    "Priya",
+    "Das stimmt. Aber meine Nachbarin hat mir oft geholfen, weil ich neu war."
+   ],
+   [
+    "Diego",
+    "Da hast du Glück gehabt. Ich habe manchmal Heimweh, weil meine Familie so weit weg ist."
+   ],
+   [
+    "Priya",
+    "Das verstehe ich. Telefonierst du oft mit deinen Eltern?"
+   ],
+   [
+    "Diego",
+    "Ja, jeden Sonntag. Aber erst am Abend, weil es in Kolumbien sechs Stunden früher ist."
+   ],
+   [
+    "Priya",
+    "Weißt du was? Komm am Samstag zu uns! Arjun kocht."
+   ],
+   [
+    "Diego",
+    "Gern! Ich hoffe, dass er viel kocht, weil ich immer Hunger habe."
+   ],
+   [
+    "Priya",
+    "Da bin ich ganz sicher!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Priya war krank.",
+     "Priya war neu in Köln.",
+     "Priya hatte Heimweh."
+    ],
+    "answer": "Priya war neu in Köln."
+   },
+   {
+    "options": [
+     "am Samstagabend",
+     "am Sonntagmorgen",
+     "am Sonntagabend"
+    ],
+    "answer": "am Sonntagabend"
+   },
+   {
+    "options": [
+     "Sie sprechen wenig.",
+     "Sie sind laut.",
+     "Sie haben Heimweh."
+    ],
+    "answer": "Sie sprechen wenig."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich lerne Deutsch,",
+      "weil",
+      "ich",
+      "hier",
+      "arbeite"
+     ],
+     [
+      "Amina geht zum Arzt,",
+      "weil",
+      "sie",
+      "seit Montag Fieber",
+      "hat"
+     ],
+     [
+      "Wir bleiben zu Hause,",
+      "weil",
+      "das Wetter",
+      "so schlecht",
+      "ist"
+     ],
+     [
+      "Er kauft nichts,",
+      "weil",
+      "er",
+      "kein Geld",
+      "hat"
+     ]
+    ],
+    "say": [
+     "Ich lerne Deutsch, weil ich hier arbeite.",
+     "Amina geht zum Arzt, weil sie seit Montag Fieber hat.",
+     "Wir bleiben zu Hause, weil das Wetter so schlecht ist.",
+     "Er kauft nichts, weil er kein Geld hat."
+    ]
+   },
+   "examples": [
+    "Ich rufe an, weil ich eine Frage habe.",
+    "Priya fährt mit dem Rad, weil der Bus so teuer ist.",
+    "Oleh kommt später, weil er noch bei der Arbeit ist."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich gehe zu Fuß, weil ich habe viel Zeit.",
+      "Ich gehe zu Fuß, weil habe ich viel Zeit.",
+      "Ich gehe zu Fuß, weil ich viel Zeit habe."
+     ],
+     "answer": "Ich gehe zu Fuß, weil ich viel Zeit habe."
+    },
+    {
+     "say": "Sofia bleibt heute zu Hause, weil sie Fieber hat.",
+     "options": [
+      "Sie hat frei.",
+      "Sie hat Fieber.",
+      "Sie hat Geburtstag."
+     ],
+     "answer": "Sie hat Fieber."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Ich komme später.",
+      "weil ich später komme"
+     ],
+     [
+      "",
+      "Ich stehe früh auf.",
+      "weil ich früh aufstehe"
+     ],
+     [
+      "",
+      "Ich muss arbeiten.",
+      "weil ich arbeiten muss"
+     ],
+     [
+      "",
+      "Ich habe gearbeitet.",
+      "weil ich gearbeitet habe"
+     ],
+     [
+      "",
+      "Ich war krank.",
+      "weil ich krank war"
+     ]
+    ],
+    "say": [
+     "Ich komme später. Weil ich später komme.",
+     "Ich stehe früh auf. Weil ich früh aufstehe.",
+     "Ich muss arbeiten. Weil ich arbeiten muss.",
+     "Ich habe gearbeitet. Weil ich gearbeitet habe.",
+     "Ich war krank. Weil ich krank war."
+    ]
+   },
+   "examples": [
+    "Ich bin müde, weil ich immer um fünf aufstehe.",
+    "Amina kann nicht kommen, weil sie am Samstag arbeiten muss.",
+    "Er ist glücklich, weil er eine Wohnung gefunden hat.",
+    "Wir sind zu spät, weil der Zug Verspätung hatte."
+   ],
+   "checks": [
+    {
+     "show": "Sie wartet, weil ihr Mann gleich ___ .",
+     "options": [
+      "anruft",
+      "ruft an",
+      "anrufen"
+     ],
+     "answer": "anruft"
+    },
+    {
+     "options": [
+      "Ich bin müde, weil ich habe schlecht geschlafen.",
+      "Ich bin müde, weil ich schlecht geschlafen habe.",
+      "Ich bin müde, weil ich habe geschlafen schlecht."
+     ],
+     "answer": "Ich bin müde, weil ich schlecht geschlafen habe."
+    },
+    {
+     "show": "Ich gehe jetzt, weil ich nach Bonn ___ .",
+     "options": [
+      "muss fahren",
+      "fahren müssen",
+      "fahren muss"
+     ],
+     "answer": "fahren muss"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich bleibe hier, weil ich krank bin.",
+      "Ich bleibe hier, denn ich bin krank."
+     ],
+     [
+      "Er lernt viel, weil er eine Prüfung hat.",
+      "Er lernt viel, denn er hat eine Prüfung."
+     ],
+     [
+      "Sie ist müde, weil sie viel gearbeitet hat.",
+      "Sie ist müde, denn sie hat viel gearbeitet."
+     ]
+    ],
+    "say": [
+     "Ich bleibe hier, weil ich krank bin. Ich bleibe hier, denn ich bin krank.",
+     "Er lernt viel, weil er eine Prüfung hat. Er lernt viel, denn er hat eine Prüfung.",
+     "Sie ist müde, weil sie viel gearbeitet hat. Sie ist müde, denn sie hat viel gearbeitet."
+    ]
+   },
+   "examples": [
+    "Warum kommt Jonas nicht mit? – Weil er arbeiten muss.",
+    "Warum hast du nicht angerufen? – Weil mein Handy kaputt war.",
+    "Ich nehme ein Taxi, denn es ist schon spät."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Weil mein Fahrrad kaputt ist.",
+      "Denn mein Fahrrad ist kaputt.",
+      "Weil mein Fahrrad ist kaputt."
+     ],
+     "answer": "Weil mein Fahrrad kaputt ist."
+    },
+    {
+     "show": "Wir bleiben hier, ___ das Wetter ist schlecht.",
+     "options": [
+      "weil",
+      "dass",
+      "denn"
+     ],
+     "answer": "denn"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich glaube,",
+      "dass er heute nicht kommt."
+     ],
+     [
+      "Ich denke,",
+      "dass der Kurs gut ist."
+     ],
+     [
+      "Ich meine,",
+      "dass das zu teuer ist."
+     ],
+     [
+      "Ich finde,",
+      "dass Köln sehr schön ist."
+     ],
+     [
+      "Ich hoffe,",
+      "dass du bald gesund bist."
+     ],
+     [
+      "Sie sagt,",
+      "dass sie keine Zeit hat."
+     ],
+     [
+      "Es ist wichtig,",
+      "dass du pünktlich kommst."
+     ]
+    ],
+    "say": [
+     "Ich glaube, dass er heute nicht kommt.",
+     "Ich denke, dass der Kurs gut ist.",
+     "Ich meine, dass das zu teuer ist.",
+     "Ich finde, dass Köln sehr schön ist.",
+     "Ich hoffe, dass du bald gesund bist.",
+     "Sie sagt, dass sie keine Zeit hat.",
+     "Es ist wichtig, dass du pünktlich kommst."
+    ]
+   },
+   "examples": [
+    "Ich hoffe, dass der Test nicht schwer ist.",
+    "Es ist schade, dass du schon gehen musst.",
+    "Frau Berger sagt, dass wir viel gelernt haben.",
+    "Ich weiß, dass du morgen früh aufstehst."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Er sagt, dass er kocht heute.",
+      "Er sagt, dass er heute kocht.",
+      "Er sagt, dass kocht er heute."
+     ],
+     "answer": "Er sagt, dass er heute kocht."
+    },
+    {
+     "show": "Es ist schön, ___ .",
+     "options": [
+      "dass du die Stelle bekommen hast",
+      "dass du hast die Stelle bekommen",
+      "dass hast du die Stelle bekommen"
+     ],
+     "answer": "dass du die Stelle bekommen hast"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Das Auto ist neu.",
+      "Dieses Auto ist neu.",
+      "das"
+     ],
+     [
+      "Ich glaube, das ist richtig.",
+      "Ich glaube, dieses ist richtig.",
+      "das"
+     ],
+     [
+      "Ich glaube, dass er recht hat.",
+      "–",
+      "dass"
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Ich weiß, dass das nicht leicht ist.",
+    "Ich finde das wichtig.",
+    "Ich finde, dass das wichtig ist."
+   ],
+   "checks": [
+    {
+     "show": "Ich hoffe, ___ du heute kommst.",
+     "options": [
+      "das",
+      "dass",
+      "was"
+     ],
+     "answer": "dass"
+    },
+    {
+     "show": "Ich finde, ___ Zimmer ist zu klein.",
+     "options": [
+      "dass",
+      "weil",
+      "das"
+     ],
+     "answer": "das"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Heute",
+      "bleibe",
+      "ich zu Hause."
+     ],
+     [
+      "Weil ich krank bin,",
+      "bleibe",
+      "ich zu Hause."
+     ],
+     [
+      "Weil der Bus nicht kommt,",
+      "gehen",
+      "wir zu Fuß."
+     ],
+     [
+      "Weil er morgen frei hat,",
+      "besucht",
+      "er seine Eltern."
+     ]
+    ],
+    "say": [
+     "Heute bleibe ich zu Hause.",
+     "Weil ich krank bin, bleibe ich zu Hause.",
+     "Weil der Bus nicht kommt, gehen wir zu Fuß.",
+     "Weil er morgen frei hat, besucht er seine Eltern."
+    ]
+   },
+   "examples": [
+    "Weil es regnet, nehmen wir den Bus.",
+    "Weil ich gestern lange gearbeitet habe, bin ich heute müde.",
+    "Weil Sofia Geburtstag hat, macht Iryna eine Torte."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Weil ich kein Auto habe, fahre ich Rad.",
+      "Weil ich kein Auto habe, ich fahre Rad.",
+      "Weil ich habe kein Auto, fahre ich Rad."
+     ],
+     "answer": "Weil ich kein Auto habe, fahre ich Rad."
+    },
+    {
+     "show": "Weil es schon spät ist, ___ .",
+     "options": [
+      "wir gehen nach Hause",
+      "wir nach Hause gehen",
+      "gehen wir nach Hause"
+     ],
+     "answer": "gehen wir nach Hause"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Das finde ich auch.",
+      "Das finde ich nicht."
+     ],
+     [
+      "Da hast du recht.",
+      "Da bin ich anderer Meinung."
+     ],
+     [
+      "Ich bin dafür.",
+      "Ich bin dagegen."
+     ],
+     [
+      "Ich bin einverstanden.",
+      "Ich bin nicht einverstanden."
+     ]
+    ],
+    "say": [
+     "Das finde ich auch. Das finde ich nicht.",
+     "Da hast du recht. Da bin ich anderer Meinung.",
+     "Ich bin dafür. Ich bin dagegen.",
+     "Ich bin einverstanden. Ich bin nicht einverstanden."
+    ]
+   },
+   "examples": [
+    "Ich bin dafür, weil es nichts kostet.",
+    "Da bin ich anderer Meinung, weil Kinder viel Platz brauchen.",
+    "Wir treffen uns um acht. Seid ihr einverstanden?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Da bist du recht.",
+      "Da hast du recht.",
+      "Da hast du dafür."
+     ],
+     "answer": "Da hast du recht."
+    },
+    {
+     "options": [
+      "Da bin ich anderer Meinung.",
+      "Ich bin einverstanden.",
+      "Das ist mir egal."
+     ],
+     "answer": "Da bin ich anderer Meinung."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "weil",
+      "Er kommt nicht, weil er krank ist.",
+      ""
+     ],
+     [
+      "dass",
+      "Ich weiß, dass er krank ist.",
+      ""
+     ],
+     [
+      "wenn",
+      "Er kommt nicht, wenn er krank ist.",
+      ""
+     ],
+     [
+      "ob",
+      "Ich weiß nicht, ob er krank ist.",
+      ""
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Wenn es regnet, bleiben wir zu Hause.",
+    "Ruf mich an, wenn du Hilfe brauchst.",
+    "Ich weiß nicht, ob das richtig ist."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Priya hat keine Zeit.",
+      "Vielleicht hat Priya Zeit.",
+      "Priya hat sicher Zeit."
+     ],
+     "answer": "Vielleicht hat Priya Zeit."
+    },
+    {
+     "say": "Ruf mich bitte an, wenn du am Bahnhof bist.",
+     "options": [
+      "im Zug",
+      "zu Hause",
+      "am Bahnhof"
+     ],
+     "answer": "am Bahnhof"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "chat",
+   "titleDe": "Frage der Woche: Stadt oder Dorf?",
+   "de": "Nina: Ich wohne in der Stadt und finde das toll, weil ich alles zu Fuß machen kann. Ich glaube, dass das Leben auf dem Dorf ein bisschen langweilig ist.\n\nMartin: Da bin ich anderer Meinung! Wir wohnen seit einem Jahr auf dem Dorf, weil die Miete dort nicht so hoch ist. Die Kinder spielen draußen, und wir kennen alle Nachbarn.\n\nOksana: Ihr habt beide recht. In der Stadt ist es oft laut, aber auf dem Dorf braucht man ein Auto. Weil ich nicht Auto fahren kann, bleibe ich in der Stadt.",
+   "checks": [
+    {
+     "options": [
+      "Nina",
+      "Martin",
+      "Oksana"
+     ],
+     "answer": "Martin"
+    },
+    {
+     "options": [
+      "Nina",
+      "Martin",
+      "Oksana"
+     ],
+     "answer": "Nina"
+    },
+    {
+     "options": [
+      "Nina",
+      "Martin",
+      "Oksana"
+     ],
+     "answer": "Oksana"
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Post von Priya",
+   "de": "Liebe Elena,\nwie geht es dir in Berlin? Ich bin jetzt seit acht Monaten in Köln. Am Anfang war der Alltag schwer, weil ich keine Freunde hatte. Aber jetzt gefällt es mir hier. Ich habe gemerkt, dass viele Leute gern helfen. Man muss nur fragen! Komisch finde ich, dass man hier für alles einen Termin braucht. Aber das ist auch praktisch, weil man dann nicht lange wartet. Weil ich noch keine Arbeit habe, lerne ich viel. Ich hoffe, dass ich bald eine Stelle finde. Hast du manchmal Heimweh? Schreib mir!\nLiebe Grüße\nPriya",
+   "checks": [
+    {
+     "options": [
+      "Sie hatte keine Freunde.",
+      "Sie hatte keine Wohnung.",
+      "Sie hatte zu viel Arbeit."
+     ],
+     "answer": "Sie hatte keine Freunde."
+    },
+    {
+     "show": "Priya lebt jetzt gern in Köln.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    },
+    {
+     "show": "Priya hat schon eine Stelle gefunden.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich bleibe zu Hause, weil ich bin müde.",
+   "Ich bleibe zu Hause, weil ich müde bin."
+  ],
+  [
+   "Weil es spät ist, ich gehe jetzt.",
+   "Weil es spät ist, gehe ich jetzt."
+  ],
+  [
+   "Ich weiß, das du viel Arbeit hast.",
+   "Ich weiß, dass du viel Arbeit hast."
+  ],
+  [
+   "Sie ist müde, weil sie steht früh auf.",
+   "Sie ist müde, weil sie früh aufsteht."
+  ],
+  [
+   "Er sagt, dass er hat angerufen.",
+   "Er sagt, dass er angerufen hat."
+  ],
+  [
+   "Ich denke dass das gut ist.",
+   "Ich denke, dass das gut ist."
+  ],
+  [
+   "Ich bin recht.",
+   "Ich habe recht."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo Diego,\nvielen Dank für die Einladung! Leider kann ich am Samstag nicht kommen, {0} Sofia krank ist. Sie hat Fieber und muss im Bett {1}. Der Arzt sagt, {2} sie viel trinken soll. Weil Oleh am Wochenende arbeiten {3}, bin ich mit ihr allein. Das ist {4}, aber so ist der Alltag mit Kindern. Ich {5}, dass wir bald zusammen feiern!\nViele Grüße\nIryna",
+  "gaps": [
+   [
+    [
+     "denn",
+     "weil",
+     "dass"
+    ],
+    "weil"
+   ],
+   [
+    [
+     "bleiben",
+     "bleibt",
+     "geblieben"
+    ],
+    "bleiben"
+   ],
+   [
+    [
+     "das",
+     "weil",
+     "dass"
+    ],
+    "dass"
+   ],
+   [
+    [
+     "müssen",
+     "muss",
+     "musst"
+    ],
+    "muss"
+   ],
+   [
+    [
+     "schade",
+     "hoffentlich",
+     "dafür"
+    ],
+    "schade"
+   ],
+   [
+    [
+     "hoffentlich",
+     "hoffen",
+     "hoffe"
+    ],
+    "hoffe"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 40,
+  "starts": [
+   [
+    "Ich lerne Deutsch, weil …",
+    "Ich lerne Deutsch, weil ich hier eine Ausbildung mache."
+   ],
+   [
+    "Ich finde, dass …",
+    "Ich finde, dass meine Stadt sehr schön ist."
+   ],
+   [
+    "Es ist schade, dass …",
+    "Es ist schade, dass meine Familie nicht hier ist."
+   ],
+   [
+    "Weil ich oft früh aufstehe, …",
+    "Weil ich oft früh aufstehe, gehe ich um zehn ins Bett."
+   ],
+   [
+    "Karte: „Wetter“",
+    "Wie finden Sie das Wetter in Deutschland?"
+   ]
+  ],
+  "model": "Liebe Elena,\nich lebe gern in Köln, weil die Leute nett sind und weil meine Arbeit interessant ist. Leider ist die Miete sehr hoch. Ich hoffe, dass du mich bald besuchst!\nViele Grüße\nDiego"
+ },
+ "words": [
+  [
+   "dass",
+   "expression",
+   "Ich weiß, dass du viel arbeitest.",
+   "",
+   ""
+  ],
+  [
+   "denken",
+   "verb",
+   "Ich denke, dass die Idee super ist.",
+   "",
+   "hat gedacht"
+  ],
+  [
+   "meinen",
+   "verb",
+   "Was meinst du, ist das richtig?",
+   "",
+   "hat gemeint"
+  ],
+  [
+   "die Meinung",
+   "noun",
+   "Deine Meinung ist mir wichtig.",
+   "die Meinungen",
+   ""
+  ],
+  [
+   "anderer Meinung sein",
+   "phrase",
+   "Mein Mann ist anderer Meinung.",
+   "",
+   "ist, war"
+  ],
+  [
+   "hoffen",
+   "verb",
+   "Wir hoffen, dass alles klar ist.",
+   "",
+   "hat gehofft"
+  ],
+  [
+   "hoffentlich",
+   "adverb",
+   "Hoffentlich scheint morgen die Sonne.",
+   "",
+   ""
+  ],
+  [
+   "der Grund",
+   "noun",
+   "Es gibt einen Grund für die Verspätung.",
+   "die Gründe",
+   ""
+  ],
+  [
+   "begründen",
+   "verb",
+   "Bitte begründen Sie Ihre Antwort.",
+   "",
+   "hat begründet"
+  ],
+  [
+   "diskutieren",
+   "verb",
+   "In der Pause diskutieren wir oft.",
+   "",
+   "hat diskutiert"
+  ],
+  [
+   "recht haben",
+   "phrase",
+   "Du hast recht, das ist zu viel.",
+   "",
+   "hat recht, hat recht gehabt"
+  ],
+  [
+   "stimmen",
+   "verb",
+   "Stimmt die Adresse noch?",
+   "",
+   "hat gestimmt"
+  ],
+  [
+   "dafür/dagegen sein",
+   "phrase",
+   "Wer ist dafür? Wer ist dagegen?",
+   "",
+   "ist, war"
+  ],
+  [
+   "einverstanden sein",
+   "phrase",
+   "Mein Chef ist einverstanden.",
+   "",
+   "ist, war"
+  ],
+  [
+   "wahrscheinlich",
+   "adverb",
+   "Wahrscheinlich kommt sie morgen.",
+   "",
+   ""
+  ],
+  [
+   "sicher",
+   "adjective",
+   "Bist du sicher, dass das Büro geöffnet ist?",
+   "",
+   ""
+  ],
+  [
+   "wirklich",
+   "adverb",
+   "Das Essen war wirklich gut.",
+   "",
+   ""
+  ],
+  [
+   "eigentlich",
+   "adverb",
+   "Was machst du eigentlich am Sonntag?",
+   "",
+   ""
+  ],
+  [
+   "egal",
+   "adjective",
+   "Tee oder Kaffee? – Das ist mir egal.",
+   "",
+   ""
+  ],
+  [
+   "schade",
+   "adjective",
+   "Schade, dass du keine Zeit hast!",
+   "",
+   ""
+  ],
+  [
+   "komisch",
+   "adjective",
+   "Das Fleisch riecht komisch.",
+   "",
+   ""
+  ],
+  [
+   "furchtbar",
+   "adjective",
+   "Das Wetter war furchtbar.",
+   "",
+   ""
+  ],
+  [
+   "schrecklich",
+   "adjective",
+   "Der Unfall war schrecklich.",
+   "",
+   ""
+  ],
+  [
+   "typisch",
+   "adjective",
+   "Er ist wieder zu spät. Das ist typisch!",
+   "",
+   ""
+  ],
+  [
+   "die Erfahrung",
+   "noun",
+   "Haben Sie Erfahrung als Fahrer?",
+   "die Erfahrungen",
+   ""
+  ],
+  [
+   "merken",
+   "verb",
+   "Ich habe gemerkt, dass der Schlüssel fehlt.",
+   "",
+   "hat gemerkt"
+  ],
+  [
+   "das Heimweh",
+   "noun",
+   "Am Anfang hatte sie Heimweh.",
+   "",
+   ""
+  ],
+  [
+   "der Alltag",
+   "noun",
+   "Mein Alltag ist sehr voll.",
+   "",
+   ""
+  ]
+ ],
+ "also": {
+  "16": [
+   "Weil sie krank ist, geht Amina zum Arzt"
+  ],
+  "27": [
+   "Gestern bin ich nicht gekommen, weil ich keine Zeit gehabt habe"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Ich fahre heute mit dem Bus, weil mein Auto in der Werkstatt ist.",
+   [
+    "Ihr Auto ist zu alt.",
+    "Sie hat kein Auto.",
+    "Ihr Auto ist in der Werkstatt."
+   ],
+   "Ihr Auto ist in der Werkstatt."
+  ],
+  [
+   "choice",
+   [
+    "Wir essen im Garten, weil scheint heute die Sonne.",
+    "Wir essen im Garten, weil heute die Sonne scheint.",
+    "Wir essen im Garten, weil heute scheint die Sonne."
+   ],
+   "Wir essen im Garten, weil heute die Sonne scheint."
+  ],
+  [
+   "choice",
+   [
+    "Er glaubt, dass der Kurs am Montag beginnt.",
+    "Er glaubt, das der Kurs am Montag beginnt.",
+    "Er glaubt, dass der Kurs beginnt am Montag."
+   ],
+   "Er glaubt, dass der Kurs am Montag beginnt."
+  ],
+  [
+   "match",
+   [
+    [
+     "Ich trinke viel Wasser,",
+     "weil ich Durst habe."
+    ],
+    [
+     "Ich nehme das Kleid nicht,",
+     "weil es mir nicht passt."
+    ],
+    [
+     "Ich hoffe,",
+     "dass du die Prüfung bestehst."
+    ],
+    [
+     "Sie nimmt einen Regenschirm mit,",
+     "weil es regnet."
+    ],
+    [
+     "Es tut mir leid,",
+     "dass ich zu spät bin."
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Die Lehrerin hat heute keine Zeit, weil sie bis acht ___ . (arbeiten)",
+   "arbeitet"
+  ],
+  [
+   "gap",
+   "Er ist nicht zu Hause, weil er gerade ___ . (einkaufen)",
+   "einkauft"
+  ],
+  [
+   "gap",
+   "Ich trinke einen Kaffee, weil ich nur vier Stunden geschlafen ___ .",
+   "habe"
+  ],
+  [
+   "gap",
+   "Ich gehe jetzt, weil ich noch einkaufen ___ . (müssen)",
+   "muss"
+  ],
+  [
+   "gap",
+   "Es ist schön, ___ du wieder da bist.",
+   "dass"
+  ],
+  [
+   "gap",
+   "Ich glaube, ___ Fahrrad gehört Jonas.",
+   "das"
+  ],
+  [
+   "choice",
+   [
+    "Ich esse nichts, denn ich keinen Hunger habe.",
+    "Ich esse nichts, denn ich habe keinen Hunger.",
+    "Ich esse nichts, denn habe ich keinen Hunger."
+   ],
+   "Ich esse nichts, denn ich habe keinen Hunger."
+  ],
+  [
+   "order",
+   "Ich komme später, weil ich zum Arzt muss"
+  ],
+  [
+   "order",
+   "Ich glaube, dass der Film langweilig ist"
+  ],
+  [
+   "order",
+   "Weil der Kühlschrank leer ist, gehe ich einkaufen"
+  ],
+  [
+   "rewrite",
+   "Ich bin zu spät. Der Bus ist nicht gekommen. → Ich bin zu spät, weil …",
+   "Ich bin zu spät, weil der Bus nicht gekommen ist."
+  ],
+  [
+   "rewrite",
+   "Amina ist krank. Sie geht zum Arzt. → Weil …",
+   "Weil Amina krank ist, geht sie zum Arzt."
+  ],
+  [
+   "rewrite",
+   "Die Miete ist so hoch. → Es ist schade, dass …",
+   "Es ist schade, dass die Miete so hoch ist."
+  ],
+  [
+   "hear",
+   "Eine Stadt ohne Autos? Das finde ich nicht gut. Viele Leute brauchen ihr Auto für die Arbeit.",
+   [
+    "Er ist dafür.",
+    "Es ist ihm egal.",
+    "Er ist dagegen."
+   ],
+   "Er ist dagegen."
+  ],
+  [
+   "choice",
+   [
+    "Ja, da hast du wirklich recht.",
+    "Nein, das finde ich nicht.",
+    "Ja, da bist du wirklich recht."
+   ],
+   "Ja, da hast du wirklich recht."
+  ],
+  [
+   "listen",
+   "Ich bin nicht einverstanden, weil das zu viel kostet.",
+   "Ich bin nicht ___ , weil das zu viel kostet.",
+   "einverstanden"
+  ],
+  [
+   "match",
+   [
+    [
+     "Ich bin dafür.",
+     "Ich bin dagegen."
+    ],
+    [
+     "Das stimmt.",
+     "Das ist falsch."
+    ],
+    [
+     "Das war wunderbar.",
+     "Das war furchtbar."
+    ],
+    [
+     "Das ist normal.",
+     "Das ist komisch."
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Meine Familie ist weit weg. Ich habe oft ___ .",
+   "Heimweh"
+  ],
+  [
+   "hear",
+   "Ich weiß nicht, ob ich morgen arbeiten muss. Ich frage meinen Chef.",
+   [
+    "Sie muss morgen arbeiten.",
+    "Sie hat morgen frei.",
+    "Sie weiß es noch nicht."
+   ],
+   "Sie weiß es noch nicht."
+  ],
+  [
+   "gap",
+   "Ich bin müde, weil ich um vier Uhr ___ bin. (aufstehen)",
+   "aufgestanden"
+  ],
+  [
+   "gap",
+   "Ich glaube, dass die Jacke ___ Bruder gehört. (mein)",
+   "meinem"
+  ],
+  [
+   "choice",
+   [
+    "Sie sagt, dass der Schlüssel auf den Tisch liegt.",
+    "Sie sagt, dass der Schlüssel auf dem Tisch liegt.",
+    "Sie sagt, dass der Schlüssel auf dem Tisch legt."
+   ],
+   "Sie sagt, dass der Schlüssel auf dem Tisch liegt."
+  ],
+  [
+   "rewrite",
+   "Heute komme ich nicht, weil ich keine Zeit habe. → Gestern bin ich nicht gekommen, weil …",
+   "Gestern bin ich nicht gekommen, weil ich keine Zeit hatte."
+  ],
+  [
+   "speak",
+   "Ich hoffe, dass du bald wieder gesund bist."
+  ],
+  [
+   "speak",
+   "Weil es so spät ist, nehme ich ein Taxi."
+  ]
+ ]
+}

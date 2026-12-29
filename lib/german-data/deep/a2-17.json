@@ -1,0 +1,1120 @@
+{
+ "id": "a2-17",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Um zu lernen, damit es klappt: Handy, Internet und Ziele",
+ "dialogue": {
+  "titleDe": "Der Akku ist leer",
+  "lines": [
+   [
+    "Amina",
+    "Hallo Diego! Ich habe dir drei Nachrichten geschickt. Warum antwortest du nicht?"
+   ],
+   [
+    "Diego",
+    "Tut mir leid, mein Akku ist leer. Ich benutze mein Handy den ganzen Tag."
+   ],
+   [
+    "Amina",
+    "Wozu? Zum Chatten?"
+   ],
+   [
+    "Diego",
+    "Nein, zum Lernen! Ich habe drei Apps, um neue Wörter zu üben."
+   ],
+   [
+    "Amina",
+    "Drei? Eine gute App ist genug."
+   ],
+   [
+    "Diego",
+    "Und ich muss online einen Termin beim Amt machen. Aber ich finde das Formular nicht."
+   ],
+   [
+    "Amina",
+    "Ich schicke dir heute Abend den Link, damit du nicht so lange suchen musst."
+   ],
+   [
+    "Diego",
+    "Danke! Muss ich das Formular drucken?"
+   ],
+   [
+    "Amina",
+    "Nein. Du kannst die Datei auf dem Laptop ausfüllen und dann hochladen."
+   ],
+   [
+    "Diego",
+    "Super. Kann ich jetzt kurz dein Handy haben, um meinen Chef anzurufen?"
+   ],
+   [
+    "Amina",
+    "Ja, klar. Aber sprich nicht so lange, damit mein Akku nicht auch leer wird!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Sein Akku war leer.",
+     "Er hatte kein WLAN.",
+     "Er war beim Amt."
+    ],
+    "answer": "Sein Akku war leer."
+   },
+   {
+    "options": [
+     "zum Chatten",
+     "für das Amt",
+     "zum Lernen"
+    ],
+    "answer": "zum Lernen"
+   },
+   {
+    "options": [
+     "Sie füllt das Formular aus.",
+     "Sie schickt einen Link.",
+     "Sie ruft Diegos Chef an."
+    ],
+    "answer": "Sie schickt einen Link."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich lerne Deutsch,",
+      "um",
+      "in Köln",
+      "zu arbeiten."
+     ],
+     [
+      "Oleh spart,",
+      "um",
+      "ein Auto",
+      "zu kaufen."
+     ],
+     [
+      "Sie nutzt das Handy,",
+      "um",
+      "neue Wörter",
+      "zu lernen."
+     ],
+     [
+      "Wir fahren nach Bonn,",
+      "um",
+      "Freunde",
+      "zu besuchen."
+     ]
+    ],
+    "say": [
+     "Ich lerne Deutsch, um in Köln zu arbeiten.",
+     "Oleh spart, um ein Auto zu kaufen.",
+     "Sie nutzt das Handy, um neue Wörter zu lernen.",
+     "Wir fahren nach Bonn, um Freunde zu besuchen."
+    ]
+   },
+   "examples": [
+    "Ich brauche den Laptop, um eine E-Mail zu schreiben.",
+    "Diego kommt heute, um uns zu helfen.",
+    "Sie geht zum Arzt, um ein Rezept zu holen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich rufe an, um zu machen einen Termin.",
+      "Ich rufe an, um einen Termin machen.",
+      "Ich rufe an, um einen Termin zu machen."
+     ],
+     "answer": "Ich rufe an, um einen Termin zu machen."
+    },
+    {
+     "show": "Priya macht einen Kurs, ___ besser Deutsch zu sprechen.",
+     "options": [
+      "für",
+      "um",
+      "zu"
+     ],
+     "answer": "um"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "aufstehen",
+      "aufzustehen",
+      "Ich gehe ins Bett, um morgen früh aufzustehen."
+     ],
+     [
+      "herunterladen",
+      "herunterzuladen",
+      "Ich brauche WLAN, um die App herunterzuladen."
+     ],
+     [
+      "bezahlen",
+      "zu bezahlen",
+      "Er nimmt die Karte, um online zu bezahlen."
+     ],
+     [
+      "sich informieren",
+      "sich zu informieren",
+      "Ich lese die Webseite, um mich zu informieren."
+     ],
+     [
+      "arbeiten können",
+      "arbeiten zu können",
+      "Sie lernt viel, um bald arbeiten zu können."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Er geht in die Stadt, um einzukaufen.",
+    "Wir machen eine Pause, um uns auszuruhen.",
+    "Oleh braucht den Führerschein, um als Fahrer arbeiten zu können."
+   ],
+   "checks": [
+    {
+     "show": "Sie nimmt ein Taxi, um pünktlich ___ . (ankommen)",
+     "options": [
+      "zu ankommen",
+      "anzukommen",
+      "ankommen zu"
+     ],
+     "answer": "anzukommen"
+    },
+    {
+     "show": "Iryna fährt nach Lwiw, um ihre Eltern ___ . (besuchen)",
+     "options": [
+      "zu besuchen",
+      "bezusuchen",
+      "besuchen"
+     ],
+     "answer": "zu besuchen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich fahre Rad. Ich will Geld sparen.",
+      "Ich fahre Rad, um Geld zu sparen."
+     ],
+     [
+      "Er lernt viel. Er will die Prüfung bestehen.",
+      "Er lernt viel, um die Prüfung zu bestehen."
+     ],
+     [
+      "Sie braucht WLAN. Sie will die Datei hochladen.",
+      "Sie braucht WLAN, um die Datei hochzuladen."
+     ],
+     [
+      "Wir sparen. Wir möchten umziehen.",
+      "Wir sparen, um umzuziehen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich gehe in die Bibliothek, um in Ruhe zu lernen.",
+    "Sie macht das Handy aus, um besser zu schlafen.",
+    "Er schreibt einen Blog, um sein Deutsch zu verbessern."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Er geht zur Bank, um er Geld abzuheben.",
+      "Er geht zur Bank, um Geld abheben zu wollen.",
+      "Er geht zur Bank, um Geld abzuheben."
+     ],
+     "answer": "Er geht zur Bank, um Geld abzuheben."
+    },
+    {
+     "show": "Ich lade die App herunter, ___ .",
+     "options": [
+      "um ich lerne Deutsch",
+      "um Deutsch zu lernen",
+      "um zu lernen will"
+     ],
+     "answer": "um Deutsch zu lernen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ich → ich",
+      "Ich nutze die App, um Deutsch zu lernen."
+     ],
+     [
+      "ich → du",
+      "Ich schicke dir den Link, damit du das Formular findest."
+     ],
+     [
+      "wir → die Kinder",
+      "Wir sind leise, damit die Kinder schlafen können."
+     ],
+     [
+      "Sie → der Akku",
+      "Sie macht das WLAN aus, damit der Akku nicht leer wird."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Sprechen Sie bitte langsam, damit ich Sie verstehe.",
+    "Ich schreibe es auf, damit du es nicht vergisst.",
+    "Mach bitte das Licht an, damit wir den Weg sehen."
+   ],
+   "checks": [
+    {
+     "say": "Ich kaufe meiner Tochter ein Tablet, damit sie besser lernen kann.",
+     "options": [
+      "die Frau",
+      "die Frau und ihre Tochter",
+      "die Tochter"
+     ],
+     "answer": "die Tochter"
+    },
+    {
+     "options": [
+      "Ich helfe dir, damit du schnell fertig bist.",
+      "Ich helfe dir, um du schnell fertig zu sein.",
+      "Ich helfe dir, damit du bist schnell fertig."
+     ],
+     "answer": "Ich helfe dir, damit du schnell fertig bist."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich lerne, weil ich bald eine Prüfung habe.",
+      "Ich lerne, um die Prüfung zu bestehen."
+     ],
+     [
+      "Er spart, weil er wenig verdient.",
+      "Er spart, um ein Motorrad zu kaufen."
+     ],
+     [
+      "Sie geht ins Bett, weil sie müde ist.",
+      "Sie geht ins Bett, um morgen fit zu sein."
+     ]
+    ],
+    "say": [
+     "Ich lerne, weil ich bald eine Prüfung habe. Ich lerne, um die Prüfung zu bestehen.",
+     "Er spart, weil er wenig verdient. Er spart, um ein Motorrad zu kaufen.",
+     "Sie geht ins Bett, weil sie müde ist. Sie geht ins Bett, um morgen fit zu sein."
+    ]
+   },
+   "examples": [
+    "Ich lese den Blog, weil er interessant ist.",
+    "Ich lese den Blog, um Deutsch zu üben.",
+    "Sie chattet oft, weil ihre Schwester weit weg wohnt."
+   ],
+   "checks": [
+    {
+     "show": "Ich nehme heute ein Taxi, ___ der Zug ausfällt.",
+     "options": [
+      "um",
+      "damit",
+      "weil"
+     ],
+     "answer": "weil"
+    },
+    {
+     "options": [
+      "Um E-Books zu lesen.",
+      "Um E-Books lesen.",
+      "Weil E-Books zu lesen."
+     ],
+     "answer": "Um E-Books zu lesen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "lernen",
+      "zum Lernen",
+      "Zum Lernen brauche ich Ruhe."
+     ],
+     [
+      "arbeiten",
+      "zum Arbeiten",
+      "Er hat einen Laptop zum Arbeiten."
+     ],
+     [
+      "lesen",
+      "zum Lesen",
+      "Ich brauche eine Brille zum Lesen."
+     ],
+     [
+      "chatten",
+      "zum Chatten",
+      "Zum Chatten nehme ich nur das Handy."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Hast du etwas zum Trinken?",
+    "Zum Kochen habe ich heute keine Zeit.",
+    "Wozu brauchst du den großen Topf? – Zum Kochen."
+   ],
+   "checks": [
+    {
+     "show": "Wozu brauchst du die Kamera? – ___",
+     "options": [
+      "Zu fotografieren.",
+      "Zum Fotografieren.",
+      "Für fotografieren."
+     ],
+     "answer": "Zum Fotografieren."
+    },
+    {
+     "show": "Ich brauche das Auto nur zum ___ .",
+     "options": [
+      "einkaufen",
+      "einzukaufen",
+      "Einkaufen"
+     ],
+     "answer": "Einkaufen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Um Geld zu sparen,",
+      "fahre",
+      "ich mit dem Rad."
+     ],
+     [
+      "Um den Bus nicht zu verpassen,",
+      "stehe",
+      "ich um sechs Uhr auf."
+     ],
+     [
+      "Damit du nichts vergisst,",
+      "schicke",
+      "ich dir eine Nachricht."
+     ],
+     [
+      "Damit das Baby schläft,",
+      "sind",
+      "wir ganz leise."
+     ]
+    ],
+    "say": [
+     "Um Geld zu sparen, fahre ich mit dem Rad.",
+     "Um den Bus nicht zu verpassen, stehe ich um sechs Uhr auf.",
+     "Damit du nichts vergisst, schicke ich dir eine Nachricht.",
+     "Damit das Baby schläft, sind wir ganz leise."
+    ]
+   },
+   "examples": [
+    "Um gesund zu bleiben, macht er viel Sport.",
+    "Um Deutsch zu lernen, höre ich jeden Tag Radio.",
+    "Damit alles klappt, rufe ich dich morgen an."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Um Freunde zu treffen, ich fahre nach Köln.",
+      "Um Freunde zu treffen, fahre ich nach Köln.",
+      "Um Freunde treffen, fahre ich nach Köln."
+     ],
+     "answer": "Um Freunde zu treffen, fahre ich nach Köln."
+    },
+    {
+     "show": "Damit wir mehr Platz haben, ___ das alte Sofa.",
+     "options": [
+      "verkaufen wir",
+      "wir verkaufen",
+      "verkauft wir"
+     ],
+     "answer": "verkaufen wir"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "die App",
+      "herunterladen, installieren, öffnen"
+     ],
+     [
+      "die Datei",
+      "speichern, hochladen, löschen"
+     ],
+     [
+      "das Passwort",
+      "eingeben, ändern"
+     ],
+     [
+      "der Link",
+      "anklicken, schicken"
+     ],
+     [
+      "die Webseite",
+      "öffnen, schließen"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Laden Sie die App herunter und installieren Sie sie.",
+    "Geben Sie bitte Ihr Passwort ein.",
+    "Speichern Sie zuerst die Datei und schließen Sie dann die Seite.",
+    "Zeigen Sie Ihre PIN nie anderen Leuten!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich lade es hoch.",
+      "Ich lösche es.",
+      "Ich lade es herunter."
+     ],
+     "answer": "Ich lade es herunter."
+    },
+    {
+     "show": "Ihre Bank: Ihr Konto ist geschlossen! Schicken Sie uns sofort Ihre PIN.",
+     "options": [
+      "Ich schicke die PIN.",
+      "Ich lösche die Nachricht.",
+      "Ich schicke auch mein Passwort."
+     ],
+     "answer": "Ich lösche die Nachricht."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Termin online machen: So geht es",
+   "de": "1. Öffnen Sie unsere Webseite und klicken Sie „Termine“ an.\n2. Wählen Sie einen Tag. Rote Tage sind voll, grüne Tage sind noch frei.\n3. Schreiben Sie Ihren Namen und Ihre E-Mail-Adresse in das Formular.\n4. Sie bekommen sofort eine E-Mail mit einem Link. Klicken Sie ihn in den nächsten 30 Minuten an, um den Termin zu bestätigen. Sonst ist der Termin wieder weg.\n5. Drucken Sie die E-Mail und bringen Sie sie mit, damit wir Sie schnell finden.\nSie können nicht kommen? Dann löschen Sie den Termin bitte mindestens einen Tag vorher.",
+   "checks": [
+    {
+     "show": "An den roten Tagen gibt es noch freie Termine.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "show": "Nach einer Stunde kann man den Termin nicht mehr bestätigen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    },
+    {
+     "options": [
+      "den Link",
+      "das Formular",
+      "die E-Mail"
+     ],
+     "answer": "die E-Mail"
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Ihr Paket wartet!",
+   "de": "Guten Tag,\nIhr Paket ist da, aber wir können es nicht liefern. Klicken Sie schnell diesen Link an, um Ihre Adresse zu ändern: www.paket-schnell.example\nGeben Sie dort auch Ihre Kontonummer und Ihre PIN ein, damit wir das Paket heute noch bringen können. Sie haben nur zwei Stunden Zeit!\nIhr Paket-Team",
+   "checks": [
+    {
+     "options": [
+      "Sie wollen Olehs Geld.",
+      "Sie wollen ein Paket bringen.",
+      "Sie wollen Olehs neue Adresse."
+     ],
+     "answer": "Sie wollen Olehs Geld."
+    },
+    {
+     "options": [
+      "den Link anklicken",
+      "eine andere PIN schicken",
+      "die Mail löschen"
+     ],
+     "answer": "die Mail löschen"
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Aus der Zeitung: Lernen in der Straßenbahn",
+   "de": "Malik Demir, 31, arbeitet als Verkäufer und lernt seit zwei Jahren Deutsch. Einen Kurs am Abend kann er nicht besuchen, weil er oft bis 20 Uhr arbeiten muss. Deshalb lernt er auf dem Weg zur Arbeit, jeden Tag 40 Minuten in der Straßenbahn. „Früher habe ich da nur geschlafen“, sagt er. Heute nutzt er die Zeit, um neue Wörter zu üben und kurze Texte zu hören. Um nichts zu vergessen, schreibt er jeden Abend drei Sätze in seinen Blog. 600 Leute lesen ihn. „Viele schreiben mir, wenn ich einen Fehler mache“, sagt Malik und lacht. „Das ist sehr nützlich!“",
+   "checks": [
+    {
+     "options": [
+      "Der Kurs ist zu teuer.",
+      "Er muss abends oft arbeiten.",
+      "Er lernt lieber allein."
+     ],
+     "answer": "Er muss abends oft arbeiten."
+    },
+    {
+     "options": [
+      "um Geld zu verdienen",
+      "um Freunde zu finden",
+      "um nichts zu vergessen"
+     ],
+     "answer": "um nichts zu vergessen"
+    },
+    {
+     "options": [
+      "Sie korrigieren seine Fehler.",
+      "Sie lernen mit ihm in der Straßenbahn.",
+      "Sie schreiben einen Blog."
+     ],
+     "answer": "Sie korrigieren seine Fehler."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich lerne Deutsch, für hier zu arbeiten.",
+   "Ich lerne Deutsch, um hier zu arbeiten."
+  ],
+  [
+   "Er kommt, um zu helfen uns.",
+   "Er kommt, um uns zu helfen."
+  ],
+  [
+   "Ich gehe ins Bett, um früh zu aufstehen.",
+   "Ich gehe ins Bett, um früh aufzustehen."
+  ],
+  [
+   "Ich lerne, um ich die Prüfung zu bestehen.",
+   "Ich lerne, um die Prüfung zu bestehen."
+  ],
+  [
+   "Sie spart, um ein Auto kaufen zu wollen.",
+   "Sie spart, um ein Auto zu kaufen."
+  ],
+  [
+   "Ich schicke dir den Link, um du die App zu finden.",
+   "Ich schicke dir den Link, damit du die App findest."
+  ],
+  [
+   "Um Geld zu sparen, ich koche zu Hause.",
+   "Um Geld zu sparen, koche ich zu Hause."
+  ]
+ ],
+ "cloze": {
+  "text": "Liebe Priya,\nich habe jetzt endlich einen Laptop, {0} zu Hause zu lernen. Heute wollte ich online einen Termin beim Amt {1}, aber ich finde das richtige Formular nicht. Kannst du mir den Link schicken, {2} ich nicht so lange suchen muss? Oleh kann mir nicht helfen, {3} er diese Woche jeden Abend arbeitet. Ich brauche auch Hilfe, um die Datei {4}. Hast du am Samstag Zeit? Um dir zu danken, {5} einen Kuchen.\nViele Grüße\nIryna",
+  "gaps": [
+   [
+    [
+     "für",
+     "damit",
+     "um"
+    ],
+    "um"
+   ],
+   [
+    [
+     "machen",
+     "zu machen",
+     "gemacht"
+    ],
+    "machen"
+   ],
+   [
+    [
+     "um",
+     "damit",
+     "weil"
+    ],
+    "damit"
+   ],
+   [
+    [
+     "weil",
+     "damit",
+     "um"
+    ],
+    "weil"
+   ],
+   [
+    [
+     "zu hochladen",
+     "hochladen",
+     "hochzuladen"
+    ],
+    "hochzuladen"
+   ],
+   [
+    [
+     "ich backe",
+     "backe ich",
+     "zu backen"
+    ],
+    "backe ich"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 40,
+  "starts": [
+   [
+    "Karte: „Internet“ – Wozu …?",
+    "Wozu benutzt du das Internet?"
+   ],
+   [
+    "Ich lerne Deutsch, um …",
+    "Ich lerne Deutsch, um eine gute Arbeit zu finden."
+   ],
+   [
+    "Ich brauche mein Handy, um …",
+    "Ich brauche mein Handy, um meine Familie anzurufen."
+   ],
+   [
+    "Ich spreche langsam, damit …",
+    "Ich spreche langsam, damit mein Vater mich gut versteht."
+   ],
+   [
+    "Um gesund zu bleiben, …",
+    "Um gesund zu bleiben, gehe ich oft spazieren."
+   ]
+  ],
+  "model": "Lieber Jonas,\nmein Laptop ist kaputt, aber ich brauche ihn, um eine Bewerbung hochzuladen. Könntest du mir helfen? Ich habe am Samstag ab zehn Uhr Zeit. Antworte mir bitte heute, damit ich planen kann.\nViele Grüße\nPriya"
+ },
+ "words": [
+  [
+   "wozu",
+   "adverb",
+   "Wozu brauchst du das?",
+   "",
+   ""
+  ],
+  [
+   "um … zu",
+   "expression",
+   "Sie ruft an, um einen Tisch zu reservieren.",
+   "",
+   "+ Infinitiv"
+  ],
+  [
+   "damit",
+   "expression",
+   "Ich warte hier, damit du mich findest.",
+   "",
+   "Verb am Ende"
+  ],
+  [
+   "online",
+   "adverb",
+   "Ich kaufe Schuhe nie online.",
+   "",
+   ""
+  ],
+  [
+   "das Netz",
+   "noun",
+   "Im Keller habe ich kein Netz.",
+   "die Netze",
+   ""
+  ],
+  [
+   "das WLAN",
+   "noun",
+   "Gibt es hier WLAN?",
+   "die WLANs",
+   ""
+  ],
+  [
+   "die Webseite",
+   "noun",
+   "Die Webseite ist neu.",
+   "die Webseiten",
+   ""
+  ],
+  [
+   "die Homepage",
+   "noun",
+   "Die Adresse steht auf der Homepage.",
+   "die Homepages",
+   ""
+  ],
+  [
+   "der Link",
+   "noun",
+   "Der Link funktioniert nicht.",
+   "die Links",
+   ""
+  ],
+  [
+   "die App",
+   "noun",
+   "Die App kostet nichts.",
+   "die Apps",
+   ""
+  ],
+  [
+   "die Datei",
+   "noun",
+   "Ich kann die Datei nicht öffnen.",
+   "die Dateien",
+   ""
+  ],
+  [
+   "herunterladen",
+   "verb",
+   "Du kannst das Formular herunterladen.",
+   "",
+   "lädt herunter, hat heruntergeladen"
+  ],
+  [
+   "hochladen",
+   "verb",
+   "Laden Sie hier ein Foto hoch.",
+   "",
+   "lädt hoch, hat hochgeladen"
+  ],
+  [
+   "speichern",
+   "verb",
+   "Hast du den Text gespeichert?",
+   "",
+   "hat gespeichert"
+  ],
+  [
+   "löschen",
+   "verb",
+   "Ich habe die Fotos gelöscht.",
+   "",
+   "hat gelöscht"
+  ],
+  [
+   "installieren",
+   "verb",
+   "Er installiert ein Spiel.",
+   "",
+   "hat installiert"
+  ],
+  [
+   "eingeben",
+   "verb",
+   "Hier müssen Sie die PIN eingeben.",
+   "",
+   "gibt ein, hat eingegeben"
+  ],
+  [
+   "das Passwort",
+   "noun",
+   "Ich habe mein Passwort vergessen.",
+   "die Passwörter",
+   ""
+  ],
+  [
+   "der Laptop",
+   "noun",
+   "Mein Laptop ist langsam.",
+   "die Laptops",
+   ""
+  ],
+  [
+   "das Tablet",
+   "noun",
+   "Das Tablet liegt im Regal.",
+   "die Tablets",
+   ""
+  ],
+  [
+   "der Bildschirm",
+   "noun",
+   "Der Bildschirm ist zu dunkel.",
+   "die Bildschirme",
+   ""
+  ],
+  [
+   "der Akku",
+   "noun",
+   "Der Akku ist nach drei Stunden leer.",
+   "die Akkus",
+   ""
+  ],
+  [
+   "das E-Book",
+   "noun",
+   "E-Books sind oft billiger.",
+   "die E-Books",
+   ""
+  ],
+  [
+   "der Blog",
+   "noun",
+   "Sie schreibt einen Blog mit Rezepten.",
+   "die Blogs",
+   ""
+  ],
+  [
+   "chatten",
+   "verb",
+   "Abends chatte ich mit meiner Schwester.",
+   "",
+   "hat gechattet"
+  ],
+  [
+   "sich informieren",
+   "verb",
+   "Informieren Sie sich bitte auf der Homepage.",
+   "",
+   "hat sich informiert"
+  ],
+  [
+   "aktuell",
+   "adjective",
+   "Der Fahrplan ist nicht mehr aktuell.",
+   "",
+   ""
+  ],
+  [
+   "nützlich",
+   "adjective",
+   "Die App ist sehr nützlich.",
+   "",
+   ""
+  ]
+ ],
+ "also": {
+  "13": [
+   "Sie setzt sich aufs Sofa, um fernzusehen"
+  ],
+  "17": [
+   "Ich schicke dir die Datei, damit du sie dann drucken kannst",
+   "Ich schicke dir die Datei, damit du sie druckst"
+  ],
+  "27": [
+   "meines"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Heute will ich nicht arbeiten. Ich nehme das Tablet mit, um im Zug ein E-Book zu lesen.",
+   [
+    "zum Arbeiten",
+    "zum Lesen",
+    "zum Chatten"
+   ],
+   "zum Lesen"
+  ],
+  [
+   "choice",
+   [
+    "Er geht zur Post, um ein Paket zu abholen.",
+    "Er geht zur Post, um abzuholen ein Paket.",
+    "Er geht zur Post, um ein Paket abzuholen."
+   ],
+   "Er geht zur Post, um ein Paket abzuholen."
+  ],
+  [
+   "match",
+   [
+    [
+     "Ich brauche WLAN,",
+     "um einen Film herunterzuladen."
+    ],
+    [
+     "Wir gehen zum Markt,",
+     "um Obst zu kaufen."
+    ],
+    [
+     "Er macht das Fenster auf,",
+     "damit frische Luft ins Zimmer kommt."
+    ],
+    [
+     "Sie fährt zum Flughafen,",
+     "um ihre Mutter abzuholen."
+    ],
+    [
+     "Ich gebe dir meine Nummer,",
+     "damit du mich anrufen kannst."
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Ich gehe jetzt, um pünktlich ___ . (sein)",
+   "zu sein"
+  ],
+  [
+   "gap",
+   "Sie nutzt das Internet, um eine Wohnung ___ . (finden)",
+   "zu finden"
+  ],
+  [
+   "gap",
+   "Er ruft in der Praxis an, um den Termin ___ . (absagen)",
+   "abzusagen"
+  ],
+  [
+   "gap",
+   "Ich habe die App installiert, um Fahrkarten online ___ . (kaufen)",
+   "zu kaufen"
+  ],
+  [
+   "gap",
+   "Sie gehen in den Laden, um ein altes Handy ___ . (verkaufen)",
+   "zu verkaufen"
+  ],
+  [
+   "listen",
+   "Ich brauche den Link, um das Formular herunterzuladen.",
+   "Ich brauche den Link, um das Formular ___ .",
+   "herunterzuladen"
+  ],
+  [
+   "gap",
+   "Priya lernt jeden Tag, um bald in einem Büro ___ . (arbeiten können)",
+   "arbeiten zu können"
+  ],
+  [
+   "choice",
+   [
+    "Wir gehen in den Park, um uns auszuruhen.",
+    "Wir gehen in den Park, um sich auszuruhen.",
+    "Wir gehen in den Park, um uns zu ausruhen."
+   ],
+   "Wir gehen in den Park, um uns auszuruhen."
+  ],
+  [
+   "rewrite",
+   "Er nimmt den Laptop mit. Er will im Café arbeiten. → Er nimmt den Laptop mit, um …",
+   "Er nimmt den Laptop mit, um im Café zu arbeiten."
+  ],
+  [
+   "rewrite",
+   "Sie setzt sich auf das Sofa. Sie will fernsehen. → Sie setzt sich auf das Sofa, um …",
+   "Sie setzt sich auf das Sofa, um fernzusehen."
+  ],
+  [
+   "gap",
+   "Ich spreche lauter, ___ Sie mich hören.",
+   "damit"
+  ],
+  [
+   "gap",
+   "Ich komme heute früher, ___ mit dir zu sprechen.",
+   "um"
+  ],
+  [
+   "choice",
+   [
+    "Ich schreibe dir die Adresse auf, um du den Weg zu finden.",
+    "Ich schreibe dir die Adresse auf, damit du den Weg findest.",
+    "Ich schreibe dir die Adresse auf, damit du findest den Weg."
+   ],
+   "Ich schreibe dir die Adresse auf, damit du den Weg findest."
+  ],
+  [
+   "rewrite",
+   "Ich schicke dir die Datei. Du kannst sie dann drucken. → Ich schicke dir die Datei, damit …",
+   "Ich schicke dir die Datei, damit du sie drucken kannst."
+  ],
+  [
+   "hear",
+   "Heute fahre ich nicht mit dem Auto. Ich nehme das Rad, weil das Auto in der Werkstatt ist.",
+   [
+    "Er will Sport machen.",
+    "Sein Auto ist kaputt.",
+    "Er will Geld sparen."
+   ],
+   "Sein Auto ist kaputt."
+  ],
+  [
+   "choice",
+   [
+    "Er lernt Deutsch, weil seine Frau hier wohnt.",
+    "Er lernt Deutsch, um seine Frau hier wohnt.",
+    "Er lernt Deutsch, damit seine Frau hier wohnen."
+   ],
+   "Er lernt Deutsch, weil seine Frau hier wohnt."
+  ],
+  [
+   "order",
+   "Er spart Geld, um eine Reise zu machen"
+  ],
+  [
+   "order",
+   "Wir helfen dir, damit du schneller fertig bist"
+  ],
+  [
+   "order",
+   "Um Strom zu sparen, mache ich das Licht aus"
+  ],
+  [
+   "choice",
+   [
+    "Um Deutsch zu üben, ich chatte mit Freunden.",
+    "Um Deutsch üben, chatte ich mit Freunden.",
+    "Um Deutsch zu üben, chatte ich mit Freunden."
+   ],
+   "Um Deutsch zu üben, chatte ich mit Freunden."
+  ],
+  [
+   "gap",
+   "Der Kugelschreiber ist kaputt. Hast du etwas anderes ___ ? (schreiben)",
+   "zum Schreiben"
+  ],
+  [
+   "gap",
+   "Mein ___ ist leer. Hast du ein Kabel für mein Handy?",
+   "Akku"
+  ],
+  [
+   "hear",
+   "Hallo Iryna, hier ist Oleh. Mein Laptop geht nicht. Kannst du mir bitte das Formular drucken? Ich brauche es morgen um neun, um es beim Amt abzugeben.",
+   [
+    "das Formular drucken",
+    "das Formular abgeben",
+    "den Laptop reparieren"
+   ],
+   "das Formular drucken"
+  ],
+  [
+   "gap",
+   "Ist das dein Tablet? – Nein, ___ ist schwarz. (mein)",
+   "meins"
+  ],
+  [
+   "order",
+   "Ich weiß nicht, ob der Link richtig ist"
+  ],
+  [
+   "gap",
+   "Wenn du das Passwort vergisst, ___ du hier Hilfe. (bekommen)",
+   "bekommst"
+  ],
+  [
+   "gap",
+   "Dieser Laptop ist viel ___ als mein alter. (schnell)",
+   "schneller"
+  ],
+  [
+   "speak",
+   "Ich brauche das Internet, um Arbeit zu suchen."
+  ],
+  [
+   "speak",
+   "Ich rufe dich an, damit du den Termin nicht vergisst."
+  ]
+ ]
+}

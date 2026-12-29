@@ -1,0 +1,1139 @@
+{
+ "id": "a2-04",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Wo steht es? Wohin stellst du es? Wechselpräpositionen",
+ "dialogue": {
+  "titleDe": "Das neue Regal",
+  "lines": [
+   [
+    "Priya",
+    "Endlich, das Regal ist fertig! Wohin stellen wir es?"
+   ],
+   [
+    "Arjun",
+    "An die Wand, zwischen das Fenster und die Tür."
+   ],
+   [
+    "Priya",
+    "Gut. Und der Fernseher? Er steht noch auf dem Boden."
+   ],
+   [
+    "Arjun",
+    "Wir stellen ihn neben das Regal."
+   ],
+   [
+    "Priya",
+    "Das Poster hängen wir über das Sofa, ja?"
+   ],
+   [
+    "Arjun",
+    "Ja, gern. Hast du mein Handy gesehen? Es hat auf dem Tisch gelegen."
+   ],
+   [
+    "Priya",
+    "Ich habe es in die Schublade gelegt."
+   ],
+   [
+    "Arjun",
+    "In der Schublade liegen nur Stifte."
+   ],
+   [
+    "Priya",
+    "Dann liegt es vielleicht unter dem Kissen."
+   ],
+   [
+    "Arjun",
+    "Nein … Ah, hier! Es steckt im Sessel."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "zwischen das Fenster und die Tür",
+     "über das Sofa",
+     "in die Schublade"
+    ],
+    "answer": "zwischen das Fenster und die Tür"
+   },
+   {
+    "options": [
+     "neben dem Regal",
+     "auf dem Tisch",
+     "auf dem Boden"
+    ],
+    "answer": "auf dem Boden"
+   },
+   {
+    "options": [
+     "in der Schublade",
+     "im Sessel",
+     "unter dem Kissen"
+    ],
+    "answer": "im Sessel"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "in",
+      "in der Tasche",
+      ""
+     ],
+     [
+      "an",
+      "an der Tür",
+      ""
+     ],
+     [
+      "auf",
+      "auf dem Tisch",
+      ""
+     ],
+     [
+      "unter",
+      "unter dem Bett",
+      ""
+     ],
+     [
+      "über",
+      "über dem Sofa",
+      ""
+     ],
+     [
+      "vor",
+      "vor dem Fernseher",
+      ""
+     ],
+     [
+      "hinter",
+      "hinter dem Schrank",
+      ""
+     ],
+     [
+      "neben",
+      "neben dem Herd",
+      ""
+     ],
+     [
+      "zwischen",
+      "zwischen den Stühlen",
+      ""
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Die Katze läuft unter das Sofa.",
+    "Die Katze schläft unter dem Sofa.",
+    "Ich hänge die Uhr über die Tür.",
+    "Vor dem Haus steht ein Wagen."
+   ],
+   "checks": [
+    {
+     "show": "Ich lege das Handy auf den Tisch.",
+     "options": [
+      "Wohin?",
+      "Wo?",
+      "Woher?"
+     ],
+     "answer": "Wohin?"
+    },
+    {
+     "show": "Dein Handy liegt unter ___ Zeitung.",
+     "options": [
+      "die",
+      "der",
+      "dem"
+     ],
+     "answer": "der"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Schrank",
+      "in den Schrank",
+      "im Schrank"
+     ],
+     [
+      "die Tasche",
+      "in die Tasche",
+      "in der Tasche"
+     ],
+     [
+      "das Regal",
+      "ins Regal",
+      "im Regal"
+     ],
+     [
+      "die Schränke",
+      "in die Schränke",
+      "in den Schränken"
+     ],
+     [
+      "der Tisch",
+      "auf den Tisch",
+      "auf dem Tisch"
+     ],
+     [
+      "die Decke",
+      "auf die Decke",
+      "auf der Decke"
+     ],
+     [
+      "das Sofa",
+      "auf das Sofa",
+      "auf dem Sofa"
+     ],
+     [
+      "die Stühle",
+      "auf die Stühle",
+      "auf den Stühlen"
+     ]
+    ],
+    "say": [
+     "in den Schrank, im Schrank",
+     "in die Tasche, in der Tasche",
+     "ins Regal, im Regal",
+     "in die Schränke, in den Schränken",
+     "auf den Tisch, auf dem Tisch",
+     "auf die Decke, auf der Decke",
+     "auf das Sofa, auf dem Sofa",
+     "auf die Stühle, auf den Stühlen"
+    ]
+   },
+   "examples": [
+    "Leg bitte die Zeitung auf den Sessel!",
+    "Im Kühlschrank ist keine Milch.",
+    "Ich habe das Geld in meine Tasche gesteckt.",
+    "In den Schubladen liegen Handtücher."
+   ],
+   "checks": [
+    {
+     "show": "Stell die Milch bitte ___ Kühlschrank!",
+     "options": [
+      "im",
+      "in der",
+      "in den"
+     ],
+     "answer": "in den"
+    },
+    {
+     "show": "Die Bücher stehen ___ Regalen.",
+     "options": [
+      "in den",
+      "in die",
+      "im"
+     ],
+     "answer": "in den"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "stellen, stehen",
+      "Ich stelle das Glas auf den Tisch.",
+      "Das Glas steht auf dem Tisch."
+     ],
+     [
+      "legen, liegen",
+      "Ich lege den Stift auf das Buch.",
+      "Der Stift liegt auf dem Buch."
+     ],
+     [
+      "setzen, sitzen",
+      "Ich setze das Kind auf den Stuhl.",
+      "Das Kind sitzt auf dem Stuhl."
+     ]
+    ],
+    "say": [
+     "Ich stelle das Glas auf den Tisch. Das Glas steht auf dem Tisch.",
+     "Ich lege den Stift auf das Buch. Der Stift liegt auf dem Buch.",
+     "Ich setze das Kind auf den Stuhl. Das Kind sitzt auf dem Stuhl."
+    ]
+   },
+   "examples": [
+    "Stell den Topf bitte auf den Herd!",
+    "Die Teller stehen schon auf dem Tisch.",
+    "Das Messer liegt neben der Gabel.",
+    "Wir sitzen im Kino in der dritten Reihe."
+   ],
+   "checks": [
+    {
+     "show": "Die Flasche ___ auf dem Boden.",
+     "options": [
+      "stellt",
+      "steht",
+      "legt"
+     ],
+     "answer": "steht"
+    },
+    {
+     "show": "Ich ___ die Zeitung auf das Sofa.",
+     "options": [
+      "lege",
+      "liege",
+      "sitze"
+     ],
+     "answer": "lege"
+    },
+    {
+     "say": "Die Briefe liegen auf dem Tisch.",
+     "options": [
+      "legen",
+      "leben",
+      "liegen"
+     ],
+     "answer": "liegen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "stellen – stehen",
+      "hat gestellt",
+      "hat gestanden"
+     ],
+     [
+      "legen – liegen",
+      "hat gelegt",
+      "hat gelegen"
+     ],
+     [
+      "setzen – sitzen",
+      "hat gesetzt",
+      "hat gesessen"
+     ],
+     [
+      "hängen – hängen",
+      "hat gehängt",
+      "hat gehangen"
+     ],
+     [
+      "stecken – stecken",
+      "hat gesteckt",
+      "hat gesteckt"
+     ]
+    ],
+    "say": [
+     "hat gestellt, hat gestanden",
+     "hat gelegt, hat gelegen",
+     "hat gesetzt, hat gesessen",
+     "hat gehängt, hat gehangen",
+     "hat gesteckt"
+    ]
+   },
+   "examples": [
+    "Wo hat der Schlüssel gesteckt?",
+    "Wer hat meine Jacke hinter die Tür gehängt?",
+    "Das Handtuch hat im Bad gehangen.",
+    "Wir haben zwei Stunden im Park gesessen."
+   ],
+   "checks": [
+    {
+     "show": "Oleh hat die Lampe an die Decke ___ .",
+     "options": [
+      "gehangen",
+      "gehängen",
+      "gehängt"
+     ],
+     "answer": "gehängt"
+    },
+    {
+     "show": "Mein Buch hat lange unter dem Bett ___ .",
+     "options": [
+      "gelegen",
+      "gelegt",
+      "geliegt"
+     ],
+     "answer": "gelegen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich gehe in den Park.",
+      "Ich jogge im Park."
+     ],
+     [
+      "Oleh fährt in die Stadt.",
+      "Oleh arbeitet in der Stadt."
+     ],
+     [
+      "Sofia läuft ins Zimmer.",
+      "Sofia tanzt im Zimmer."
+     ],
+     [
+      "Wir gehen auf den Markt.",
+      "Wir kaufen auf dem Markt ein."
+     ]
+    ],
+    "say": [
+     "Ich gehe in den Park. Ich jogge im Park.",
+     "Oleh fährt in die Stadt. Oleh arbeitet in der Stadt.",
+     "Sofia läuft ins Zimmer. Sofia tanzt im Zimmer.",
+     "Wir gehen auf den Markt. Wir kaufen auf dem Markt ein."
+    ]
+   },
+   "examples": [
+    "Wir gehen am Abend oft in der Stadt spazieren.",
+    "Im Sommer fahren wir ans Meer.",
+    "Sofia geht um acht ins Bett.",
+    "Ich habe auf dem Markt Tomaten gekauft."
+   ],
+   "checks": [
+    {
+     "show": "Frau Berger schwimmt jeden Montag eine Stunde ___ .",
+     "options": [
+      "ins Schwimmbad",
+      "im Schwimmbad",
+      "in das Schwimmbad"
+     ],
+     "answer": "im Schwimmbad"
+    },
+    {
+     "show": "Um acht kommt die Chefin ___ .",
+     "options": [
+      "ins Büro",
+      "im Büro",
+      "am Büro"
+     ],
+     "answer": "ins Büro"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "im Winter",
+      "Im Winter ist es früh dunkel."
+     ],
+     [
+      "am Abend",
+      "Am Abend liest er im Bett."
+     ],
+     [
+      "vor einer Woche",
+      "Vor einer Woche war ich in Bonn."
+     ],
+     [
+      "zwischen dem 3. und dem 7. Mai",
+      "Zwischen dem 3. und dem 7. Mai bin ich nicht da."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "In der Nacht ist es hier sehr ruhig.",
+    "Vor einem Monat haben wir den Teppich gekauft.",
+    "Am Abend sitzen wir oft drinnen.",
+    "Wir warten schon lange auf den Bus."
+   ],
+   "checks": [
+    {
+     "show": "Vor ___ Woche war das Regal noch leer.",
+     "options": [
+      "eine",
+      "einem",
+      "einer"
+     ],
+     "answer": "einer"
+    },
+    {
+     "show": "Ich warte seit einer Stunde auf ___ Zug.",
+     "options": [
+      "den",
+      "dem",
+      "der"
+     ],
+     "answer": "den"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "oben",
+      "nach oben",
+      ""
+     ],
+     [
+      "unten",
+      "nach unten",
+      ""
+     ],
+     [
+      "vorn",
+      "nach vorn",
+      ""
+     ],
+     [
+      "hinten",
+      "nach hinten",
+      ""
+     ],
+     [
+      "drinnen",
+      "nach drinnen",
+      ""
+     ],
+     [
+      "draußen",
+      "nach draußen",
+      ""
+     ],
+     [
+      "drüben",
+      "nach drüben",
+      ""
+     ]
+    ],
+    "say": [
+     "oben, nach oben",
+     "unten, nach unten",
+     "vorn, nach vorn",
+     "hinten, nach hinten",
+     "drinnen, nach drinnen",
+     "draußen, nach draußen",
+     "drüben, nach drüben"
+    ]
+   },
+   "examples": [
+    "Hinten im Zimmer steht ein Sessel.",
+    "Drüben ist noch ein Platz frei.",
+    "Ist das WC oben oder unten?",
+    "Komm nach drinnen, es regnet!"
+   ],
+   "checks": [
+    {
+     "show": "Es regnet. Wir essen heute ___ .",
+     "options": [
+      "drinnen",
+      "draußen",
+      "nach drinnen"
+     ],
+     "answer": "drinnen"
+    },
+    {
+     "options": [
+      "Komm bitte unten!",
+      "Komm bitte nach unten!",
+      "Komm bitte unter!"
+     ],
+     "answer": "Komm bitte nach unten!"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Eine Woche in Lenas Wohnung",
+   "de": "Liebe Amina,\nvielen Dank für deine Hilfe! Hier sind alle Informationen:\nDer Schlüssel für den Briefkasten hängt neben der Tür. Leg die Post bitte auf den Tisch in der Küche. Die Katze schläft meistens auf dem Sessel im Wohnzimmer. Ihr Essen steht unten im Schrank, links neben dem Herd. Stell ihr bitte jeden Tag auch Wasser auf den Boden.\nDie Pflanzen auf dem Balkon brauchen täglich Wasser. Kaffee und Tassen findest du oben im Regal.\nBis Sonntag!\nLena",
+   "checks": [
+    {
+     "options": [
+      "in den Briefkasten",
+      "auf den Küchentisch",
+      "neben die Tür"
+     ],
+     "answer": "auf den Küchentisch"
+    },
+    {
+     "options": [
+      "auf dem Boden",
+      "oben im Regal",
+      "im Schrank neben dem Herd"
+     ],
+     "answer": "im Schrank neben dem Herd"
+    },
+    {
+     "show": "Die Pflanzen brauchen nur einmal in der Woche Wasser.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  },
+  {
+   "kind": "chat",
+   "titleDe": "Wo ist die Tasche?",
+   "de": "Iryna: Oleh, wo ist Sofias Tasche? Sie liegt nicht unter ihrem Bett.\nOleh: Ich habe sie gestern hinter die Tür gestellt.\nIryna: Dort steht nur dein Koffer.\nOleh: Dann ist sie vielleicht im Auto. Sofia hat hinten gesessen.\nIryna: Ich war gerade draußen. Im Auto liegt nur deine Jacke.\nOleh: Moment! Heute Morgen hat Sofia auf dem Balkon gemalt.\nIryna: Ja, da ist sie! Sie steht zwischen den Pflanzen.\nOleh: Sehr gut. Steck ihr bitte noch einen Apfel in die Tasche!\nIryna: Schon gemacht.",
+   "checks": [
+    {
+     "options": [
+      "auf dem Balkon",
+      "hinter der Tür",
+      "im Auto"
+     ],
+     "answer": "auf dem Balkon"
+    },
+    {
+     "options": [
+      "eine Jacke",
+      "eine Pflanze",
+      "ein Koffer"
+     ],
+     "answer": "ein Koffer"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich lege das Buch auf dem Tisch.",
+   "Ich lege das Buch auf den Tisch."
+  ],
+  [
+   "Die Lampe steht neben das Bett.",
+   "Die Lampe steht neben dem Bett."
+  ],
+  [
+   "Ich stehe die Flasche in den Kühlschrank.",
+   "Ich stelle die Flasche in den Kühlschrank."
+  ],
+  [
+   "Der Hund hat unter dem Tisch gelegt.",
+   "Der Hund hat unter dem Tisch gelegen."
+  ],
+  [
+   "Ich bin müde. Ich gehe in Bett.",
+   "Ich bin müde. Ich gehe ins Bett."
+  ],
+  [
+   "Vor einen Monat war ich in Berlin.",
+   "Vor einem Monat war ich in Berlin."
+  ],
+  [
+   "Ich gehe oben.",
+   "Ich gehe nach oben."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo Jonas,\nunser Wohnzimmer ist fertig! Das Sofa steht jetzt an {0} Wand. Das Regal haben wir zwischen {1} Fenster und die Tür gestellt. Priya hat ein Poster über das Sofa {2}. Meine Bücher {3} leider noch auf dem Boden. Am Abend sitzen wir oft auf {4} Balkon. Komm doch am Samstag! Dein Rad kannst du in {5} Garten stellen.\nViele Grüße\nArjun",
+  "gaps": [
+   [
+    [
+     "die",
+     "den",
+     "der"
+    ],
+    "der"
+   ],
+   [
+    [
+     "dem",
+     "das",
+     "der"
+    ],
+    "das"
+   ],
+   [
+    [
+     "gehängt",
+     "gehangen",
+     "gehängen"
+    ],
+    "gehängt"
+   ],
+   [
+    [
+     "legen",
+     "stellen",
+     "liegen"
+    ],
+    "liegen"
+   ],
+   [
+    [
+     "den",
+     "dem",
+     "der"
+    ],
+    "dem"
+   ],
+   [
+    [
+     "dem",
+     "der",
+     "den"
+    ],
+    "den"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 40,
+  "starts": [
+   [
+    "Auf dem Foto sehe ich …",
+    "Auf dem Foto sehe ich eine Küche."
+   ],
+   [
+    "In der Mitte …",
+    "In der Mitte steht ein Tisch."
+   ],
+   [
+    "An der Wand …",
+    "An der Wand hängt eine Uhr."
+   ],
+   [
+    "Vorn links …",
+    "Vorn links sitzt eine Frau auf einem Stuhl."
+   ],
+   [
+    "Mein Handy …",
+    "Mein Handy liegt neben dem Bett."
+   ]
+  ],
+  "model": "Lieber Diego,\nder Schlüssel ist bei meiner Nachbarin im ersten Stock. Handtücher liegen im Bad im Schrank. Der Kaffee steht in der Küche oben im Regal. Stell das Geschirr am Sonntag bitte in die Spülmaschine!\nViel Spaß!\nJonas"
+ },
+ "words": [
+  [
+   "hängen",
+   "verb",
+   "Deine Jacke hängt hinter der Tür.",
+   "",
+   "hat gehängt (Wohin?), hat gehangen (Wo?)"
+  ],
+  [
+   "die Tasse",
+   "noun",
+   "Möchtest du eine Tasse Tee?",
+   "die Tassen",
+   ""
+  ],
+  [
+   "der Teller",
+   "noun",
+   "Die Teller sind noch schmutzig.",
+   "die Teller",
+   ""
+  ],
+  [
+   "das Messer",
+   "noun",
+   "Vorsicht, das Messer ist neu!",
+   "die Messer",
+   ""
+  ],
+  [
+   "die Gabel",
+   "noun",
+   "Eine Gabel fehlt noch.",
+   "die Gabeln",
+   ""
+  ],
+  [
+   "der Löffel",
+   "noun",
+   "Ich brauche einen Löffel für den Kaffee.",
+   "die Löffel",
+   ""
+  ],
+  [
+   "der Topf",
+   "noun",
+   "Der Reis ist noch im Topf.",
+   "die Töpfe",
+   ""
+  ],
+  [
+   "das Handtuch",
+   "noun",
+   "Bring bitte ein Handtuch mit!",
+   "die Handtücher",
+   ""
+  ],
+  [
+   "die Seife",
+   "noun",
+   "Die Seife riecht gut.",
+   "die Seifen",
+   ""
+  ],
+  [
+   "der Fernseher",
+   "noun",
+   "Mach bitte den Fernseher aus!",
+   "die Fernseher",
+   ""
+  ],
+  [
+   "das Poster",
+   "noun",
+   "Das Poster habe ich in Berlin gekauft.",
+   "die Poster",
+   ""
+  ],
+  [
+   "das Plakat",
+   "noun",
+   "Das Plakat hängt an der Haltestelle.",
+   "die Plakate",
+   ""
+  ],
+  [
+   "das Gerät",
+   "noun",
+   "Dieses Gerät ist kaputt.",
+   "die Geräte",
+   ""
+  ],
+  [
+   "die Reihe",
+   "noun",
+   "Sind in dieser Reihe noch Plätze frei?",
+   "die Reihen",
+   ""
+  ],
+  [
+   "drinnen",
+   "adverb",
+   "Drinnen ist es warm.",
+   "",
+   ""
+  ],
+  [
+   "drüben",
+   "adverb",
+   "Die Haltestelle ist dort drüben.",
+   "",
+   ""
+  ],
+  [
+   "leer",
+   "adjective",
+   "Der Kühlschrank ist leer.",
+   "",
+   ""
+  ],
+  [
+   "voll",
+   "adjective",
+   "Der Bus ist heute sehr voll.",
+   "",
+   ""
+  ],
+  [
+   "rund",
+   "adjective",
+   "Unser Tisch ist rund.",
+   "",
+   ""
+  ],
+  [
+   "bequem",
+   "adjective",
+   "Das Sofa ist sehr bequem.",
+   "",
+   ""
+  ],
+  [
+   "der Stift",
+   "noun",
+   "Hast du einen Stift für mich?",
+   "die Stifte",
+   ""
+  ],
+  [
+   "die Wand",
+   "noun",
+   "Die Wand ist weiß.",
+   "die Wände",
+   ""
+  ],
+  [
+   "der Boden",
+   "noun",
+   "Ich putze heute den Boden.",
+   "die Böden",
+   ""
+  ],
+  [
+   "die Decke",
+   "noun",
+   "Mir ist kalt. Hast du eine Decke?",
+   "die Decken",
+   ""
+  ],
+  [
+   "das Regal",
+   "noun",
+   "Das Regal ist zwei Meter hoch.",
+   "die Regale",
+   ""
+  ],
+  [
+   "der Teppich",
+   "noun",
+   "Unter dem Tisch liegt ein Teppich.",
+   "die Teppiche",
+   ""
+  ],
+  [
+   "der Sessel",
+   "noun",
+   "Mein Opa schläft oft im Sessel.",
+   "die Sessel",
+   ""
+  ],
+  [
+   "das Kissen",
+   "noun",
+   "Ich schlafe ohne Kissen.",
+   "die Kissen",
+   ""
+  ],
+  [
+   "die Schublade",
+   "noun",
+   "Die Schublade ist voll.",
+   "die Schubladen",
+   ""
+  ],
+  [
+   "stecken",
+   "verb",
+   "Steck die Karte bitte in den Automaten!",
+   "",
+   "hat gesteckt"
+  ]
+ ],
+ "also": {
+  "16": [
+   "Die Kinder haben auf den Boden ihre Stifte gelegt"
+  ],
+  "18": [
+   "Ich habe die Lampe neben das Bett gestellt",
+   "Ich stelle sie neben das Bett"
+  ],
+  "19": [
+   "Jetzt hängt es an der Wand"
+  ],
+  "20": [
+   "Gestern habe ich es in den Schrank gestellt"
+  ]
+ },
+ "practice": [
+  [
+   "choice",
+   [
+    "Der Stuhl steht vor dem Fenster.",
+    "Ich stelle den Stuhl vor das Fenster.",
+    "Ich sitze vor dem Fenster."
+   ],
+   "Ich stelle den Stuhl vor das Fenster."
+  ],
+  [
+   "choice",
+   [
+    "Die Tassen stehen in den Schrank.",
+    "Die Tassen stellen im Schrank.",
+    "Die Tassen stehen im Schrank."
+   ],
+   "Die Tassen stehen im Schrank."
+  ],
+  [
+   "match",
+   [
+    [
+     "stehen",
+     "hat gestanden"
+    ],
+    [
+     "stellen",
+     "hat gestellt"
+    ],
+    [
+     "liegen",
+     "hat gelegen"
+    ],
+    [
+     "legen",
+     "hat gelegt"
+    ],
+    [
+     "sitzen",
+     "hat gesessen"
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Leg das Messer bitte neben ___ Löffel! (der)",
+   "den"
+  ],
+  [
+   "gap",
+   "Der Löffel liegt neben ___ Gabel. (die)",
+   "der"
+  ],
+  [
+   "gap",
+   "Die Seife liegt auf ___ Boden. (der)",
+   "dem"
+  ],
+  [
+   "gap",
+   "Stell das Wasser bitte auf ___ Herd! (der)",
+   "den"
+  ],
+  [
+   "gap",
+   "Zwischen ___ Kissen steckt ein Stift. (die)",
+   "den"
+  ],
+  [
+   "gap",
+   "Ich habe den Brief in ___ Tasche gesteckt. (mein)",
+   "meine"
+  ],
+  [
+   "gap",
+   "Das Plakat ___ an der Tür. (hängen)",
+   "hängt"
+  ],
+  [
+   "choice",
+   [
+    "Ich habe den Fernseher auf dem Schrank gestellt.",
+    "Ich habe den Fernseher auf den Schrank gestellt.",
+    "Ich habe den Fernseher auf den Schrank gestanden."
+   ],
+   "Ich habe den Fernseher auf den Schrank gestellt."
+  ],
+  [
+   "hear",
+   "Wir gehen in den Garten.",
+   [
+    "in den Garten",
+    "in dem Garten",
+    "in die Gärten"
+   ],
+   "in den Garten"
+  ],
+  [
+   "listen",
+   "Der Koffer steht oben auf dem Schrank.",
+   "Der Koffer steht oben auf ___ Schrank.",
+   "dem"
+  ],
+  [
+   "hear",
+   "Wo ist meine Brille? Auf dem Tisch ist sie nicht, und neben dem Bett auch nicht. Ah, sie liegt unter der Zeitung!",
+   [
+    "auf dem Tisch",
+    "neben dem Bett",
+    "unter der Zeitung"
+   ],
+   "unter der Zeitung"
+  ],
+  [
+   "hear",
+   "Stell die Teller bitte nicht ins Regal, sondern in den Schrank. Und der Topf kommt unter den Herd.",
+   [
+    "ins Regal",
+    "in den Schrank",
+    "unter den Herd"
+   ],
+   "in den Schrank"
+  ],
+  [
+   "order",
+   "Die Kinder haben ihre Stifte auf den Boden gelegt"
+  ],
+  [
+   "order",
+   "Wohin hast du meine Brille gelegt"
+  ],
+  [
+   "rewrite",
+   "Die Lampe steht neben dem Bett. (stellen) → Ich …",
+   "Ich stelle die Lampe neben das Bett."
+  ],
+  [
+   "rewrite",
+   "Ich hänge das Bild an die Wand. → Jetzt …",
+   "Jetzt hängt das Bild an der Wand."
+  ],
+  [
+   "rewrite",
+   "Ich stelle das Geschirr in den Schrank. → Gestern …",
+   "Gestern habe ich das Geschirr in den Schrank gestellt."
+  ],
+  [
+   "choice",
+   [
+    "Mein Nachbar arbeitet gern im Garten.",
+    "Mein Nachbar arbeitet gern in den Garten.",
+    "Mein Nachbar arbeitet gern ins Garten."
+   ],
+   "Mein Nachbar arbeitet gern im Garten."
+  ],
+  [
+   "gap",
+   "Im Juli fahren wir ___ Meer. (an + das)",
+   "ans"
+  ],
+  [
+   "gap",
+   "Wir haben den Sessel vor ___ Jahr gekauft. (ein)",
+   "einem"
+  ],
+  [
+   "gap",
+   "Die Flasche ist nicht voll. Sie ist ___ .",
+   "leer"
+  ],
+  [
+   "gap",
+   "Ich bringe ___ Nachbarin die Post. (mein)",
+   "meiner"
+  ],
+  [
+   "choice",
+   [
+    "Der Sessel gefällt mich.",
+    "Ich gefalle den Sessel.",
+    "Der Sessel gefällt mir."
+   ],
+   "Der Sessel gefällt mir."
+  ],
+  [
+   "gap",
+   "Kommst du gerade ___ Zahnarzt? (von + dem)",
+   "vom"
+  ],
+  [
+   "gap",
+   "Gestern ___ wir an den See gefahren. (haben oder sein)",
+   "sind"
+  ],
+  [
+   "speak",
+   "Stell die Tassen bitte in den Schrank!"
+  ],
+  [
+   "speak",
+   "Der Schlüssel liegt in der Schublade."
+  ]
+ ]
+}

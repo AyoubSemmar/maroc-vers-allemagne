@@ -1,0 +1,620 @@
+{
+ "title": "Ailem — Meine Familie",
+ "intro": "Kursta, işte ve vize görüşmesinde size ailenizi sorarlar. Cevap vermek için benim, senin, onun gibi kelimeler gerekir. Almancada bu kelimeler hem sahibe göre hem de arkasından gelen kelimeye göre değişir. Bu ders bu iki değişikliği sırayla ele alıyor.",
+ "goals": [
+  "ailenizdeki kişileri adlandırmak",
+  "bir kardeşin, çocuğun ya da çantanın kime ait olduğunu söylemek: **mein, dein, sein, ihr, unser, euer, Ihr**",
+  "sahibine bakarak **sein** veya **ihr** seçmek",
+  "evli, bekâr ya da boşanmış olduğunuzu söylemek",
+  "eşiniz ve çocuklarınızla ilgili soruları cevaplamak"
+ ],
+ "dialogue": {
+  "scene": "Almanca kursunda mola. Oleh'in telefonunda bir fotoğraf var, Priya ona bakıyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve meine, deine, ihr gibi kelimeleri bulun.",
+  "lines": [
+   "Bu senin ailen mi, Oleh?",
+   "Evet. Bu eşim Iryna, bu da kızımız Sofia.",
+   "Kızınız kaç yaşında?",
+   "Altı yaşında. Senin de çocuğun var mı?",
+   "Hayır, henüz yok. Eşimle ben Almanya'da yalnızız.",
+   "Peki annenle baban nerede oturuyor?",
+   "Hindistan'da. Kız kardeşim de Hindistan'da oturuyor. Kocası doktor.",
+   "Senin erkek kardeşin de var mı?",
+   "Evet. Erkek kardeşim bekâr. İşini ve köpeğini çok seviyor."
+  ],
+  "checks": [
+   [
+    "Sofia kim?",
+    "Oleh şöyle diyor: „unsere Tochter Sofia“.",
+    "Olehs Frau, Iryna'dır.",
+    "Sofia Oleh'in ailesinden, Priya'nın değil."
+   ],
+   [
+    "Priya'nın annesi ve babası nerede oturuyor?",
+    "Priya şöyle diyor: „In Indien.“",
+    "Almanya'da yaşayan Priya ile eşi, anne babası değil.",
+    "Ukrayna Oleh'in ülkesi."
+   ],
+   [
+    "Priya'nın erkek kardeşi için hangisi doğru?",
+    "ledig şu demektir: evli değil.",
+    "Doktor olan Priya'nın kız kardeşinin kocası.",
+    "İşi var ve onu çok seviyor."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Ailedeki kişiler",
+   "text": "Tabloda her satırda üç kelime var: bir erkek, bir kadın ve ikisi birlikte.\n\n**Üç kelime yalnızca çoğul olarak vardır:** die Eltern (anne baba), die Geschwister (kardeşler), die Großeltern (büyükanne büyükbaba). Tek kişiyi söylemek istiyorsanız diğer kelimeleri kullanın: mein Vater, meine Schwester.\n\nOma ve Opa, ailelerin gerçekte kullandığı kelimelerdir. Großmutter ve Großvater daha resmî duyulur.\n\n**Mann ve Frau** kelimelerinin iki anlamı vardır: erkek ve kadın, ama mein gibi bir kelimeyle koca ve eş demektir: mein Mann, meine Frau. Formlarda **Ehemann** ve **Ehefrau** yazar.\n\nÇoğulları da öğrenin, çünkü kendi aileniz için gerekir: Brüder, Schwestern, Söhne, Töchter. der Onkel değişmez: zwei Onkel.\n\n**Verwandte** geniş ailedeki herkestir: halalar, teyzeler, amcalar, dayılar ve diğerleri. die veya meine kelimesinden sonra sonu -n olur: die Verwandte**n**. Artikel olmadan ya da viele kelimesinden sonra -n yoktur: Wir haben viele Verwandte.",
+   "note": "Türkçede amca ile dayı, hala ile teyze ayrılır. Almancada anne ya da baba tarafı fark etmez: **der Onkel** ve **die Tante**.",
+   "head": [
+    "erkek",
+    "kadın",
+    "birlikte"
+   ],
+   "examples": [
+    "Kardeşiniz var mı?",
+    "İki erkek kardeşim ve bir kız kardeşim var.",
+    "Büyükanne ve büyükbaba çok yaşlı.",
+    "Çok akrabamız var."
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "Erkek ve kız kardeş birlikte die Geschwister'dir.",
+     "die Eltern anne ve babadır.",
+     "die Großeltern büyükbaba ve büyükannedir."
+    ],
+    [
+     "Hangi kelimeler uygun?",
+     "die Tochter kelimesinin çoğulu ö ile die Töchter'dir.",
+     "zwei çoğul ister: Töchter.",
+     "Burada çoğulda -s yok, ö var: Töchter."
+    ]
+   ]
+  },
+  {
+   "title": "mein ve dein: benim ve senin",
+   "text": "**mein**, bir şeyin ya da birinin bana ait olduğunu gösterir. **dein**, du dediğiniz kişi içindir.\n\nEkleri zaten biliyorsunuz, çünkü ein ve kein ile aynıdırlar:\n\n• der Bruder: ein Bruder, kein Bruder, **mein** Bruder\n• das Kind: ein Kind, kein Kind, **mein** Kind\n• die Schwester: eine Schwester, keine Schwester, **meine** Schwester\n• çoğul: keine Eltern, **meine** Eltern\n\nYani **die kelimeleri ve çoğul -e alır**.\n\nKendinize değil, yalnızca arkasından gelen kelimeye bakın. Erkek de kadın da **mein** Bruder ve **meine** Schwester der.\n\nmein kelimesi artikelin yerinde durur. der Bruder ya da mein Bruder dersiniz, ikisi birden olmaz. kein ile mein de birlikte durmaz. Olumsuz yapmak için **nicht** kullanın: Das ist **nicht mein** Auto.",
+   "note": "Türkçede iyelik ismin sonuna gelir (\"kız kardeşim\"). Almancada ise ayrı bir kelime öne gelir: **meine Schwester**.",
+   "head": [
+    "artikel ile",
+    "benim",
+    "senin (du)"
+   ],
+   "examples": [
+    "Bu benim oğlum.",
+    "Annem çok güzel yemek yapar.",
+    "Bu senin araban mı?",
+    "Erkek kardeşlerin nerede çalışıyor?"
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "die Tochter → meine Tochter.",
+     "mein, der ve das kelimeleri içindir.",
+     "meinen, der kelimeleri için bir biçimdir. Onu bu derste daha sonra göreceksiniz."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "der Bruder → mein Bruder, -e yok.",
+     "-e, die kelimeleri ve çoğul içindir.",
+     "mein, der kelimesinin yerinde durur. İkisi birlikte kullanılmaz."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "Kinder çoğuldur, bu yüzden -e gerekir.",
+     "dein tek bir çocuk içindir: dein Kind.",
+     "du kişidir. İsmin önünde dein ya da deine gerekir."
+    ]
+   ]
+  },
+  {
+   "title": "sein mi ihr mi? Sahibine bakın",
+   "text": "Önceki adımda yalnızca arkasından gelen kelimeye baktınız. Şimdi bir soru daha var. Başka bir kişiden söz ediyorsunuz ve önce şunu sormalısınız: **Bu kime ait?**\n\n1. **Sahibi kim?** Erkek → **sein**. Kadın → **ihr**.\n2. **Arkasından ne geliyor?** die kelimesi ya da çoğul → **-e** ekleyin.\n\nOleh ve eşiyle deneyin. Sahibi Oleh, bir erkek, yani sein. Sonra Frau geliyor, bir die kelimesi, o hâlde -e ekleyin: Oleh und **seine** Frau.\n\nŞimdi tersine çevirin. Sahibi Iryna, bir kadın, yani ihr. Sonra Mann geliyor, bir der kelimesi, ek yok: Iryna und **ihr** Mann.\n\nSık yapılan hata yanlış kişiye bakmaktır. ihr Mann ifadesinde bir erkek var, ama sahibi bir kadın. Bu yüzden ihr.\n\nSahibi das Kind ya da das Baby ise sein denir: Das Baby und **seine** Mutter. das Mädchen için dilbilgisi sein der, ama konuşmada birçok kişi ihr der.",
+   "note": "Türkçede \"onun\" hem erkek hem kadın içindir. Almancada sahibin cinsiyetine göre **sein** (erkek) ya da **ihr** (kadın) seçilir.",
+   "head": [
+    "sahibi",
+    "onun …"
+   ],
+   "examples": [
+    "Oleh evli. Eşinin adı Iryna.",
+    "Iryna evli. Kocasının adı Oleh.",
+    "Diego Kolombiya'dan geliyor. Babası aşçı.",
+    "Priya Köln'de oturuyor. Annesi babası Hindistan'da oturuyor."
+   ],
+   "checks": [
+    [
+     "Oğul Frau Berger'e ait. Hangi kelime uygun?",
+     "Sahibi kadın: ihr. der Sohn: ek yok.",
+     "Sahibi Frau Berger, bir erkek değil.",
+     "der Sohn: -e yok."
+    ],
+    [
+     "Kız Herr Keller'e ait. Hangi kelime uygun?",
+     "Sahibi erkek: sein. die Tochter: -e ekleyin.",
+     "Sahibi erkek, yani ihr- değil, sein-.",
+     "die Tochter -e ister."
+    ],
+    [
+     "Fotoğrafta Priya ve Arjun'u görüyorsunuz. Hangi ifade doğru?",
+     "Sahibi Priya: ihr. der Mann: ek yok.",
+     "sein, sahibi erkek olduğunda kullanılır. Burada sahibi Priya.",
+     "der Mann: -e yok."
+    ]
+   ]
+  },
+  {
+   "title": "Aminas Bruder: adın sonuna -s",
+   "text": "Sahibin adını da söyleyebilirsiniz. O zaman adın hemen sonuna bir **-s** koyarsınız ve isim arkasından gelir: Amina**s** Bruder, Oleh**s** Tochter. Artikel olmaz ve genellikle kesme işareti de olmaz.\n\nBundan sonra sein veya ihr kullanabilirsiniz. Sahibi aynı kalır:\n\n• Amina**s** Mutter = **ihre** Mutter\n• Oleh**s** Tochter = **seine** Tochter\n\nAd **-s, -ß, -z** veya **-x** ile mi bitiyor? O zaman ikinci bir s duyulmaz. İnsanlar sadece **von** der: der Vater von Jonas. Kitaplarda kesme işaretiyle Jonas' Vater da görürsünüz.\n\nBu -s, kişi adlarında ve ad gibi kullanılan kelimelerde geçerlidir: Mamas Handy, Opas Hund. Diğer isimler için başka bir yolu sonra öğreneceksiniz. Bu seviyede bir adla her zaman **von** kullanabilirsiniz: die Tasche von Priya.",
+   "note": "Türkçede \"Oleh'in kızı\" derken kesme işareti kullanılır. Almancada -s doğrudan ada bitişik yazılır: **Olehs Tochter**.",
+   "head": [
+    "ad",
+    "onun …"
+   ],
+   "examples": [
+    "Sofia, Oleh'in kızı.",
+    "Arjun, Priya'nın kocası.",
+    "Diego'nun kız kardeşinin adı ne?",
+    "Bu Jonas'ın çantası."
+   ],
+   "checks": [
+    [
+     "Hangi ifade uygun?",
+     "Iryna + s, sonra artikelsiz isim.",
+     "Addan sonraki -s eksik.",
+     "von ile isim önce gelir: der Mann von Iryna."
+    ],
+    [
+     "Bu kimin erkek kardeşi? Hangi kelime uygun?",
+     "Sahibi Priya, bir kadın: ihr.",
+     "Sahibi Priya, bir erkek değil.",
+     "Sahibi kadın ve der Bruder -e almaz."
+    ],
+    [
+     "Bu kimin annesi? Hangi kelime uygun?",
+     "Sahibi Diego, bir erkek: sein. die Mutter: -e ekleyin.",
+     "Sahibi erkek, yani ihr- değil, sein-.",
+     "die Mutter -e ister."
+    ]
+   ]
+  },
+  {
+   "title": "Bütün kişiler tek tabloda",
+   "text": "Bu tabloda yeni olanlar **wir, ihr** ve **Sie** için kelimelerdir.\n\n• **unser**: bize ait. unser Sohn, unsere Tochter.\n• **euer**: du dediğiniz birkaç kişiye ait. Ek gelince ikinci e kaybolur: euer Hund, ama **eure** Kinder.\n• Büyük harfle **Ihr**: kibar kelime. Sie ile kullanılır: Wie heißt **Ihr** Mann?\n\nArtık **ihr** üç kez karşınıza çıkıyor. Anlamak için cümleye bakın:\n\n1. Amina und **ihr** Bruder: sahibi tek bir kadın.\n2. Oleh und Iryna suchen **ihre** Tochter: sahipleri birkaç kişi.\n3. Frau Lang, wo arbeitet **Ihr** Mann? Büyük harf: kişiyle kibarca konuşuyorsunuz.\n\nBüyük harf duyulmaz. Cümle başında da her kelime büyük harfle başlar: **Ihre** Eltern wohnen in Indien. O zaman duruma bakın: biri size bakıp mı soruyor? Yoksa başka bir kişiden mi söz ediyorsunuz?",
+   "head": [
+    "kişi",
+    "der ya da das kelimesi",
+    "die kelimesi ya da çoğul"
+   ],
+   "examples": [
+    "Kızımızın adı Sofia.",
+    "Bu sizin köpeğiniz mi?",
+    "Çocuklarınız kaç yaşında?",
+    "Oleh ile Iryna kızlarını arıyor.",
+    "Frau Lang, kocanız ne iş yapıyor?"
+   ],
+   "checks": [
+    [
+     "İki arkadaşınızla konuşuyorsunuz. Hangi kelime uygun?",
+     "ihr (iki arkadaş) → euer. die Arbeit -e ister ve ikinci e kaybolur: eure.",
+     "die Arbeit bir ek ister.",
+     "-en yalnız suchen gibi fiillerden sonra der kelimelerinde olur."
+    ],
+    [
+     "Herr Blum ile kibarca konuşuyorsunuz. Hangi kelime uygun?",
+     "Sie → Ihre, büyük harfle.",
+     "Küçük harfle şu demek olur: onun (kadın) ailesi ya da onların ailesi.",
+     "eure arkadaşlar içindir, Sie dediğiniz biri için değil."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "wir → unser. der Sohn: ek yok.",
+     "-e, die kelimeleri ve çoğul içindir.",
+     "euer, wir ile değil, ihr ile kullanılır."
+    ]
+   ]
+  },
+  {
+   "title": "meinen Bruder: yalnız der değişir",
+   "text": "Bunu yiyecek ve alışverişten biliyorsunuz: haben, kaufen ve suchen gibi fiillerden sonra **der**, **den** olur, **ein** de **einen** olur. Burada da aynıdır:\n\n• Das ist **mein** Bruder.\n• Ich liebe **meinen** Bruder.\n\n**-en** eki yalnızca der kelimelerine gelir. das, die ve çoğul olduğu gibi kalır.\n\nBütün kişilerde geçerlidir: deinen, seinen, ihren, unseren, **euren**, Ihren.\n\nBu türden önemli fiiller: **lieben, kennen, suchen, treffen, fragen, brauchen, sehen**.\n\n**sein** fiilinden (ist, sind) sonra -en olmaz: Das **ist mein** Vater. İşi yapan o kişiyse de -en olmaz: **Mein Vater** kocht.\n\nsein ve ihr için artık üç soru sorarsınız: Sahibi kim? Arkasından ne geliyor? lieben gibi bir fiilden sonra bir der kelimesi mi? Amina liebt **ihren** Bruder. Jonas liebt **seinen** Bruder.",
+   "head": [
+    "kelime",
+    "ist, sind sonrası",
+    "lieben, suchen, kennen … sonrası"
+   ],
+   "examples": [
+    "Kocamı tanıyor musun?",
+    "Amina babasına soruyor.",
+    "Köpeğimizi arıyoruz.",
+    "Herr Vogt, anahtarınız yanınızda mı?"
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "treffen + der kelimesi: seinen Bruder.",
+     "treffen fiilinden sonra der kelimesi -en ister.",
+     "-e, die kelimeleri içindir. Burada tek bir erkek kardeş var."
+    ],
+    [
+     "Telefonunuz çantanızda yok. Ne dersiniz?",
+     "das Handy değişmez: mein Handy.",
+     "-en yalnız der kelimeleri içindir.",
+     "-e yalnız die kelimeleri ve çoğul içindir."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "Baba cümlenin öznesi, arkasından ist geliyor. Bu yüzden ek yok.",
+     "-en, ist kelimesinden önce değil, lieben ya da suchen gibi fiillerden sonra gelir.",
+     "der Vater: -e yok."
+    ]
+   ]
+  },
+  {
+   "title": "Ailenizle ilgili sorular",
+   "text": "Tabloda sık duyduğunuz altı soru var: kursta, yeni iş arkadaşlarından ve vize görüşmesinde. Soruyu okuyun, cevabı kapatın ve kendi cevabınızı yüksek sesle söyleyin.\n\nÖğrenmeniz gereken bazı ifadeler:\n\n• Ich bin **verheiratet / ledig / geschieden**. (evli / bekâr / boşanmış)\n• **seit zwei Jahren**: iki yıl önce başladı ve hâlâ öyle. Kalıp olarak öğrenin.\n• Mein Opa ist **gestorben**: nazik ve saygılı biçim. **tot** daha kısa ve daha serttir. Hayvanlar için sık kullanılır.\n• Çocuğun yaşı: Sie ist **zwei Jahre alt** ya da sadece: Sie ist **zwei**.\n\nEşinizden şu sırayla söz edin: ad, yaş, şehir, meslek. İki bilgiyi **und** ile birleştirin. er ya da sie tekrar edilmez: Mein Mann wohnt in Köln **und arbeitet** als Verkäufer.",
+   "head": [
+    "soru",
+    "cevap"
+   ],
+   "examples": [
+    "Evli değilim, bekârım.",
+    "Kız kardeşim boşanmış.",
+    "Dedem maalesef vefat etti.",
+    "Oğlumuzun adı Adam ve dört yaşında."
+   ],
+   "checks": [
+    [
+     "Hangi cevap uygun?",
+     "Soru evli olup olmadığınız hakkında. „seit drei Jahren“ ne zamandan beri olduğunu söyler.",
+     "Bu, çocuklarla ilgili sorunun cevabıdır.",
+     "ledig evli değil demektir, bu yüzden ja kelimesinden sonra gelemez."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "meine Frau ve artikelsiz arbeiten als + meslek.",
+     "Mesleğin önünde als eksik.",
+     "die Frau -e ister: meine Frau."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Priya, arkadaşı Maryna'dan gelen bir mesajı okuyor. „Liebe Priya“ mesajın başlangıcı, „Viele Grüße“ bitişidir. Cümleler doğru (richtig) mu, yanlış (falsch) mı?",
+   "checks": [
+    [
+     "Doğru mu, yanlış mı?",
+     "„Ihr Sohn“, Pavlo ile Olena'nın oğlu. Maryna onun halası.",
+     "Tekrar okuyun: „Mein Bruder Pavlo und seine Frau Olena … Ihr Sohn heißt Danylo.“"
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Pavlo ist Koch und liebt seinen Beruf.",
+     "Olena'nın şu an işi yok, ama Pavlo aşçı."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Köln'de buluşuyorlar: „unsere Verwandten in Köln“.",
+     "Am Wochenende ile başlayan cümleyi tekrar okuyun: akrabalar Bonn'da değil, Köln'de."
+    ]
+   ]
+  },
+  {
+   "task": "Nour vizesi için bir form doldurmuş. „Familienstand“ evli olup olmadığınızı sorar, „Wohnort“ oturulan şehirdir. Formu okuyun ve soruları cevaplayın.",
+   "checks": [
+    [
+     "Nour'dan söz ediyorsunuz. Hangi cümle doğru?",
+     "Sahibi Nour, bir kadın: ihr Mann.",
+     "sein, sahibi erkek olduğunda kullanılır. Nour bir kadın.",
+     "Bir kızları var. İki sayısı kızın yaşı."
+    ],
+    [
+     "Şimdi Karim'den söz ediyorsunuz. Hangi cümle doğru?",
+     "Sahibi Karim, bir erkek: seine Tochter.",
+     "ihre, sahibi kadın olduğunda kullanılır. Şimdi Karim'den söz ediyoruz.",
+     "Eşinin adı Nour. Lina ise kızı."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "die Schwester -e ister.",
+  "Sahibi Priya, bir kadın: ihr. Ayrıca der Mann -e almaz.",
+  "Sahibi Oleh, bir erkek: seine Frau.",
+  "lieben fiilinden sonra der kelimesi -en ister: meinen.",
+  "ist kelimesinden sonra -en olmaz.",
+  "Kinder çoğuldur, bu yüzden ek gelir. euer kelimesinin ikinci e harfi düşer: eure.",
+  "Sahibin adından sonra -s koyun."
+ ],
+ "cloze": {
+  "task": "Amina'nın ailesini okuyun. Her boşlukta sorun: Sahibi kim? Arkasından ne geliyor? Sonra seçin.",
+  "why": [
+   "Sahibi Amina (ihr) ve Eltern çoğul: Ihre.",
+   "Sahibi Yassin (sein) ve die Frau -e ister: Seine.",
+   "Sahibi Salma (ihr) ve lieben fiilinden sonra bir der kelimesi var: ihren.",
+   "Sahipleri iki kişi, Yassin ve Salma: ihr. der Sohn ek almaz.",
+   "Amina kendi ailesinden söz ediyor: die Familie olduğu için meine.",
+   "Amina, Frau Berger ile kibarca konuşuyor: büyük harfle Ihre."
+  ]
+ },
+ "produce": {
+  "startsTask": "Konuşma sınavında ya da bir görüşmede olduğu gibi kendinizle ilgili beş soru. Yüksek sesle cevaplayın. Sonra örnek cevaba bakın.",
+  "startsText": [
+   "Evet, evliyim. Eşimin adı Iryna.",
+   "Evet, bir kızım var. Altı yaşında.",
+   "Evet, bir erkek kardeşim var. Adı Yassin.",
+   "Annemle babam Hindistan'da oturuyor.",
+   "Kocam yazılım geliştirici."
+  ],
+  "task": "Aileniz hakkında yazın (35-50 kelime). Almanya'da eşiniz varsa önce ondan söz edin. Bu metin vize görüşmesinde de işinize yarar. Okumadan söylemeyi öğrenin.",
+  "points": [
+   "Evli, bekâr ya da boşanmış mısınız?",
+   "Eşiniz ya da başka bir kişi: ad, yaş, şehir, meslek",
+   "Çocuklar: adları ve yaşları, ya da: çocuk yok",
+   "Anne babanız ya da kardeşleriniz"
+  ],
+  "check": [
+   "die kelimeleri ve çoğulun önünde meine, der ve das kelimelerinin önünde mein var.",
+   "Erkek için sein-, kadın için ihr- kullandım.",
+   "haben, lieben ya da kennen fiilinden sonra der kelimesi -en alıyor.",
+   "Mesleğin artikeli yok: Er arbeitet als Verkäufer."
+  ]
+ },
+ "words": [
+  [
+   "aile",
+   "Ailem büyük."
+  ],
+  [
+   "anne baba (yalnız çoğul)",
+   "Annemle babam yemek yapmayı sever."
+  ],
+  [
+   "erkek kardeş",
+   "Erkek kardeşi öğretmen."
+  ],
+  [
+   "kız kardeş",
+   "Kız kardeşi Bonn'da okuyor."
+  ],
+  [
+   "kardeşler (yalnız çoğul)",
+   "Üç kardeşim var."
+  ],
+  [
+   "oğul",
+   "Oğlu futbol oynamayı sever."
+  ],
+  [
+   "kız (evlat)",
+   "Kızımız yüzme öğreniyor."
+  ],
+  [
+   "büyükanne ve büyükbaba (yalnız çoğul)",
+   "Büyükannemle büyükbabam Bonn'da oturuyor."
+  ],
+  [
+   "büyükanne",
+   "Büyükannesi 85 yaşında."
+  ],
+  [
+   "büyükbaba",
+   "Büyükbabası çok okur."
+  ],
+  [
+   "nine",
+   "Ninem çay içmeyi sever."
+  ],
+  [
+   "dede",
+   "Dedemin bir köpeği var."
+  ],
+  [
+   "hala, teyze",
+   "Teyzem yalnız yaşıyor."
+  ],
+  [
+   "amca, dayı",
+   "Dayımın bir şirketi var."
+  ],
+  [
+   "koca, eş (resmî kelime)",
+   "Kocasının adı Karim."
+  ],
+  [
+   "eş, karı (resmî kelime)",
+   "Eşi aşçı olarak çalışıyor."
+  ],
+  [
+   "evlenmek",
+   "Hafta sonu evleniyorlar."
+  ],
+  [
+   "evli",
+   "İki yıldır evliyiz."
+  ],
+  [
+   "bekâr",
+   "Bekârım ve çocuğum yok."
+  ],
+  [
+   "boşanmış",
+   "Annemle babam boşanmış."
+  ],
+  [
+   "düğün",
+   "Düğün hafta sonu."
+  ],
+  [
+   "akraba",
+   "Hamburg'da akrabaları var."
+  ],
+  [
+   "üye",
+   "Derneğin 80 üyesi var."
+  ],
+  [
+   "tanımak",
+   "Kız kardeşini tanıyorum."
+  ],
+  [
+   "tanışmak",
+   "Annenle babanla tanışmak istiyorum."
+  ],
+  [
+   "genç",
+   "Birçok genç futbol oynamayı sever."
+  ],
+  [
+   "yetişkin",
+   "İki yetişkin, bir çocuk, lütfen."
+  ],
+  [
+   "yalnız, tek başına",
+   "Yalnız mı yaşıyorsun?"
+  ],
+  [
+   "vefat etmiş (saygılı)",
+   "Büyükannem vefat etti."
+  ],
+  [
+   "ölü",
+   "Balık ölü."
+  ],
+  [
+   "ilgilenmek, bakmak",
+   "Çocuklara kocam bakıyor."
+  ]
+ ],
+ "practice": [
+  [
+   "Amcanızın fotoğrafını gösteriyorsunuz. Hangi cümle doğru?",
+   "der Onkel → mein Onkel. ist kelimesinden sonra ek yok."
+  ],
+  [
+   "Dinleyin. Ne duyuyorsunuz?",
+   "-e olmadan ihr: tek bir erkek kardeş."
+  ],
+  [
+   "İlk kelime sahibidir. Sahibi doğru ifadeyle eşleştirin.",
+   "Jonas → sein-, Amina → ihr-, wir → unser-. die Schwester -e alır."
+  ],
+  [
+   "Sahibi kim? Sahibe uygun \"onun\" kelimesini yazın.",
+   "Sahibi Herr Vogt: sein. die Frau: -e."
+  ],
+  [
+   "Sahibi kim? Sahibe uygun \"onun\" kelimesini yazın.",
+   "Sahibi Frau Lang: ihr. der Mann: ek yok."
+  ],
+  [
+   "Sahibi kim? Sahibe uygun \"onun\" kelimesini yazın.",
+   "Sahibi Diego: sein. Schwestern çoğul: -e."
+  ],
+  [
+   "Sahibi kim? Sahibe uygun \"onun\" kelimesini yazın.",
+   "Sahibi Amina: ihr. die Oma: -e."
+  ],
+  [
+   "Jonas'ı annesi ve babasıyla görüyorsunuz. Hangi ifade doğru?",
+   "Sahibi Jonas: sein. Eltern çoğul: seine."
+  ],
+  [
+   "Sahipleri kim? \"Onların\" kelimesini yazın.",
+   "İki sahip (sie, çoğul): ihr. die Katze: -e."
+  ],
+  [
+   "Adı ve -s ekini kullanarak söyleyin.",
+   "Priya + s, die artikeli de kaybolur."
+  ],
+  [
+   "Adı kullanmadan söyleyin. \"Onun\" kelimesini kullanın.",
+   "Sahibi kadın: ihr. der Computer: ek yok."
+  ],
+  [
+   "Adı kullanmadan söyleyin. \"Onun\" kelimesini kullanın.",
+   "Sahibi erkek: sein. das Fahrrad: ek yok."
+  ],
+  [
+   "\"Bizim\" kelimesini yazın.",
+   "wir → unser. das Auto: ek yok."
+  ],
+  [
+   "İki arkadaşınızla konuşuyorsunuz. \"Sizin\" kelimesini yazın.",
+   "ihr → euer. Ek gelince: eure."
+  ],
+  [
+   "Kibar konuşuyorsunuz. \"Sizin\" kelimesini yazın.",
+   "Sie → Ihr, büyük harfle. der Mann: ek yok."
+  ],
+  [
+   "Dinleyin. Oğul kaç yaşında?",
+   "dreizehn = 13. Sonda -zehn duyuyorsunuz."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "treffen + der kelimesi: meinen Vater."
+  ],
+  [
+   "mein kelimesini doğru ekle yazın.",
+   "suchen + der Schlüssel: meinen."
+  ],
+  [
+   "mein kelimesini doğru ekle yazın.",
+   "die Tante: meine. Yalnız der kelimeleri -en alır."
+  ],
+  [
+   "Kelimeleri sıraya koyun: Büyükannemle büyükbabam Almanya'da oturmuyor.",
+   "nicht yerin önünde durur."
+  ],
+  [
+   "Kelimeleri sıraya koyun: Kocan şimdi nerede çalışıyor?",
+   "Soru kelimesi, fiil, sonra kişi."
+  ],
+  [
+   "ihr kelimesini doğru ekle yazın.",
+   "fragen + der Chef: ihren."
+  ],
+  [
+   "sein kelimesini doğru ekle yazın.",
+   "die Arbeit: seine."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "geschieden: eskiden evliydi."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "wir → unser. die Oma: unsere."
+  ],
+  [
+   "Kelimeleri sıraya koyun: Amcamı anlamıyorum.",
+   "meinen Onkel, nicht kelimesinden önce gelir, nicht ise sondadır."
+  ],
+  [
+   "Son iki cümleden tek cümle yapın.",
+   "die Tochter: unsere Tochter. Sonra fiil."
+  ],
+  [
+   "Hangi kelime eksik?",
+   "Olumsuzsuz hâli: Er ist Arzt. İsmin artikeli yok, bu yüzden kein kullanılır. sondern ile nicht de duyarsınız."
+  ],
+  [
+   "Çoğulunu yazın.",
+   "der Sohn → die Söhne."
+  ],
+  [
+   "Evet/hayır sorusu yapın.",
+   "Fiil başta durur."
+  ],
+  [
+   "Söyleyin: Kocam Köln'de oturuyor ve şoför olarak çalışıyor.",
+   ""
+  ],
+  [
+   "Söyleyin: Çocuklarımız üç ve yedi yaşında.",
+   ""
+  ]
+ ]
+}

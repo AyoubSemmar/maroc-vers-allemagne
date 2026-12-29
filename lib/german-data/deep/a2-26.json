@@ -1,0 +1,1000 @@
+{
+ "id": "a2-26",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Halbzeit: Das kannst du schon",
+ "dialogue": {
+  "titleDe": "Anruf bei Herrn Keller",
+  "lines": [
+   [
+    "Herr Keller",
+    "Keller, guten Tag!"
+   ],
+   [
+    "Priya",
+    "Guten Tag, Herr Keller, hier ist Priya Nair aus dem dritten Stock. Unsere Heizung ist schon wieder kaputt."
+   ],
+   [
+    "Herr Keller",
+    "Oh, das tut mir leid! Seit wann funktioniert sie nicht?"
+   ],
+   [
+    "Priya",
+    "Seit gestern. Als ich nach Hause gekommen bin, war es schon kalt."
+   ],
+   [
+    "Herr Keller",
+    "Haben Sie die Heizung einmal aus- und wieder angemacht?"
+   ],
+   [
+    "Priya",
+    "Ja, dreimal, aber das hat leider nicht geholfen."
+   ],
+   [
+    "Herr Keller",
+    "Dann schicke ich Ihnen einen Techniker. Passt es Ihnen morgen um neun?"
+   ],
+   [
+    "Priya",
+    "Da bin ich im Kurs. Wissen Sie, ob er auch am Nachmittag kommen kann?"
+   ],
+   [
+    "Herr Keller",
+    "Ich frage ihn. Wenn er Zeit hat, kommt er um drei. Ich rufe Sie gleich zurück."
+   ],
+   [
+    "Priya",
+    "Gut, um drei bin ich auf jeden Fall zu Hause. Vielen Dank!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Es kommt kein Wasser.",
+     "Die Wohnung ist zu laut.",
+     "Die Wohnung ist kalt."
+    ],
+    "answer": "Die Wohnung ist kalt."
+   },
+   {
+    "options": [
+     "Sie hat die Heizung aus- und angemacht.",
+     "Sie hat einen Techniker angerufen.",
+     "Sie hat die Heizung repariert."
+    ],
+    "answer": "Sie hat die Heizung aus- und angemacht."
+   },
+   {
+    "options": [
+     "Der Techniker hat keine Zeit.",
+     "Priya ist im Kurs.",
+     "Herr Keller ist nicht da."
+    ],
+    "answer": "Priya ist im Kurs."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "machen, arbeiten",
+      "hat gemacht, hat gearbeitet",
+      ""
+     ],
+     [
+      "schreiben, bringen",
+      "hat geschrieben, hat gebracht",
+      ""
+     ],
+     [
+      "einkaufen, anrufen",
+      "hat eingekauft, hat angerufen",
+      ""
+     ],
+     [
+      "besuchen, telefonieren",
+      "hat besucht, hat telefoniert",
+      ""
+     ],
+     [
+      "fahren, aufstehen, bleiben",
+      "ist gefahren, ist aufgestanden, ist geblieben",
+      ""
+     ],
+     [
+      "sein, haben, müssen",
+      "war, hatte, musste",
+      ""
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Gestern sind wir spät eingeschlafen.",
+    "Ich habe dreimal angerufen, aber niemand war da.",
+    "Wir wollten kochen, aber wir hatten keine Kartoffeln."
+   ],
+   "checks": [
+    {
+     "show": "Heute ___ ich um fünf Uhr aufgewacht.",
+     "options": [
+      "habe",
+      "bin",
+      "hat"
+     ],
+     "answer": "bin"
+    },
+    {
+     "show": "Wer hat die Rechnung ___ ?",
+     "options": [
+      "bezahlt",
+      "gebezahlt",
+      "bezahlen"
+     ],
+     "answer": "bezahlt"
+    },
+    {
+     "show": "Gestern ___ ich leider nicht kommen.",
+     "options": [
+      "könnte",
+      "kann",
+      "konnte"
+     ],
+     "answer": "konnte"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "mit, zu, bei, von …",
+      "Ich fahre mit dem Bus zur Arbeit."
+     ],
+     [
+      "helfen, danken, gefallen …",
+      "Der Film hat uns gefallen."
+     ],
+     [
+      "geben, schicken, zeigen …",
+      "Er schenkt seiner Frau eine Kette."
+     ],
+     [
+      "",
+      "Er schenkt sie ihr."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Oleh hilft seinem Nachbarn beim Umzug.",
+    "Gehört Ihnen der Schlüssel hier?",
+    "Wir haben unseren Gästen die Stadt gezeigt."
+   ],
+   "checks": [
+    {
+     "show": "Am Sonntag gehe ich mit ___ Kindern in den Zoo.",
+     "options": [
+      "meinen",
+      "meine",
+      "meiner"
+     ],
+     "answer": "meinen"
+    },
+    {
+     "options": [
+      "Das Kleid steht dich gut.",
+      "Das Kleid steht dir gut.",
+      "Das Kleid steht du gut."
+     ],
+     "answer": "Das Kleid steht dir gut."
+    },
+    {
+     "options": [
+      "Ja, ich habe ihr es geschickt.",
+      "Ja, ich habe es sie geschickt.",
+      "Ja, ich habe es ihr geschickt."
+     ],
+     "answer": "Ja, ich habe es ihr geschickt."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "stellen – stehen",
+      "Ich stelle den Topf auf den Herd.",
+      "Der Topf steht auf dem Herd."
+     ],
+     [
+      "legen – liegen",
+      "Er legt das Kissen auf den Sessel.",
+      "Das Kissen liegt auf dem Sessel."
+     ],
+     [
+      "setzen – sitzen",
+      "Sie setzt das Baby auf den Teppich.",
+      "Das Baby sitzt auf dem Teppich."
+     ],
+     [
+      "hängen – hängen",
+      "Wir hängen das Bild an die Wand.",
+      "Das Bild hängt an der Wand."
+     ]
+    ],
+    "say": [
+     "Ich stelle den Topf auf den Herd. Der Topf steht auf dem Herd.",
+     "Er legt das Kissen auf den Sessel. Das Kissen liegt auf dem Sessel.",
+     "Sie setzt das Baby auf den Teppich. Das Baby sitzt auf dem Teppich.",
+     "Wir hängen das Bild an die Wand. Das Bild hängt an der Wand."
+    ]
+   },
+   "examples": [
+    "Wohin hast du meine Brille gelegt?",
+    "Das Handtuch hängt hinter der Tür.",
+    "Stell das Rad bitte vor die Garage!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Die Tasse steht in der Schrank.",
+      "Die Tasse steht in den Schrank.",
+      "Die Tasse steht im Schrank."
+     ],
+     "answer": "Die Tasse steht im Schrank."
+    },
+    {
+     "show": "Um acht Uhr bringe ich Sofia ___ Bett.",
+     "options": [
+      "ins",
+      "im",
+      "in der"
+     ],
+     "answer": "ins"
+    },
+    {
+     "show": "Wer hat die Lampe auf den Boden ___ ?",
+     "options": [
+      "gestellt",
+      "gelegen",
+      "gestanden"
+     ],
+     "answer": "gestellt"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "weil, dass, ob, wenn, als",
+      "Ich rufe an, weil die Dusche kaputt ist.",
+      ""
+     ],
+     [
+      "deshalb, trotzdem, sonst",
+      "Die Dusche ist kaputt, deshalb rufe ich an.",
+      ""
+     ],
+     [
+      "und, aber, denn, oder",
+      "Ich rufe an, denn die Dusche ist kaputt.",
+      ""
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich hoffe, dass es dir wieder gut geht.",
+    "Als wir geheiratet haben, waren wir beide 26.",
+    "Der Bus war schon weg, deshalb sind wir gelaufen."
+   ],
+   "checks": [
+    {
+     "show": "Ich weiß nicht, ___ er morgen Zeit hat.",
+     "options": [
+      "ob",
+      "wenn",
+      "dass"
+     ],
+     "answer": "ob"
+    },
+    {
+     "show": "Er hatte Fieber, ___ ist er zur Arbeit gegangen.",
+     "options": [
+      "deshalb",
+      "trotzdem",
+      "weil"
+     ],
+     "answer": "trotzdem"
+    },
+    {
+     "show": "___ ich in der Firma angefangen habe, war das Team noch klein.",
+     "options": [
+      "Wenn",
+      "Wann",
+      "Als"
+     ],
+     "answer": "Als"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich ärgere mich.",
+      ""
+     ],
+     [
+      "Heute ärgere ich mich.",
+      ""
+     ],
+     [
+      "Ärgerst du dich?",
+      ""
+     ],
+     [
+      "Ich möchte mich ausruhen.",
+      ""
+     ],
+     [
+      "Ruh dich aus!",
+      ""
+     ],
+     [
+      "…, weil ich mich schlecht fühle.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Am Wochenende ruht sie sich endlich aus.",
+    "Habt ihr euch gut unterhalten?",
+    "Setzen Sie sich doch, Herr Yilmaz!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Morgen treffen wir uns um drei.",
+      "Morgen treffen uns wir um drei.",
+      "Morgen uns treffen wir um drei."
+     ],
+     "answer": "Morgen treffen wir uns um drei."
+    },
+    {
+     "show": "Es ist schon acht. Du musst ___ !",
+     "options": [
+      "dich beeilen",
+      "dir beeilen",
+      "sich beeilen"
+     ],
+     "answer": "dich beeilen"
+    },
+    {
+     "options": [
+      "Ich bin müde, weil ich habe mich so beeilt.",
+      "Ich bin müde, weil ich mich so beeilt habe.",
+      "Ich bin müde, weil ich mich so beeilt bin."
+     ],
+     "answer": "Ich bin müde, weil ich mich so beeilt habe."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Wie hoch ist die Kaution?"
+     ],
+     [
+      "",
+      "Im Bad kommt kein warmes Wasser."
+     ],
+     [
+      "",
+      "Welche Unterlagen muss ich mitbringen?"
+     ],
+     [
+      "",
+      "Könnten Sie das bitte aufschreiben?"
+     ],
+     [
+      "",
+      "Ich bin krank und bleibe heute zu Hause."
+     ],
+     [
+      "",
+      "Kannst du am Dienstag für mich arbeiten?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich wohne im Erdgeschoss links.",
+    "Der Keller wird nächste Woche renoviert.",
+    "Entschuldigung, wie war der Name noch einmal?"
+   ],
+   "checks": [
+    {
+     "say": "Guten Tag, ich habe Ihre Anzeige gelesen. Ist die Wohnung noch frei? Wann kann ich zur Besichtigung kommen?",
+     "options": [
+      "Sie möchte die Wohnung kündigen.",
+      "Sie möchte die Wohnung sehen.",
+      "Sie möchte den Schlüssel abgeben."
+     ],
+     "answer": "Sie möchte die Wohnung sehen."
+    },
+    {
+     "show": "Am Freitag werden die Fenster geputzt.",
+     "options": [
+      "Die Mieter müssen die Fenster putzen.",
+      "Eine Firma putzt am Freitag die Fenster.",
+      "Man darf die Fenster nicht putzen."
+     ],
+     "answer": "Eine Firma putzt am Freitag die Fenster."
+    },
+    {
+     "options": [
+      "Können Sie mir sagen, wann das Büro schließt?",
+      "Können Sie mir sagen, wo ich unterschreiben muss?",
+      "Können Sie mir sagen, was dieses Wort bedeutet?"
+     ],
+     "answer": "Können Sie mir sagen, was dieses Wort bedeutet?"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "ad",
+   "titleDe": "Wohnung frei!",
+   "de": "3 Zimmer, Küche, Bad, 2. OG, 68 m², Balkon, EBK\nKaltmiete 720 €, Nebenkosten 190 €, Kaution 2.000 €\nFrei ab 1. September. Keine Haustiere.\nBesichtigung: Samstag von 10 bis 12 Uhr, nur mit Termin\nBitte schreiben Sie uns, wie viele Personen einziehen und was Sie beruflich machen.\nTel. 0221 000000",
+   "checks": [
+    {
+     "options": [
+      "720 Euro",
+      "910 Euro",
+      "2.000 Euro"
+     ],
+     "answer": "910 Euro"
+    },
+    {
+     "options": [
+      "für eine Familie mit Hund",
+      "für ein Paar ohne Auto",
+      "für zwei Studenten"
+     ],
+     "answer": "für eine Familie mit Hund"
+    },
+    {
+     "options": [
+      "die Kaution bezahlen",
+      "einen Termin machen",
+      "den Vertrag unterschreiben"
+     ],
+     "answer": "einen Termin machen"
+    }
+   ]
+  },
+  {
+   "kind": "sign",
+   "titleDe": "Information für alle Mieter",
+   "de": "Liebe Mieterinnen und Mieter,\nvom 8. bis zum 12. März wird im Haus die Treppe renoviert. Die Handwerker arbeiten täglich von 8 bis 16 Uhr. Leider kann es laut sein.\nBitte stellen Sie in dieser Woche nichts auf die Treppe, auch keine Schuhe. Der Aufzug funktioniert wie immer.\nWenn Sie Fragen haben, melden Sie sich beim Hausmeister: 0221 000000. Er kann Ihnen auch sagen, wann die Handwerker in Ihrem Stock sind.\nVielen Dank!\nMartin Keller",
+   "checks": [
+    {
+     "show": "Die Mieter müssen die Treppe selbst renovieren.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "show": "In dieser Woche darf man keine Schuhe auf die Treppe stellen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    },
+    {
+     "show": "Der Hausmeister weiß, wann die Handwerker in den dritten Stock kommen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Unser Rätsel: Wer bin ich?",
+   "de": "Raten Sie!\nAls ich jung war, habe ich in einem Restaurant gekocht. Dann habe ich den Führerschein gemacht. Heute sitze ich den ganzen Tag. Trotzdem bin ich immer unterwegs.\nIch bringe den Leuten Möbel, Lampen usw. Wenn ich komme, freuen sie sich. Aber manchmal ärgern sich die Nachbarn, weil mein Wagen vor ihrer Garage steht.\nWelchen Beruf habe ich?",
+   "checks": [
+    {
+     "options": [
+      "Koch",
+      "Fahrer",
+      "Handwerker"
+     ],
+     "answer": "Fahrer"
+    },
+    {
+     "options": [
+      "Der Wagen steht vor der Garage.",
+      "Der Wagen ist zu laut.",
+      "Die Möbel kommen zu spät."
+     ],
+     "answer": "Der Wagen steht vor der Garage."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich habe gestern nach Bonn gefahren.",
+   "Ich bin gestern nach Bonn gefahren."
+  ],
+  [
+   "Ich habe meine Freundin geholfen.",
+   "Ich habe meiner Freundin geholfen."
+  ],
+  [
+   "Ich lege das Buch auf dem Tisch.",
+   "Ich lege das Buch auf den Tisch."
+  ],
+  [
+   "Weil ich krank war, ich bin zu Hause geblieben.",
+   "Weil ich krank war, bin ich zu Hause geblieben."
+  ],
+  [
+   "Ich weiß nicht, wenn er kommt oder nicht.",
+   "Ich weiß nicht, ob er kommt oder nicht."
+  ],
+  [
+   "Wir haben getroffen uns am Bahnhof.",
+   "Wir haben uns am Bahnhof getroffen."
+  ],
+  [
+   "Gestern ich musste lange arbeiten.",
+   "Gestern musste ich lange arbeiten."
+  ]
+ ],
+ "cloze": {
+  "text": "Gestern habe ich das erste Mal im Restaurant gearbeitet! Ich {0} schon um sechs Uhr aufgestanden, {1} ich nicht zu spät kommen wollte. {2} ich in die Küche gekommen bin, waren alle sehr nett. Ein Kollege hat {3} alles gezeigt. Am Mittag {4} ich viele Teller und Gläser in den Schrank stellen. Leider ist mir ein Glas auf {5} Boden gefallen. Der Chef hat {6} aber nicht geärgert. Er hat nur gelacht.",
+  "gaps": [
+   [
+    [
+     "habe",
+     "bin",
+     "hatte"
+    ],
+    "bin"
+   ],
+   [
+    [
+     "deshalb",
+     "denn",
+     "weil"
+    ],
+    "weil"
+   ],
+   [
+    [
+     "Als",
+     "Wenn",
+     "Wann"
+    ],
+    "Als"
+   ],
+   [
+    [
+     "mich",
+     "mir",
+     "ich"
+    ],
+    "mir"
+   ],
+   [
+    [
+     "könnte",
+     "muss",
+     "musste"
+    ],
+    "musste"
+   ],
+   [
+    [
+     "dem",
+     "den",
+     "der"
+    ],
+    "den"
+   ],
+   [
+    [
+     "sich",
+     "ihn",
+     "ihm"
+    ],
+    "sich"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 35,
+  "max": 45,
+  "starts": [
+   [
+    "Was haben Sie am Wochenende gemacht?",
+    "Am Samstag habe ich meine Wohnung geputzt. Am Sonntag sind wir an den See gefahren."
+   ],
+   [
+    "Warum lernen Sie Deutsch?",
+    "Ich lerne Deutsch, weil ich eine Ausbildung machen möchte."
+   ],
+   [
+    "Was machen Sie, wenn Sie Stress haben?",
+    "Wenn ich Stress habe, gehe ich spazieren. Danach geht es mir wieder gut."
+   ],
+   [
+    "Was wollten Sie als Kind werden?",
+    "Als Kind wollte ich Musikerin werden, aber ich konnte nicht gut singen."
+   ],
+   [
+    "Was ist in Ihrer Wohnung? Wo steht was?",
+    "Das Sofa steht neben dem Fenster und der Fernseher hängt an der Wand."
+   ]
+  ],
+  "model": "Sehr geehrter Herr Keller,\nseit Samstag kommt im Bad kein warmes Wasser. Ich habe gestern angerufen, aber ich konnte Sie nicht erreichen. Könnten Sie bitte einen Handwerker schicken? Wenn er am Donnerstag kommt, bin ich ab 14 Uhr zu Hause.\nMit freundlichen Grüßen\nPriya Nair"
+ },
+ "words": [
+  [
+   "das Mal",
+   "noun",
+   "Das ist schon das dritte Mal!",
+   "die Male",
+   "einmal, zweimal, dreimal, viermal"
+  ],
+  [
+   "wieder",
+   "adverb",
+   "Es geht mir wieder gut.",
+   "",
+   ""
+  ],
+  [
+   "selbst",
+   "adverb",
+   "Den Kuchen habe ich selbst gebacken.",
+   "",
+   ""
+  ],
+  [
+   "zurückrufen",
+   "verb",
+   "Kann ich Sie später zurückrufen?",
+   "",
+   "ruft zurück, hat zurückgerufen"
+  ],
+  [
+   "das Quiz",
+   "noun",
+   "Unser Quiz hat zehn Fragen.",
+   "die Quiz",
+   ""
+  ],
+  [
+   "das Rätsel",
+   "noun",
+   "Ich kenne die Lösung von dem Rätsel.",
+   "die Rätsel",
+   ""
+  ],
+  [
+   "raten",
+   "verb",
+   "Rate mal, wer hier war!",
+   "",
+   "rät, hat geraten"
+  ],
+  [
+   "die Halbzeit",
+   "noun",
+   "In der Halbzeit gehen alle zum Kiosk.",
+   "die Halbzeiten",
+   ""
+  ],
+  [
+   "die Wiederholung",
+   "noun",
+   "Heute machen wir eine Wiederholung.",
+   "die Wiederholungen",
+   ""
+  ],
+  [
+   "der Fortschritt",
+   "noun",
+   "Frau Berger sieht bei mir einen Fortschritt.",
+   "die Fortschritte",
+   ""
+  ]
+ ],
+ "also": {
+  "24": [
+   "Gestern haben wir gestritten."
+  ],
+  "26": [
+   "Trotzdem sind wir in den Park gegangen.",
+   "Es hat geregnet, trotzdem sind wir in den Park gegangen."
+  ],
+  "28": [
+   "Gestern habe ich mich beeilen müssen."
+  ],
+  "32": [
+   "Ich hoffe, dass das Geschenk dir gefällt"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Die Wohnung kostet 640 Euro kalt und 820 Euro warm. Die Kaution ist 1.900 Euro.",
+   [
+    "640 Euro",
+    "820 Euro",
+    "1.900 Euro"
+   ],
+   "820 Euro"
+  ],
+  [
+   "hear",
+   "Als ich angerufen habe, war niemand da. Deshalb habe ich eine E-Mail geschrieben.",
+   [
+    "Er hat eine E-Mail geschickt.",
+    "Er hat mit Herrn Keller gesprochen.",
+    "Er hat auf die Mailbox gesprochen."
+   ],
+   "Er hat eine E-Mail geschickt."
+  ],
+  [
+   "choice",
+   [
+    "Ich habe nicht gekommen, weil ich mich schlecht gefühlt habe.",
+    "Ich bin nicht gekommen, weil ich mich schlecht gefühlt habe.",
+    "Ich bin nicht gekommen, weil ich habe mich schlecht gefühlt."
+   ],
+   "Ich bin nicht gekommen, weil ich mich schlecht gefühlt habe."
+  ],
+  [
+   "choice",
+   [
+    "Sie hat ihrem Sohn ein Rad geschenkt.",
+    "Sie hat ihren Sohn ein Rad geschenkt.",
+    "Sie ist ihrem Sohn ein Rad geschenkt."
+   ],
+   "Sie hat ihrem Sohn ein Rad geschenkt."
+  ],
+  [
+   "choice",
+   [
+    "Ich habe dich den Schlüssel auf den Tisch gelegt.",
+    "Ich habe dir den Schlüssel auf dem Tisch gelegt.",
+    "Ich habe dir den Schlüssel auf den Tisch gelegt."
+   ],
+   "Ich habe dir den Schlüssel auf den Tisch gelegt."
+  ],
+  [
+   "choice",
+   [
+    "Wenn ich frei habe, ruhe ich mich aus.",
+    "Wenn ich frei habe, ich ruhe mich aus.",
+    "Wenn ich frei habe, ruhe mich ich aus."
+   ],
+   "Wenn ich frei habe, ruhe ich mich aus."
+  ],
+  [
+   "match",
+   [
+    [
+     "Ich weiß leider nicht,",
+     "ob er heute arbeitet."
+    ],
+    [
+     "Mir ist kalt, deshalb",
+     "ziehe ich eine Jacke an."
+    ],
+    [
+     "Ich bin müde, aber",
+     "ich lerne noch."
+    ],
+    [
+     "Ich war zwölf,",
+     "als wir umgezogen sind."
+    ]
+   ]
+  ],
+  [
+   "match",
+   [
+    [
+     "Ich stelle den Saft",
+     "in den Kühlschrank."
+    ],
+    [
+     "Der Saft steht",
+     "im Kühlschrank."
+    ],
+    [
+     "Ich bringe das Baby",
+     "ins Bett."
+    ],
+    [
+     "Das Baby liegt",
+     "im Bett."
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Nach ___ Arbeit bin ich einkaufen gegangen. (die)",
+   "der"
+  ],
+  [
+   "gap",
+   "Wir haben unserer Nachbarin beim Umzug ___ . (helfen)",
+   "geholfen"
+  ],
+  [
+   "gap",
+   "Ich bin zu Fuß ___ , weil mein Rad kaputt war. (gehen)",
+   "gegangen"
+  ],
+  [
+   "gap",
+   "Als ich klein war, ___ ich immer um acht ins Bett gehen. (müssen)",
+   "musste"
+  ],
+  [
+   "gap",
+   "Er hat sich gestern bei ___ Chefin entschuldigt. (seine)",
+   "seiner"
+  ],
+  [
+   "gap",
+   "Das Poster gefällt ___ . Wir hängen es an die Wand. (wir)",
+   "uns"
+  ],
+  [
+   "gap",
+   "Ich glaube, dass du ___ gestern sehr geärgert hast. (sich)",
+   "dich"
+  ],
+  [
+   "gap",
+   "Können Sie mir sagen, ___ der Bus am Rathaus hält?",
+   "ob"
+  ],
+  [
+   "gap",
+   "Die Jacke war nicht auf dem Stuhl. Sie hat im Schrank ___ . (hängen)",
+   "gehangen"
+  ],
+  [
+   "hear",
+   "Liebe Mieter, am Mittwoch wird die Heizung kontrolliert. Bitte seien Sie zwischen acht und zwölf Uhr zu Hause.",
+   [
+    "Jemand prüft die Heizung.",
+    "Die Heizung ist am Mittwoch aus.",
+    "Die Mieter reparieren die Heizung."
+   ],
+   "Jemand prüft die Heizung."
+  ],
+  [
+   "listen",
+   "Haben Sie sich schon wieder gestritten?",
+   "Haben Sie sich schon ___ gestritten?",
+   "wieder"
+  ],
+  [
+   "listen",
+   "Haben Sie die Lampe selbst repariert?",
+   "Haben Sie die Lampe ___ repariert?",
+   "selbst"
+  ],
+  [
+   "rewrite",
+   "Ich habe mit der Bus gefahren. → Ich …",
+   "Ich bin mit dem Bus gefahren."
+  ],
+  [
+   "rewrite",
+   "Weil ich war krank, ich habe nicht gearbeitet. → Weil …",
+   "Weil ich krank war, habe ich nicht gearbeitet."
+  ],
+  [
+   "rewrite",
+   "Ich danke dich, weil du hast mir geholfen. → Ich …",
+   "Ich danke dir, weil du mir geholfen hast."
+  ],
+  [
+   "rewrite",
+   "Gestern wir haben uns gestreitet. → Gestern …",
+   "Gestern haben wir uns gestritten."
+  ],
+  [
+   "rewrite",
+   "Ich habe meinem Bruder das Buch gegeben. → Ich habe es …",
+   "Ich habe es ihm gegeben."
+  ],
+  [
+   "rewrite",
+   "Es hat geregnet. Wir sind in den Park gegangen. → Es hat geregnet. Trotzdem …",
+   "Es hat geregnet. Trotzdem sind wir in den Park gegangen."
+  ],
+  [
+   "rewrite",
+   "Wann kommt der Techniker? → Wissen Sie, …",
+   "Wissen Sie, wann der Techniker kommt?"
+  ],
+  [
+   "rewrite",
+   "Heute muss ich mich beeilen. → Gestern …",
+   "Gestern musste ich mich beeilen."
+  ],
+  [
+   "choice",
+   [
+    "Ich melde mich krank, weil ich Fieber habe.",
+    "Ich melde mir krank, weil ich Fieber habe.",
+    "Ich melde mich krank, weil ich habe Fieber."
+   ],
+   "Ich melde mich krank, weil ich Fieber habe."
+  ],
+  [
+   "choice",
+   [
+    "Können Sie mir sagen, wo muss ich das Formular abgeben?",
+    "Können Sie mir sagen, wo ich das Formular abgeben muss?",
+    "Können Sie mich sagen, wo ich das Formular abgeben muss?"
+   ],
+   "Können Sie mir sagen, wo ich das Formular abgeben muss?"
+  ],
+  [
+   "hear",
+   "Ich stehe in der Küche. In mir ist es immer kalt. Milch, Butter und Käse liegen in mir. Was bin ich?",
+   [
+    "der Herd",
+    "der Kühlschrank",
+    "die Spülmaschine"
+   ],
+   "der Kühlschrank"
+  ],
+  [
+   "order",
+   "Ich hoffe, dass dir das Geschenk gefällt"
+  ],
+  [
+   "order",
+   "Wenn ich mich beeile, komme ich pünktlich"
+  ],
+  [
+   "order",
+   "Wir haben den Teppich ins Wohnzimmer gelegt"
+  ],
+  [
+   "speak",
+   "Als ich nach Köln gekommen bin, konnte ich noch kein Deutsch."
+  ],
+  [
+   "speak",
+   "Ich freue mich, dass dir die Wohnung gefällt."
+  ]
+ ]
+}

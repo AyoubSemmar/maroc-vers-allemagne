@@ -1,0 +1,1156 @@
+{
+ "id": "a2-14",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Ich wollte Arzt werden: konnte, musste, wollte",
+ "dialogue": {
+  "titleDe": "Wolltest du schon immer Krankenschwester werden?",
+  "lines": [
+   [
+    "Amina",
+    "Elif, wolltest du schon immer Krankenschwester werden?"
+   ],
+   [
+    "Elif",
+    "Nein! Als Kind wollte ich Polizistin werden."
+   ],
+   [
+    "Amina",
+    "Wirklich? Und dann?"
+   ],
+   [
+    "Elif",
+    "Meine Eltern hatten ein Geschäft. Nach der Schule musste ich dort helfen."
+   ],
+   [
+    "Amina",
+    "Konntest du nicht studieren?"
+   ],
+   [
+    "Elif",
+    "Nein, das Studium war zu teuer. Mit 25 bin ich nach Deutschland gekommen."
+   ],
+   [
+    "Amina",
+    "War der Anfang hier schwer?"
+   ],
+   [
+    "Elif",
+    "Ja. Ich konnte kein Deutsch, und ohne Arbeitserlaubnis durfte ich nicht arbeiten."
+   ],
+   [
+    "Amina",
+    "Und wie hast du das geschafft?"
+   ],
+   [
+    "Elif",
+    "Ich habe zwei Jahre Deutsch gelernt. Dann konnte ich die Ausbildung machen."
+   ],
+   [
+    "Amina",
+    "Musstest du auch so viel lernen?"
+   ],
+   [
+    "Elif",
+    "Oh ja! Aber heute liebe ich meinen Beruf."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Krankenschwester",
+     "Polizistin",
+     "Verkäuferin"
+    ],
+    "answer": "Polizistin"
+   },
+   {
+    "options": [
+     "Sie konnte kein Deutsch.",
+     "Sie wollte in Deutschland studieren.",
+     "Das Studium war zu teuer."
+    ],
+    "answer": "Das Studium war zu teuer."
+   },
+   {
+    "options": [
+     "Sie durfte nicht arbeiten.",
+     "Sie wollte nicht arbeiten.",
+     "Sie musste viel arbeiten."
+    ],
+    "answer": "Sie durfte nicht arbeiten."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "ich",
+      "wollte",
+      "konnte",
+      "musste"
+     ],
+     [
+      "du",
+      "wolltest",
+      "konntest",
+      "musstest"
+     ],
+     [
+      "er, sie, es",
+      "wollte",
+      "konnte",
+      "musste"
+     ],
+     [
+      "wir",
+      "wollten",
+      "konnten",
+      "mussten"
+     ],
+     [
+      "ihr",
+      "wolltet",
+      "konntet",
+      "musstet"
+     ],
+     [
+      "sie, Sie",
+      "wollten",
+      "konnten",
+      "mussten"
+     ]
+    ],
+    "say": [
+     "ich wollte, ich konnte, ich musste",
+     "du wolltest, du konntest, du musstest",
+     "er wollte, er konnte, er musste",
+     "wir wollten, wir konnten, wir mussten",
+     "ihr wolltet, ihr konntet, ihr musstet",
+     "Sie wollten, Sie konnten, Sie mussten"
+    ]
+   },
+   "examples": [
+    "Als Kind wollte ich Musikerin werden.",
+    "Wir konnten den Schlüssel nicht finden.",
+    "Musstet ihr am Samstag arbeiten?",
+    "Meine Schwester wollte an der Universität studieren."
+   ],
+   "checks": [
+    {
+     "show": "Meine Mutter ___ gestern nicht anrufen.",
+     "options": [
+      "konntet",
+      "konnten",
+      "konnte"
+     ],
+     "answer": "konnte"
+    },
+    {
+     "options": [
+      "Warum du wolltest nicht mitkommen?",
+      "Warum wolltest du nicht mitkommen?",
+      "Warum wolltest du nicht mitgekommen?"
+     ],
+     "answer": "Warum wolltest du nicht mitkommen?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "können",
+      "ich kann",
+      "ich konnte"
+     ],
+     [
+      "müssen",
+      "ich muss",
+      "ich musste"
+     ],
+     [
+      "dürfen",
+      "ich darf",
+      "ich durfte"
+     ],
+     [
+      "mögen",
+      "ich mag",
+      "ich mochte"
+     ],
+     [
+      "wollen",
+      "ich will",
+      "ich wollte"
+     ],
+     [
+      "sollen",
+      "ich soll",
+      "ich sollte"
+     ]
+    ],
+    "say": [
+     "ich kann, ich konnte",
+     "ich muss, ich musste",
+     "ich darf, ich durfte",
+     "ich mag, ich mochte",
+     "ich will, ich wollte",
+     "ich soll, ich sollte"
+    ]
+   },
+   "examples": [
+    "Früher mochte ich keinen Kaffee.",
+    "Oleh durfte gestern früher gehen.",
+    "Was sollten wir heute mitbringen?"
+   ],
+   "checks": [
+    {
+     "say": "Er konnte das nicht lesen.",
+     "options": [
+      "konnte",
+      "könnte",
+      "kann"
+     ],
+     "answer": "konnte"
+    },
+    {
+     "show": "Gestern ___ wir eine Stunde warten.",
+     "options": [
+      "müssten",
+      "mussten",
+      "mussen"
+     ],
+     "answer": "mussten"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich durfte dort nicht parken.",
+      ""
+     ],
+     [
+      "Ich musste dort nicht parken.",
+      ""
+     ],
+     [
+      "Ich durfte dort parken.",
+      ""
+     ],
+     [
+      "Ich musste dort parken.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "In der Schule durften wir nicht essen.",
+    "Am Sonntag musste ich nicht früh aufstehen.",
+    "Als Kind durfte ich nur am Wochenende fernsehen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wir durften nichts bezahlen.",
+      "Wir mochten nichts bezahlen.",
+      "Wir mussten nichts bezahlen."
+     ],
+     "answer": "Wir mussten nichts bezahlen."
+    },
+    {
+     "options": [
+      "Wir durften kein Handy benutzen.",
+      "Wir mussten kein Handy benutzen.",
+      "Wir wollten kein Handy benutzen."
+     ],
+     "answer": "Wir durften kein Handy benutzen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich möchte Ärztin werden.",
+      "Ich wollte Ärztin werden."
+     ],
+     [
+      "Er möchte mitkommen.",
+      "Er wollte mitkommen."
+     ],
+     [
+      "Ich mag Musik.",
+      "Ich mochte Musik."
+     ],
+     [
+      "Sie mag keinen Käse.",
+      "Sie mochte keinen Käse."
+     ]
+    ],
+    "say": [
+     "Ich möchte Ärztin werden. Ich wollte Ärztin werden.",
+     "Er möchte mitkommen. Er wollte mitkommen.",
+     "Ich mag Musik. Ich mochte Musik.",
+     "Sie mag keinen Käse. Sie mochte keinen Käse."
+    ]
+   },
+   "examples": [
+    "Mit 15 Jahren wollte ich Mechaniker werden.",
+    "Meine Großeltern mochten den Winter nicht.",
+    "Eigentlich wollten wir heute grillen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Letztes Jahr möchtete ich einen Kurs machen.",
+      "Letztes Jahr möchte ich einen Kurs machen.",
+      "Letztes Jahr wollte ich einen Kurs machen."
+     ],
+     "answer": "Letztes Jahr wollte ich einen Kurs machen."
+    },
+    {
+     "show": "Als Kind ___ Iryna keine Milch.",
+     "options": [
+      "möchte",
+      "mochte",
+      "machte"
+     ],
+     "answer": "mochte"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich konnte nicht kommen,",
+      "weil ich arbeiten musste."
+     ],
+     [
+      "Ich konnte nicht anrufen,",
+      "weil mein Handy kaputt war."
+     ],
+     [
+      "Wir mussten warten,",
+      "weil der Zug Verspätung hatte."
+     ],
+     [
+      "Sie ist nach Köln gekommen,",
+      "weil sie hier lernen wollte."
+     ]
+    ],
+    "say": [
+     "Ich konnte nicht kommen, weil ich arbeiten musste.",
+     "Ich konnte nicht anrufen, weil mein Handy kaputt war.",
+     "Wir mussten warten, weil der Zug Verspätung hatte.",
+     "Sie ist nach Köln gekommen, weil sie hier lernen wollte."
+    ]
+   },
+   "examples": [
+    "Er war müde, weil er in der Nacht arbeiten musste.",
+    "Ich bin geblieben, weil ich helfen wollte.",
+    "Es war schade, dass ihr nicht mitkommen konntet."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich habe nicht angerufen, weil ich schlafen wollte.",
+      "Ich habe nicht angerufen, weil ich wollte schlafen.",
+      "Ich habe nicht angerufen, weil wollte ich schlafen."
+     ],
+     "answer": "Ich habe nicht angerufen, weil ich schlafen wollte."
+    },
+    {
+     "show": "Weil kein Bus gefahren ist, ___ .",
+     "options": [
+      "wir mussten zu Fuß gehen",
+      "mussten wir zu Fuß gehen",
+      "mussten wir zu Fuß gegangen"
+     ],
+     "answer": "mussten wir zu Fuß gehen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich habe arbeiten müssen.",
+      "Ich musste arbeiten."
+     ],
+     [
+      "Sie hat nicht kommen können.",
+      "Sie konnte nicht kommen."
+     ],
+     [
+      "Das habe ich nicht gewollt.",
+      "Das wollte ich nicht."
+     ]
+    ],
+    "say": [
+     "Ich habe arbeiten müssen. Ich musste arbeiten.",
+     "Sie hat nicht kommen können. Sie konnte nicht kommen.",
+     "Das habe ich nicht gewollt. Das wollte ich nicht."
+    ]
+   },
+   "examples": [
+    "Er hat lange warten müssen.",
+    "Das habe ich nicht gewusst und nicht gewollt.",
+    "Früher hat sie gut Spanisch gekonnt."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wir müssen zu Hause bleiben.",
+      "Wir wollten zu Hause bleiben.",
+      "Wir mussten zu Hause bleiben."
+     ],
+     "answer": "Wir mussten zu Hause bleiben."
+    },
+    {
+     "options": [
+      "Das konnte ich nicht.",
+      "Das kannte ich nicht.",
+      "Das kann ich nicht."
+     ],
+     "answer": "Das konnte ich nicht."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Mechaniker",
+      "die Mechanikerin",
+      ""
+     ],
+     [
+      "der Musiker",
+      "die Musikerin",
+      ""
+     ],
+     [
+      "der Polizist",
+      "die Polizistin",
+      ""
+     ],
+     [
+      "der Arzt",
+      "die Ärztin",
+      ""
+     ],
+     [
+      "der Koch",
+      "die Köchin",
+      ""
+     ],
+     [
+      "der Kaufmann",
+      "die Kauffrau",
+      ""
+     ],
+     [
+      "der Krankenpfleger",
+      "die Krankenschwester",
+      ""
+     ],
+     [
+      "der Pflegefachmann",
+      "die Pflegefachfrau",
+      ""
+     ]
+    ],
+    "say": [
+     "der Mechaniker, die Mechanikerin",
+     "der Musiker, die Musikerin",
+     "der Polizist, die Polizistin",
+     "der Arzt, die Ärztin",
+     "der Koch, die Köchin",
+     "der Kaufmann, die Kauffrau",
+     "der Krankenpfleger, die Krankenschwester",
+     "der Pflegefachmann, die Pflegefachfrau"
+    ]
+   },
+   "examples": [
+    "Meine Schwester ist Polizistin in Rabat.",
+    "Diego ist Azubi in einem Restaurant.",
+    "Früher war mein Vater Kaufmann."
+   ],
+   "checks": [
+    {
+     "options": [
+      "die Kaufmännin",
+      "die Kaufmann",
+      "die Kauffrau"
+     ],
+     "answer": "die Kauffrau"
+    },
+    {
+     "options": [
+      "Krankenpfleger",
+      "Pflegefachfrau",
+      "Arbeitskollegin"
+     ],
+     "answer": "Pflegefachfrau"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Schule",
+      "Ich bin zwölf Jahre zur Schule gegangen."
+     ],
+     [
+      "Ausbildung",
+      "Ich habe eine Ausbildung zum Koch gemacht."
+     ],
+     [
+      "Studium",
+      "Ich habe in Casablanca Musik studiert."
+     ],
+     [
+      "Arbeit",
+      "Ich habe vier Jahre in einer Firma gearbeitet."
+     ],
+     [
+      "Deutschland",
+      "Hier wollte ich zuerst Deutsch lernen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Nach der Schule wollte ich sofort Geld verdienen.",
+    "In meiner Heimat habe ich als Lehrerin gearbeitet.",
+    "Hier musste ich viele Formulare ausfüllen.",
+    "Jetzt mache ich eine Ausbildung."
+   ],
+   "checks": [
+    {
+     "options": [
+      "in der Berufsschule",
+      "an der Universität",
+      "in der Grundschule"
+     ],
+     "answer": "in der Berufsschule"
+    },
+    {
+     "options": [
+      "Ich habe vier Jahre wie Koch gearbeitet.",
+      "Ich habe vier Jahre als Koch gearbeitet.",
+      "Ich bin vier Jahre als Koch gearbeitet."
+     ],
+     "answer": "Ich habe vier Jahre als Koch gearbeitet."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Mein Weg: Samuel, 38, Krankenpfleger",
+   "de": "Ich komme aus Ghana. Als Kind wollte ich Musiker werden. Mein Vater war dagegen, weil man mit Musik wenig Geld verdient. Nach der Schule habe ich eine Ausbildung zum Krankenpfleger gemacht und acht Jahre in einem Krankenhaus gearbeitet.\n\nIn Deutschland durfte ich am Anfang nicht in meinem Beruf arbeiten, weil mein Abschluss noch nicht anerkannt war. Ich musste viele Papiere schicken, Deutsch lernen und eine Prüfung machen. Das hat zwei Jahre gedauert. In dieser Zeit konnte ich in der Küche von einem Krankenhaus arbeiten.\n\nHeute arbeite ich wieder als Krankenpfleger. Und am Wochenende? Da mache ich mit Freunden Musik!",
+   "checks": [
+    {
+     "options": [
+      "Samuel konnte nicht singen.",
+      "Das Studium war zu teuer.",
+      "Musiker verdienen wenig."
+     ],
+     "answer": "Musiker verdienen wenig."
+    },
+    {
+     "options": [
+      "Deutsch lernen und eine Prüfung machen",
+      "acht Jahre in einem Krankenhaus arbeiten",
+      "noch einmal in die Schule gehen"
+     ],
+     "answer": "Deutsch lernen und eine Prüfung machen"
+    },
+    {
+     "show": "Samuel macht heute keine Musik mehr.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  },
+  {
+   "kind": "ad",
+   "titleDe": "Ausbildung in der Küche",
+   "de": "Wir suchen zum 1. August zwei Auszubildende zum Koch oder zur Köchin!\n\nDie Ausbildung dauert drei Jahre. Du arbeitest in unserem Hotel und gehst an zwei Tagen in der Woche in die Berufsschule. Du bekommst jeden Monat Geld und hast 28 Tage Urlaub.\n\nNotwendig sind ein Schulabschluss und Deutschkenntnisse (B1). Dein Abschluss ist aus dem Ausland? Kein Problem, wir helfen dir. Erfahrung in der Küche ist nicht notwendig.\n\nDas passt zu dir? Schick uns bis zum 15. März deinen Lebenslauf! Fragen? Ruf uns an: 0221 000000.",
+   "checks": [
+    {
+     "show": "Man lernt im Hotel und in der Schule.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    },
+    {
+     "show": "Man braucht Erfahrung als Koch.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "show": "Am 1. April kann man den Lebenslauf noch schicken.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich könnte gestern nicht kommen.",
+   "Ich konnte gestern nicht kommen."
+  ],
+  [
+   "Als Kind möchte ich Lehrer werden.",
+   "Als Kind wollte ich Lehrer werden."
+  ],
+  [
+   "Wir musste lange warten.",
+   "Wir mussten lange warten."
+  ],
+  [
+   "Er konnte nicht gekommen.",
+   "Er konnte nicht kommen."
+  ],
+  [
+   "Ich war müde, weil ich musste arbeiten.",
+   "Ich war müde, weil ich arbeiten musste."
+  ],
+  [
+   "Ich habe gestern gemusst arbeiten.",
+   "Ich musste gestern arbeiten."
+  ],
+  [
+   "Sie wollte eine Ärztin werden.",
+   "Sie wollte Ärztin werden."
+  ]
+ ],
+ "cloze": {
+  "text": "Liebe Frau Berger,\nes tut mir leid, dass ich gestern nicht im Kurs war. Ich {0} leider nicht kommen, weil ich bis acht Uhr arbeiten {1}. Ein Kollege war krank, und wir {2} viele Gäste. Eigentlich {3} ich Sie anrufen, aber mein Handy war kaputt. Das Telefon im Restaurant {4} wir nicht benutzen, es ist nur für die Gäste. Was {5} wir für Freitag lernen? Können Sie mir bitte die Hausaufgabe schicken?\nViele Grüße\nDiego",
+  "gaps": [
+   [
+    [
+     "könnte",
+     "konnte",
+     "kann"
+    ],
+    "konnte"
+   ],
+   [
+    [
+     "musstet",
+     "mussten",
+     "musste"
+    ],
+    "musste"
+   ],
+   [
+    [
+     "hatten",
+     "waren",
+     "hatte"
+    ],
+    "hatten"
+   ],
+   [
+    [
+     "möchte",
+     "wollte",
+     "will"
+    ],
+    "wollte"
+   ],
+   [
+    [
+     "mussten",
+     "mochten",
+     "durften"
+    ],
+    "durften"
+   ],
+   [
+    [
+     "sollten",
+     "solltet",
+     "sollte"
+    ],
+    "sollten"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 40,
+  "starts": [
+   [
+    "Als Kind wollte ich …",
+    "Als Kind wollte ich Musikerin werden."
+   ],
+   [
+    "Nach der Schule musste ich …",
+    "Nach der Schule musste ich Geld verdienen."
+   ],
+   [
+    "Mit 15 Jahren durfte ich nicht …",
+    "Mit 15 Jahren durfte ich nicht allein in die Stadt fahren."
+   ],
+   [
+    "Am Anfang konnte ich in Deutschland …",
+    "Am Anfang konnte ich in Deutschland nur wenig verstehen."
+   ],
+   [
+    "Karte: „Beruf“",
+    "Was wollten Sie als Kind werden?"
+   ]
+  ],
+  "model": "Lieber Jonas,\nes tut mir leid, dass ich gestern nicht gekommen bin. Ich musste im Restaurant bleiben, weil eine Kollegin krank war. Ich wollte dich anrufen, aber mein Handy war kaputt. Hast du am Sonntag Zeit?\nDiego"
+ },
+ "words": [
+  [
+   "die Ausbildung",
+   "noun",
+   "Meine Ausbildung dauert drei Jahre.",
+   "die Ausbildungen",
+   ""
+  ],
+  [
+   "der Auszubildende",
+   "noun",
+   "Die Auszubildenden haben heute Schule.",
+   "die Auszubildenden",
+   "ein Auszubildender, eine Auszubildende"
+  ],
+  [
+   "die Berufsschule",
+   "noun",
+   "Am Dienstag gehe ich in die Berufsschule.",
+   "die Berufsschulen",
+   ""
+  ],
+  [
+   "die Universität",
+   "noun",
+   "Die Universität liegt im Zentrum.",
+   "die Universitäten",
+   "kurz: die Uni"
+  ],
+  [
+   "das Stipendium",
+   "noun",
+   "Mit einem Stipendium konnte sie studieren.",
+   "die Stipendien",
+   ""
+  ],
+  [
+   "der Abschluss",
+   "noun",
+   "Welchen Abschluss haben Sie?",
+   "die Abschlüsse",
+   ""
+  ],
+  [
+   "die Kenntnisse",
+   "noun",
+   "Für die Stelle braucht man Kenntnisse in Englisch.",
+   "die Kenntnisse",
+   "nur Plural"
+  ],
+  [
+   "sich bewerben",
+   "verb",
+   "Ich bewerbe mich bei einer Firma in Bonn.",
+   "",
+   "bewirbt sich, hat sich beworben"
+  ],
+  [
+   "die Bewerbung",
+   "noun",
+   "Haben Sie meine Bewerbung bekommen?",
+   "die Bewerbungen",
+   ""
+  ],
+  [
+   "der Lebenslauf",
+   "noun",
+   "Mein Lebenslauf hat nur eine Seite.",
+   "die Lebensläufe",
+   ""
+  ],
+  [
+   "das Vorstellungsgespräch",
+   "noun",
+   "Morgen habe ich ein Vorstellungsgespräch.",
+   "die Vorstellungsgespräche",
+   ""
+  ],
+  [
+   "anerkennen",
+   "verb",
+   "Deutschland hat meinen Abschluss anerkannt.",
+   "",
+   "erkennt an, hat anerkannt"
+  ],
+  [
+   "die Arbeitserlaubnis",
+   "noun",
+   "Ohne Arbeitserlaubnis darf er nicht arbeiten.",
+   "die Arbeitserlaubnisse",
+   ""
+  ],
+  [
+   "die Erlaubnis",
+   "noun",
+   "Haben Sie die Erlaubnis vom Chef?",
+   "die Erlaubnisse",
+   ""
+  ],
+  [
+   "verbieten",
+   "verb",
+   "Der Arzt hat ihm den Sport verboten.",
+   "",
+   "+ Dativ; hat verboten"
+  ],
+  [
+   "schaffen",
+   "verb",
+   "Sie hat die Prüfung geschafft!",
+   "",
+   "hat geschafft"
+  ],
+  [
+   "der Traum",
+   "noun",
+   "Mein Traum ist ein Café am Meer.",
+   "die Träume",
+   ""
+  ],
+  [
+   "träumen",
+   "verb",
+   "Heute Nacht habe ich schlecht geträumt.",
+   "",
+   "hat geträumt"
+  ],
+  [
+   "der Kaufmann",
+   "noun",
+   "Er arbeitet als Kaufmann bei einer Firma.",
+   "die Kaufleute",
+   "die Kauffrau"
+  ],
+  [
+   "der Mechaniker",
+   "noun",
+   "Der Mechaniker repariert mein Auto.",
+   "die Mechaniker",
+   "die Mechanikerin"
+  ],
+  [
+   "der Krankenpfleger",
+   "noun",
+   "Der Krankenpfleger bringt die Tabletten.",
+   "die Krankenpfleger",
+   ""
+  ],
+  [
+   "die Krankenschwester",
+   "noun",
+   "Die Krankenschwester war sehr nett.",
+   "die Krankenschwestern",
+   ""
+  ],
+  [
+   "der Polizist",
+   "noun",
+   "Der Polizist hat uns geholfen.",
+   "die Polizisten",
+   "die Polizistin"
+  ],
+  [
+   "der Musiker",
+   "noun",
+   "Der Musiker spielt heute im Park.",
+   "die Musiker",
+   "die Musikerin"
+  ],
+  [
+   "notwendig",
+   "adjective",
+   "Eine Anmeldung ist notwendig.",
+   "",
+   ""
+  ],
+  [
+   "der Workshop",
+   "noun",
+   "Der Workshop dauert einen Tag.",
+   "die Workshops",
+   ""
+  ],
+  [
+   "die Messe",
+   "noun",
+   "Auf der Messe zeigen Firmen ihre Berufe.",
+   "die Messen",
+   ""
+  ]
+ ],
+ "also": {
+  "16": [
+   "Wir durften nicht im Unterricht telefonieren"
+  ],
+  "23": [
+   "Lehre"
+  ],
+  "24": [
+   "hatte"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Als Kind wollte ich Polizist werden, dann war ich Mechaniker, und jetzt bin ich Fahrer.",
+   [
+    "Mechaniker",
+    "Polizist",
+    "Fahrer"
+   ],
+   "Fahrer"
+  ],
+  [
+   "choice",
+   [
+    "Gestern könnten wir das Haus nicht finden.",
+    "Gestern konnten wir das Haus nicht finden.",
+    "Gestern konnte wir das Haus nicht finden."
+   ],
+   "Gestern konnten wir das Haus nicht finden."
+  ],
+  [
+   "match",
+   [
+    [
+     "können",
+     "ich konnte"
+    ],
+    [
+     "kennen",
+     "ich kannte"
+    ],
+    [
+     "dürfen",
+     "ich durfte"
+    ],
+    [
+     "mögen",
+     "ich mochte"
+    ],
+    [
+     "machen",
+     "ich machte"
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Ich ___ letzte Nacht nicht schlafen. (können)",
+   "konnte"
+  ],
+  [
+   "gap",
+   "___ ihr am Sonntag auch arbeiten? (müssen)",
+   "Musstet"
+  ],
+  [
+   "gap",
+   "Warum ___ du am Samstag nicht feiern? (wollen)",
+   "wolltest"
+  ],
+  [
+   "gap",
+   "Als Kind ___ ich keine Tomaten. (mögen)",
+   "mochte"
+  ],
+  [
+   "gap",
+   "Meine Schwester ___ mit 16 Jahren nicht allein reisen. (dürfen)",
+   "durfte"
+  ],
+  [
+   "hear",
+   "Leider konnten wir nicht lange bleiben.",
+   [
+    "konnten",
+    "könnten",
+    "können"
+   ],
+   "konnten"
+  ],
+  [
+   "choice",
+   [
+    "Wir mussten in der Firma nicht rauchen.",
+    "Wir durften in der Firma nicht rauchen.",
+    "Wir wollten in der Firma nicht rauchen."
+   ],
+   "Wir durften in der Firma nicht rauchen."
+  ],
+  [
+   "choice",
+   [
+    "Wir durften am Samstag nicht kommen.",
+    "Wir konnten am Samstag nicht kommen.",
+    "Wir mussten am Samstag nicht kommen."
+   ],
+   "Wir mussten am Samstag nicht kommen."
+  ],
+  [
+   "rewrite",
+   "Heute muss ich lange warten. → Gestern …",
+   "Gestern musste ich lange warten."
+  ],
+  [
+   "rewrite",
+   "Er kann nicht schwimmen. → Früher …",
+   "Früher konnte er nicht schwimmen."
+  ],
+  [
+   "rewrite",
+   "Ich möchte in Berlin wohnen. → Früher …",
+   "Früher wollte ich in Berlin wohnen."
+  ],
+  [
+   "order",
+   "Er ist später gekommen, weil er einkaufen musste"
+  ],
+  [
+   "order",
+   "Wir durften im Unterricht nicht telefonieren"
+  ],
+  [
+   "listen",
+   "Nach der Schule wollte sie an der Universität studieren.",
+   "Nach der Schule ___ sie an der Universität studieren.",
+   "wollte"
+  ],
+  [
+   "hear",
+   "Am Samstag musste ich nicht arbeiten. Ich konnte lange schlafen.",
+   [
+    "Sie hatte frei.",
+    "Sie hat gearbeitet.",
+    "Sie war krank."
+   ],
+   "Sie hatte frei."
+  ],
+  [
+   "choice",
+   [
+    "Ich muss lange suchen.",
+    "Ich wollte lange suchen.",
+    "Ich musste lange suchen."
+   ],
+   "Ich musste lange suchen."
+  ],
+  [
+   "gap",
+   "Er ist Kaufmann, und seine Schwester ist ___ .",
+   "Kauffrau"
+  ],
+  [
+   "match",
+   [
+    [
+     "die Berufsschule",
+     "Dort lernen Azubis."
+    ],
+    [
+     "das Stipendium",
+     "Geld für das Studium"
+    ],
+    [
+     "der Lebenslauf",
+     "eine Seite über Schule und Beruf"
+    ],
+    [
+     "das Vorstellungsgespräch",
+     "Man spricht mit der Firma."
+    ],
+    [
+     "die Erlaubnis",
+     "Man darf etwas tun."
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Er hat sich gestern bei drei Firmen ___ . (bewerben)",
+   "beworben"
+  ],
+  [
+   "gap",
+   "Diego macht eine ___ zum Koch.",
+   "Ausbildung"
+  ],
+  [
+   "gap",
+   "Sie war glücklich, weil sie die Prüfung geschafft ___ .",
+   "hat"
+  ],
+  [
+   "gap",
+   "Ich wollte ___ Chef eine E-Mail schreiben. (mein)",
+   "meinem"
+  ],
+  [
+   "choice",
+   [
+    "Ich sollte den Brief auf dem Tisch legen.",
+    "Ich sollte den Brief auf den Tisch legen.",
+    "Ich sollte den Brief auf den Tisch liegen."
+   ],
+   "Ich sollte den Brief auf den Tisch legen."
+  ],
+  [
+   "order",
+   "Ich glaube, dass sie die Stelle bekommen hat"
+  ],
+  [
+   "rewrite",
+   "Ich konnte nicht schreiben. Mein Computer war kaputt. → Ich konnte nicht schreiben, weil …",
+   "Ich konnte nicht schreiben, weil mein Computer kaputt war."
+  ],
+  [
+   "speak",
+   "Tut mir leid, ich konnte nicht früher kommen."
+  ],
+  [
+   "speak",
+   "Ich war müde, weil ich früh aufstehen musste."
+  ]
+ ]
+}

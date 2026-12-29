@@ -1,0 +1,759 @@
+{
+ "title": "Alfabe — Das Alphabet",
+ "intro": "Almanca 26 harf ve dört ek harfle yazılır: ä, ö, ü ve ß. Harflerin çoğu hemen her kelimede aynı okunur, bu yüzden yeni kelimeleri kısa sürede yüksek sesle okuyabilirsiniz. Bu ders, normalde başka bir alfabe kullanıyorsanız da size yardımcı olur. Tablolardaki her satırda bir ses düğmesi vardır. Önce dinleyin, sonra üç kez yüksek sesle söyleyin.",
+ "goals": [
+  "Alman alfabesinin bütün harflerinin adını söylemek",
+  "telefonda ve sınavda adınızı harf harf söylemek",
+  "**ä, ö, ü** ve **ß** seslerini söylemek",
+  "**ei, ie, eu, sch** ve **st** gibi harf çiftlerini okumak",
+  "bir kelimenin nasıl yazıldığını sormak"
+ ],
+ "dialogue": {
+  "scene": "Priya bir Almanca kursuna katılmak istiyor. Herr Lang dil okulunun bürosunda çalışıyor ve onun adını yazıyor. Dinleyin ve harflere dikkat edin.",
+  "lines": [
+   "Merhaba! Soyadınız nedir, lütfen?",
+   "Nair.",
+   "Bu nasıl yazılır?",
+   "Harf harf söylüyorum: N, A, I, R.",
+   "Teşekkürler. Peki adınız?",
+   "Priya. P, R, I, Y, A.",
+   "J ile mi, Y ile mi?",
+   "Y ile, lütfen.",
+   "Teşekkürler, Frau Nair. İsim şimdi doğru."
+  ],
+  "checks": [
+   [
+    "Priya'nın soyadı nedir?",
+    "Harf harf söylüyor: N, A, I, R.",
+    "İkinci harf A, E değil.",
+    "Sadece dört harf var: N, A, I, R."
+   ],
+   [
+    "Herr Lang ismin nasıl yazıldığını bilmiyor. Ne soruyor?",
+    "Bu soru şu demek: Bu nasıl yazılır?",
+    "Bu, anlam sorar. Burada soyadının çevrilmesi gerekmiyor.",
+    "Bununla adını soruyor."
+   ],
+   [
+    "**Priya** isminde I harfinden sonra hangi harf geliyor?",
+    "Priya diyor ki: „Mit **Y**, bitte.“",
+    "Herr Lang J olup olmadığını soruyor, ama Priya Y diyor.",
+    "A son harftir. Y ondan önce gelir."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "A'dan M'ye harfler",
+   "text": "Her harfin iki şekli vardır: **büyük** harf (A) ve **küçük** harf (a). İkisi aynı okunur. Almanca soldan sağa yazılır. b ile d, p ile q ya da büyük I ile küçük l gibi çiftlere dikkatle bakın.\n\nŞunlar büyük harfle yazılır:\n\n• cümlenin ilk kelimesi\n• özel isimler: Priya, Berlin\n• her isim: das Hotel\n• kibar kelimeler Sie (siz) ve Ihr (sizin)\n\nHer harfin bir **adı** ve bir **sesi** vardır. Harf harf söylerken ada ihtiyacınız olur. Okurken sese ihtiyacınız olur. B harfinin adında uzun bir e vardır, ama **Baby** kelimesinde yalnızca kısa b'yi duyarsınız.\n\nSes düğmesi önce adı, sonra kelimeyi söyler. Bazı açıklamalar ağzın ne yaptığını anlatır. Elinizi boğazınıza koyun: titriyorsa ses sesli (ötümlü) demektir.",
+   "note": "Almancada büyük **I** noktasızdır ama Türkçedeki ı gibi okunmaz: i sesidir. Türkçe alışkanlığıyla **ı** diye okumamaya dikkat edin.",
+   "head": [
+    "harf",
+    "kelime",
+    "ses"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(elma)",
+     "(bebek)",
+     "(bilgisayar)",
+     "(Almanya)",
+     "(fil)",
+     "(fotoğraf)",
+     "(bardak)",
+     "(otel)",
+     "(internet)",
+     "(evet)",
+     "(kahve)",
+     "(lamba)",
+     "(müzik)"
+    ],
+    [
+     "Türkçe a gibi, ağız iyice açık",
+     "Türkçe b gibi",
+     "çoğu zaman K gibi (Türkçe c gibi değil)",
+     "Türkçe d gibi",
+     "dudaklar hafif açık, ağız köşeleri yanlara",
+     "Türkçe f gibi",
+     "Türkçe g gibi, ağzın arkasında",
+     "Türkçe h gibi, sadece nefes",
+     "Türkçe i gibi, dudaklar iyice yanlara",
+     "Türkçe y gibi",
+     "Türkçe k gibi, biraz nefesli",
+     "dil ucu dişlerin arkasında kalır",
+     "Türkçe m gibi, dudaklar kapalı"
+    ]
+   ],
+   "examples": [
+    "Bu bir otel.",
+    "Bu bir bardak.",
+    "Bu, alfabe."
+   ],
+   "checks": [
+    [
+     "**G** harfinin küçüğü hangisi?",
+     "G ve g aynı harftir.",
+     "Bu küçük Q'dur. Çizgisi sağ tarafta aşağı iner, sola doğru kanca yoktur.",
+     "Bu küçük J'dir. Noktası vardır."
+    ],
+    [
+     "Hangi kelime doğru yazılmış?",
+     "**Hotel** bir isimdir, bu yüzden büyük harfle başlar.",
+     "**Hotel** bir isimdir ve büyük harf ister.",
+     "İsmin yalnızca ilk harfi büyük yazılır."
+    ],
+    [
+     "Dinleyin. Hangi harfi duyuyorsunuz?",
+     "**H** harfinin adı Ha'dır: önce sadece nefes, sonra uzun a.",
+     "**K** harfinin adı Ka'dır. Nefesle değil, sert bir k ile başlar.",
+     "**A** harfinin adı yalnızca uzun a'dır, önünde nefes yoktur."
+    ]
+   ]
+  },
+  {
+   "title": "N'den Z'ye harfler",
+   "text": "İşte ikinci yarı. Bu harflerin bazılarına özellikle dikkat edin, çünkü başka dillerde farklı kullanılırlar:\n\n• **R** ağzın arkasında, neredeyse boğazda söylenir. Birçok bölgede insanlar onu dil ucuyla yuvarlar. İkisi de iyi Almancadır.\n• Kelime başında, sesli harften önce gelen **S** sesli (ötümlü) söylenir, Türkçedeki z gibi: Sonne. Sesli harfler a, e, i, o, u, ä, ö, ü'dür. Güneyde birçok kişi bu s'yi ötümsüz söyler. İkisini de anlarsınız.\n• **V**, Vater kelimesinde F gibi okunur. V hakkında daha fazlası 6. adımda.\n• **W** her zaman sesli söylenir, üst dişler alt dudakta.\n• **Z** iki sesin birleşimidir: t + s.\n\nKelimelerde **Q** asla tek başına durmaz. Arkasında bir **u** vardır. **Y** harfi azdır. Adı Ypsilon'dur. Kelime sonunda i gibi okunur (Handy), ortada çoğu zaman ü gibi (typisch).",
+   "head": [
+    "harf",
+    "kelime",
+    "ses"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(isim)",
+     "(büyükanne)",
+     "(kâğıt)",
+     "(bilgi yarışması)",
+     "(radyo)",
+     "(güneş)",
+     "(çay)",
+     "(saat)",
+     "(baba)",
+     "(su)",
+     "(taksi)",
+     "(cep telefonu)",
+     "(zaman)"
+    ],
+    [
+     "Türkçe n gibi",
+     "yuvarlak dudaklar",
+     "Türkçe p gibi, biraz nefesli",
+     "u ile birlikte: k + v",
+     "ağzın arkasında",
+     "başta, sesli harften önce: Türkçe z gibi",
+     "Türkçe t gibi, biraz nefesli",
+     "Türkçe u gibi, küçük yuvarlak dudaklar",
+     "burada Türkçe f gibi",
+     "Türkçe v gibi",
+     "k + s",
+     "burada Türkçe i gibi",
+     "t + s, „tsunami“ kelimesindeki gibi"
+    ]
+   ],
+   "examples": [
+    "Bu, radyo.",
+    "Bu, taksi.",
+    "Su bardakta."
+   ],
+   "checks": [
+    [
+     "Hangi harfi t + s olarak duyarsınız?",
+     "**Zeit** t + s ile başlar.",
+     "**Sonne** tek bir sesle başlar ve o ses ötümlüdür.",
+     "X, k + s'dir: Taxi."
+    ],
+    [
+     "Dinleyin. Hangi harfi duyuyorsunuz?",
+     "**Q** harfinin adı Ku'dur: k ve uzun u.",
+     "**U** harfinin adı yalnızca uzun u'dur, önünde k yoktur.",
+     "**K** harfinin adı Ka'dır. Uzun a ile biter."
+    ],
+    [
+     "Elinizi boğazınıza koyun. Hangi kelime titreşen bir sesle başlıyor?",
+     "**W** ötümlüdür.",
+     "**F** sadece havadır.",
+     "Burada **V**, F gibidir: sadece hava."
+    ]
+   ]
+  },
+  {
+   "title": "Dört ek harf: ä, ö, ü, ß",
+   "text": "**ä, ö** ve **ü** harflerine Umlaut denir. Bunlar süslenmiş a, o, u değil, ayrı sesli harflerdir. Harf değişirse kelime de değişir.\n\nSesleri şöyle bulursunuz:\n\n• **ü**: Türkçedeki ü gibidir. Uzun bir i söyleyin, dili orada tutun ve ıslık çalar gibi dudakları küçük ve yuvarlak yapın.\n• **ö**: Türkçedeki ö gibidir. Tee kelimesindeki gibi uzun bir e söyleyin, dili orada tutun ve dudakları yuvarlayın.\n• **ä**: ağzı e'dekinden biraz daha fazla açın.\n\n**ß** harfinin adı **Eszett**'tir. Keskin, ötümsüz bir s'dir. Sadece uzun sesliden ya da ei, ie, au, eu, äu'dan sonra gelir: Straße, heißen. Kısa sesliden sonra genellikle ss yazılır: Wasser. Hiçbir kelime ß ile başlamaz.\n\nBu harfleri nasıl yazacağınızı ilk dersten biliyorsunuz: ae, oe, ue, ss.",
+   "head": [
+    "harf",
+    "kelime",
+    "ses"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(kız)",
+     "(yağ)",
+     "(kapı)",
+     "(sokak)"
+    ],
+    [
+     "ağzı daha açık bir e",
+     "Türkçe ö gibi",
+     "Türkçe ü gibi",
+     "Türkçe s gibi keskin, ötümsüz"
+    ]
+   ],
+   "examples": [
+    "Bu, kapı.",
+    "Bu, yağ.",
+    "Bu, sokak."
+   ],
+   "checks": [
+    [
+     "Diliniz i diyor, dudaklarınız u diyor. Bu hangi harf?",
+     "**ü**, dudaklar küçük ve yuvarlakken söylenen i'dir.",
+     "**ö** için dil e'deki gibi durur.",
+     "**ä** için dudaklar yuvarlak değildir."
+    ],
+    [
+     "**ß** harfinin adı nedir?",
+     "Şöyle denir: Straße mit Eszett.",
+     "Ypsilon, Y'nin adıdır.",
+     "B başka bir harftir. ß bir çeşit s'dir."
+    ],
+    [
+     "Dinleyin. Hangi kelimeyi duyuyorsunuz?",
+     "**ö** duyuyorsunuz: dil e'deki gibi, dudaklar yuvarlak. Kelime çözmek demektir.",
+     "Burada dudaklar yuvarlak değil: uzun e. Kelime okumak demektir.",
+     "Burada dil arkada: uzun o. Kelime kura çekmek demektir."
+    ]
+   ]
+  },
+  {
+   "title": "Adınızı harf harf söyleyin",
+   "text": "Şimdi harflerin **adlarını** kullanacaksınız. Tablo, adları benzer duyulan harfleri bir araya getirir. Bu, onları hatırlamanıza yardım eder.\n\nYan yana iki aynı harf çoğu zaman **Doppel-** diye okunur: A, Doppel-N, A = Anna.\n\nTelefonda B, D, P ve T ya da M ve N kolayca karışır. O zaman **wie** ile bir kelime eklersiniz: M wie Maria. Bilinen herhangi bir kelime ya da isim olabilir.\n\nE-posta adresi için üç kelime daha gerekir: **@** „ät“ diye okunur, nokta **Punkt**'tur, kısa çizgi **Minus** ya da Bindestrich'tir.\n\nA1 sınavının ilk konuşma bölümünde sınav görevlisi sizden bir şeyi, örneğin adınızı harf harf söylemenizi ister: **Buchstabieren Sie bitte Ihren Namen.** Düşünmeden söyleyene kadar çalışın.\n\nAdınız başka bir alfabeden geliyorsa, pasaportunuzda Latin harfleriyle ne yazıyorsa aynen onu söyleyin.",
+   "head": [
+    "harfler",
+    "adlarının ortak yanı"
+   ],
+   "tableCells": [
+    null,
+    [
+     "adı uzun e ile biter",
+     "adı kısa e ile başlar",
+     "adında uzun a vardır",
+     "adı uzun u ile biter",
+     "adı yalnızca uzun sesli harftir",
+     "bu beşinin özel adları var: Jot, Vau, Ix, Ypsilon, Zett"
+    ]
+   ],
+   "examples": [
+    "Bu nasıl yazılır?",
+    "Lütfen adınızı harf harf söyleyin.",
+    "Soyadım Keller: K, E, çift L, E, R.",
+    "Adım Jonas: Jacke'nin J'si."
+   ],
+   "checks": [
+    [
+     "Harfleri dinleyin. Hangi isim?",
+     "W, E, B, E, R duyuyorsunuz: beş harf.",
+     "İlk harf B değil, W.",
+     "I harfi yok."
+    ],
+    [
+     "Harfleri dinleyin. Hangi ismi yazarsınız?",
+     "A, Doppel-N, E duyuyorsunuz. **Doppel-N** nn demektir.",
+     "**Doppel-N**, n'yi iki kez yazmanız demektir.",
+     "Duyduğunuz son harf A değil, E."
+    ],
+    [
+     "Biri bir e-posta adresinde **Punkt** diyor. Ne yazarsınız?",
+     "**der Punkt** noktadır.",
+     "Bu işaret „ät“ diye okunur.",
+     "Bu, Minus ya da Bindestrich'tir."
+    ]
+   ]
+  },
+  {
+   "title": "İki sesli harf, tek ses: ei, ie, eu, äu, au",
+   "text": "Bazı sesli harfler çift halinde durur. Çifti harf harf değil, birlikte okursunuz.\n\n• **ei** açık bir a ile başlar ve i'ye geçer: drei.\n• **ie** yalnızca uzun bir i'dir. e duyulmaz: vier.\n• **eu** ve **äu** aynı okunur. Kısa, açık bir o ile başlar ve i'ye geçer: neun, Häuser.\n• **au** açık bir a ile başlar ve u'ya geçer: Auto.\n\nÖğrenenler çoğu zaman **ei** ile **ie**'yi karıştırır. Örnek olarak bir sayı çifti öğrenin: drei (3) ve vier (4).\n\n**ie** için bir istisna var. Bazı kelimelerde i ve e iki ayrı sestir: Famil**i-e**, Ital**i-e**n, Span**i-e**n, Fer**i-e**n (tatil). Buna ülke adlarında sık rastlarsınız. Ama sondaki her ie böyle değildir: Energ**ie** (enerji) kelimesinde tek bir uzun i'dir. Böyle bir kelime öğrenirken dinleyin.\n\n**ai**, ei ile aynı okunur ama az kullanılır: Mai.",
+   "note": "Türkçede her harf ayrı okunur, Almancada ise bu çiftler tek ses olur: **ei** „ay“, **eu** ve **äu** „oy“ gibidir. Harfleri tek tek „e-i“ ya da „e-u“ diye okumayın.",
+   "head": [
+    "harfler",
+    "kelime",
+    "ses"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(üç)",
+     "(dört)",
+     "(dokuz)",
+     "(evler)",
+     "(araba)",
+     "(aile)",
+     "(İtalya)"
+    ],
+    [
+     "a + i, Türkçe „ay“ gibi",
+     "uzun i",
+     "kısa o + i, Türkçe „oy“ gibi",
+     "kısa o + i, Türkçe „oy“ gibi",
+     "a + u",
+     "iki ses: i + e",
+     "iki ses: i + e"
+    ]
+   ],
+   "examples": [
+    "Bu bir araba.",
+    "Bu, aile.",
+    "Bu üçüncü alıştırma.",
+    "Evler yeni."
+   ],
+   "checks": [
+    [
+     "Hangi kelimede iki harf **tek bir uzun i** olur?",
+     "vier kelimesindeki **ie** tek bir uzun i'dir.",
+     "**ei**, a + i'dir.",
+     "Ital**i-e**n kelimesinde arka arkaya i ve e duyulur."
+    ],
+    [
+     "**Häuser** evler demektir. Hangi kelimede ortada aynı ses var?",
+     "**äu** ve **eu** aynı okunur.",
+     "**au**, a + u'dur. İki noktayla başka bir ses olur.",
+     "**ei**, a + i'dir."
+    ],
+    [
+     "Dinleyin. Hangi kelimeyi duyuyorsunuz?",
+     "Uzun i duyuyorsunuz, **ie** diye yazılır. Kelime şarkılar demektir.",
+     "Bu kelimede **ei** var: a + i. Maalesef demektir.",
+     "Bu kelimede i değil, uzun e var. Deri demektir."
+    ]
+   ]
+  },
+  {
+   "title": "Şaşırtan harfler: w, v, s, z, j",
+   "text": "Bu harfler birçok kişiye tanıdık görünür, ama Almancada kendi sesleri vardır.\n\n**V** harfinin iki sesi vardır:\n\n• Alman kökenli kelimelerde **F** gibi: Vater, vier, viel, ayrıca ver- ile başlayan fiillerde: verstehen\n• başka dillerden gelen çoğu kelimede **W** gibi: Visum, Video, November\n\nVisum ve November sık kullanacağınız kelimelerdir, onları sesleriyle birlikte öğrenin.\n\n**S**, kelime başında sesli harften önce (Sonne) ve iki sesli harf arasında (lesen) ötümlüdür, Türkçedeki z gibi. Kelime sonunda ötümsüzdür: Haus. **ss** ve **ß** hiçbir zaman ötümlü olmaz.\n\n**Z**, t + s'dir, Türkçedeki z değildir: zehn. Zor gelirse „t“ ve „s“'yi önce yavaş, sonra daha hızlı söyleyin.\n\n**W** asla yuvarlak dudaklarla söylenmez. Üst dişler alt dudağa değer: Wasser.\n\n**J**, ja kelimesindeki yumuşak sestir, Türkçedeki y gibi. Yalnızca başka dillerden gelen bazı kelimeler kendi sesini korur: Job, Journalist.",
+   "note": "Dikkat: Almanca **z** „ts“ diye okunur, **j** Türkçedeki y gibidir, **w** ise Türkçedeki v gibidir. En sık yapılan hata **zehn** kelimesini Türkçe z ile söylemektir.",
+   "head": [
+    "harf",
+    "kelime",
+    "ses"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(dört)",
+     "(vize)",
+     "(kasım)",
+     "(kelime)",
+     "(yedi)",
+     "(ev)",
+     "(on)",
+     "(yıl)"
+    ],
+    [
+     "f ile aynı",
+     "w ile aynı",
+     "w ile aynı",
+     "ötümlü, dişler dudakta",
+     "ötümlü",
+     "ötümsüz",
+     "t + s",
+     "Türkçe y gibi"
+    ]
+   ],
+   "examples": [
+    "Bu, vize.",
+    "Kelimeyi anlıyorum.",
+    "Bu on numaralı ev."
+   ],
+   "checks": [
+    [
+     "Hangi kelime **Wasser** ile aynı sesle başlar?",
+     "Bu uluslararası kelimede **V**, W gibi okunur.",
+     "Bu Almanca bir kelime: V, F gibi okunur.",
+     "F ötümlü değildir."
+    ],
+    [
+     "Dinleyin. Hangi kelimeyi duyuyorsunuz?",
+     "Ötümlü **w** duyuyorsunuz, dişler dudakta. Kelime biz demektir.",
+     "Burada **V**, F gibi okunur, sadece hava. Kelime dört demektir.",
+     "Bu kelime doğrudan sesli harfle başlar."
+    ],
+    [
+     "Hangi kelimede **s** ötümlüdür?",
+     "S bir sesli harften önce duruyor, bu yüzden ötümlüdür.",
+     "S kelimenin sonunda: ötümsüz.",
+     "s ortada ve t'den önce: ötümsüz."
+    ]
+   ]
+  },
+  {
+   "title": "sch, sp, st ve ch",
+   "text": "**sch** tek bir sestir, Türkçedeki ş gibi. Dudakları biraz yuvarlayın ve havayı bırakın, sessizlik isterken yaptığınız gibi: Schule.\n\nKelime başındaki **sp** ve **st**: s yazarsınız ama **sch** dersiniz: sprechen, Stadt. Kelimenin bir parçası st ile başlıyorsa da aynıdır: ver-stehen. Ortada ya da sonda normal s + t'dir: Test, ist.\n\n**ch** iki sese sahiptir:\n\n• yumuşak: i, e, ä, ö, ü, ei, eu'dan ve n, l, r'den sonra: ich, richtig. Uzun bir i söyleyin ve içinden hava üfleyin.\n• sert: a, o, u, au'dan sonra: Buch, acht. Hava ağzın arkasında, neredeyse boğazda sürtünür.\n\nSonraki ders bu ikisini yine çalıştırır. Başka dillerden gelen bazı kelimelerin başında başka bir ses vardır: Chef (patron) sch ile, Chaos k ile başlar.\n\n**chs**'de çoğunlukla k + s duyarsınız: sechs. **tsch**, t + sch'dir, Türkçedeki ç gibi: Deutsch.",
+   "head": [
+    "harfler",
+    "kelime",
+    "ses"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(okul)",
+     "(konuşmak)",
+     "(şehir)",
+     "(test)",
+     "(ben)",
+     "(kitap)",
+     "(altı)",
+     "(Almanca)"
+    ],
+    [
+     "Türkçe ş gibi, dudaklar biraz yuvarlak",
+     "sch + p",
+     "sch + t",
+     "normal s + t",
+     "yumuşak, dil i'deki gibi",
+     "sert, ağzın arkasında",
+     "k + s",
+     "t + sch, Türkçe ç gibi"
+    ]
+   ],
+   "examples": [
+    "Almanca konuşuyorum.",
+    "Bu, okul.",
+    "Kitap kolay."
+   ],
+   "checks": [
+    [
+     "Yalnızca s gördüğünüz halde hangi kelimede **sch** dersiniz?",
+     "Kelime başında **St**: sch + t.",
+     "Burada **st** sonda: normal s + t.",
+     "Sondaki S normal, ötümsüz bir s'dir."
+    ],
+    [
+     "Hangi kelimede yumuşak **ch** var?",
+     "**i**'den sonra ch yumuşaktır.",
+     "**u**'dan sonra ch serttir.",
+     "**a**'dan sonra ch serttir."
+    ],
+    [
+     "Dinleyin. Hangi kelimeyi duyuyorsunuz?",
+     "Kısa i ve yumuşak **ch** duyuyorsunuz. Kelime kilise demektir.",
+     "Bu kelimede **sch** var, dudaklar biraz yuvarlak. Kiraz demektir.",
+     "Bu kelimede **ü** var, dudaklar yuvarlak. Mutfak demektir."
+    ]
+   ]
+  },
+  {
+   "title": "qu, ck, tz, ng ve başka dillerden gelen kelimeler",
+   "text": "Son grup küçük.\n\n• **qu** = k + w: Quiz.\n• **ck** tek bir k'dir. Önündeki sesli harf kısadır: Zucker.\n• **tz**, z ile aynıdır: t + s. Önündeki sesli harf kısadır: Platz.\n• **ng** tek bir sestir. Dilin arkası yukarıdadır ve hava burundan çıkar. Ayrıca g söylemeyin: lang.\n• **pf**, çok hızlı söylenen p + f'dir: Apfel.\n• **ph**, f ile aynıdır: Alphabet.\n• **th**, t ile aynıdır: Thema.\n\nAlmancada İngilizce ve Fransızcadan gelen birçok kelime de vardır. Bunlar kendi seslerini az çok korur: **Baby** uzun e ile okunur, **E-Mail** uzun i ile başlar, **Computer** kelimesinde u „yu“ diye okunur. Bunlar için kural yoktur. Kelimeyi bir kez dinleyin ve aynı şekilde söyleyin.",
+   "head": [
+    "harfler",
+    "kelime",
+    "ses"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(bilgi yarışması)",
+     "(şeker)",
+     "(meydan, yer)",
+     "(uzun)",
+     "(elma)",
+     "(alfabe)",
+     "(konu)"
+    ],
+    [
+     "k + w",
+     "tek k, önündeki sesli harf kısa",
+     "t + s, önündeki sesli harf kısa",
+     "burundan çıkan tek ses",
+     "p + f",
+     "f",
+     "t"
+    ]
+   ],
+   "examples": [
+    "Şeker burada.",
+    "E-postayı okuyorum.",
+    "Bebek altı aylık."
+   ],
+   "checks": [
+    [
+     "f harfi olmadığı halde hangi kelimede f sesi var?",
+     "**ph**, f gibi okunur.",
+     "**pf**'de f harfini görebilirsiniz.",
+     "P + l: f sesi yok."
+    ],
+    [
+     "**Zucker** kelimesindeki **ck**: ne duyarsınız?",
+     "**ck** yalnızca bir k'dir. u'nun kısa olduğunu gösterir.",
+     "Bu **z** ya da **tz**'dir.",
+     "Kelimede h yok."
+    ],
+    [
+     "Dinleyin. Hangi kelimeyi duyuyorsunuz?",
+     "**ng** duyuyorsunuz, burundan çıkan tek ses. Kelime şarkı söylemek demektir.",
+     "Burada burun sesinden sonra bir k duyulur. Kelime batmak demektir.",
+     "Burada ortada burundan bir şey çıkmaz ve i uzundur. Kelime kazanmak demektir."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Bu, Priya'nın kurs formu. **Anmeldung** kayıt demektir. İlk satırda şu yazıyor: Lütfen büyük harflerle yazın! Formu okuyun ve cevaplayın.",
+   "checks": [
+    [
+     "Soyadının önünde hangi kelime var?",
+     "**der Familienname** ailenin adıdır: Nair.",
+     "**der Vorname** ön addır: Priya.",
+     "Burada e-posta adresi yer alır."
+    ],
+    [
+     "Diego aynı formu dolduruyor. Adını nasıl yazar?",
+     "Form büyük harf istiyor.",
+     "Bunlar küçük harf. Form büyük harf istiyor.",
+     "Burada yalnızca ilk harf büyük. Form her yerde büyük harf istiyor."
+    ],
+    [
+     "Priya e-posta adresini yüksek sesle okuyor. **priya** ile **nair** arasında ne der?",
+     "Nokta **der Punkt**'tur.",
+     "„ät“, @ işaretidir. nair'den sonra gelir.",
+     "Arada bir çizgi değil, nokta var."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "sch duyarsınız ama **sp** yazarsınız. **st** için de aynıdır: Stadt.",
+  "**drei** kelimesinde ei (a + i) vardır. vier'deki gibi **ie** uzun bir i'dir.",
+  "W sesini duyarsınız ama **V** yazarsınız.",
+  "İsim büyük harfle yazılır ve uzun sesliden sonra ß yazılır. ß yazamıyorsanız ss yazın: Strasse.",
+  "**ver-** „fer“ gibi okunur ama her zaman v ile yazılır.",
+  "**man** genel olarak insanlar demektir. Soruda gereklidir: Bu nasıl yazılır?",
+  "Haddad ailenin adıdır. **Vorname** ise Amina'dır."
+ ],
+ "cloze": {
+  "task": "Oleh kurs sohbetinde kendisini, eşi Iryna'yı ve kızı Sofia'yı tanıtıyor. Harfleri yüksek sesle okuyun ve her boşluk için doğru kelimeyi ya da harfi seçin.",
+  "why": [
+   "**ei**, a + i'dir ve arkasındaki keskin s, ß yazılır.",
+   "Oleh ön ad, Koval soyadıdır.",
+   "İlk satırdaki isme bakın: Ko**v**al.",
+   "Ir**y**na, Y, yani Ypsilon ile yazılır.",
+   "**ph**, f ile aynı sestedir. Diğer çiftler farklı okunur.",
+   "A, B, C … alfabedir."
+  ]
+ },
+ "produce": {
+  "startsTask": "Bu satırları kendi adınızla söyleyin. Sonra örneğe bakın.",
+  "startsText": [
+   "Adım Oleh.",
+   "Soyadım Koval.",
+   "Harf harf söylüyorum: O, L, E, H.",
+   "E-posta adresim oleh nokta koval ät example nokta com."
+  ],
+  "task": "Bir dil okulunun bürosunda söyleyeceklerinizi yazın: adınız ve nasıl yazıldığı (4 ile 15 kelime). Sonra yavaşça yüksek sesle okuyun.",
+  "points": [
+   "Ön adınızı ve soyadınızı tek bir cümlede yazın.",
+   "Soyadınızı ikinci satırda harf harf yazın, her harften sonra virgül koyun."
+  ],
+  "check": [
+   "İsimlerim büyük harfle başlıyor.",
+   "Çift olanlar dahil her harfi söyledim.",
+   "Tabloya bakmadan harfleri yüksek sesle okuyabiliyorum."
+  ]
+ },
+ "words": [
+  [
+   "alfabe",
+   "Alfabede 26 harf vardır."
+  ],
+  [
+   "harf",
+   "B bir harftir."
+  ],
+  [
+   "harf harf söylemek",
+   "İsmi harf harf söylüyorum."
+  ],
+  [
+   "isim",
+   "İsim Weber."
+  ],
+  [
+   "ad",
+   "Onun adı Iryna."
+  ],
+  [
+   "soyadı",
+   "Soyadınız nedir?"
+  ],
+  [
+   "büyük harfle yazılmış",
+   "İsim büyük harfle yazılmış."
+  ],
+  [
+   "resim",
+   "Resim kitapta."
+  ],
+  [
+   "duymak, dinlemek",
+   "Kelimeleri dinliyorum."
+  ],
+  [
+   "okumak",
+   "Metni okuyorum."
+  ],
+  [
+   "yazmak",
+   "Kelimeyi yazıyorum."
+  ],
+  [
+   "konuşmak",
+   "Lütfen yavaş konuşun!"
+  ],
+  [
+   "söylemek",
+   "Frau Berger ne diyor?"
+  ],
+  [
+   "bebek",
+   "Bebeğin adı Mia."
+  ],
+  [
+   "taksi",
+   "İşte bir taksi."
+  ],
+  [
+   "radyo",
+   "Radyo dinliyorum."
+  ],
+  [
+   "bilgisayar",
+   "Bu benim bilgisayarım."
+  ],
+  [
+   "otel",
+   "Otel nerede?"
+  ],
+  [
+   "internet",
+   "Kelime internette."
+  ],
+  [
+   "e-posta",
+   "Bir e-posta yazıyorum."
+  ],
+  [
+   "CD",
+   "Metin CD'de."
+  ]
+ ],
+ "practice": [
+  [
+   "Büyük harfle küçük harfi eşleştirin.",
+   "Büyük ve küçük şekil aynı harfe aittir."
+  ],
+  [
+   "Dinleyin. Hangi harfi duyuyorsunuz?",
+   "E harfinin adı uzun e'dir. I harfinin adı uzun i'dir."
+  ],
+  [
+   "Dinleyin. Hangi harfi duyuyorsunuz?",
+   "W'nin adı ötümlü bir sesle başlar ve uzun e ile biter. V'ye Vau denir."
+  ],
+  [
+   "Dinleyin. Hangi harfi duyuyorsunuz?",
+   "G'nin adı ağzın arkasında başlar ve uzun e ile biter. J'ye Jot denir."
+  ],
+  [
+   "Dinleyin. Hangi harfi duyuyorsunuz?",
+   "Z'ye Zett denir ve t + s ile başlar."
+  ],
+  [
+   "Harfleri dinleyin. Hangi ön ad?",
+   "O, L, E, H duyuyorsunuz."
+  ],
+  [
+   "Harfleri dinleyin. Hangi soyadı?",
+   "B, E, R, G, E, R duyuyorsunuz. İkinci harf E, son harf R."
+  ],
+  [
+   "Dinleyin. Bir kelime bir içecek, biri bir şehir. Hangisini duyuyorsunuz?",
+   "a + i duyuyorsunuz, yani **ei** yazılır: Wein (şarap). **Wien** Viyana şehridir, uzun i ile."
+  ],
+  [
+   "Dinleyin. Hangi kelimeyi duyuyorsunuz?",
+   "Başta t + s duyuyorsunuz: **zehn** (on)."
+  ],
+  [
+   "Dinleyin. Hangi kelimeyi duyuyorsunuz?",
+   "ü, yani yuvarlak dudaklarla i duyuyorsunuz: **Tür** (kapı). **Tier** (hayvan) uzun i ile, **Tor** (büyük kapı, gol kalesi) uzun o ile söylenir."
+  ],
+  [
+   "Kelimeyi resimle eşleştirin.",
+   "Her kelimeyi yüksek sesle de söyleyin."
+  ],
+  [
+   "Hangi kelime f sesiyle başlar?",
+   "**viel** (çok) Almanca bir kelimedir, bu yüzden V, F gibi okunur. **Video** ve **wie** ötümlü bir sesle başlar."
+  ],
+  [
+   "Hangi kelimede i ve e iki ayrı sese aittir?",
+   "Famil**i-e**: önce i, sonra e duyulur."
+  ],
+  [
+   "Eksik iki harfi yazın. 3 sayısı.",
+   "a + i, **ei** yazılır: drei."
+  ],
+  [
+   "Eksik iki harfi yazın. 9 sayısı.",
+   "kısa o + i, **eu** yazılır: neun."
+  ],
+  [
+   "Eksik iki harfi yazın. Kelime konuşmak demektir.",
+   "sch + p dersiniz ve **sp** yazarsınız: sprechen."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "Tek bir uzun i, **ie** yazılır: vier (4)."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "**das Bild** resim demektir."
+  ],
+  [
+   "Harfleri okuyun ve isimli cümleyi yazın.",
+   "A, M, I, N, A = **Amina**."
+  ],
+  [
+   "Harfleri okuyun ve isimli cümleyi yazın.",
+   "**Doppel-D**, dd demektir: **Haddad**."
+  ],
+  [
+   "Kelimeleri sıraya koyun: Bu Almancada nasıl yazılır?",
+   "Wie – schreibt – man – das – auf Deutsch."
+  ],
+  [
+   "Biri ismi çok hızlı harf harf söylüyor ve iki harfi kaçırıyorsunuz. Ne dersiniz?",
+   "**Noch einmal** tekrar, **langsam** daha yavaş konuşma ister."
+  ],
+  [
+   "Dinleyin. Hangi e-posta adresini duyuyorsunuz?",
+   "**Punkt** nokta, **ät** ise @ işaretidir. Minus kelimesi geçmiyor."
+  ],
+  [
+   "Dinleyin. Hangi kelimeyi duyuyorsunuz?",
+   "kısa o + i duyuyorsunuz, **äu** yazılır: Häuser (evler). **heiser** (boğuk sesli) a + i ile, **Haus** ise a + u ile söylenir."
+  ],
+  [
+   "Söyleyin: Bu nasıl yazılır?",
+   ""
+  ],
+  [
+   "Söyleyin: Almanca okuyorum ve konuşuyorum.",
+   ""
+  ]
+ ]
+}

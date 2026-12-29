@@ -1,0 +1,1106 @@
+{
+ "id": "a2-29",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Kita, Schule, Elternabend",
+ "dialogue": {
+  "titleDe": "Beim Elternabend",
+  "lines": [
+   [
+    "Frau Sommer",
+    "Guten Abend! Sind Sie die Mutter von Sofia?"
+   ],
+   [
+    "Iryna",
+    "Ja, Iryna Koval. Wie geht es meiner Tochter im Unterricht?"
+   ],
+   [
+    "Frau Sommer",
+    "Gut! Sie rechnet gern und hilft allen Kindern. Nur beim Lesen braucht sie noch etwas Hilfe."
+   ],
+   [
+    "Iryna",
+    "Was können wir zu Hause machen?"
+   ],
+   [
+    "Frau Sommer",
+    "Lesen Sie ihr jeden Abend zehn Minuten vor, auch auf Ukrainisch."
+   ],
+   [
+    "Iryna",
+    "Das machen wir gern. Gibt es auch Hilfe in der Schule?"
+   ],
+   [
+    "Frau Sommer",
+    "Ja, einmal pro Woche, jeden Dienstag nach dem Unterricht. Einige Kinder aus der Klasse kommen schon."
+   ],
+   [
+    "Iryna",
+    "Dann kommt Sofia auch. Muss ich sie anmelden?"
+   ],
+   [
+    "Frau Sommer",
+    "Nein, tragen Sie sie einfach in diese Liste ein."
+   ],
+   [
+    "Iryna",
+    "Gern. Und wann fahren die Kinder in den Zoo?"
+   ],
+   [
+    "Frau Sommer",
+    "Am 12. Mai. Alle Eltern bekommen morgen einen Brief."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "beim Rechnen",
+     "beim Lesen",
+     "beim Malen"
+    ],
+    "answer": "beim Lesen"
+   },
+   {
+    "options": [
+     "jeden Tag",
+     "einmal im Monat",
+     "einmal pro Woche"
+    ],
+    "answer": "einmal pro Woche"
+   },
+   {
+    "options": [
+     "Iryna schreibt ihren Namen in eine Liste.",
+     "Iryna schreibt einen Brief.",
+     "Iryna ruft im Sekretariat an."
+    ],
+    "answer": "Iryna schreibt ihren Namen in eine Liste."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "der Schüler",
+      "jeder Schüler",
+      "alle Schüler"
+     ],
+     [
+      "die Klasse",
+      "jede Klasse",
+      "alle Klassen"
+     ],
+     [
+      "das Kind",
+      "jedes Kind",
+      "alle Kinder"
+     ]
+    ],
+    "say": [
+     "jeder Schüler, alle Schüler",
+     "jede Klasse, alle Klassen",
+     "jedes Kind, alle Kinder"
+    ]
+   },
+   "examples": [
+    "Jedes Kind bekommt ein Buch.",
+    "Alle Kinder bekommen ein Buch.",
+    "Jede Schule hat ein Sekretariat.",
+    "Alle Eltern sind herzlich eingeladen."
+   ],
+   "checks": [
+    {
+     "show": "___ Kind braucht Hausschuhe.",
+     "options": [
+      "Jedes",
+      "Alle",
+      "Jeder"
+     ],
+     "answer": "Jedes"
+    },
+    {
+     "show": "Alle Lehrer ___ heute einen Termin.",
+     "options": [
+      "hat",
+      "habt",
+      "haben"
+     ],
+     "answer": "haben"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Wer? Was?",
+      "jeder",
+      "jede",
+      "jedes",
+      "alle"
+     ],
+     [
+      "Wen? Was?",
+      "jeden",
+      "jede",
+      "jedes",
+      "alle"
+     ],
+     [
+      "Wem?",
+      "jedem",
+      "jeder",
+      "jedem",
+      "allen"
+     ]
+    ]
+   },
+   "examples": [
+    "Die Lehrerin kennt jeden Vater.",
+    "Der Trainer hilft jedem Jungen.",
+    "In jeder Klasse sind ungefähr 24 Kinder.",
+    "Wir haben mit allen Eltern gesprochen."
+   ],
+   "checks": [
+    {
+     "show": "Sofia spielt gern mit ___ Kindern.",
+     "options": [
+      "alle",
+      "jedem",
+      "allen"
+     ],
+     "answer": "allen"
+    },
+    {
+     "show": "Der Lehrer hat für ___ Schüler ein paar Minuten Zeit.",
+     "options": [
+      "jeder",
+      "jeden",
+      "jedem"
+     ],
+     "answer": "jeden"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "alle",
+      "Alle Kinder sind da."
+     ],
+     [
+      "viele",
+      "Viele Kinder essen in der Schule."
+     ],
+     [
+      "einige, ein paar",
+      "Einige Kinder sind krank."
+     ],
+     [
+      "manche",
+      "Manche Kinder kommen mit dem Bus."
+     ],
+     [
+      "wenige",
+      "Nur wenige Kinder gehen allein nach Hause."
+     ],
+     [
+      "beide",
+      "Beide Eltern arbeiten."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Einige Eltern helfen beim Schulfest.",
+    "Manche Schüler lernen lieber allein.",
+    "Ich habe noch ein paar Fragen.",
+    "Meine beiden Töchter gehen in die Kita."
+   ],
+   "checks": [
+    {
+     "show": "Ein Schuh für links, ein Schuh für rechts: Sofia braucht ein ___ Hausschuhe.",
+     "options": [
+      "paar",
+      "Paar",
+      "Paare"
+     ],
+     "answer": "Paar"
+    },
+    {
+     "say": "Zum Elternabend sind heute nur wenige Eltern gekommen.",
+     "options": [
+      "Fast alle Eltern waren da.",
+      "Niemand war da.",
+      "Nicht viele Eltern waren da."
+     ],
+     "answer": "Nicht viele Eltern waren da."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "die neuen Kinder",
+      "alle neuen Kinder"
+     ],
+     [
+      "die neuen Kinder",
+      "beide neuen Kinder"
+     ],
+     [
+      "zwei neue Kinder",
+      "viele neue Kinder"
+     ],
+     [
+      "zwei neue Kinder",
+      "einige neue Kinder"
+     ],
+     [
+      "zwei neue Kinder",
+      "ein paar neue Kinder"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Alle neuen Schüler treffen sich in der Halle.",
+    "Beide großen Räume sind besetzt.",
+    "Viele junge Eltern suchen einen Babysitter.",
+    "Wir haben ein paar nette Leute kennengelernt."
+   ],
+   "checks": [
+    {
+     "show": "Alle ___ Fenster sind offen.",
+     "options": [
+      "große",
+      "großen",
+      "großer"
+     ],
+     "answer": "großen"
+    },
+    {
+     "show": "In der Kita arbeiten einige ___ Erzieherinnen.",
+     "options": [
+      "junge",
+      "jungen",
+      "junger"
+     ],
+     "answer": "junge"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "jeden Montag",
+      "Jeden Montag geht Sofia schwimmen."
+     ],
+     [
+      "jede Woche",
+      "Wir bekommen jede Woche einen Brief."
+     ],
+     [
+      "alle zwei Wochen",
+      "Der Kurs ist alle zwei Wochen."
+     ],
+     [
+      "zweimal pro Woche",
+      "Er lernt zweimal pro Woche mit einem Freund."
+     ],
+     [
+      "meistens",
+      "Meistens holt Oleh seine Tochter ab."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Einmal pro Jahr macht die Klasse eine Reise.",
+    "Alle vier Stunden braucht das Baby Milch.",
+    "Sie bekommt jeden Freitag Taschengeld."
+   ],
+   "checks": [
+    {
+     "show": "Elterncafé: 3. Mai, 17. Mai, 31. Mai",
+     "options": [
+      "jede Woche",
+      "alle zwei Wochen",
+      "zweimal pro Woche"
+     ],
+     "answer": "alle zwei Wochen"
+    },
+    {
+     "show": "Ich hole meinen Sohn ___ um vier ab, nur am Freitag schon um zwei.",
+     "options": [
+      "meistens",
+      "immer",
+      "nie"
+     ],
+     "answer": "meistens"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Gibt es noch einen freien Platz?",
+      "Ab August haben wir wieder Plätze."
+     ],
+     [
+      "Wie lange dauert die Eingewöhnung?",
+      "Meistens zwei bis vier Wochen."
+     ],
+     [
+      "Wie lange ist die Kita geöffnet?",
+      "Von 7 bis 16.30 Uhr."
+     ],
+     [
+      "Was soll mein Kind mitbringen?",
+      "Hausschuhe, ein Frühstück und warme Kleidung."
+     ]
+    ],
+    "say": [
+     "Gibt es noch einen freien Platz? Ab August haben wir wieder Plätze.",
+     "Wie lange dauert die Eingewöhnung? Meistens zwei bis vier Wochen.",
+     "Wie lange ist die Kita geöffnet? Von 7 bis 16 Uhr 30.",
+     "Was soll mein Kind mitbringen? Hausschuhe, ein Frühstück und warme Kleidung."
+    ]
+   },
+   "examples": [
+    "Ich möchte meine Tochter für August anmelden.",
+    "Meine Schwester darf ihn auch abholen.",
+    "Mein Sohn ist allergisch gegen Nüsse."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Das Kind bleibt sofort den ganzen Tag allein.",
+      "Das Kind geht jetzt in die Schule.",
+      "Ein Elternteil bleibt am Anfang bei dem Kind."
+     ],
+     "answer": "Ein Elternteil bleibt am Anfang bei dem Kind."
+    },
+    {
+     "options": [
+      "Ich möchte meinen Sohn anmelden.",
+      "Ich möchte meinem Sohn anmelden.",
+      "Ich möchte mein Sohn anmelden."
+     ],
+     "answer": "Ich möchte meinen Sohn anmelden."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "1.",
+      "Sehr geehrte Frau Sommer,"
+     ],
+     [
+      "2.",
+      "meine Tochter Sofia, Klasse 1b,"
+     ],
+     [
+      "3.",
+      "kann heute nicht zur Schule kommen, weil sie Fieber hat."
+     ],
+     [
+      "4.",
+      "Sie bleibt bis Mittwoch zu Hause."
+     ],
+     [
+      "5.",
+      "Mit freundlichen Grüßen, Iryna Koval"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Könnten Sie uns bitte die Hausaufgaben schicken?",
+    "Mein Sohn hat morgen einen Termin beim Zahnarzt und kommt erst um zehn Uhr.",
+    "Das neue Schuljahr beginnt im August oder im September."
+   ],
+   "checks": [
+    {
+     "options": [
+      "am nächsten Tag",
+      "am Ende der Woche",
+      "am Morgen vor dem Unterricht"
+     ],
+     "answer": "am Morgen vor dem Unterricht"
+    },
+    {
+     "options": [
+      "Mein Sohn kann heute nicht kommen, weil er Husten haben.",
+      "Mein Sohn kann heute nicht kommen, weil er Husten hat.",
+      "Mein Sohn kann heute nicht gekommen, weil er Husten hat."
+     ],
+     "answer": "Mein Sohn kann heute nicht kommen, weil er Husten hat."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Wie geht es meinem Sohn im Unterricht?",
+      "Er macht gut mit."
+     ],
+     [
+      "Was kann er noch besser machen?",
+      "Er sollte öfter etwas sagen."
+     ],
+     [
+      "Kann er Hilfe bekommen?",
+      "Ja, jeden Dienstag nach dem Unterricht."
+     ],
+     [
+      "Wann haben Sie Sprechstunde?",
+      "Donnerstags von 14 bis 15 Uhr."
+     ]
+    ],
+    "say": [
+     "Wie geht es meinem Sohn im Unterricht? Er macht gut mit.",
+     "Was kann er noch besser machen? Er sollte öfter etwas sagen.",
+     "Kann er Hilfe bekommen? Ja, jeden Dienstag nach dem Unterricht.",
+     "Wann haben Sie Sprechstunde? Donnerstags von 14 bis 15 Uhr."
+    ]
+   },
+   "examples": [
+    "Hat meine Tochter Freunde in der Klasse?",
+    "Ja, mein Kind darf mitfahren.",
+    "Bitte geben Sie den Abschnitt bis Freitag ab."
+   ],
+   "checks": [
+    {
+     "say": "Ihr Sohn rechnet sehr gut und er zeichnet auch schön. Aber er sollte zu Hause mehr lesen.",
+     "options": [
+      "Zeichnen",
+      "Lesen",
+      "Rechnen"
+     ],
+     "answer": "Lesen"
+    },
+    {
+     "options": [
+      "Kann ich einen Termin in Ihrer Sprechstunde bekommen?",
+      "Wann ist der nächste Elternabend?",
+      "Wo ist die Liste für den Ausflug?"
+     ],
+     "answer": "Kann ich einen Termin in Ihrer Sprechstunde bekommen?"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "mail",
+   "titleDe": "Brief an die Eltern der Klasse 1b",
+   "de": "Liebe Eltern,\nam Mittwoch, 12. Mai, fahren wir mit dem Bus in den Zoo. Wir treffen uns um 8 Uhr vor der Schule und sind um 14 Uhr zurück. Jedes Kind braucht ein Frühstück, ein Getränk und eine Regenjacke, aber kein Taschengeld.\nDer Ausflug kostet 9 Euro. Bitte geben Sie das Geld und den Abschnitt bis Freitag, 7. Mai, ab.\nZwei Eltern können mitfahren. Möchten Sie uns helfen? Dann tragen Sie sich bitte in die Liste vor dem Sekretariat ein.\nMit freundlichen Grüßen\nSabine Sommer, Klassenlehrerin\n- - - - - - - - - -\n☐ Ja, mein Kind darf in den Zoo mitfahren.\n☐ Nein, mein Kind darf nicht mitfahren.\nName des Kindes: ________ Unterschrift: ________",
+   "checks": [
+    {
+     "options": [
+      "bis zum 7. Mai",
+      "bis zum 12. Mai",
+      "bis zum Ende des Monats"
+     ],
+     "answer": "bis zum 7. Mai"
+    },
+    {
+     "show": "Die Kinder sollen Geld für ein Eis mitnehmen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "options": [
+      "bei der Klassenlehrerin anrufen",
+      "den Abschnitt ankreuzen",
+      "seinen Namen in eine Liste schreiben"
+     ],
+     "answer": "seinen Namen in eine Liste schreiben"
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Sofia in der Schule",
+   "de": "Liebe Elif,\ndanke für deine Nachricht! Sofia geht jetzt seit neun Monaten in die Schule. Am Anfang hat sie manchmal geweint, weil sie noch wenig Deutsch konnte. Heute hat sie einige Freundinnen, und beide Lehrerinnen sind sehr nett. Jeden Dienstag bekommt sie Hilfe beim Lesen. Am liebsten mag sie Kunst, weil sie gern zeichnet und bastelt.\nNach dem Unterricht geht sie in die Betreuung. Dort essen alle Kinder zusammen und machen ihre Hausaufgaben. Meistens holt Oleh sie um vier Uhr ab, weil ich bis fünf arbeite.\nUnd wie ist es in der Kita? Ist die Eingewöhnung schon zu Ende?\nLiebe Grüße\nIryna",
+   "checks": [
+    {
+     "options": [
+      "Die Lehrerinnen waren streng.",
+      "Sie konnte noch nicht viel Deutsch.",
+      "Sie wollte lieber in die Kita gehen."
+     ],
+     "answer": "Sie konnte noch nicht viel Deutsch."
+    },
+    {
+     "options": [
+      "Kunst",
+      "Lesen",
+      "das Essen in der Betreuung"
+     ],
+     "answer": "Kunst"
+    },
+    {
+     "options": [
+      "ihre Mutter",
+      "eine Freundin",
+      "ihr Vater"
+     ],
+     "answer": "ihr Vater"
+    }
+   ]
+  },
+  {
+   "kind": "sign",
+   "titleDe": "Kita Sonnenblume: Informationen für alle Eltern",
+   "de": "Wir haben von Montag bis Donnerstag von 7 bis 16.30 Uhr geöffnet, am Freitag nur bis 15 Uhr.\nBitte bringen Sie Ihr Kind bis 9 Uhr.\nIhr Kind ist krank? Rufen Sie bitte vor 8 Uhr an: 0221 000000.\nJedes Kind braucht Hausschuhe und warme Kleidung für draußen. Schreiben Sie bitte den Namen in alle Sachen!\nAm 28. Mai bleibt die Kita geschlossen.",
+   "checks": [
+    {
+     "show": "Am Freitag kann man die Kinder um 16 Uhr abholen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "show": "In der Jacke von jedem Kind soll der Name stehen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Alle Kind braucht Hausschuhe.",
+   "Jedes Kind braucht Hausschuhe."
+  ],
+  [
+   "Jede Kinder bekommen ein Buch.",
+   "Alle Kinder bekommen ein Buch."
+  ],
+  [
+   "Ich habe mit alle Eltern gesprochen.",
+   "Ich habe mit allen Eltern gesprochen."
+  ],
+  [
+   "Der Kurs ist jede zwei Wochen.",
+   "Der Kurs ist alle zwei Wochen."
+  ],
+  [
+   "Jeder Montag geht sie schwimmen.",
+   "Jeden Montag geht sie schwimmen."
+  ],
+  [
+   "Viele neuen Eltern sind da.",
+   "Viele neue Eltern sind da."
+  ],
+  [
+   "Beide Kinder ist krank.",
+   "Beide Kinder sind krank."
+  ]
+ ],
+ "cloze": {
+  "text": "Sehr geehrte Frau Sommer,\nmeine Tochter Sofia kann heute nicht {0} Schule kommen, {1} sie hohes Fieber hat. Sie hat {2} neuen Bücher zu Hause und kann dort ein bisschen lesen. Könnten Sie {3} bitte die Hausaufgaben schicken?\nIch habe noch eine Frage: Können zum nächsten Elternabend {4} Eltern kommen oder nur eine Person? Mein Mann arbeitet {5} Mittwoch bis 20 Uhr. An einem anderen Tag kommt er gern mit.\nMit freundlichen Grüßen\nIryna Koval",
+  "gaps": [
+   [
+    [
+     "zum",
+     "nach",
+     "zur"
+    ],
+    "zur"
+   ],
+   [
+    [
+     "weil",
+     "deshalb",
+     "damit"
+    ],
+    "weil"
+   ],
+   [
+    [
+     "viele",
+     "alle",
+     "einige"
+    ],
+    "alle"
+   ],
+   [
+    [
+     "wir",
+     "unser",
+     "uns"
+    ],
+    "uns"
+   ],
+   [
+    [
+     "beide",
+     "jede",
+     "beides"
+    ],
+    "beide"
+   ],
+   [
+    [
+     "jeder",
+     "jeden",
+     "jedem"
+    ],
+    "jeden"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 40,
+  "starts": [
+   [
+    "Jeden Morgen …",
+    "Jeden Morgen bringe ich meinen Sohn in die Kita."
+   ],
+   [
+    "Einmal pro Woche …",
+    "Einmal pro Woche lerne ich in der Bibliothek."
+   ],
+   [
+    "In meinem Land gehen alle Kinder …",
+    "In meinem Land gehen alle Kinder mit sechs Jahren in die Schule."
+   ],
+   [
+    "Als Kind bin ich meistens …",
+    "Als Kind bin ich meistens zu Fuß zur Schule gegangen."
+   ],
+   [
+    "Karte: „Hilfe“ – Kann meine Tochter …?",
+    "Kann meine Tochter in der Schule Hilfe bekommen?"
+   ]
+  ],
+  "model": "Sehr geehrte Frau Sommer,\nmein Sohn Emre, Klasse 1b, ist krank. Er hat Husten und Fieber und bleibt bis Donnerstag zu Hause. Könnten Sie uns bitte die Hausaufgaben schicken? Vielen Dank!\nMit freundlichen Grüßen\nElif Aydin"
+ },
+ "words": [
+  [
+   "die Kita",
+   "noun",
+   "Die Kita ist gleich um die Ecke.",
+   "die Kitas",
+   ""
+  ],
+  [
+   "die Erzieherin",
+   "noun",
+   "Die Erzieherin singt mit den Kindern.",
+   "die Erzieherinnen",
+   ""
+  ],
+  [
+   "die Eingewöhnung",
+   "noun",
+   "Die Eingewöhnung dauert drei Wochen.",
+   "die Eingewöhnungen",
+   "meist Singular"
+  ],
+  [
+   "die Betreuung",
+   "noun",
+   "Die Betreuung kostet 60 Euro pro Monat.",
+   "",
+   "meist Singular"
+  ],
+  [
+   "die Hausschuhe",
+   "noun",
+   "Deine Hausschuhe stehen unter dem Bett.",
+   "die Hausschuhe",
+   ""
+  ],
+  [
+   "das Spielzeug",
+   "noun",
+   "Überall liegt Spielzeug!",
+   "die Spielzeuge",
+   "oft Singular für viele Dinge"
+  ],
+  [
+   "der Spielplatz",
+   "noun",
+   "Der Spielplatz ist im Park.",
+   "die Spielplätze",
+   ""
+  ],
+  [
+   "der Babysitter",
+   "noun",
+   "Heute Abend kommt der Babysitter.",
+   "die Babysitter",
+   ""
+  ],
+  [
+   "vorlesen",
+   "verb",
+   "Papa liest eine Geschichte vor.",
+   "",
+   "liest vor, hat vorgelesen; + Dativ + Akkusativ"
+  ],
+  [
+   "basteln",
+   "verb",
+   "Wir basteln ein Geschenk für Oma.",
+   "",
+   "hat gebastelt"
+  ],
+  [
+   "zeichnen",
+   "verb",
+   "Kannst du ein Pferd zeichnen?",
+   "",
+   "hat gezeichnet"
+  ],
+  [
+   "die Schere",
+   "noun",
+   "Vorsicht mit der Schere!",
+   "die Scheren",
+   ""
+  ],
+  [
+   "die Schulpflicht",
+   "noun",
+   "In Deutschland gibt es eine Schulpflicht.",
+   "",
+   "nur Singular"
+  ],
+  [
+   "das Schuljahr",
+   "noun",
+   "Das Schuljahr ist bald zu Ende.",
+   "die Schuljahre",
+   ""
+  ],
+  [
+   "die Klassenlehrerin",
+   "noun",
+   "Unsere Klassenlehrerin heißt Frau Sommer.",
+   "die Klassenlehrerinnen",
+   ""
+  ],
+  [
+   "der Stundenplan",
+   "noun",
+   "Der Stundenplan hängt am Kühlschrank.",
+   "die Stundenpläne",
+   ""
+  ],
+  [
+   "das Sekretariat",
+   "noun",
+   "Das Sekretariat ist ab halb acht offen.",
+   "die Sekretariate",
+   ""
+  ],
+  [
+   "der Elternabend",
+   "noun",
+   "Der Elternabend dauert zwei Stunden.",
+   "die Elternabende",
+   ""
+  ],
+  [
+   "der Abschnitt",
+   "noun",
+   "Unterschreiben Sie bitte den Abschnitt.",
+   "die Abschnitte",
+   ""
+  ],
+  [
+   "das Taschengeld",
+   "noun",
+   "Mein Sohn bekommt fünf Euro Taschengeld.",
+   "",
+   "meist Singular"
+  ],
+  [
+   "austragen",
+   "verb",
+   "Tim trägt am Wochenende Zeitungen aus.",
+   "",
+   "trägt aus, hat ausgetragen"
+  ],
+  [
+   "sich eintragen",
+   "verb",
+   "Hast du dich schon eingetragen?",
+   "",
+   "trägt sich ein, hat sich eingetragen"
+  ],
+  [
+   "einige",
+   "adjective",
+   "Einige Plätze sind noch frei.",
+   "",
+   "+ Plural"
+  ],
+  [
+   "manche",
+   "adjective",
+   "Manche Leute stehen gern früh auf.",
+   "",
+   "+ Plural; selten: mancher, manche, manches"
+  ],
+  [
+   "alle zwei Wochen",
+   "phrase",
+   "Wir putzen alle zwei Wochen die Fenster.",
+   "",
+   ""
+  ],
+  [
+   "meistens",
+   "adverb",
+   "Meistens fahre ich mit dem Rad.",
+   "",
+   ""
+  ]
+ ],
+ "also": {
+  "15": [
+   "Er geht dreimal in der Woche joggen",
+   "Er geht dreimal die Woche joggen"
+  ],
+  "28": [
+   "Könnten Sie mir den Stundenplan bitte schicken",
+   "Könnten Sie bitte mir den Stundenplan schicken"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Heute ist Freitag, da schließt die Kita schon um 14 Uhr. An allen anderen Tagen haben wir bis 16 Uhr 30 geöffnet.",
+   [
+    "bis 14 Uhr",
+    "bis 16 Uhr",
+    "bis 16 Uhr 30"
+   ],
+   "bis 16 Uhr 30"
+  ],
+  [
+   "choice",
+   [
+    "Alle Klasse hat einen eigenen Raum.",
+    "Jede Klasse hat einen eigenen Raum.",
+    "Jede Klassen haben einen eigenen Raum."
+   ],
+   "Jede Klasse hat einen eigenen Raum."
+  ],
+  [
+   "gap",
+   "___ Schüler bekommt am Freitag ein Zeugnis. (jed-)",
+   "Jeder"
+  ],
+  [
+   "gap",
+   "Frau Sommer kennt ___ Schüler sehr gut. (jed-)",
+   "jeden"
+  ],
+  [
+   "gap",
+   "Die Erzieherin hilft ___ Kind. (jed-)",
+   "jedem"
+  ],
+  [
+   "gap",
+   "Wir haben mit ___ Lehrern gesprochen. (all-)",
+   "allen"
+  ],
+  [
+   "match",
+   [
+    [
+     "jeden Tag",
+     "siebenmal pro Woche"
+    ],
+    [
+     "alle zwei Wochen",
+     "ungefähr zweimal im Monat"
+    ],
+    [
+     "dienstags",
+     "jeden Dienstag"
+    ],
+    [
+     "meistens",
+     "nicht immer, aber sehr oft"
+    ],
+    [
+     "einmal pro Jahr",
+     "nur alle zwölf Monate"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Beide Kinder gehen schon in die Schule.",
+    "Beide Kinder geht schon in die Schule.",
+    "Beides Kinder gehen schon in die Schule."
+   ],
+   "Beide Kinder gehen schon in die Schule."
+  ],
+  [
+   "listen",
+   "Manche Kinder bleiben bis 16 Uhr in der Betreuung.",
+   "___ Kinder bleiben bis 16 Uhr in der Betreuung.",
+   "Manche"
+  ],
+  [
+   "gap",
+   "Alle ___ Schüler bekommen heute einen Stundenplan. (neu)",
+   "neuen"
+  ],
+  [
+   "gap",
+   "Auf dem Spielplatz sind heute viele ___ Kinder. (klein)",
+   "kleine"
+  ],
+  [
+   "choice",
+   [
+    "Ich habe einige wichtigen Fragen.",
+    "Ich habe einige wichtiger Fragen.",
+    "Ich habe einige wichtige Fragen."
+   ],
+   "Ich habe einige wichtige Fragen."
+  ],
+  [
+   "gap",
+   "Sofia geht ___ Dienstag zum Schwimmen. (jed-)",
+   "jeden"
+  ],
+  [
+   "order",
+   "Der Deutschkurs findet alle zwei Wochen statt"
+  ],
+  [
+   "rewrite",
+   "Am Montag, am Mittwoch und am Freitag geht er joggen. → Er geht dreimal …",
+   "Er geht dreimal pro Woche joggen."
+  ],
+  [
+   "hear",
+   "Guten Tag, hier ist das Sekretariat der Grundschule. Ihr Sohn hat Bauchschmerzen und möchte nach Hause. Können Sie bitte bald kommen?",
+   [
+    "Sie soll ihren Sohn abholen.",
+    "Sie soll Tabletten bringen.",
+    "Sie soll einen Arzt anrufen."
+   ],
+   "Sie soll ihren Sohn abholen."
+  ],
+  [
+   "gap",
+   "Zum Basteln brauchen wir Papier und eine ___ .",
+   "Schere"
+  ],
+  [
+   "gap",
+   "Bitte tragen Sie Ihren Namen in die Liste ___ . (eintragen)",
+   "ein"
+  ],
+  [
+   "rewrite",
+   "Ich lese meinem Sohn ein Buch vor. → Gestern Abend …",
+   "Gestern Abend habe ich meinem Sohn ein Buch vorgelesen."
+  ],
+  [
+   "choice",
+   [
+    "Ja, mein Sohn darf mitzufahren.",
+    "Ja, mein Sohn darf mitfahren.",
+    "Ja, mein Sohn darf mitgefahren."
+   ],
+   "Ja, mein Sohn darf mitfahren."
+  ],
+  [
+   "order",
+   "Mein Sohn darf diese Woche nicht schwimmen gehen"
+  ],
+  [
+   "hear",
+   "Liebe Eltern, der Elternabend ist nicht am Dienstag, sondern am Donnerstag. Wir beginnen um 19 Uhr 30.",
+   [
+    "am Dienstag um 19 Uhr 30",
+    "am Donnerstag um 19 Uhr 30",
+    "am Donnerstag um 9 Uhr 30"
+   ],
+   "am Donnerstag um 19 Uhr 30"
+  ],
+  [
+   "choice",
+   [
+    "Einige Eltern sind neu, andere kennen sich schon.",
+    "Einige Eltern ist neu, andere kennen sich schon.",
+    "Einigen Eltern sind neu, andere kennen sich schon."
+   ],
+   "Einige Eltern sind neu, andere kennen sich schon."
+  ],
+  [
+   "rewrite",
+   "Das ist die Erzieherin. Sie spricht auch Arabisch. → Das ist die Erzieherin, …",
+   "Das ist die Erzieherin, die auch Arabisch spricht."
+  ],
+  [
+   "gap",
+   "Der Babysitter, ___ wir gefunden haben, ist sehr nett.",
+   "den"
+  ],
+  [
+   "gap",
+   "Ich komme in die Sprechstunde, um mit der Lehrerin ___ . (sprechen)",
+   "zu sprechen"
+  ],
+  [
+   "gap",
+   "Brauchst du Hausschuhe? – Nein, ich habe schon ___ . (welch-)",
+   "welche"
+  ],
+  [
+   "order",
+   "Könnten Sie mir bitte den Stundenplan schicken"
+  ],
+  [
+   "order",
+   "Wenn mein Kind krank ist, bleibe ich zu Hause"
+  ],
+  [
+   "gap",
+   "Als Kind ___ ich in der Schule oft Angst. (haben)",
+   "hatte"
+  ],
+  [
+   "speak",
+   "Mein Sohn ist krank und bleibt heute zu Hause."
+  ],
+  [
+   "speak",
+   "Muss ich mein Kind für den Ausflug anmelden?"
+  ]
+ ]
+}

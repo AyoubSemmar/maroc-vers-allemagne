@@ -1,0 +1,1131 @@
+{
+ "id": "a2-21",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Das gefällt mir! Verben mit Dativ",
+ "dialogue": {
+  "titleDe": "Ein Geschenk für Frau Berger",
+  "lines": [
+   [
+    "Priya",
+    "Frau Berger hat am Freitag Geburtstag. Schenken wir ihr etwas?"
+   ],
+   [
+    "Diego",
+    "Gute Idee! Wir können ihr ein Parfüm kaufen."
+   ],
+   [
+    "Priya",
+    "Hm, das ist schwierig. Ich kenne ihren Geschmack nicht."
+   ],
+   [
+    "Diego",
+    "Und eine Pflanze für ihr Büro?"
+   ],
+   [
+    "Priya",
+    "Toll! Pflanzen gefallen ihr sehr."
+   ],
+   [
+    "Diego",
+    "Kannst du auch eine Torte backen? Deine Torten schmecken uns allen."
+   ],
+   [
+    "Priya",
+    "Danke! Aber dann musst du mir helfen."
+   ],
+   [
+    "Diego",
+    "Klar. Ich bringe dir morgen Eier und Butter."
+   ],
+   [
+    "Priya",
+    "Super. Und wer gibt ihr die Pflanze?"
+   ],
+   [
+    "Diego",
+    "Du gibst sie ihr, und dann gratulieren wir ihr alle zusammen."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "ein Parfüm und eine Torte",
+     "nur eine Torte",
+     "eine Pflanze und eine Torte"
+    ],
+    "answer": "eine Pflanze und eine Torte"
+   },
+   {
+    "options": [
+     "Er bringt Priya Eier und Butter.",
+     "Er kauft Priya eine Pflanze.",
+     "Er gratuliert Frau Berger."
+    ],
+    "answer": "Er bringt Priya Eier und Butter."
+   },
+   {
+    "options": [
+     "Priya",
+     "Frau Berger",
+     "Diego"
+    ],
+    "answer": "Frau Berger"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "ich",
+      "mich",
+      "mir"
+     ],
+     [
+      "du",
+      "dich",
+      "dir"
+     ],
+     [
+      "er",
+      "ihn",
+      "ihm"
+     ],
+     [
+      "sie",
+      "sie",
+      "ihr"
+     ],
+     [
+      "es",
+      "es",
+      "ihm"
+     ],
+     [
+      "wir",
+      "uns",
+      "uns"
+     ],
+     [
+      "ihr",
+      "euch",
+      "euch"
+     ],
+     [
+      "sie",
+      "sie",
+      "ihnen"
+     ],
+     [
+      "Sie",
+      "Sie",
+      "Ihnen"
+     ]
+    ],
+    "say": [
+     "ich, mich, mir",
+     "du, dich, dir",
+     "er, ihn, ihm",
+     "sie, sie, ihr",
+     "es, es, ihm",
+     "wir, uns, uns",
+     "ihr, euch, euch",
+     "sie, sie, ihnen",
+     "Sie, Sie, Ihnen"
+    ]
+   },
+   "examples": [
+    "Meine Eltern sind alt. Ich helfe ihnen oft.",
+    "Kommst du mit mir ins Kino?",
+    "Das ist Jonas. Ich arbeite mit ihm.",
+    "Frau Berger, ich möchte Ihnen danken."
+   ],
+   "checks": [
+    {
+     "show": "Mein Vater hat viel Arbeit. Ich helfe ___ .",
+     "options": [
+      "ihn",
+      "ihm",
+      "ihr"
+     ],
+     "answer": "ihm"
+    },
+    {
+     "say": "Ich schreibe ihnen morgen.",
+     "options": [
+      "ihn",
+      "ihm",
+      "ihnen"
+     ],
+     "answer": "ihnen"
+    },
+    {
+     "show": "Frau Berger, wie geht es ___ heute?",
+     "options": [
+      "Ihnen",
+      "Sie",
+      "euch"
+     ],
+     "answer": "Ihnen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "helfen",
+      "Kannst du mir helfen?",
+      ""
+     ],
+     [
+      "danken",
+      "Ich danke dir für alles.",
+      ""
+     ],
+     [
+      "antworten",
+      "Er antwortet mir nicht.",
+      ""
+     ],
+     [
+      "gratulieren",
+      "Wir gratulieren ihr zum Geburtstag.",
+      ""
+     ],
+     [
+      "glauben",
+      "Ich glaube dir.",
+      ""
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Wir danken euch für die Einladung.",
+    "Haben Sie meiner Kollegin schon geantwortet?",
+    "Ich habe meinem Bruder zur Hochzeit gratuliert.",
+    "Das ist wahr. Glauben Sie mir!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Kannst du meiner Schwester helfen?",
+      "Kannst du meine Schwester helfen?",
+      "Kannst du zu meiner Schwester helfen?"
+     ],
+     "answer": "Kannst du meiner Schwester helfen?"
+    },
+    {
+     "show": "Jonas ist krank. Hast du ___ schon angerufen?",
+     "options": [
+      "ihm",
+      "er",
+      "ihn"
+     ],
+     "answer": "ihn"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "gefallen",
+      "Die Rose gefällt ihr.",
+      ""
+     ],
+     [
+      "schmecken",
+      "Das Essen schmeckt uns.",
+      ""
+     ],
+     [
+      "passen",
+      "Der Ring passt mir nicht.",
+      ""
+     ],
+     [
+      "stehen",
+      "Die Farbe steht dir gut.",
+      ""
+     ],
+     [
+      "gehören",
+      "Das Rad gehört meinem Bruder.",
+      ""
+     ],
+     [
+      "fehlen",
+      "Meine Familie fehlt mir.",
+      ""
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Wie gefällt dir die Stadt?",
+    "Diese Schuhe passen mir leider nicht.",
+    "Wem gehört die Tasche hier?",
+    "Der Film hat uns sehr gut gefallen."
+   ],
+   "checks": [
+    {
+     "show": "___ dir die Bilder an der Wand?",
+     "options": [
+      "Gefällt",
+      "Gefallen",
+      "Gefällst"
+     ],
+     "answer": "Gefallen"
+    },
+    {
+     "show": "Oleh fehlt seiner Mutter sehr.",
+     "options": [
+      "die Mutter",
+      "Oleh",
+      "beide"
+     ],
+     "answer": "die Mutter"
+    },
+    {
+     "show": "Der Kuchen ist noch warm. Er ___ mir sehr gut.",
+     "options": [
+      "passt",
+      "steht",
+      "schmeckt"
+     ],
+     "answer": "schmeckt"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Es geht mir gut.",
+      ""
+     ],
+     [
+      "Das tut mir leid.",
+      ""
+     ],
+     [
+      "Mir tut der Fuß weh.",
+      ""
+     ],
+     [
+      "Mir tun die Füße weh.",
+      ""
+     ],
+     [
+      "Mir ist kalt.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Wie geht es deinen Eltern? – Es geht ihnen gut.",
+    "Es tut uns leid, wir haben keine Zeit.",
+    "Tut Ihnen der Arm noch weh?",
+    "Ist dir kalt? Hier ist meine Jacke."
+   ],
+   "checks": [
+    {
+     "show": "Mir ___ heute die Augen weh.",
+     "options": [
+      "tut",
+      "tun",
+      "sind"
+     ],
+     "answer": "tun"
+    },
+    {
+     "options": [
+      "Ich bin kalt.",
+      "Mich ist kalt.",
+      "Mir ist kalt."
+     ],
+     "answer": "Mir ist kalt."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich schenke",
+      "meiner Mutter",
+      "eine Kette."
+     ],
+     [
+      "Oleh kauft",
+      "seiner Tochter",
+      "ein Rad."
+     ],
+     [
+      "Frau Berger erklärt",
+      "uns",
+      "den Satz."
+     ],
+     [
+      "Wir schicken",
+      "den Großeltern",
+      "ein Foto."
+     ]
+    ],
+    "say": [
+     "Ich schenke meiner Mutter eine Kette.",
+     "Oleh kauft seiner Tochter ein Rad.",
+     "Frau Berger erklärt uns den Satz.",
+     "Wir schicken den Großeltern ein Foto."
+    ]
+   },
+   "examples": [
+    "Kannst du mir bitte die Butter geben?",
+    "Ich habe meinem Freund ein Bild geschickt.",
+    "Sie erzählt den Kindern eine Geschichte.",
+    "Erklären Sie uns bitte die Aufgabe!"
+   ],
+   "checks": [
+    {
+     "show": "Ich schenke ___ ein Parfüm.",
+     "options": [
+      "meinem Mann",
+      "meinen Mann",
+      "mein Mann"
+     ],
+     "answer": "meinem Mann"
+    },
+    {
+     "show": "Er zeigt seiner Freundin ___ .",
+     "options": [
+      "dem Ring",
+      "der Ring",
+      "den Ring"
+     ],
+     "answer": "den Ring"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich gebe meiner Mutter das Buch.",
+      ""
+     ],
+     [
+      "Ich gebe ihr das Buch.",
+      ""
+     ],
+     [
+      "Ich gebe es meiner Mutter.",
+      ""
+     ],
+     [
+      "Ich gebe es ihr.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Die Fotos sind toll. Kannst du sie mir schicken?",
+    "Der Schlüssel gehört Diego. Gib ihn ihm bitte!",
+    "Das Wort ist neu. Ich erkläre es euch.",
+    "Brauchst du mein Rad? Ich leihe es dir gern."
+   ],
+   "checks": [
+    {
+     "show": "Kannst du mir den Ring zeigen? – Ja, ich zeige ___ .",
+     "options": [
+      "dir ihn",
+      "ihn dir",
+      "ihm dich"
+     ],
+     "answer": "ihn dir"
+    },
+    {
+     "options": [
+      "Ich bringe sie Ihnen morgen.",
+      "Ich bringe Ihnen sie morgen.",
+      "Ich bringe es Ihnen morgen."
+     ],
+     "answer": "Ich bringe sie Ihnen morgen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Geburtstag",
+      "Alles Gute zum Geburtstag!",
+      ""
+     ],
+     [
+      "Neujahr",
+      "Ein frohes neues Jahr!",
+      ""
+     ],
+     [
+      "ein Fest",
+      "Ein frohes Fest!",
+      ""
+     ],
+     [
+      "eine Prüfung",
+      "Viel Glück!",
+      ""
+     ],
+     [
+      "Jemand ist krank.",
+      "Gute Besserung!",
+      ""
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich wünsche Ihnen einen schönen Urlaub.",
+    "Wir haben Silvester mit Freunden gefeiert.",
+    "Morgen ist Feiertag. Kauf bitte heute ein!",
+    "An Karneval feiern wir mit den Nachbarn."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Gute Besserung!",
+      "Alles Gute zum Geburtstag!",
+      "Ich wünsche dir viel Glück!"
+     ],
+     "answer": "Ich wünsche dir viel Glück!"
+    },
+    {
+     "show": "Frau Lang, ich wünsche ___ ein frohes Fest.",
+     "options": [
+      "Sie",
+      "Ihnen",
+      "ihr"
+     ],
+     "answer": "Ihnen"
+    }
+   ]
+  },
+  {
+   "examples": [
+    "Wie findest du die Idee?",
+    "Das ist mir zu teuer.",
+    "Hat er vielleicht einen Wunsch?",
+    "Gut, dann kaufen wir ihm die Karten."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Bücher hat er schon viele. Und eine Pflanze?",
+      "Nein, das ist dumm.",
+      "Ich lese ein Buch."
+     ],
+     "answer": "Bücher hat er schon viele. Und eine Pflanze?"
+    },
+    {
+     "options": [
+      "Wie gefallen dir das?",
+      "Wie findest du das?",
+      "Wie findest dir das?"
+     ],
+     "answer": "Wie findest du das?"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "mail",
+   "titleDe": "Danke für Ihre Hilfe",
+   "de": "Liebe Frau Sommer,\nvielen Dank für Ihre Hilfe am Freitag! Oleh und ich haben bis 18 Uhr gearbeitet, und Sie haben Sofia vom Kindergarten abgeholt. Sie haben ihr Geschichten erzählt und mit ihr eine Torte gebacken. Die Torte hat uns allen echt gut geschmeckt.\nJetzt möchten wir Ihnen helfen. Oleh hat am Samstag Zeit. Er kann Ihnen die Lampe in der Küche reparieren. Und für Ihren Balkon schenken wir Ihnen eine Pflanze.\nPasst Ihnen Samstag um zehn Uhr?\nViele Grüße\nIryna Koval",
+   "checks": [
+    {
+     "options": [
+      "Sie hat die Lampe repariert.",
+      "Sie hat Sofia abgeholt.",
+      "Sie hat bis 18 Uhr gearbeitet."
+     ],
+     "answer": "Sie hat Sofia abgeholt."
+    },
+    {
+     "options": [
+      "Iryna und Sofia",
+      "Oleh und Iryna",
+      "Frau Sommer und Sofia"
+     ],
+     "answer": "Frau Sommer und Sofia"
+    },
+    {
+     "show": "Oleh möchte am Freitag zu Frau Sommer kommen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  },
+  {
+   "kind": "sign",
+   "titleDe": "Fest in der Rosenstraße",
+   "de": "Liebe Nachbarinnen und Nachbarn,\nam Samstag, 5. Juni, feiern wir wieder unser Fest! Wir beginnen um 15 Uhr im Garten hinter dem Haus Nummer 12.\nBitte bringen Sie etwas zum Essen mit, zum Beispiel Salat, Kuchen oder ein Essen aus Ihrer Heimat. Getränke kaufen wir. Für die Kinder gibt es Spiele und eine Überraschung.\nKönnen Sie Musik machen oder singen? Super! Dann schreiben Sie uns bitte bis zum 28. Mai.\nWir brauchen noch Hilfe: Wer kann uns am Vormittag Tische und Stühle leihen?\nFragen? Karin Sommer, Telefon 0221 000000",
+   "checks": [
+    {
+     "options": [
+      "Essen",
+      "Getränke",
+      "Geschenke"
+     ],
+     "answer": "Essen"
+    },
+    {
+     "options": [
+      "Ich komme am 5. Juni um 15 Uhr und singe.",
+      "Ich bringe Tische und Stühle mit.",
+      "Ich schreibe bis zum 28. Mai eine Nachricht."
+     ],
+     "answer": "Ich schreibe bis zum 28. Mai eine Nachricht."
+    },
+    {
+     "show": "Die Nachbarn suchen noch Tische und Stühle.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Kannst du mich helfen?",
+   "Kannst du mir helfen?"
+  ],
+  [
+   "Ich habe ihm gestern gefragt.",
+   "Ich habe ihn gestern gefragt."
+  ],
+  [
+   "Die Schuhe gefällt mir.",
+   "Die Schuhe gefallen mir."
+  ],
+  [
+   "Ich gefalle das Kleid.",
+   "Das Kleid gefällt mir."
+  ],
+  [
+   "Ich bringe dir es morgen.",
+   "Ich bringe es dir morgen."
+  ],
+  [
+   "Ich danke Sie für die Einladung.",
+   "Ich danke Ihnen für die Einladung."
+  ],
+  [
+   "Mir tut die Beine weh.",
+   "Mir tun die Beine weh."
+  ]
+ ],
+ "cloze": {
+  "text": "Liebe Amina,\nvielen Dank für die Einladung! Die Party hat {0} sehr gut gefallen. Und deine Torte hat allen {1}. Gestern habe ich meiner Chefin die Fotos {2}. Sie findet {3} fantastisch. Soll ich {4} dir schicken? Heute bleibe ich zu Hause, denn mir tut der Kopf {5}.\nBis bald!\nDiego",
+  "gaps": [
+   [
+    [
+     "mich",
+     "ich",
+     "mir"
+    ],
+    "mir"
+   ],
+   [
+    [
+     "geschmeckt",
+     "geschmecken",
+     "schmecken"
+    ],
+    "geschmeckt"
+   ],
+   [
+    [
+     "gefragt",
+     "gezeigt",
+     "gesehen"
+    ],
+    "gezeigt"
+   ],
+   [
+    [
+     "ihnen",
+     "ihr",
+     "sie"
+    ],
+    "sie"
+   ],
+   [
+    [
+     "ihnen",
+     "sie",
+     "ihr"
+    ],
+    "sie"
+   ],
+   [
+    [
+     "leid",
+     "weh",
+     "kalt"
+    ],
+    "weh"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 40,
+  "starts": [
+   [
+    "Karte: „Geschenke?“",
+    "Was schenken Sie Ihren Freunden zum Geburtstag?"
+   ],
+   [
+    "Meiner Mutter schenke ich …",
+    "Meiner Mutter schenke ich eine Kette."
+   ],
+   [
+    "Meine Stadt gefällt mir, weil …",
+    "Meine Stadt gefällt mir, weil es viele Parks gibt."
+   ],
+   [
+    "In Deutschland fehlt mir …",
+    "In Deutschland fehlt mir meine Familie."
+   ],
+   [
+    "Ich wünsche dir …",
+    "Ich wünsche dir viel Glück in der Prüfung."
+   ]
+  ],
+  "model": "Lieber Herr Yilmaz,\nSie haben mir am Samstag mit dem Schrank sehr geholfen. Ich danke Ihnen! Ich möchte für Sie eine Torte backen und Sie zum Kaffee einladen. Passt Ihnen Sonntag um 15 Uhr?\nViele Grüße\nPriya Nair"
+ },
+ "words": [
+  [
+   "wünschen",
+   "verb",
+   "Wir wünschen Ihnen viel Spaß!",
+   "",
+   "hat gewünscht; + Dativ + Akkusativ"
+  ],
+  [
+   "der Wunsch",
+   "noun",
+   "Haben Sie noch einen Wunsch?",
+   "die Wünsche",
+   ""
+  ],
+  [
+   "das Fest",
+   "noun",
+   "Das Fest beginnt um 18 Uhr.",
+   "die Feste",
+   ""
+  ],
+  [
+   "der Feiertag",
+   "noun",
+   "Am Feiertag sind die Geschäfte geschlossen.",
+   "die Feiertage",
+   ""
+  ],
+  [
+   "der Karneval",
+   "noun",
+   "In Köln feiern viele Leute Karneval.",
+   "",
+   ""
+  ],
+  [
+   "Neujahr",
+   "expression",
+   "An Neujahr schlafen wir lange.",
+   "",
+   ""
+  ],
+  [
+   "Silvester",
+   "expression",
+   "Was macht ihr an Silvester?",
+   "",
+   ""
+  ],
+  [
+   "die Idee",
+   "noun",
+   "Hast du eine Idee für ein Geschenk?",
+   "die Ideen",
+   ""
+  ],
+  [
+   "der Ring",
+   "noun",
+   "Dieser Ring war sehr teuer.",
+   "die Ringe",
+   ""
+  ],
+  [
+   "die Kette",
+   "noun",
+   "Die Kette gehört meiner Oma.",
+   "die Ketten",
+   ""
+  ],
+  [
+   "die Rose",
+   "noun",
+   "Er hat ihr zwölf Rosen geschenkt.",
+   "die Rosen",
+   ""
+  ],
+  [
+   "das Parfüm",
+   "noun",
+   "Dieses Parfüm riecht wunderbar.",
+   "die Parfüms",
+   ""
+  ],
+  [
+   "die Creme",
+   "noun",
+   "Die Creme ist für die Hände.",
+   "die Cremes",
+   ""
+  ],
+  [
+   "die Kosmetik",
+   "noun",
+   "Kosmetik finden Sie im ersten Stock.",
+   "",
+   ""
+  ],
+  [
+   "die Pflanze",
+   "noun",
+   "Die Pflanze braucht viel Wasser.",
+   "die Pflanzen",
+   ""
+  ],
+  [
+   "die Torte",
+   "noun",
+   "Zum Geburtstag backe ich eine Torte.",
+   "die Torten",
+   ""
+  ],
+  [
+   "froh",
+   "adjective",
+   "Ich bin froh, weil du hier bist.",
+   "",
+   ""
+  ],
+  [
+   "toll",
+   "adjective",
+   "Der Abend war toll.",
+   "",
+   ""
+  ],
+  [
+   "super",
+   "adjective",
+   "Das Essen war super.",
+   "",
+   ""
+  ],
+  [
+   "fantastisch",
+   "adjective",
+   "Das Wetter ist heute fantastisch.",
+   "",
+   ""
+  ],
+  [
+   "echt",
+   "adjective",
+   "Der Film war echt gut.",
+   "",
+   ""
+  ],
+  [
+   "die Überraschung",
+   "noun",
+   "Sag ihr nichts, es ist eine Überraschung.",
+   "die Überraschungen",
+   ""
+  ],
+  [
+   "die Kerze",
+   "noun",
+   "Auf der Torte sind zehn Kerzen.",
+   "die Kerzen",
+   ""
+  ],
+  [
+   "versprechen",
+   "verb",
+   "Ich habe ihr ein Rad versprochen.",
+   "",
+   "verspricht, hat versprochen; + Dativ + Akkusativ"
+  ],
+  [
+   "der Geschmack",
+   "noun",
+   "Das ist nicht mein Geschmack.",
+   "",
+   ""
+  ],
+  [
+   "alles Gute",
+   "expression",
+   "Alles Gute für dich und deine Familie!",
+   "",
+   ""
+  ]
+ ],
+ "also": {
+  "16": [
+   "Die Stadt gefällt mir gut",
+   "Die Stadt gefällt mir sehr",
+   "Die Stadt gefällt mir sehr gut"
+  ],
+  "17": [
+   "Das Handy gehört ihm"
+  ],
+  "18": [
+   "Wir schenken eine Pflanze unserer Lehrerin"
+  ],
+  "20": [
+   "Kannst du mir deinen Koffer morgen leihen"
+  ],
+  "26": [
+   "Gestern hat das Essen uns geschmeckt",
+   "Gestern schmeckte uns das Essen"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Ich habe ihm gestern geschrieben.",
+   [
+    "ihn",
+    "ihm",
+    "ihnen"
+   ],
+   "ihm"
+  ],
+  [
+   "choice",
+   [
+    "Ich danke dich für das Geschenk.",
+    "Ich danke dir für das Geschenk.",
+    "Ich danke zu dir für das Geschenk."
+   ],
+   "Ich danke dir für das Geschenk."
+  ],
+  [
+   "match",
+   [
+    [
+     "Du hast heute Geburtstag.",
+     "Alles Gute zum Geburtstag!"
+    ],
+    [
+     "Du bist krank.",
+     "Gute Besserung!"
+    ],
+    [
+     "Du hast morgen eine Prüfung.",
+     "Viel Glück!"
+    ],
+    [
+     "Es ist der erste Januar.",
+     "Ein frohes neues Jahr!"
+    ],
+    [
+     "Du hast mir geholfen.",
+     "Ich danke dir!"
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Das ist Frau Kaya. Dieses Auto gehört ___ . (sie)",
+   "ihr"
+  ],
+  [
+   "gap",
+   "Wir haben Durst. Kannst du ___ Wasser bringen? (wir)",
+   "uns"
+  ],
+  [
+   "gap",
+   "Meine Eltern wohnen weit weg. Ich schicke ___ oft Fotos. (sie)",
+   "ihnen"
+  ],
+  [
+   "gap",
+   "Der Pullover ___ mir nicht. Er ist zu klein. (passen)",
+   "passt"
+  ],
+  [
+   "gap",
+   "Wie ___ euch das Hotel? (gefallen)",
+   "gefällt"
+  ],
+  [
+   "choice",
+   [
+    "Ich frage meinem Chef.",
+    "Ich frage zu meinem Chef.",
+    "Ich frage meinen Chef."
+   ],
+   "Ich frage meinen Chef."
+  ],
+  [
+   "gap",
+   "Was hast du ___ Vater geschenkt? (dein)",
+   "deinem"
+  ],
+  [
+   "gap",
+   "Ich leihe ___ Kollegin mein Wörterbuch. (ein)",
+   "einer"
+  ],
+  [
+   "choice",
+   [
+    "Er schenkt seiner Frau einen Ring.",
+    "Er schenkt seine Frau einem Ring.",
+    "Er schenkt seine Frau einen Ring."
+   ],
+   "Er schenkt seiner Frau einen Ring."
+  ],
+  [
+   "listen",
+   "Kannst du ihnen die Wohnung zeigen?",
+   "Kannst du ___ die Wohnung zeigen?",
+   "ihnen"
+  ],
+  [
+   "choice",
+   [
+    "Kaufst du ihr das Rad? – Ja, ich kaufe ihr es.",
+    "Kaufst du ihr das Rad? – Ja, ich kaufe es sie.",
+    "Kaufst du ihr das Rad? – Ja, ich kaufe es ihr."
+   ],
+   "Kaufst du ihr das Rad? – Ja, ich kaufe es ihr."
+  ],
+  [
+   "rewrite",
+   "Ich schicke dir die Fotos. → Ich schicke sie …",
+   "Ich schicke sie dir."
+  ],
+  [
+   "rewrite",
+   "Ich finde die Stadt schön. (gefallen) → Die Stadt …",
+   "Die Stadt gefällt mir."
+  ],
+  [
+   "rewrite",
+   "Das ist das Handy von meinem Bruder. (gehören) → Das Handy …",
+   "Das Handy gehört meinem Bruder."
+  ],
+  [
+   "order",
+   "Wir schenken unserer Lehrerin eine Pflanze"
+  ],
+  [
+   "order",
+   "Wem gehört der Schlüssel auf dem Tisch"
+  ],
+  [
+   "order",
+   "Kannst du mir morgen deinen Koffer leihen"
+  ],
+  [
+   "gap",
+   "Mir ___ heute der Bauch weh. (tun)",
+   "tut"
+  ],
+  [
+   "hear",
+   "Was schenken wir Jonas? Bücher hat er schon viele. Eine Kette gefällt ihm nicht. Aber er fährt gern Rad. Wir kaufen ihm eine Lampe für das Rad!",
+   [
+    "ein Buch",
+    "eine Kette",
+    "eine Lampe"
+   ],
+   "eine Lampe"
+  ],
+  [
+   "hear",
+   "Morgen ist Feiertag. Der Supermarkt ist geschlossen, aber der Bäcker hat bis elf Uhr geöffnet.",
+   [
+    "der Supermarkt",
+    "der Bäcker",
+    "kein Geschäft"
+   ],
+   "der Bäcker"
+  ],
+  [
+   "choice",
+   [
+    "Mich ist zu warm.",
+    "Mir ist zu warm.",
+    "Mir habe zu warm."
+   ],
+   "Mir ist zu warm."
+  ],
+  [
+   "gap",
+   "Wer hat dir mit dem Koffer ___ ? (helfen)",
+   "geholfen"
+  ],
+  [
+   "rewrite",
+   "Das Essen schmeckt uns. → Gestern …",
+   "Gestern hat uns das Essen geschmeckt."
+  ],
+  [
+   "choice",
+   [
+    "Die Kerze ist von meiner Tante.",
+    "Die Kerze ist aus meiner Tante.",
+    "Die Kerze ist von meine Tante."
+   ],
+   "Die Kerze ist von meiner Tante."
+  ],
+  [
+   "gap",
+   "Ich habe gestern mit ___ Freunden gefeiert. (mein)",
+   "meinen"
+  ],
+  [
+   "speak",
+   "Das Kleid steht dir sehr gut."
+  ],
+  [
+   "speak",
+   "Ich wünsche Ihnen alles Gute."
+  ]
+ ]
+}

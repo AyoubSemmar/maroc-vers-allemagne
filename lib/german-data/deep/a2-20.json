@@ -1,0 +1,1235 @@
+{
+ "id": "a2-20",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Neustart: Willkommen in A2",
+ "dialogue": {
+  "titleDe": "Der erste Abend im A2-Kurs",
+  "lines": [
+   [
+    "Frau Berger",
+    "Guten Abend und willkommen im A2-Kurs! Fragen Sie bitte Ihren Partner und stellen Sie ihn dann vor."
+   ],
+   [
+    "Diego",
+    "Hallo, ich heiße Diego. Und du?"
+   ],
+   [
+    "Leila",
+    "Ich bin Leila. Ich komme aus dem Iran und wohne erst seit einem Jahr in Köln."
+   ],
+   [
+    "Diego",
+    "Wohnst du allein?"
+   ],
+   [
+    "Leila",
+    "Nein, mit meinem Mann und meinen Kindern. Wir haben einen Sohn und eine Tochter. Und du?"
+   ],
+   [
+    "Diego",
+    "Ich wohne mit zwei Freunden zusammen. Meine Familie ist in Kolumbien."
+   ],
+   [
+    "Leila",
+    "Und was machst du beruflich?"
+   ],
+   [
+    "Diego",
+    "Ich bin Azubi in einem Restaurant. Und du? Was ist dein Ziel?"
+   ],
+   [
+    "Leila",
+    "In meiner Heimat war ich Ärztin. Ich möchte auch hier in einem Krankenhaus arbeiten."
+   ],
+   [
+    "Diego",
+    "Ist Deutsch schwer für dich?"
+   ],
+   [
+    "Leila",
+    "Ein bisschen. Ich übe jeden Tag mit meiner Nachbarin. Sie ist Rentnerin und hat viel Zeit."
+   ],
+   [
+    "Frau Berger",
+    "So, sind Sie fertig? Dann bitte, Diego!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "mit zwei Freunden",
+     "mit ihrem Mann und ihren Kindern",
+     "mit ihrer Nachbarin"
+    ],
+    "answer": "mit ihrem Mann und ihren Kindern"
+   },
+   {
+    "options": [
+     "Er ist Arzt.",
+     "Er sucht einen Job.",
+     "Er ist Azubi in einem Restaurant."
+    ],
+    "answer": "Er ist Azubi in einem Restaurant."
+   },
+   {
+    "options": [
+     "eine Nachbarin",
+     "ihr Mann",
+     "ihre Kinder"
+    ],
+    "answer": "eine Nachbarin"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Name?",
+      "Wie heißen Sie?",
+      "Ich heiße Priya Nair."
+     ],
+     [
+      "Land?",
+      "Woher kommen Sie?",
+      "Ich komme aus Indien."
+     ],
+     [
+      "Wohnort?",
+      "Wo wohnen Sie?",
+      "Ich wohne in Köln."
+     ],
+     [
+      "Familie?",
+      "Haben Sie Kinder?",
+      "Nein, noch nicht. Ich bin verheiratet."
+     ],
+     [
+      "Arbeit?",
+      "Was machen Sie beruflich?",
+      "Zurzeit suche ich eine Stelle."
+     ],
+     [
+      "Sprachen?",
+      "Welche Sprachen sprechen Sie?",
+      "Ich spreche Englisch, Hindi und Deutsch."
+     ],
+     [
+      "Hobby?",
+      "Was machen Sie gern?",
+      "Ich koche und tanze gern."
+     ],
+     [
+      "Deutschland?",
+      "Seit wann sind Sie hier?",
+      "Ich bin seit acht Monaten in Deutschland."
+     ]
+    ],
+    "say": [
+     "Wie heißen Sie? Ich heiße Priya Nair.",
+     "Woher kommen Sie? Ich komme aus Indien.",
+     "Wo wohnen Sie? Ich wohne in Köln.",
+     "Haben Sie Kinder? Nein, noch nicht. Ich bin verheiratet.",
+     "Was machen Sie beruflich? Zurzeit suche ich eine Stelle.",
+     "Welche Sprachen sprechen Sie? Ich spreche Englisch, Hindi und Deutsch.",
+     "Was machen Sie gern? Ich koche und tanze gern.",
+     "Seit wann sind Sie hier? Ich bin seit acht Monaten in Deutschland."
+    ]
+   },
+   "examples": [
+    "Meine Muttersprache ist Arabisch.",
+    "Was ist Ihr Wohnort?",
+    "Ich bin erst seit einem Monat in Deutschland.",
+    "Ich habe keine Kinder, aber ein Haustier."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Woher kommen Sie?",
+      "Wo wohnen Sie?",
+      "Wo wohnst Sie?"
+     ],
+     "answer": "Wo wohnen Sie?"
+    },
+    {
+     "options": [
+      "Ich wohne seit acht Monaten hier.",
+      "Ich wohne vor acht Monaten hier.",
+      "Ich wohne seit acht Monate hier."
+     ],
+     "answer": "Ich wohne seit acht Monaten hier."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Zurzeit",
+      "suche",
+      "ich",
+      "eine Stelle"
+     ],
+     [
+      "Seit einem Jahr",
+      "lerne",
+      "ich",
+      "Deutsch"
+     ],
+     [
+      "In meiner Freizeit",
+      "lese",
+      "ich",
+      "gern"
+     ],
+     [
+      "Zu Hause",
+      "sprechen",
+      "wir",
+      "Arabisch"
+     ],
+     [
+      "Am Wochenende",
+      "besucht",
+      "meine Tochter",
+      "ihre Freundin"
+     ]
+    ],
+    "say": [
+     "Zurzeit suche ich eine Stelle.",
+     "Seit einem Jahr lerne ich Deutsch.",
+     "In meiner Freizeit lese ich gern.",
+     "Zu Hause sprechen wir Arabisch.",
+     "Am Wochenende besucht meine Tochter ihre Freundin."
+    ]
+   },
+   "examples": [
+    "In Marokko war ich Verkäuferin.",
+    "Am Abend übe ich mit einem Wörterbuch.",
+    "Ich habe zwei Kinder und ich arbeite in einem Hotel."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Seit zwei Jahren wir wohnen in Bonn.",
+      "Wir seit zwei Jahren wohnen in Bonn.",
+      "Seit zwei Jahren wohnen wir in Bonn."
+     ],
+     "answer": "Seit zwei Jahren wohnen wir in Bonn."
+    },
+    {
+     "options": [
+      "Ich bin verheiratet, aber ich habe keine Kinder.",
+      "Ich bin verheiratet, aber habe ich keine Kinder.",
+      "Ich bin verheiratet, aber ich keine Kinder habe."
+     ],
+     "answer": "Ich bin verheiratet, aber ich habe keine Kinder."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Heute ist der 3. Mai.",
+      "Heute ist der dritte Mai."
+     ],
+     [
+      "am 3. Mai",
+      "am dritten Mai"
+     ],
+     [
+      "vom 1. bis zum 10. Juni",
+      "vom ersten bis zum zehnten Juni"
+     ],
+     [
+      "2019",
+      "zweitausendneunzehn"
+     ],
+     [
+      "am 21.07.1998",
+      "am einundzwanzigsten Juli neunzehnhundertachtundneunzig"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Mein Sohn hat am siebten August Geburtstag.",
+    "Seit 2019 wohnt meine Cousine in Österreich.",
+    "Vom zwölften bis zum zwanzigsten März bin ich bei meinen Eltern."
+   ],
+   "checks": [
+    {
+     "options": [
+      "vom 17. bis zum 27. Juni",
+      "vom 7. bis zum 17. Juni",
+      "vom 6. bis zum 16. Juni"
+     ],
+     "say": "Der Kurs ist vom siebten bis zum siebzehnten Juni.",
+     "answer": "vom 7. bis zum 17. Juni"
+    },
+    {
+     "options": [
+      "Ich bin in 2019 nach Köln gekommen.",
+      "Ich bin am 2019 nach Köln gekommen.",
+      "Ich bin 2019 nach Köln gekommen."
+     ],
+     "answer": "Ich bin 2019 nach Köln gekommen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Wer?",
+      "Mein Bruder wohnt in Bonn.",
+      "mein"
+     ],
+     [
+      "Wen?",
+      "Ich besuche meinen Bruder.",
+      "meinen"
+     ],
+     [
+      "Wem?",
+      "Ich helfe meinem Bruder.",
+      "meinem"
+     ],
+     [
+      "Mit wem?",
+      "Ich telefoniere mit meinem Bruder.",
+      "meinem"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Wen suchen Sie? – Ich suche meinen Mann.",
+    "Wem gehört das Fahrrad? – Meinem Onkel.",
+    "Bei wem wohnst du? – Bei meiner Tante."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Mit wen sprichst du?",
+      "Mit wem sprichst du?",
+      "Mit wer sprichst du?"
+     ],
+     "answer": "Mit wem sprichst du?"
+    },
+    {
+     "options": [
+      "meinen",
+      "mein",
+      "meinem"
+     ],
+     "show": "Ich frage ___ Lehrer.",
+     "answer": "meinen"
+    },
+    {
+     "options": [
+      "ein",
+      "einem",
+      "einen"
+     ],
+     "say": "Ich suche einen Kurs.",
+     "answer": "einen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Sohn",
+      "ein, kein, mein Sohn",
+      "einen, keinen, meinen Sohn",
+      "einem, keinem, meinem Sohn"
+     ],
+     [
+      "das Kind",
+      "ein, kein, mein Kind",
+      "ein, kein, mein Kind",
+      "einem, keinem, meinem Kind"
+     ],
+     [
+      "die Tochter",
+      "eine, keine, meine Tochter",
+      "eine, keine, meine Tochter",
+      "einer, keiner, meiner Tochter"
+     ],
+     [
+      "die Kinder",
+      "keine, meine Kinder",
+      "keine, meine Kinder",
+      "keinen, meinen Kindern"
+     ]
+    ],
+    "say": [
+     "mein Sohn, meinen Sohn, mit meinem Sohn",
+     "mein Kind, mein Kind, mit meinem Kind",
+     "meine Tochter, meine Tochter, mit meiner Tochter",
+     "meine Kinder, meine Kinder, mit meinen Kindern"
+    ]
+   },
+   "examples": [
+    "Mein Enkel hat morgen einen Test.",
+    "Ich spreche mit meiner Mama nur Türkisch.",
+    "In unserem Haus gibt es keinen Aufzug.",
+    "Sie wohnt bei ihren Schwiegereltern."
+   ],
+   "checks": [
+    {
+     "options": [
+      "meine Kinder",
+      "meinen Kinder",
+      "meinen Kindern"
+     ],
+     "show": "Ich spiele oft mit ___ .",
+     "answer": "meinen Kindern"
+    },
+    {
+     "options": [
+      "meinem",
+      "meiner",
+      "meine"
+     ],
+     "show": "Das Foto ist in ___ Tasche.",
+     "answer": "meiner"
+    },
+    {
+     "options": [
+      "einem",
+      "einen",
+      "einer"
+     ],
+     "say": "Ich arbeite in einem Büro.",
+     "answer": "einem"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ich",
+      "mein",
+      "mit meinem Bruder",
+      "mit meiner Schwester"
+     ],
+     [
+      "du",
+      "dein",
+      "mit deinem Bruder",
+      "mit deiner Schwester"
+     ],
+     [
+      "er, es",
+      "sein",
+      "mit seinem Bruder",
+      "mit seiner Schwester"
+     ],
+     [
+      "sie",
+      "ihr",
+      "mit ihrem Bruder",
+      "mit ihrer Schwester"
+     ],
+     [
+      "wir",
+      "unser",
+      "mit unserem Bruder",
+      "mit unserer Schwester"
+     ],
+     [
+      "ihr",
+      "euer",
+      "mit eurem Bruder",
+      "mit eurer Schwester"
+     ],
+     [
+      "sie (Plural)",
+      "ihr",
+      "mit ihrem Bruder",
+      "mit ihrer Schwester"
+     ],
+     [
+      "Sie",
+      "Ihr",
+      "mit Ihrem Bruder",
+      "mit Ihrer Schwester"
+     ]
+    ],
+    "say": [
+     "mit meinem Bruder, mit meiner Schwester",
+     "mit deinem Bruder, mit deiner Schwester",
+     "mit seinem Bruder, mit seiner Schwester",
+     "mit ihrem Bruder, mit ihrer Schwester",
+     "mit unserem Bruder, mit unserer Schwester",
+     "mit eurem Bruder, mit eurer Schwester",
+     "mit ihrem Bruder, mit ihrer Schwester",
+     "mit Ihrem Bruder, mit Ihrer Schwester"
+    ]
+   },
+   "examples": [
+    "Diego telefoniert oft mit seiner Schwester.",
+    "Wohnt ihr noch bei euren Eltern?",
+    "Frau Lang, wie geht es Ihrem Papa?",
+    "Unser Cousin arbeitet in der Schweiz."
+   ],
+   "checks": [
+    {
+     "options": [
+      "ihrer",
+      "seiner",
+      "seinem"
+     ],
+     "show": "Oleh kocht mit ___ Tochter.",
+     "answer": "seiner"
+    },
+    {
+     "options": [
+      "eure",
+      "eurem",
+      "euren"
+     ],
+     "show": "Kommt ihr mit ___ Kindern?",
+     "answer": "euren"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Nachbar",
+      "die Nachbarin",
+      "die Nachbarinnen"
+     ],
+     [
+      "der Rentner",
+      "die Rentnerin",
+      "die Rentnerinnen"
+     ],
+     [
+      "der Student",
+      "die Studentin",
+      "die Studentinnen"
+     ],
+     [
+      "der Freund",
+      "die Freundin",
+      "die Freundinnen"
+     ],
+     [
+      "der Enkel",
+      "die Enkelin",
+      "die Enkelinnen"
+     ],
+     [
+      "der Cousin",
+      "die Cousine",
+      "die Cousinen"
+     ]
+    ],
+    "say": [
+     "der Nachbar, die Nachbarin, die Nachbarinnen",
+     "der Rentner, die Rentnerin, die Rentnerinnen",
+     "der Student, die Studentin, die Studentinnen",
+     "der Freund, die Freundin, die Freundinnen",
+     "der Enkel, die Enkelin, die Enkelinnen",
+     "der Cousin, die Cousine, die Cousinen"
+    ]
+   },
+   "examples": [
+    "Unsere Nachbarin kommt aus Österreich.",
+    "Kennst du meinen Nachbarn, Herrn Vogt?",
+    "Meine Enkelin ist Studentin in Bonn.",
+    "Eine Freundin von mir hat drei Katzen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "meiner Nachbarin",
+      "meinem Nachbarin",
+      "meiner Nachbar"
+     ],
+     "show": "Ich übe mit ___ .",
+     "answer": "meiner Nachbarin"
+    },
+    {
+     "options": [
+      "Ich frage meinem Nachbarn.",
+      "Ich frage mein Nachbar.",
+      "Ich frage meinen Nachbarn."
+     ],
+     "answer": "Ich frage meinen Nachbarn."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Deutschland",
+      "der Deutsche, die Deutsche",
+      "deutsch",
+      "der Euro"
+     ],
+     [
+      "Österreich",
+      "der Österreicher, die Österreicherin",
+      "österreichisch",
+      "der Euro"
+     ],
+     [
+      "die Schweiz",
+      "der Schweizer, die Schweizerin",
+      "schweizerisch",
+      "der Franken, der Rappen"
+     ],
+     [
+      "Luxemburg",
+      "der Luxemburger, die Luxemburgerin",
+      "luxemburgisch",
+      "der Euro"
+     ]
+    ],
+    "say": [
+     "Deutschland, der Deutsche, die Deutsche, deutsch",
+     "Österreich, der Österreicher, die Österreicherin, österreichisch",
+     "die Schweiz, der Schweizer, die Schweizerin, schweizerisch",
+     "Luxemburg, der Luxemburger, die Luxemburgerin, luxemburgisch"
+    ]
+   },
+   "examples": [
+    "Wien ist die Hauptstadt von Österreich.",
+    "Meine Nachbarn sind Schweizer.",
+    "In der Schweiz spricht man verschiedene Sprachen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Er kommt aus Schweiz.",
+      "Er kommt aus die Schweiz.",
+      "Er kommt aus der Schweiz."
+     ],
+     "answer": "Er kommt aus der Schweiz."
+    },
+    {
+     "options": [
+      "Österreich",
+      "Österreicherin",
+      "Österreicher"
+     ],
+     "show": "Frau Huber ist ___ .",
+     "answer": "Österreicherin"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Neu im Haus!",
+   "de": "Liebe Nachbarinnen und Nachbarn,\nwir sind neu im Haus und möchten uns vorstellen: Wir heißen Nadia und Tom Krüger und wohnen seit dem ersten Mai im dritten Stock. Nadia kommt aus Österreich, aus Wien. Sie arbeitet in einem Kindergarten. Tom ist Fahrer bei der Post. Unser Sohn Paul ist vier Jahre alt, unsere Tochter Mia erst elf Monate. Wir haben auch ein Haustier: Unsere Katze heißt Mozart.\nAm Samstag, 12. Juni, laden wir Sie herzlich ein. Von 15 bis 18 Uhr gibt es im Garten Kaffee und Kuchen. Kommen Sie gern mit Ihren Kindern!\nFamilie Krüger",
+   "checks": [
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Familie Krüger wohnt seit Mai in diesem Haus.",
+     "answer": "richtig"
+    },
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Das Haustier von Familie Krüger ist ein Hund.",
+     "answer": "falsch"
+    },
+    {
+     "options": [
+      "Sie können die Wohnung besichtigen.",
+      "Sie können im Garten Kaffee trinken.",
+      "Sie können im Kindergarten helfen."
+     ],
+     "answer": "Sie können im Garten Kaffee trinken."
+    }
+   ]
+  },
+  {
+   "kind": "ad",
+   "titleDe": "Wer übt mit mir Deutsch?",
+   "de": "A\nHallo! Ich heiße Marta, bin 26 und studiere in Köln. Meine Muttersprache ist Polnisch. Ich spreche schon gut Deutsch, aber ich schreibe noch nicht so gut. Wer übt mit mir? Ich habe nur am Abend Zeit, am liebsten in einem Café.\n\nB\nIch bin Rentner und habe viel Zeit. Lernen Sie Deutsch und brauchen Sie Hilfe? Ich übe gern mit Ihnen, am Vormittag oder am Nachmittag. Meine Enkel wohnen leider in der Schweiz, deshalb bin ich oft allein. Ich habe einen Garten und einen Hund. Telefon: 0221 000000",
+   "checks": [
+    {
+     "options": [
+      "Anzeige A",
+      "Anzeige B"
+     ],
+     "answer": "Anzeige A"
+    },
+    {
+     "options": [
+      "Anzeige A",
+      "Anzeige B"
+     ],
+     "answer": "Anzeige B"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich wohne mit mein Mann in Köln.",
+   "Ich wohne mit meinem Mann in Köln."
+  ],
+  [
+   "Er spielt mit seine Kinder.",
+   "Er spielt mit seinen Kindern."
+  ],
+  [
+   "Seit einem Jahr ich lerne Deutsch.",
+   "Seit einem Jahr lerne ich Deutsch."
+  ],
+  [
+   "Ich bin in 2019 gekommen.",
+   "Ich bin 2019 gekommen."
+  ],
+  [
+   "Ich habe am dritte Mai Geburtstag.",
+   "Ich habe am dritten Mai Geburtstag."
+  ],
+  [
+   "Sie wohnt in Schweiz.",
+   "Sie wohnt in der Schweiz."
+  ],
+  [
+   "Das ist mein Nachbarin.",
+   "Das ist meine Nachbarin."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo zusammen,\nich heiße Reza und komme aus {0} Iran. {1} zwei Jahren wohne ich in Köln. Ich habe {2} Sohn und eine Tochter. Meine Frau arbeitet in {3} Hotel. Am Wochenende kochen wir oft mit {4} Kindern. In meiner Freizeit {5} ich gern Fahrrad. Vom ersten bis zum {6} August sind wir in Wien, denn dort wohnt meine Cousine.\nViele Grüße\nReza",
+  "gaps": [
+   [
+    [
+     "dem",
+     "den",
+     "der"
+    ],
+    "dem"
+   ],
+   [
+    [
+     "Vor",
+     "Seit",
+     "Im"
+    ],
+    "Seit"
+   ],
+   [
+    [
+     "ein",
+     "einem",
+     "einen"
+    ],
+    "einen"
+   ],
+   [
+    [
+     "einem",
+     "einen",
+     "einer"
+    ],
+    "einem"
+   ],
+   [
+    [
+     "unsere",
+     "unseren",
+     "unserem"
+    ],
+    "unseren"
+   ],
+   [
+    [
+     "fahren",
+     "fährt",
+     "fahre"
+    ],
+    "fahre"
+   ],
+   [
+    [
+     "zehnten",
+     "zehnte",
+     "zehn"
+    ],
+    "zehnten"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 45,
+  "starts": [
+   [
+    "Karte: „Geburtstag?“",
+    "Wann haben Sie Geburtstag?"
+   ],
+   [
+    "Karte: „Wohnort?“",
+    "Wo wohnen Sie?"
+   ],
+   [
+    "Karte: „Beruf?“",
+    "Was machen Sie beruflich?"
+   ],
+   [
+    "Karte: „Haustier?“",
+    "Haben Sie ein Haustier?"
+   ],
+   [
+    "Seit … bin ich …",
+    "Seit zwei Jahren bin ich in Deutschland."
+   ],
+   [
+    "Ich wohne mit …",
+    "Ich wohne mit meiner Schwester in Bonn."
+   ]
+  ],
+  "model": "Ich heiße Samuel und komme aus Nigeria. Seit zwei Jahren wohne ich mit meiner Frau und meinen Kindern in Bonn. Ich bin Fahrer. Zu Hause sprechen wir Englisch. In meiner Freizeit spiele ich gern Fußball. Mein Ziel ist die Prüfung im Mai."
+ },
+ "words": [
+  [
+   "der Nachbar",
+   "noun",
+   "Mein Nachbar spielt am Abend laut Musik.",
+   "die Nachbarn",
+   "den, dem Nachbarn; die Nachbarin"
+  ],
+  [
+   "der Rentner",
+   "noun",
+   "Mein Opa ist seit einem Jahr Rentner.",
+   "die Rentner",
+   "die Rentnerin"
+  ],
+  [
+   "der Cousin",
+   "noun",
+   "Mein Cousin heißt Omar.",
+   "die Cousins",
+   ""
+  ],
+  [
+   "die Cousine",
+   "noun",
+   "Am Samstag heiratet meine Cousine.",
+   "die Cousinen",
+   ""
+  ],
+  [
+   "der Enkel",
+   "noun",
+   "Unser Enkel ist erst drei Monate alt.",
+   "die Enkel",
+   ""
+  ],
+  [
+   "die Enkelin",
+   "noun",
+   "Frau Lang holt ihre Enkelin ab.",
+   "die Enkelinnen",
+   ""
+  ],
+  [
+   "die Mama",
+   "noun",
+   "Meine Mama ruft jeden Sonntag an.",
+   "die Mamas",
+   ""
+  ],
+  [
+   "der Papa",
+   "noun",
+   "Mein Papa kocht am besten.",
+   "die Papas",
+   ""
+  ],
+  [
+   "die Schwiegereltern",
+   "noun",
+   "Meine Schwiegereltern leben in Izmir.",
+   "",
+   ""
+  ],
+  [
+   "das Haustier",
+   "noun",
+   "Haustiere sind hier leider verboten.",
+   "die Haustiere",
+   ""
+  ],
+  [
+   "der Wohnort",
+   "noun",
+   "Bitte schreiben Sie Ihren Wohnort in das Formular.",
+   "die Wohnorte",
+   ""
+  ],
+  [
+   "die Muttersprache",
+   "noun",
+   "Welche Muttersprache haben Sie?",
+   "die Muttersprachen",
+   ""
+  ],
+  [
+   "der Monat",
+   "noun",
+   "Ein Monat hat 30 oder 31 Tage, nur der Februar nicht.",
+   "die Monate",
+   ""
+  ],
+  [
+   "die Zahl",
+   "noun",
+   "Können Sie die Zahl bitte wiederholen?",
+   "die Zahlen",
+   ""
+  ],
+  [
+   "das Wörterbuch",
+   "noun",
+   "Das Wort steht nicht im Wörterbuch.",
+   "die Wörterbücher",
+   ""
+  ],
+  [
+   "das Ziel",
+   "noun",
+   "Mein Ziel ist eine Stelle im Krankenhaus.",
+   "die Ziele",
+   ""
+  ],
+  [
+   "die Hauptstadt",
+   "noun",
+   "Berlin ist seit 1990 die Hauptstadt von Deutschland.",
+   "die Hauptstädte",
+   ""
+  ],
+  [
+   "Österreich",
+   "expression",
+   "Im Winter fahren viele Leute nach Österreich.",
+   "",
+   ""
+  ],
+  [
+   "die Schweiz",
+   "noun",
+   "Die Schweiz hat vier Sprachen.",
+   "",
+   "in der Schweiz"
+  ],
+  [
+   "üben",
+   "verb",
+   "Wir üben heute die Zahlen.",
+   "",
+   ""
+  ],
+  [
+   "nennen",
+   "verb",
+   "Nennen Sie bitte drei Städte in Österreich.",
+   "",
+   ""
+  ],
+  [
+   "erst",
+   "adverb",
+   "Sie wohnt erst seit Mai hier.",
+   "",
+   ""
+  ],
+  [
+   "endlich",
+   "adverb",
+   "Endlich ist Wochenende!",
+   "",
+   ""
+  ],
+  [
+   "ganz",
+   "adjective",
+   "Ich lerne den ganzen Tag.",
+   "",
+   ""
+  ],
+  [
+   "verschieden",
+   "adjective",
+   "Die zwei Brüder sind sehr verschieden.",
+   "",
+   ""
+  ]
+ ],
+ "also": {
+  "22": [
+   "Mein Cousin wohnt seit zwei Wochen bei uns",
+   "Mein Cousin wohnt bei uns seit zwei Wochen",
+   "Bei uns wohnt seit zwei Wochen mein Cousin",
+   "Bei uns wohnt mein Cousin seit zwei Wochen"
+  ],
+  "23": [
+   "Diego spielt in seiner Freizeit Fußball",
+   "Fußball spielt Diego in seiner Freizeit"
+  ],
+  "27": [
+   "Woher kommst du"
+  ],
+  "28": [
+   "Heute haben wir keinen Kurs",
+   "Keinen Kurs haben wir heute"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Ich heiße Karim und komme aus Tunesien. Seit drei Jahren wohne ich in Österreich.",
+   [
+    "in Tunesien",
+    "in Deutschland",
+    "in Österreich"
+   ],
+   "in Österreich"
+  ],
+  [
+   "hear",
+   "Mit meinen Kollegen spreche ich Englisch. Meine Muttersprache ist Arabisch, und jetzt lerne ich auch Deutsch.",
+   [
+    "Arabisch",
+    "Englisch",
+    "Deutsch"
+   ],
+   "Arabisch"
+  ],
+  [
+   "match",
+   [
+    [
+     "Geburtstag?",
+     "Wann haben Sie Geburtstag?"
+    ],
+    [
+     "Beruf?",
+     "Was machen Sie beruflich?"
+    ],
+    [
+     "Sprachen?",
+     "Welche Sprachen sprechen Sie?"
+    ],
+    [
+     "Familie?",
+     "Sind Sie verheiratet?"
+    ],
+    [
+     "Hobby?",
+     "Was machen Sie in Ihrer Freizeit?"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Mit wer telefonierst du?",
+    "Mit wem telefonierst du?",
+    "Mit wen telefonierst du?"
+   ],
+   "Mit wem telefonierst du?"
+  ],
+  [
+   "choice",
+   [
+    "Ich habe keinem Bruder.",
+    "Ich habe kein Bruder.",
+    "Ich habe keinen Bruder."
+   ],
+   "Ich habe keinen Bruder."
+  ],
+  [
+   "gap",
+   "Das ist ___ Cousine aus Berlin. (mein)",
+   "meine"
+  ],
+  [
+   "gap",
+   "Am Sonntag besuche ich ___ Opa. (mein)",
+   "meinen"
+  ],
+  [
+   "gap",
+   "Priya wohnt mit ___ Mann in Köln. (ihr)",
+   "ihrem"
+  ],
+  [
+   "gap",
+   "Ich arbeite in ___ Bäckerei. (ein)",
+   "einer"
+  ],
+  [
+   "gap",
+   "Wir suchen eine Wohnung mit ___ Balkon. (ein)",
+   "einem"
+  ],
+  [
+   "gap",
+   "Am Wochenende bin ich oft bei ___ Großeltern. (mein)",
+   "meinen"
+  ],
+  [
+   "listen",
+   "Schreiben Sie bitte mit einem Bleistift.",
+   "Schreiben Sie bitte mit ___ Bleistift.",
+   "einem"
+  ],
+  [
+   "listen",
+   "Wir haben heute einen Gast.",
+   "Wir haben heute ___ Gast.",
+   "einen"
+  ],
+  [
+   "choice",
+   [
+    "Oma spielt mit ihren Enkeln.",
+    "Oma spielt mit ihre Enkel.",
+    "Oma spielt mit ihren Enkel."
+   ],
+   "Oma spielt mit ihren Enkeln."
+  ],
+  [
+   "choice",
+   [
+    "Kommt ihr mit eure Tochter?",
+    "Kommt ihr mit eurer Tochter?",
+    "Kommt ihr mit eurem Tochter?"
+   ],
+   "Kommt ihr mit eurer Tochter?"
+  ],
+  [
+   "gap",
+   "Herr Vogt, sprechen Sie oft mit ___ Chefin? (Ihr)",
+   "Ihrer"
+  ],
+  [
+   "rewrite",
+   "Ich telefoniere mit meinem Bruder. (die Schwester) → Ich …",
+   "Ich telefoniere mit meiner Schwester."
+  ],
+  [
+   "rewrite",
+   "Das ist mein Enkel. → Das ist …",
+   "Das ist meine Enkelin."
+  ],
+  [
+   "match",
+   [
+    [
+     "Deutschland",
+     "der Deutsche"
+    ],
+    [
+     "Österreich",
+     "der Österreicher"
+    ],
+    [
+     "die Schweiz",
+     "der Schweizer"
+    ],
+    [
+     "Luxemburg",
+     "der Luxemburger"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Der Kaffee kostet fünf Franken.",
+    "Der Kaffee kostet fünf Rappen.",
+    "Der Kaffee kostet fünf Cent."
+   ],
+   "Der Kaffee kostet fünf Franken."
+  ],
+  [
+   "gap",
+   "Wien ist die ___ von Österreich.",
+   "Hauptstadt"
+  ],
+  [
+   "order",
+   "Seit zwei Wochen wohnt mein Cousin bei uns"
+  ],
+  [
+   "order",
+   "In seiner Freizeit spielt Diego Fußball"
+  ],
+  [
+   "gap",
+   "Ich habe am ___ Mai Geburtstag. (2.)",
+   "zweiten"
+  ],
+  [
+   "hear",
+   "Meine Tochter ist am dritten September geboren.",
+   [
+    "am 13. September",
+    "am 3. September",
+    "am 30. September"
+   ],
+   "am 3. September"
+  ],
+  [
+   "choice",
+   [
+    "Ich bin nur vor einer Woche hier.",
+    "Ich bin zuerst seit einer Woche hier.",
+    "Ich bin erst seit einer Woche hier."
+   ],
+   "Ich bin erst seit einer Woche hier."
+  ],
+  [
+   "rewrite",
+   "Ich komme aus Luxemburg. → Woher …",
+   "Woher kommen Sie?"
+  ],
+  [
+   "order",
+   "Wir haben heute keinen Kurs"
+  ],
+  [
+   "gap",
+   "Kannst du ___ bitte helfen? (ich)",
+   "mir"
+  ],
+  [
+   "speak",
+   "Ich wohne mit meiner Familie in Köln."
+  ],
+  [
+   "speak",
+   "Seit einem Jahr arbeite ich in einem Büro."
+  ]
+ ]
+}

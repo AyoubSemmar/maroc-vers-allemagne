@@ -1,0 +1,608 @@
+{
+ "title": "der, die, das: üç artikel — der, die, das",
+ "intro": "Her Almanca ismin önünde küçük bir kelime vardır: der, die ya da das. Bu küçük kelime, yani **artikel**, cümledeki başka birçok kelimeyi belirler. Bu yüzden artikeli ilk günden öğrenmeye değer. Bu derste artikellerin ne işe yaradığını, ne zaman **ein**, ne zaman **der** dediğinizi ve hangi kelime sonlarının tahmin etmenize yardım ettiğini öğreniyorsunuz.",
+ "goals": [
+  "çevrenizdeki şeyleri doğru artikelle adlandırmak",
+  "ein ile der arasında seçim yapmak",
+  "bir şeyden er, sie veya es ile söz etmek",
+  "yeni bir kelimenin artikelini kelimenin sonundan tahmin etmek",
+  "bir şeyi anlatmak: eski, ağır, bozuk, kullanışlı"
+ ],
+ "dialogue": {
+  "scene": "Diego eşyalı bir oda buldu. Ev sahibi Herr Keller ona odayı gösteriyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve küçük **der, die, das, ein** ve **er, sie, es** kelimelerine bakın.",
+  "lines": [
+   "İyi günler, Bay Rojas. Oda bu.",
+   "Oh, güzel ve aydınlık. Bu bir dolap mı?",
+   "Evet. Dolap eski. Çok kullanışlı.",
+   "Ya lamba? Yeni mi?",
+   "Evet, yeni. Yatak da yeni.",
+   "Güzel. Bu bir masa, bu da bir sandalye. Aa, sandalye kırık!",
+   "Kusura bakmayın. Yarın bir sandalye gelecek. Yeni.",
+   "Teşekkür ederim. Peki anahtar nerede?",
+   "Anahtar bu. Buyurun!"
+  ],
+  "checks": [
+   [
+    "Bozuk olan ne?",
+    "Diego şöyle diyor: „Oh, der Stuhl ist kaputt!“",
+    "Dolap eski, ama bozuk değil.",
+    "Lamba yeni."
+   ],
+   [
+    "Herr Keller dolap için ne diyor?",
+    "„Der Schrank ist alt. Er ist sehr praktisch.“",
+    "Oda aydınlık, lamba yeni. Dolap ise eski.",
+    "Kırık olan sandalye, dolap değil."
+   ],
+   [
+    "Hangi şeyler yeni?",
+    "Herr Keller şöyle diyor: „sie ist neu. Das Bett ist auch neu.“",
+    "Yatak yeni, ama dolap eski.",
+    "Lamba yeni, ama dolap eski."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Her ismin bir artikeli vardır",
+   "text": "İsim, bir kişi ya da şey için kullanılan kelimedir ve büyük harfle yazılır. Almancada her ismin bir **artikeli** vardır: **der**, **die** veya **das**. Üçünün anlamı aynıdır. İsimleri üç gruba ayırırlar.\n\nKişilerde çoğu zaman uyar: **der** Vater, **die** Mutter, **der** Herr, **die** Frau. Şeylerde ise gözle görülür bir neden yoktur. Masa \"erkek\", lamba \"dişi\" değildir. Artikel şeye değil, **kelimeye** aittir. Üstüne oturduğunuz şeyler için farklı kelimeler vardır: **der** Stuhl, ama **das** Sofa.\n\nDilbilgisi kitapları ve sözlükler bu gruplara eril (m = der), dişil (f = die) ve nötr (n = das) der.\n\nBu yüzden sadece \"Tisch\" diye öğrenmeyin. Tek kelimeymiş gibi **der Tisch** diye öğrenin. Birçok kişiye yardım eden bir yöntem: der kelimelerini mavi, die kelimelerini kırmızı, das kelimelerini yeşil yazın.",
+   "note": "Türkçede artikel ve cinsiyet yoktur. Bu yüzden her yeni ismi artikeliyle birlikte ezberleyin: **der Tisch**.",
+   "head": [
+    "der",
+    "die",
+    "das"
+   ],
+   "examples": [
+    "Masa büyük.",
+    "Çanta güzel.",
+    "Bardak küçük.",
+    "Saat nerede?"
+   ],
+   "checks": [
+    [
+     "„Bleistift“ kelimesinin artikeli hangisi?",
+     "Kelime der Bleistift. Bunu kelimeden anlayamazsınız, ikisini birlikte öğrenin.",
+     "Kurşun kalem için kelime der Bleistift, die değil.",
+     "Kurşun kalem için kelime der Bleistift, das değil."
+    ],
+    [
+     "„Lampe“ kelimesinin artikeli hangisi?",
+     "Diyalogda duydunuz: die Lampe.",
+     "Lamba için kelime die Lampe.",
+     "Lamba için kelime die Lampe."
+    ]
+   ]
+  },
+  {
+   "title": "ein, eine, ein",
+   "text": "İkinci bir artikel daha vardır. \"bir\" ya da \"herhangi biri\" demektir: **ein** veya **eine**.\n\n• der kelimeleri: **ein** Stuhl\n• das kelimeleri: **ein** Bett\n• die kelimeleri: **eine** Lampe\n\nYani der ve das kelimeleri burada aynı görünür. Sadece die kelimeleri fazladan bir **-e** alır.\n\nBu artikel, bir şeyin ne olduğunu söylerken gerekir: **Das ist ein Stuhl. Das ist eine Lampe.** Soru şöyledir: **Was ist das?**\n\n\"Das ist …\" içindeki **das** kelimesine bakın. Burada ismin artikeli değildir. Sadece bir şeyi gösterir ve \"bu\" ya da \"şu\" demektir. Bu yüzden her isimde das olarak kalır: **Das** ist **eine** Uhr. **Das** ist **der** Schlüssel.\n\nBir şey daha: bu derste isim hep bir şey **olan** kişi ya da nesnedir, yani öznedir. Başka fiillerden sonra, örneğin haben, bazı artikeller değişir. Bunu süpermarket dersinde göreceksiniz.",
+   "head": [
+    "bilinen",
+    "yeni",
+    "örnek"
+   ],
+   "examples": [
+    "Bu ne? – Bu bir tükenmez kalem.",
+    "Bu bir saat mi?",
+    "Bu bir fotoğraf.",
+    "Bu bir kurşun kalem mi? – Evet."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "Flasche bir die kelimesidir, bu yüzden eine gerekir.",
+     "ein, der ve das kelimeleriyle kullanılır. die kelimeleri eine ister.",
+     "Bir şeyi göstermek için her isimde „Das ist …“ denir."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "Schrank bir der kelimesidir: ein, -e yok.",
+     "eine yalnız die kelimeleriyle kullanılır.",
+     "Bir şeyi göstermek için her isimde „Das ist …“ denir."
+    ]
+   ]
+  },
+  {
+   "title": "ein mi, der mi? Yeni mi, bilinen mi?",
+   "text": "Ne zaman ein, ne zaman der dersiniz? Kendinize şunu sorun: karşımdaki kişi **hangisini** kastettiğimi zaten biliyor mu?\n\n**Yeni: ein, eine.** Bir şeyden ilk kez söz ediyorsunuz ya da o sadece birçoğundan biri. Das ist **ein** Stuhl.\n\n**Bilinen: der, die, das.** Ondan zaten söz ettiniz. **Der** Stuhl ist kaputt. Artık ikimiz de hangi sandalye olduğunu biliyoruz.\n\nBazen bir şey tanıtılmadan da bilinir, çünkü burada ondan yalnız bir tane vardır: Wo ist **der** Schlüssel? Wo ist **das** Bad? İki kişi de hangi anahtarı ve hangi banyoyu kastettiğinizi bilir.\n\nKüçük bir hikâyedeki sıraya kulak verin: Das ist **eine** Tasche. **Die** Tasche ist schwer. Önce eine, sonra die.\n\nSayılarla ein, \"bir\" sayısı anlamına da gelebilir: **ein** Euro, **ein** Kaffee.",
+   "head": [
+    "yeni",
+    "bilinen"
+   ],
+   "examples": [
+    "Bu bir otel. Otel çok pahalı.",
+    "Bu bir saat. Saat bozuk.",
+    "Otobüs nerede?",
+    "Bu bir bilgisayar mı?"
+   ],
+   "checks": [
+    [
+     "İkinci cümle aynı şey hakkında. Hangisi uygun?",
+     "Artık hangi bardak olduğunu biliyoruz, bu yüzden onun artikelini kullanırsınız: das.",
+     "ein, yeni ve başka bir bardak olurdu.",
+     "Bilinen olduğu doğru, ama Glas bir das kelimesidir."
+    ],
+    [
+     "Bir şeyi ilk kez görüyorsunuz ve ne olduğunu bilmiyorsunuz. Ne sorarsınız?",
+     "Yeni bir şey soruyorsunuz ve Maschine bir die kelimesi: eine.",
+     "die kelimeleri eine ister.",
+     "Bu durumda hangi makine olduğunu zaten biliyor olurdunuz. Yeni bir şey için eine gerekir."
+    ]
+   ]
+  },
+  {
+   "title": "Şeyler için er, sie, es",
+   "text": "er, sie ve es kelimelerini kişiler için biliyorsunuz: Diego kommt aus Kolumbien. **Er** wohnt in Köln.\n\nAlmanca aynı üç kelimeyi **şeyler** için de kullanır. Artikel karar verir:\n\n• **der** Schrank → **er**: Der Schrank ist alt. **Er** ist praktisch.\n• **die** Lampe → **sie**: Die Lampe ist neu. **Sie** ist hell.\n• **das** Bett → **es**: Das Bett ist klein. **Es** ist leicht.\n\nSon harfe bakın: de**r** ile e**r**, di**e** ile si**e**, da**s** ile e**s**. Böylece akılda tutmak kolaylaşır.\n\nBu her konuşmada gerekir, çünkü kimse ismi sürekli tekrar etmez: Wo ist der Schlüssel? Ist **er** neu? \n\nSık yapılan bir hata, her şey için es demektir. Bir der ya da die kelimesinde bu yanlıştır.",
+   "note": "Türkçede kişi için de şey için de \"o\" deriz. Almancada \"o\" üç biçimdedir: **er, sie, es**. Ayrıca gözlük Almancada tek bir şeydir (die Brille), bu yüzden \"sie ist\" denir.",
+   "head": [
+    "isim",
+    "küçük kelime",
+    "örnek"
+   ],
+   "examples": [
+    "Tükenmez kalem yeni. Çok iyi.",
+    "Gözlük nerede? Evde mi?",
+    "Cep telefonu eski. Yavaş.",
+    "Saat güzel. Fiyatı ne?"
+   ],
+   "checks": [
+    [
+     "Arkasından hangi cümle gelir?",
+     "der Regenschirm, er olur.",
+     "es, das kelimeleri içindir. Regenschirm bir der kelimesidir.",
+     "sie, die kelimeleri içindir. Regenschirm bir der kelimesidir."
+    ],
+    [
+     "Hangi cevap uygun?",
+     "die Tasche, sie olur.",
+     "es, das kelimeleri içindir. Tasche bir die kelimesidir.",
+     "er, der kelimeleri içindir. Tasche bir die kelimesidir."
+    ]
+   ]
+  },
+  {
+   "title": "dieser, diese, dieses: işte bu",
+   "text": "Bazen birçok şey vardır ve birini gösterirsiniz: diğerini değil, bunu. O zaman der, die, das yerine **dieser, diese** veya **dieses** kullanırsınız.\n\nEk yine grubu gösterir:\n\n• der Stuhl → dies**er** Stuhl\n• die Lampe → dies**e** Lampe\n• das Bett → dies**es** Bett\n\nKarşılaştırın: **Das** ist ein Stuhl. Burada şeyin ne olduğunu söylersiniz ve das hiç değişmez. **Dieser Stuhl** ist kaputt. Burada dieser ismin önünde durur ve isme göre değişir.\n\nSoruda da kullanabilirsiniz: Ist dieser Bus neu? Was kostet diese Lampe? Mağazada bir şeyi parmağınızla gösterirken gerekir.",
+   "head": [
+    "isim",
+    "bu",
+    "soru"
+   ],
+   "examples": [
+    "Bu sandalye bozuk.",
+    "Bu saatin fiyatı ne?",
+    "Bu oda çok karanlık.",
+    "Bu dolap farklı."
+   ],
+   "checks": [
+    [
+     "Mağazadasınız ve bir lambayı gösteriyorsunuz. Ne sorarsınız?",
+     "die Lampe, diese Lampe olur.",
+     "dieser, der kelimeleriyle kullanılır.",
+     "dieses, das kelimeleriyle kullanılır."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "das Bild, dieses Bild olur.",
+     "dieser, der kelimeleriyle kullanılır. Bild bir das kelimesidir.",
+     "diese, die kelimeleriyle kullanılır. Bild bir das kelimesidir."
+    ]
+   ]
+  },
+  {
+   "title": "Kelime sonları tahmin etmeye yardım eder",
+   "text": "Tisch ya da Bett gibi kısa bir kelimenin artikelini göremezsiniz. Ama daha uzun kelimelerin **sonu** çoğu zaman daha çok şey söyler.\n\n**Bunlara güvenebilirsiniz:**\n\n• **-ung, -heit, -keit**: die. die Zeitung, die Lösung, die Krankheit (hastalık), die Möglichkeit (imkân)\n• kadın için **-in**: die. die Partnerin\n• **-chen** (küçük bir şey ya da kişi): das. das Mädchen (kız). Bu ekte kızın kadın olması önemli değildir.\n• günler ve aylar: der. der Montag (pazartesi), der Mai (mayıs)\n\n**Bunlar çoğu zaman doğrudur:**\n\n• **-e**: çoğunlukla die. die Lampe, die Tasche, die Sprache. Ama: der Name, der Käse.\n• **-er**: çoğu zaman der. der Computer, der Kugelschreiber. Ama: das Zimmer, das Wasser, die Nummer, die Mutter.\n\nHiç fikriniz yoksa bu listeyle tahmin edin. Sonra kelimeyi sözlükten bakın ve artikeliyle öğrenin.",
+   "head": [
+    "son",
+    "örnekler",
+    "ne kadar kesin?"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "çok kesin: die",
+     "kadınlar için çok kesin: die",
+     "çok kesin: das",
+     "çoğunlukla die, ama der Name, der Käse",
+     "çoğu zaman der, ama das Zimmer, die Nummer"
+    ]
+   ],
+   "examples": [
+    "Gazete bugünün.",
+    "Dil zor.",
+    "Kız altı yaşında.",
+    "Bilgisayar çok yavaş."
+   ],
+   "checks": [
+    [
+     "Yeni bir kelime okuyorsunuz: „Rechnung“. Hangi artikeli tahmin edersiniz?",
+     "-ung ile biten kelimeler die alır.",
+     "Sona bakın: -ung, die ile kullanılır.",
+     "Sona bakın: -ung, die ile kullanılır."
+    ],
+    [
+     "Mağazada bir tabelada yeni bir kelime okuyorsunuz. Bu tek şeyin artikeli hangisi?",
+     "-chen ile biten kelimeler das alır.",
+     "ein, bunun tek bir şey olduğunu ve die kelimesi olmadığını gösterir. -chen ile biten tek bir şey için das gerekir.",
+     "Sona bakın: -chen, das ile kullanılır."
+    ]
+   ]
+  },
+  {
+   "title": "Uzun kelimeler: son parçaya bakın",
+   "text": "Almanca iki ismi birleştirip tek kelime olarak yazmayı sever: das Haus + die Nummer = **die Hausnummer**. Bu bir evin numarasıdır. Aynı şekilde der Regen (yağmur) + der Schirm = **der Regenschirm**.\n\n**Artikeli son parça belirler.** Nummer die alır, bu yüzden Hausnummer da die alır. İlk parça artikel için önemli değildir.\n\n**Son parça ayrıca onun ne olduğunu söyler.** Telefonnummer bir numaradır. İlk parça sadece ne tür bir numara olduğunu söyler. Bu yüzden uzun kelimeleri sondan okuyun.\n\nBazen iki parçanın arasında bir harf bulunur: die Familie + der Name = der Familie**n**name.\n\nKonuşurken ilk parça vurguludur: **HAUS**nummer, **RE**genschirm.\n\nBu çok işinize yarar: Tisch ve Lampe kelimelerini biliyorsanız die Tischlampe kelimesini de anlarsınız.",
+   "head": [
+    "ilk parça",
+    "son parça",
+    "yeni kelime"
+   ],
+   "examples": [
+    "Şemsiye çok hafif.",
+    "Telefon numarası yeni.",
+    "Soyadı ne?",
+    "Ders kitabı hafif."
+   ],
+   "checks": [
+    [
+     "das Papier + die Tasche. Hangi kelime doğru?",
+     "Son parça Tasche, bu yüzden artikel die.",
+     "das, ilk parçanın artikelidir. Son parça belirler.",
+     "Kâğıttan bir çanta için son parça Tasche olmalı."
+    ],
+    [
+     "„Tischlampe“ nedir?",
+     "Son parça onun ne olduğunu söyler: bir lamba. Masanın üstünde durur.",
+     "Tisch sadece ilk parçadır. Ne tür bir lamba olduğunu söyler.",
+     "Tek bir şey için tek bir kelimedir."
+    ]
+   ]
+  },
+  {
+   "title": "Bir şeyi anlatmak: Der Tisch ist schwer",
+   "text": "**Sıfat**, bir şeyin nasıl olduğunu söyler: neu, alt, schwer. **sein** fiilinden sonra sıfat kısadır. **Ek almaz** ve der, die, das kelimeleri için aynıdır: Der Tisch ist **neu**. Die Lampe ist **neu**. Das Bett ist **neu**.\n\nSıfatları çift olarak öğrenin, çünkü çoğu zaman tersine ihtiyacınız olur:\n\n• lang ve kurz\n• hell ve dunkel\n• schwer ve leicht. İkisinin de iki anlamı vardır: bir çanta ağır olabilir, bir ödev de zor olabilir. leicht ise \"hafif\" ya da \"kolay\" demektir.\n\n**wie** ile sorarsınız: Wie ist das Zimmer? Hell oder dunkel? (oder = veya)\n\n**sehr** ile anlamı güçlendirirsiniz: Der Schrank ist **sehr** schwer. **nicht** ile olumsuz yaparsınız: Die Lampe ist **nicht** hell.\n\nİsmin önünde sıfatlar ek alır: das neu**e** Zimmer. Bunu sonra öğreneceksiniz. O zamana kadar sein ile söyleyin.",
+   "head": [
+    "bir taraf",
+    "öteki taraf"
+   ],
+   "examples": [
+    "Çanta çok ağır.",
+    "Alıştırma zor değil.",
+    "Oda aydınlık değil.",
+    "Kurs nasıl? – İyi."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "sein fiilinden sonra sıfat ek almaz.",
+     "sein fiilinden sonra -e olmaz, die kelimelerinde de.",
+     "Fiil 2. sırada olmalı."
+    ],
+    [
+     "Tersini söyleyin.",
+     "hell ile dunkel birbirinin tersidir.",
+     "kurz, lang kelimesinin tersidir.",
+     "leicht, schwer kelimesinin tersidir."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Dil okulunun kapısında bir not var: sınıfta eşyalar unutulmuş. Hangisi hangisi?",
+   "checks": [
+    [
+     "Hangi şey bozuk?",
+     "„eine Brille. Sie ist leider kaputt.“",
+     "Çanta büyük ve hafif.",
+     "Anahtar küçük ve eski."
+    ],
+    [
+     "Hangi şey uzun ve yeni?",
+     "„ein Regenschirm. Er ist lang und neu.“",
+     "Çanta büyük ve hafif. Ayrıca „er“ bir die kelimesi olamaz.",
+     "Anahtar küçük ve eski."
+    ]
+   ]
+  },
+  {
+   "task": "Süpermarkette bu ilanı görüyorsunuz. Biri eski ve yeni eşyalar satıyor.",
+   "checks": [
+    [
+     "15 avroluk olan ne?",
+     "„Eine Lampe, 15 Euro.“",
+     "Yatak 60 avro.",
+     "Dolap 40 avro."
+    ],
+    [
+     "Yatak nasıl?",
+     "„Ein Bett, 60 Euro. Es ist leicht und praktisch.“",
+     "Bu dolap.",
+     "Bu lamba."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Lampe bir die kelimesidir. eine gerekir.",
+  "Bir şeyin ne olduğunu söylemek için her isimde Das ist … ile başlarsınız.",
+  "der Tisch, er olur. es yalnız das kelimeleri içindir.",
+  "Son parça belirler: die Nummer.",
+  "sein fiilinden sonra sıfat ek almaz.",
+  "der Stuhl, dieser Stuhl olur.",
+  "Bütün isimler büyük harfle yazılır."
+ ],
+ "cloze": {
+  "task": "Diego bir arkadaşına odasını yazıyor. Her boşluk için doğru kelimeyi seçin.",
+  "why": [
+   "das Zimmer, es olur.",
+   "der Schrank, er olur.",
+   "Uhr bir die kelimesidir. Hikâyede yeni, bu yüzden: eine Uhr.",
+   "Stuhl bir der kelimesidir. Bu odada tek bir sandalye var, yani bilinen bir şey.",
+   "die Lampe, sie olur.",
+   "sein fiilinden sonra sıfat ek almaz."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce küçük parçalarla. Cümlenin başına bakın ve tam bir cümle söyleyin ya da yazın. Sonra örnek cevaba bakın.",
+  "startsText": [
+   "Bu bir kurşun kalem.",
+   "Çanta eski ve ağır.",
+   "Çok kullanışlı.",
+   "Bu saat maalesef bozuk.",
+   "Küçük ve aydınlık."
+  ],
+  "task": "Çevrenize bakın ve üç şey seçin. Her şey için iki cümle yazın (toplam 25-45 kelime).",
+  "points": [
+   "Ne olduğunu söyleyin: Das ist ein … ya da Das ist eine …",
+   "Nasıl olduğunu söyleyin: Er ist …, Sie ist … ya da Es ist …",
+   "Bir der, bir die ve bir das kelimesi kullanın."
+  ],
+  "check": [
+   "der ve das kelimeleriyle ein, die kelimeleriyle eine kullandım.",
+   "er, sie ve es ismin artikeline uyuyor.",
+   "Bütün isimler büyük harfle yazılı.",
+   "ist fiilinden sonraki sıfatlar ek almıyor."
+  ]
+ },
+ "words": [
+  [
+   "sandalye",
+   "Sandalye çok hafif."
+  ],
+  [
+   "dolap",
+   "Dolap kaç yıllık?"
+  ],
+  [
+   "yatak",
+   "Yatağın uzunluğu ne kadar?"
+  ],
+  [
+   "lamba",
+   "Lamba 30 avro."
+  ],
+  [
+   "tükenmez kalem (kısaca: der Kuli)",
+   "Tükenmez kalem bozuk."
+  ],
+  [
+   "kurşun kalem",
+   "Bu bir kurşun kalem mi?"
+  ],
+  [
+   "kâğıt",
+   "Kâğıt ucuz."
+  ],
+  [
+   "çanta; cep",
+   "Çanta nerede?"
+  ],
+  [
+   "anahtar",
+   "Buyurun, anahtar."
+  ],
+  [
+   "gözlük (tek gözlük = bir Brille)",
+   "Gözlük yeni ve pahalı."
+  ],
+  [
+   "saat",
+   "Saat çok eski."
+  ],
+  [
+   "bardak, cam",
+   "Bu bir bardak su."
+  ],
+  [
+   "şişe",
+   "Şişe büyük."
+  ],
+  [
+   "fotoğraf",
+   "Fotoğraf çok güzel."
+  ],
+  [
+   "şey, iş; Sachen = eşyalar",
+   "Bu konu çok önemli."
+  ],
+  [
+   "şey (adını bilmediğiniz nesne)",
+   "Bu şeyin adı ne?"
+  ],
+  [
+   "makine",
+   "Bu makine yeni ve pahalı."
+  ],
+  [
+   "şemsiye (kısaca: der Schirm)",
+   "Şemsiye nerede?"
+  ],
+  [
+   "bozuk, kırık",
+   "Cep telefonu bozuk."
+  ],
+  [
+   "ağır; zor",
+   "Masa çok ağır."
+  ],
+  [
+   "hafif; kolay",
+   "Test kolay."
+  ],
+  [
+   "uzun",
+   "Metin uzun."
+  ],
+  [
+   "kısa",
+   "Film kısa."
+  ],
+  [
+   "aydınlık, açık",
+   "Oda büyük ve aydınlık."
+  ],
+  [
+   "karanlık",
+   "Sokak karanlık."
+  ],
+  [
+   "kullanışlı, pratik",
+   "Bisiklet kullanışlı."
+  ],
+  [
+   "farklı, başka türlü",
+   "Köln'de bu farklı."
+  ],
+  [
+   "ders kitabı",
+   "Ders kitabı pahalı değil."
+  ]
+ ],
+ "practice": [
+  [
+   "„Tasche“ kelimesinin artikeli hangisi?",
+   "Tasche -e ile biter ve -e ile biten kelimelerin çoğu die alır."
+  ],
+  [
+   "„Stuhl“ kelimesinin artikeli hangisi?",
+   "Bunu kelimeden göremezsiniz. Birlikte öğrenin: der Stuhl."
+  ],
+  [
+   "Dinleyin. Hangi cümleyi duyuyorsunuz?",
+   "Başta Fl duyuyorsunuz: Flasche."
+  ],
+  [
+   "der, die ya da das yazın. Başta büyük harf kullanın.",
+   "Brille -e ile biter ve die alır."
+  ],
+  [
+   "der, die ya da das yazın. Başta büyük harf kullanın.",
+   "der Bleistift."
+  ],
+  [
+   "der, die ya da das yazın. Başta büyük harf kullanın.",
+   "das Papier."
+  ],
+  [
+   "ein ya da eine yazın.",
+   "der Regenschirm: ein, -e yok."
+  ],
+  [
+   "ein ya da eine yazın.",
+   "die Flasche: eine."
+  ],
+  [
+   "Zıt anlamlıları eşleştirin.",
+   "Bu kelimeleri çift olarak öğrenin."
+  ],
+  [
+   "er, sie ya da es yazın. Başta büyük harf kullanın.",
+   "die Uhr, sie olur."
+  ],
+  [
+   "er, sie ya da es yazın. Başta büyük harf kullanın.",
+   "der Schlüssel, er olur."
+  ],
+  [
+   "er, sie ya da es yazın. Başta büyük harf kullanın.",
+   "das Foto, es olur."
+  ],
+  [
+   "Bir arkadaşınız soruyor: „Was ist das?“ Hangi cevap doğru?",
+   "Bir şeyin ne olduğunu „Das ist …“ ile söylersiniz ve der kelimesi ein ister."
+  ],
+  [
+   "Az önce „Das ist ein Tisch.“ dediniz. Şimdi bu masa hakkında daha fazlasını söylüyorsunuz. Hangi cümle doğru?",
+   "Artık masa biliniyor, bu yüzden artikelini kullanırsınız: der."
+  ],
+  [
+   "Doğru biçimi yazın.",
+   "die Lampe, diese Lampe olur."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "der Regenschirm, dieser Regenschirm olur."
+  ],
+  [
+   "der, die ya da das yazın. Başta büyük harf kullanın.",
+   "Son parça belirler: die Nummer, yani die Tischnummer."
+  ],
+  [
+   "der, die ya da das yazın. Başta büyük harf kullanın.",
+   "Son parça belirler: das Buch, yani das Fotobuch."
+  ],
+  [
+   "Yeni bir kelime okuyorsunuz: „Wohnung“. Hangi artikeli tahmin edersiniz?",
+   "-ung ile biten kelimeler die alır."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "sein fiilinden sonra sıfat ek almaz ve fiil 2. sıradadır."
+  ],
+  [
+   "Kelimeleri sıraya koyun. Bu bir soru.",
+   "Önce wie + sıfat, sonra fiil, sonra şey gelir."
+  ],
+  [
+   "Şey hakkında daha fazlasını söyleyin. Artık biliniyor.",
+   "İkinci kez artikeli kullanırsınız: die Maschine."
+  ],
+  [
+   "Yeni kelimeyle ne olduğunu söyleyin (Buch → Zeitung).",
+   "-ung ile biten kelimeler die alır, bu yüzden ein, eine olur."
+  ],
+  [
+   "Tersini söyleyin.",
+   "leicht kelimesinin tersi schwer."
+  ],
+  [
+   "Tekrar. Fiili doğru biçimde yazın.",
+   "Frau Berger sie demektir: e, ie olur, sie sieht."
+  ],
+  [
+   "Tekrar. Biri soruyor: „Ist die Brille nicht neu?“ Gözlük yeni. Ne dersiniz?",
+   "Soruda nicht var, bu yüzden doch ile cevap verirsiniz. die Brille, sie olur."
+  ],
+  [
+   "Tekrar. Dinleyin. Lamba kaç para?",
+   "30 dreißig, 13 dreizehn."
+  ],
+  [
+   "Tekrar. Dinleyin ve eksik kelimeyi yazın.",
+   "lustig: sonda -ig, -ich gibi okunur."
+  ],
+  [
+   "Tekrar. Kelimeleri sıraya koyun. „Am Wochenende“ ile başlayın.",
+   "„Am Wochenende“ 1. sırada, fiil 2. sırada, sonra kişi gelir."
+  ],
+  [
+   "Söyleyin: Bu bir saat. Çok eski.",
+   ""
+  ],
+  [
+   "Söyleyin: Tükenmez kalem nerede? Yeni.",
+   ""
+  ]
+ ]
+}

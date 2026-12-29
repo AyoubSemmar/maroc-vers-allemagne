@@ -1,0 +1,1056 @@
+{
+ "id": "a2-30",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Die Prüfungen A2: Goethe, telc und DTZ",
+ "dialogue": {
+  "titleDe": "In der Prüfung: zusammen planen",
+  "lines": [
+   [
+    "Prüferin",
+    "Jetzt kommt Teil 3. Sie möchten am Samstag zusammen einen Kuchen für das Kursfest backen. Finden Sie einen Termin. Hier sind Ihre Blätter."
+   ],
+   [
+    "Priya",
+    "Hallo Oleh! Wann wollen wir den Kuchen backen? Geht es bei dir um zehn Uhr?"
+   ],
+   [
+    "Oleh",
+    "Um zehn kann ich leider nicht, da bringe ich meine Tochter zum Sport. Geht es auch um zwölf?"
+   ],
+   [
+    "Priya",
+    "Da bin ich beim Friseur. Aber ab halb zwei habe ich Zeit."
+   ],
+   [
+    "Oleh",
+    "Entschuldigung, das habe ich nicht verstanden. Ab wann hast du Zeit?"
+   ],
+   [
+    "Priya",
+    "Ab halb zwei. Passt dir das?"
+   ],
+   [
+    "Oleh",
+    "Ja, das passt mir gut. Wollen wir bei mir backen? Meine Küche ist groß."
+   ],
+   [
+    "Priya",
+    "Gute Idee! Dann bringe ich das Obst und die Butter mit."
+   ],
+   [
+    "Oleh",
+    "Also, wir treffen uns am Samstag um halb zwei bei mir."
+   ],
+   [
+    "Prüferin",
+    "Vielen Dank. Das war der letzte Prüfungsteil."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Er ist beim Friseur.",
+     "Er bringt seine Tochter zum Sport.",
+     "Er macht selbst Sport."
+    ],
+    "answer": "Er bringt seine Tochter zum Sport."
+   },
+   {
+    "options": [
+     "Er fragt höflich noch einmal.",
+     "Er spricht über ein anderes Thema.",
+     "Er sagt einfach ja."
+    ],
+    "answer": "Er fragt höflich noch einmal."
+   },
+   {
+    "options": [
+     "um 12 Uhr",
+     "um 13.30 Uhr",
+     "um 14.30 Uhr"
+    ],
+    "answer": "um 13.30 Uhr"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Lesen",
+      "30 Minuten",
+      "50 Minuten, zusammen mit dem Schreiben",
+      "45 Minuten"
+     ],
+     [
+      "Hören",
+      "etwa 30 Minuten",
+      "etwa 20 Minuten",
+      "25 Minuten"
+     ],
+     [
+      "Schreiben",
+      "30 Minuten",
+      "zusammen mit dem Lesen",
+      "30 Minuten"
+     ],
+     [
+      "Sprechen",
+      "etwa 15 Minuten",
+      "etwa 15 Minuten",
+      "etwa 16 Minuten"
+     ],
+     [
+      "Ergebnis",
+      "60 von 100 Punkten",
+      "36 von 60 Punkten",
+      "A2 oder B1"
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Welche Prüfung brauche ich für diese Stelle?",
+    "Bei telc macht man Lesen und Schreiben zusammen.",
+    "Ich möchte mich für die Prüfung im Juni anmelden."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Sie hat bestanden, weil sie mehr als 60 Punkte hat.",
+      "Sie hat zu wenig Punkte in den schriftlichen Teilen.",
+      "Sie hat zu wenig Punkte im Sprechen."
+     ],
+     "answer": "Sie hat zu wenig Punkte im Sprechen."
+    },
+    {
+     "options": [
+      "B1",
+      "A2",
+      "kein Ergebnis"
+     ],
+     "answer": "B1"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Teil 1",
+      "ein Text aus der Zeitung oder dem Internet",
+      "eine Antwort wählen"
+     ],
+     [
+      "Teil 2",
+      "eine Informationstafel oder ein Programm",
+      "eine Antwort wählen"
+     ],
+     [
+      "Teil 3",
+      "ein Brief oder eine E-Mail",
+      "eine Antwort wählen"
+     ],
+     [
+      "Teil 4",
+      "Anzeigen für verschiedene Personen",
+      "die passende Anzeige finden"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Markieren Sie die wichtigen Wörter in der Frage.",
+    "Für eine Person gibt es keine passende Anzeige.",
+    "Lesen Sie den Text und wählen Sie die richtige Antwort."
+   ],
+   "checks": [
+    {
+     "options": [
+      "ins Erdgeschoss",
+      "in den 1. Stock",
+      "in den 2. Stock"
+     ],
+     "show": "Rathaus\nErdgeschoss: Information, Fundbüro\n1. Stock: Anmeldung, Pässe und Ausweise\n2. Stock: Kita und Schule",
+     "answer": "in den 1. Stock"
+    },
+    {
+     "options": [
+      "Ein Kind mit zehn Jahren bezahlt nichts.",
+      "Kinder dürfen erst mit 12 Jahren ins Museum.",
+      "Kinder bezahlen 12 Euro."
+     ],
+     "show": "Museum am Park: Eintritt 8 Euro, für Kinder bis 12 Jahre frei.",
+     "answer": "Ein Kind mit zehn Jahren bezahlt nichts."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Teil 1",
+      "Radio, Anrufbeantworter, Durchsagen",
+      "eine Antwort wählen"
+     ],
+     [
+      "Teil 2",
+      "ein Gespräch",
+      "passende Bilder finden"
+     ],
+     [
+      "Teil 3",
+      "fünf kurze Gespräche",
+      "das richtige Bild wählen"
+     ],
+     [
+      "Teil 4",
+      "ein Interview im Radio",
+      "ja oder nein"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Am Montag geht es nicht, aber am Dienstag habe ich Zeit.",
+    "Der Kurs beginnt nicht um neun, sondern erst um zehn.",
+    "Sie hören ein Interview. Wählen Sie: ja oder nein?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "ein Foto",
+      "das Formular",
+      "ihren Ausweis"
+     ],
+     "say": "Guten Tag, Frau Nair, hier ist die Bibliothek. Ihre neue Karte ist fertig. Bringen Sie bitte nur Ihren Ausweis mit. Ein Foto brauchen wir nicht mehr, und das Formular können Sie hier ausfüllen.",
+     "answer": "ihren Ausweis"
+    },
+    {
+     "options": [
+      "Mittwoch",
+      "Donnerstag",
+      "Freitag"
+     ],
+     "show": "Telefonnotiz\nWer? Firma Lehmann\nWarum? Techniker kommt nicht am Mittwoch\nNeuer Termin: ___ , 9 Uhr",
+     "say": "Guten Tag, hier ist die Firma Lehmann. Unser Techniker sollte am Mittwoch zu Ihnen kommen, aber er ist leider krank. Geht es auch am Donnerstag um neun Uhr? Bitte rufen Sie uns zurück.",
+     "answer": "Donnerstag"
+    },
+    {
+     "options": [
+      "Ja",
+      "Nein"
+     ],
+     "show": "Frau Sommer wollte schon als Kind eine Bäckerei haben.",
+     "say": "Frau Sommer, Sie haben eine Bäckerei. War das schon als Kind Ihr Traum? – Nein, gar nicht. Zuerst wollte ich Ärztin werden. Mit zwanzig habe ich dann in einer Bäckerei gearbeitet, und das hat mir so viel Spaß gemacht!",
+     "answer": "Nein"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Goethe, Teil 1",
+      "eine private SMS",
+      "20 bis 30 Wörter, 3 Punkte"
+     ],
+     [
+      "Goethe, Teil 2",
+      "eine höfliche Nachricht mit Sie",
+      "30 bis 40 Wörter, 3 Punkte"
+     ],
+     [
+      "telc, Teil 1",
+      "ein Formular",
+      "5 Informationen"
+     ],
+     [
+      "telc, Teil 2",
+      "eine E-Mail",
+      "3 von 4 Punkten"
+     ],
+     [
+      "DTZ",
+      "eine Nachricht, ein Thema von zwei",
+      "4 Punkte"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich schreibe Ihnen, weil unsere Heizung kaputt ist.",
+    "Könnten Sie mir bitte bis Freitag antworten?",
+    "Hast du am Samstag schon etwas vor?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Punkt 1",
+      "Punkt 2",
+      "Punkt 3"
+     ],
+     "show": "1. Sie sind am Wochenende nicht da.\n2. Bitten Sie um Hilfe mit den Blumen.\n3. Sagen Sie, wo der Schlüssel ist.\n\n„Hallo Lea, wir sind am Wochenende nicht da. Könntest du dich bitte um unsere Blumen kümmern? Vielen Dank und liebe Grüße, Priya“",
+     "answer": "Punkt 3"
+    },
+    {
+     "options": [
+      "Sehr geehrte Frau Berger, kannst du mir bitte die Aufgaben schicken?",
+      "Sehr geehrte Frau Berger, könnten Sie mir bitte die Aufgaben schicken?",
+      "Hallo Damen und Herren, könnten Sie mir bitte die Aufgaben schicken?"
+     ],
+     "answer": "Sehr geehrte Frau Berger, könnten Sie mir bitte die Aufgaben schicken?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Sprachen?",
+      "Welche Sprachen sprechen Sie?",
+      "Arabisch, Französisch und ein bisschen Deutsch."
+     ],
+     [
+      "Familie?",
+      "Wie groß ist Ihre Familie?",
+      "Ich habe vier Geschwister. Sie leben alle in Marokko."
+     ],
+     [
+      "Lieblingsessen?",
+      "Was essen Sie am liebsten?",
+      "Am liebsten esse ich Fisch, weil ich am Meer gewohnt habe."
+     ],
+     [
+      "Arbeitsweg?",
+      "Wie kommen Sie zur Arbeit?",
+      "Meistens mit dem Rad. Das dauert nur zehn Minuten."
+     ]
+    ],
+    "say": [
+     "Welche Sprachen sprechen Sie? Arabisch, Französisch und ein bisschen Deutsch.",
+     "Wie groß ist Ihre Familie? Ich habe vier Geschwister. Sie leben alle in Marokko.",
+     "Was essen Sie am liebsten? Am liebsten esse ich Fisch, weil ich am Meer gewohnt habe.",
+     "Wie kommen Sie zur Arbeit? Meistens mit dem Rad. Das dauert nur zehn Minuten."
+    ]
+   },
+   "examples": [
+    "Könnten Sie die Frage bitte wiederholen?",
+    "Was bedeutet dieses Wort, bitte?",
+    "Mir fehlt gerade das Wort. Man braucht es zum Kochen.",
+    "Einen Moment, bitte."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich fahre im Urlaub gern ans Meer.",
+      "Wohin Sie fahren gern im Urlaub?",
+      "Wohin fahren Sie gern im Urlaub?"
+     ],
+     "answer": "Wohin fahren Sie gern im Urlaub?"
+    },
+    {
+     "options": [
+      "Ja, sehr gern. Am Wochenende koche ich oft mit meinem Mann.",
+      "Ja.",
+      "Ja, ich bin Köchin gern."
+     ],
+     "answer": "Ja, sehr gern. Am Wochenende koche ich oft mit meinem Mann."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Auf dem Foto sieht man eine Familie in der Küche."
+     ],
+     [
+      "",
+      "Im Vordergrund steht ein Tisch mit viel Obst."
+     ],
+     [
+      "",
+      "Links steht ein Mann und schneidet Tomaten."
+     ],
+     [
+      "",
+      "Im Hintergrund kann man einen Garten sehen."
+     ],
+     [
+      "",
+      "Ich glaube, dass sie zusammen für ein Fest kochen."
+     ],
+     [
+      "",
+      "Bei mir zu Hause kochen wir auch oft zusammen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Die Personen sehen zufrieden aus.",
+    "Vielleicht hat jemand Geburtstag.",
+    "In meiner Heimat feiert man Geburtstage mit vielen Leuten."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Rechts eine ältere Frau sitzt am Fenster.",
+      "Rechts sitzt einen älteren Frau am Fenster.",
+      "Rechts sitzt eine ältere Frau am Fenster."
+     ],
+     "answer": "Rechts sitzt eine ältere Frau am Fenster."
+    },
+    {
+     "options": [
+      "Im Vordergrund sieht man zwei Frauen und ein Kind.",
+      "Früher habe ich auch oft mit meiner Oma gekocht.",
+      "Ich glaube, dass die Frauen Schwestern sind."
+     ],
+     "answer": "Früher habe ich auch oft mit meiner Oma gekocht."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Wollen wir am Freitag zusammen lernen?"
+     ],
+     [
+      "",
+      "Am Freitag kann ich leider nicht, weil ich arbeiten muss."
+     ],
+     [
+      "",
+      "Geht es bei dir auch am Samstag?"
+     ],
+     [
+      "",
+      "Ich bringe die Getränke mit, und du kümmerst dich um das Essen."
+     ],
+     [
+      "",
+      "Also, wir treffen uns am Samstag um elf vor der Bibliothek."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ja, das passt mir gut.",
+    "Wie wäre es mit einem Ausflug an den See?",
+    "Das ist eine gute Idee, aber was machen wir, wenn es regnet?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "um 10 Uhr",
+      "um 15 Uhr",
+      "um 17 Uhr"
+     ],
+     "show": "Ihr Kalender: 9–12 Uhr Kurs · 13–14 Uhr Zahnarzt · danach frei\n\nKalender von Ihrem Partner: vormittags frei · 12–14.30 Uhr Arbeit · ab 16 Uhr Besuch von den Eltern",
+     "answer": "um 15 Uhr"
+    },
+    {
+     "options": [
+      "Ich weiß nicht, der Film ist so lang. Wie wäre es mit dem Theater?",
+      "Nein. Und was jetzt?",
+      "Ja, gern. Ich mag aber kein Kino."
+     ],
+     "answer": "Ich weiß nicht, der Film ist so lang. Wie wäre es mit dem Theater?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Woche 1",
+      ""
+     ],
+     [
+      "Woche 2",
+      ""
+     ],
+     [
+      "Woche 3, Tag 1 bis 4",
+      ""
+     ],
+     [
+      "Woche 3, Tag 5 und 6",
+      ""
+     ],
+     [
+      "Tag der Prüfung",
+      ""
+     ]
+    ]
+   },
+   "examples": [
+    "Vergessen Sie Ihren Ausweis nicht!",
+    "Ich bereite mich seit einem Monat auf die Prüfung vor.",
+    "Schreiben Sie Ihre Antworten zum Schluss auf den Antwortbogen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich lese den ersten Text noch einmal.",
+      "Ich kreuze überall eine Antwort an.",
+      "Ich lasse die Felder leer."
+     ],
+     "answer": "Ich kreuze überall eine Antwort an."
+    },
+    {
+     "options": [
+      "Ich packe meine Tasche und gehe früh schlafen.",
+      "Ich lerne hundert Wörter auswendig.",
+      "Ich mache bis Mitternacht eine ganze Prüfung."
+     ],
+     "answer": "Ich packe meine Tasche und gehe früh schlafen."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "ad",
+   "titleDe": "Anzeigen: Rund ums Fahrrad",
+   "de": "a\nKinderfahrrad, rot, für Kinder von fünf bis sieben Jahren, fast neu, 60 Euro. Bitte abholen. Tel. 0221 000000\n\nb\nWerkstatt Nord: Wir reparieren Ihr Fahrrad in 24 Stunden! Montag bis Freitag von 8 bis 18 Uhr.\n\nc\nRadtour am Sonntag: Wir fahren 30 Kilometer am Fluss entlang. Treffpunkt: 10 Uhr am Bahnhof. Die Teilnahme kostet nichts, Räder kann man bei uns leihen.\n\nd\nRad fahren lernen: Kurs für Erwachsene, kleine Gruppen, fünf Samstage im Mai, 80 Euro.",
+   "checks": [
+    {
+     "options": [
+      "Anzeige a",
+      "Anzeige b",
+      "Anzeige c",
+      "keine Anzeige"
+     ],
+     "show": "Oleh sucht ein gebrauchtes Rad für seine Tochter. Sie ist sechs Jahre alt.",
+     "answer": "Anzeige a"
+    },
+    {
+     "options": [
+      "Anzeige a",
+      "Anzeige c",
+      "Anzeige d",
+      "keine Anzeige"
+     ],
+     "show": "Herr Yilmaz hat kein Rad. Er kann gut Rad fahren und möchte am Wochenende mit anderen Leuten eine Tour machen.",
+     "answer": "Anzeige c"
+    },
+    {
+     "options": [
+      "Anzeige a",
+      "Anzeige b",
+      "Anzeige c",
+      "keine Anzeige"
+     ],
+     "show": "Jonas möchte ein gebrauchtes Rad kaufen, weil er jeden Tag damit zur Arbeit fahren will.",
+     "answer": "keine Anzeige"
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Zeitungstext: Leihen ist besser als kaufen",
+   "de": "Ein großes Zelt braucht man vielleicht einmal im Jahr. Warum soll man es dann kaufen? Das hat sich auch Maria Lehmann aus Bonn gefragt. Vor drei Jahren hat sie deshalb einen Leihladen geöffnet. Dort gibt es Zelte, Koffer, Spielzeug und sogar Gitarren. Mitglieder bezahlen fünf Euro im Monat und dürfen drei Dinge für zwei Wochen mitnehmen.\n„Am Anfang waren unsere Kunden fast nur Studenten“, erzählt Frau Lehmann. „Heute kommen vor allem Familien, weil sie sparen möchten.“\nDer Laden ist mittwochs und samstags geöffnet. Zwölf Personen helfen dort freiwillig mit. Im Herbst will Frau Lehmann einen zweiten Laden in Köln öffnen.",
+   "checks": [
+    {
+     "options": [
+      "Sie wollte ihre alten Sachen verkaufen.",
+      "Sie wollte viel Geld verdienen.",
+      "Sie findet, dass man nicht alles kaufen muss."
+     ],
+     "answer": "Sie findet, dass man nicht alles kaufen muss."
+    },
+    {
+     "options": [
+      "Familien",
+      "Studenten",
+      "Musiker"
+     ],
+     "answer": "Familien"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Mitglieder dürfen ein Zelt einen Monat lang leihen.",
+     "answer": "Falsch"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Bald gibt es auch in einer anderen Stadt einen Leihladen.",
+     "answer": "Richtig"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Auf dem Foto ich sehe zwei Männer.",
+   "Auf dem Foto sehe ich zwei Männer."
+  ],
+  [
+   "Im Hintergrund man sieht ein Haus.",
+   "Im Hintergrund sieht man ein Haus."
+  ],
+  [
+   "Wollen wir gehen ins Kino?",
+   "Wollen wir ins Kino gehen?"
+  ],
+  [
+   "Das passt mich gut.",
+   "Das passt mir gut."
+  ],
+  [
+   "Sehr geehrte Herr Keller, …",
+   "Sehr geehrter Herr Keller, …"
+  ],
+  [
+   "Ich möchte mich für die Prüfung vorbereiten.",
+   "Ich möchte mich auf die Prüfung vorbereiten."
+  ],
+  [
+   "Hallo Jonas, kannst du mir helfen? Mit freundlichen Grüßen",
+   "Hallo Jonas, kannst du mir helfen? Liebe Grüße"
+  ]
+ ],
+ "cloze": {
+  "text": "Sehr geehrte Frau Nair,\nvielen Dank {0} Ihre Anmeldung zum Kurs „Deutsch für den Beruf“. Der Kurs beginnt {1} 6. September um 9 Uhr. Leider ist Ihr Formular noch nicht fertig: Ihre Unterschrift {2}. Bitte schicken Sie {3} das Formular bis zum 20. August noch einmal. {4} Sie noch Fragen haben, rufen Sie bitte unser Sekretariat an. Wir freuen uns {5} Sie!\nMit freundlichen Grüßen\nPetra Sommer",
+  "gaps": [
+   [
+    [
+     "über",
+     "um",
+     "für"
+    ],
+    "für"
+   ],
+   [
+    [
+     "im",
+     "am",
+     "um"
+    ],
+    "am"
+   ],
+   [
+    [
+     "fällt",
+     "fehlt",
+     "gehört"
+    ],
+    "fehlt"
+   ],
+   [
+    [
+     "wir",
+     "unser",
+     "uns"
+    ],
+    "uns"
+   ],
+   [
+    [
+     "Wenn",
+     "Ob",
+     "Dass"
+    ],
+    "Wenn"
+   ],
+   [
+    [
+     "für",
+     "mit",
+     "auf"
+    ],
+    "auf"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 30,
+  "max": 40,
+  "starts": [
+   [
+    "Goethe Sprechen, Teil 1. Karte: „Freunde?“",
+    "Wo haben Sie Ihre Freunde kennengelernt?"
+   ],
+   [
+    "Goethe Sprechen, Teil 2. Wie lernen Sie Deutsch? (Kurs – Handy – Freunde – zu Hause)",
+    "Ich besuche seit sechs Monaten einen Kurs. Er ist jeden Vormittag. Im Bus lerne ich Wörter mit dem Handy. Mit meinen Freunden spreche ich oft Deutsch, weil sie aus verschiedenen Ländern kommen. Zu Hause sehe ich gern deutsche Filme. Am Anfang habe ich wenig verstanden, aber jetzt geht es viel besser."
+   ],
+   [
+    "DTZ Sprechen, Teil 2. Foto: Zwei Kollegen sitzen in der Pause in einem Park und essen.",
+    "Auf dem Foto sieht man zwei Männer in einem Park. Sie sitzen auf dem Boden und essen Brot. Ich glaube, dass sie Kollegen sind und gerade Pause machen. In meiner Arbeit haben wir eine Cafeteria. Aber im Sommer esse ich auch lieber draußen."
+   ],
+   [
+    "Goethe Schreiben, Teil 1. SMS an Jonas: Jacke bei ihm vergessen – warum brauchen Sie sie? – wann abholen?",
+    "Hallo Jonas, ich habe gestern meine blaue Jacke bei dir vergessen. Ich brauche sie morgen früh, weil es kalt ist. Kann ich sie heute um sieben abholen? Liebe Grüße, Amina"
+   ],
+   [
+    "DTZ Schreiben. An den Vermieter: was ist kaputt? – seit wann? – was haben Sie gemacht? – wann sind Sie zu Hause?",
+    "Sehr geehrter Herr Keller, ich schreibe Ihnen, weil unsere Heizung nicht funktioniert. Seit Montag ist es in allen Zimmern kalt, und wir haben ein kleines Kind. Ich habe schon mit dem Hausmeister gesprochen, aber er konnte die Heizung nicht reparieren. Könnten Sie bitte schnell einen Techniker schicken? Wir sind jeden Tag ab 16 Uhr zu Hause. Mit freundlichen Grüßen, Oleh Koval"
+   ]
+  ],
+  "model": "Sehr geehrte Frau Berger,\nam Freitag kann ich leider nicht kommen, weil ich zum Zahnarzt muss. Welche Aufgaben soll ich machen? Haben Sie nächste Woche kurz Zeit? Ich möchte mit Ihnen über die Prüfung sprechen.\nMit freundlichen Grüßen\nAmina Haddad"
+ },
+ "words": [
+  [
+   "der Antwortbogen",
+   "noun",
+   "Bitte schreiben Sie Ihren Namen auf den Antwortbogen.",
+   "die Antwortbögen",
+   ""
+  ],
+  [
+   "der Prüfungsteil",
+   "noun",
+   "Welcher Prüfungsteil ist für dich am schwersten?",
+   "die Prüfungsteile",
+   ""
+  ],
+  [
+   "das Blatt",
+   "noun",
+   "Haben Sie noch ein Blatt Papier für mich?",
+   "die Blätter",
+   ""
+  ],
+  [
+   "der Notizzettel",
+   "noun",
+   "Mein Notizzettel liegt neben dem Telefon.",
+   "die Notizzettel",
+   ""
+  ],
+  [
+   "markieren",
+   "verb",
+   "Markiere alle Zahlen im Text!",
+   "",
+   "hat markiert"
+  ],
+  [
+   "der Tipp",
+   "noun",
+   "Meine Freundin hat mir gute Tipps gegeben.",
+   "die Tipps",
+   ""
+  ],
+  [
+   "aussprechen",
+   "verb",
+   "Wie spricht man diesen Namen aus?",
+   "",
+   "spricht aus, hat ausgesprochen"
+  ],
+  [
+   "vorbereiten",
+   "verb",
+   "Diego bereitet das Essen für morgen vor.",
+   "",
+   "bereitet vor, hat vorbereitet; sich vorbereiten auf + Akkusativ"
+  ],
+  [
+   "die Vorbereitung",
+   "noun",
+   "Für die Vorbereitung brauche ich drei Wochen.",
+   "die Vorbereitungen",
+   "auf + Akkusativ"
+  ],
+  [
+   "auswendig",
+   "adverb",
+   "Meine Telefonnummer kann ich auswendig.",
+   "",
+   ""
+  ],
+  [
+   "im Vordergrund",
+   "phrase",
+   "Im Vordergrund spielen drei Kinder.",
+   "",
+   ""
+  ],
+  [
+   "im Hintergrund",
+   "phrase",
+   "Im Hintergrund sind hohe Berge.",
+   "",
+   ""
+  ]
+ ],
+ "also": {
+  "15": [
+   "Bogen"
+  ],
+  "18": [
+   "Was essen Sie gern zum Frühstück",
+   "Was essen Sie am liebsten zum Frühstück",
+   "Was essen Sie morgens zum Frühstück",
+   "Was essen Sie normalerweise zum Frühstück"
+  ],
+  "19": [
+   "Ich glaube, dass sie vielleicht Nachbarn sind"
+  ],
+  "21": [
+   "Könnten Sie etwas langsamer sprechen bitte"
+  ],
+  "24": [
+   "gegen"
+  ],
+  "29": [
+   "Gestern sprach ich zuerst mit der Prüferin"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Guten Tag, Herr Koval, hier ist die Werkstatt Lehmann. Ihr Auto ist am Mittwoch leider noch nicht fertig, weil ein Teil fehlt. Sie können es am Donnerstag ab 14 Uhr abholen.",
+   [
+    "am Mittwoch",
+    "am Donnerstag",
+    "am Freitag"
+   ],
+   "am Donnerstag"
+  ],
+  [
+   "hear",
+   "Achtung an Gleis 4! Der ICE nach Hamburg, Abfahrt 9.15 Uhr, fällt heute aus. Bitte nehmen Sie den nächsten Zug um 10.15 Uhr von Gleis 7.",
+   [
+    "zu Gleis 7 gehen",
+    "an Gleis 4 warten",
+    "um 9.15 Uhr einsteigen"
+   ],
+   "zu Gleis 7 gehen"
+  ],
+  [
+   "hear",
+   "Und nun das Wetter für heute: Im Norden scheint am Vormittag noch die Sonne, aber ab Mittag gibt es Gewitter. Im Süden bleibt es den ganzen Tag trocken.",
+   [
+    "Es ist sonnig.",
+    "Es gibt Gewitter.",
+    "Es bleibt trocken."
+   ],
+   "Es gibt Gewitter."
+  ],
+  [
+   "hear",
+   "Und, hast du das rote Kleid gekauft? – Nein, das war zu teuer. Ich habe einen Rock genommen. – Und die Schuhe? – Die hatten sie nicht in meiner Größe.",
+   [
+    "einen Rock",
+    "ein Kleid",
+    "Schuhe"
+   ],
+   "einen Rock"
+  ],
+  [
+   "hear",
+   "Lea, was machst du diese Woche? – Am Montag gehe ich schwimmen, am Dienstag habe ich Deutschkurs. – Und am Mittwoch? – Da besuche ich meine Tante. Und am Donnerstag bleibe ich endlich mal zu Hause.",
+   [
+    "Sie geht schwimmen.",
+    "Sie bleibt zu Hause.",
+    "Sie besucht ihre Tante."
+   ],
+   "Sie besucht ihre Tante."
+  ],
+  [
+   "hear",
+   "Ich fahre das ganze Jahr mit dem Rad zur Arbeit. Das ist gesund, und ich spare Geld. Im Winter wird man manchmal nass, aber das ist mir egal.",
+   [
+    "Radfahren ist billig und gut für die Gesundheit.",
+    "Bei schlechtem Wetter nehme ich lieber den Bus.",
+    "Im Winter finde ich Radfahren zu gefährlich."
+   ],
+   "Radfahren ist billig und gut für die Gesundheit."
+  ],
+  [
+   "listen",
+   "Frau Sommer kann erst am Samstag kommen.",
+   "Frau Sommer kann erst am ___ kommen.",
+   "Samstag"
+  ],
+  [
+   "choice",
+   [
+    "Man braucht heute kein Ticket.",
+    "Der Bus fährt heute nicht.",
+    "Man muss das Ticket vor der Fahrt kaufen."
+   ],
+   "Man muss das Ticket vor der Fahrt kaufen."
+  ],
+  [
+   "match",
+   [
+    [
+     "Reisen?",
+     "Welche Länder kennen Sie schon?"
+    ],
+    [
+     "Geschwister?",
+     "Haben Sie einen Bruder oder eine Schwester?"
+    ],
+    [
+     "Sport?",
+     "Wie oft trainieren Sie?"
+    ],
+    [
+     "Kochen?",
+     "Was gibt es bei Ihnen am Sonntag zu essen?"
+    ],
+    [
+     "Wohnung?",
+     "Wie viele Zimmer haben Sie?"
+    ]
+   ]
+  ],
+  [
+   "match",
+   [
+    [
+     "Wollen wir am Montag lernen?",
+     "Da kann ich leider nicht, ich muss arbeiten."
+    ],
+    [
+     "Wer kauft die Getränke?",
+     "Das kann ich machen."
+    ],
+    [
+     "Wo treffen wir uns?",
+     "Am besten vor dem Kino."
+    ],
+    [
+     "Ab wann hast du Zeit?",
+     "Ab sechs Uhr."
+    ],
+    [
+     "Das Museum ist montags zu.",
+     "Dann gehen wir am Dienstag hin."
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Vorne zwei Kinder sitzen auf dem Boden.",
+    "Vorne sitzen zwei Kinder auf dem Boden.",
+    "Vorne sitzen zwei Kinder auf den Boden."
+   ],
+   "Vorne sitzen zwei Kinder auf dem Boden."
+  ],
+  [
+   "choice",
+   [
+    "Könntest du bitte einen Handwerker schicken?",
+    "Könnten Sie bitte einen Handwerker schicken?",
+    "Könnten Sie bitte schicken einen Handwerker?"
+   ],
+   "Könnten Sie bitte einen Handwerker schicken?"
+  ],
+  [
+   "gap",
+   "Sehr ___ Herr Keller, ich habe eine Frage zum Mietvertrag. (geehrt)",
+   "geehrter"
+  ],
+  [
+   "gap",
+   "Mit freundlichen ___",
+   "Grüßen"
+  ],
+  [
+   "gap",
+   "Schreiben Sie Ihre Lösungen auf den ___ .",
+   "Antwortbogen"
+  ],
+  [
+   "gap",
+   "Können Sie mir sagen, wie man dieses Wort ___ ? (aussprechen)",
+   "ausspricht"
+  ],
+  [
+   "gap",
+   "Den Text für Teil 1 sollte man nicht ___ lernen.",
+   "auswendig"
+  ],
+  [
+   "rewrite",
+   "Karte: „Frühstück?“ (essen, Sie) → Was …?",
+   "Was essen Sie zum Frühstück?"
+  ],
+  [
+   "rewrite",
+   "Vielleicht sind sie Nachbarn. → Ich glaube, dass …",
+   "Ich glaube, dass sie Nachbarn sind."
+  ],
+  [
+   "order",
+   "Im Vordergrund sieht man eine junge Frau"
+  ],
+  [
+   "order",
+   "Könnten Sie bitte etwas langsamer sprechen"
+  ],
+  [
+   "rewrite",
+   "Wir gehen zusammen ins Schwimmbad. → Wollen …?",
+   "Wollen wir zusammen ins Schwimmbad gehen?"
+  ],
+  [
+   "rewrite",
+   "Da kann ich nicht. Ich habe einen Termin. → Da kann ich leider nicht, …",
+   "Da kann ich leider nicht, weil ich einen Termin habe."
+  ],
+  [
+   "gap",
+   "Also, wir treffen uns am Freitag ___ drei Uhr vor dem Rathaus.",
+   "um"
+  ],
+  [
+   "choice",
+   [
+    "Ich interessiere mich an Ihrem Kurs am Abend.",
+    "Ich interessiere für Ihren Kurs am Abend.",
+    "Ich interessiere mich für Ihren Kurs am Abend."
+   ],
+   "Ich interessiere mich für Ihren Kurs am Abend."
+  ],
+  [
+   "gap",
+   "Die Prüfung war nicht so schwer ___ der Test im Kurs.",
+   "wie"
+  ],
+  [
+   "gap",
+   "Das ist die Lehrerin, ___ mir bei der Vorbereitung geholfen hat.",
+   "die"
+  ],
+  [
+   "rewrite",
+   "Wann beginnt die Prüfung? → Können Sie mir sagen, …?",
+   "Können Sie mir sagen, wann die Prüfung beginnt?"
+  ],
+  [
+   "rewrite",
+   "Ich spreche zuerst mit der Prüferin. → Gestern …",
+   "Gestern habe ich zuerst mit der Prüferin gesprochen."
+  ],
+  [
+   "speak",
+   "Entschuldigung, ich habe das Wort nicht verstanden."
+  ],
+  [
+   "speak",
+   "Auf dem Foto sieht man eine Familie beim Abendessen."
+  ]
+ ]
+}

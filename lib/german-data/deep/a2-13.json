@@ -1,0 +1,1110 @@
+{
+ "id": "a2-13",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Der rote Mantel, ein roter Mantel: Adjektive",
+ "dialogue": {
+  "titleDe": "Eine Jacke für Montag",
+  "lines": [
+   [
+    "Priya",
+    "Iryna, am Montag habe ich ein Vorstellungsgespräch. Ich brauche eine neue Jacke!"
+   ],
+   [
+    "Iryna",
+    "Was für eine Jacke suchst du?"
+   ],
+   [
+    "Priya",
+    "Eine elegante, aber keine teure."
+   ],
+   [
+    "Iryna",
+    "Sieh mal, hier ist eine blaue Jacke."
+   ],
+   [
+    "Priya",
+    "Die Farbe gefällt mir, aber die Jacke ist zu kurz."
+   ],
+   [
+    "Iryna",
+    "Und die dunkle Jacke da hinten?"
+   ],
+   [
+    "Priya",
+    "Oh ja, die Jacke probiere ich! … Und? Wie sehe ich aus?"
+   ],
+   [
+    "Iryna",
+    "Super! Sie steht dir gut. Hast du auch einen schwarzen Rock?"
+   ],
+   [
+    "Priya",
+    "Ja, und eine weiße Bluse. Aber meine alten Schuhe sind hässlich."
+   ],
+   [
+    "Iryna",
+    "Dann kaufen wir noch neue Schuhe. Komm!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Sie geht zu einer Hochzeit.",
+     "Sie hat ein Vorstellungsgespräch.",
+     "Ihre alte Jacke ist kaputt."
+    ],
+    "answer": "Sie hat ein Vorstellungsgespräch."
+   },
+   {
+    "options": [
+     "die dunkle Jacke",
+     "die blaue Jacke",
+     "die weiße Jacke"
+    ],
+    "answer": "die dunkle Jacke"
+   },
+   {
+    "options": [
+     "einen schwarzen Rock",
+     "eine weiße Bluse",
+     "neue Schuhe"
+    ],
+    "answer": "neue Schuhe"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Der Mantel ist neu.",
+      "der neue Mantel"
+     ],
+     [
+      "Die Jacke ist neu.",
+      "die neue Jacke"
+     ],
+     [
+      "Das T-Shirt ist neu.",
+      "das neue T-Shirt"
+     ],
+     [
+      "Die Stiefel sind neu.",
+      "die neuen Stiefel"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Der rote Mantel ist zu klein.",
+    "Die neue Jacke ist sehr warm.",
+    "Das bunte T-Shirt gefällt mir.",
+    "Die alten Stiefel sind noch gut."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Die Stiefel sind schwarze.",
+      "Die Stiefel sind schwarzen.",
+      "Die Stiefel sind schwarz."
+     ],
+     "answer": "Die Stiefel sind schwarz."
+    },
+    {
+     "options": [
+      "lange",
+      "langen",
+      "lang"
+     ],
+     "show": "Das ___ Kleid ist sehr hübsch.",
+     "answer": "lange"
+    },
+    {
+     "options": [
+      "braune",
+      "braunen",
+      "braun"
+     ],
+     "show": "Die ___ Schuhe sind kaputt.",
+     "answer": "braunen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Der rote Rock ist schön.",
+      "Ich nehme den roten Rock."
+     ],
+     [
+      "Die rote Jacke ist schön.",
+      "Ich nehme die rote Jacke."
+     ],
+     [
+      "Das rote Kleid ist schön.",
+      "Ich nehme das rote Kleid."
+     ],
+     [
+      "Die roten Schuhe sind schön.",
+      "Ich nehme die roten Schuhe."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich nehme den grauen Anzug.",
+    "Kennst du die blonde Frau dort?",
+    "Diesen dicken Pullover trage ich nur im Winter.",
+    "Oleh findet die braunen Stiefel gut."
+   ],
+   "checks": [
+    {
+     "options": [
+      "den blauen Mantel",
+      "den blaue Mantel",
+      "der blaue Mantel"
+     ],
+     "show": "Ich möchte ___ probieren.",
+     "answer": "den blauen Mantel"
+    },
+    {
+     "options": [
+      "warmen",
+      "warmer",
+      "warme"
+     ],
+     "show": "Zieh bitte die ___ Jacke an!",
+     "answer": "warme"
+    },
+    {
+     "options": [
+      "den grauen Rock",
+      "den grünen Rock",
+      "die grünen Röcke"
+     ],
+     "say": "Ich kaufe den grünen Rock für meine Frau.",
+     "answer": "den grünen Rock"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Rock",
+      "ein roter Rock",
+      "einen roten Rock"
+     ],
+     [
+      "die Jacke",
+      "eine rote Jacke",
+      "eine rote Jacke"
+     ],
+     [
+      "das Kleid",
+      "ein rotes Kleid",
+      "ein rotes Kleid"
+     ],
+     [
+      "die Schuhe",
+      "meine roten Schuhe",
+      "meine roten Schuhe"
+     ]
+    ],
+    "say": [
+     "ein roter Rock, einen roten Rock",
+     "eine rote Jacke",
+     "ein rotes Kleid",
+     "meine roten Schuhe"
+    ]
+   },
+   "examples": [
+    "Das ist ein schöner Anzug.",
+    "Ich suche einen dünnen Mantel.",
+    "Hast du ein weißes Hemd?",
+    "Meine neuen Socken sind schon kaputt."
+   ],
+   "checks": [
+    {
+     "options": [
+      "schöner",
+      "schönes",
+      "schöne"
+     ],
+     "show": "Das ist aber ein ___ Kleid!",
+     "answer": "schönes"
+    },
+    {
+     "options": [
+      "ein grauer Anzug",
+      "einen grauer Anzug",
+      "einen grauen Anzug"
+     ],
+     "show": "Mein Chef trägt oft ___ .",
+     "answer": "einen grauen Anzug"
+    },
+    {
+     "options": [
+      "zwei oder mehr Taschen",
+      "nur eine Tasche",
+      "keine Tasche"
+     ],
+     "say": "Hier sind meine alten Taschen.",
+     "answer": "zwei oder mehr Taschen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "die neuen Socken",
+      "neue Socken"
+     ],
+     [
+      "meine alten Stiefel",
+      "viele alte Stiefel"
+     ],
+     [
+      "keine bunten Mützen",
+      "zwei bunte Mützen"
+     ],
+     [
+      "diese dicken Pullover",
+      "einige dicke Pullover"
+     ]
+    ],
+    "say": [
+     "die neuen Socken, neue Socken",
+     "meine alten Stiefel, viele alte Stiefel",
+     "keine bunten Mützen, zwei bunte Mützen",
+     "diese dicken Pullover, einige dicke Pullover"
+    ]
+   },
+   "examples": [
+    "Diego trägt gern bunte T-Shirts.",
+    "Meine Schwester hat zwei elegante Röcke.",
+    "Wir haben leider keine warmen Mützen.",
+    "Ich brauche ein Paar neue Stiefel."
+   ],
+   "checks": [
+    {
+     "options": [
+      "dicken",
+      "dicke",
+      "dicker"
+     ],
+     "show": "Im Winter trage ich ___ Socken.",
+     "answer": "dicke"
+    },
+    {
+     "options": [
+      "schwarzen",
+      "schwarze",
+      "schwarzes"
+     ],
+     "show": "Ich habe keine ___ Schuhe.",
+     "answer": "schwarzen"
+    },
+    {
+     "options": [
+      "jungen",
+      "junger",
+      "junge"
+     ],
+     "show": "Viele ___ Leute kaufen im Internet ein.",
+     "answer": "junge"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "teuer",
+      "der teure Anzug"
+     ],
+     [
+      "dunkel",
+      "eine dunkle Hose"
+     ],
+     [
+      "hoch",
+      "ein hoher Baum"
+     ],
+     [
+      "rosa",
+      "ein rosa Kleid"
+     ],
+     [
+      "Köln",
+      "die Kölner Altstadt"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Das teure Kleid kaufe ich nicht.",
+    "Mein Bruder hat dunkle Augen.",
+    "Vor dem Haus steht ein hoher Baum.",
+    "Sofia hat eine lila Mütze.",
+    "Sie trägt eine lange, warme Jacke."
+   ],
+   "checks": [
+    {
+     "options": [
+      "hoche",
+      "hoch",
+      "hohe"
+     ],
+     "show": "Wir bezahlen eine ___ Miete.",
+     "answer": "hohe"
+    },
+    {
+     "options": [
+      "einen kleinen schwarzen Schirm",
+      "einen kleinen schwarze Schirm",
+      "einen klein schwarzen Schirm"
+     ],
+     "show": "Ich suche ___ .",
+     "answer": "einen kleinen schwarzen Schirm"
+    },
+    {
+     "options": [
+      "Köln",
+      "Kölner",
+      "Kölnere"
+     ],
+     "show": "Um acht Uhr war der ___ Bahnhof sehr voll.",
+     "answer": "Kölner"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Was für einen Mantel suchst du?",
+      "Einen warmen."
+     ],
+     [
+      "Was für ein Kleid möchtest du?",
+      "Ein langes."
+     ],
+     [
+      "Welchen Mantel nimmst du?",
+      "Den grauen."
+     ],
+     [
+      "Welche Schuhe gefallen dir?",
+      "Die schwarzen."
+     ]
+    ],
+    "say": [
+     "Was für einen Mantel suchst du? Einen warmen.",
+     "Was für ein Kleid möchtest du? Ein langes.",
+     "Welchen Mantel nimmst du? Den grauen.",
+     "Welche Schuhe gefallen dir? Die schwarzen."
+    ]
+   },
+   "examples": [
+    "Was für eine Tasche brauchst du? – Eine große.",
+    "Welches T-Shirt nimmst du? – Das weiße.",
+    "Was für Stiefel suchen Sie?",
+    "Welcher Gürtel gefällt dir?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Welchen Rock nimmst du?",
+      "Was für ein Rock ist das?",
+      "Welche Jacke nimmst du?"
+     ],
+     "show": "– ___ – Den blauen.",
+     "answer": "Welchen Rock nimmst du?"
+    },
+    {
+     "options": [
+      "Was für ein",
+      "Was für eine",
+      "Was für einen"
+     ],
+     "show": "___ Mantel suchen Sie? – Einen warmen.",
+     "answer": "Was für einen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Er ist …",
+      "groß und schlank."
+     ],
+     [
+      "Er hat …",
+      "kurze schwarze Haare und einen Bart."
+     ],
+     [
+      "Er trägt …",
+      "eine blaue Jeans und ein weißes T-Shirt."
+     ],
+     [
+      "Auf dem Foto sehe ich …",
+      "einen jungen Mann."
+     ]
+    ],
+    "say": [
+     "Er ist groß und schlank.",
+     "Er hat kurze schwarze Haare und einen Bart.",
+     "Er trägt eine blaue Jeans und ein weißes T-Shirt.",
+     "Auf dem Foto sehe ich einen jungen Mann."
+    ]
+   },
+   "examples": [
+    "Meine Cousine hat lange blonde Haare.",
+    "Auf dem Foto sehe ich eine junge Frau.",
+    "Er trägt einen eleganten Anzug und eine Brille.",
+    "Dein neuer Gürtel gefällt mir!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Sie ist klein und hat kurze Haare.",
+      "Sie ist groß und hat kurze Haare.",
+      "Sie ist groß und hat lange Haare."
+     ],
+     "say": "Meine Schwester ist groß und hat kurze braune Haare. Heute trägt sie einen langen Rock.",
+     "answer": "Sie ist groß und hat kurze Haare."
+    },
+    {
+     "options": [
+      "Dein neue Mantel ist sehr schön!",
+      "Dein neuer Mantel ist sehr schön!",
+      "Deinen neuen Mantel ist sehr schön!"
+     ],
+     "answer": "Dein neuer Mantel ist sehr schön!"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "mail",
+   "titleDe": "Meine Cousine kommt!",
+   "de": "Lieber Jonas,\nvielen Dank, dass du meine Cousine Salma am Samstag vom Bahnhof abholst! Ich muss leider arbeiten. Ihr Zug kommt um 14.20 Uhr an. Salma ist 24 Jahre alt, klein und schlank. Sie hat lange schwarze Haare und eine runde Brille. Im Winter trägt sie immer ihren gelben Mantel und eine bunte Mütze. Sie bringt zwei große Koffer mit. Deshalb ist es gut, dass du ein Auto hast. Salma spricht noch nicht viel Deutsch, aber sehr gut Französisch.\nViele Grüße\nAmina",
+   "checks": [
+    {
+     "options": [
+      "Sie hat kurze Haare und trägt einen gelben Mantel.",
+      "Sie hat lange Haare und trägt einen bunten Mantel.",
+      "Sie hat lange Haare und trägt einen gelben Mantel."
+     ],
+     "answer": "Sie hat lange Haare und trägt einen gelben Mantel."
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Amina holt Salma am Samstag ab.",
+     "answer": "Falsch"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Salma hat viel Gepäck.",
+     "answer": "Richtig"
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Wer hat meine Tasche gesehen?",
+   "de": "Hallo zusammen,\ngestern habe ich im Kurs meine Tasche vergessen. Es ist eine große, dunkelblaue Tasche. In der Tasche sind ein graues T-Shirt, eine kurze schwarze Hose und ein Paar weiße Socken. Auch mein neuer Gürtel ist weg. Er ist ein Geschenk von meiner Schwester und für mich sehr wichtig. Hat jemand die Tasche gesehen? Vielleicht hat Frau Berger sie in das kleine Büro gestellt, aber dort ist heute niemand.\nMeine Nummer: 0221 000018.\nVielen Dank!\nDiego (Raum 12)",
+   "checks": [
+    {
+     "options": [
+      "eine große blaue Tasche",
+      "eine kleine schwarze Tasche",
+      "eine graue Tasche"
+     ],
+     "answer": "eine große blaue Tasche"
+    },
+    {
+     "options": [
+      "Er war sehr teuer.",
+      "Seine Schwester hat ihn gekauft.",
+      "Er braucht ihn bei der Arbeit."
+     ],
+     "answer": "Seine Schwester hat ihn gekauft."
+    }
+   ]
+  },
+  {
+   "kind": "ad",
+   "titleDe": "Kleidung: kaufen und verkaufen",
+   "de": "A\nIch verkaufe meinen eleganten schwarzen Anzug, Größe 50. Ich habe ihn nur einmal getragen, bei einer Hochzeit. 60 Euro.\n\nB\nMeine Kinder sind jetzt groß. Deshalb verkaufe ich viele kleine Sachen: bunte T-Shirts, warme Jacken und ein Paar rote Stiefel. Jedes Stück kostet 3 Euro.\n\nC\nIch suche einen dicken Wintermantel, Größe 38. Er muss nicht neu sein, aber bitte sauber. Ich zahle bis zu 40 Euro.",
+   "checks": [
+    {
+     "options": [
+      "Anzeige B",
+      "Anzeige A",
+      "Anzeige C"
+     ],
+     "answer": "Anzeige B"
+    },
+    {
+     "options": [
+      "Anzeige A",
+      "Anzeige B",
+      "Anzeige C"
+     ],
+     "answer": "Anzeige C"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Meine Schuhe sind neue.",
+   "Meine Schuhe sind neu."
+  ],
+  [
+   "Ich suche ein neuen Mantel.",
+   "Ich suche einen neuen Mantel."
+  ],
+  [
+   "Das ist ein schöne Kleid.",
+   "Das ist ein schönes Kleid."
+  ],
+  [
+   "Meine alte Schuhe sind kaputt.",
+   "Meine alten Schuhe sind kaputt."
+  ],
+  [
+   "Ich habe zwei schwarzen Röcke.",
+   "Ich habe zwei schwarze Röcke."
+  ],
+  [
+   "Das ist ein hoches Haus.",
+   "Das ist ein hohes Haus."
+  ],
+  [
+   "Was für ein Rock suchst du?",
+   "Was für einen Rock suchst du?"
+  ]
+ ],
+ "cloze": {
+  "text": "Liebe Anna,\nheute war ich mit Priya in der Stadt. Sie hat für ihr Vorstellungsgespräch eine {0} Jacke gekauft. Ich habe auch etwas gefunden: einen {1} Mantel für den Winter! Er war nicht {2}, nur 45 Euro. Sofia bekommt ein {3} Kleid und Oleh bekommt {4} Socken. Seine {5} Socken haben wir gestern weggeworfen. Und du? Hast du den {6} Rock von dem Foto gekauft?\nLiebe Grüße\nIryna",
+  "gaps": [
+   [
+    [
+     "dunklen",
+     "dunkler",
+     "dunkle"
+    ],
+    "dunkle"
+   ],
+   [
+    [
+     "warmen",
+     "warme",
+     "warmer"
+    ],
+    "warmen"
+   ],
+   [
+    [
+     "teure",
+     "teuer",
+     "teuren"
+    ],
+    "teuer"
+   ],
+   [
+    [
+     "gelbes",
+     "gelbe",
+     "gelber"
+    ],
+    "gelbes"
+   ],
+   [
+    [
+     "dicken",
+     "dicker",
+     "dicke"
+    ],
+    "dicke"
+   ],
+   [
+    [
+     "alte",
+     "alten",
+     "alt"
+    ],
+    "alten"
+   ],
+   [
+    [
+     "rote",
+     "roten",
+     "roter"
+    ],
+    "roten"
+   ]
+  ]
+ },
+ "produce": {
+  "starts": [
+   [
+    "Ich trage heute …",
+    "Ich trage heute eine blaue Jeans und einen grauen Pullover."
+   ],
+   [
+    "Meine beste Freundin hat …",
+    "Meine beste Freundin hat kurze braune Haare."
+   ],
+   [
+    "Im Winter brauche ich …",
+    "Im Winter brauche ich einen dicken Mantel und warme Stiefel."
+   ],
+   [
+    "Was für Kleidung gefällt dir?",
+    "Mir gefallen bunte Kleider und elegante Schuhe."
+   ],
+   [
+    "Kompliment: Dein Kollege hat ein neues Hemd.",
+    "Dein neues Hemd ist sehr schön! Die Farbe steht dir gut."
+   ]
+  ],
+  "min": 25,
+  "max": 40,
+  "model": "Hallo Diego,\ngestern habe ich im Kurs meine Mütze vergessen. Es ist eine dicke, rote Mütze. Auch mein kleiner schwarzer Schirm ist weg. Hast du die Sachen gesehen? Ruf mich bitte an!\nViele Grüße\nAmina"
+ },
+ "words": [
+  [
+   "der Anzug",
+   "noun",
+   "Bei der Arbeit trägt er einen Anzug.",
+   "die Anzüge",
+   ""
+  ],
+  [
+   "der Mantel",
+   "noun",
+   "Dein Mantel hängt an der Tür.",
+   "die Mäntel",
+   ""
+  ],
+  [
+   "der Rock",
+   "noun",
+   "Der Rock ist mir zu kurz.",
+   "die Röcke",
+   ""
+  ],
+  [
+   "die Jeans",
+   "noun",
+   "Meine Jeans ist kaputt.",
+   "die Jeans",
+   ""
+  ],
+  [
+   "das T-Shirt",
+   "noun",
+   "Das T-Shirt kostet 12 Euro.",
+   "die T-Shirts",
+   ""
+  ],
+  [
+   "die Mütze",
+   "noun",
+   "Es ist kalt, nimm eine Mütze mit!",
+   "die Mützen",
+   ""
+  ],
+  [
+   "der Stiefel",
+   "noun",
+   "Die Stiefel stehen vor der Tür.",
+   "die Stiefel",
+   ""
+  ],
+  [
+   "die Socke",
+   "noun",
+   "Ich finde meine Socken nicht.",
+   "die Socken",
+   ""
+  ],
+  [
+   "der Gürtel",
+   "noun",
+   "Mein Gürtel ist zu lang.",
+   "die Gürtel",
+   ""
+  ],
+  [
+   "das Paar",
+   "noun",
+   "Ein Paar Socken kostet 4 Euro.",
+   "die Paare",
+   ""
+  ],
+  [
+   "der Schmuck",
+   "noun",
+   "Meine Oma trägt gern Schmuck.",
+   "",
+   ""
+  ],
+  [
+   "die Mode",
+   "noun",
+   "Diese Mode gefällt mir nicht.",
+   "die Moden",
+   ""
+  ],
+  [
+   "das Model",
+   "noun",
+   "Das Model trägt ein rotes Kleid.",
+   "die Models",
+   ""
+  ],
+  [
+   "der Bart",
+   "noun",
+   "Mein Bruder hat einen Bart.",
+   "die Bärte",
+   ""
+  ],
+  [
+   "bunt",
+   "adjective",
+   "Die Blumen auf dem Balkon sind bunt.",
+   "",
+   ""
+  ],
+  [
+   "blond",
+   "adjective",
+   "Ihre Kinder sind blond.",
+   "",
+   ""
+  ],
+  [
+   "dick",
+   "adjective",
+   "Das Wörterbuch ist sehr dick.",
+   "",
+   ""
+  ],
+  [
+   "dünn",
+   "adjective",
+   "Die Jacke ist zu dünn für den Winter.",
+   "",
+   ""
+  ],
+  [
+   "schlank",
+   "adjective",
+   "Er macht viel Sport und ist schlank.",
+   "",
+   ""
+  ],
+  [
+   "hübsch",
+   "adjective",
+   "Das Zimmer ist klein, aber hübsch.",
+   "",
+   ""
+  ],
+  [
+   "hässlich",
+   "adjective",
+   "Ich finde das Poster hässlich.",
+   "",
+   ""
+  ],
+  [
+   "elegant",
+   "adjective",
+   "Deine Schuhe sind sehr elegant.",
+   "",
+   ""
+  ],
+  [
+   "sportlich",
+   "adjective",
+   "Amina ist sehr sportlich.",
+   "",
+   ""
+  ],
+  [
+   "witzig",
+   "adjective",
+   "Deine Kollegin ist wirklich witzig.",
+   "",
+   ""
+  ],
+  [
+   "der Witz",
+   "noun",
+   "Jonas erzählt gern Witze.",
+   "die Witze",
+   ""
+  ],
+  [
+   "frisch",
+   "adjective",
+   "Das Brot ist noch frisch.",
+   "",
+   ""
+  ],
+  [
+   "das Gegenteil",
+   "noun",
+   "Das Gegenteil von groß ist klein.",
+   "die Gegenteile",
+   ""
+  ],
+  [
+   "die Altstadt",
+   "noun",
+   "In der Altstadt gibt es viele Cafés.",
+   "die Altstädte",
+   ""
+  ]
+ ],
+ "also": {
+  "19": [
+   "Ich suche für den Winter einen warmen Mantel"
+  ],
+  "21": [
+   "Er kauft den teueren Anzug"
+  ],
+  "23": [
+   "Was für einen Koffer suchen Sie"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Den grauen Rock nehme ich nicht. Ich nehme den grünen.",
+   [
+    "einen grauen Rock",
+    "zwei Röcke",
+    "einen grünen Rock"
+   ],
+   "einen grünen Rock"
+  ],
+  [
+   "match",
+   [
+    [
+     "dick",
+     "dünn"
+    ],
+    [
+     "hässlich",
+     "hübsch"
+    ],
+    [
+     "hell",
+     "dunkel"
+    ],
+    [
+     "lang",
+     "kurz"
+    ],
+    [
+     "schmutzig",
+     "sauber"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Das Hemd ist sauber.",
+    "Das Hemd ist sauberes.",
+    "Das Hemd ist saubere."
+   ],
+   "Das Hemd ist sauber."
+  ],
+  [
+   "choice",
+   [
+    "Der alter Mantel hängt im Schrank.",
+    "Der alte Mantel hängt im Schrank.",
+    "Der alten Mantel hängt im Schrank."
+   ],
+   "Der alte Mantel hängt im Schrank."
+  ],
+  [
+   "gap",
+   "Die ___ Stiefel kosten 80 Euro. (braun)",
+   "braunen"
+  ],
+  [
+   "gap",
+   "Siehst du das ___ Haus dort? (klein)",
+   "kleine"
+  ],
+  [
+   "gap",
+   "Ich bringe den ___ Mantel zur Reinigung. (schmutzig)",
+   "schmutzigen"
+  ],
+  [
+   "choice",
+   [
+    "Das war ein witziger Abend.",
+    "Das war ein witzige Abend.",
+    "Das war ein witziges Abend."
+   ],
+   "Das war ein witziger Abend."
+  ],
+  [
+   "gap",
+   "Haben Sie auch ein ___ T-Shirt? (blau)",
+   "blaues"
+  ],
+  [
+   "gap",
+   "Mein ___ Pullover ist in der Wäsche. (warm)",
+   "warmer"
+  ],
+  [
+   "gap",
+   "Für das Fest braucht Arjun einen ___ Anzug. (dunkel)",
+   "dunklen"
+  ],
+  [
+   "gap",
+   "Unsere Nachbarin hat eine ___ Katze. (schwarz)",
+   "schwarze"
+  ],
+  [
+   "hear",
+   "Das ist mein neuer Kollege.",
+   [
+    "eine Frau",
+    "viele Personen",
+    "ein Mann"
+   ],
+   "ein Mann"
+  ],
+  [
+   "listen",
+   "Ich habe meine alten Stiefel weggeworfen.",
+   "Ich habe meine ___ Stiefel weggeworfen.",
+   "alten"
+  ],
+  [
+   "choice",
+   [
+    "Wir haben zwei netten Nachbarn.",
+    "Wir haben zwei netter Nachbarn.",
+    "Wir haben zwei nette Nachbarn."
+   ],
+   "Wir haben zwei nette Nachbarn."
+  ],
+  [
+   "gap",
+   "Amina kauft heute ___ Blumen. (frisch)",
+   "frische"
+  ],
+  [
+   "gap",
+   "Ich habe leider keine ___ Schuhe für die Hochzeit. (elegant)",
+   "eleganten"
+  ],
+  [
+   "gap",
+   "Das ist eine sehr ___ Brücke. (hoch)",
+   "hohe"
+  ],
+  [
+   "order",
+   "Ich suche einen warmen Mantel für den Winter"
+  ],
+  [
+   "rewrite",
+   "Der Rock ist kurz. → Das ist ein …",
+   "Das ist ein kurzer Rock."
+  ],
+  [
+   "rewrite",
+   "Der Anzug ist teuer. → Er kauft den …",
+   "Er kauft den teuren Anzug."
+  ],
+  [
+   "gap",
+   "___ Stiefel möchten Sie, die schwarzen oder die braunen?",
+   "Welche"
+  ],
+  [
+   "rewrite",
+   "Ich suche einen großen Koffer. → Was …",
+   "Was für einen Koffer suchst du?"
+  ],
+  [
+   "hear",
+   "Herr Keller ist groß und hat einen grauen Bart. Heute trägt er keinen Anzug, sondern eine Jeans.",
+   [
+    "Er trägt heute eine Jeans.",
+    "Er trägt heute einen Anzug.",
+    "Er hat keinen Bart."
+   ],
+   "Er trägt heute eine Jeans."
+  ],
+  [
+   "order",
+   "Ich nehme die rote Tasche, weil sie praktisch ist"
+  ],
+  [
+   "gap",
+   "Sofia hat ihre neue Mütze im Bus ___ . (verlieren)",
+   "verloren"
+  ],
+  [
+   "choice",
+   [
+    "Stell die schmutzigen Schuhe bitte vor der Tür!",
+    "Stell die schmutzigen Schuhe bitte vor die Tür!",
+    "Stell die schmutzige Schuhe bitte vor die Tür!"
+   ],
+   "Stell die schmutzigen Schuhe bitte vor die Tür!"
+  ],
+  [
+   "listen",
+   "Ich finde, dass dir der kurze Bart gut steht.",
+   "Ich finde, dass dir der ___ Bart gut steht.",
+   "kurze"
+  ],
+  [
+   "gap",
+   "Der blaue Mantel steht ___ gut, Priya! (du)",
+   "dir"
+  ],
+  [
+   "speak",
+   "Ich suche einen schwarzen Mantel."
+  ],
+  [
+   "speak",
+   "Deine neue Jacke steht dir gut!"
+  ]
+ ]
+}

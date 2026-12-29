@@ -1,0 +1,1086 @@
+{
+ "id": "a2-27",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Mit der neuen Karte: Einkaufen, Bank und Post",
+ "dialogue": {
+  "titleDe": "Das neue Handy",
+  "lines": [
+   [
+    "Verkäufer",
+    "Guten Tag, kann ich Ihnen helfen?"
+   ],
+   [
+    "Amina",
+    "Ja, ich habe ein Problem mit meinem neuen Handy."
+   ],
+   [
+    "Verkäufer",
+    "Was ist denn kaputt?"
+   ],
+   [
+    "Amina",
+    "Ich kann nicht telefonieren. Ich höre die anderen Personen nicht."
+   ],
+   [
+    "Verkäufer",
+    "Oh, das tut mir leid. Wann haben Sie es gekauft?"
+   ],
+   [
+    "Amina",
+    "Vor drei Wochen, in Ihrer kleinen Filiale am Bahnhof."
+   ],
+   [
+    "Verkäufer",
+    "Haben Sie die Quittung noch?"
+   ],
+   [
+    "Amina",
+    "Ja, hier bitte."
+   ],
+   [
+    "Verkäufer",
+    "Danke. Wir können das Handy reparieren. Das dauert zehn Tage."
+   ],
+   [
+    "Amina",
+    "Das ist zu lange. Ich brauche es für die Arbeit. Kann ich es umtauschen?"
+   ],
+   [
+    "Verkäufer",
+    "Ja, das geht auch. Sie bekommen sofort ein neues Gerät."
+   ],
+   [
+    "Amina",
+    "Vielen Dank, das ist sehr nett!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Das Handy ist zu teuer.",
+     "Amina hört am Telefon nichts.",
+     "Amina hat das Handy verloren."
+    ],
+    "answer": "Amina hört am Telefon nichts."
+   },
+   {
+    "options": [
+     "in einer Filiale am Bahnhof",
+     "im Internet",
+     "in einem Laden am Flughafen"
+    ],
+    "answer": "in einer Filiale am Bahnhof"
+   },
+   {
+    "options": [
+     "Sie bekommt ihr Geld zurück.",
+     "Sie wartet zehn Tage.",
+     "Sie bekommt ein neues Handy."
+    ],
+    "answer": "Sie bekommt ein neues Handy."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "mit dem neuen Vertrag",
+      "mit einem neuen Vertrag"
+     ],
+     [
+      "mit der neuen Karte",
+      "mit einer neuen Karte"
+     ],
+     [
+      "mit dem neuen Handy",
+      "mit einem neuen Handy"
+     ],
+     [
+      "mit den neuen Schuhen",
+      "mit meinen neuen Schuhen"
+     ]
+    ],
+    "say": [
+     "mit dem neuen Vertrag, mit einem neuen Vertrag",
+     "mit der neuen Karte, mit einer neuen Karte",
+     "mit dem neuen Handy, mit einem neuen Handy",
+     "mit den neuen Schuhen, mit meinen neuen Schuhen"
+    ]
+   },
+   "examples": [
+    "Ich bezahle mit der neuen Karte.",
+    "Wir wohnen in einer kleinen Straße.",
+    "Er hilft seinem alten Nachbarn.",
+    "Am nächsten Tag war das Paket da."
+   ],
+   "checks": [
+    {
+     "options": [
+      "alte",
+      "altem",
+      "alten"
+     ],
+     "show": "Mit meinem ___ Handy war ich sehr zufrieden.",
+     "answer": "alten"
+    },
+    {
+     "options": [
+      "einer großen Firma",
+      "einer große Firma",
+      "eine große Firma"
+     ],
+     "show": "Arjun arbeitet bei ___ .",
+     "answer": "einer großen Firma"
+    },
+    {
+     "options": [
+      "neben dem neuen Supermarkt",
+      "im neuen Supermarkt",
+      "im alten Supermarkt"
+     ],
+     "say": "Der Automat steht jetzt im neuen Supermarkt.",
+     "answer": "im neuen Supermarkt"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Nominativ: der",
+      "der neue Vertrag",
+      "ein neuer Vertrag"
+     ],
+     [
+      "Nominativ: die",
+      "die neue Karte",
+      "eine neue Karte"
+     ],
+     [
+      "Nominativ: das",
+      "das neue Handy",
+      "ein neues Handy"
+     ],
+     [
+      "Nominativ: Plural",
+      "die neuen Schuhe",
+      "meine neuen Schuhe"
+     ],
+     [
+      "Akkusativ: der",
+      "den neuen Vertrag",
+      "einen neuen Vertrag"
+     ],
+     [
+      "Akkusativ: die",
+      "die neue Karte",
+      "eine neue Karte"
+     ],
+     [
+      "Akkusativ: das",
+      "das neue Handy",
+      "ein neues Handy"
+     ],
+     [
+      "Akkusativ: Plural",
+      "die neuen Schuhe",
+      "meine neuen Schuhe"
+     ],
+     [
+      "Dativ: der",
+      "dem neuen Vertrag",
+      "einem neuen Vertrag"
+     ],
+     [
+      "Dativ: die",
+      "der neuen Karte",
+      "einer neuen Karte"
+     ],
+     [
+      "Dativ: das",
+      "dem neuen Handy",
+      "einem neuen Handy"
+     ],
+     [
+      "Dativ: Plural",
+      "den neuen Schuhen",
+      "meinen neuen Schuhen"
+     ]
+    ],
+    "say": [
+     "der neue Vertrag, ein neuer Vertrag",
+     "die neue Karte, eine neue Karte",
+     "das neue Handy, ein neues Handy",
+     "die neuen Schuhe, meine neuen Schuhe",
+     "den neuen Vertrag, einen neuen Vertrag",
+     "die neue Karte, eine neue Karte",
+     "das neue Handy, ein neues Handy",
+     "die neuen Schuhe, meine neuen Schuhe",
+     "dem neuen Vertrag, einem neuen Vertrag",
+     "der neuen Karte, einer neuen Karte",
+     "dem neuen Handy, einem neuen Handy",
+     "den neuen Schuhen, meinen neuen Schuhen"
+    ]
+   },
+   "examples": [
+    "Der neue Vertrag ist besser als der alte.",
+    "Ich habe noch keinen neuen Vertrag.",
+    "In meinem neuen Vertrag steht ein anderer Preis."
+   ],
+   "checks": [
+    {
+     "options": [
+      "kleines",
+      "kleinen",
+      "kleine"
+     ],
+     "show": "Ich habe heute ein ___ Paket bekommen.",
+     "answer": "kleines"
+    },
+    {
+     "options": [
+      "kleines",
+      "kleinem",
+      "kleinen"
+     ],
+     "show": "Der Ring ist in einem ___ Paket.",
+     "answer": "kleinen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "frisches Brot",
+      ""
+     ],
+     [
+      "kaltes Wasser",
+      ""
+     ],
+     [
+      "gute Qualität, kleine Preise",
+      ""
+     ],
+     [
+      "mit freundlichen Grüßen",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Hier gibt es jeden Morgen frisches Brot.",
+    "Aus der Dusche kommt nur kaltes Wasser.",
+    "Mit freundlichen Grüßen, Amina Haddad"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Mit freundliche Grüße",
+      "Mit freundlichen Grüßen",
+      "Mit freundlichem Gruß an dich"
+     ],
+     "answer": "Mit freundlichen Grüßen"
+    },
+    {
+     "options": [
+      "jeden Monat etwas",
+      "nichts",
+      "nur am Anfang etwas"
+     ],
+     "show": "Neues Konto mit kostenloser Karte!",
+     "answer": "nichts"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Kann ich Ihnen helfen?",
+      "Ja, ich möchte diese Jacke umtauschen."
+     ],
+     [
+      "Was ist das Problem?",
+      "Sie ist mir zu groß."
+     ],
+     [
+      "Haben Sie die Quittung?",
+      "Ja, hier ist sie."
+     ],
+     [
+      "Möchten Sie eine andere Größe?",
+      "Nein danke, ich möchte lieber mein Geld zurück."
+     ]
+    ],
+    "say": [
+     "Kann ich Ihnen helfen? Ja, ich möchte diese Jacke umtauschen.",
+     "Was ist das Problem? Sie ist mir zu groß.",
+     "Haben Sie die Quittung? Ja, hier ist sie.",
+     "Möchten Sie eine andere Größe? Nein danke, ich möchte lieber mein Geld zurück."
+    ]
+   },
+   "examples": [
+    "Ich möchte die Schuhe zurückgeben, weil sie zu klein sind.",
+    "Der Umtausch ist bis zum 31. Januar möglich.",
+    "Das Radio ist nach einer Woche kaputtgegangen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich möchte die Bluse umtauschen.",
+      "Ich möchte die Bluse anziehen.",
+      "Ich möchte die Bluse zurückgeben."
+     ],
+     "answer": "Ich möchte die Bluse zurückgeben."
+    },
+    {
+     "options": [
+      "Der Verkäufer muss helfen.",
+      "Der Verkäufer muss nicht mehr helfen.",
+      "Man muss jetzt eine neue Lampe kaufen."
+     ],
+     "answer": "Der Verkäufer muss helfen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich möchte ein Konto eröffnen.",
+      "Gern. Haben Sie Ihren Ausweis dabei?"
+     ],
+     [
+      "Was kostet das Konto im Monat?",
+      "Mit Ihrem Gehalt ist es kostenlos."
+     ],
+     [
+      "Wann bekomme ich die Karte?",
+      "Sie kommt mit der Post, in ungefähr einer Woche."
+     ],
+     [
+      "Wie ist meine IBAN?",
+      "D E, zwölf, dreißig, null, null, …"
+     ]
+    ],
+    "say": [
+     "Ich möchte ein Konto eröffnen. Gern. Haben Sie Ihren Ausweis dabei?",
+     "Was kostet das Konto im Monat? Mit Ihrem Gehalt ist es kostenlos.",
+     "Wann bekomme ich die Karte? Sie kommt mit der Post, in ungefähr einer Woche.",
+     "Wie ist meine IBAN? D E, zwölf, dreißig, null, null"
+    ]
+   },
+   "examples": [
+    "Ich möchte ein Girokonto eröffnen.",
+    "Wo ist der nächste Geldautomat?",
+    "Ich habe gestern 100 Euro abgehoben.",
+    "Haben Sie die Miete schon überwiesen?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich sage nur zwei Zahlen.",
+      "Ich sage die Nummer nicht.",
+      "Ich schreibe die Nummer in eine SMS."
+     ],
+     "answer": "Ich sage die Nummer nicht."
+    },
+    {
+     "options": [
+      "DE 48 37 05",
+      "DE 84 37 05",
+      "DE 48 73 05"
+     ],
+     "say": "D E, achtundvierzig, siebenunddreißig, null fünf",
+     "answer": "DE 48 37 05"
+    },
+    {
+     "options": [
+      "Geld ausgeben",
+      "Geld verdienen",
+      "Geld abheben"
+     ],
+     "answer": "Geld abheben"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Guten Tag, ich möchte ein Paket abholen.",
+      "Haben Sie die Karte und Ihren Ausweis?"
+     ],
+     [
+      "Was kostet dieses Paket in die Türkei?",
+      "Stellen Sie es bitte auf die Waage."
+     ],
+     [
+      "Ich möchte diesen Brief schicken.",
+      "Normal oder als Einschreiben?"
+     ]
+    ],
+    "say": [
+     "Guten Tag, ich möchte ein Paket abholen. Haben Sie die Karte und Ihren Ausweis?",
+     "Was kostet dieses Paket in die Türkei? Stellen Sie es bitte auf die Waage.",
+     "Ich möchte diesen Brief schicken. Normal oder als Einschreiben?"
+    ]
+   },
+   "examples": [
+    "Ich möchte ein Paket abholen.",
+    "Diesen Brief schicke ich als Einschreiben.",
+    "Das Paket liegt bei unserem netten Nachbarn."
+   ],
+   "checks": [
+    {
+     "options": [
+      "eine Briefmarke",
+      "die PIN von der Bank",
+      "die Karte und den Ausweis"
+     ],
+     "answer": "die Karte und den Ausweis"
+    },
+    {
+     "options": [
+      "Als Einschreiben, bitte.",
+      "Eine Briefmarke, bitte.",
+      "Ein Paket, bitte."
+     ],
+     "answer": "Als Einschreiben, bitte."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Wie lange dauert der Vertrag?",
+      ""
+     ],
+     [
+      "Was kostet er pro Monat?",
+      ""
+     ],
+     [
+      "Wann kann ich kündigen?",
+      ""
+     ],
+     [
+      "Mein Internet funktioniert nicht.",
+      ""
+     ],
+     [
+      "Ich bin mit dem Service nicht zufrieden.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Ich möchte meinen Vertrag zum 30. Juni kündigen.",
+    "Bitte bestätigen Sie meine Kündigung schriftlich.",
+    "Ich möchte mich beschweren: Der Service ist sehr schlecht."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ihr Internet ist blöd! Machen Sie das sofort!",
+      "Leider funktioniert mein Internet nicht. Können Sie mir helfen?",
+      "Mein Internet funktioniert. Vielen Dank!"
+     ],
+     "answer": "Leider funktioniert mein Internet nicht. Können Sie mir helfen?"
+    },
+    {
+     "options": [
+      "Wie lange dauert der Vertrag?",
+      "Was kostet der Vertrag im Monat?",
+      "Wann habe ich den Vertrag unterschrieben?"
+     ],
+     "answer": "Wie lange dauert der Vertrag?"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Karte im Briefkasten",
+   "de": "Guten Tag, Frau Priya Nair,\nleider waren Sie heute nicht zu Hause. Wir haben Ihr Paket in eine Filiale gebracht.\nPaketnummer: 340 118 562\nAdresse: Kiosk am Park, Gartenstraße 8\nSie können das Paket ab morgen, 10 Uhr, abholen. Es bleibt sieben Tage in der Filiale. Danach geht es an den Absender zurück.\nBitte bringen Sie diese Karte und einen gültigen Ausweis mit.\nHaben Sie keine Zeit? Dann kann eine andere Person das Paket abholen. Unterschreiben Sie dafür die Karte auf der zweiten Seite.",
+   "checks": [
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Priya kann das Paket noch heute abholen.",
+     "answer": "Falsch"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Arjun kann das Paket für Priya abholen.",
+     "answer": "Richtig"
+    },
+    {
+     "options": [
+      "Das Paket kommt noch einmal zu Priya.",
+      "Das Paket liegt beim Nachbarn.",
+      "Der Absender bekommt das Paket zurück."
+     ],
+     "answer": "Der Absender bekommt das Paket zurück."
+    }
+   ]
+  },
+  {
+   "kind": "sign",
+   "titleDe": "Umtausch: So geht es bei uns",
+   "de": "Liebe Kundinnen und Kunden,\nSie sind mit Ihrer neuen Kleidung nicht zufrieden? Kein Problem! Sie können alles in den ersten vier Wochen zurückgeben oder umtauschen. Bitte bringen Sie die Quittung mit. Mit der Quittung bekommen Sie Ihr Geld zurück. Ohne Quittung können Sie die Sachen nur umtauschen.\nSocken und Schmuck nehmen wir leider nicht zurück.\nDie Sachen dürfen nicht schmutzig sein.\nIhre Mitarbeiter an der Kasse helfen Ihnen gern.",
+   "checks": [
+    {
+     "options": [
+      "Das ist nicht möglich.",
+      "Das ist möglich.",
+      "Man kann die Jacke nur umtauschen."
+     ],
+     "answer": "Das ist möglich."
+    },
+    {
+     "options": [
+      "das Geld bekommen",
+      "den Rock umtauschen",
+      "nichts"
+     ],
+     "answer": "den Rock umtauschen"
+    },
+    {
+     "options": [
+      "eine neue Hose",
+      "ein neues Hemd",
+      "neue Socken"
+     ],
+     "answer": "neue Socken"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich bezahle mit der neue Karte.",
+   "Ich bezahle mit der neuen Karte."
+  ],
+  [
+   "Ich habe es in einem kleinem Laden gekauft.",
+   "Ich habe es in einem kleinen Laden gekauft."
+  ],
+  [
+   "Ich bin mit das Handy nicht zufrieden.",
+   "Ich bin mit dem Handy nicht zufrieden."
+  ],
+  [
+   "Mit freundliche Grüße",
+   "Mit freundlichen Grüßen"
+  ],
+  [
+   "Das Handy funktioniert nichts.",
+   "Das Handy funktioniert nicht."
+  ],
+  [
+   "Ich möchte zurückgeben die Jacke.",
+   "Ich möchte die Jacke zurückgeben."
+  ],
+  [
+   "Das Radio hat kaputtgegangen.",
+   "Das Radio ist kaputtgegangen."
+  ]
+ ],
+ "cloze": {
+  "text": "Sehr geehrte {0} und Herren,\nseit einer Woche funktioniert das Internet in meiner {1} Wohnung nicht. Ich habe schon dreimal angerufen, aber niemand hat {2} geholfen. Mit Ihrem Service bin ich nicht {3}. Ich brauche das Internet, {4} meine Frau zu Hause arbeitet. Bitte schicken Sie bis Freitag einen Techniker. Sonst möchte ich den Vertrag {5}.\nBitte antworten Sie mir schriftlich.\nMit {6} Grüßen\nOleh Koval",
+  "gaps": [
+   [
+    [
+     "Damen",
+     "Frauen",
+     "Kunden"
+    ],
+    "Damen"
+   ],
+   [
+    [
+     "neue",
+     "neuen",
+     "neuer"
+    ],
+    "neuen"
+   ],
+   [
+    [
+     "mir",
+     "mich",
+     "ich"
+    ],
+    "mir"
+   ],
+   [
+    [
+     "fertig",
+     "möglich",
+     "zufrieden"
+    ],
+    "zufrieden"
+   ],
+   [
+    [
+     "dass",
+     "ob",
+     "weil"
+    ],
+    "weil"
+   ],
+   [
+    [
+     "kündigen",
+     "verdienen",
+     "verlieren"
+    ],
+    "kündigen"
+   ],
+   [
+    [
+     "freundliche",
+     "freundlichen",
+     "freundlicher"
+    ],
+    "freundlichen"
+   ]
+  ]
+ },
+ "produce": {
+  "starts": [
+   [
+    "Kann ich Ihnen helfen?",
+    "Ja, ich möchte diese Hose umtauschen. Sie ist mir zu kurz."
+   ],
+   [
+    "Karte: „Paket“",
+    "Guten Tag, ich möchte ein Paket abholen. Hier ist mein Ausweis."
+   ],
+   [
+    "Karte: „Konto“",
+    "Ich möchte ein Konto eröffnen. Was kostet das pro Monat?"
+   ],
+   [
+    "Ich bin nicht zufrieden, weil …",
+    "Ich bin nicht zufrieden, weil das Gerät schon nach zwei Wochen kaputtgegangen ist."
+   ],
+   [
+    "Mein Internet …",
+    "Mein Internet funktioniert seit gestern nicht. Können Sie mir bitte helfen?"
+   ]
+  ],
+  "min": 25,
+  "max": 40,
+  "model": "Sehr geehrte Damen und Herren,\nvor zwei Wochen habe ich bei Ihnen eine Lampe gekauft. Leider funktioniert sie nicht. Ich möchte die kaputte Lampe zurückgeben. Bekomme ich mein Geld zurück?\nMit freundlichen Grüßen\nIryna Koval"
+ },
+ "words": [
+  [
+   "die Quittung",
+   "noun",
+   "Ich brauche bitte eine Quittung.",
+   "die Quittungen",
+   ""
+  ],
+  [
+   "der Umtausch",
+   "noun",
+   "Der Umtausch ist nur mit Quittung möglich.",
+   "",
+   ""
+  ],
+  [
+   "die Garantie",
+   "noun",
+   "Auf das Gerät gibt es drei Jahre Garantie.",
+   "die Garantien",
+   ""
+  ],
+  [
+   "die Qualität",
+   "noun",
+   "Die Qualität ist gut, aber der Preis ist hoch.",
+   "die Qualitäten",
+   ""
+  ],
+  [
+   "der Service",
+   "noun",
+   "Der Service in diesem Laden ist super.",
+   "",
+   ""
+  ],
+  [
+   "(sich) beschweren",
+   "verb",
+   "Der Kunde beschwert sich beim Chef.",
+   "",
+   "hat sich beschwert"
+  ],
+  [
+   "kaputtgehen",
+   "verb",
+   "Vorsicht, das Glas geht leicht kaputt!",
+   "",
+   "geht kaputt, ist kaputtgegangen"
+  ],
+  [
+   "die Ermäßigung",
+   "noun",
+   "Gibt es für Studenten eine Ermäßigung?",
+   "die Ermäßigungen",
+   ""
+  ],
+  [
+   "kostenlos",
+   "adjective",
+   "Das WC im Kaufhaus ist kostenlos.",
+   "",
+   ""
+  ],
+  [
+   "einzeln",
+   "adjective",
+   "Kann ich die Tassen auch einzeln kaufen?",
+   "",
+   ""
+  ],
+  [
+   "sparen",
+   "verb",
+   "Wir sparen für ein neues Auto.",
+   "",
+   "hat gespart"
+  ],
+  [
+   "ausgeben",
+   "verb",
+   "Im Dezember geben wir viel Geld aus.",
+   "",
+   "gibt aus, hat ausgegeben"
+  ],
+  [
+   "wechseln",
+   "verb",
+   "Können Sie 50 Euro wechseln?",
+   "",
+   "hat gewechselt"
+  ],
+  [
+   "teilen",
+   "verb",
+   "Wir teilen die Rechnung.",
+   "",
+   "hat geteilt"
+  ],
+  [
+   "das Girokonto",
+   "noun",
+   "Mein Gehalt kommt auf mein Girokonto.",
+   "die Girokonten",
+   ""
+  ],
+  [
+   "eröffnen",
+   "verb",
+   "Priya hat ein Konto eröffnet.",
+   "",
+   "hat eröffnet"
+  ],
+  [
+   "abheben",
+   "verb",
+   "Ich muss noch Geld abheben.",
+   "",
+   "hebt ab, hat abgehoben"
+  ],
+  [
+   "der Geldautomat",
+   "noun",
+   "Der Geldautomat ist leider kaputt.",
+   "die Geldautomaten",
+   ""
+  ],
+  [
+   "die Überweisung",
+   "noun",
+   "Eine Überweisung dauert oft nur einen Tag.",
+   "die Überweisungen",
+   ""
+  ],
+  [
+   "der Kredit",
+   "noun",
+   "Für das Auto brauchen wir einen Kredit.",
+   "die Kredite",
+   ""
+  ],
+  [
+   "die Filiale",
+   "noun",
+   "Unsere Bank hat zwei Filialen in der Stadt.",
+   "die Filialen",
+   ""
+  ],
+  [
+   "das Paket",
+   "noun",
+   "Ist mein Paket schon da?",
+   "die Pakete",
+   ""
+  ],
+  [
+   "das Einschreiben",
+   "noun",
+   "Ein Einschreiben kostet mehr als ein normaler Brief.",
+   "die Einschreiben",
+   ""
+  ],
+  [
+   "die Kündigung",
+   "noun",
+   "Schicken Sie uns bitte die Kündigung.",
+   "die Kündigungen",
+   ""
+  ],
+  [
+   "der Apparat",
+   "noun",
+   "Guten Tag, wer ist am Apparat?",
+   "die Apparate",
+   ""
+  ]
+ ],
+ "also": {},
+ "practice": [
+  [
+   "hear",
+   "Ich möchte diese Jacke nicht umtauschen. Ich möchte sie zurückgeben.",
+   [
+    "das Geld für die Jacke",
+    "eine andere Jacke",
+    "eine Quittung"
+   ],
+   "das Geld für die Jacke"
+  ],
+  [
+   "choice",
+   [
+    "Mit dem neue Kollegen spreche ich Englisch.",
+    "Mit dem neuem Kollegen spreche ich Englisch.",
+    "Mit dem neuen Kollegen spreche ich Englisch."
+   ],
+   "Mit dem neuen Kollegen spreche ich Englisch."
+  ],
+  [
+   "match",
+   [
+    [
+     "ein Konto",
+     "eröffnen"
+    ],
+    [
+     "Geld am Automaten",
+     "abheben"
+    ],
+    [
+     "ein Paket bei der Post",
+     "abholen"
+    ],
+    [
+     "einen Vertrag",
+     "kündigen"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Wir wohnen in einem altes Haus.",
+    "Wir wohnen in einem alten Haus.",
+    "Wir wohnen in ein altes Haus."
+   ],
+   "Wir wohnen in einem alten Haus."
+  ],
+  [
+   "gap",
+   "Ich bezahle mit meiner ___ Karte. (neu)",
+   "neuen"
+  ],
+  [
+   "gap",
+   "Der Ring liegt in der ___ Schublade. (klein)",
+   "kleinen"
+  ],
+  [
+   "gap",
+   "Seit dem ___ Monat habe ich ein Konto. (letzt-)",
+   "letzten"
+  ],
+  [
+   "gap",
+   "Amina hilft einer ___ Kollegin. (jung)",
+   "jungen"
+  ],
+  [
+   "gap",
+   "Mit den ___ Stiefeln kann ich gut laufen. (braun)",
+   "braunen"
+  ],
+  [
+   "listen",
+   "Das Paket kommt von meiner alten Tante.",
+   "Das Paket kommt von meiner ___ Tante.",
+   "alten"
+  ],
+  [
+   "choice",
+   [
+    "Das ist ein guten Service.",
+    "Das ist ein guter Service.",
+    "Das ist ein gute Service."
+   ],
+   "Das ist ein guter Service."
+  ],
+  [
+   "gap",
+   "Haben Sie auch einen ___ Koffer? (groß)",
+   "großen"
+  ],
+  [
+   "gap",
+   "Ich suche ein ___ Handy. (billig)",
+   "billiges"
+  ],
+  [
+   "gap",
+   "In diesem ___ Laden gibt es alles. (klein)",
+   "kleinen"
+  ],
+  [
+   "hear",
+   "Meine IBAN ist: D E, zwölf, siebenunddreißig, null, fünf.",
+   [
+    "DE 12 73 05",
+    "DE 20 37 05",
+    "DE 12 37 05"
+   ],
+   "DE 12 37 05"
+  ],
+  [
+   "hear",
+   "Ihre Paketnummer ist drei, vier, null, sechs, sechs, eins.",
+   [
+    "340 661",
+    "430 661",
+    "340 616"
+   ],
+   "340 661"
+  ],
+  [
+   "choice",
+   [
+    "Leider funktioniert das Gerät nichts.",
+    "Leider funktioniert das Gerät nicht.",
+    "Leider das Gerät funktioniert nicht."
+   ],
+   "Leider funktioniert das Gerät nicht."
+  ],
+  [
+   "hear",
+   "Der Eintritt kostet zwölf Euro. Studenten bekommen eine Ermäßigung und bezahlen drei Euro weniger.",
+   [
+    "9 Euro",
+    "12 Euro",
+    "3 Euro"
+   ],
+   "9 Euro"
+  ],
+  [
+   "order",
+   "Ich möchte mich beim Chef beschweren"
+  ],
+  [
+   "order",
+   "Wissen Sie, wo der nächste Geldautomat ist"
+  ],
+  [
+   "rewrite",
+   "Das Handy ist neu. Ich bin zufrieden. → Ich bin mit dem …",
+   "Ich bin mit dem neuen Handy zufrieden."
+  ],
+  [
+   "rewrite",
+   "Die Filiale ist klein. Dort arbeitet Arjuns Freund. → Arjuns Freund arbeitet in einer …",
+   "Arjuns Freund arbeitet in einer kleinen Filiale."
+  ],
+  [
+   "gap",
+   "Ich brauche ein Einschreiben für meine ___ . (kündigen)",
+   "Kündigung"
+  ],
+  [
+   "gap",
+   "Gestern habe ich 200 Euro vom Konto ___ . (abheben)",
+   "abgehoben"
+  ],
+  [
+   "listen",
+   "Der Umtausch ist leider nicht möglich.",
+   "Der ___ ist leider nicht möglich.",
+   "Umtausch"
+  ],
+  [
+   "order",
+   "Weil sie kaputt ist, gebe ich sie zurück"
+  ],
+  [
+   "gap",
+   "Dieser Vertrag ist ___ als der alte. (billig)",
+   "billiger"
+  ],
+  [
+   "gap",
+   "Die Verkäuferin hat ___ sofort ein neues Gerät gegeben. (ich)",
+   "mir"
+  ],
+  [
+   "gap",
+   "Ich weiß nicht, ___ der Laden am Samstag offen ist.",
+   "ob"
+  ],
+  [
+   "hear",
+   "Guten Tag, Frau Nair. Hier ist Ihre Bank. Ihre neue Karte ist da. Sie können sie ab Dienstag in unserer Filiale abholen.",
+   [
+    "Priya muss ihre Karte zurückgeben.",
+    "Priya soll die Bank anrufen.",
+    "Priya kann ihre Karte holen."
+   ],
+   "Priya kann ihre Karte holen."
+  ],
+  [
+   "speak",
+   "Ich möchte das Hemd umtauschen."
+  ],
+  [
+   "speak",
+   "Ich bin mit dem neuen Handy nicht zufrieden."
+  ]
+ ]
+}

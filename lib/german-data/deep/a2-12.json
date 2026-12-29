@@ -1,0 +1,1092 @@
+{
+ "id": "a2-12",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Alles noch einmal: Wiederholung A2",
+ "dialogue": {
+  "titleDe": "Soll ich nach Hamburg gehen?",
+  "lines": [
+   [
+    "Diego",
+    "Hört mal, mein Chef hat noch ein Restaurant in Hamburg. Er hat gefragt, ob ich nach der Ausbildung dort arbeiten möchte."
+   ],
+   [
+    "Priya",
+    "Wirklich? Da bin ich überrascht! Freust du dich darüber?"
+   ],
+   [
+    "Diego",
+    "Ja, sehr. Aber ich mache mir auch Sorgen, weil ich in Hamburg niemanden kenne."
+   ],
+   [
+    "Oleh",
+    "Das verstehe ich. Trotzdem finde ich, dass du es versuchen solltest."
+   ],
+   [
+    "Priya",
+    "Da bin ich anderer Meinung, Oleh. Hier hat er Freunde, und das ist wichtiger als Geld."
+   ],
+   [
+    "Oleh",
+    "Da hast du recht. Aber in einem größeren Restaurant kann er viel mehr lernen."
+   ],
+   [
+    "Diego",
+    "Bis Freitag muss ich Bescheid geben."
+   ],
+   [
+    "Priya",
+    "Du könntest zuerst mit deiner Familie darüber sprechen."
+   ],
+   [
+    "Diego",
+    "Gute Idee. Ich rufe heute Abend meine Eltern an."
+   ],
+   [
+    "Oleh",
+    "Und wenn du nach Hamburg gehst, besuchen wir dich!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Er verdient dort weniger Geld.",
+     "Er kennt in Hamburg keine Leute.",
+     "Das Restaurant ist ihm zu groß."
+    ],
+    "answer": "Er kennt in Hamburg keine Leute."
+   },
+   {
+    "options": [
+     "dass Diego hier Freunde hat",
+     "dass Diego viel lernt",
+     "dass Diego bei seiner Familie wohnt"
+    ],
+    "answer": "dass Diego hier Freunde hat"
+   },
+   {
+    "options": [
+     "Er gibt seinem Chef Bescheid.",
+     "Er fährt nach Hamburg.",
+     "Er telefoniert mit seinen Eltern."
+    ],
+    "answer": "Er telefoniert mit seinen Eltern."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Amina hat einen Kuchen gebacken."
+     ],
+     [
+      "",
+      "Wir sind nach Bonn gefahren."
+     ],
+     [
+      "",
+      "Sofia ist schnell eingeschlafen."
+     ],
+     [
+      "",
+      "Der Film war gut, aber ich hatte Kopfschmerzen."
+     ],
+     [
+      "",
+      "Er konnte nicht kommen, weil er arbeiten musste."
+     ],
+     [
+      "",
+      "Als ich ein Kind war, gab es kein Internet."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Gestern habe ich lange geschlafen und dann gefrühstückt.",
+    "Was ist denn passiert?",
+    "Früher durfte man hier noch parken.",
+    "Immer wenn ich krank war, hat meine Oma Suppe gekocht."
+   ],
+   "checks": [
+    {
+     "options": [
+      "ist – hat",
+      "hat – hat",
+      "ist – ist"
+     ],
+     "show": "Er ___ in Köln umgestiegen und ___ seine Frau angerufen.",
+     "answer": "ist – hat"
+    },
+    {
+     "options": [
+      "Ich muss zum Zahnarzt.",
+      "Ich müsste zum Zahnarzt.",
+      "Ich musste zum Zahnarzt."
+     ],
+     "answer": "Ich musste zum Zahnarzt."
+    },
+    {
+     "options": [
+      "Wenn",
+      "Als",
+      "Wann"
+     ],
+     "show": "___ ich 16 war, habe ich in einem Café gearbeitet.",
+     "answer": "Als"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der rote Rock / ein roter Rock",
+      "den roten Rock / einen roten Rock",
+      "dem roten Rock / einem roten Rock"
+     ],
+     [
+      "das neue Kleid / ein neues Kleid",
+      "das neue Kleid / ein neues Kleid",
+      "dem neuen Kleid / einem neuen Kleid"
+     ],
+     [
+      "die alte Jacke / eine alte Jacke",
+      "die alte Jacke / eine alte Jacke",
+      "der alten Jacke / einer alten Jacke"
+     ],
+     [
+      "die alten Schuhe / meine alten Schuhe",
+      "die alten Schuhe / meine alten Schuhe",
+      "den alten Schuhen / meinen alten Schuhen"
+     ]
+    ],
+    "say": [
+     "Das ist der rote Rock. Ich kaufe den roten Rock. mit dem roten Rock",
+     "Das ist das neue Kleid. Ich kaufe das neue Kleid. mit dem neuen Kleid",
+     "Das ist die alte Jacke. Ich kaufe die alte Jacke. mit der alten Jacke",
+     "Das sind die alten Schuhe. Ich kaufe die alten Schuhe. mit den alten Schuhen"
+    ]
+   },
+   "examples": [
+    "Der kleine Tisch gefällt mir besser.",
+    "Hast du meinen grauen Pullover gesehen?",
+    "Sie hilft ihrer alten Nachbarin oft.",
+    "Zeigen Sie mir bitte Ihren Ausweis."
+   ],
+   "checks": [
+    {
+     "options": [
+      "neue",
+      "neuen",
+      "neuer"
+     ],
+     "show": "Ich habe mit meiner ___ Kollegin gesprochen.",
+     "answer": "neuen"
+    },
+    {
+     "options": [
+      "Diese Farbe steht dich gut.",
+      "Diese Farbe steht du gut.",
+      "Diese Farbe steht dir gut."
+     ],
+     "answer": "Diese Farbe steht dir gut."
+    },
+    {
+     "options": [
+      "Ich kaufe meinem Sohn ein kleines Fahrrad.",
+      "Ich kaufe meinen Sohn ein kleines Fahrrad.",
+      "Ich kaufe meinem Sohn ein kleine Fahrrad."
+     ],
+     "answer": "Ich kaufe meinem Sohn ein kleines Fahrrad."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "in der Stadt, auf dem Tisch, beim Arzt, zu Hause"
+     ],
+     [
+      "",
+      "in die Stadt, auf den Tisch, zum Arzt, nach Hause"
+     ],
+     [
+      "",
+      "aus der Stadt, vom Arzt"
+     ],
+     [
+      "",
+      "am Montag, im Mai, um acht Uhr, nach der Arbeit"
+     ],
+     [
+      "",
+      "seit einem Jahr"
+     ],
+     [
+      "",
+      "vor einem Jahr"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Wir treffen uns um sechs vor dem Kino.",
+    "Leg die Zeitung bitte auf das Sofa.",
+    "Seit drei Wochen suche ich eine Wohnung.",
+    "Der Bus hält direkt vor der Schule."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Häng deine Jacke bitte in dem Schrank!",
+      "Häng deine Jacke bitte zu dem Schrank!",
+      "Häng deine Jacke bitte in den Schrank!"
+     ],
+     "answer": "Häng deine Jacke bitte in den Schrank!"
+    },
+    {
+     "options": [
+      "Nein, seit zwei Jahren nicht mehr.",
+      "Ja, sie arbeitet noch dort.",
+      "Nein, sie war vor zwei Jahren dort."
+     ],
+     "say": "Ich heiße Klein und arbeite seit zwei Jahren in Bonn.",
+     "answer": "Ja, sie arbeitet noch dort."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "weil, dass, ob, wenn, als, damit, der/die/das",
+      "…, weil der Kurs um acht beginnt."
+     ],
+     [
+      "deshalb, trotzdem, sonst, dann, außerdem",
+      "Deshalb beginnt der Kurs um acht."
+     ],
+     [
+      "und, oder, aber, denn, sondern",
+      "…, denn der Kurs beginnt um acht."
+     ],
+     [
+      "um … zu",
+      "…, um mit dem Kurs zu beginnen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich komme später, weil ich noch zur Post muss.",
+    "Das Zimmer ist klein. Trotzdem gefällt es mir.",
+    "Wenn du willst, können wir zusammen lernen.",
+    "Kennst du die Frau, die dort am Fenster sitzt?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "denn",
+      "weil",
+      "deshalb"
+     ],
+     "show": "Ich gehe heute früher nach Hause, ___ ich habe Fieber.",
+     "answer": "denn"
+    },
+    {
+     "options": [
+      "Deshalb wir ziehen um.",
+      "Deshalb ziehen wir um.",
+      "Deshalb wir umziehen."
+     ],
+     "show": "Unsere Wohnung ist zu klein. ___",
+     "answer": "Deshalb ziehen wir um."
+    },
+    {
+     "options": [
+      "um die Prüfung zu bestehen",
+      "um ich die Prüfung bestehe",
+      "für die Prüfung zu bestehen"
+     ],
+     "show": "Ich lerne jeden Tag, ___ .",
+     "answer": "um die Prüfung zu bestehen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Das Rad ist so teuer wie der Laptop."
+     ],
+     [
+      "",
+      "Mit der Bahn ist es bequemer als mit dem Bus."
+     ],
+     [
+      "",
+      "Im Frühling ist es hier am schönsten."
+     ],
+     [
+      "",
+      "Wir brauchen einen größeren Tisch. Das ist der kürzeste Weg."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Heute geht es mir viel besser als gestern.",
+    "Mein Bruder ist nicht so groß wie ich.",
+    "Welche Jahreszeit magst du am liebsten?",
+    "Haben Sie auch ein billigeres Handy?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Mein neuer Job ist mehr interessant als der alte.",
+      "Mein neuer Job ist so interessant als der alte.",
+      "Mein neuer Job ist interessanter als der alte."
+     ],
+     "answer": "Mein neuer Job ist interessanter als der alte."
+    },
+    {
+     "options": [
+      "älteste",
+      "ältere",
+      "am ältesten"
+     ],
+     "show": "Von meinen drei Brüdern ist Karim der ___ .",
+     "answer": "älteste"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Könnten Sie bitte lauter sprechen?"
+     ],
+     [
+      "",
+      "Ich hätte gern ein Brot und zwei Brötchen."
+     ],
+     [
+      "",
+      "Wissen Sie, wann das Rathaus öffnet?"
+     ],
+     [
+      "",
+      "Du solltest mehr Wasser trinken."
+     ],
+     [
+      "",
+      "Wollen wir am Sonntag grillen?"
+     ],
+     [
+      "",
+      "Das geht leider nicht, weil ich arbeiten muss."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Würden Sie bitte hier unterschreiben?",
+    "Sie sollten zum Hausarzt gehen.",
+    "Lass uns morgen darüber reden.",
+    "Zieh dich warm an, es ist kalt!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Konnten Sie mir bitte dieses Wort erklären?",
+      "Könnten Sie mir bitte erklären dieses Wort?",
+      "Könnten Sie mir bitte dieses Wort erklären?"
+     ],
+     "answer": "Könnten Sie mir bitte dieses Wort erklären?"
+    },
+    {
+     "options": [
+      "Du solltest zum Arzt gehst.",
+      "Du solltest zum Arzt gehen.",
+      "Du solltest zum Arzt zu gehen."
+     ],
+     "answer": "Du solltest zum Arzt gehen."
+    },
+    {
+     "options": [
+      "um Hilfe bitten",
+      "einen Vorschlag machen",
+      "sich entschuldigen"
+     ],
+     "say": "Sag mal, wollen wir nach dem Kurs noch einen Kaffee trinken?",
+     "answer": "einen Vorschlag machen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Ich finde, dass der Kurs Spaß macht."
+     ],
+     [
+      "",
+      "Ich bin dafür, weil es gesünder ist."
+     ],
+     [
+      "",
+      "Das finde ich auch. Da hast du recht."
+     ],
+     [
+      "",
+      "Das verstehe ich, aber ich bin anderer Meinung."
+     ],
+     [
+      "",
+      "Das freut mich!"
+     ],
+     [
+      "",
+      "Oh, das tut mir leid."
+     ],
+     [
+      "",
+      "Wirklich? Da bin ich aber überrascht."
+     ],
+     [
+      "",
+      "Ich mache mir Sorgen um meinen Vater."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Was denkst du darüber?",
+    "Ich bin dagegen, weil das zu viel Geld kostet.",
+    "Es tut mir leid, dass ich zu spät komme.",
+    "Schade, dass du nicht mitkommen kannst."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Das tut mir leid für dich!",
+      "Ich mache mir Sorgen!",
+      "Das freut mich sehr für dich!"
+     ],
+     "answer": "Das freut mich sehr für dich!"
+    },
+    {
+     "options": [
+      "Das verstehe ich, aber ich lebe lieber auf dem Land.",
+      "Das ist falsch, das weiß doch jeder!",
+      "Da hast du recht, ich lebe gern in der Stadt."
+     ],
+     "answer": "Das verstehe ich, aber ich lebe lieber auf dem Land."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich kann von meinem letzten Wochenende erzählen.",
+      ""
+     ],
+     [
+      "Ich kann eine Person und ihre Kleidung beschreiben.",
+      ""
+     ],
+     [
+      "Ich kann erklären, wo etwas steht und wohin es kommt.",
+      ""
+     ],
+     [
+      "Ich kann sagen, warum und wozu ich Deutsch lerne.",
+      ""
+     ],
+     [
+      "Ich kann zwei Städte vergleichen.",
+      ""
+     ],
+     [
+      "Ich kann höflich um etwas bitten und etwas vorschlagen.",
+      ""
+     ],
+     [
+      "Ich kann meine Meinung sagen und höflich reagieren.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Ich möchte mein Deutsch noch verbessern.",
+    "Zuletzt wiederhole ich die Wörter, die für mich schwierig sind.",
+    "Den Rest lerne ich nächste Woche."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich konnte gestern nicht kommen, weil ich war krank.",
+      "Ich habe gestern nicht gekommen, weil ich krank war.",
+      "Ich konnte gestern nicht kommen, weil ich krank war."
+     ],
+     "answer": "Ich konnte gestern nicht kommen, weil ich krank war."
+    },
+    {
+     "options": [
+      "Wenn du Zeit hast, wir treffen uns am Samstag im Park.",
+      "Wenn du Zeit hast, treffen wir uns am Samstag im Park.",
+      "Wenn du Zeit hast, treffen wir uns am Samstag in den Park."
+     ],
+     "answer": "Wenn du Zeit hast, treffen wir uns am Samstag im Park."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "mail",
+   "titleDe": "Neuigkeiten von Iryna",
+   "de": "Liebe Priya,\nentschuldige bitte, dass ich mich so lange nicht gemeldet habe. Wir sind letzte Woche umgezogen! Die neue Wohnung ist heller als die alte, und Sofia hat endlich ein eigenes Zimmer. Am Umzugstag war der Aufzug kaputt. Deshalb mussten wir die Möbel in den dritten Stock tragen. Zum Glück haben uns Diego und Jonas geholfen. Nur die Bücher stehen noch im Keller. Zuletzt waren wir sehr müde und wollten nicht mehr kochen. Also haben wir Pizza bestellt.\nAm Samstag, dem 12. Juni, möchten wir mit euch feiern. Habt ihr Zeit? Ihr könntet vielleicht einen Salat mitbringen.\nLiebe Grüße\nIryna",
+   "checks": [
+    {
+     "options": [
+      "Der Aufzug hat nicht funktioniert.",
+      "Niemand hat der Familie geholfen.",
+      "Die Möbel waren zu groß für die Wohnung."
+     ],
+     "answer": "Der Aufzug hat nicht funktioniert."
+    },
+    {
+     "options": [
+      "Sie haben für die Freunde gekocht.",
+      "Sie haben Essen bestellt.",
+      "Sie haben den Umzug gefeiert."
+     ],
+     "answer": "Sie haben Essen bestellt."
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Alle Sachen sind schon in der neuen Wohnung.",
+     "answer": "Falsch"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Priya soll etwas zu essen mitbringen.",
+     "answer": "Richtig"
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "An der Haustür",
+   "de": "Liebe Mieterinnen und Mieter,\nam Donnerstag, dem 14. Oktober, wird in allen Wohnungen die Heizung geprüft. Der Techniker kommt zwischen 8 und 12 Uhr. In dieser Zeit gibt es kein warmes Wasser.\nSie können an diesem Vormittag nicht zu Hause sein? Dann geben Sie Ihren Schlüssel bitte bis Mittwoch bei mir im Erdgeschoss ab. Wenn Sie einen anderen Termin brauchen, rufen Sie mich bis zum 8. Oktober an.\nVielen Dank!\nIhr Hausmeister\nTelefon: 0221 000000",
+   "checks": [
+    {
+     "options": [
+      "Ein Techniker kontrolliert die Heizungen.",
+      "Der Hausmeister repariert den Aufzug.",
+      "Alle Wohnungen bekommen eine neue Heizung."
+     ],
+     "answer": "Ein Techniker kontrolliert die Heizungen."
+    },
+    {
+     "options": [
+      "den Techniker anrufen",
+      "am Nachmittag zu Hause sein",
+      "dem Hausmeister ihren Schlüssel geben"
+     ],
+     "answer": "dem Hausmeister ihren Schlüssel geben"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Am 14. Oktober kann man um zehn Uhr warm duschen.",
+     "answer": "Falsch"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich habe gestern zu Hause geblieben.",
+   "Ich bin gestern zu Hause geblieben."
+  ],
+  [
+   "Als ich habe hier angefangen, konnte ich wenig Deutsch.",
+   "Als ich hier angefangen habe, konnte ich wenig Deutsch."
+  ],
+  [
+   "Ich möchte mit mein Chef sprechen.",
+   "Ich möchte mit meinem Chef sprechen."
+  ],
+  [
+   "Ich weiß nicht, wenn sie heute kommt.",
+   "Ich weiß nicht, ob sie heute kommt."
+  ],
+  [
+   "Es regnet. Trotzdem wir gehen raus.",
+   "Es regnet. Trotzdem gehen wir raus."
+  ],
+  [
+   "Mein Zimmer ist mehr klein als dein Zimmer.",
+   "Mein Zimmer ist kleiner als dein Zimmer."
+  ],
+  [
+   "Ich habe eine andere Meinung. Du bist falsch.",
+   "Ich habe eine andere Meinung. Das sehe ich anders."
+  ]
+ ],
+ "cloze": {
+  "text": "Vor vier Jahren {0} ich mit meiner Familie nach Deutschland gekommen. Am Anfang {1} ich nur wenig verstehen. Unsere Nachbarin hat {2} oft geholfen, zum Beispiel mit den Formularen. Dann habe ich einen Kurs gemacht, {3} schneller Deutsch zu lernen. Heute arbeite ich als Fahrer, und wir wohnen in einer {4} Wohnung als früher. Nicht alles ist einfach. {5} gefällt es mir hier gut. Am Wochenende treffe ich mich {6} Freunden und spiele Fußball.",
+  "gaps": [
+   [
+    [
+     "bin",
+     "habe",
+     "war"
+    ],
+    "bin"
+   ],
+   [
+    [
+     "kann",
+     "könnte",
+     "konnte"
+    ],
+    "konnte"
+   ],
+   [
+    [
+     "wir",
+     "uns",
+     "unser"
+    ],
+    "uns"
+   ],
+   [
+    [
+     "für",
+     "um",
+     "damit"
+    ],
+    "um"
+   ],
+   [
+    [
+     "größere",
+     "großen",
+     "größeren"
+    ],
+    "größeren"
+   ],
+   [
+    [
+     "Trotzdem",
+     "Weil",
+     "Deshalb"
+    ],
+    "Trotzdem"
+   ],
+   [
+    [
+     "von",
+     "für",
+     "mit"
+    ],
+    "mit"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 35,
+  "max": 50,
+  "starts": [
+   [
+    "Eine Minute sprechen: Heimat – Weg nach Deutschland – Wohnung – Arbeit oder Kurs – Freizeit – Pläne",
+    "Ich komme aus Indien und bin seit einem Jahr in Deutschland. Mein Mann hat hier Arbeit gefunden, deshalb bin ich auch gekommen. Wir wohnen in einer kleinen Wohnung in Köln. Sie ist schön, aber im Winter ein bisschen kalt. Jeden Vormittag besuche ich einen Deutschkurs. In meiner Freizeit spiele ich Tennis, und am Wochenende treffen wir Freunde. Nach dem Kurs möchte ich eine Arbeit suchen. Ich hoffe, dass ich die Prüfung bestehe."
+   ],
+   [
+    "Ein Freund sagt: „Ich habe meine Arbeit verloren.“",
+    "Oh, das tut mir leid! Kann ich dir helfen?"
+   ],
+   [
+    "Eine Kollegin sagt: „Autos in der Stadt sollten verboten sein.“ Sie sind dagegen.",
+    "Das verstehe ich, aber ich bin dagegen, weil viele Leute ein Auto für die Arbeit brauchen."
+   ],
+   [
+    "Sie vergleichen Ihre Heimatstadt und Ihre Stadt hier.",
+    "Meine Heimatstadt ist größer als Köln, aber hier ist es nicht so heiß."
+   ],
+   [
+    "Sie sind im Rathaus und suchen Zimmer 8.",
+    "Entschuldigung, können Sie mir sagen, wo Zimmer 8 ist?"
+   ]
+  ],
+  "model": "Liebe Iryna,\nvielen Dank für deine Einladung! Ich habe mich sehr darüber gefreut. Leider kann ich am Samstag nicht kommen, weil ich arbeiten muss. Wollen wir uns am Sonntag treffen? Dann könnte ich einen Kuchen mitbringen und deine neue Wohnung ansehen.\nLiebe Grüße\nPriya"
+ },
+ "words": [
+  [
+   "die Situation",
+   "noun",
+   "In dieser Situation brauchst du Hilfe.",
+   "die Situationen",
+   ""
+  ],
+  [
+   "der Rest",
+   "noun",
+   "Der Rest vom Kuchen steht in der Küche.",
+   "die Reste",
+   ""
+  ],
+  [
+   "zuletzt",
+   "adverb",
+   "Wann haben Sie zuletzt etwas gegessen?",
+   "",
+   ""
+  ],
+  [
+   "überrascht",
+   "adjective",
+   "Alle waren überrascht, dass ich so früh da war.",
+   "",
+   ""
+  ],
+  [
+   "die Sorge",
+   "noun",
+   "Keine Sorge, das schaffen wir!",
+   "die Sorgen",
+   ""
+  ],
+  [
+   "sich Sorgen machen",
+   "phrase",
+   "Meine Mutter macht sich immer Sorgen um mich.",
+   "",
+   "um + Akkusativ; hat sich Sorgen gemacht"
+  ],
+  [
+   "verbessern",
+   "verb",
+   "Mit Hörtexten kann man die Aussprache verbessern.",
+   "",
+   "hat verbessert"
+  ],
+  [
+   "reagieren",
+   "verb",
+   "Er hat auf meine Nachricht nicht reagiert.",
+   "",
+   "auf + Akkusativ; hat reagiert"
+  ]
+ ],
+ "also": {
+  "10": [
+   "Gestern bin ich um sechs aufgestanden und bin zur Arbeit gefahren",
+   "Gestern bin ich um sechs Uhr aufgestanden und zur Arbeit gefahren"
+  ],
+  "11": [
+   "Letzte Woche hatte Iryna Zeit und half uns",
+   "Letzte Woche hat Iryna Zeit gehabt und hat uns geholfen",
+   "Letzte Woche hat Iryna Zeit gehabt und uns geholfen"
+  ],
+  "15": [
+   "Ich schenke eine Kette meiner Schwester"
+  ],
+  "21": [
+   "Das Wetter ist schlecht. Trotzdem gehen wir spazieren"
+  ],
+  "30": [
+   "Könnten Sie das Fenster zumachen",
+   "Könnten Sie das Fenster bitte zumachen"
+  ],
+  "36": [
+   "Wenn es regnet, bleiben wir morgen zu Hause"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Gestern konnte ich nicht zum Kurs kommen, weil meine Tochter Fieber hatte. Aber heute geht es ihr schon besser.",
+   [
+    "Die Tochter ist seit heute krank.",
+    "Die Tochter war gestern krank.",
+    "Die Mutter hatte gestern Fieber."
+   ],
+   "Die Tochter war gestern krank."
+  ],
+  [
+   "hear",
+   "Es ist kalt und es regnet stark. Trotzdem nimmt Oleh heute das Rad und nicht den Bus.",
+   [
+    "Er fährt mit dem Rad.",
+    "Er bleibt zu Hause.",
+    "Er fährt mit dem Bus."
+   ],
+   "Er fährt mit dem Rad."
+  ],
+  [
+   "hear",
+   "Kannst du die Tasche bitte neben den Schrank stellen? Hier an der Tür ist kein guter Platz.",
+   [
+    "Die Tasche steht schon neben dem Schrank.",
+    "Die Tasche soll neben den Schrank.",
+    "Die Tasche soll in den Schrank."
+   ],
+   "Die Tasche soll neben den Schrank."
+  ],
+  [
+   "match",
+   [
+    [
+     "Ich habe die Prüfung bestanden!",
+     "Super, das freut mich!"
+    ],
+    [
+     "Mein Vater ist im Krankenhaus.",
+     "Das tut mir leid."
+    ],
+    [
+     "Könnten Sie mir kurz helfen?",
+     "Ja, natürlich."
+    ],
+    [
+     "Gehen wir morgen ins Kino?",
+     "Morgen kann ich leider nicht."
+    ],
+    [
+     "Ich finde Fußball langweilig.",
+     "Da bin ich anderer Meinung."
+    ]
+   ]
+  ],
+  [
+   "match",
+   [
+    [
+     "Ich bleibe im Bett,",
+     "weil ich Fieber habe."
+    ],
+    [
+     "Er hat Fieber,",
+     "deshalb bleibt er im Bett."
+    ],
+    [
+     "Wir fahren zum Flughafen,",
+     "um meine Eltern abzuholen."
+    ],
+    [
+     "Weißt du,",
+     "ob die Praxis heute offen ist?"
+    ],
+    [
+     "Das ist die Ärztin,",
+     "die mir geholfen hat."
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Wir sind am Sonntag im Wald gewandert.",
+    "Wir haben am Sonntag im Wald gewandert.",
+    "Wir sind am Sonntag im Wald gewandern."
+   ],
+   "Wir sind am Sonntag im Wald gewandert."
+  ],
+  [
+   "gap",
+   "Als ich zehn Jahre alt ___ , hatte ich einen Hund. (sein)",
+   "war"
+  ],
+  [
+   "gap",
+   "Der Zug ist schon ___ . (abfahren)",
+   "abgefahren"
+  ],
+  [
+   "gap",
+   "Letzte Woche ___ ich leider nicht arbeiten. Ich hatte Grippe. (können)",
+   "konnte"
+  ],
+  [
+   "rewrite",
+   "Ich stehe um sechs auf und fahre zur Arbeit. → Gestern …",
+   "Gestern bin ich um sechs aufgestanden und zur Arbeit gefahren."
+  ],
+  [
+   "rewrite",
+   "Iryna hat Zeit und hilft uns. → Letzte Woche …",
+   "Letzte Woche hatte Iryna Zeit und hat uns geholfen."
+  ],
+  [
+   "gap",
+   "Ich suche einen ___ Mantel. (warm)",
+   "warmen"
+  ],
+  [
+   "gap",
+   "Das Hemd passt gut zu der ___ Hose. (schwarz)",
+   "schwarzen"
+  ],
+  [
+   "gap",
+   "Das Kleid steht ___ sehr gut, Frau Nair! (Sie)",
+   "Ihnen"
+  ],
+  [
+   "order",
+   "Ich schenke meiner Schwester eine Kette"
+  ],
+  [
+   "choice",
+   [
+    "Gehört dich dieser Schlüssel?",
+    "Gehörst du dieser Schlüssel?",
+    "Gehört dir dieser Schlüssel?"
+   ],
+   "Gehört dir dieser Schlüssel?"
+  ],
+  [
+   "gap",
+   "Stell die Blumen bitte auf ___ Tisch. (der)",
+   "den"
+  ],
+  [
+   "gap",
+   "Dein Schlüssel steckt noch in ___ Tür. (die)",
+   "der"
+  ],
+  [
+   "gap",
+   "Der Kurs hat ___ zwei Wochen begonnen.",
+   "vor"
+  ],
+  [
+   "choice",
+   [
+    "Ich weiß nicht, ob die Bank heute geöffnet ist.",
+    "Ich weiß nicht, wenn die Bank heute geöffnet ist.",
+    "Ich weiß nicht, ob ist die Bank heute geöffnet."
+   ],
+   "Ich weiß nicht, ob die Bank heute geöffnet ist."
+  ],
+  [
+   "rewrite",
+   "Das Wetter ist schlecht. Wir gehen spazieren. → Das Wetter ist schlecht. Trotzdem …",
+   "Trotzdem gehen wir spazieren."
+  ],
+  [
+   "rewrite",
+   "Das ist der Film. Ich habe ihn gestern gesehen. → Das ist der Film, …",
+   "Das ist der Film, den ich gestern gesehen habe."
+  ],
+  [
+   "rewrite",
+   "Ich spare Geld. Ich möchte ein Auto kaufen. → Ich spare Geld, …",
+   "Ich spare Geld, um ein Auto zu kaufen."
+  ],
+  [
+   "rewrite",
+   "Ich glaube, dass er kommt morgen. → Ich glaube, …",
+   "Ich glaube, dass er morgen kommt."
+  ],
+  [
+   "rewrite",
+   "Berlin ist mehr groß als Köln. → Berlin …",
+   "Berlin ist größer als Köln."
+  ],
+  [
+   "rewrite",
+   "Ich warte seit einer Stunde für den Bus. → Ich …",
+   "Ich warte seit einer Stunde auf den Bus."
+  ],
+  [
+   "gap",
+   "Im August ist es hier am ___ . (heiß)",
+   "heißesten"
+  ],
+  [
+   "gap",
+   "Diese Wohnung ist zu klein. Wir brauchen eine ___ Wohnung. (groß)",
+   "größere"
+  ],
+  [
+   "choice",
+   [
+    "Könnten Sie mir sagen, wo finde ich das Formular?",
+    "Konnten Sie mir sagen, wo ich das Formular finde?",
+    "Könnten Sie mir sagen, wo ich das Formular finde?"
+   ],
+   "Könnten Sie mir sagen, wo ich das Formular finde?"
+  ],
+  [
+   "rewrite",
+   "Machen Sie das Fenster zu! → Könnten …?",
+   "Könnten Sie bitte das Fenster zumachen?"
+  ],
+  [
+   "gap",
+   "Wir haben ___ sehr über deinen Besuch gefreut.",
+   "uns"
+  ],
+  [
+   "listen",
+   "Meine Eltern machen sich große Sorgen um mich.",
+   "Meine Eltern machen sich große ___ um mich.",
+   "Sorgen"
+  ],
+  [
+   "listen",
+   "Wie würden Sie auf diese Frage reagieren ?",
+   "Wie würden Sie auf diese Frage ___ ?",
+   "reagieren"
+  ],
+  [
+   "choice",
+   [
+    "Nein, mit dem Bus fahren nur dumme Leute.",
+    "Das stimmt, aber mit dem Zug sind wir viel schneller.",
+    "Da hast du recht, dann nehmen wir den Bus."
+   ],
+   "Das stimmt, aber mit dem Zug sind wir viel schneller."
+  ],
+  [
+   "order",
+   "Ich finde, dass du mehr schlafen solltest"
+  ],
+  [
+   "order",
+   "Wenn es morgen regnet, bleiben wir zu Hause"
+  ],
+  [
+   "speak",
+   "Ich suche eine Wohnung, weil ich bald in Köln arbeite."
+  ],
+  [
+   "speak",
+   "Das verstehe ich, aber ich habe eine andere Meinung."
+  ]
+ ]
+}

@@ -1,0 +1,1103 @@
+{
+ "id": "a2-19",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Annas Auto, das Auto von Anna: Wem gehört das?",
+ "dialogue": {
+  "titleDe": "Im Fundbüro",
+  "lines": [
+   [
+    "Mitarbeiter",
+    "Guten Tag! Was kann ich für Sie tun?"
+   ],
+   [
+    "Priya",
+    "Guten Tag! Ich habe gestern in der Straßenbahn meine Tasche verloren."
+   ],
+   [
+    "Mitarbeiter",
+    "Wie sieht die Tasche aus?"
+   ],
+   [
+    "Priya",
+    "Sie ist klein und schwarz. Eine Geldbörse und eine Kamera waren auch in der Tasche."
+   ],
+   [
+    "Mitarbeiter",
+    "Hier sind drei schwarze Taschen. Gehört Ihnen eine?"
+   ],
+   [
+    "Priya",
+    "Nein, meine ist kleiner."
+   ],
+   [
+    "Mitarbeiter",
+    "Dann habe ich noch diese hier. Auf der Kamera steht „Arjun Nair“."
+   ],
+   [
+    "Priya",
+    "Ja, das ist meine! Und das ist Arjuns Kamera. Er ist mein Mann."
+   ],
+   [
+    "Mitarbeiter",
+    "Ist noch alles da?"
+   ],
+   [
+    "Priya",
+    "Die Geldbörse ist da. Aber meine Handschuhe sind verschwunden. Haben Sie welche gefunden?"
+   ],
+   [
+    "Mitarbeiter",
+    "Ja, hier sind welche. Sind das Ihre?"
+   ],
+   [
+    "Priya",
+    "Nein, meine sind blau. Aber vielen Dank!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "groß und schwarz",
+     "klein und schwarz",
+     "klein und blau"
+    ],
+    "answer": "klein und schwarz"
+   },
+   {
+    "options": [
+     "Priya",
+     "dem Mitarbeiter",
+     "Priyas Mann"
+    ],
+    "answer": "Priyas Mann"
+   },
+   {
+    "options": [
+     "die Handschuhe",
+     "die Geldbörse",
+     "die Kamera"
+    ],
+    "answer": "die Handschuhe"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Anna",
+      "Annas Auto"
+     ],
+     [
+      "Oleh",
+      "Olehs Schlüssel"
+     ],
+     [
+      "Frau Berger",
+      "Frau Bergers Kurs"
+     ],
+     [
+      "Jonas",
+      "Jonas' Fahrrad"
+     ],
+     [
+      "Max",
+      "Max' Gitarre"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Olehs Schlüssel liegt auf dem Tisch.",
+    "Ist das Priyas Mantel?",
+    "Frau Bergers Kurs beginnt um neun Uhr.",
+    "Das ist Jonas' Zimmer."
+   ],
+   "checks": [
+    {
+     "show": "Das Handy gehört Amina. Das ist ___ Handy.",
+     "options": [
+      "Aminas",
+      "Amina's",
+      "Amina"
+     ],
+     "answer": "Aminas"
+    },
+    {
+     "options": [
+      "Moritzs Motorrad",
+      "das Moritz Motorrad",
+      "Moritz' Motorrad"
+     ],
+     "answer": "Moritz' Motorrad"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "mein Bruder",
+      "das Auto von meinem Bruder"
+     ],
+     [
+      "unser Kind",
+      "die Jacke von unserem Kind"
+     ],
+     [
+      "meine Kollegin",
+      "die Tasche von meiner Kollegin"
+     ],
+     [
+      "die Nachbarn",
+      "die Katze von den Nachbarn"
+     ],
+     [
+      "Jonas",
+      "das Fahrrad von Jonas"
+     ],
+     [
+      "sie",
+      "eine Schwester von ihr"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Das ist das Zimmer von meinem Mitbewohner.",
+    "Die Kinder von unserer Nachbarin sind nett.",
+    "Ein Freund von mir sammelt Comics.",
+    "Ist das der Wagen von deiner Chefin?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "die Wohnung von meine Schwester",
+      "die Wohnung von meiner Schwester",
+      "die Wohnung von meinem Schwester"
+     ],
+     "answer": "die Wohnung von meiner Schwester"
+    },
+    {
+     "show": "Das ist das Haus von ___ Eltern. (mein)",
+     "options": [
+      "meine",
+      "meiner",
+      "meinen"
+     ],
+     "answer": "meinen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Das Auto gehört mir.",
+      "Das ist mein Auto."
+     ],
+     [
+      "Die Tasche gehört der Frau.",
+      "Das ist die Tasche von der Frau."
+     ],
+     [
+      "Das Motorrad gehört Anna.",
+      "Das ist Annas Motorrad."
+     ],
+     [
+      "Die Fahrräder gehören uns.",
+      "Das sind unsere Fahrräder."
+     ]
+    ],
+    "say": [
+     "Das Auto gehört mir. Das ist mein Auto.",
+     "Die Tasche gehört der Frau. Das ist die Tasche von der Frau.",
+     "Das Motorrad gehört Anna. Das ist Annas Motorrad.",
+     "Die Fahrräder gehören uns. Das sind unsere Fahrräder."
+    ]
+   },
+   "examples": [
+    "Wem gehört der Koffer vor der Tür?",
+    "Der Fotoapparat gehört meinem Vater.",
+    "Gehören die Comics dir?",
+    "Das Instrument gehört der Schule."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Er gehört meinem Chef.",
+      "Er gehört mein Chef.",
+      "Er gehört von meinem Chef."
+     ],
+     "answer": "Er gehört meinem Chef."
+    },
+    {
+     "show": "Entschuldigung, ___ diese Handschuhe Ihnen?",
+     "options": [
+      "gehört",
+      "gehören",
+      "gehörst"
+     ],
+     "answer": "gehören"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "die Adresse des Vermieters",
+      "die Adresse von dem Vermieter"
+     ],
+     [
+      "der Name des Kindes",
+      "der Name von dem Kind"
+     ],
+     [
+      "das Büro der Chefin",
+      "das Büro von der Chefin"
+     ],
+     [
+      "die Namen der Kinder",
+      "die Namen von den Kindern"
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Bitte schreiben Sie hier den Namen des Kindes.",
+    "Die Adresse des Vermieters steht im Vertrag.",
+    "Hier fehlt die Unterschrift der Eltern."
+   ],
+   "checks": [
+    {
+     "show": "Telefonnummer des Besitzers: ____________",
+     "options": [
+      "die Nummer vom Fundbüro",
+      "die Nummer auf der Tasche",
+      "die Nummer von dem Besitzer"
+     ],
+     "answer": "die Nummer von dem Besitzer"
+    },
+    {
+     "show": "das Auto der Nachbarin",
+     "options": [
+      "Es gehört der Nachbarin.",
+      "Es gehört dem Nachbarn.",
+      "Es gehört den Nachbarn."
+     ],
+     "answer": "Es gehört der Nachbarin."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Schlüssel",
+      "Das ist mein Schlüssel.",
+      "Das ist meiner."
+     ],
+     [
+      "die Tasche",
+      "Das ist meine Tasche.",
+      "Das ist meine."
+     ],
+     [
+      "das Handy",
+      "Das ist mein Handy.",
+      "Das ist meins."
+     ],
+     [
+      "die Handschuhe (Plural)",
+      "Das sind meine Handschuhe.",
+      "Das sind meine."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Ist das dein Stift? – Ja, das ist meiner.",
+    "Mein Rad ist kaputt. Kann ich deins nehmen?",
+    "Das ist nicht unsere Rechnung. Ist das Ihre?",
+    "Olehs Klavier ist alt, ihrs ist neu."
+   ],
+   "checks": [
+    {
+     "show": "Wem gehört der Koffer hier? – Das ist ___ .",
+     "options": [
+      "mein",
+      "meins",
+      "meiner"
+     ],
+     "answer": "meiner"
+    },
+    {
+     "say": "Das hier ist meins.",
+     "options": [
+      "der Rucksack",
+      "das Fahrrad",
+      "die Kamera"
+     ],
+     "answer": "das Fahrrad"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Löffel",
+      "einer, keiner, meiner",
+      "einen, keinen, meinen"
+     ],
+     [
+      "die Tasse",
+      "eine, keine, meine",
+      "eine, keine, meine"
+     ],
+     [
+      "das Messer",
+      "eins, keins, meins",
+      "eins, keins, meins"
+     ],
+     [
+      "die Teller (Plural)",
+      "welche, keine, meine",
+      "welche, keine, meine"
+     ]
+    ]
+   },
+   "examples": [
+    "Brauchst du einen Teller? Hier steht einer.",
+    "Ich kaufe mir ein Eis. Möchtest du auch eins?",
+    "Ich suche warme Socken. Haben Sie welche?",
+    "Nein, wir haben leider keine mehr."
+   ],
+   "checks": [
+    {
+     "show": "Hast du Briefmarken? – Ja, ich habe ___ .",
+     "options": [
+      "welche",
+      "eins",
+      "einen"
+     ],
+     "answer": "welche"
+    },
+    {
+     "say": "Nein, ich habe leider keinen.",
+     "options": [
+      "Hast du ein Messer?",
+      "Hast du einen Topf?",
+      "Hast du eine Gabel?"
+     ],
+     "answer": "Hast du einen Topf?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "jemand",
+      "Jemand hat angerufen."
+     ],
+     [
+      "niemand",
+      "Niemand war zu Hause."
+     ],
+     [
+      "etwas",
+      "Unter dem Sofa liegt etwas."
+     ],
+     [
+      "nichts",
+      "Im Schrank ist nichts."
+     ],
+     [
+      "alles",
+      "Alles ist wieder da."
+     ],
+     [
+      "alle",
+      "Alle suchen den Schlüssel."
+     ],
+     [
+      "man",
+      "Hier kann man Fahrräder leihen."
+     ],
+     [
+      "nirgends",
+      "Ich finde meine Brille nirgends."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Hat jemand meine Geldbörse gesehen?",
+    "Ich kenne hier noch niemanden.",
+    "In der WG hat jeder ein eigenes Zimmer.",
+    "Vielen Dank, alles ist in Ordnung."
+   ],
+   "checks": [
+    {
+     "show": "Es ist Sonntag. Im Büro arbeitet heute ___ .",
+     "options": [
+      "nichts",
+      "niemand",
+      "nirgends"
+     ],
+     "answer": "niemand"
+    },
+    {
+     "show": "Mein Geld, mein Pass, mein Handy: Alles ___ weg!",
+     "options": [
+      "sind",
+      "seid",
+      "ist"
+     ],
+     "answer": "ist"
+    },
+    {
+     "show": "Sofia hat jetzt ein ___ Zimmer.",
+     "options": [
+      "eigenes",
+      "eigene",
+      "eigener"
+     ],
+     "answer": "eigenes"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Was haben Sie verloren?",
+      "Einen Rucksack."
+     ],
+     [
+      "Wo und wann war das?",
+      "Gestern Abend im Bus, in der Linie 7."
+     ],
+     [
+      "Wie sieht er aus?",
+      "Er ist blau und ziemlich groß."
+     ],
+     [
+      "Was war im Rucksack?",
+      "Ein Buch und eine alte Kamera."
+     ],
+     [
+      "Steht ein Name auf dem Rucksack?",
+      "Nein, leider nicht."
+     ]
+    ],
+    "say": [
+     "Was haben Sie verloren? Einen Rucksack.",
+     "Wo und wann war das? Gestern Abend im Bus, in der Linie 7.",
+     "Wie sieht er aus? Er ist blau und ziemlich groß.",
+     "Was war im Rucksack? Ein Buch und eine alte Kamera.",
+     "Steht ein Name auf dem Rucksack? Nein, leider nicht."
+    ]
+   },
+   "examples": [
+    "Ich habe im Zug einen grauen Handschuh verloren.",
+    "In der Geldbörse waren 40 Euro und mein Ausweis.",
+    "Hat vielleicht jemand eine Brille gefunden?",
+    "Auf dem Flohmarkt habe ich ein gebrauchtes Fahrrad gekauft."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Sie gehört meiner Tochter.",
+      "Sie war gestern im Zug.",
+      "Sie ist grün und ziemlich lang."
+     ],
+     "answer": "Sie ist grün und ziemlich lang."
+    },
+    {
+     "options": [
+      "Ich habe meinen Schlüssel verloren.",
+      "Ich bin meinen Schlüssel verloren.",
+      "Ich habe meinen Schlüssel verliert."
+     ],
+     "answer": "Ich habe meinen Schlüssel verloren."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "ad",
+   "titleDe": "Kleine Anzeigen im Supermarkt",
+   "de": "A\nKlavier zu verkaufen! Es ist gebraucht, aber noch sehr schön. 400 Euro. Sie müssen es selbst abholen (3. Stock, kein Aufzug).\n\nB\nIch sammle alte Comics. Haben Sie welche im Keller? Ich hole sie ab und bezahle gut.\n\nC\nFlohmarkt vor der Kirche: Samstag, 8. Mai, von 9 bis 15 Uhr. Kleidung, Geschirr, Fahrräder. Bitte keine neuen Sachen!\n\nD\nWir sind drei Frauen und suchen eine Mitbewohnerin. Du bekommst ein eigenes Zimmer mit 14 Quadratmetern. Küche und Bad sind für alle zusammen. 380 Euro warm.",
+   "checks": [
+    {
+     "show": "Eine Kollegin von Amina sucht ein Zimmer. Sie möchte nicht allein wohnen.",
+     "options": [
+      "Anzeige B",
+      "Anzeige D",
+      "keine Anzeige"
+     ],
+     "answer": "Anzeige D"
+    },
+    {
+     "show": "Herr Lang räumt den Keller auf und findet 200 alte Comics. Er braucht sie nicht mehr.",
+     "options": [
+      "Anzeige B",
+      "Anzeige C",
+      "keine Anzeige"
+     ],
+     "answer": "Anzeige B"
+    },
+    {
+     "show": "Diego möchte Gitarre lernen und sucht ein billiges Instrument.",
+     "options": [
+      "Anzeige A",
+      "Anzeige C",
+      "keine Anzeige"
+     ],
+     "answer": "keine Anzeige"
+    }
+   ]
+  },
+  {
+   "kind": "chat",
+   "titleDe": "Nachrichten in der WG",
+   "de": "Lena: Wem gehört der große Topf in der Küche? Er ist sehr schmutzig!\nDiego: Mir nicht. Meiner ist kleiner und steht im Schrank.\nTim: Entschuldigung, das ist meiner. Ich spüle ihn heute Abend. Aber wo ist meine Milch? Gestern war noch welche da!\nLena: Oh, das war deine? Ich hatte keine mehr. Da habe ich deine genommen. Morgen kaufe ich wieder welche.\nTim: Kein Problem. In meinem Zimmer liegt übrigens ein blauer Handschuh. Wem gehört der?\nDiego: Mir! Ich suche ihn schon seit einer Woche.",
+   "checks": [
+    {
+     "options": [
+      "Lena",
+      "Diego",
+      "Tim"
+     ],
+     "answer": "Tim"
+    },
+    {
+     "options": [
+      "den Topf",
+      "die Milch",
+      "den Handschuh"
+     ],
+     "answer": "die Milch"
+    },
+    {
+     "show": "Tim hat Diegos Handschuh gefunden.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Das ist Anna's Auto.",
+   "Das ist Annas Auto."
+  ],
+  [
+   "Das ist mein Bruders Auto.",
+   "Das ist das Auto von meinem Bruder."
+  ],
+  [
+   "Das Buch gehört mich.",
+   "Das Buch gehört mir."
+  ],
+  [
+   "Der Koffer gehört von Anna.",
+   "Der Koffer gehört Anna."
+  ],
+  [
+   "Ist das dein Stift? – Ja, das ist mein.",
+   "Ist das dein Stift? – Ja, das ist meiner."
+  ],
+  [
+   "Hast du Stifte? – Ja, ich habe.",
+   "Hast du Stifte? – Ja, ich habe welche."
+  ],
+  [
+   "Alles sind weg.",
+   "Alles ist weg."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo Jonas,\nmein Schlüssel ist weg! Ich habe überall gesucht, aber ich finde ihn {0}. Auf dem Tisch in der Cafeteria liegt einer, aber das ist nicht {1}. Vielleicht gehört er {2}. Meiner ist klein und hat einen roten Punkt. Hat ihn vielleicht {3} gefunden? Ich sitze jetzt in der Wohnung {4} Nachbarin. Mein Fahrrad steht noch im Keller. Kann ich morgen {5} nehmen?\nViele Grüße\nAmina",
+  "gaps": [
+   [
+    [
+     "niemand",
+     "nirgends",
+     "nichts"
+    ],
+    "nirgends"
+   ],
+   [
+    [
+     "meiner",
+     "meins",
+     "mein"
+    ],
+    "meiner"
+   ],
+   [
+    [
+     "die neue Kollegin",
+     "von der neuen Kollegin",
+     "der neuen Kollegin"
+    ],
+    "der neuen Kollegin"
+   ],
+   [
+    [
+     "man",
+     "jemand",
+     "etwas"
+    ],
+    "jemand"
+   ],
+   [
+    [
+     "von meiner",
+     "von meine",
+     "meine"
+    ],
+    "von meiner"
+   ],
+   [
+    [
+     "deinen",
+     "deiner",
+     "deins"
+    ],
+    "deins"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 40,
+  "starts": [
+   [
+    "Karte: „Jacke“ – Wem …?",
+    "Wem gehört die Jacke?"
+   ],
+   [
+    "Karte: „Stift“ – Hast du …?",
+    "Hast du einen Stift? Ich finde meinen nicht."
+   ],
+   [
+    "Mein Handy ist …, das Handy von …",
+    "Mein Handy ist klein, das Handy von meiner Schwester ist größer."
+   ],
+   [
+    "Ich habe leider kein eigenes …",
+    "Ich habe leider kein eigenes Auto."
+   ],
+   [
+    "Ich habe einmal … verloren.",
+    "Ich habe einmal meine Geldbörse verloren."
+   ]
+  ],
+  "model": "Hallo zusammen,\nich habe gestern im Kurs meine Geldbörse verloren. Sie ist braun und ziemlich klein. In der Geldbörse waren 20 Euro und meine Fahrkarte. Hat sie jemand gefunden? Bitte ruft mich an!\nViele Grüße\nPriya"
+ },
+ "words": [
+  [
+   "das Fundbüro",
+   "noun",
+   "Das Fundbüro ist im Rathaus.",
+   "die Fundbüros",
+   ""
+  ],
+  [
+   "die Fundsachen",
+   "noun",
+   "Die Fundsachen liegen im Büro.",
+   "die Fundsachen",
+   ""
+  ],
+  [
+   "die Geldbörse",
+   "noun",
+   "Meine Geldbörse ist weg!",
+   "die Geldbörsen",
+   ""
+  ],
+  [
+   "der Besitzer",
+   "noun",
+   "Wir suchen den Besitzer.",
+   "die Besitzer",
+   ""
+  ],
+  [
+   "verschwinden",
+   "verb",
+   "Mein Ring ist verschwunden.",
+   "",
+   "ist verschwunden"
+  ],
+  [
+   "der Handschuh",
+   "noun",
+   "Im Winter brauche ich Handschuhe.",
+   "die Handschuhe",
+   ""
+  ],
+  [
+   "die Kamera",
+   "noun",
+   "Die Kamera war teuer.",
+   "die Kameras",
+   ""
+  ],
+  [
+   "der Fotoapparat",
+   "noun",
+   "Opa hat noch einen alten Fotoapparat.",
+   "die Fotoapparate",
+   ""
+  ],
+  [
+   "nirgends",
+   "adverb",
+   "Ich kann den Pass nirgends finden.",
+   "",
+   ""
+  ],
+  [
+   "die WG",
+   "noun",
+   "Diego wohnt in einer WG.",
+   "die WGs",
+   ""
+  ],
+  [
+   "der Mitbewohner",
+   "noun",
+   "Mein Mitbewohner kocht gern.",
+   "die Mitbewohner",
+   ""
+  ],
+  [
+   "eigen",
+   "adjective",
+   "Ich möchte eine eigene Wohnung.",
+   "",
+   ""
+  ],
+  [
+   "meins",
+   "expression",
+   "Das Eis ist meins!",
+   "",
+   "der: meiner, die: meine, das: meins"
+  ],
+  [
+   "deins",
+   "expression",
+   "Mein Zimmer ist kleiner als deins.",
+   "",
+   "der: deiner, die: deine, das: deins"
+  ],
+  [
+   "gebraucht",
+   "adjective",
+   "Der Schrank ist gebraucht.",
+   "",
+   ""
+  ],
+  [
+   "das Motorrad",
+   "noun",
+   "Er fährt mit dem Motorrad zur Arbeit.",
+   "die Motorräder",
+   ""
+  ],
+  [
+   "sammeln",
+   "verb",
+   "Sammelst du Briefmarken?",
+   "",
+   "ich sammle, hat gesammelt"
+  ],
+  [
+   "der Comic",
+   "noun",
+   "Sofia liest gern Comics.",
+   "die Comics",
+   ""
+  ],
+  [
+   "das Instrument",
+   "noun",
+   "Spielst du ein Instrument?",
+   "die Instrumente",
+   ""
+  ],
+  [
+   "die Gitarre",
+   "noun",
+   "Tim spielt jeden Abend Gitarre.",
+   "die Gitarren",
+   ""
+  ],
+  [
+   "das Klavier",
+   "noun",
+   "Das Klavier ist zu laut.",
+   "die Klaviere",
+   ""
+  ],
+  [
+   "austauschen",
+   "verb",
+   "Wir tauschen unsere Bücher aus.",
+   "",
+   "tauscht aus, hat ausgetauscht"
+  ]
+ ],
+ "also": {
+  "9": [
+   "Iryna"
+  ],
+  "10": [
+   "Das ist das Klavier von Lukas"
+  ],
+  "13": [
+   "unseres",
+   "unsres"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Das Motorrad gehört nicht mir, sondern meiner Schwester. Mein Bruder hat keins.",
+   [
+    "dem Mann",
+    "der Schwester",
+    "dem Bruder"
+   ],
+   "der Schwester"
+  ],
+  [
+   "choice",
+   [
+    "Ist das die Diegos Gitarre?",
+    "Ist das Diego Gitarre?",
+    "Ist das Diegos Gitarre?"
+   ],
+   "Ist das Diegos Gitarre?"
+  ],
+  [
+   "match",
+   [
+    [
+     "Die Kamera gehört mir.",
+     "Das ist meine Kamera."
+    ],
+    [
+     "Die Kamera gehört dir.",
+     "Das ist deine Kamera."
+    ],
+    [
+     "Die Kamera gehört ihm.",
+     "Das ist seine Kamera."
+    ],
+    [
+     "Die Kamera gehört ihr.",
+     "Das ist ihre Kamera."
+    ],
+    [
+     "Die Kamera gehört uns.",
+     "Das ist unsere Kamera."
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Wen gehört der Handschuh?",
+    "Wem gehört der Handschuh?",
+    "Wer gehört der Handschuh?"
+   ],
+   "Wem gehört der Handschuh?"
+  ],
+  [
+   "gap",
+   "Das ist der Hund von ___ Bruder. (mein)",
+   "meinem"
+  ],
+  [
+   "gap",
+   "Der Fotoapparat gehört ___ Kollegin. (unser)",
+   "unserer"
+  ],
+  [
+   "gap",
+   "Die Gitarre ___ den Nachbarn. (gehören)",
+   "gehört"
+  ],
+  [
+   "choice",
+   [
+    "Das Haus von meine Großeltern ist alt.",
+    "Das Haus von mein Großeltern ist alt.",
+    "Das Haus von meinen Großeltern ist alt."
+   ],
+   "Das Haus von meinen Großeltern ist alt."
+  ],
+  [
+   "rewrite",
+   "Das ist Irynas Koffer. → Der Koffer gehört …",
+   "Der Koffer gehört Iryna."
+  ],
+  [
+   "rewrite",
+   "Das Klavier gehört Lukas. → Das ist …",
+   "Das ist Lukas' Klavier."
+  ],
+  [
+   "choice",
+   [
+    "die Nummer vom Hausmeister",
+    "die Nummer vom Vermieter",
+    "Ihre eigene Nummer"
+   ],
+   "die Nummer vom Vermieter"
+  ],
+  [
+   "gap",
+   "Ist das Ihr Rucksack? – Ja, das ist ___ . (mein)",
+   "meiner"
+  ],
+  [
+   "gap",
+   "Wem gehört das Zelt? – Das ist ___ . (unser)",
+   "unsers"
+  ],
+  [
+   "hear",
+   "Hm, lecker! Möchtest du auch einen?",
+   [
+    "ein Eis",
+    "einen Kaffee",
+    "eine Suppe"
+   ],
+   "einen Kaffee"
+  ],
+  [
+   "hear",
+   "Nein, tut mir leid. Ich habe auch keins.",
+   [
+    "die Seife",
+    "der Löffel",
+    "das Handtuch"
+   ],
+   "das Handtuch"
+  ],
+  [
+   "choice",
+   [
+    "Ich habe keinen Schirm. Hast du einer?",
+    "Ich habe keinen Schirm. Hast du ein?",
+    "Ich habe keinen Schirm. Hast du einen?"
+   ],
+   "Ich habe keinen Schirm. Hast du einen?"
+  ],
+  [
+   "gap",
+   "Haben Sie Kerzen? – Ja, dort im Regal liegen ___ . (welch-)",
+   "welche"
+  ],
+  [
+   "gap",
+   "Hier ist mein Teller, und wo ist ___ ? (dein)",
+   "deiner"
+  ],
+  [
+   "listen",
+   "Meine Brille ist weg. Hat sie jemand gesehen?",
+   "Meine Brille ist weg. Hat sie ___ gesehen?",
+   "jemand"
+  ],
+  [
+   "choice",
+   [
+    "Es ist so dunkel. Ich sehe nichts.",
+    "Es ist so dunkel. Ich sehe kein.",
+    "Es ist so dunkel. Ich sehe nirgends."
+   ],
+   "Es ist so dunkel. Ich sehe nichts."
+  ],
+  [
+   "gap",
+   "Alles ___ jetzt nass, weil es in der Nacht geregnet hat. (sein)",
+   "ist"
+  ],
+  [
+   "gap",
+   "Oleh hat jetzt ein ___ Auto. (eigen)",
+   "eigenes"
+  ],
+  [
+   "order",
+   "Das ist das Fahrrad von meinem Mitbewohner"
+  ],
+  [
+   "order",
+   "Wem gehören die Handschuhe auf dem Tisch"
+  ],
+  [
+   "hear",
+   "Liebe Gäste, jemand hat auf der Toilette eine Geldbörse gefunden. Der Besitzer kann sie an der Kasse abholen.",
+   [
+    "an der Kasse",
+    "auf der Toilette",
+    "im Fundbüro"
+   ],
+   "an der Kasse"
+  ],
+  [
+   "gap",
+   "Ich habe gestern im Bus meinen Schirm ___ . (verlieren)",
+   "verloren"
+  ],
+  [
+   "choice",
+   [
+    "Meins ist älter als deins.",
+    "Meins ist mehr alt als deins.",
+    "Meins ist alter als deins."
+   ],
+   "Meins ist älter als deins."
+  ],
+  [
+   "gap",
+   "Der Mann mit dem ___ Motorrad ist ein Freund von mir. (neu)",
+   "neuen"
+  ],
+  [
+   "order",
+   "Ich bin sauer, weil mein Handy verschwunden ist"
+  ],
+  [
+   "rewrite",
+   "Kann ich deinen Fotoapparat haben? → Könnte …",
+   "Könnte ich deinen Fotoapparat haben?"
+  ],
+  [
+   "speak",
+   "Wem gehört der schwarze Rucksack?"
+  ],
+  [
+   "speak",
+   "Das ist nicht mein Schlüssel. Meiner ist kleiner."
+  ]
+ ]
+}

@@ -1,0 +1,1184 @@
+{
+ "id": "a2-24",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Wenn ich krank bin, rufe ich an: Arbeitsalltag",
+ "dialogue": {
+  "titleDe": "Ich muss mich krankmelden",
+  "lines": [
+   [
+    "Frau Sommer",
+    "Sommer, guten Morgen!"
+   ],
+   [
+    "Oleh",
+    "Guten Morgen, Frau Sommer, hier ist Oleh Koval. Ich muss mich leider krankmelden."
+   ],
+   [
+    "Frau Sommer",
+    "Oh, das tut mir leid. Wie lange bleiben Sie zu Hause?"
+   ],
+   [
+    "Oleh",
+    "Das weiß ich noch nicht. Als ich heute aufgestanden bin, hatte ich Fieber. Ich gehe um neun zum Arzt."
+   ],
+   [
+    "Frau Sommer",
+    "Gut. Wenn Sie beim Arzt waren, rufen Sie mich bitte noch einmal an."
+   ],
+   [
+    "Oleh",
+    "Das mache ich. Brauchen Sie eine Krankmeldung?"
+   ],
+   [
+    "Frau Sommer",
+    "Wenn Sie nur heute und morgen krank sind, nicht. Ab dem vierten Tag brauche ich sie."
+   ],
+   [
+    "Oleh",
+    "In Ordnung. Und meine Schicht heute Nachmittag?"
+   ],
+   [
+    "Frau Sommer",
+    "Ich ändere den Dienstplan. Vielleicht kann Marek mit Ihnen tauschen."
+   ],
+   [
+    "Oleh",
+    "Danke! Dann arbeite ich am Samstag für ihn, wenn ich wieder gesund bin."
+   ],
+   [
+    "Frau Sommer",
+    "Das sehen wir später. Gute Besserung, Herr Koval!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "nach dem Arzt",
+     "am vierten Tag",
+     "am Samstag"
+    ],
+    "answer": "nach dem Arzt"
+   },
+   {
+    "options": [
+     "Ja, sofort.",
+     "Ja, ab morgen.",
+     "Nein, noch nicht."
+    ],
+    "answer": "Nein, noch nicht."
+   },
+   {
+    "options": [
+     "Frau Sommer",
+     "Marek",
+     "niemand"
+    ],
+    "answer": "Marek"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich rufe den Chef an,",
+      "wenn",
+      "ich krank",
+      "bin"
+     ],
+     [
+      "Wir machen eine Pause,",
+      "wenn",
+      "das Team fertig",
+      "ist"
+     ],
+     [
+      "Ich stehe um vier auf,",
+      "wenn",
+      "meine Schicht um fünf",
+      "anfängt"
+     ],
+     [
+      "Ich esse in der Cafeteria,",
+      "wenn",
+      "ich lange arbeiten",
+      "muss"
+     ]
+    ],
+    "say": [
+     "Ich rufe den Chef an, wenn ich krank bin.",
+     "Wir machen eine Pause, wenn das Team fertig ist.",
+     "Ich stehe um vier auf, wenn meine Schicht um fünf anfängt.",
+     "Ich esse in der Cafeteria, wenn ich lange arbeiten muss."
+    ]
+   },
+   "examples": [
+    "Ich nehme das Rad, wenn die Sonne scheint.",
+    "Pass auf, wenn du die Maschine anmachst!",
+    "Sag mir bitte Bescheid, wenn du Hilfe brauchst.",
+    "Er ist immer müde, wenn er Nachtschicht hat."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich bleibe zu Hause, wenn ich habe Fieber.",
+      "Ich bleibe zu Hause, wenn ich Fieber habe.",
+      "Ich bleibe zu Hause, wenn habe ich Fieber."
+     ],
+     "answer": "Ich bleibe zu Hause, wenn ich Fieber habe."
+    },
+    {
+     "show": "Ich nehme eine Tasche mit, wenn ich ___ .",
+     "options": [
+      "muss einkaufen",
+      "muss ich einkaufen",
+      "einkaufen muss"
+     ],
+     "answer": "einkaufen muss"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Wenn ich krank bin,",
+      "–",
+      "rufe",
+      "ich den Chef an."
+     ],
+     [
+      "Wenn ich krank bin,",
+      "dann",
+      "rufe",
+      "ich den Chef an."
+     ],
+     [
+      "Wenn der Lkw kommt,",
+      "–",
+      "öffnen",
+      "wir die Halle."
+     ],
+     [
+      "Wenn Sie einen Unfall sehen,",
+      "–",
+      "rufen",
+      "Sie 112 an!"
+     ]
+    ],
+    "say": [
+     "Wenn ich krank bin, rufe ich den Chef an.",
+     "Wenn ich krank bin, dann rufe ich den Chef an.",
+     "Wenn der Lkw kommt, öffnen wir die Halle.",
+     "Wenn Sie einen Unfall sehen, rufen Sie 112 an!"
+    ]
+   },
+   "examples": [
+    "Wenn es regnet, fahren wir mit der Bahn.",
+    "Wenn viele Kollegen krank sind, dann machen wir Überstunden.",
+    "Wenn du Zeit hast, hilf mir bitte kurz.",
+    "Wenn es brennt, nehmen Sie nicht den Aufzug!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wenn ich fertig bin, ich helfe dir.",
+      "Wenn ich fertig bin, helfe dir ich.",
+      "Wenn ich fertig bin, helfe ich dir."
+     ],
+     "answer": "Wenn ich fertig bin, helfe ich dir."
+    },
+    {
+     "show": "Wenn ein Kind Fieber hat, ___ .",
+     "options": [
+      "rufen Sie die Eltern an",
+      "Sie die Eltern anrufen",
+      "anrufen Sie die Eltern"
+     ],
+     "answer": "rufen Sie die Eltern an"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Als ich hier angefangen habe,",
+      "konnte ich wenig Deutsch."
+     ],
+     [
+      "Als ich 18 war,",
+      "wollte ich Musiker werden."
+     ],
+     [
+      "Als die Chefin gekommen ist,",
+      "waren wir schon fertig."
+     ],
+     [
+      "Als meine Tochter klein war,",
+      "habe ich nur am Vormittag gearbeitet."
+     ]
+    ],
+    "say": [
+     "Als ich hier angefangen habe, konnte ich wenig Deutsch.",
+     "Als ich 18 war, wollte ich Musiker werden.",
+     "Als die Chefin gekommen ist, waren wir schon fertig.",
+     "Als meine Tochter klein war, habe ich nur am Vormittag gearbeitet."
+    ]
+   },
+   "examples": [
+    "Als wir in der Firma angekommen sind, war niemand da.",
+    "Ich war sehr nervös, als ich den Vertrag unterschrieben habe.",
+    "Wie alt warst du, als du nach Deutschland gekommen bist?"
+   ],
+   "checks": [
+    {
+     "show": "___ ich 25 war, habe ich in der Ukraine als Fahrer gearbeitet.",
+     "options": [
+      "Wenn",
+      "Als",
+      "Wann"
+     ],
+     "answer": "Als"
+    },
+    {
+     "options": [
+      "Als ich den Brief gelesen habe, war ich froh.",
+      "Als ich habe den Brief gelesen, war ich froh.",
+      "Als ich den Brief gelesen habe, ich war froh."
+     ],
+     "answer": "Als ich den Brief gelesen habe, war ich froh."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "als",
+      "Als ich gestern Nachtschicht hatte, war ich sehr müde."
+     ],
+     [
+      "",
+      "(immer) wenn",
+      "Immer wenn ich Nachtschicht hatte, war ich müde."
+     ],
+     [
+      "",
+      "wenn",
+      "Wenn ich Nachtschicht habe, schlafe ich am Tag."
+     ],
+     [
+      "",
+      "wenn",
+      "Wenn ich morgen fertig bin, rufe ich dich an."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Wenn ich früher Stress hatte, habe ich schlecht geschlafen.",
+    "Als ich als Kellner gearbeitet habe, habe ich viel Deutsch gelernt.",
+    "Wenn der Sommer kommt, fahren wir ans Meer."
+   ],
+   "checks": [
+    {
+     "show": "Immer ___ ich Frühschicht hatte, bin ich um vier aufgestanden.",
+     "options": [
+      "wenn",
+      "als",
+      "wann"
+     ],
+     "answer": "wenn"
+    },
+    {
+     "show": "___ ich den Führerschein bekommen habe, war ich 19.",
+     "options": [
+      "Wenn",
+      "Immer wenn",
+      "Als"
+     ],
+     "answer": "Als"
+    },
+    {
+     "show": "Wenn Oleh in Berlin war, hat er seinen Bruder besucht.",
+     "options": [
+      "Er war nur einmal dort.",
+      "Er war nicht nur einmal dort.",
+      "Er war noch nie dort."
+     ],
+     "answer": "Er war nicht nur einmal dort."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "wann",
+      "",
+      "Wann beginnt die Schicht?"
+     ],
+     [
+      "wenn",
+      "",
+      "Ruf an, wenn du später kommst."
+     ],
+     [
+      "wen",
+      "",
+      "Wen soll ich anrufen?"
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Wann hast du Feierabend?",
+    "Wen fragst du, wenn du ein Problem hast?",
+    "Weißt du, wann das Projekt beginnt?"
+   ],
+   "checks": [
+    {
+     "say": "Wen rufst du an?",
+     "options": [
+      "Wann rufst du an?",
+      "Wenn du anrufst, …",
+      "Wen rufst du an?"
+     ],
+     "answer": "Wen rufst du an?"
+    },
+    {
+     "show": "Können Sie mir sagen, ___ Frau Sommer kommt?",
+     "options": [
+      "wenn",
+      "als",
+      "wann"
+     ],
+     "answer": "wann"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Ich habe diese Woche Frühschicht."
+     ],
+     [
+      "",
+      "Am Freitag habe ich frei."
+     ],
+     [
+      "",
+      "Können wir am Samstag tauschen?"
+     ],
+     [
+      "",
+      "Ich habe diesen Monat acht Überstunden gemacht."
+     ],
+     [
+      "",
+      "Ich möchte vom 2. bis zum 13. August Urlaub nehmen. Geht das?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich tausche am Montag mit meiner Kollegin.",
+    "Wer plant bei Ihnen den Urlaub?",
+    "Am Freitag machen wir um zwei Uhr Feierabend."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Hast du am Samstag Feierabend?",
+      "Kannst du die Schicht mit mir tauschen?",
+      "Kann ich am Samstag Überstunden machen?"
+     ],
+     "answer": "Kannst du die Schicht mit mir tauschen?"
+    },
+    {
+     "say": "Diese Woche habe ich Spätschicht. Ich fange um vierzehn Uhr an und habe um zweiundzwanzig Uhr Feierabend.",
+     "options": [
+      "um 14 Uhr",
+      "um 20 Uhr",
+      "um 22 Uhr"
+     ],
+     "answer": "um 22 Uhr"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "1",
+      "",
+      "Guten Morgen, hier ist Diego Rojas."
+     ],
+     [
+      "2",
+      "",
+      "Ich muss mich leider krankmelden."
+     ],
+     [
+      "3",
+      "",
+      "Ich bleibe heute und morgen zu Hause."
+     ],
+     [
+      "4",
+      "",
+      "Ab wann brauchen Sie die Krankmeldung?"
+     ],
+     [
+      "5",
+      "",
+      "Wenn ich mehr weiß, rufe ich noch einmal an."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Ich bin krank und kann heute leider nicht arbeiten.",
+    "Der Arzt sagt, ich soll bis Freitag im Bett bleiben.",
+    "Haben Sie sich schon krankgemeldet?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "sofort, vor der Schicht",
+      "am Abend, nach dem Arzt",
+      "am vierten Tag"
+     ],
+     "answer": "sofort, vor der Schicht"
+    },
+    {
+     "options": [
+      "Ich muss heute krankmelden.",
+      "Ich muss mir heute krankmelden.",
+      "Ich muss mich heute krankmelden."
+     ],
+     "answer": "Ich muss mich heute krankmelden."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "brutto",
+      "2.800 €",
+      ""
+     ],
+     [
+      "die Steuer",
+      "– 250 €",
+      ""
+     ],
+     [
+      "die Versicherungen",
+      "– 610 €",
+      ""
+     ],
+     [
+      "netto",
+      "1.940 €",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Wie viel verdiene ich pro Stunde?",
+    "Im Arbeitsvertrag stehen 38 Stunden pro Woche.",
+    "Das Gehalt kommt am letzten Werktag im Monat."
+   ],
+   "checks": [
+    {
+     "show": "Gehalt: 2.600 € brutto",
+     "options": [
+      "Auf das Konto kommen 2.600 Euro.",
+      "Auf das Konto kommt weniger Geld.",
+      "Auf das Konto kommt mehr Geld."
+     ],
+     "answer": "Auf das Konto kommt weniger Geld."
+    },
+    {
+     "show": "Ich verdiene 16 Euro ___ Stunde.",
+     "options": [
+      "pro",
+      "für",
+      "von"
+     ],
+     "answer": "pro"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "mail",
+   "titleDe": "Dienstplan für Mai",
+   "de": "Liebe Kolleginnen und Kollegen,\nder Dienstplan für Mai ist fertig. Er hängt in der Cafeteria. Bitte prüfen Sie Ihre Schichten bis Freitag. Wenn Sie etwas ändern möchten, schreiben Sie mir eine E-Mail. Wenn Sie mit einem Kollegen tauschen, brauche ich von Ihnen und von dem Kollegen eine Nachricht.\nDer 6. Mai ist ein Feiertag. An diesem Tag liefern wir nicht. Deshalb gibt es am Samstag, dem 8. Mai, eine Schicht von 6 bis 14 Uhr. Wer kann da arbeiten? Für diese Schicht bekommen Sie einen Tag frei.\nViele Grüße\nPetra Sommer",
+   "checks": [
+    {
+     "options": [
+      "Oleh ruft Frau Sommer an.",
+      "Beide schreiben Frau Sommer.",
+      "Sie ändern den Plan in der Cafeteria."
+     ],
+     "answer": "Beide schreiben Frau Sommer."
+    },
+    {
+     "options": [
+      "Die Firma liefert nicht.",
+      "Die Schicht beginnt um sechs.",
+      "Alle machen Überstunden."
+     ],
+     "answer": "Die Firma liefert nicht."
+    },
+    {
+     "options": [
+      "mehr Lohn",
+      "einen Tag frei",
+      "ein Essen in der Cafeteria"
+     ],
+     "answer": "einen Tag frei"
+    }
+   ]
+  },
+  {
+   "kind": "sign",
+   "titleDe": "Sicherheit in der Halle",
+   "de": "SICHERHEIT IN DER HALLE\n1. Tragen Sie immer Arbeitsschuhe.\n2. Machen Sie die Maschine aus, wenn Sie sie putzen.\n3. Wenn eine Maschine nicht funktioniert, rufen Sie den Techniker: Telefon 214. Reparieren ist verboten!\n4. Essen und trinken Sie nur in der Cafeteria.\n5. Passen Sie auf, wenn ein Lkw in die Halle fährt.\n6. Wenn ein Unfall passiert ist, sagen Sie sofort im Büro Bescheid.\n7. Wenn es brennt, gehen Sie schnell nach draußen und rufen Sie 112 an.",
+   "checks": [
+    {
+     "show": "Die Maschine muss aus sein, wenn man sie putzt.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    },
+    {
+     "show": "Wenn eine Maschine kaputt ist, repariert man sie schnell.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "show": "In der Halle darf man Kaffee trinken.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  },
+  {
+   "kind": "form",
+   "titleDe": "Lohnabrechnung März",
+   "de": "Mitarbeiter: Marek Nowak\nStunden: 165\nÜberstunden: 5\nLohn: 2.420,00 €\nÜberstunden: 80,00 €\nBrutto: 2.500,00 €\nSteuer: 180,00 €\nVersicherungen: 540,00 €\nNetto: 1.780,00 €\nDas Geld kommt am 31. März auf Ihr Konto.",
+   "checks": [
+    {
+     "options": [
+      "2.420 Euro",
+      "2.500 Euro",
+      "1.780 Euro"
+     ],
+     "answer": "1.780 Euro"
+    },
+    {
+     "options": [
+      "16 Euro",
+      "80 Euro",
+      "5 Euro"
+     ],
+     "answer": "16 Euro"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Wenn ich krank bin, ich rufe den Chef an.",
+   "Wenn ich krank bin, rufe ich den Chef an."
+  ],
+  [
+   "Ich komme später, wenn der Bus hat Verspätung.",
+   "Ich komme später, wenn der Bus Verspätung hat."
+  ],
+  [
+   "Wenn ich 20 war, habe ich geheiratet.",
+   "Als ich 20 war, habe ich geheiratet."
+  ],
+  [
+   "Immer als ich Nachtschicht hatte, war ich müde.",
+   "Immer wenn ich Nachtschicht hatte, war ich müde."
+  ],
+  [
+   "Weißt du, wenn die Schicht beginnt?",
+   "Weißt du, wann die Schicht beginnt?"
+  ],
+  [
+   "Ich arbeite als ein Fahrer.",
+   "Ich arbeite als Fahrer."
+  ],
+  [
+   "Ich habe gestern krankgemeldet.",
+   "Ich habe mich gestern krankgemeldet."
+  ]
+ ],
+ "cloze": {
+  "text": "Guten Morgen, Frau Sommer,\nich muss {0} heute leider krankmelden. {1} ich gestern Abend nach Hause gekommen bin, hatte ich schon Kopfschmerzen. Heute habe ich auch Fieber. {2} ich Fieber habe, darf ich nicht fahren. Ich gehe um neun Uhr zum Arzt. Wenn ich mehr weiß, {3} Sie an. Können Sie den Dienstplan bitte {4}? Vielleicht kann Marek meine {5} nehmen.\nViele Grüße\nOleh Koval",
+  "gaps": [
+   [
+    [
+     "mir",
+     "mich",
+     "sich"
+    ],
+    "mich"
+   ],
+   [
+    [
+     "Wenn",
+     "Wann",
+     "Als"
+    ],
+    "Als"
+   ],
+   [
+    [
+     "Wenn",
+     "Als",
+     "Wann"
+    ],
+    "Wenn"
+   ],
+   [
+    [
+     "ich rufe",
+     "ich anrufe",
+     "rufe ich"
+    ],
+    "rufe ich"
+   ],
+   [
+    [
+     "ändern",
+     "tauschen",
+     "geändert"
+    ],
+    "ändern"
+   ],
+   [
+    [
+     "Steuer",
+     "Schicht",
+     "Cafeteria"
+    ],
+    "Schicht"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 40,
+  "starts": [
+   [
+    "Wenn ich krank bin, …",
+    "Wenn ich krank bin, bleibe ich im Bett und trinke viel Tee."
+   ],
+   [
+    "Als ich nach Deutschland gekommen bin, …",
+    "Als ich nach Deutschland gekommen bin, konnte ich kein Deutsch."
+   ],
+   [
+    "Immer wenn ich als Kind krank war, …",
+    "Immer wenn ich als Kind krank war, hat meine Oma Tee gekocht."
+   ],
+   [
+    "Wenn ich Feierabend habe, …",
+    "Wenn ich Feierabend habe, gehe ich einkaufen und koche."
+   ],
+   [
+    "Du möchtest im August Urlaub nehmen. Was sagst du im Büro?",
+    "Ich möchte vom 9. bis zum 20. August Urlaub nehmen. Geht das?"
+   ]
+  ],
+  "model": "Guten Tag, Frau Sommer,\nam Samstag habe ich Frühschicht, aber ich kann leider nicht arbeiten, weil meine Eltern kommen. Kann ich mit Marek tauschen? Wenn er am Samstag arbeitet, nehme ich seine Schicht am Montag.\nViele Grüße\nOleh Koval"
+ },
+ "words": [
+  [
+   "wenn",
+   "expression",
+   "Ruf mich an, wenn du Zeit hast.",
+   "",
+   ""
+  ],
+  [
+   "als",
+   "expression",
+   "Als ich klein war, hatten wir einen Hund.",
+   "",
+   ""
+  ],
+  [
+   "der Betrieb",
+   "noun",
+   "In unserem Betrieb arbeiten 60 Personen.",
+   "die Betriebe",
+   ""
+  ],
+  [
+   "der Mitarbeiter",
+   "noun",
+   "Die Firma sucht drei Mitarbeiter.",
+   "die Mitarbeiter",
+   "die Mitarbeiterin"
+  ],
+  [
+   "der Angestellte",
+   "noun",
+   "Die Angestellten im Büro arbeiten bis 17 Uhr.",
+   "die Angestellten",
+   "ein Angestellter, die Angestellte"
+  ],
+  [
+   "das Team",
+   "noun",
+   "Unser Team ist klein, aber gut.",
+   "die Teams",
+   ""
+  ],
+  [
+   "der Arbeitstag",
+   "noun",
+   "Mein Arbeitstag hat acht Stunden.",
+   "die Arbeitstage",
+   ""
+  ],
+  [
+   "der Werktag",
+   "noun",
+   "Der Brief kommt in drei Werktagen.",
+   "die Werktage",
+   ""
+  ],
+  [
+   "die Schicht",
+   "noun",
+   "Meine Schicht beginnt um sechs.",
+   "die Schichten",
+   ""
+  ],
+  [
+   "der Dienstplan",
+   "noun",
+   "Auf dem Dienstplan steht mein Name.",
+   "die Dienstpläne",
+   ""
+  ],
+  [
+   "die Überstunde",
+   "noun",
+   "Letzte Woche hatte ich viele Überstunden.",
+   "die Überstunden",
+   ""
+  ],
+  [
+   "der Feierabend",
+   "noun",
+   "Um 17 Uhr habe ich Feierabend.",
+   "die Feierabende",
+   ""
+  ],
+  [
+   "tauschen",
+   "verb",
+   "Jonas tauscht die Schicht mit Amina.",
+   "",
+   "hat getauscht, mit + Dativ"
+  ],
+  [
+   "ändern",
+   "verb",
+   "Die Chefin ändert den Plan sehr oft.",
+   "",
+   "hat geändert"
+  ],
+  [
+   "sich krankmelden",
+   "verb",
+   "Amina hat sich heute krankgemeldet.",
+   "",
+   "meldet sich krank, hat sich krankgemeldet"
+  ],
+  [
+   "der Arbeitsvertrag",
+   "noun",
+   "Ich habe den Arbeitsvertrag gestern unterschrieben.",
+   "die Arbeitsverträge",
+   ""
+  ],
+  [
+   "der Lohn",
+   "noun",
+   "Wann bekommen wir den Lohn?",
+   "die Löhne",
+   ""
+  ],
+  [
+   "das Gehalt",
+   "noun",
+   "Das Gehalt ist nicht sehr hoch.",
+   "die Gehälter",
+   ""
+  ],
+  [
+   "brutto",
+   "adverb",
+   "Sie verdient 3.000 Euro brutto.",
+   "",
+   ""
+  ],
+  [
+   "netto",
+   "adverb",
+   "Wie viel ist das netto?",
+   "",
+   ""
+  ],
+  [
+   "die Steuer",
+   "noun",
+   "Wie hoch ist die Steuer?",
+   "die Steuern",
+   ""
+  ],
+  [
+   "pro",
+   "expression",
+   "Ich arbeite 30 Stunden pro Woche.",
+   "",
+   ""
+  ],
+  [
+   "das Projekt",
+   "noun",
+   "Das Projekt dauert drei Monate.",
+   "die Projekte",
+   ""
+  ],
+  [
+   "das Produkt",
+   "noun",
+   "Das Produkt kostet 20 Euro.",
+   "die Produkte",
+   ""
+  ],
+  [
+   "herstellen",
+   "verb",
+   "Der Betrieb stellt Möbel her.",
+   "",
+   "stellt her, hat hergestellt"
+  ],
+  [
+   "liefern",
+   "verb",
+   "Wir liefern den Schrank am Montag.",
+   "",
+   "hat geliefert"
+  ],
+  [
+   "organisieren",
+   "verb",
+   "Wer organisiert die Feier im Betrieb?",
+   "",
+   "hat organisiert"
+  ],
+  [
+   "planen",
+   "verb",
+   "Wir planen die Arbeit für nächste Woche.",
+   "",
+   "hat geplant"
+  ],
+  [
+   "aufpassen",
+   "verb",
+   "Pass auf, da kommt ein Auto!",
+   "",
+   "passt auf, hat aufgepasst"
+  ],
+  [
+   "gefährlich",
+   "adjective",
+   "Diese Maschine ist gefährlich.",
+   "",
+   ""
+  ],
+  [
+   "weitermachen",
+   "verb",
+   "Nach der Pause machen wir weiter.",
+   "",
+   "macht weiter, hat weitergemacht"
+  ],
+  [
+   "die Cafeteria",
+   "noun",
+   "Um zwölf essen wir in der Cafeteria.",
+   "die Cafeterias",
+   ""
+  ]
+ ],
+ "also": {
+  "13": [
+   "Wenn ich Zeit habe, dann helfe ich dir."
+  ],
+  "14": [
+   "Als ich dreißig war, bin ich nach Bonn umgezogen.",
+   "Als ich 30 Jahre alt war, bin ich nach Bonn umgezogen.",
+   "Als ich nach Bonn umgezogen bin, war ich 30.",
+   "Als ich nach Bonn umgezogen bin, war ich dreißig."
+  ],
+  "15": [
+   "Ruf mich an, bitte, wenn du Feierabend hast!"
+  ],
+  "26": [
+   "waren"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Wen möchten Sie sprechen?",
+   [
+    "Wen",
+    "Wann",
+    "Wenn"
+   ],
+   "Wen"
+  ],
+  [
+   "hear",
+   "Immer wenn ich in Hamburg war, hat es geregnet.",
+   [
+    "nur einmal",
+    "nicht nur einmal",
+    "noch nie"
+   ],
+   "nicht nur einmal"
+  ],
+  [
+   "choice",
+   [
+    "Ich bin froh, wenn hast du Zeit.",
+    "Ich bin froh, wenn du Zeit hast.",
+    "Ich bin froh, wenn du hast Zeit."
+   ],
+   "Ich bin froh, wenn du Zeit hast."
+  ],
+  [
+   "choice",
+   [
+    "Wenn du müde bist, mach eine Pause!",
+    "Wenn du bist müde, mach eine Pause!",
+    "Wenn du müde bist, eine Pause mach!"
+   ],
+   "Wenn du müde bist, mach eine Pause!"
+  ],
+  [
+   "match",
+   [
+    [
+     "Wenn ich krank bin,",
+     "rufe ich in der Firma an."
+    ],
+    [
+     "Wenn du Hunger hast,",
+     "geh doch in die Cafeteria!"
+    ],
+    [
+     "Als ich sechs war,",
+     "bin ich in die Schule gekommen."
+    ],
+    [
+     "Wenn es brennt,",
+     "nehmen Sie bitte die Treppe!"
+    ]
+   ]
+  ],
+  [
+   "match",
+   [
+    [
+     "der Dienstplan",
+     "Wer arbeitet wann?"
+    ],
+    [
+     "der Lohn",
+     "Wie viel Geld bekomme ich?"
+    ],
+    [
+     "die Cafeteria",
+     "Wo kann ich etwas essen?"
+    ],
+    [
+     "der Feierabend",
+     "Wann ist die Arbeit zu Ende?"
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "___ ich das Büro endlich gefunden habe, war es schon zehn Uhr.",
+   "Als"
+  ],
+  [
+   "gap",
+   "Mein Vater hat mir immer geholfen, ___ ich ein Problem hatte.",
+   "wenn"
+  ],
+  [
+   "gap",
+   "Können Sie mir sagen, ___ der Betrieb morgen schließt?",
+   "wann"
+  ],
+  [
+   "gap",
+   "___ ich nächste Woche in Köln bin, besuche ich dich.",
+   "Wenn"
+  ],
+  [
+   "gap",
+   "Ruf mich bitte an, wenn du am Bahnhof ___ . (ankommen)",
+   "ankommst"
+  ],
+  [
+   "gap",
+   "Wenn ein Kollege krank ist, ___ man länger arbeiten. (müssen)",
+   "muss"
+  ],
+  [
+   "rewrite",
+   "Ich habe Zeit. Ich helfe dir. → Wenn …",
+   "Wenn ich Zeit habe, helfe ich dir."
+  ],
+  [
+   "rewrite",
+   "Ich war 30. Da bin ich nach Bonn umgezogen. → Als …",
+   "Als ich 30 war, bin ich nach Bonn umgezogen."
+  ],
+  [
+   "rewrite",
+   "Wenn du Feierabend hast, ruf mich bitte an! → Ruf …",
+   "Ruf mich bitte an, wenn du Feierabend hast!"
+  ],
+  [
+   "order",
+   "Wenn der Chef kommt, fangen wir an"
+  ],
+  [
+   "order",
+   "Als ich angekommen bin, war niemand da"
+  ],
+  [
+   "listen",
+   "Kannst du am Sonntag mit mir tauschen?",
+   "Kannst du am Sonntag mit mir ___ ?",
+   "tauschen"
+  ],
+  [
+   "listen",
+   "Ich möchte mich für heute krankmelden.",
+   "Ich möchte mich für heute ___ .",
+   "krankmelden"
+  ],
+  [
+   "hear",
+   "Guten Tag, Herr Koval, hier ist Petra Sommer. Am Dienstag brauchen wir Sie schon um halb sechs, nicht um sieben. Wenn das nicht geht, rufen Sie mich bitte heute noch an.",
+   [
+    "5:30",
+    "6:30",
+    "7:00"
+   ],
+   "5:30"
+  ],
+  [
+   "choice",
+   [
+    "Meine Schwester arbeitet wie Ärztin.",
+    "Meine Schwester arbeitet als eine Ärztin.",
+    "Meine Schwester arbeitet als Ärztin."
+   ],
+   "Meine Schwester arbeitet als Ärztin."
+  ],
+  [
+   "gap",
+   "Von 2.300 Euro ___ bleiben mir 1.650 Euro netto.",
+   "brutto"
+  ],
+  [
+   "choice",
+   [
+    "Pass auf!",
+    "Mach weiter!",
+    "Beeil dich!"
+   ],
+   "Pass auf!"
+  ],
+  [
+   "speak",
+   "Guten Morgen, ich bin krank und kann heute nicht kommen."
+  ],
+  [
+   "speak",
+   "Wenn ich Frühschicht habe, stehe ich um vier Uhr auf."
+  ],
+  [
+   "gap",
+   "Als wir nach Hause gekommen ___ , war das Licht an. (sein)",
+   "sind"
+  ],
+  [
+   "gap",
+   "Am Montag tausche ich mit ___ Kollegin. (mein)",
+   "meiner"
+  ],
+  [
+   "gap",
+   "Wir haben nur noch zehn Minuten. Wir müssen ___ beeilen. (sich)",
+   "uns"
+  ],
+  [
+   "rewrite",
+   "Wann beginnt die Schicht? → Wissen Sie, …",
+   "Wissen Sie, wann die Schicht beginnt?"
+  ],
+  [
+   "choice",
+   [
+    "Ich glaube, dass die Kollegin ist krank.",
+    "Ich glaube, dass die Kollegin krank ist.",
+    "Ich glaube, wenn die Kollegin krank ist."
+   ],
+   "Ich glaube, dass die Kollegin krank ist."
+  ],
+  [
+   "order",
+   "Ich konnte nicht arbeiten, weil ich Fieber hatte"
+  ]
+ ]
+}

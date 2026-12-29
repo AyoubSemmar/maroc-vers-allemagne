@@ -1,0 +1,1139 @@
+{
+ "id": "a2-09",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Unterwegs: Tickets, Verspätung, Wegbeschreibung",
+ "dialogue": {
+  "titleDe": "Einmal nach Hamburg, bitte!",
+  "lines": [
+   [
+    "Diego",
+    "Guten Tag! Einmal nach Hamburg, bitte. Hin und zurück."
+   ],
+   [
+    "Mitarbeiterin",
+    "Wann möchten Sie fahren?"
+   ],
+   [
+    "Diego",
+    "Am Freitag gegen neun. Und am Sonntagabend zurück."
+   ],
+   [
+    "Mitarbeiterin",
+    "Es gibt einen ICE um 9.10 Uhr. Da müssen Sie nicht umsteigen.",
+    "Es gibt einen ICE um neun Uhr zehn. Da müssen Sie nicht umsteigen."
+   ],
+   [
+    "Diego",
+    "Sehr gut. Was kostet das?"
+   ],
+   [
+    "Mitarbeiterin",
+    "In der zweiten Klasse 89 Euro. Möchten Sie einen Platz reservieren?"
+   ],
+   [
+    "Diego",
+    "Ja, bitte. Einen Platz am Fenster."
+   ],
+   [
+    "Mitarbeiterin",
+    "Dann macht das 99 Euro."
+   ],
+   [
+    "Diego",
+    "Und von welchem Gleis fährt der Zug?"
+   ],
+   [
+    "Mitarbeiterin",
+    "Von Gleis 5. Hier ist Ihre Fahrkarte. Gute Reise!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "am Freitag",
+     "am Sonntagmorgen",
+     "am Sonntagabend"
+    ],
+    "answer": "am Sonntagabend"
+   },
+   {
+    "options": [
+     "Er fährt direkt nach Hamburg.",
+     "Er hat Verspätung.",
+     "Diego muss einmal umsteigen."
+    ],
+    "answer": "Er fährt direkt nach Hamburg."
+   },
+   {
+    "options": [
+     "89 Euro",
+     "99 Euro",
+     "95 Euro"
+    ],
+    "answer": "99 Euro"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Wohin möchten Sie fahren?",
+      "Einmal nach Hamburg, bitte."
+     ],
+     [
+      "Einfach oder hin und zurück?",
+      "Hin und zurück, bitte."
+     ],
+     [
+      "Erste oder zweite Klasse?",
+      "Zweite Klasse, bitte."
+     ],
+     [
+      "Möchten Sie einen Platz reservieren?",
+      "Ja, bitte. Einen Platz am Gang."
+     ],
+     [
+      "Wie möchten Sie bezahlen?",
+      "Mit Karte, bitte."
+     ]
+    ],
+    "say": [
+     "Wohin möchten Sie fahren? Einmal nach Hamburg, bitte.",
+     "Einfach oder hin und zurück? Hin und zurück, bitte.",
+     "Erste oder zweite Klasse? Zweite Klasse, bitte.",
+     "Möchten Sie einen Platz reservieren? Ja, bitte. Einen Platz am Gang.",
+     "Wie möchten Sie bezahlen? Mit Karte, bitte."
+    ]
+   },
+   "examples": [
+    "Zweimal nach Bonn, bitte. Nur die Hinfahrt.",
+    "Ich hätte gern einen Platz am Fenster.",
+    "Ist die Monatskarte auch im Bus gültig?",
+    "Muss ich umsteigen?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "eine Tageskarte",
+      "nur die Hinfahrt",
+      "eine Fahrkarte hin und zurück"
+     ],
+     "answer": "eine Fahrkarte hin und zurück"
+    },
+    {
+     "options": [
+      "Nach Dresden, bitte.",
+      "Zweite, bitte.",
+      "Ja, am Fenster."
+     ],
+     "say": "Fahren Sie erste oder zweite Klasse?",
+     "answer": "Zweite, bitte."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Der ICE 512 nach München, Abfahrt 10.14 Uhr, hat heute etwa 20 Minuten Verspätung.",
+      ""
+     ],
+     [
+      "Der Regionalzug nach Trier fällt heute aus.",
+      ""
+     ],
+     [
+      "Grund dafür ist eine Störung.",
+      ""
+     ],
+     [
+      "Der Zug fährt heute von Gleis 8.",
+      ""
+     ],
+     [
+      "Bitte nehmen Sie den nächsten Zug um 10.45 Uhr.",
+      ""
+     ]
+    ],
+    "say": [
+     "Der ICE fünfhundertzwölf nach München, Abfahrt zehn Uhr vierzehn, hat heute etwa zwanzig Minuten Verspätung.",
+     "Der Regionalzug nach Trier fällt heute aus.",
+     "Grund dafür ist eine Störung.",
+     "Der Zug fährt heute von Gleis acht.",
+     "Bitte nehmen Sie den nächsten Zug um zehn Uhr fünfundvierzig."
+    ]
+   },
+   "examples": [
+    "Der Zug nach Bonn fällt heute aus.",
+    "Wegen einer Störung hat die S-Bahn Verspätung.",
+    "Ich habe den Anschluss verpasst.",
+    "Fährt dieser Zug in Richtung Hauptbahnhof?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich warte zwanzig Minuten auf Gleis 2.",
+      "Ich gehe zu Gleis 12.",
+      "Ich gehe zu Gleis 2."
+     ],
+     "say": "Achtung an Gleis 2! Der Regionalzug nach Trier, Abfahrt 16.20 Uhr, fährt heute von Gleis 12.",
+     "answer": "Ich gehe zu Gleis 12."
+    },
+    {
+     "options": [
+      "Der Zug kommt fünf Minuten später.",
+      "Der Zug fährt heute nicht.",
+      "Hier muss man aussteigen."
+     ],
+     "answer": "Der Zug fährt heute nicht."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "nach",
+      "nach Wien, nach Spanien",
+      "in Wien, in Spanien"
+     ],
+     [
+      "in",
+      "in die Schweiz, ins Hotel",
+      "in der Schweiz, im Hotel"
+     ],
+     [
+      "an",
+      "ans Meer, an den See",
+      "am Meer, am See"
+     ],
+     [
+      "auf",
+      "auf die Insel, auf den Markt",
+      "auf der Insel, auf dem Markt"
+     ],
+     [
+      "zu",
+      "zum Arzt, zum Bahnhof",
+      "beim Arzt, am Bahnhof"
+     ]
+    ],
+    "say": [
+     "nach Wien, nach Spanien. in Wien, in Spanien",
+     "in die Schweiz, ins Hotel. in der Schweiz, im Hotel",
+     "ans Meer, an den See. am Meer, am See",
+     "auf die Insel, auf den Markt. auf der Insel, auf dem Markt",
+     "zum Arzt, zum Bahnhof. beim Arzt, am Bahnhof"
+    ]
+   },
+   "examples": [
+    "Im Juli fliegen wir nach Marokko.",
+    "Diego fährt mit Freunden an die See.",
+    "Touristen fahren gern auf diese Insel.",
+    "Kommst du mit in die Bibliothek?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wir reisen zu Italien.",
+      "Wir reisen nach Italien.",
+      "Wir reisen auf Italien."
+     ],
+     "show": "Wohin fahrt ihr im Sommer?",
+     "answer": "Wir reisen nach Italien."
+    },
+    {
+     "options": [
+      "ans",
+      "ins",
+      "nach"
+     ],
+     "show": "Am Wochenende fahren wir ___ Meer und wohnen in einem kleinen Hotel.",
+     "answer": "ans"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "bis zu",
+      "Gehen Sie bis zur Kreuzung."
+     ],
+     [
+      "über",
+      "Gehen Sie über die Brücke."
+     ],
+     [
+      "durch",
+      "Gehen Sie durch den Park."
+     ],
+     [
+      "an … vorbei",
+      "Gehen Sie an der Kirche vorbei."
+     ],
+     [
+      "… entlang",
+      "Gehen Sie die Straße entlang."
+     ],
+     [
+      "um",
+      "Gehen Sie um die Ecke."
+     ],
+     [
+      "abbiegen",
+      "Biegen Sie links ab."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Gehen Sie über den Marktplatz und dann die Bahnhofstraße entlang.",
+    "Biegen Sie an der zweiten Kreuzung rechts ab.",
+    "Du gehst an der Bäckerei vorbei, dann bist du da.",
+    "Die Apotheke ist gleich um die Ecke."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Gehen Sie vorbei an die Post.",
+      "Gehen Sie an die Post vorbei.",
+      "Gehen Sie an der Post vorbei."
+     ],
+     "answer": "Gehen Sie an der Post vorbei."
+    },
+    {
+     "options": [
+      "nach der Brücke",
+      "an der Ampel",
+      "vor der Kirche"
+     ],
+     "say": "An der Ampel gehen Sie geradeaus. Dann gehen Sie über die Brücke und sofort links. Gehen Sie an der Kirche vorbei. Dort ist das Rathaus.",
+     "answer": "nach der Brücke"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "heraus",
+      "raus",
+      "Komm raus, die Sonne scheint!"
+     ],
+     [
+      "herein",
+      "rein",
+      "Komm rein, es ist kalt!"
+     ],
+     [
+      "herauf",
+      "rauf",
+      "Komm rauf, ich bin im dritten Stock."
+     ],
+     [
+      "herunter",
+      "runter",
+      "Komm runter, das Taxi ist da!"
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Das Konzert ist im Stadtpark. Gehst du auch hin?",
+    "Frau Berger ist im Büro. Gehen Sie bitte rein.",
+    "Das Wetter ist schön. Wollen wir rausgehen?",
+    "Der Aufzug ist kaputt. Wir müssen zu Fuß rauf."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Gehen Sie bitte raus!",
+      "Kommen Sie bitte herein!",
+      "Kommen Sie bitte hin!"
+     ],
+     "answer": "Kommen Sie bitte herein!"
+    },
+    {
+     "options": [
+      "her",
+      "rein",
+      "hin"
+     ],
+     "show": "Am Samstag feiert Amina. Leider kann ich nicht ___gehen.",
+     "answer": "hin"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Zug",
+      "welcher Zug",
+      "welchen Zug",
+      "mit welchem Zug"
+     ],
+     [
+      "das Taxi",
+      "welches Taxi",
+      "welches Taxi",
+      "mit welchem Taxi"
+     ],
+     [
+      "die Linie",
+      "welche Linie",
+      "welche Linie",
+      "mit welcher Linie"
+     ],
+     [
+      "die Züge",
+      "welche Züge",
+      "welche Züge",
+      "mit welchen Zügen"
+     ]
+    ],
+    "say": [
+     "welcher Zug, welchen Zug, mit welchem Zug",
+     "welches Taxi, mit welchem Taxi",
+     "welche Linie, mit welcher Linie",
+     "welche Züge, mit welchen Zügen"
+    ]
+   },
+   "examples": [
+    "Von welchem Gleis fährt der ICE nach Berlin?",
+    "Welchen Bus müssen wir nehmen?",
+    "In welcher Straße wohnst du?",
+    "Mit welcher Linie fahren Sie zur Arbeit?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "welche",
+      "welchem",
+      "welcher"
+     ],
+     "show": "In ___ Stadt arbeitet dein Bruder?",
+     "answer": "welcher"
+    },
+    {
+     "options": [
+      "Mit welchem Bus kommst du?",
+      "Welchem Bus kommst du mit?",
+      "Mit welchen Bus kommst du?"
+     ],
+     "answer": "Mit welchem Bus kommst du?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ich",
+      "werde",
+      "Ich werde dich anrufen."
+     ],
+     [
+      "du",
+      "wirst",
+      "Du wirst das schaffen!"
+     ],
+     [
+      "er, sie, es",
+      "wird",
+      "Der Zug wird bald kommen."
+     ],
+     [
+      "wir",
+      "werden",
+      "Wir werden das prüfen."
+     ],
+     [
+      "ihr",
+      "werdet",
+      "Ihr werdet den Weg finden."
+     ],
+     [
+      "sie, Sie",
+      "werden",
+      "Sie werden gleich Hilfe bekommen."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Ich werde dir vom Bahnhof eine Nachricht schreiben.",
+    "Wirst du am Montag wieder arbeiten?",
+    "In zwei Stunden sind wir in Hamburg.",
+    "Der Zug wird Köln um 18.40 Uhr erreichen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "werdet",
+      "wird",
+      "werde"
+     ],
+     "show": "Der neue Kurs ___ im September beginnen.",
+     "answer": "wird"
+    },
+    {
+     "options": [
+      "Morgen ich besuche meine Eltern.",
+      "Morgen habe ich meine Eltern besucht.",
+      "Morgen besuche ich meine Eltern."
+     ],
+     "answer": "Morgen besuche ich meine Eltern."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Stau",
+      "Fünf Kilometer Stau auf der A3."
+     ],
+     [
+      "die Baustelle",
+      "Baustelle zwischen Köln und Bonn."
+     ],
+     [
+      "die Umleitung",
+      "Bitte nehmen Sie die Umleitung über Siegburg."
+     ],
+     [
+      "der Unfall",
+      "Nach einem Unfall ist die Straße zu."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Auf der A3 gibt es wegen einer Baustelle einen Stau.",
+    "Die Umleitung geht durch die Innenstadt.",
+    "Es geht nur langsam vorwärts.",
+    "Am Freitagnachmittag ist immer viel Verkehr."
+   ],
+   "checks": [
+    {
+     "options": [
+      "3 Kilometer",
+      "8 Kilometer",
+      "18 Kilometer"
+     ],
+     "say": "Und nun der Verkehr. Auf der A3 zwischen Köln und Bonn gibt es nach einem Unfall acht Kilometer Stau.",
+     "answer": "8 Kilometer"
+    },
+    {
+     "options": [
+      "Hier kann man parken.",
+      "Hier darf man schneller fahren.",
+      "Der normale Weg ist zu, man muss anders fahren."
+     ],
+     "answer": "Der normale Weg ist zu, man muss anders fahren."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "sign",
+   "titleDe": "Baustelle am Marktplatz: Linie 5 fährt anders",
+   "de": "Liebe Fahrgäste,\nvom 4. bis zum 22. Oktober wird am Marktplatz gebaut. In dieser Zeit fährt die Straßenbahn (Linie 5) nur bis zum Hauptbahnhof. Zwischen Hauptbahnhof und Krankenhaus fahren Busse. Die Busse halten direkt vor der Post. Von Montag bis Freitag fahren sie sechsmal pro Stunde, am Wochenende nur zweimal. Die Fahrt zum Krankenhaus dauert ungefähr 15 Minuten länger. Ihre Fahrkarten sind auch in den Bussen gültig.\nInformationen bekommen Sie am Schalter im Hauptbahnhof.",
+   "checks": [
+    {
+     "options": [
+      "die Straßenbahn",
+      "den Bus",
+      "die S-Bahn"
+     ],
+     "answer": "den Bus"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Für den Bus muss man eine neue Fahrkarte kaufen.",
+     "answer": "Falsch"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Am Montag fahren mehr Busse als am Samstag.",
+     "answer": "Richtig"
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "So findest du mich",
+   "de": "Hallo Diego,\nschön, dass du mich am Samstag besuchst! Nimm am Hauptbahnhof die U-Bahn, Linie 3, in Richtung Zoo. An der Haltestelle Stadtpark steigst du aus. Dann gehst du durch den Park und über eine kleine Brücke. Nach der Brücke biegst du links ab. Du gehst an einer Kirche vorbei und nimmst die erste Straße rechts. Das ist die Gartenstraße. Ich wohne in Nummer 8, direkt neben einer Bäckerei.\nWenn du den Weg nicht findest, ruf mich an. Dann komme ich raus und hole dich ab.\nBis Samstag!\nJonas",
+   "checks": [
+    {
+     "options": [
+      "am Zoo",
+      "am Hauptbahnhof",
+      "am Stadtpark"
+     ],
+     "answer": "am Stadtpark"
+    },
+    {
+     "options": [
+      "Er geht geradeaus durch den Park.",
+      "Er biegt links ab.",
+      "Er nimmt die erste Straße rechts."
+     ],
+     "answer": "Er biegt links ab."
+    },
+    {
+     "options": [
+      "neben einer Bäckerei",
+      "neben einer Kirche",
+      "am Zoo"
+     ],
+     "answer": "neben einer Bäckerei"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich fahre zu Berlin.",
+   "Ich fahre nach Berlin."
+  ],
+  [
+   "Wir fahren nach die Schweiz.",
+   "Wir fahren in die Schweiz."
+  ],
+  [
+   "Gehen Sie an die Kirche vorbei.",
+   "Gehen Sie an der Kirche vorbei."
+  ],
+  [
+   "Gehen Sie entlang die Straße.",
+   "Gehen Sie die Straße entlang."
+  ],
+  [
+   "Mit welchen Zug kommst du?",
+   "Mit welchem Zug kommst du?"
+  ],
+  [
+   "Der Zug ausfällt heute.",
+   "Der Zug fällt heute aus."
+  ],
+  [
+   "Ich werde dich morgen anzurufen.",
+   "Ich werde dich morgen anrufen."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo Arjun,\nich stehe noch {0} Bahnsteig in Bonn. Mein Zug {1} heute aus. Der Grund ist eine Störung. Der nächste Zug fährt erst um 18.20 Uhr und {2} auch zehn Minuten Verspätung. In Köln muss ich dann noch {3}. Ich {4} dich anrufen, wenn ich im Zug sitze. Kannst du mich mit dem Auto {5} Hauptbahnhof abholen?\nBis später!\nPriya",
+  "gaps": [
+   [
+    [
+     "im",
+     "am",
+     "zum"
+    ],
+    "am"
+   ],
+   [
+    [
+     "fällt",
+     "hat",
+     "fährt"
+    ],
+    "fällt"
+   ],
+   [
+    [
+     "ist",
+     "gibt",
+     "hat"
+    ],
+    "hat"
+   ],
+   [
+    [
+     "umgestiegen",
+     "umsteigen",
+     "steige um"
+    ],
+    "umsteigen"
+   ],
+   [
+    [
+     "werde",
+     "werden",
+     "wird"
+    ],
+    "werde"
+   ],
+   [
+    [
+     "nach",
+     "zum",
+     "vom"
+    ],
+    "vom"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 40,
+  "starts": [
+   [
+    "Am Schalter: „Berlin – Freitag – hin und zurück“",
+    "Guten Tag! Einmal nach Berlin am Freitag, bitte. Hin und zurück."
+   ],
+   [
+    "Auf der Straße: „Post?“",
+    "Entschuldigung, wie komme ich zur Post?"
+   ],
+   [
+    "Weg erklären: „geradeaus – Ampel – links“",
+    "Gehen Sie geradeaus bis zur Ampel und biegen Sie dann links ab."
+   ],
+   [
+    "Am Telefon: „Zug – 20 Minuten Verspätung“",
+    "Mein Zug hat zwanzig Minuten Verspätung. Ich komme später."
+   ],
+   [
+    "Morgen …",
+    "Morgen fahre ich mit dem Zug zu meiner Schwester."
+   ]
+  ],
+  "model": "Hallo Oleh,\nsteig an der Haltestelle Marktplatz aus. Geh die Bahnhofstraße entlang bis zur Ampel und bieg rechts ab. Dann gehst du an der Post vorbei. Ich wohne in Nummer 15, neben der Apotheke.\nBis morgen!\nDiego"
+ },
+ "words": [
+  [
+   "der Fahrplan",
+   "noun",
+   "Der Fahrplan hängt an der Haltestelle.",
+   "die Fahrpläne",
+   ""
+  ],
+  [
+   "das Verkehrsmittel",
+   "noun",
+   "Welches Verkehrsmittel benutzen Sie am liebsten?",
+   "die Verkehrsmittel",
+   ""
+  ],
+  [
+   "der Verkehr",
+   "noun",
+   "Am Morgen ist hier viel Verkehr.",
+   "",
+   ""
+  ],
+  [
+   "der Hauptbahnhof",
+   "noun",
+   "Der Bus fährt zum Hauptbahnhof.",
+   "die Hauptbahnhöfe",
+   ""
+  ],
+  [
+   "der ICE",
+   "noun",
+   "Der ICE hält nicht in jeder Stadt.",
+   "die ICEs",
+   ""
+  ],
+  [
+   "die Linie",
+   "noun",
+   "Die Linie 5 fährt zum Krankenhaus.",
+   "die Linien",
+   ""
+  ],
+  [
+   "die Hinfahrt",
+   "noun",
+   "Auf der Hinfahrt habe ich geschlafen.",
+   "die Hinfahrten",
+   ""
+  ],
+  [
+   "die Rückfahrt",
+   "noun",
+   "Die Rückfahrt ist am Sonntagabend.",
+   "die Rückfahrten",
+   ""
+  ],
+  [
+   "die Reservierung",
+   "noun",
+   "Ohne Reservierung haben wir keinen Platz bekommen.",
+   "die Reservierungen",
+   ""
+  ],
+  [
+   "der Flug",
+   "noun",
+   "Der Flug nach Casablanca dauert ungefähr drei Stunden.",
+   "die Flüge",
+   ""
+  ],
+  [
+   "verpassen",
+   "verb",
+   "Schnell, wir verpassen den Bus!",
+   "",
+   "hat verpasst"
+  ],
+  [
+   "ausfallen",
+   "verb",
+   "Der Kurs ist gestern ausgefallen.",
+   "",
+   "fällt aus, ist ausgefallen"
+  ],
+  [
+   "die Störung",
+   "noun",
+   "Es gibt eine Störung bei der U-Bahn.",
+   "die Störungen",
+   ""
+  ],
+  [
+   "wegen",
+   "expression",
+   "Wegen einer Baustelle ist die Straße zu.",
+   "",
+   ""
+  ],
+  [
+   "die Baustelle",
+   "noun",
+   "Vor unserem Haus ist eine Baustelle.",
+   "die Baustellen",
+   ""
+  ],
+  [
+   "der Stau",
+   "noun",
+   "Wir haben eine Stunde im Stau gestanden.",
+   "die Staus",
+   ""
+  ],
+  [
+   "die Umleitung",
+   "noun",
+   "Der Bus fährt heute eine Umleitung.",
+   "die Umleitungen",
+   ""
+  ],
+  [
+   "die Richtung",
+   "noun",
+   "In welche Richtung müssen wir gehen?",
+   "die Richtungen",
+   ""
+  ],
+  [
+   "abbiegen",
+   "verb",
+   "Hier darf man nicht links abbiegen.",
+   "",
+   "biegt ab, ist abgebogen"
+  ],
+  [
+   "entlang",
+   "adverb",
+   "Wir sind den Fluss entlang gelaufen.",
+   "",
+   ""
+  ],
+  [
+   "vorbei",
+   "adverb",
+   "Der Bus fährt am Zoo vorbei.",
+   "",
+   ""
+  ],
+  [
+   "vorwärts",
+   "adverb",
+   "Im Stau geht es nur langsam vorwärts.",
+   "",
+   ""
+  ],
+  [
+   "der Stadtplan",
+   "noun",
+   "Haben Sie einen Stadtplan von Köln?",
+   "die Stadtpläne",
+   ""
+  ],
+  [
+   "der Tourist",
+   "noun",
+   "Im Sommer sind viele Touristen hier.",
+   "die Touristen",
+   ""
+  ],
+  [
+   "der Rundgang",
+   "noun",
+   "Der Rundgang durch die Altstadt beginnt um zwei.",
+   "die Rundgänge",
+   ""
+  ],
+  [
+   "die Tour",
+   "noun",
+   "Wir haben eine Tour mit dem Fahrrad gemacht.",
+   "die Touren",
+   ""
+  ],
+  [
+   "die Unterkunft",
+   "noun",
+   "Wir suchen eine billige Unterkunft.",
+   "die Unterkünfte",
+   ""
+  ],
+  [
+   "der Rucksack",
+   "noun",
+   "Mein Pass ist im Rucksack.",
+   "die Rucksäcke",
+   ""
+  ],
+  [
+   "die See",
+   "noun",
+   "Im Sommer fahren viele Leute an die See.",
+   "",
+   ""
+  ]
+ ],
+ "also": {
+  "15": [
+   "Biegen Sie links nach der Brücke ab",
+   "Nach der Brücke biegen Sie links ab"
+  ],
+  "22": [
+   "Der Zug kommt wegen der Störung später"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Einmal Leipzig, hin und zurück, zweite Klasse. Das macht 78 Euro 50.",
+   [
+    "87,50 €",
+    "78,50 €",
+    "78,15 €"
+   ],
+   "78,50 €"
+  ],
+  [
+   "choice",
+   [
+    "Einmal zu Bremen, bitte.",
+    "Einmal in Bremen, bitte.",
+    "Einmal nach Bremen, bitte."
+   ],
+   "Einmal nach Bremen, bitte."
+  ],
+  [
+   "match",
+   [
+    [
+     "die Hinfahrt",
+     "Man fährt zu einem Ort."
+    ],
+    [
+     "die Rückfahrt",
+     "Man fährt wieder nach Hause."
+    ],
+    [
+     "der Stau",
+     "Viele Autos stehen auf der Straße."
+    ],
+    [
+     "die Umleitung",
+     "Man muss einen anderen Weg fahren."
+    ],
+    [
+     "der Fahrplan",
+     "Hier stehen die Abfahrtszeiten."
+    ]
+   ]
+  ],
+  [
+   "hear",
+   "Der ICE 615 nach Stuttgart, Abfahrt 13.27 Uhr, hat heute etwa 30 Minuten Verspätung.",
+   [
+    "um 13.27 Uhr",
+    "ungefähr um 13.30 Uhr",
+    "ungefähr um 14 Uhr"
+   ],
+   "ungefähr um 14 Uhr"
+  ],
+  [
+   "hear",
+   "Achtung an Gleis 4! Der Zug nach Aachen fällt heute aus. Bitte nehmen Sie den nächsten Zug um 17.12 Uhr von Gleis 9.",
+   [
+    "von Gleis 4",
+    "von Gleis 9",
+    "von Gleis 12"
+   ],
+   "von Gleis 9"
+  ],
+  [
+   "gap",
+   "Der Bus Nummer 8 ___ heute leider aus. (ausfallen)",
+   "fällt"
+  ],
+  [
+   "choice",
+   [
+    "Im August fahren wir ans Meer.",
+    "Im August fahren wir nach Meer.",
+    "Im August fahren wir zu Meer."
+   ],
+   "Im August fahren wir ans Meer."
+  ],
+  [
+   "gap",
+   "Iryna fährt mit ihrer Tochter ___ die Schweiz.",
+   "in"
+  ],
+  [
+   "gap",
+   "Am Wochenende fliegen wir ___ Spanien.",
+   "nach"
+  ],
+  [
+   "gap",
+   "Gehen Sie über ___ Platz. (der)",
+   "den"
+  ],
+  [
+   "gap",
+   "Gehen Sie an ___ Bank vorbei. (die)",
+   "der"
+  ],
+  [
+   "gap",
+   "Dann gehen Sie durch ___ Park. (der)",
+   "den"
+  ],
+  [
+   "choice",
+   [
+    "Gehen Sie der Fluss entlang.",
+    "Gehen Sie den Fluss entlang.",
+    "Gehen Sie entlang den Fluss."
+   ],
+   "Gehen Sie den Fluss entlang."
+  ],
+  [
+   "listen",
+   "Biegen Sie an der nächsten Kreuzung rechts ab.",
+   "Biegen Sie an der nächsten ___ rechts ab.",
+   "Kreuzung"
+  ],
+  [
+   "order",
+   "Biegen Sie nach der Brücke links ab"
+  ],
+  [
+   "gap",
+   "Mit ___ Straßenbahn fährst du? (welch-)",
+   "welcher"
+  ],
+  [
+   "gap",
+   "Aus ___ Land kommt deine neue Kollegin? (welch-)",
+   "welchem"
+  ],
+  [
+   "choice",
+   [
+    "Ich bin im Garten. Komm raus!",
+    "Ich bin im Garten. Komm rein!",
+    "Ich bin im Garten. Komm hin!"
+   ],
+   "Ich bin im Garten. Komm raus!"
+  ],
+  [
+   "gap",
+   "Keine Angst, ich ___ dir helfen. (werden)",
+   "werde"
+  ],
+  [
+   "gap",
+   "___ ihr mit dem Auto kommen? (werden)",
+   "Werdet"
+  ],
+  [
+   "rewrite",
+   "Ich schicke dir die Adresse. → Ich werde …",
+   "Ich werde dir die Adresse schicken."
+  ],
+  [
+   "rewrite",
+   "Der Zug kommt später. Der Grund ist eine Störung. → Der Zug kommt wegen …",
+   "Der Zug kommt wegen einer Störung später."
+  ],
+  [
+   "hear",
+   "Auf der A1 zwischen Köln und Dortmund gibt es wegen einer Baustelle zwölf Kilometer Stau. Fahren Sie bitte über die A3.",
+   [
+    "Er soll über die A3 fahren.",
+    "Er soll in Köln warten.",
+    "Er soll über die A1 fahren."
+   ],
+   "Er soll über die A3 fahren."
+  ],
+  [
+   "order",
+   "Wir haben den letzten Bus verpasst"
+  ],
+  [
+   "choice",
+   [
+    "Wir haben gestern nach Rom geflogen.",
+    "Wir sind gestern nach Rom gefliegt.",
+    "Wir sind gestern nach Rom geflogen."
+   ],
+   "Wir sind gestern nach Rom geflogen."
+  ],
+  [
+   "gap",
+   "Der ICE ist ___ als der Bus. (schnell)",
+   "schneller"
+  ],
+  [
+   "rewrite",
+   "Wo ist die nächste Haltestelle? → Können Sie mir sagen, …",
+   "Können Sie mir sagen, wo die nächste Haltestelle ist?"
+  ],
+  [
+   "order",
+   "Weil der Zug Verspätung hat, komme ich später"
+  ],
+  [
+   "speak",
+   "Entschuldigung, wie komme ich zum Hauptbahnhof?"
+  ],
+  [
+   "speak",
+   "Mein Zug hat dreißig Minuten Verspätung."
+  ]
+ ]
+}

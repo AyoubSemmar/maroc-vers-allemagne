@@ -1,0 +1,1193 @@
+{
+ "id": "a2-23",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Auf dem Amt: Können Sie mir sagen, wo …?",
+ "dialogue": {
+  "titleDe": "Die neue Adresse",
+  "lines": [
+   [
+    "Diego",
+    "Guten Morgen. Können Sie mir sagen, wo ich mich anmelden kann?"
+   ],
+   [
+    "Frau Schulz",
+    "Hier bei mir. Haben Sie einen Termin?"
+   ],
+   [
+    "Diego",
+    "Ja, um zehn Uhr. Meine Nummer ist A 27."
+   ],
+   [
+    "Frau Schulz",
+    "Gut. Wann sind Sie eingezogen?"
+   ],
+   [
+    "Diego",
+    "Am ersten Juni. Ich weiß nicht, ob ich alle Unterlagen habe."
+   ],
+   [
+    "Frau Schulz",
+    "Ich brauche Ihren Pass und die Wohnungsgeberbestätigung."
+   ],
+   [
+    "Diego",
+    "Entschuldigung, was bedeutet dieses Wort?"
+   ],
+   [
+    "Frau Schulz",
+    "Das ist ein Formular. Ihr Vermieter muss es unterschreiben."
+   ],
+   [
+    "Diego",
+    "Ach so, das habe ich hier. Wissen Sie, wann ich die Meldebescheinigung bekomme?"
+   ],
+   [
+    "Frau Schulz",
+    "Sofort. Bitte prüfen Sie, ob alles richtig ist."
+   ],
+   [
+    "Diego",
+    "Ja, alles stimmt. Vielen Dank!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "eine Wohnung suchen",
+     "seine Adresse anmelden",
+     "einen Pass bekommen"
+    ],
+    "answer": "seine Adresse anmelden"
+   },
+   {
+    "options": [
+     "am 10. Juni",
+     "am 27. Juni",
+     "am 1. Juni"
+    ],
+    "answer": "am 1. Juni"
+   },
+   {
+    "options": [
+     "der Vermieter",
+     "Frau Schulz",
+     "Diego"
+    ],
+    "answer": "der Vermieter"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Wo ist Zimmer 12?",
+      "Können Sie mir sagen, wo Zimmer 12 ist?"
+     ],
+     [
+      "Wann öffnet das Amt?",
+      "Wissen Sie, wann das Amt öffnet?"
+     ],
+     [
+      "Was kostet das?",
+      "Können Sie mir sagen, was das kostet?"
+     ],
+     [
+      "Wer hilft mir?",
+      "Wissen Sie, wer mir hilft?"
+     ],
+     [
+      "Wie lange dauert das?",
+      "Wissen Sie, wie lange das dauert?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Können Sie mir sagen, wie spät es ist?",
+    "Wissen Sie, wo die Toiletten sind?",
+    "Können Sie mir sagen, welcher Bus zum Rathaus fährt?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wissen Sie, wo ist der Aufzug?",
+      "Wissen Sie, der Aufzug wo ist?",
+      "Wissen Sie, wo der Aufzug ist?"
+     ],
+     "answer": "Wissen Sie, wo der Aufzug ist?"
+    },
+    {
+     "show": "Können Sie mir bitte sagen, ___ ?",
+     "options": [
+      "wie heißen Sie",
+      "wie Sie heißen",
+      "wie heißen"
+     ],
+     "answer": "wie Sie heißen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Haben Sie heute offen?",
+      "Ich möchte wissen, ob Sie heute offen haben."
+     ],
+     [
+      "Ist Frau Schulz da?",
+      "Wissen Sie, ob Frau Schulz da ist?"
+     ],
+     [
+      "Brauche ich ein Foto?",
+      "Können Sie mir sagen, ob ich ein Foto brauche?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Wissen Sie, ob hier noch ein Platz frei ist?",
+    "Ich weiß nicht, ob mein Pass noch gültig ist.",
+    "Ich möchte fragen, ob Sie auch Französisch sprechen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wissen Sie, ob das Büro am Freitag geschlossen ist?",
+      "Wissen Sie, dass das Büro am Freitag geschlossen ist?",
+      "Wissen Sie, ob ist das Büro am Freitag geschlossen?"
+     ],
+     "answer": "Wissen Sie, ob das Büro am Freitag geschlossen ist?"
+    },
+    {
+     "say": "Ich möchte wissen, ob ich mit Karte bezahlen kann.",
+     "options": [
+      "Wo kann er bezahlen?",
+      "Kann er mit Karte bezahlen?",
+      "Wie viel muss er bezahlen?"
+     ],
+     "answer": "Kann er mit Karte bezahlen?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Können Sie mir sagen, … ?",
+      ""
+     ],
+     [
+      "Wissen Sie, … ?",
+      ""
+     ],
+     [
+      "Haben Sie eine Ahnung, … ?",
+      ""
+     ],
+     [
+      "Ich möchte wissen, … .",
+      ""
+     ],
+     [
+      "Ich möchte fragen, … .",
+      ""
+     ],
+     [
+      "Ich weiß nicht, … .",
+      ""
+     ]
+    ],
+    "say": [
+     "Können Sie mir sagen, wo das ist?",
+     "Wissen Sie, wo das ist?",
+     "Haben Sie eine Ahnung, wo das ist?",
+     "Ich möchte wissen, wo das ist.",
+     "Ich möchte fragen, wo das ist.",
+     "Ich weiß nicht, wo das ist."
+    ]
+   },
+   "examples": [
+    "Haben Sie eine Ahnung, wie lange wir noch warten müssen?",
+    "Ich weiß leider nicht, wer heute da ist.",
+    "Ich möchte fragen, wann der Kurs beginnt."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich weiß nicht, wo der Eingang ist?",
+      "Wissen Sie, wo der Eingang ist.",
+      "Ich weiß nicht, wo der Eingang ist."
+     ],
+     "answer": "Ich weiß nicht, wo der Eingang ist."
+    },
+    {
+     "options": [
+      "Das weiß ich leider nicht.",
+      "Keine Ahnung!",
+      "Warum fragen Sie mich?"
+     ],
+     "answer": "Das weiß ich leider nicht."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Wo muss ich unterschreiben?",
+      "… wo ich unterschreiben muss"
+     ],
+     [
+      "Wann fängt der Kurs an?",
+      "… wann der Kurs anfängt"
+     ],
+     [
+      "Hat er angerufen?",
+      "… ob er angerufen hat"
+     ],
+     [
+      "Kann ich das Formular mitnehmen?",
+      "… ob ich das Formular mitnehmen kann"
+     ]
+    ],
+    "say": [
+     "Ich möchte wissen, wo ich unterschreiben muss.",
+     "Ich möchte wissen, wann der Kurs anfängt.",
+     "Ich möchte wissen, ob er angerufen hat.",
+     "Ich möchte wissen, ob ich das Formular mitnehmen kann."
+    ]
+   },
+   "examples": [
+    "Können Sie mir sagen, was ich mitbringen muss?",
+    "Ich weiß nicht, warum sie nicht gekommen ist.",
+    "Wissen Sie, wann der nächste Zug abfährt?"
+   ],
+   "checks": [
+    {
+     "show": "Ich möchte fragen, ___ .",
+     "options": [
+      "wann ich kann kommen",
+      "wann kann ich kommen",
+      "wann ich kommen kann"
+     ],
+     "answer": "wann ich kommen kann"
+    },
+    {
+     "show": "Wissen Sie, wann der Brief ___ ?",
+     "options": [
+      "kommt an",
+      "ankommt",
+      "ankommen"
+     ],
+     "answer": "ankommt"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ob",
+      "Ich weiß nicht, ob er kommt.",
+      ""
+     ],
+     [
+      "dass",
+      "Ich weiß, dass er kommt.",
+      ""
+     ],
+     [
+      "wenn",
+      "Ich rufe an, wenn er kommt.",
+      ""
+     ],
+     [
+      "wann",
+      "Ich weiß nicht, wann er kommt.",
+      ""
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich möchte wissen, ob das genug ist.",
+    "Ich hoffe, dass das genug ist.",
+    "Rufen Sie mich an, wenn das nicht genug ist."
+   ],
+   "checks": [
+    {
+     "show": "Können Sie mir sagen, ___ Herr Keller heute da ist?",
+     "options": [
+      "ob",
+      "wenn",
+      "dass"
+     ],
+     "answer": "ob"
+    },
+    {
+     "show": "Rufen Sie uns an, ___ Sie eine Frage haben.",
+     "options": [
+      "ob",
+      "wenn",
+      "wann"
+     ],
+     "answer": "wenn"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Können Sie das bitte wiederholen?",
+      ""
+     ],
+     [
+      "Können Sie bitte langsam sprechen?",
+      ""
+     ],
+     [
+      "Können Sie mir das bitte aufschreiben?",
+      ""
+     ],
+     [
+      "Was bedeutet dieses Wort?",
+      ""
+     ],
+     [
+      "Habe ich das richtig verstanden?",
+      ""
+     ],
+     [
+      "Wissen Sie, wer zuständig ist?",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Entschuldigung, können Sie das bitte noch einmal sagen?",
+    "Können Sie mir die Adresse bitte aufschreiben?",
+    "Ich habe das letzte Wort nicht verstanden."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Können Sie mir das bitte unterschreiben?",
+      "Können Sie mir das bitte ausfüllen?",
+      "Können Sie mir das bitte aufschreiben?"
+     ],
+     "answer": "Können Sie mir das bitte aufschreiben?"
+    },
+    {
+     "options": [
+      "Was bedeutet dieses Wort?",
+      "Was heißt du dieses Wort?",
+      "Was sagt dieses Wort?"
+     ],
+     "answer": "Was bedeutet dieses Wort?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Familienstand",
+      "ledig, verheiratet, geschieden"
+     ],
+     [
+      "Staatsangehörigkeit",
+      "marokkanisch, ukrainisch, indisch"
+     ],
+     [
+      "Geburtsort",
+      "Casablanca"
+     ],
+     [
+      "Einzugsdatum",
+      "01.06.2027"
+     ],
+     [
+      "Zutreffendes ankreuzen",
+      "☒ ja ☐ nein"
+     ],
+     [
+      "Ort, Datum, Unterschrift",
+      "Köln, 10.06.2027, D. Rojas"
+     ]
+    ],
+    "say": [
+     "Familienstand",
+     "Staatsangehörigkeit",
+     "Geburtsort",
+     "Einzugsdatum",
+     "Zutreffendes ankreuzen",
+     "Ort, Datum, Unterschrift"
+    ]
+   },
+   "examples": [
+    "Ich möchte mich anmelden, weil ich umgezogen bin.",
+    "Brauchen Sie auch eine Kopie von meinem Pass?",
+    "Hier steht: Zutreffendes bitte ankreuzen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "bis zum 1. April",
+      "bis zum 31. Dezember",
+      "bis zum 15. März"
+     ],
+     "answer": "bis zum 15. März"
+    },
+    {
+     "options": [
+      "weiblich",
+      "verheiratet",
+      "indisch"
+     ],
+     "answer": "verheiratet"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "einen Termin vereinbaren",
+      ""
+     ],
+     [
+      "die Unterlagen mitbringen",
+      ""
+     ],
+     [
+      "einen Antrag stellen",
+      ""
+     ],
+     [
+      "die Gebühr bezahlen",
+      ""
+     ],
+     [
+      "den Aufenthaltstitel verlängern",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Ich möchte meinen Aufenthaltstitel verlängern.",
+    "Welche Unterlagen brauchen Sie von mir?",
+    "Die Frist endet am 14. Juni."
+   ],
+   "checks": [
+    {
+     "options": [
+      "schon im Sommer einen Termin vereinbaren",
+      "im Oktober zum Amt gehen",
+      "auf einen Brief vom Amt warten"
+     ],
+     "answer": "schon im Sommer einen Termin vereinbaren"
+    },
+    {
+     "options": [
+      "Man muss genau am 14. Juni schreiben.",
+      "Am 10. Juni ist es noch früh genug.",
+      "Nach dem 14. Juni ist es am besten."
+     ],
+     "answer": "Am 10. Juni ist es noch früh genug."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "sign",
+   "titleDe": "Informationen im Rathaus",
+   "de": "Erdgeschoss: Information, Kasse, Fotos\n1. Stock, Zimmer 101 bis 110: Anmeldung, Personalausweis, Pass\n2. Stock, Zimmer 201 bis 208: Ausländerbehörde\n3. Stock, Zimmer 301 bis 305: Führerschein, Auto\n4. Stock, Zimmer 401 bis 404: Familie, Heiraten, Kindergarten\n\nSprechstunden: Montag bis Freitag 8 bis 12 Uhr, Donnerstag auch 14 bis 18 Uhr\nBitte vereinbaren Sie einen Termin!",
+   "checks": [
+    {
+     "options": [
+      "in den 1. Stock",
+      "in den 2. Stock",
+      "in den 4. Stock"
+     ],
+     "answer": "in den 1. Stock"
+    },
+    {
+     "options": [
+      "in den 1. Stock",
+      "in den 3. Stock",
+      "ins Erdgeschoss"
+     ],
+     "answer": "in den 3. Stock"
+    },
+    {
+     "options": [
+      "am Montagnachmittag",
+      "am Freitagabend",
+      "am Donnerstagnachmittag"
+     ],
+     "answer": "am Donnerstagnachmittag"
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Ein Brief von der Ausländerbehörde",
+   "de": "Sehr geehrte Frau Nair,\n\nwir haben Ihren Antrag vom 3. Mai bekommen. Leider fehlen noch zwei Unterlagen:\n– eine Kopie vom Pass\n– eine Kopie vom Mietvertrag\n\nBitte schicken Sie uns die Kopien bis zum 14. Juni 2027. Sie können sie auch in Zimmer 204 abgeben. Dann prüfen wir Ihren Antrag. Danach bekommen Sie den Bescheid schriftlich mit der Post.\n\nHaben Sie Fragen? Sie erreichen uns am Montag und Donnerstag von 8 bis 12 Uhr unter der Nummer 0221 000000.\n\nMit freundlichen Grüßen\nM. Vogt",
+   "checks": [
+    {
+     "options": [
+      "den Antrag noch einmal ausfüllen",
+      "einen Termin vereinbaren",
+      "zwei Kopien schicken"
+     ],
+     "answer": "zwei Kopien schicken"
+    },
+    {
+     "show": "Priya kann die Kopien auch ins Amt bringen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    },
+    {
+     "show": "Am Mittwoch um neun Uhr kann Priya im Amt anrufen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  },
+  {
+   "kind": "form",
+   "titleDe": "Das Formular von Diego",
+   "de": "Diego Rojas kommt aus Kolumbien. Er ist nicht verheiratet und hat keine Kinder. Er ist am 1. Juni in die Gartenstraße 8 eingezogen. Heute ist der 10. Juni. Diego ist im Rathaus und füllt das Formular aus.\n\nFamilienname: Rojas\nVorname: Diego\nStaatsangehörigkeit: (1)\nFamilienstand: (2)\nEinzugsdatum: (3)\nStraße, Hausnummer: Gartenstraße 8",
+   "checks": [
+    {
+     "options": [
+      "kolumbianisch",
+      "Spanisch",
+      "Bogotá"
+     ],
+     "answer": "kolumbianisch"
+    },
+    {
+     "options": [
+      "männlich",
+      "22 Jahre",
+      "ledig"
+     ],
+     "answer": "ledig"
+    },
+    {
+     "options": [
+      "10.06.2027",
+      "01.06.2027",
+      "8"
+     ],
+     "answer": "01.06.2027"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Können Sie mir sagen, wo ist das Amt?",
+   "Können Sie mir sagen, wo das Amt ist?"
+  ],
+  [
+   "Ich weiß nicht, wenn das richtig ist.",
+   "Ich weiß nicht, ob das richtig ist."
+  ],
+  [
+   "Ich möchte fragen, dass Sie mir helfen können.",
+   "Ich möchte fragen, ob Sie mir helfen können."
+  ],
+  [
+   "Ich weiß nicht, wo ich muss unterschreiben.",
+   "Ich weiß nicht, wo ich unterschreiben muss."
+  ],
+  [
+   "Wissen Sie, wann fängt der Film an?",
+   "Wissen Sie, wann der Film anfängt?"
+  ],
+  [
+   "Ich weiß nicht, wann er kommt?",
+   "Ich weiß nicht, wann er kommt."
+  ],
+  [
+   "Ich brauche ein Termin.",
+   "Ich brauche einen Termin."
+  ]
+ ],
+ "cloze": {
+  "text": "Sehr geehrte Damen und Herren,\nmein Aufenthaltstitel ist nur noch bis zum 30. September gültig. Ich möchte ihn {0} und brauche einen {1}. Können Sie mir bitte sagen, {2} Unterlagen ich mitbringen {3}? Ich weiß auch nicht, {4} ich ein Foto brauche. Sie {5} mich am Nachmittag unter der Nummer 0221 000000.\nMit freundlichen Grüßen\nArjun Nair",
+  "gaps": [
+   [
+    [
+     "beantworten",
+     "verlängern",
+     "übersetzen"
+    ],
+    "verlängern"
+   ],
+   [
+    [
+     "Termin",
+     "Kopie",
+     "Formulare"
+    ],
+    "Termin"
+   ],
+   [
+    [
+     "was",
+     "ob",
+     "welche"
+    ],
+    "welche"
+   ],
+   [
+    [
+     "muss",
+     "müssen",
+     "musst"
+    ],
+    "muss"
+   ],
+   [
+    [
+     "wenn",
+     "dass",
+     "ob"
+    ],
+    "ob"
+   ],
+   [
+    [
+     "erreicht",
+     "erreichen",
+     "antworten"
+    ],
+    "erreichen"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 40,
+  "starts": [
+   [
+    "Wo ist der Ausgang? → Können Sie mir sagen, …",
+    "Können Sie mir sagen, wo der Ausgang ist?"
+   ],
+   [
+    "Wann ist die Sprechstunde? → Wissen Sie, …",
+    "Wissen Sie, wann die Sprechstunde ist?"
+   ],
+   [
+    "Haben Sie morgen offen? → Ich möchte wissen, …",
+    "Ich möchte wissen, ob Sie morgen offen haben."
+   ],
+   [
+    "Karte: „Unterlagen“",
+    "Können Sie mir sagen, welche Unterlagen ich brauche?"
+   ],
+   [
+    "Karte: „nicht verstehen“",
+    "Entschuldigung, können Sie das bitte wiederholen?"
+   ]
+  ],
+  "model": "Sehr geehrte Damen und Herren,\nich brauche eine Meldebescheinigung. Können Sie mir bitte sagen, welche Unterlagen ich mitbringen muss? Ich möchte auch wissen, ob Sie am Freitag offen haben.\nVielen Dank!\nMit freundlichen Grüßen\nIryna Koval"
+ },
+ "words": [
+  [
+   "das Amt",
+   "noun",
+   "Das Amt ist am Mittwoch geschlossen.",
+   "die Ämter",
+   ""
+  ],
+  [
+   "die Behörde",
+   "noun",
+   "Diese Behörde ist nicht zuständig.",
+   "die Behörden",
+   ""
+  ],
+  [
+   "das Rathaus",
+   "noun",
+   "Das Rathaus steht neben der Kirche.",
+   "die Rathäuser",
+   ""
+  ],
+  [
+   "die Ausländerbehörde",
+   "noun",
+   "Priya hat einen Brief von der Ausländerbehörde bekommen.",
+   "die Ausländerbehörden",
+   ""
+  ],
+  [
+   "die Sprechstunde",
+   "noun",
+   "Heute ist keine Sprechstunde.",
+   "die Sprechstunden",
+   ""
+  ],
+  [
+   "zuständig",
+   "adjective",
+   "Für Pässe ist Zimmer 105 zuständig.",
+   "",
+   ""
+  ],
+  [
+   "ob",
+   "expression",
+   "Ich frage ihn, ob er Zeit hat.",
+   "",
+   ""
+  ],
+  [
+   "die Ahnung",
+   "noun",
+   "Ich habe keine Ahnung, wo mein Schlüssel ist.",
+   "",
+   ""
+  ],
+  [
+   "weiterhelfen",
+   "verb",
+   "Können Sie mir bitte weiterhelfen?",
+   "",
+   "+ Dativ; hilft weiter, hat weitergeholfen"
+  ],
+  [
+   "der Antrag",
+   "noun",
+   "Der Antrag hat vier Seiten.",
+   "die Anträge",
+   ""
+  ],
+  [
+   "beantragen",
+   "verb",
+   "Wo kann ich einen Pass beantragen?",
+   "",
+   "hat beantragt"
+  ],
+  [
+   "die Unterlagen",
+   "noun",
+   "Haben Sie alle Unterlagen mitgebracht?",
+   "die Unterlagen",
+   "meist Plural"
+  ],
+  [
+   "die Kopie",
+   "noun",
+   "Ich brauche zwei Kopien von dem Brief.",
+   "die Kopien",
+   ""
+  ],
+  [
+   "der Personalausweis",
+   "noun",
+   "Zeigen Sie bitte Ihren Personalausweis.",
+   "die Personalausweise",
+   ""
+  ],
+  [
+   "der Führerschein",
+   "noun",
+   "Mein Führerschein ist aus der Ukraine.",
+   "die Führerscheine",
+   ""
+  ],
+  [
+   "der Aufenthaltstitel",
+   "noun",
+   "Der Aufenthaltstitel ist zwei Jahre gültig.",
+   "die Aufenthaltstitel",
+   ""
+  ],
+  [
+   "die Meldebescheinigung",
+   "noun",
+   "Die Bank braucht eine Meldebescheinigung.",
+   "die Meldebescheinigungen",
+   ""
+  ],
+  [
+   "die Wohnungsgeberbestätigung",
+   "noun",
+   "Herr Keller hat die Wohnungsgeberbestätigung unterschrieben.",
+   "die Wohnungsgeberbestätigungen",
+   ""
+  ],
+  [
+   "verlängern",
+   "verb",
+   "Ich muss meinen Pass verlängern.",
+   "",
+   "hat verlängert"
+  ],
+  [
+   "die Frist",
+   "noun",
+   "Die Frist ist sehr kurz.",
+   "die Fristen",
+   ""
+  ],
+  [
+   "die Gebühr",
+   "noun",
+   "Die Gebühr können Sie mit Karte bezahlen.",
+   "die Gebühren",
+   ""
+  ],
+  [
+   "der Bescheid",
+   "noun",
+   "Der Bescheid kommt mit der Post.",
+   "die Bescheide",
+   ""
+  ],
+  [
+   "schriftlich",
+   "adjective",
+   "Ich brauche das bitte schriftlich.",
+   "",
+   ""
+  ],
+  [
+   "bestätigen",
+   "verb",
+   "Bitte bestätigen Sie den Termin.",
+   "",
+   "hat bestätigt"
+  ],
+  [
+   "beantworten",
+   "verb",
+   "Ich habe alle Fragen beantwortet.",
+   "",
+   "+ Akkusativ; hat beantwortet"
+  ],
+  [
+   "prüfen",
+   "verb",
+   "Wir prüfen Ihre Papiere.",
+   "",
+   "hat geprüft"
+  ],
+  [
+   "notieren",
+   "verb",
+   "Ich habe die Zimmernummer notiert.",
+   "",
+   "hat notiert"
+  ],
+  [
+   "die Notiz",
+   "noun",
+   "Auf dem Tisch liegt eine Notiz für dich.",
+   "die Notizen",
+   ""
+  ],
+  [
+   "der Zettel",
+   "noun",
+   "Schreiben Sie das bitte auf einen Zettel.",
+   "die Zettel",
+   ""
+  ],
+  [
+   "dringend",
+   "adjective",
+   "Ich brauche dringend einen Termin.",
+   "",
+   ""
+  ],
+  [
+   "genug",
+   "adverb",
+   "Haben wir noch genug Zeit?",
+   "",
+   ""
+  ],
+  [
+   "mindestens",
+   "adverb",
+   "Das dauert mindestens eine Stunde.",
+   "",
+   ""
+  ],
+  [
+   "offen",
+   "adjective",
+   "Die Tür ist offen, kommen Sie bitte.",
+   "",
+   ""
+  ],
+  [
+   "erreichen",
+   "verb",
+   "Ich kann das Amt nicht erreichen.",
+   "",
+   "hat erreicht"
+  ],
+  [
+   "übersetzen",
+   "verb",
+   "Kannst du mir diesen Satz übersetzen?",
+   "",
+   "hat übersetzt"
+  ],
+  [
+   "die Übersetzung",
+   "noun",
+   "Die Übersetzung ist leider nicht richtig.",
+   "die Übersetzungen",
+   ""
+  ]
+ ],
+ "also": {
+  "8": [
+   "wie viel",
+   "wieviel"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Entschuldigung, wissen Sie, wann die Sprechstunde beginnt?",
+   [
+    "eine Zeit",
+    "einen Ort",
+    "einen Preis"
+   ],
+   "eine Zeit"
+  ],
+  [
+   "choice",
+   [
+    "Können Sie mir sagen, wo ist die Kasse?",
+    "Können Sie mir sagen, wo die Kasse ist?",
+    "Können Sie mir sagen, die Kasse wo ist?"
+   ],
+   "Können Sie mir sagen, wo die Kasse ist?"
+  ],
+  [
+   "choice",
+   [
+    "Ich weiß nicht, dass die Bank heute geöffnet ist.",
+    "Ich weiß nicht, wenn die Bank heute geöffnet ist.",
+    "Ich weiß nicht, ob die Bank heute geöffnet ist."
+   ],
+   "Ich weiß nicht, ob die Bank heute geöffnet ist."
+  ],
+  [
+   "match",
+   [
+    [
+     "Ich möchte wissen, wie viel",
+     "das kostet."
+    ],
+    [
+     "Können Sie mir sagen, wer",
+     "heute zuständig ist?"
+    ],
+    [
+     "Wissen Sie, wie alt",
+     "das Haus ist?"
+    ],
+    [
+     "Ich weiß nicht, wann",
+     "der Kurs beginnt."
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Wissen Sie, wann das Rathaus ___ ? (öffnen)",
+   "öffnet"
+  ],
+  [
+   "gap",
+   "Können Sie mir sagen, wo ich den Antrag abgeben ___ ? (müssen)",
+   "muss"
+  ],
+  [
+   "gap",
+   "Ich weiß nicht, ___ der Chef heute kommt. Vielleicht ja, vielleicht nein.",
+   "ob"
+  ],
+  [
+   "gap",
+   "Wissen Sie, ___ das Formular kostet? – Es kostet nichts.",
+   "was"
+  ],
+  [
+   "gap",
+   "Wissen Sie, ___ Frau Schulz ist? – Ja, in Zimmer 8.",
+   "wo"
+  ],
+  [
+   "gap",
+   "Ich möchte wissen, wann der Bus ___ . (abfahren)",
+   "abfährt"
+  ],
+  [
+   "listen",
+   "Haben Sie eine Ahnung, wann der Zug ankommt?",
+   "Haben Sie eine Ahnung, wann der Zug ___ ?",
+   "ankommt"
+  ],
+  [
+   "hear",
+   "Ich möchte fragen, ob ich hier parken kann.",
+   [
+    "Kann ich hier parken?",
+    "Wo kann ich parken?",
+    "Wann kann ich hier parken?"
+   ],
+   "Kann ich hier parken?"
+  ],
+  [
+   "rewrite",
+   "Wo ist der Automat? → Können Sie mir sagen, …",
+   "Können Sie mir sagen, wo der Automat ist?"
+  ],
+  [
+   "rewrite",
+   "Sprechen Sie Englisch? → Ich möchte fragen, …",
+   "Ich möchte fragen, ob Sie Englisch sprechen."
+  ],
+  [
+   "rewrite",
+   "Wann fängt der Test an? → Wissen Sie, …",
+   "Wissen Sie, wann der Test anfängt?"
+  ],
+  [
+   "order",
+   "Ich weiß nicht, wie lange der Kurs dauert"
+  ],
+  [
+   "order",
+   "Wissen Sie, ob Herr Keller angerufen hat"
+  ],
+  [
+   "choice",
+   [
+    "Rufen Sie an, ob Sie nicht kommen können.",
+    "Rufen Sie an, dass Sie nicht kommen können.",
+    "Rufen Sie an, wenn Sie nicht kommen können."
+   ],
+   "Rufen Sie an, wenn Sie nicht kommen können."
+  ],
+  [
+   "choice",
+   [
+    "Können Sie das bitte langsam verstehen?",
+    "Können Sie das bitte langsam wiederholen?",
+    "Können Sie das bitte langsam bestätigen?"
+   ],
+   "Können Sie das bitte langsam wiederholen?"
+  ],
+  [
+   "match",
+   [
+    [
+     "der Zettel",
+     "ein Stück Papier"
+    ],
+    [
+     "die Frist",
+     "Danach ist es zu spät."
+    ],
+    [
+     "die Gebühr",
+     "Das muss man bezahlen."
+    ],
+    [
+     "das Rathaus",
+     "ein Haus für die Ämter"
+    ],
+    [
+     "der Führerschein",
+     "Mit ihm darf man Auto fahren."
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Mein Visum ist nur noch einen Monat gültig. Ich muss es ___ .",
+   "verlängern"
+  ],
+  [
+   "hear",
+   "Die Nummer 47, bitte. Bitte gehen Sie in Zimmer 114.",
+   [
+    "Zimmer 114",
+    "Zimmer 140",
+    "Zimmer 47"
+   ],
+   "Zimmer 114"
+  ],
+  [
+   "listen",
+   "Bitte bringen Sie morgen alle Unterlagen mit.",
+   "Bitte bringen Sie morgen alle ___ mit.",
+   "Unterlagen"
+  ],
+  [
+   "gap",
+   "Ich weiß nicht, warum er gestern nicht kommen ___ . (können)",
+   "konnte"
+  ],
+  [
+   "gap",
+   "Können Sie ___ bitte weiterhelfen? (ich)",
+   "mir"
+  ],
+  [
+   "choice",
+   [
+    "Wissen Sie, wo die Formulare legen?",
+    "Wissen Sie, wo die Formulare liegen?",
+    "Wissen Sie, wo die Formulare liegt?"
+   ],
+   "Wissen Sie, wo die Formulare liegen?"
+  ],
+  [
+   "order",
+   "Weil ich umgezogen bin, brauche ich einen Termin"
+  ],
+  [
+   "rewrite",
+   "Hat sie den Pass gefunden? → Ich weiß nicht, …",
+   "Ich weiß nicht, ob sie den Pass gefunden hat."
+  ],
+  [
+   "speak",
+   "Können Sie mir sagen, wo Zimmer acht ist?"
+  ],
+  [
+   "speak",
+   "Ich weiß nicht, ob ich alles verstanden habe."
+  ]
+ ]
+}

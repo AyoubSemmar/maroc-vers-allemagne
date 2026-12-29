@@ -1,0 +1,1255 @@
+{
+ "id": "a2-01",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Was hast du gemacht? Perfekt mit haben",
+ "dialogue": {
+  "titleDe": "Wer hat was gemacht?",
+  "lines": [
+   [
+    "Iryna",
+    "Hallo, ich bin zurück!"
+   ],
+   [
+    "Oleh",
+    "Hallo! Hattet ihr Spaß?"
+   ],
+   [
+    "Iryna",
+    "Ja, sehr! Wir haben Musik gehört und viel gelacht. Und was habt ihr gemacht?"
+   ],
+   [
+    "Oleh",
+    "Wir waren fleißig. Sofia hat ihr Zimmer aufgeräumt und ich habe das Bad geputzt."
+   ],
+   [
+    "Iryna",
+    "Wunderbar! Hast du auch die Wäsche gewaschen?"
+   ],
+   [
+    "Oleh",
+    "Natürlich. Nur die Hemden habe ich noch nicht gebügelt."
+   ],
+   [
+    "Iryna",
+    "Kein Problem. Und wer hat das Geschirr gespült?"
+   ],
+   [
+    "Oleh",
+    "Ich, mit der Hand. Die Spülmaschine ist seit gestern kaputt."
+   ],
+   [
+    "Iryna",
+    "Oh nein! Hast du schon bei der Firma angerufen?"
+   ],
+   [
+    "Oleh",
+    "Ja, aber am Wochenende arbeitet dort niemand. Und Sofia hat einen Kuchen gebacken!"
+   ],
+   [
+    "Iryna",
+    "Allein?"
+   ],
+   [
+    "Oleh",
+    "Fast. Ich habe ihr ein bisschen geholfen."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Sofia",
+     "Iryna",
+     "Oleh"
+    ],
+    "answer": "Oleh"
+   },
+   {
+    "options": [
+     "die Hemden bügeln",
+     "die Wäsche waschen",
+     "das Geschirr spülen"
+    ],
+    "answer": "die Hemden bügeln"
+   },
+   {
+    "options": [
+     "Er spült gern mit der Hand.",
+     "Die Spülmaschine ist kaputt.",
+     "Die Waschmaschine ist kaputt."
+    ],
+    "answer": "Die Spülmaschine ist kaputt."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich",
+      "habe",
+      "am Samstag das Bad",
+      "geputzt"
+     ],
+     [
+      "Sofia",
+      "hat",
+      "ihr Zimmer",
+      "aufgeräumt"
+     ],
+     [
+      "Gestern",
+      "haben",
+      "wir lange",
+      "gearbeitet"
+     ],
+     [
+      "Was",
+      "hast",
+      "du am Sonntag",
+      "gemacht?"
+     ]
+    ],
+    "say": [
+     "Ich habe am Samstag das Bad geputzt.",
+     "Sofia hat ihr Zimmer aufgeräumt.",
+     "Gestern haben wir lange gearbeitet.",
+     "Was hast du am Sonntag gemacht?"
+    ]
+   },
+   "examples": [
+    "Wir haben am Wochenende viel gelacht.",
+    "Meine Mutter hat gestern Suppe gekocht.",
+    "Habt ihr am Montag gearbeitet?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich habe geputzt am Sonntag die Fenster.",
+      "Ich habe am Sonntag die Fenster geputzt.",
+      "Ich am Sonntag habe die Fenster geputzt."
+     ],
+     "answer": "Ich habe am Sonntag die Fenster geputzt."
+    },
+    {
+     "options": [
+      "haben",
+      "hat",
+      "habt"
+     ],
+     "show": "Meine Kollegen ___ das Büro aufgeräumt.",
+     "answer": "haben"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "machen",
+      "gemacht",
+      "Was habt ihr gemacht?"
+     ],
+     [
+      "spülen",
+      "gespült",
+      "Ich habe die Gläser gespült."
+     ],
+     [
+      "bügeln",
+      "gebügelt",
+      "Er hat seine Hose gebügelt."
+     ],
+     [
+      "lernen",
+      "gelernt",
+      "Wir haben für die Prüfung gelernt."
+     ],
+     [
+      "arbeiten",
+      "gearbeitet",
+      "Sie hat bis sechs gearbeitet."
+     ],
+     [
+      "öffnen",
+      "geöffnet",
+      "Wer hat das Fenster geöffnet?"
+     ],
+     [
+      "regnen",
+      "geregnet",
+      "Gestern hat es geregnet."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Oleh hat zwei Jahre in Bonn gewohnt.",
+    "Ich habe eine Stunde gewartet.",
+    "Sofia hat ein Bild gemalt.",
+    "Um sechs Uhr hat mich meine Tochter geweckt."
+   ],
+   "checks": [
+    {
+     "options": [
+      "gewart",
+      "gewarten",
+      "gewartet"
+     ],
+     "show": "Wir haben zwanzig Minuten ___ . (warten)",
+     "answer": "gewartet"
+    },
+    {
+     "options": [
+      "geöffnet",
+      "geöffnt",
+      "geöffnen"
+     ],
+     "show": "Der Kiosk hat um acht Uhr ___ . (öffnen)",
+     "answer": "geöffnet"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "i → u",
+      "finden – gefunden, trinken – getrunken, singen – gesungen",
+      "Wir haben ein Lied gesungen."
+     ],
+     [
+      "e → o",
+      "sprechen – gesprochen, helfen – geholfen, treffen – getroffen, nehmen – genommen",
+      "Ich habe Frau Berger getroffen."
+     ],
+     [
+      "ie → o",
+      "schließen – geschlossen, riechen – gerochen, verlieren – verloren",
+      "Er hat seinen Pass verloren."
+     ],
+     [
+      "ei → ie",
+      "schreiben – geschrieben, leihen – geliehen, scheinen – geschienen",
+      "Gestern hat die Sonne geschienen."
+     ]
+    ],
+    "say": [
+     "finden, gefunden. trinken, getrunken. singen, gesungen. Wir haben ein Lied gesungen.",
+     "sprechen, gesprochen. helfen, geholfen. treffen, getroffen. nehmen, genommen. Ich habe Frau Berger getroffen.",
+     "schließen, geschlossen. riechen, gerochen. verlieren, verloren. Er hat seinen Pass verloren.",
+     "schreiben, geschrieben. leihen, geliehen. scheinen, geschienen. Gestern hat die Sonne geschienen."
+    ]
+   },
+   "examples": [
+    "Ich habe heute zwei Liter Wasser getrunken.",
+    "Haben Sie mit Herrn Keller gesprochen?",
+    "Wir haben den Bus genommen.",
+    "Amina hat mir ihr Fahrrad geliehen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "gefindet",
+      "gefunden",
+      "gefinden"
+     ],
+     "show": "Hast du deine Brille ___ ? (finden)",
+     "answer": "gefunden"
+    },
+    {
+     "options": [
+      "schlafen",
+      "schreiben",
+      "schließen"
+     ],
+     "say": "Ich habe das Fenster geschlossen.",
+     "answer": "schließen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "a",
+      "schlafen – geschlafen, waschen – gewaschen, backen – gebacken, tragen – getragen, halten – gehalten",
+      "Ich habe die Hemden gewaschen."
+     ],
+     [
+      "e",
+      "lesen – gelesen, sehen – gesehen, geben – gegeben, essen – gegessen",
+      "Er hat mir den Schlüssel gegeben."
+     ],
+     [
+      "u",
+      "rufen – gerufen",
+      "Hast du mich gerufen?"
+     ]
+    ],
+    "say": [
+     "schlafen, geschlafen. waschen, gewaschen. backen, gebacken. tragen, getragen. halten, gehalten. Ich habe die Hemden gewaschen.",
+     "lesen, gelesen. sehen, gesehen. geben, gegeben. essen, gegessen. Er hat mir den Schlüssel gegeben.",
+     "rufen, gerufen. Hast du mich gerufen?"
+    ]
+   },
+   "examples": [
+    "Ich habe letzte Nacht nur vier Stunden geschlafen.",
+    "Haben Sie meine E-Mail schon gelesen?",
+    "Mein Papa hat Brot gebacken."
+   ],
+   "checks": [
+    {
+     "options": [
+      "gewaschen",
+      "gewascht",
+      "gewäschen"
+     ],
+     "show": "Wer hat die Wäsche ___ ? (waschen)",
+     "answer": "gewaschen"
+    },
+    {
+     "options": [
+      "geesst",
+      "gegessen",
+      "gegisst"
+     ],
+     "show": "Wir haben im Garten ___ . (essen)",
+     "answer": "gegessen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "bringen",
+      "gebracht",
+      "Der Kellner hat die Suppe gebracht."
+     ],
+     [
+      "denken",
+      "gedacht",
+      "Ich habe oft an dich gedacht."
+     ],
+     [
+      "wissen",
+      "gewusst",
+      "Das habe ich gewusst."
+     ],
+     [
+      "kennen",
+      "gekannt",
+      "Wir haben seinen Opa gut gekannt."
+     ],
+     [
+      "stehen",
+      "gestanden",
+      "Der Bus hat zehn Minuten gestanden."
+     ],
+     [
+      "sitzen",
+      "gesessen",
+      "Sie hat am Fenster gesessen."
+     ],
+     [
+      "liegen",
+      "gelegen",
+      "Das Handy hat auf dem Sofa gelegen."
+     ],
+     [
+      "bitten",
+      "gebeten",
+      "Er hat mich um Hilfe gebeten."
+     ],
+     [
+      "tun",
+      "getan",
+      "Was hast du getan?"
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Oh, das habe ich nicht gewusst!",
+    "Meine Nachbarin hat uns einen Kuchen gebracht.",
+    "Ich habe an deinen Geburtstag gedacht."
+   ],
+   "checks": [
+    {
+     "options": [
+      "gewissen",
+      "gewisst",
+      "gewusst"
+     ],
+     "show": "Hast du die Antwort ___ ? (wissen)",
+     "answer": "gewusst"
+    },
+    {
+     "options": [
+      "gebracht",
+      "gebringt",
+      "gebrungen"
+     ],
+     "show": "Diego hat Salat ___ . (bringen)",
+     "answer": "gebracht"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "einkaufen",
+      "eingekauft",
+      "Ich habe schon eingekauft."
+     ],
+     [
+      "aufräumen",
+      "aufgeräumt",
+      "Habt ihr die Küche aufgeräumt?"
+     ],
+     [
+      "auspacken",
+      "ausgepackt",
+      "Sie hat den Koffer ausgepackt."
+     ],
+     [
+      "anrufen",
+      "angerufen",
+      "Herr Keller hat angerufen."
+     ],
+     [
+      "mitbringen",
+      "mitgebracht",
+      "Wir haben Kuchen mitgebracht."
+     ],
+     [
+      "abschließen",
+      "abgeschlossen",
+      "Hast du die Tür abgeschlossen?"
+     ],
+     [
+      "wegwerfen",
+      "weggeworfen",
+      "Er hat die Zeitung weggeworfen."
+     ],
+     [
+      "wegbringen",
+      "weggebracht",
+      "Wer hat den Müll weggebracht?"
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Sofia hat das Licht ausgemacht.",
+    "Der Film hat um acht Uhr angefangen.",
+    "Ich habe das Brot schon eingepackt."
+   ],
+   "checks": [
+    {
+     "options": [
+      "einGEkauft",
+      "EINgekauft",
+      "eingeKAUFT"
+     ],
+     "say": "eingekauft",
+     "answer": "EINgekauft"
+    },
+    {
+     "options": [
+      "geweggenommen",
+      "wegnommen",
+      "weggenommen"
+     ],
+     "show": "Wer hat meinen Stuhl ___ ? (wegnehmen)",
+     "answer": "weggenommen"
+    },
+    {
+     "options": [
+      "angerufen",
+      "geanrufen",
+      "angeruft"
+     ],
+     "show": "Amina hat mich gestern ___ . (anrufen)",
+     "answer": "angerufen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "be-",
+      "bezahlen – bezahlt, bekommen – bekommen, beginnen – begonnen, beenden – beendet",
+      "Wer hat die Rechnung bezahlt?"
+     ],
+     [
+      "ver-",
+      "verkaufen – verkauft, vergessen – vergessen, verstehen – verstanden, versuchen – versucht",
+      "Ich habe seinen Namen vergessen."
+     ],
+     [
+      "er-",
+      "erzählen – erzählt, erklären – erklärt",
+      "Sie hat viel erzählt."
+     ],
+     [
+      "ge-",
+      "gehören – gehört, gewinnen – gewonnen",
+      "Wir haben das Spiel gewonnen."
+     ],
+     [
+      "emp-, ent-",
+      "empfehlen – empfohlen, entschuldigen – entschuldigt",
+      "Der Kellner hat den Fisch empfohlen."
+     ],
+     [
+      "-ieren",
+      "telefonieren – telefoniert, reparieren – repariert",
+      "Arjun hat die Lampe repariert."
+     ]
+    ],
+    "say": [
+     "bezahlen, bezahlt. bekommen, bekommen. beginnen, begonnen. beenden, beendet. Wer hat die Rechnung bezahlt?",
+     "verkaufen, verkauft. vergessen, vergessen. verstehen, verstanden. versuchen, versucht. Ich habe seinen Namen vergessen.",
+     "erzählen, erzählt. erklären, erklärt. Sie hat viel erzählt.",
+     "gehören, gehört. gewinnen, gewonnen. Wir haben das Spiel gewonnen.",
+     "empfehlen, empfohlen. entschuldigen, entschuldigt. Der Kellner hat den Fisch empfohlen.",
+     "telefonieren, telefoniert. reparieren, repariert. Arjun hat die Lampe repariert."
+    ]
+   },
+   "examples": [
+    "Ich habe endlich eine Antwort bekommen.",
+    "Wir haben zwei Stunden telefoniert.",
+    "Hast du schon alles versucht?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "geverkauft",
+      "vergekauft",
+      "verkauft"
+     ],
+     "show": "Meine Eltern haben ihr Haus ___ . (verkaufen)",
+     "answer": "verkauft"
+    },
+    {
+     "options": [
+      "repariert",
+      "gerepariert",
+      "reparieren"
+     ],
+     "show": "Jonas hat sein Fahrrad ___ . (reparieren)",
+     "answer": "repariert"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ja/Nein-Frage",
+      "Hast du gut geschlafen?"
+     ],
+     [
+      "W-Frage",
+      "Wann habt ihr gegessen?"
+     ],
+     [
+      "gestern …",
+      "Gestern habe ich gebügelt."
+     ],
+     [
+      "nicht",
+      "Ich habe das nicht gewusst."
+     ],
+     [
+      "nicht gut",
+      "Ich habe nicht gut geschlafen."
+     ],
+     [
+      "kein",
+      "Ich habe kein Brot gekauft."
+     ],
+     [
+      "noch nicht",
+      "Wir haben noch nicht gegessen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Warum hast du mich nicht geweckt?",
+    "Vorgestern hat Priya kein Fleisch gegessen und gestern auch nicht.",
+    "Habt ihr schon den Müll weggebracht?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Vorgestern ich habe die Fenster geputzt.",
+      "Vorgestern habe ich die Fenster geputzt.",
+      "Vorgestern habe geputzt ich die Fenster."
+     ],
+     "answer": "Vorgestern habe ich die Fenster geputzt."
+    },
+    {
+     "options": [
+      "Ich habe das verstanden nicht.",
+      "Ich nicht habe das verstanden.",
+      "Ich habe das nicht verstanden."
+     ],
+     "answer": "Ich habe das nicht verstanden."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Zettel in der Küche",
+   "de": "Hallo Diego,\nich bin bis Sonntag bei meinen Eltern. Vorher habe ich noch die Küche geputzt und den Müll weggebracht. Deine Wäsche habe ich auch gewaschen, aber leider nicht gebügelt. Das Geschirr in der Spülmaschine ist sauber.\nHerr Keller hat angerufen: Er kommt am Freitag um neun und repariert die Heizung. Bist du dann zu Hause?\nUnd noch etwas: Ich habe meinen Schlüssel verloren! Ich habe zwei Stunden gesucht, aber ich habe ihn nicht gefunden. Hast du ihn vielleicht gesehen?\nViele Grüße\nBen",
+   "checks": [
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Diego muss das Geschirr noch spülen.",
+     "answer": "falsch"
+    },
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Ben hat Diegos Wäsche gewaschen.",
+     "answer": "richtig"
+    },
+    {
+     "options": [
+      "Er bringt einen Schlüssel.",
+      "Er repariert die Heizung.",
+      "Er besichtigt die Wohnung."
+     ],
+     "answer": "Er repariert die Heizung."
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Unser Wochenende",
+   "de": "Liebe Amina,\ndanke für deine Nachricht! Unser Wochenende war schön, aber ich habe nicht viel geschlafen. Am Samstag hatte Arjun Geburtstag. Wir haben fünf Kollegen und zwei Nachbarinnen eingeladen. Vorher hat Arjun die Wohnung geputzt und ich habe gekocht. Eine Nachbarin hat Kuchen mitgebracht. Wir haben gegessen, gesungen und bis ein Uhr getanzt. Leider hat unser Nachbar nicht gut geschlafen. Am Sonntag hat er schon um sieben Uhr laut Musik gemacht und uns geweckt!\nUnd du? Was hast du gemacht?\nLiebe Grüße\nPriya",
+   "checks": [
+    {
+     "options": [
+      "ein Kollege",
+      "Priya",
+      "eine Nachbarin"
+     ],
+     "answer": "eine Nachbarin"
+    },
+    {
+     "options": [
+      "Er hat laut Musik gemacht.",
+      "Er hat bis ein Uhr getanzt.",
+      "Er hat lange geschlafen."
+     ],
+     "answer": "Er hat laut Musik gemacht."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich habe geputzt die Küche.",
+   "Ich habe die Küche geputzt."
+  ],
+  [
+   "Ich habe gestern geeinkauft.",
+   "Ich habe gestern eingekauft."
+  ],
+  [
+   "Er hat lange gearbeit.",
+   "Er hat lange gearbeitet."
+  ],
+  [
+   "Ich habe meine Hose gewascht.",
+   "Ich habe meine Hose gewaschen."
+  ],
+  [
+   "Wir haben die Miete gebezahlt.",
+   "Wir haben die Miete bezahlt."
+  ],
+  [
+   "Hast du deinen Pass gefindet?",
+   "Hast du deinen Pass gefunden?"
+  ],
+  [
+   "Gestern ich habe viel gearbeitet.",
+   "Gestern habe ich viel gearbeitet."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo Papa,\nich war am Wochenende fleißig! Am Samstag habe ich endlich meine Wohnung {0}. Zuerst habe ich den Müll {1}, dann habe ich die Fenster geputzt. Am Sonntag habe ich Brot {2}. Das war nicht einfach! Meine Nachbarin hat mir vorher alles {3}. {4} du schon mal Brot gemacht? Leider habe ich das Salz {5}. Am Abend habe ich mit Amina telefoniert und viel {6}. Wie war dein Wochenende?\nJonas",
+  "gaps": [
+   [
+    [
+     "geaufräumt",
+     "aufgeräumt",
+     "aufräumt"
+    ],
+    "aufgeräumt"
+   ],
+   [
+    [
+     "weggebracht",
+     "wegbringen",
+     "weggebringt"
+    ],
+    "weggebracht"
+   ],
+   [
+    [
+     "gebackt",
+     "backen",
+     "gebacken"
+    ],
+    "gebacken"
+   ],
+   [
+    [
+     "geerklärt",
+     "erklärt",
+     "erklären"
+    ],
+    "erklärt"
+   ],
+   [
+    [
+     "Hat",
+     "Hast",
+     "Habt"
+    ],
+    "Hast"
+   ],
+   [
+    [
+     "vergessen",
+     "vergesst",
+     "gevergessen"
+    ],
+    "vergessen"
+   ],
+   [
+    [
+     "gelachen",
+     "lachen",
+     "gelacht"
+    ],
+    "gelacht"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 40,
+  "starts": [
+   [
+    "Am Samstag habe ich …",
+    "Am Samstag habe ich bis neun Uhr geschlafen."
+   ],
+   [
+    "Zu Hause habe ich …",
+    "Zu Hause habe ich die Küche aufgeräumt."
+   ],
+   [
+    "Mit meiner Familie habe ich …",
+    "Mit meiner Familie habe ich zwei Stunden telefoniert."
+   ],
+   [
+    "Am Sonntag haben wir …",
+    "Am Sonntag haben wir einen Film gesehen."
+   ],
+   [
+    "Leider habe ich …",
+    "Leider habe ich keinen Sport gemacht."
+   ]
+  ],
+  "model": "Hallo Lina,\nich habe heute die Küche geputzt und das Bad aufgeräumt. Den Müll habe ich noch nicht weggebracht. Kannst du das bitte machen? Ich habe auch Brot und Käse gekauft. Bis Sonntag!\nViele Grüße\nJan"
+ },
+ "words": [
+  [
+   "der Haushalt",
+   "noun",
+   "Wer macht bei euch den Haushalt?",
+   "die Haushalte",
+   ""
+  ],
+  [
+   "die Wäsche",
+   "noun",
+   "Die Wäsche ist noch in der Maschine.",
+   "",
+   ""
+  ],
+  [
+   "das Geschirr",
+   "noun",
+   "Das Geschirr steht im Schrank.",
+   "",
+   ""
+  ],
+  [
+   "der Müll",
+   "noun",
+   "Bringst du bitte den Müll weg?",
+   "",
+   ""
+  ],
+  [
+   "die Waschmaschine",
+   "noun",
+   "Die Waschmaschine ist im Keller.",
+   "die Waschmaschinen",
+   ""
+  ],
+  [
+   "die Spülmaschine",
+   "noun",
+   "Mach bitte die Spülmaschine an!",
+   "die Spülmaschinen",
+   ""
+  ],
+  [
+   "der Staubsauger",
+   "noun",
+   "Unser Staubsauger ist sehr laut.",
+   "die Staubsauger",
+   ""
+  ],
+  [
+   "spülen",
+   "verb",
+   "Ich spüle nach dem Essen.",
+   "",
+   "hat gespült"
+  ],
+  [
+   "staubsaugen",
+   "verb",
+   "Oleh hat im Wohnzimmer gestaubsaugt.",
+   "",
+   "hat gestaubsaugt (auch: hat Staub gesaugt)"
+  ],
+  [
+   "bügeln",
+   "verb",
+   "Bügelst du deine T-Shirts?",
+   "",
+   "hat gebügelt"
+  ],
+  [
+   "sauber",
+   "adjective",
+   "Die Küche ist jetzt sauber.",
+   "",
+   ""
+  ],
+  [
+   "schmutzig",
+   "adjective",
+   "Deine Schuhe sind schmutzig.",
+   "",
+   ""
+  ],
+  [
+   "backen",
+   "verb",
+   "Meine Oma hat jeden Tag Brot gebacken.",
+   "",
+   "bäckt (auch: backt), hat gebacken"
+  ],
+  [
+   "bauen",
+   "verb",
+   "Mein Cousin baut ein Haus.",
+   "",
+   "hat gebaut"
+  ],
+  [
+   "malen",
+   "verb",
+   "Sofia malt gern Tiere.",
+   "",
+   "hat gemalt"
+  ],
+  [
+   "singen",
+   "verb",
+   "Priya singt gern im Bad.",
+   "",
+   "hat gesungen"
+  ],
+  [
+   "packen",
+   "verb",
+   "Hast du deinen Koffer schon gepackt?",
+   "",
+   "hat gepackt"
+  ],
+  [
+   "einpacken",
+   "verb",
+   "Pack bitte auch einen Pullover ein!",
+   "",
+   "hat eingepackt"
+  ],
+  [
+   "auspacken",
+   "verb",
+   "Wir haben das Geschenk ausgepackt.",
+   "",
+   "hat ausgepackt"
+  ],
+  [
+   "abschließen",
+   "verb",
+   "Schließen Sie bitte immer die Tür ab!",
+   "",
+   "hat abgeschlossen"
+  ],
+  [
+   "wegwerfen",
+   "verb",
+   "Wirf die Zeitung bitte nicht weg!",
+   "",
+   "wirft weg, hat weggeworfen"
+  ],
+  [
+   "beenden",
+   "verb",
+   "Der Chef hat das Gespräch beendet.",
+   "",
+   "hat beendet"
+  ],
+  [
+   "wecken",
+   "verb",
+   "Weck mich bitte um sieben!",
+   "",
+   "hat geweckt"
+  ],
+  [
+   "verlieren",
+   "verb",
+   "Oleh hat seine Karte verloren.",
+   "",
+   "hat verloren"
+  ],
+  [
+   "versuchen",
+   "verb",
+   "Ich habe es dreimal versucht.",
+   "",
+   "hat versucht"
+  ],
+  [
+   "denken",
+   "verb",
+   "Er denkt oft an seine Familie.",
+   "",
+   "hat gedacht; an + Akkusativ"
+  ],
+  [
+   "fleißig",
+   "adjective",
+   "Die Azubis sind sehr fleißig.",
+   "",
+   ""
+  ],
+  [
+   "faul",
+   "adjective",
+   "Am Sonntag bin ich gern faul.",
+   "",
+   ""
+  ],
+  [
+   "vorgestern",
+   "adverb",
+   "Vorgestern hatte ich frei.",
+   "",
+   ""
+  ],
+  [
+   "vorher",
+   "adverb",
+   "Ich komme um acht. Vorher kaufe ich noch ein.",
+   "",
+   ""
+  ],
+  [
+   "fast",
+   "adverb",
+   "Es ist fast zwölf Uhr.",
+   "",
+   ""
+  ],
+  [
+   "der Spaß",
+   "noun",
+   "Der Kurs macht mir Spaß.",
+   "",
+   ""
+  ]
+ ],
+ "also": {
+  "23": [
+   "Ich habe vorgestern meine Hemden gebügelt",
+   "Meine Hemden habe ich vorgestern gebügelt",
+   "Ich habe meine Hemden vorgestern gebügelt"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Am Samstag hat Jonas die Küche geputzt. Am Sonntag hat er seine Eltern besucht.",
+   [
+    "Er hat geputzt.",
+    "Er hat gekocht.",
+    "Er hat seine Eltern besucht."
+   ],
+   "Er hat seine Eltern besucht."
+  ],
+  [
+   "match",
+   [
+    [
+     "kaufen",
+     "gekauft"
+    ],
+    [
+     "finden",
+     "gefunden"
+    ],
+    [
+     "schreiben",
+     "geschrieben"
+    ],
+    [
+     "bringen",
+     "gebracht"
+    ],
+    [
+     "nehmen",
+     "genommen"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Wir haben am Freitag viel gearbeitet.",
+    "Wir haben am Freitag viel gearbeit.",
+    "Wir haben gearbeitet am Freitag viel."
+   ],
+   "Wir haben am Freitag viel gearbeitet."
+  ],
+  [
+   "gap",
+   "Hast du die Flaschen ___ ? (spülen)",
+   "gespült"
+  ],
+  [
+   "gap",
+   "Frau Lang hat die Tür ___ . (öffnen)",
+   "geöffnet"
+  ],
+  [
+   "gap",
+   "Priya hat früher in Indien ___ . (wohnen)",
+   "gewohnt"
+  ],
+  [
+   "gap",
+   "Wir haben endlich eine Wohnung ___ . (finden)",
+   "gefunden"
+  ],
+  [
+   "gap",
+   "Gestern habe ich meinen Nachbarn ___ . (treffen)",
+   "getroffen"
+  ],
+  [
+   "gap",
+   "Danke, Sie haben mir sehr ___ . (helfen)",
+   "geholfen"
+  ],
+  [
+   "choice",
+   [
+    "Ich habe die Zeitung gelest.",
+    "Ich habe die Zeitung gelesen.",
+    "Ich habe die Zeitung geliesen."
+   ],
+   "Ich habe die Zeitung gelesen."
+  ],
+  [
+   "listen",
+   "Wer hat mein Handy genommen?",
+   "Wer hat mein Handy ___ ?",
+   "genommen"
+  ],
+  [
+   "choice",
+   [
+    "Hast du dein Zimmer geaufräumt?",
+    "Hast du dein Zimmer aufgeräumt?",
+    "Hast du dein Zimmer aufräumt?"
+   ],
+   "Hast du dein Zimmer aufgeräumt?"
+  ],
+  [
+   "gap",
+   "Am Samstag haben wir im Supermarkt ___ . (einkaufen)",
+   "eingekauft"
+  ],
+  [
+   "gap",
+   "Hast du den Pass schon ___ ? (einpacken)",
+   "eingepackt"
+  ],
+  [
+   "listen",
+   "Warum hast du mich nicht angerufen?",
+   "Warum hast du mich nicht ___ ?",
+   "angerufen"
+  ],
+  [
+   "choice",
+   [
+    "Er hat mit Karte gebezahlt.",
+    "Er hat mit Karte begezahlt.",
+    "Er hat mit Karte bezahlt."
+   ],
+   "Er hat mit Karte bezahlt."
+  ],
+  [
+   "gap",
+   "Mein Onkel hat sein Auto ___ . (verkaufen)",
+   "verkauft"
+  ],
+  [
+   "gap",
+   "Wer hat die Waschmaschine ___ ? (reparieren)",
+   "repariert"
+  ],
+  [
+   "match",
+   [
+    [
+     "ein Lied",
+     "gesungen"
+    ],
+    [
+     "einen Brief",
+     "geschrieben"
+    ],
+    [
+     "einen Kuchen",
+     "gebacken"
+    ],
+    [
+     "ein Haus",
+     "gebaut"
+    ],
+    [
+     "ein Bild",
+     "gemalt"
+    ]
+   ]
+  ],
+  [
+   "hear",
+   "Hast du die Spülmaschine angemacht? – Nein, ich habe alles mit der Hand gespült.",
+   [
+    "Das Geschirr ist sauber.",
+    "Das Geschirr ist schmutzig.",
+    "Die Spülmaschine ist an."
+   ],
+   "Das Geschirr ist sauber."
+  ],
+  [
+   "hear",
+   "Wir haben die Koffer schon ausgepackt.",
+   [
+    "Sie suchen ihre Koffer.",
+    "Sie packen gerade.",
+    "Sie sind schon da."
+   ],
+   "Sie sind schon da."
+  ],
+  [
+   "order",
+   "Haben Sie die Tür abgeschlossen"
+  ],
+  [
+   "order",
+   "Vorgestern habe ich meine Hemden gebügelt"
+  ],
+  [
+   "rewrite",
+   "Heute koche ich Suppe. → Gestern …",
+   "Gestern habe ich Suppe gekocht."
+  ],
+  [
+   "rewrite",
+   "Wir räumen die Küche auf. → Am Samstag …",
+   "Am Samstag haben wir die Küche aufgeräumt."
+  ],
+  [
+   "rewrite",
+   "Er bekommt einen Brief. → Vorgestern …",
+   "Vorgestern hat er einen Brief bekommen."
+  ],
+  [
+   "choice",
+   [
+    "Ich habe gestern gearbeitet nicht.",
+    "Ich habe gestern nicht gearbeitet.",
+    "Ich nicht habe gestern gearbeitet."
+   ],
+   "Ich habe gestern nicht gearbeitet."
+  ],
+  [
+   "gap",
+   "Ich habe mit ___ Nachbarin Kaffee getrunken. (mein)",
+   "meiner"
+  ],
+  [
+   "gap",
+   "Am ___ Mai hat Leila die Prüfung gemacht. (3.)",
+   "dritten"
+  ],
+  [
+   "choice",
+   [
+    "Seit wann hast du hier gearbeitet?",
+    "Seit wann arbeitest du hier?",
+    "Vor wann arbeitest du hier?"
+   ],
+   "Seit wann arbeitest du hier?"
+  ],
+  [
+   "speak",
+   "Am Samstag habe ich die Wohnung geputzt."
+  ],
+  [
+   "speak",
+   "Hast du schon den Müll weggebracht?"
+  ]
+ ]
+}

@@ -1,0 +1,1110 @@
+{
+ "id": "a2-03",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Mit wem? Von wem? Dativ mit Präpositionen",
+ "dialogue": {
+  "titleDe": "Vor dem Supermarkt",
+  "lines": [
+   [
+    "Amina",
+    "Hallo Oleh! Kommst du von der Arbeit?"
+   ],
+   [
+    "Oleh",
+    "Nein, von der Werkstatt. Mein Wagen ist schon seit einer Woche dort."
+   ],
+   [
+    "Amina",
+    "Oh! Was ist passiert?"
+   ],
+   [
+    "Oleh",
+    "Der Motor ist kaputt. Jetzt fahre ich täglich mit dem Rad zur Arbeit."
+   ],
+   [
+    "Amina",
+    "Auch bei Regen?"
+   ],
+   [
+    "Oleh",
+    "Ja, leider. Und du? Wohin gehst du?"
+   ],
+   [
+    "Amina",
+    "Zuerst zum Friseur und dann mit einer Freundin auf den Markt."
+   ],
+   [
+    "Oleh",
+    "Wo ist dein Friseur? Ich brauche auch einen Termin."
+   ],
+   [
+    "Amina",
+    "Im Zentrum, direkt gegenüber der Kirche."
+   ],
+   [
+    "Oleh",
+    "Danke! Dann gehe ich morgen nach der Arbeit zu ihm."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "von der Arbeit",
+     "von der Werkstatt",
+     "vom Friseur"
+    ],
+    "answer": "von der Werkstatt"
+   },
+   {
+    "options": [
+     "mit dem Rad",
+     "mit dem Wagen",
+     "mit dem Bus"
+    ],
+    "answer": "mit dem Rad"
+   },
+   {
+    "options": [
+     "neben dem Markt",
+     "hinter der Werkstatt",
+     "gegenüber der Kirche"
+    ],
+    "answer": "gegenüber der Kirche"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "der Freund",
+      "mit dem Freund",
+      "mit einem / meinem / diesem Freund"
+     ],
+     [
+      "die Kollegin",
+      "mit der Kollegin",
+      "mit einer / meiner / dieser Kollegin"
+     ],
+     [
+      "das Kind",
+      "mit dem Kind",
+      "mit einem / meinem / diesem Kind"
+     ]
+    ],
+    "say": [
+     "der Freund, mit dem Freund, mit einem Freund",
+     "die Kollegin, mit der Kollegin, mit einer Kollegin",
+     "das Kind, mit dem Kind, mit einem Kind"
+    ]
+   },
+   "examples": [
+    "Mit wem wohnst du? – Mit meiner Schwester.",
+    "Bei wem hast du Deutsch gelernt? – Bei Frau Berger.",
+    "Bist du mit diesem Handy zufrieden?",
+    "Wir fahren mit dem Zug nach Bonn."
+   ],
+   "checks": [
+    {
+     "show": "Amina lernt oft mit ___ Freundin.",
+     "options": [
+      "einer",
+      "eine",
+      "einem"
+     ],
+     "answer": "einer"
+    },
+    {
+     "options": [
+      "Mit wer gehst du ins Kino?",
+      "Mit wen gehst du ins Kino?",
+      "Mit wem gehst du ins Kino?"
+     ],
+     "answer": "Mit wem gehst du ins Kino?"
+    },
+    {
+     "say": "Er war mit der Chefin in Berlin.",
+     "options": [
+      "mit dem Chef",
+      "mit der Chefin",
+      "mit den Chefs"
+     ],
+     "answer": "mit der Chefin"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "die Kinder",
+      "mit den Kindern"
+     ],
+     [
+      "die Freunde",
+      "mit den Freunden"
+     ],
+     [
+      "die Leute",
+      "mit den Leuten"
+     ],
+     [
+      "die Frauen",
+      "mit den Frauen"
+     ],
+     [
+      "die Autos",
+      "mit den Autos"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Am Sonntag gehen wir mit den Kindern in den Park.",
+    "Ich treffe mich heute mit meinen Freunden.",
+    "In den Hotels gibt es überall Internet.",
+    "Oleh hat mit Herrn Keller telefoniert."
+   ],
+   "checks": [
+    {
+     "show": "Meine Tochter spielt gern mit ___ .",
+     "options": [
+      "Tiere",
+      "Tieren",
+      "Tiers"
+     ],
+     "answer": "Tieren"
+    },
+    {
+     "show": "In dieser Straße gibt es Probleme mit ___ .",
+     "options": [
+      "den Autos",
+      "die Autos",
+      "den Autosn"
+     ],
+     "answer": "den Autos"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "aus",
+      "Er kommt aus dem Haus.",
+      ""
+     ],
+     [
+      "bei",
+      "Ich wohne bei meiner Tante.",
+      ""
+     ],
+     [
+      "mit",
+      "Sie fährt mit der U-Bahn.",
+      ""
+     ],
+     [
+      "nach",
+      "Nach dem Essen schlafe ich.",
+      ""
+     ],
+     [
+      "seit",
+      "Er ist seit einem Monat hier.",
+      ""
+     ],
+     [
+      "von",
+      "Die Karte ist von meiner Oma.",
+      ""
+     ],
+     [
+      "zu",
+      "Ich muss zu einem Termin.",
+      ""
+     ],
+     [
+      "gegenüber",
+      "Die Bank ist gegenüber dem Park.",
+      ""
+     ],
+     [
+      "außer",
+      "Außer mir war niemand da.",
+      ""
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Das Geschenk ist von meinem Bruder.",
+    "Nach der Pause lesen wir einen Text.",
+    "Sie kommt gerade aus der Bibliothek.",
+    "Außer dem Chef sind heute alle da."
+   ],
+   "checks": [
+    {
+     "show": "Der Brief ist ___ meine Nachbarin.",
+     "options": [
+      "von",
+      "mit",
+      "für"
+     ],
+     "answer": "für"
+    },
+    {
+     "options": [
+      "Wir essen heute bei meinem Bruder.",
+      "Wir essen heute bei meinen Bruder.",
+      "Wir essen heute bei mein Bruder."
+     ],
+     "answer": "Wir essen heute bei meinem Bruder."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "bei + dem",
+      "beim",
+      "Oleh ist beim Friseur."
+     ],
+     [
+      "von + dem",
+      "vom",
+      "Kommst du vom Markt?"
+     ],
+     [
+      "zu + dem",
+      "zum",
+      "Wir gehen zum Bäcker."
+     ],
+     [
+      "zu + der",
+      "zur",
+      "Ich bringe die Jacke zur Reinigung."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Ich muss heute noch zum Metzger.",
+    "Meine Frau ist gerade beim Arzt.",
+    "Der Bus fährt vom Bahnhof zur Kirche.",
+    "Am Freitag gehe ich zu einer Freundin."
+   ],
+   "checks": [
+    {
+     "show": "Meine Tochter hat Schmerzen. Sie muss ___ Zahnarzt.",
+     "options": [
+      "zum",
+      "zur",
+      "zu"
+     ],
+     "answer": "zum"
+    },
+    {
+     "show": "Ich komme gerade ___ Bibliothek.",
+     "options": [
+      "vom",
+      "von der",
+      "von den"
+     ],
+     "answer": "von der"
+    },
+    {
+     "options": [
+      "Ich fahre zum einem Freund.",
+      "Ich fahre zu ein Freund.",
+      "Ich fahre zu einem Freund."
+     ],
+     "answer": "Ich fahre zu einem Freund."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "aus",
+      "aus der Flasche, aus dem Haus, aus Indien",
+      ""
+     ],
+     [
+      "von",
+      "vom Arzt, vom Markt, von meiner Chefin",
+      ""
+     ],
+     [
+      "bei",
+      "bei meiner Tante, bei einer Firma, bei Köln",
+      ""
+     ],
+     [
+      "mit",
+      "mit meiner Tante, mit der Bahn, mit dem Kugelschreiber",
+      ""
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Er holt den Schlüssel aus der Tasche.",
+    "Diese Nachricht ist von meinem Vermieter.",
+    "Meine Schwester arbeitet bei einer Versicherung.",
+    "Diego fährt mit dem Motorroller zur Arbeit."
+   ],
+   "checks": [
+    {
+     "show": "Ich komme gerade ___ Zahnarzt.",
+     "options": [
+      "aus dem",
+      "vom",
+      "beim"
+     ],
+     "answer": "vom"
+    },
+    {
+     "show": "Ich habe einen Brief ___ Bank bekommen.",
+     "options": [
+      "von meiner",
+      "aus meiner",
+      "bei meiner"
+     ],
+     "answer": "von meiner"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "vom Arzt",
+      "beim Arzt",
+      "zum Arzt"
+     ],
+     [
+      "von der Arbeit",
+      "bei der Arbeit",
+      "zur Arbeit"
+     ],
+     [
+      "aus Berlin",
+      "in Berlin",
+      "nach Berlin"
+     ],
+     [
+      "aus der Türkei",
+      "in der Türkei",
+      "in die Türkei"
+     ],
+     [
+      "aus dem Kino",
+      "im Kino",
+      "ins Kino"
+     ],
+     [
+      "von zu Hause",
+      "zu Hause",
+      "nach Hause"
+     ]
+    ],
+    "say": [
+     "vom Arzt, beim Arzt, zum Arzt",
+     "von der Arbeit, bei der Arbeit, zur Arbeit",
+     "aus Berlin, in Berlin, nach Berlin",
+     "aus der Türkei, in der Türkei, in die Türkei",
+     "aus dem Kino, im Kino, ins Kino",
+     "von zu Hause, zu Hause, nach Hause"
+    ]
+   },
+   "examples": [
+    "Ich war bis acht bei der Arbeit.",
+    "Nächstes Jahr fahren wir in die Schweiz.",
+    "Bist du morgen zu Hause?",
+    "Wann fährst du nach Hamburg?"
+   ],
+   "checks": [
+    {
+     "show": "Im August fliegen meine Eltern ___ .",
+     "options": [
+      "nach die USA",
+      "zu den USA",
+      "in die USA"
+     ],
+     "answer": "in die USA"
+    },
+    {
+     "show": "Der Kurs ist zu Ende. Diego ist müde und geht ___ .",
+     "options": [
+      "nach Hause",
+      "zu Hause",
+      "zum Haus"
+     ],
+     "answer": "nach Hause"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "seit einer Woche",
+      "Der Wagen ist seit einer Woche in der Werkstatt."
+     ],
+     [
+      "seit Montag",
+      "Seit Montag fahre ich mit dem Rad."
+     ],
+     [
+      "nach der Arbeit",
+      "Nach der Arbeit gehe ich in den Park."
+     ],
+     [
+      "vor einem Jahr",
+      "Vor einem Jahr war ich noch in Kolumbien."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Seit wann wohnst du in Köln?",
+    "Ich lerne seit sechs Monaten Deutsch.",
+    "Nach dem Kurs trinken wir oft einen Kaffee.",
+    "Er ist vor zwei Wochen zurückgekommen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Iryna hat seit zwei Jahren dort gearbeitet.",
+      "Iryna arbeitet seit zwei Jahren dort.",
+      "Iryna arbeitet seit zwei Jahre dort."
+     ],
+     "answer": "Iryna arbeitet seit zwei Jahren dort."
+    },
+    {
+     "show": "Ich habe das Rad ___ einem Monat gekauft.",
+     "options": [
+      "vor",
+      "seit",
+      "bei"
+     ],
+     "answer": "vor"
+    }
+   ]
+  },
+  {
+   "examples": [
+    "Die Bibliothek ist direkt gegenüber der Post.",
+    "Gegenüber von meiner Wohnung ist eine Tankstelle.",
+    "Außer meiner Chefin arbeitet heute niemand.",
+    "Das Café hat täglich außer Montag geöffnet."
+   ],
+   "checks": [
+    {
+     "say": "Außer Priya sind heute alle im Kurs.",
+     "options": [
+      "alle",
+      "Priya",
+      "niemand"
+     ],
+     "answer": "Priya"
+    },
+    {
+     "show": "Der Briefkasten ist gegenüber ___ .",
+     "options": [
+      "die Reinigung",
+      "dem Reinigung",
+      "der Reinigung"
+     ],
+     "answer": "der Reinigung"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "sign",
+   "titleDe": "Einkaufszentrum am Park",
+   "de": "EINKAUFSZENTRUM AM PARK\nWo finden Sie was?\n\n3. Stock\nRestaurant · Kleidung und Schuhe für Kinder · Toiletten\n\n2. Stock\nFriseur · Zahnarzt Dr. Blum · Kleidung für Damen und Herren\n\n1. Stock\nBücher und Zeitungen · Handys und Computer · Lampen und Möbel\n\nAm Eingang\nSupermarkt · Bäcker · Metzger · Blumen · Reinigung · Briefkasten\n\nHinter dem Haus\nTankstelle · Werkstatt für Autos und Fahrräder\n\nWir haben täglich außer Sonntag von 9 bis 20 Uhr geöffnet.\nDer Bäcker hat auch am Sonntag von 8 bis 11 Uhr geöffnet.",
+   "checks": [
+    {
+     "options": [
+      "2. Stock",
+      "3. Stock",
+      "anderer Ort"
+     ],
+     "answer": "3. Stock"
+    },
+    {
+     "options": [
+      "1. Stock",
+      "2. Stock",
+      "anderer Ort"
+     ],
+     "answer": "anderer Ort"
+    },
+    {
+     "options": [
+      "Brötchen",
+      "Blumen",
+      "Zeitungen"
+     ],
+     "answer": "Brötchen"
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Unsere neue Straße",
+   "de": "Liebe Amina,\nseit drei Wochen wohnen wir jetzt in der Innenstadt. Unsere Straße ist laut, aber sehr praktisch. Gegenüber vom Haus ist ein Bäcker, und zum Supermarkt gehe ich nur zwei Minuten zu Fuß. Arjun fährt täglich mit dem Rad zur Arbeit. Den Wagen brauchen wir nur am Wochenende.\nAm Dienstag war ich mit einer Nachbarin auf dem Markt. Sie kommt aus Portugal und wohnt seit zehn Jahren hier. Danach haben wir bei ihr Tee getrunken. Außer ihr kenne ich im Haus noch niemanden.\nBesuchst du uns bald?\nLiebe Grüße\nPriya",
+   "checks": [
+    {
+     "options": [
+      "mit dem Rad",
+      "mit dem Wagen",
+      "zu Fuß"
+     ],
+     "answer": "mit dem Rad"
+    },
+    {
+     "options": [
+      "auf dem Markt",
+      "bei Priya",
+      "bei der Nachbarin"
+     ],
+     "answer": "bei der Nachbarin"
+    },
+    {
+     "show": "Priya kennt schon viele Leute im Haus.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich fahre mit der Bus.",
+   "Ich fahre mit dem Bus."
+  ],
+  [
+   "Sie spielt mit die Kinder.",
+   "Sie spielt mit den Kindern."
+  ],
+  [
+   "Mit wer hast du gesprochen?",
+   "Mit wem hast du gesprochen?"
+  ],
+  [
+   "Ich wohne hier seit ein Jahr.",
+   "Ich wohne seit einem Jahr hier."
+  ],
+  [
+   "Ich gehe zu Arzt.",
+   "Ich gehe zum Arzt."
+  ],
+  [
+   "Ich komme aus dem Zahnarzt.",
+   "Ich komme vom Zahnarzt."
+  ],
+  [
+   "Um sechs gehe ich zu Hause.",
+   "Um sechs gehe ich nach Hause."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo Priya,\nich bin gerade {0} Arbeit gekommen und sehr müde. Mein Motorroller ist schon {1} einer Woche in der Werkstatt. Jetzt fahre ich immer {2} dem Bus. Am Samstag gehe ich mit {3} Freunden auf den Markt. Kommst du mit? Wir treffen uns um zehn {4} Jonas. Seine Wohnung ist direkt gegenüber {5} Kirche.\nViele Grüße\nDiego",
+  "gaps": [
+   [
+    [
+     "vom",
+     "von der",
+     "zur"
+    ],
+    "von der"
+   ],
+   [
+    [
+     "seit",
+     "vor",
+     "nach"
+    ],
+    "seit"
+   ],
+   [
+    [
+     "bei",
+     "aus",
+     "mit"
+    ],
+    "mit"
+   ],
+   [
+    [
+     "meinen",
+     "meine",
+     "meinem"
+    ],
+    "meinen"
+   ],
+   [
+    [
+     "nach",
+     "bei",
+     "zu"
+    ],
+    "bei"
+   ],
+   [
+    [
+     "die",
+     "dem",
+     "der"
+    ],
+    "der"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 40,
+  "starts": [
+   [
+    "Karte: „Arbeit?“",
+    "Wie kommen Sie zur Arbeit?"
+   ],
+   [
+    "Karte: „Mit wem?“",
+    "Mit wem wohnen Sie zusammen?"
+   ],
+   [
+    "Ich lebe seit …",
+    "Ich lebe seit drei Jahren in Deutschland."
+   ],
+   [
+    "Nach der Arbeit …",
+    "Nach der Arbeit gehe ich oft zum Supermarkt."
+   ],
+   [
+    "Gegenüber von meiner Wohnung …",
+    "Gegenüber von meiner Wohnung ist ein Park."
+   ]
+  ],
+  "model": "Liebe Iryna,\nam Samstag bin ich bis elf Uhr beim Zahnarzt. Danach fahre ich mit der S-Bahn in die Innenstadt. Treffen wir uns um zwölf vor der Bibliothek? Sie ist direkt gegenüber vom Park.\nBis dann!\nAmina"
+ },
+ "words": [
+  [
+   "außer",
+   "expression",
+   "Außer dir kenne ich hier niemanden.",
+   "",
+   "+ Dativ"
+  ],
+  [
+   "gegenüber",
+   "expression",
+   "Die Post ist gegenüber dem Bahnhof.",
+   "",
+   "+ Dativ"
+  ],
+  [
+   "die Kirche",
+   "noun",
+   "Die Kirche ist 200 Jahre alt.",
+   "die Kirchen",
+   ""
+  ],
+  [
+   "der Markt",
+   "noun",
+   "Auf dem Markt kaufe ich Obst.",
+   "die Märkte",
+   ""
+  ],
+  [
+   "der Park",
+   "noun",
+   "Am Sonntag gehen wir in den Park.",
+   "die Parks",
+   ""
+  ],
+  [
+   "das Zentrum",
+   "noun",
+   "Das Hotel liegt im Zentrum.",
+   "die Zentren",
+   ""
+  ],
+  [
+   "der Supermarkt",
+   "noun",
+   "Der Supermarkt schließt um 22 Uhr.",
+   "die Supermärkte",
+   ""
+  ],
+  [
+   "das Einkaufszentrum",
+   "noun",
+   "Im Einkaufszentrum gibt es viele Geschäfte.",
+   "die Einkaufszentren",
+   ""
+  ],
+  [
+   "der Bäcker",
+   "noun",
+   "Der Bäcker hat auch am Sonntag geöffnet.",
+   "die Bäcker",
+   ""
+  ],
+  [
+   "der Friseur",
+   "noun",
+   "Ich habe um drei einen Termin beim Friseur.",
+   "die Friseure",
+   ""
+  ],
+  [
+   "die Bibliothek",
+   "noun",
+   "In der Bibliothek kann ich gut lernen.",
+   "die Bibliotheken",
+   ""
+  ],
+  [
+   "die Werkstatt",
+   "noun",
+   "Mein Auto ist in der Werkstatt.",
+   "die Werkstätten",
+   ""
+  ],
+  [
+   "die Reinigung",
+   "noun",
+   "Ich habe zwei Hemden zur Reinigung gebracht.",
+   "die Reinigungen",
+   ""
+  ],
+  [
+   "das Rad",
+   "noun",
+   "Mein Rad steht vor dem Haus.",
+   "die Räder",
+   ""
+  ],
+  [
+   "der Reifen",
+   "noun",
+   "Ich brauche zwei Reifen für mein Rad.",
+   "die Reifen",
+   ""
+  ],
+  [
+   "der Wagen",
+   "noun",
+   "Der Wagen ist schon zehn Jahre alt.",
+   "die Wagen",
+   ""
+  ],
+  [
+   "der Motorroller",
+   "noun",
+   "Der Motorroller hat 900 Euro gekostet.",
+   "die Motorroller",
+   ""
+  ],
+  [
+   "überall",
+   "adverb",
+   "Hier gibt es überall Cafés.",
+   "",
+   ""
+  ],
+  [
+   "direkt",
+   "adverb",
+   "Die Haltestelle ist direkt vor dem Haus.",
+   "",
+   ""
+  ],
+  [
+   "täglich",
+   "adverb",
+   "Der Laden hat täglich bis 20 Uhr geöffnet.",
+   "",
+   ""
+  ],
+  [
+   "der Motor",
+   "noun",
+   "Der Motor ist sehr laut.",
+   "die Motoren",
+   ""
+  ],
+  [
+   "der Zahnarzt",
+   "noun",
+   "Der Zahnarzt hat heute keine Zeit.",
+   "die Zahnärzte",
+   ""
+  ],
+  [
+   "der Metzger",
+   "noun",
+   "Der Metzger verkauft auch Salat.",
+   "die Metzger",
+   ""
+  ],
+  [
+   "die Innenstadt",
+   "noun",
+   "In der Innenstadt kann man schlecht parken.",
+   "die Innenstädte",
+   ""
+  ],
+  [
+   "die Tankstelle",
+   "noun",
+   "Die Tankstelle ist Tag und Nacht geöffnet.",
+   "die Tankstellen",
+   ""
+  ],
+  [
+   "der Briefkasten",
+   "noun",
+   "Der Briefkasten ist neben der Tür.",
+   "die Briefkästen",
+   ""
+  ]
+ ],
+ "also": {
+  "17": [
+   "Seit einem Monat arbeitet er in Köln bei einer Firma"
+  ],
+  "20": [
+   "Ich wohne seit zwei Jahren in Köln",
+   "Ich wohne seit zwei Jahren hier in Köln"
+  ],
+  "21": [
+   "Mit wem haben Sie telefoniert",
+   "Mit wem hast du denn telefoniert"
+  ],
+  "23": [
+   "Autowerkstatt"
+  ],
+  "28": [
+   "Gestern habe ich Fleisch beim Metzger gekauft",
+   "Gestern kaufte ich beim Metzger Fleisch"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Ich esse heute mit den Kollegen.",
+   [
+    "mit der Kollegin",
+    "mit dem Kollegen",
+    "mit den Kollegen"
+   ],
+   "mit den Kollegen"
+  ],
+  [
+   "choice",
+   [
+    "Oleh kommt mit den Zug.",
+    "Oleh kommt mit dem Zug.",
+    "Oleh kommt mit der Zug."
+   ],
+   "Oleh kommt mit dem Zug."
+  ],
+  [
+   "match",
+   [
+    [
+     "Woher kommst du?",
+     "Vom Zahnarzt."
+    ],
+    [
+     "Wohin gehst du?",
+     "Zum Zahnarzt."
+    ],
+    [
+     "Bei wem wohnst du?",
+     "Bei meiner Tante."
+    ],
+    [
+     "Mit wem kommst du?",
+     "Mit meiner Tante."
+    ],
+    [
+     "Seit wann wartest du?",
+     "Seit einer Stunde."
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Ich war gestern mit ___ Freund im Park. (ein)",
+   "einem"
+  ],
+  [
+   "gap",
+   "Priya geht mit ___ Nachbarin zum Markt. (die)",
+   "der"
+  ],
+  [
+   "gap",
+   "Nach ___ Film sind wir nach Hause gegangen. (der)",
+   "dem"
+  ],
+  [
+   "gap",
+   "Am Sonntag haben wir bei ___ Großeltern gegessen. (unser)",
+   "unseren"
+  ],
+  [
+   "gap",
+   "Frau Berger spricht mit den ___ . (die Schüler)",
+   "Schülern"
+  ],
+  [
+   "gap",
+   "Er arbeitet seit drei ___ in dieser Firma. (der Monat)",
+   "Monaten"
+  ],
+  [
+   "choice",
+   [
+    "Ich komme gerade vom Friseur.",
+    "Ich komme gerade aus dem Friseur.",
+    "Ich komme gerade von Friseur."
+   ],
+   "Ich komme gerade vom Friseur."
+  ],
+  [
+   "gap",
+   "Nach der Arbeit muss ich noch ___ Bäcker. (zu + dem)",
+   "zum"
+  ],
+  [
+   "gap",
+   "Die Straßenbahn fährt vom Zentrum ___ Bibliothek. (zu + der)",
+   "zur"
+  ],
+  [
+   "choice",
+   [
+    "Im Juli fahren wir nach die Schweiz.",
+    "Im Juli fahren wir zur Schweiz.",
+    "Im Juli fahren wir in die Schweiz."
+   ],
+   "Im Juli fahren wir in die Schweiz."
+  ],
+  [
+   "listen",
+   "Nach dem Kurs gehe ich mit der Nachbarin in den Park.",
+   "Nach dem Kurs gehe ich mit ___ Nachbarin in den Park.",
+   "der"
+  ],
+  [
+   "hear",
+   "Am Montag bin ich beim Zahnarzt. Am Dienstag gehe ich zum Friseur und am Mittwoch mit Oleh in die Bibliothek.",
+   [
+    "beim Zahnarzt",
+    "beim Friseur",
+    "in der Bibliothek"
+   ],
+   "beim Friseur"
+  ],
+  [
+   "hear",
+   "Alle Geschäfte im Einkaufszentrum haben täglich geöffnet, außer am Sonntag.",
+   [
+    "am Samstag",
+    "am Montag",
+    "am Sonntag"
+   ],
+   "am Sonntag"
+  ],
+  [
+   "order",
+   "Seit einem Monat arbeitet er bei einer Firma in Köln"
+  ],
+  [
+   "order",
+   "Nach dem Essen gehen wir zum Metzger"
+  ],
+  [
+   "order",
+   "Mit wem bist du in den Urlaub gefahren"
+  ],
+  [
+   "rewrite",
+   "Ich bin vor zwei Jahren nach Köln gekommen und wohne noch hier. → Ich wohne seit …",
+   "Ich wohne seit zwei Jahren hier."
+  ],
+  [
+   "rewrite",
+   "Ich habe mit meiner Chefin telefoniert. → Mit …?",
+   "Mit wem hast du telefoniert?"
+  ],
+  [
+   "choice",
+   [
+    "Das Café ist gegenüber der Bank.",
+    "Das Café ist gegenüber die Bank.",
+    "Das Café ist gegenüber dem Bank."
+   ],
+   "Das Café ist gegenüber der Bank."
+  ],
+  [
+   "gap",
+   "Mein Auto ist kaputt. Es steht seit gestern in der ___ .",
+   "Werkstatt"
+  ],
+  [
+   "gap",
+   "Diese Schuhe sind ein Geschenk ___ meiner Schwester.",
+   "von"
+  ],
+  [
+   "gap",
+   "Gestern ___ ich mit dem Rad zur Arbeit gefahren. (haben oder sein)",
+   "bin"
+  ],
+  [
+   "gap",
+   "Früher ___ es hier kein Einkaufszentrum. (geben)",
+   "gab"
+  ],
+  [
+   "choice",
+   [
+    "Ich habe meinem Schlüssel beim Friseur vergessen.",
+    "Ich habe meinen Schlüssel beim Friseur vergessen.",
+    "Ich bin meinen Schlüssel beim Friseur vergessen."
+   ],
+   "Ich habe meinen Schlüssel beim Friseur vergessen."
+  ],
+  [
+   "rewrite",
+   "Ich kaufe beim Metzger Fleisch. → Gestern …",
+   "Gestern habe ich beim Metzger Fleisch gekauft."
+  ],
+  [
+   "speak",
+   "Seit einem Jahr wohne ich gegenüber vom Park."
+  ],
+  [
+   "speak",
+   "Mit wem gehst du heute zum Markt?"
+  ]
+ ]
+}

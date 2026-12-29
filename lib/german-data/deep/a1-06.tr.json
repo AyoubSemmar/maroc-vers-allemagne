@@ -1,0 +1,689 @@
+{
+ "title": "Evim — Meine Wohnung",
+ "intro": "Mutfak nerede? Balkon var mı? Her şey dahil kira ne kadar? Ev ararken bu sorulara ihtiyacınız olur; A1 sınavında da küçük ev ilanları okursunuz. Bu derste ayrıca tekrar tekrar karşınıza çıkacak bir dil bilgisi adımı var: in, auf ya da neben gibi sözcüklerden sonra artikel değişir.",
+ "goals": [
+  "evdeki odaların ve eşyaların adlarını söylemek",
+  "neyin olup olmadığını söylemek: es gibt",
+  "bir şeyin nerede olduğunu söylemek: **in der Küche, auf dem Tisch**",
+  "kaçıncı katta oturduğunuzu söylemek",
+  "bir ev ilanını okumak ve toplam kirayı hesaplamak"
+ ],
+ "dialogue": {
+  "scene": "Amina Köln'de bir ev arıyor. Herr Keller ona bir daire gösteriyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun.",
+  "lines": [
+   "İyi günler, Bay Keller! Daire hâlâ boş mu?",
+   "Evet, bir Haziran'dan itibaren. Burada, önde oturma odası var.",
+   "Ne güzel, aydınlık! Peki mutfak nerede?",
+   "Banyonun yanında. Ocak ve buzdolabı yeni.",
+   "Balkon da var mı?",
+   "Hayır, maalesef yok. Evin arkasında bir bahçe var.",
+   "Çok güzel. Kira ne kadar?",
+   "Yan giderler hariç 480 euro. Yan giderler 120 euro.",
+   "Yani her şey dahil 600 euro. Asansör var mı?",
+   "Hayır. Daire ikinci katta."
+  ],
+  "checks": [
+   [
+    "Mutfak nerede?",
+    "Herr Keller şöyle diyor: „Neben dem Bad.“",
+    "Oturma odası önde. Mutfak ise başka bir odanın yanında.",
+    "Evin arkasında bahçe var."
+   ],
+   [
+    "Ne var?",
+    "„Hinter dem Haus gibt es einen Garten.“",
+    "Amina balkon soruyor, o da şöyle diyor: „Nein, leider nicht.“",
+    "Asansörü soruyor, o da „Nein“ diyor."
+   ],
+   [
+    "Amina her ay toplam ne kadar ödüyor?",
+    "480 + 120 = 600. Amina şöyle diyor: „600 Euro warm.“",
+    "Bu yalnızca yan giderler hariç kira.",
+    "Bunlar yalnızca yan giderler."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Evde ne var?",
+   "text": "**es gibt** ile bir şeyin var olduğunu söylersiniz. **Gibt es …?** soru biçimidir, **es gibt kein…** ise onun olmadığını söyler.\n\nes gibt, bir şey için de birçok şey için de aynı kalır: Es gibt **ein** Zimmer. Es gibt **drei** Zimmer.\n\nes gibt'ten sonra Akkusativ kullanılır. Bunu süpermarketten biliyorsunuz: yalnızca **der** değişir.\n\n• der Balkon → Es gibt **einen** Balkon. Es gibt **keinen** Balkon.\n• die Küche → Es gibt **eine** Küche.\n• das Bad → Es gibt **ein** Bad.\n\nOda için iki sözcük: **das Zimmer** oturduğunuz ya da uyuduğunuz odadır. **der Raum** ise ofiste ya da okulda da olabilen herhangi bir mekândır.",
+   "head": [
+    "sözcük",
+    "es gibt ile"
+   ],
+   "examples": [
+    "Bir oturma odası ve bir yatak odası var.",
+    "Burada asansör var mı?",
+    "Burada bahçe yok.",
+    "Duş da var mı?"
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "es gibt'ten sonra der Herd → einen Herd.",
+     "Herd erildir: der. Bu yüzden einen gerekir.",
+     "es gibt'ten sonra der değil, Akkusativ gerekir."
+    ],
+    [
+     "Birinin evine misafirliğe gittiniz. Ne sorarsınız?",
+     "Gibt es …? „… var mı?“ sorusudur.",
+     "„Var mı“ için Almanca ist değil, gibt kullanır.",
+     "es sözcüğü eksik."
+    ]
+   ]
+  },
+  {
+   "title": "Nerede? in dem, in der",
+   "text": "Bakın: **die** Küche, ama in **der** Küche. Neden?\n\n**Wo?** (nerede?) sorusuna cevap verirken in'den sonraki artikel değişir. Bu biçime **Dativ** (yönelme hâli) denir. Yalnızca iki şeyi aklınızda tutun:\n\n• **der** ve **das** → **dem** olur\n• **die** → **der** olur\n\nin dem neredeyse her zaman tek bir kısa sözcük olarak söylenir ve yazılır: **im**. Yani: im Garten, im Bad, ama in der Küche.\n\n„in der Küche“ içindeki der, Küche'yi eril yapmaz. O hâlâ die Küche'dir. Gördüğünüz yalnızca die'nin Dativ biçimidir.\n\nBu ders yalnızca **Wo?** sorusuna cevap verir: bir şey bir yerdedir ve orada kalır. „Mutfağın içine“ demek için Almanca başka bir biçim kullanır. Onu A2'de öğreneceksiniz.",
+   "note": "Türkçede „mutfakta“ diye ada ek gelir ve sözcük aynı kalır. Almancada ise yer söylenince artikel değişir: die Küche → in der Küche.",
+   "head": [
+    "sözcük",
+    "Wo? sorusundan sonra artikel",
+    "Wo?"
+   ],
+   "examples": [
+    "Amina nerede? Mutfakta.",
+    "Dolap yatak odasında.",
+    "Bugün bahçede kahvaltı ediyoruz.",
+    "Anahtar çantada."
+   ],
+   "checks": [
+    [
+     "Biri soruyor: Wo bist du? Hangi cevap doğru?",
+     "die Küche → in der Küche.",
+     "Wo? sorusundan sonra die kalamaz. der olur.",
+     "im, in dem demektir. Bu yalnızca der ve das sözcükleri içindir."
+    ],
+    [
+     "Hangi sözcük uygun?",
+     "das Wohnzimmer → in dem = im.",
+     "in der die sözcükleri içindir. Burada das Wohnzimmer var.",
+     "in die, Wo? sorusuna cevap vermez; üstelik das Wohnzimmer'dir."
+    ]
+   ]
+  },
+  {
+   "title": "Yer bildiren dokuz küçük sözcük",
+   "text": "Bir şeyin nerede olduğunu söyleyen dokuz küçük sözcük vardır. Wo? sorusundan sonra hepsi aynı şekilde çalışır: der ve das için **dem**, die için **der**.\n\nİki çifte daha yakından bakmak gerekir:\n\n• **auf**: bir şeyin üstünde, örneğin auf dem Tisch.\n• **an**: bir şeyin yanında, kenarında ya da hemen dibinde: **an der Wand, am Fenster**. am, an dem'in kısaltmasıdır.\n\n• **auf**: alttaki şeye değer.\n• **über**: daha yüksektedir ve arada boşluk vardır: Die Lampe hängt über dem Tisch.\n\n**zwischen** iki şey ister ve ikisi de Dativ olur: zwischen **dem** Schrank und **der** Tür.\n\nŞimdi şunu deneyin: odanıza bakın ve gördüğünüz şeylerle beş cümle kurun. Yüksek sesle söyleyin.",
+   "head": [
+    "sözcük",
+    "örnek",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "içinde",
+     "-da, yanında (kenarında)",
+     "üstünde",
+     "altında",
+     "yukarısında",
+     "önünde",
+     "arkasında",
+     "yanında",
+     "arasında"
+    ]
+   ],
+   "examples": [
+    "Masa pencerenin yanında.",
+    "Çocuklar sokakta oynuyor.",
+    "Yatak pencere ile kapının arasında.",
+    "Oleh kapının önünde bekliyor."
+   ],
+   "checks": [
+    [
+     "Hangi sözcükler uygun?",
+     "Kahve masanın üstünde: auf.",
+     "an bir şeyin üstü değil, yanıdır.",
+     "in bir şeyin içi içindir."
+    ],
+    [
+     "Hangi sözcükler uygun?",
+     "die Tür → neben der Tür.",
+     "Wo? sorusundan sonra die, der olur.",
+     "dem, der ve das sözcükleri içindir. Burada die Tür var."
+    ],
+    [
+     "Hangi sözcük uygun?",
+     "Lamba yataktan yukarıda asılı, arada boşluk var.",
+     "auf, yatağa değdiği anlamına gelir.",
+     "unter yatağın altı demektir. Lamba orada asılı olamaz."
+    ]
+   ]
+  },
+  {
+   "title": "in einem Zimmer, in meiner Tasche",
+   "text": "**ein, kein, mein, dein, sein** … sözcükleri artikelle aynı son harfleri alır:\n\n• de**m** → eine**m**, meine**m**, unsere**m**\n• de**r** → eine**r**, meine**r**, unsere**r**\n\nYani yeni bir şey öğrenmiyorsunuz. Önce artikeli düşünün: die Tasche → in de**r** Tasche → in meine**r** Tasche.\n\nin einem yazıda **kısaltılmaz**: Ich wohne in einem Haus. (im Haus, belli bir evin içinde demektir.)\n\nBirden fazla şey için Dativ artikeli **den**'dir. Ich kaufe den Tisch cümlesindeki den'e benzer, ama burada çoğula aittir. İsim ayrıca fazladan bir **-n** alır: die Bücher → in **den** Büchern, die Bäume → zwischen **den** Bäumen. Sözcük zaten -n ya da -s ile bitiyorsa hiçbir şey eklenmez: in den Taschen, in den Autos.",
+   "head": [
+    "sözcük",
+    "der, die, das ile",
+    "ein ile",
+    "mein ile"
+   ],
+   "examples": [
+    "Köln'de bir dairede oturuyorum.",
+    "Cep telefonum çantamda.",
+    "Restoran bir otelin içinde.",
+    "Araba ağaçların arasında duruyor."
+   ],
+   "checks": [
+    [
+     "Hangi sözcükler uygun?",
+     "die Wohnung → der → in einer Wohnung.",
+     "eine, Wo? sorusuna cevap vermez. Wo?'dan sonra einer gerekir.",
+     "einem der ve das sözcükleri içindir. Burada die Wohnung var."
+    ],
+    [
+     "Hangi sözcük uygun?",
+     "das Schlafzimmer → dem → meinem.",
+     "meiner die sözcükleri içindir.",
+     "in ve Wo? sorusundan sonra sözcük ekini ister: meinem."
+    ]
+   ]
+  },
+  {
+   "title": "stehen, liegen, hängen",
+   "text": "**sein** ile bir şeyin nerede olduğunu her zaman söyleyebilirsiniz: Das Handy ist im Schlafzimmer. Ama Almanlar çoğu zaman daha kesin bir fiil seçer:\n\n• **stehen**: nesne diktir, çoğu zaman ayakları ya da tabanı üzerinde durur. Dolap, şişe, bardak, araba, bisiklet.\n• **liegen**: nesne yatıktır. Cep telefonu, gazete, anahtarlar, yataktaki bir insan.\n• **hängen**: üstten tutturulmuştur. Lamba, duvardaki fotoğraf.\n\nBir şehir ya da ülke de bir yerde **liegt**: Köln liegt am Rhein.\n\nCümleye yerle başlayabilirsiniz. O zaman sırada fiil, sonra nesne gelir: In der Ecke **steht** ein Stuhl. Birden fazla şey varsa fiil çoğul olur: Auf dem Tisch **stehen** eine Flasche und zwei Gläser.",
+   "head": [
+    "fiil",
+    "örnek",
+    "nasıl"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "dik",
+     "yatık",
+     "üstten tutturulmuş",
+     "yalnızca yerini söylersiniz"
+    ]
+   ],
+   "examples": [
+    "Kanepe duvarın dibinde duruyor.",
+    "Anahtarlar bilgisayarın yanında.",
+    "Köln, Ren Nehri kıyısındadır.",
+    "Köşede bir sandalye var."
+   ],
+   "checks": [
+    [
+     "Hangi cümle kulağa doğru geliyor?",
+     "Dolap diktir: stehen.",
+     "liegen dolabın devrildiği anlamına gelirdi.",
+     "hängen üstten tutturulmuş ve yere değmiyor demektir. Köşedeki Schrank yerde durur."
+    ],
+    [
+     "Hangi sözcük uygun?",
+     "Kâğıt yerde yatıktır: liegt.",
+     "Kâğıt kendi başına dik duramaz.",
+     "Masanın altında kâğıdı üstten tutan bir şey yok."
+    ]
+   ]
+  },
+  {
+   "title": "Hangi kat?",
+   "text": "Dikkatli sayın. Sokak seviyesindeki kat **das Erdgeschoss**'tur (zemin kat). Onun üstündeki kat **der erste Stock**'tur. Yani „im dritten Stock“, sokaktan üç kat yukarıda demektir. Birçok kişi **die Etage** de der: in der dritten Etage.\n\nKaçıncı kat olduğunu söylemek için tarihte olduğu gibi **im** ve **-en**'li sayı kullanılır: am dritten Mai, **im dritten Stock**.\n\nAsansörde Erdgeschoss için **E** ya da **EG**, alt kat için U ya da UG harflerini görürsünüz. İlanlarda **OG** (Obergeschoss) zemin katın üstündeki bir kattır: 3. OG = dritter Stock.\n\nEvinizi birine gösterirken beş küçük sözcük işinize yarar. Bunlar artikelsiz, tek başına kullanılır:\n\n• **oben** (yukarıda) – **unten** (aşağıda)\n• **vorn** ya da **vorne** (önde) – **hinten** (arkada)\n• **draußen** (dışarıda)\n\n**daneben** onun yanında demektir: Hier ist das Bad und daneben die Küche.",
+   "head": [
+    "kat",
+    "Wo?"
+   ],
+   "examples": [
+    "Aşağıda, zemin katta oturuyoruz.",
+    "Herr Keller yukarıda, dördüncü katta oturuyor.",
+    "Yatak odası arkada ve çok sessiz.",
+    "Binada beş kat var, asansör yok."
+   ],
+   "checks": [
+    [
+     "Asansörde bu düğmeleri görüyorsunuz. Daire nerede?",
+     "1, zemin katın üstündeki birinci kattır.",
+     "Zemin kat E harfidir.",
+     "İkinci katın numarası 2'dir."
+    ],
+    [
+     "Hangi sözcükler uygun?",
+     "im + -en'li sayı.",
+     "in dem burada eksik. im gerekir.",
+     "Kat için Almanca auf değil, im kullanır."
+    ]
+   ]
+  },
+  {
+   "title": "Ev ilanı nasıl okunur?",
+   "text": "İlanlarda kısaltmalar kullanılır. Şu birkaçını öğrenin, neredeyse her ilanı okuyabilirsiniz.\n\n**Odalar:** Yalnızca oturma ve yatak odaları Zimmer sayılır. Mutfak, banyo ve koridor sayılmaz. Yani **2-Zimmer-Wohnung**'da bir oturma odası ve bir yatak odası, ayrıca mutfak ve banyo vardır.\n\n**Para:** İki fiyat vardır.\n\n• **Kaltmiete (KM)**: yalnızca daire.\n• **Nebenkosten (NK)**: su, çöp, merdiven ve çoğu zaman ısınma.\n• Kaltmiete + Nebenkosten = **Warmmiete (WM)**. Ev sahibine her ay ödediğiniz tutar budur.\n\nElektrik ve internet genellikle ayrı ödenir. İnsanlar **500 Euro kalt** ya da **630 Euro warm** da der.\n\n**Kaution** (depozito) başlangıçta ödediğiniz paradır. Çıkarken her şey yolundaysa geri alırsınız. Üç aylık Kaltmiete'ye kadar olabilir.\n\nEvi görmeden sizden para isteyen olursa ödemeyin.",
+   "note": "Türkiye'deki „1+1“ Almanya'da „2-Zimmer-Wohnung“ demektir: oturma odası da Zimmer sayılır. „2+1“ ise 3 Zimmer'dir.",
+   "head": [
+    "ilanda",
+    "açılımı",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "oturma odası ve yatak odası",
+     "metrekare",
+     "yan giderler hariç kira",
+     "yan giderler",
+     "yan giderler dahil kira",
+     "zemin katta / üçüncü katta",
+     "depozito",
+     "1 Mayıs'tan itibaren taşınabilirsiniz"
+    ]
+   ],
+   "examples": [
+    "Dairede iki oda, bir mutfak ve bir banyo var.",
+    "Yan giderler ne kadar?",
+    "Daire 54 metrekare.",
+    "Daire Mayıs'tan itibaren boş mu?"
+   ],
+   "checks": [
+    [
+     "Warmmiete ne kadar?",
+     "500 + 130 = 630.",
+     "Bu yalnızca Kaltmiete.",
+     "Nebenkosten toplanır, çıkarılmaz."
+    ],
+    [
+     "„2-Zi.“ hangi iki odayı anlatır?",
+     "Bir oturma odası ve bir yatak odası. Mutfak ve banyo sayılmaz.",
+     "Mutfak Zimmer sayılmaz.",
+     "Bunlar iki değil, üç oda."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "İki ilanı sınavdaki gibi okuyun: önce soruyu, sonra ilanda ilgili yeri bulun.",
+   "checks": [
+    [
+     "Oleh ve Iryna'nın bir kızı var. İki odaya ihtiyaçları var ve balkon istiyorlar. Hangi ilan uygun?",
+     "A ilanında iki oda ve bir balkon var.",
+     "B ilanında yalnızca bir oda var, balkon yok."
+    ],
+    [
+     "Diego'nun hiç eşyası yok ve en fazla 500 euro ödeyebiliyor. Hangi ilan uygun?",
+     "B ilanında yatak, dolap, masa ve sandalyeler var ve toplam 450 euro.",
+     "A dairesi toplam 700 euro; ilanda yatak ya da dolaptan söz edilmiyor."
+    ],
+    [
+     "A dairesi yan giderlerle birlikte ayda ne kadar?",
+     "KM 560 + NK 140 = 700.",
+     "560 yalnızca Kaltmiete.",
+     "Yan giderler 280 değil, 140."
+    ],
+    [
+     "A dairesinde ne var?",
+     "2-Zi.-Wohnung: bir oturma odası ve bir yatak odası, ayrıca mutfak ve banyo.",
+     "Bu bir 3-Zi.-Wohnung olurdu.",
+     "Bu bir 1-Zi.-Wohnung olurdu. Mutfak sayılmaz."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Wo? → die, der olur: in der Küche.",
+  "es gibt'ten sonra der Balkon → einen Balkon.",
+  "die Wohnung → in einer Wohnung.",
+  "das Zimmer → in meinem Zimmer.",
+  "Duvarın üstü değil, yanı vardır: an der Wand.",
+  "Kat için im gerekir: im dritten Stock.",
+  "Wo steht das Auto? das Haus → vor dem Haus."
+ ],
+ "cloze": {
+  "task": "Iryna yeni daire hakkında bir arkadaşına yazıyor. Her boşluk için doğru sözcüğü seçin.",
+  "why": [
+   "Kat için im gerekir: im zweiten Stock.",
+   "zwischen + Dativ: die Tür → der Tür.",
+   "Sofia'nın odası: ihr Zimmer. das Zimmer olduğu için in ihrem Zimmer.",
+   "Masa ve sandalyeler diktir: stehen.",
+   "es gibt'ten sonra der Balkon → einen Balkon.",
+   "Balkonun üstünde olunur: auf dem Balkon."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce sizinle ilgili: bu soruları yüksek sesle cevaplayın. Konuşma sınavının 2. bölümünde konu Wohnen olabilir; o zaman böyle sorular sorulur. Sonra örnek cevaba bakın.",
+  "startsText": [
+   "Bonn'da bir dairede oturuyorum.",
+   "Yukarıda, dördüncü katta oturuyorum.",
+   "İki oda, bir mutfak ve bir banyo var.",
+   "Oturma odasında bir kanepe ve bir masa duruyor.",
+   "Yatağım pencerenin yanında."
+  ],
+  "task": "Evinizi ya da odanızı bir arkadaşınıza anlatın (30-55 sözcük). Hayalinizdeki ev de olabilir.",
+  "points": [
+   "hangi kat ve hangi şehir ya da sokak",
+   "hangi odalar var",
+   "iki üç eşyanın nerede olduğu",
+   "olmayan bir şey"
+  ],
+  "check": [
+   "Dört noktanın hepsi hakkında bir şey yazdım.",
+   "in, auf, neben … sözcüklerinden sonra dem ya da der, einem ya da einer kullandım.",
+   "es gibt'ten sonra der sözcükleri için einen kullandım.",
+   "Masa ve yataklar stehen, lambalar hängen."
+  ]
+ },
+ "words": [
+  [
+   "daire",
+   "Dairemiz küçük."
+  ],
+  [
+   "stüdyo daire, genellikle eşyalı",
+   "Stüdyo daire pahalı."
+  ],
+  [
+   "oda, mekân",
+   "Oda çok aydınlık."
+  ],
+  [
+   "mutfak",
+   "Diego mutfakta yemek yapıyor."
+  ],
+  [
+   "banyo",
+   "Banyonun penceresi yok."
+  ],
+  [
+   "tuvalet",
+   "Tuvalet nerede?"
+  ],
+  [
+   "duş",
+   "Duş bozuk."
+  ],
+  [
+   "oturma odası",
+   "Akşam oturma odasındayız."
+  ],
+  [
+   "yatak odası",
+   "Yatak odası karanlık."
+  ],
+  [
+   "balkon",
+   "Çiçekler balkonda."
+  ],
+  [
+   "bahçe",
+   "Çocuklar bahçede oynuyor."
+  ],
+  [
+   "kapı",
+   "Kapının önünde bir bisiklet duruyor."
+  ],
+  [
+   "pencere",
+   "Odada iki pencere var."
+  ],
+  [
+   "duvar",
+   "Duvarda bir saat asılı."
+  ],
+  [
+   "eşya, mobilya",
+   "Eşyalar eski."
+  ],
+  [
+   "kanepe",
+   "Oğlum kanepede uyuyor."
+  ],
+  [
+   "ocak",
+   "Ocak yeni."
+  ],
+  [
+   "buzdolabı",
+   "Süt buzdolabında."
+  ],
+  [
+   "kira",
+   "Kira çok yüksek."
+  ],
+  [
+   "yan giderler (su, çöp, ısınma …)",
+   "Yan giderler 110 euro."
+  ],
+  [
+   "depozito",
+   "Depozito 1.200 euro."
+  ],
+  [
+   "kiralamak (kiracı olarak)",
+   "Bir ev kiralıyoruz."
+  ],
+  [
+   "kiraya vermek",
+   "Bayan Klein iki oda kiraya veriyor."
+  ],
+  [
+   "ev sahibi",
+   "Bay Keller benim ev sahibim."
+  ],
+  [
+   "taşınmak",
+   "Mayıs'ta taşınıyoruz."
+  ],
+  [
+   "kat",
+   "Ofis birinci katta."
+  ],
+  [
+   "zemin kat",
+   "Fırın zemin katta."
+  ],
+  [
+   "merdiven",
+   "Merdiven çok uzun."
+  ],
+  [
+   "asansör",
+   "Asansör bugün bozuk."
+  ],
+  [
+   "köşe",
+   "Dolap köşede."
+  ],
+  [
+   "orta",
+   "Masa ortada."
+  ],
+  [
+   "metrekare",
+   "Oda 18 metrekare."
+  ],
+  [
+   "durmak (dik)",
+   "Sandalye masanın yanında duruyor."
+  ],
+  [
+   "durmak (yatık)",
+   "Gazete kanepenin üstünde duruyor."
+  ],
+  [
+   "asılı olmak",
+   "Lamba ortada asılı."
+  ],
+  [
+   "sakin",
+   "Sokak sakin."
+  ],
+  [
+   "gürültülü, yüksek sesli",
+   "Müzik çok gürültülü."
+  ],
+  [
+   "sessiz",
+   "Buzdolabı sessiz."
+  ],
+  [
+   "geniş",
+   "Yatak iki metre genişliğinde."
+  ],
+  [
+   "yüksek",
+   "Dolap çok yüksek."
+  ],
+  [
+   "yukarıda",
+   "Banyo yukarıda."
+  ],
+  [
+   "aşağıda",
+   "Aşağıda bir aile oturuyor."
+  ],
+  [
+   "önde",
+   "Ofis önde."
+  ],
+  [
+   "arkada",
+   "Bahçe arkada."
+  ],
+  [
+   "dışarıda",
+   "Çocuklar dışarıda."
+  ],
+  [
+   "yanında",
+   "Burası banyo, yanında da mutfak."
+  ],
+  [
+   "boş, serbest",
+   "Bu sandalye boş mu?"
+  ]
+ ],
+ "practice": [
+  [
+   "Dinleyin: gazete nerede?",
+   "unter = sandalyenin altında."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Wo? sorusundan sonra der Tisch → auf dem Tisch."
+  ],
+  [
+   "Karşıt anlamlıları eşleştirin.",
+   "Evi olan vermietet, eve ihtiyacı olan mietet."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "es gibt'ten sonra der Schrank → einen Schrank."
+  ],
+  [
+   "Doğru artikeli yazın.",
+   "Wo? das Haus → dem Haus."
+  ],
+  [
+   "Doğru artikeli yazın.",
+   "Wo? die Treppe → der Treppe."
+  ],
+  [
+   "Doğru artikeli yazın.",
+   "Wo? der Schrank → dem Schrank."
+  ],
+  [
+   "Doğru artikeli yazın.",
+   "Wo? das Sofa → dem Sofa."
+  ],
+  [
+   "ein sözcüğünün doğru biçimini yazın.",
+   "das Apartment → dem → einem."
+  ],
+  [
+   "Parantez içindeki sözcüğün doğru biçimini yazın.",
+   "die Tasche → der → meiner."
+  ],
+  [
+   "Parantez içindeki sözcüğün doğru biçimini yazın.",
+   "die Tür → der → unserer."
+  ],
+  [
+   "İlandaki kısaltmaları anlamlarıyla eşleştirin.",
+   "EG = Erdgeschoss, sokak seviyesindeki kat. NK = Nebenkosten."
+  ],
+  [
+   "Sözcükleri sıraya koyun: Yatağın yanında bir lamba var. Yerle başlayın.",
+   "Yer 1. konumda, sonra fiil gelir: Neben dem Bett steht …"
+  ],
+  [
+   "Sözcükleri sıraya koyun: Evin arkasında bahçe var mı?",
+   "Evet/hayır sorusu fiille başlar: Gibt es …?"
+  ],
+  [
+   "Tersinden söyleyin.",
+   "der Balkon → neben dem Balkon."
+  ],
+  [
+   "Tersinden söyleyin.",
+   "die Lampe → unter der Lampe."
+  ],
+  [
+   "es gibt ile söyleyin.",
+   "es gibt'ten sonra der Garten → keinen Garten."
+  ],
+  [
+   "Dinleyin ve eksik sözcüğü yazın.",
+   "die Tür → zwischen … und der Tür."
+  ],
+  [
+   "Dinleyin ve eksik sözcüğü yazın.",
+   "fünfte, im'den sonra: fünften."
+  ],
+  [
+   "Ev sahibini dinleyin. Toplam kira ne kadar?",
+   "620 + 130 = 750."
+  ],
+  [
+   "Şunu okuyorsunuz: 3-Zi.-Wohnung. Dairede ne var?",
+   "Üç oda, örneğin iki yatak odası ve bir oturma odasıdır. Mutfak ve banyo sayılmaz."
+  ],
+  [
+   "Hangi fiil uygun? Doğru biçimi yazın.",
+   "Fotoğraf masada yatık duruyor: liegt."
+  ],
+  [
+   "Hangi fiil uygun? Doğru biçimi yazın.",
+   "Buzdolabı diktir: steht."
+  ],
+  [
+   "Parantez içindeki sözcüğü artikelle kısaltarak yazın.",
+   "das Bad → in dem = im."
+  ],
+  [
+   "Almanca söyleyin: Banyo yatak odasının yanında.",
+   ""
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Duvardaki saat: an ve die Wand → der Wand."
+  ],
+  [
+   "Sözcükleri sıraya koyun: Bir Mayıs'ta taşınıyoruz. Tarihle başlayın.",
+   "umziehen iki parçalıdır: ziehen 2. konumda, um sonda."
+  ],
+  [
+   "„o“ anlamına gelen doğru sözcüğü yazın.",
+   "der Tisch → er."
+  ],
+  [
+   "Çoğulunu yazın.",
+   "der Stuhl, die Stühle."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "der Balkon → keinen Balkon. Böyle bir ismin önünde nicht durmaz."
+  ],
+  [
+   "Herr Keller ne zaman geliyor?",
+   "dritten ayın 3'üdür ve halb fünf 16:30'dur, beşe yarım saat var."
+  ],
+  [
+   "Almanca söyleyin: Birinci katta bir daire arıyorum.",
+   ""
+  ]
+ ]
+}

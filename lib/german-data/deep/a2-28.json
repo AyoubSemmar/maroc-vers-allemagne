@@ -1,0 +1,1131 @@
+{
+ "id": "a2-28",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Wann passt es dir? Zusammen planen",
+ "dialogue": {
+  "titleDe": "Hast du am Samstag schon etwas vor?",
+  "lines": [
+   [
+    "Jonas",
+    "Amina, hast du am Samstag schon etwas vor?"
+   ],
+   [
+    "Amina",
+    "Nein, noch nichts. Warum fragst du?"
+   ],
+   [
+    "Jonas",
+    "Im Stadtpark findet ein Festival statt. Hast du Lust?"
+   ],
+   [
+    "Amina",
+    "Gute Idee! Wann fängt es an?"
+   ],
+   [
+    "Jonas",
+    "Um 17 Uhr. Sollen wir uns um halb fünf treffen?"
+   ],
+   [
+    "Amina",
+    "Da kann ich leider nicht, weil ich bis fünf arbeiten muss. Geht es auch um sechs?"
+   ],
+   [
+    "Jonas",
+    "Ja, das passt mir gut. Wo treffen wir uns?"
+   ],
+   [
+    "Amina",
+    "Am besten vor dem Café am Park. Ich bringe einen Salat mit."
+   ],
+   [
+    "Jonas",
+    "Super, dann kaufe ich die Getränke."
+   ],
+   [
+    "Amina",
+    "Also, wir treffen uns am Samstag um sechs vor dem Café. Abgemacht!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "um halb fünf",
+     "um 17 Uhr",
+     "um sechs"
+    ],
+    "answer": "um 17 Uhr"
+   },
+   {
+    "options": [
+     "Sie muss arbeiten.",
+     "Sie hat keine Lust.",
+     "Sie macht einen Salat."
+    ],
+    "answer": "Sie muss arbeiten."
+   },
+   {
+    "options": [
+     "Er macht einen Salat.",
+     "Er kauft die Karten.",
+     "Er kauft die Getränke."
+    ],
+    "answer": "Er kauft die Getränke."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Wollen wir …?",
+      "Wollen wir ins Kino gehen?"
+     ],
+     [
+      "Sollen wir …?",
+      "Sollen wir zusammen essen?"
+     ],
+     [
+      "Wir könnten …",
+      "Wir könnten einen Ausflug machen."
+     ],
+     [
+      "Lass uns …",
+      "Lass uns ins Theater gehen!"
+     ],
+     [
+      "Wie wäre es mit …?",
+      "Wie wäre es mit einem Kaffee?"
+     ],
+     [
+      "Hast du Lust?",
+      "Am Freitag ist ein Konzert. Hast du Lust?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Wollen wir heute Abend zusammen kochen?",
+    "Wir könnten am Samstag auf den Flohmarkt gehen.",
+    "Wie wäre es mit einem Eis?",
+    "Im Park ist ein Festival. Hast du Lust?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Lass uns gehen heute schwimmen!",
+      "Lass wir heute schwimmen gehen!",
+      "Lass uns heute schwimmen gehen!"
+     ],
+     "answer": "Lass uns heute schwimmen gehen!"
+    },
+    {
+     "options": [
+      "eine",
+      "einer",
+      "einem"
+     ],
+     "show": "Wie wäre es mit ___ Pizza?",
+     "answer": "einer"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Gute Idee! Das passt mir gut."
+     ],
+     [
+      "",
+      "Ja, das klappt. Ich bin dabei!"
+     ],
+     [
+      "",
+      "Da kann ich leider nicht, weil …"
+     ],
+     [
+      "",
+      "Geht es auch am Sonntag?"
+     ],
+     [
+      "",
+      "Vielleicht. Ich muss erst in meinen Kalender sehen."
+     ]
+    ],
+    "say": [
+     "Gute Idee! Das passt mir gut.",
+     "Ja, das klappt. Ich bin dabei!",
+     "Da kann ich leider nicht, weil ich arbeiten muss.",
+     "Geht es auch am Sonntag?",
+     "Vielleicht. Ich muss erst in meinen Kalender sehen."
+    ]
+   },
+   "examples": [
+    "Samstag um zwei? Das passt mir gut.",
+    "Da kann ich leider nicht. Ich bin schon verabredet.",
+    "Können wir den Termin auf nächste Woche verschieben?",
+    "Schade, morgen klappt es nicht. Geht es auch übermorgen?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ja, gern.",
+      "Nein, sie muss arbeiten.",
+      "Sie weiß es noch nicht."
+     ],
+     "say": "Am Sonntag? Das ist lieb von dir, aber da kann ich leider nicht, weil ich arbeiten muss.",
+     "answer": "Nein, sie muss arbeiten."
+    },
+    {
+     "options": [
+      "Ja, das passt mir gut.",
+      "Ja, das passt mich gut.",
+      "Ja, ich passe gut."
+     ],
+     "show": "Geht es am Dienstag um vier?",
+     "answer": "Ja, das passt mir gut."
+    },
+    {
+     "options": [
+      "Nein, Freitag geht nicht.",
+      "Da kann ich leider nicht, weil ich muss arbeiten.",
+      "Da kann ich leider nicht, weil ich arbeiten muss. Geht es auch am Samstag?"
+     ],
+     "answer": "Da kann ich leider nicht, weil ich arbeiten muss. Geht es auch am Samstag?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "um",
+      "um 8 Uhr, um halb neun"
+     ],
+     [
+      "am",
+      "am Montag, am 3. Mai, am Abend"
+     ],
+     [
+      "im",
+      "im Mai, im Sommer"
+     ],
+     [
+      "von … bis",
+      "von 9 bis 12 Uhr, von Montag bis Freitag"
+     ],
+     [
+      "zwischen … und",
+      "zwischen 2 und 4 Uhr"
+     ],
+     [
+      "ab",
+      "ab 8 Uhr, ab dem ersten Mai"
+     ],
+     [
+      "bis",
+      "bis Freitag, bis zum Wochenende"
+     ]
+    ],
+    "say": [
+     "um acht Uhr, um halb neun",
+     "am Montag, am dritten Mai, am Abend",
+     "im Mai, im Sommer",
+     "von neun bis zwölf Uhr, von Montag bis Freitag",
+     "zwischen zwei und vier Uhr",
+     "ab acht Uhr, ab dem ersten Mai",
+     "bis Freitag, bis zum Wochenende"
+    ]
+   },
+   "examples": [
+    "Der Flohmarkt findet am Sonntag statt.",
+    "Ich habe zwischen zwei und vier Uhr Zeit.",
+    "Ab dem ersten Juni habe ich Urlaub.",
+    "Kannst du mir bis zum Wochenende Bescheid sagen?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "bis zur",
+      "bis",
+      "bis zum"
+     ],
+     "show": "Ich habe noch vier Wochen Zeit ___ Prüfung.",
+     "answer": "bis zur"
+    },
+    {
+     "options": [
+      "bis zehn Uhr",
+      "ab zehn Uhr",
+      "um zwei Uhr"
+     ],
+     "say": "Guten Tag! Unsere Kasse ist heute ab zehn Uhr geöffnet. Karten für das Konzert kosten zwölf Euro.",
+     "answer": "ab zehn Uhr"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "vor",
+      "vor dem Kurs"
+     ],
+     [
+      "nach",
+      "nach der Arbeit"
+     ],
+     [
+      "während",
+      "während der Pause"
+     ],
+     [
+      "seit",
+      "seit einem Jahr"
+     ],
+     [
+      "vor",
+      "vor zwei Tagen"
+     ],
+     [
+      "in",
+      "in zwei Wochen"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Vor dem Theater essen wir etwas.",
+    "Nach der Arbeit bin ich mit Jonas verabredet.",
+    "In drei Wochen fahren wir ans Meer.",
+    "Ich lerne seit einem Jahr Deutsch."
+   ],
+   "checks": [
+    {
+     "options": [
+      "vor",
+      "seit",
+      "in"
+     ],
+     "show": "Priya wohnt ___ zwei Jahren in Köln.",
+     "answer": "seit"
+    },
+    {
+     "options": [
+      "Das Konzert ist seit drei Tagen.",
+      "Das Konzert ist vor drei Tagen.",
+      "Das Konzert ist in drei Tagen."
+     ],
+     "answer": "Das Konzert ist in drei Tagen."
+    },
+    {
+     "options": [
+      "dem",
+      "das",
+      "der"
+     ],
+     "show": "Nach ___ Konzert fahren wir nach Hause.",
+     "answer": "dem"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Freitag",
+      "nächsten Freitag",
+      "letzten Freitag",
+      "jeden Freitag"
+     ],
+     [
+      "die Woche",
+      "nächste Woche",
+      "letzte Woche",
+      "jede Woche"
+     ],
+     [
+      "das Wochenende",
+      "nächstes Wochenende",
+      "letztes Wochenende",
+      "jedes Wochenende"
+     ]
+    ],
+    "say": [
+     "nächsten Freitag, letzten Freitag, jeden Freitag",
+     "nächste Woche, letzte Woche, jede Woche",
+     "nächstes Wochenende, letztes Wochenende, jedes Wochenende"
+    ]
+   },
+   "examples": [
+    "Nächste Woche habe ich Frühdienst.",
+    "Wir haben uns letzten Samstag im Café getroffen.",
+    "Jedes Wochenende unternehmen wir etwas zusammen.",
+    "Hast du diesen Freitag schon etwas vor?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich gehe jeder Tag spazieren.",
+      "Ich gehe jeden Tag spazieren.",
+      "Ich gehe am jeden Tag spazieren."
+     ],
+     "answer": "Ich gehe jeden Tag spazieren."
+    },
+    {
+     "options": [
+      "nächste",
+      "nächster",
+      "nächsten"
+     ],
+     "show": "Das Festival findet ___ Monat statt.",
+     "answer": "nächsten"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "am Montag",
+      "montags"
+     ],
+     [
+      "am Sonntag",
+      "sonntags"
+     ],
+     [
+      "am Morgen",
+      "morgens"
+     ],
+     [
+      "am Nachmittag",
+      "nachmittags"
+     ],
+     [
+      "am Abend",
+      "abends"
+     ],
+     [
+      "in der Nacht",
+      "nachts"
+     ]
+    ],
+    "say": [
+     "am Montag, montags",
+     "am Sonntag, sonntags",
+     "am Morgen, morgens",
+     "am Nachmittag, nachmittags",
+     "am Abend, abends",
+     "in der Nacht, nachts"
+    ]
+   },
+   "examples": [
+    "Montags habe ich immer Deutschkurs.",
+    "Der Bus fährt nachts nur einmal pro Stunde.",
+    "Tagsüber arbeite ich, aber abends habe ich Zeit.",
+    "Die Bibliothek ist mittwochs bis 20 Uhr geöffnet."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Nur diesen Sonntag ist die Kasse zu.",
+      "Jeden Sonntag ist die Kasse zu.",
+      "Nur am Sonntag ist die Kasse offen."
+     ],
+     "show": "Schild: „Kasse: sonntags geschlossen“",
+     "answer": "Jeden Sonntag ist die Kasse zu."
+    },
+    {
+     "options": [
+      "Hast du am Freitag Zeit?",
+      "Hast du freitags Zeit?",
+      "Hast du am freitags Zeit?"
+     ],
+     "answer": "Hast du am Freitag Zeit?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich bringe einen Salat mit, du kaufst die Getränke.",
+      ""
+     ],
+     [
+      "Wer kauft die Karten?",
+      ""
+     ],
+     [
+      "Ich kann das machen, wenn du willst.",
+      ""
+     ],
+     [
+      "Also, wir treffen uns am Freitag um sechs vor dem Kino.",
+      ""
+     ],
+     [
+      "Abgemacht! Bis Freitag!",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Du kaufst die Karten und ich reserviere einen Tisch.",
+    "Was soll ich mitbringen?",
+    "Ich kann einen Kuchen backen, wenn du möchtest.",
+    "Also, wir sehen uns am Freitag um acht vor dem Theater."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wann treffen wir uns am Samstag?",
+      "Also, wir treffen uns am Samstag.",
+      "Also, wir treffen uns am Samstag um elf am Bahnhof."
+     ],
+     "answer": "Also, wir treffen uns am Samstag um elf am Bahnhof."
+    },
+    {
+     "options": [
+      "Getränke kaufen",
+      "Brot mitbringen",
+      "einen Salat machen"
+     ],
+     "say": "Also, ich bringe Brot und Käse mit und Amina macht einen Salat. Kannst du die Getränke kaufen?",
+     "answer": "Getränke kaufen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "8 – 10 Uhr",
+      "frei",
+      "Arbeit"
+     ],
+     [
+      "10 – 12 Uhr",
+      "Deutschkurs",
+      "frei"
+     ],
+     [
+      "12 – 14 Uhr",
+      "Essen bei den Eltern",
+      "Friseur"
+     ],
+     [
+      "14 – 16 Uhr",
+      "Zahnarzt",
+      "frei"
+     ],
+     [
+      "16 – 18 Uhr",
+      "frei",
+      "frei"
+     ],
+     [
+      "18 – 20 Uhr",
+      "frei",
+      "Theater mit Anna"
+     ]
+    ]
+   },
+   "examples": [
+    "Geht es bei dir um zehn? – Nein, da habe ich Kurs.",
+    "Ab 16 Uhr habe ich frei. Und du?",
+    "Super, dann treffen wir uns um Viertel nach vier."
+   ],
+   "checks": [
+    {
+     "options": [
+      "um 10 Uhr",
+      "um 14 Uhr",
+      "um 16 Uhr"
+     ],
+     "answer": "um 16 Uhr"
+    },
+    {
+     "options": [
+      "Ja, gern, da habe ich frei.",
+      "Da bin ich leider schon verabredet. Geht es auch um 16 Uhr?",
+      "Leider nicht, da habe ich Deutschkurs."
+     ],
+     "answer": "Da bin ich leider schon verabredet. Geht es auch um 16 Uhr?"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "ad",
+   "titleDe": "Was ist los am Wochenende?",
+   "de": "Freitag, 18. Juni\n20 Uhr: Konzert vor dem Rathaus. Musik aus fünf Ländern. Der Eintritt ist frei. Bei Regen findet das Konzert in der Stadthalle statt.\n\nSamstag, 19. Juni\n8 bis 14 Uhr: Flohmarkt auf dem Marktplatz. Verkäufer können ab 6 Uhr kommen.\n19 Uhr: Theater „Der neue Nachbar“ in der Stadthalle. Karten für 12 Euro an der Kasse.\n\nSonntag, 20. Juni\n10 bis 17 Uhr: Ausstellung „Unsere Stadt früher und heute“ in der Bibliothek. Führungen um 11 und um 15 Uhr.\n14 Uhr: Fußball für alle im Park. Jeder kann mitspielen!",
+   "checks": [
+    {
+     "options": [
+      "vor dem Rathaus",
+      "in der Stadthalle",
+      "in der Bibliothek"
+     ],
+     "answer": "in der Stadthalle"
+    },
+    {
+     "options": [
+      "um 6 Uhr",
+      "um 8 Uhr",
+      "um 14 Uhr"
+     ],
+     "answer": "um 6 Uhr"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Am Sonntag gibt es nur am Nachmittag eine Führung.",
+     "answer": "Falsch"
+    }
+   ]
+  },
+  {
+   "kind": "chat",
+   "titleDe": "Gruppe „Wochenende“",
+   "de": "Priya: Hallo zusammen! Wollen wir am Wochenende etwas unternehmen? In der Bibliothek ist eine Ausstellung.\nDiego: Gute Idee! Am Samstag muss ich leider arbeiten, aber am Sonntag habe ich frei.\nIryna: Sonntag passt mir auch, aber erst ab 13 Uhr. Am Vormittag gehe ich mit Sofia schwimmen.\nPriya: Um 15 Uhr gibt es eine Führung. Klappt das bei euch?\nDiego: Ja, super. Ich kaufe die Getränke.\nIryna: Danke! Dann backe ich einen Kuchen. Nach der Führung können wir in den Park gehen.\nPriya: Also, wir treffen uns am Sonntag um Viertel vor drei vor der Bibliothek.\nDiego: Abgemacht!",
+   "checks": [
+    {
+     "options": [
+      "Diego muss arbeiten.",
+      "Iryna geht schwimmen.",
+      "Die Bibliothek ist geschlossen."
+     ],
+     "answer": "Diego muss arbeiten."
+    },
+    {
+     "options": [
+      "um 13 Uhr",
+      "um 14.45 Uhr",
+      "um 15 Uhr"
+     ],
+     "answer": "um 14.45 Uhr"
+    },
+    {
+     "options": [
+      "Sie kauft die Getränke.",
+      "Sie macht die Führung.",
+      "Sie backt einen Kuchen."
+     ],
+     "answer": "Sie backt einen Kuchen."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Wollen wir gehen ins Kino?",
+   "Wollen wir ins Kino gehen?"
+  ],
+  [
+   "Lass uns zu gehen!",
+   "Lass uns gehen!"
+  ],
+  [
+   "Das passt mich gut.",
+   "Das passt mir gut."
+  ],
+  [
+   "Wie wäre es mit eine Pizza?",
+   "Wie wäre es mit einer Pizza?"
+  ],
+  [
+   "Ich gehe am jeden Freitag ins Kino.",
+   "Ich gehe jeden Freitag ins Kino."
+  ],
+  [
+   "Ich wohne vor einem Jahr in Köln.",
+   "Ich wohne seit einem Jahr in Köln."
+  ],
+  [
+   "Nach die Arbeit habe ich Zeit.",
+   "Nach der Arbeit habe ich Zeit."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo Diego,\nhast du {0} Freitag schon etwas vor? In der Stadthalle ist ein Konzert. {1} du Lust? Es beginnt erst um 20 Uhr. Wir könnten uns also um 18 Uhr treffen und {2} dem Konzert etwas essen. Wie wäre es {3} einer Pizza? Wenn es dir am Freitag nicht {4}, können wir auch am Samstag etwas unternehmen. Da arbeite ich bis halb drei, also habe ich {5} drei Uhr Zeit.\nViele Grüße\nAmina",
+  "gaps": [
+   [
+    [
+     "nächste",
+     "nächsten",
+     "nächster"
+    ],
+    "nächsten"
+   ],
+   [
+    [
+     "Hast",
+     "Bist",
+     "Willst"
+    ],
+    "Hast"
+   ],
+   [
+    [
+     "seit",
+     "nach",
+     "vor"
+    ],
+    "vor"
+   ],
+   [
+    [
+     "mit",
+     "für",
+     "auf"
+    ],
+    "mit"
+   ],
+   [
+    [
+     "passe",
+     "passt",
+     "passen"
+    ],
+    "passt"
+   ],
+   [
+    [
+     "bis",
+     "seit",
+     "ab"
+    ],
+    "ab"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 40,
+  "starts": [
+   [
+    "Vorschlag: „Samstag – schwimmen“",
+    "Wollen wir am Samstag schwimmen gehen?"
+   ],
+   [
+    "Vorschlag: „heute Abend – Pizza“",
+    "Wie wäre es heute Abend mit einer Pizza?"
+   ],
+   [
+    "Leider nein: „Montagabend – Deutschkurs“",
+    "Am Montagabend kann ich leider nicht, weil ich Deutschkurs habe."
+   ],
+   [
+    "Neuer Termin: „Dienstag, 18 Uhr“",
+    "Geht es auch am Dienstag um 18 Uhr?"
+   ],
+   [
+    "Zum Schluss: „Donnerstag, 19 Uhr, Bahnhof“",
+    "Also, wir treffen uns am Donnerstag um 19 Uhr am Bahnhof."
+   ]
+  ],
+  "model": "Liebe Iryna,\nam Sonntag ist im Stadtpark ein Flohmarkt. Hast du Lust? Wir könnten uns um zehn Uhr vor dem Eingang treffen. Ich bringe Kaffee und Brötchen mit. Passt dir das?\nLiebe Grüße\nPriya"
+ },
+ "words": [
+  [
+   "der Vorschlag",
+   "noun",
+   "Dein Vorschlag gefällt mir gut.",
+   "die Vorschläge",
+   ""
+  ],
+  [
+   "vorschlagen",
+   "verb",
+   "Ich schlage vor, dass wir uns um acht treffen.",
+   "",
+   "schlägt vor, hat vorgeschlagen"
+  ],
+  [
+   "die Lust",
+   "noun",
+   "Ich habe heute keine Lust auf Kino.",
+   "",
+   ""
+  ],
+  [
+   "lassen",
+   "verb",
+   "Lass uns morgen telefonieren!",
+   "",
+   "lässt, hat gelassen"
+  ],
+  [
+   "vorhaben",
+   "verb",
+   "Was hast du am Wochenende vor?",
+   "",
+   "hat vor, hat vorgehabt"
+  ],
+  [
+   "unternehmen",
+   "verb",
+   "Wir möchten am Sonntag etwas unternehmen.",
+   "",
+   "unternimmt, hat unternommen"
+  ],
+  [
+   "verabredet sein",
+   "phrase",
+   "Heute Abend bin ich mit Amina verabredet.",
+   "",
+   ""
+  ],
+  [
+   "klappen",
+   "verb",
+   "Hat alles geklappt?",
+   "",
+   "hat geklappt"
+  ],
+  [
+   "verschieben",
+   "verb",
+   "Wir müssen das Treffen leider verschieben.",
+   "",
+   "hat verschoben"
+  ],
+  [
+   "dabei sein",
+   "phrase",
+   "Wir gehen grillen. Bist du dabei?",
+   "",
+   "ist dabei, ist dabei gewesen"
+  ],
+  [
+   "mitspielen",
+   "verb",
+   "Darf ich mitspielen?",
+   "",
+   "spielt mit, hat mitgespielt"
+  ],
+  [
+   "spontan",
+   "adjective",
+   "Heute Abend? Ja, ich bin spontan!",
+   "",
+   ""
+  ],
+  [
+   "abgemacht",
+   "expression",
+   "Um sieben bei mir? – Abgemacht!",
+   "",
+   ""
+  ],
+  [
+   "der Treffpunkt",
+   "noun",
+   "Unser Treffpunkt ist der Eingang vom Park.",
+   "die Treffpunkte",
+   ""
+  ],
+  [
+   "der Kalender",
+   "noun",
+   "Ich schreibe den Termin in meinen Kalender.",
+   "die Kalender",
+   ""
+  ],
+  [
+   "übermorgen",
+   "adverb",
+   "Übermorgen habe ich frei.",
+   "",
+   ""
+  ],
+  [
+   "die Mitternacht",
+   "noun",
+   "Die Party dauert bis Mitternacht.",
+   "",
+   ""
+  ],
+  [
+   "während der Pause",
+   "phrase",
+   "Während der Pause trinken wir Kaffee.",
+   "",
+   ""
+  ],
+  [
+   "die Veranstaltung",
+   "noun",
+   "Die Veranstaltung ist kostenlos.",
+   "die Veranstaltungen",
+   ""
+  ],
+  [
+   "stattfinden",
+   "verb",
+   "Das Fest findet im Garten statt.",
+   "",
+   "findet statt, hat stattgefunden"
+  ],
+  [
+   "das Konzert",
+   "noun",
+   "Das Konzert dauert zwei Stunden.",
+   "die Konzerte",
+   ""
+  ],
+  [
+   "das Festival",
+   "noun",
+   "Auf dem Festival spielen viele Gruppen.",
+   "die Festivals",
+   ""
+  ],
+  [
+   "die Ausstellung",
+   "noun",
+   "Wir haben eine interessante Ausstellung gesehen.",
+   "die Ausstellungen",
+   ""
+  ],
+  [
+   "der Flohmarkt",
+   "noun",
+   "Ich habe die Lampe auf dem Flohmarkt gekauft.",
+   "die Flohmärkte",
+   ""
+  ],
+  [
+   "das Theater",
+   "noun",
+   "Wir gehen heute ins Theater.",
+   "die Theater",
+   ""
+  ]
+ ],
+ "also": {
+  "19": [
+   "Sollen wir uns vor dem Theater um sieben treffen"
+  ],
+  "20": [
+   "Am Samstag findet ein Konzert im Park statt"
+  ]
+ },
+ "practice": [
+  [
+   "choice",
+   [
+    "Wollen wir gehen morgen ins Café?",
+    "Wollen wir morgen ins Café zu gehen?",
+    "Wollen wir morgen ins Café gehen?"
+   ],
+   "Wollen wir morgen ins Café gehen?"
+  ],
+  [
+   "hear",
+   "Am Donnerstag? Da bin ich leider schon verabredet. Aber am Freitag habe ich Zeit.",
+   [
+    "am Donnerstag",
+    "am Freitag",
+    "am Samstag"
+   ],
+   "am Freitag"
+  ],
+  [
+   "match",
+   [
+    [
+     "Wie wäre es",
+     "mit einem Spaziergang?"
+    ],
+    [
+     "Lass uns",
+     "zusammen kochen!"
+    ],
+    [
+     "Hast du",
+     "am Samstag Zeit?"
+    ],
+    [
+     "Wann passt",
+     "es dir am besten?"
+    ],
+    [
+     "Da kann ich",
+     "leider nicht."
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Können wir das Treffen ___ Donnerstag verschieben?",
+   "auf"
+  ],
+  [
+   "gap",
+   "Wie wäre es mit ___ Tasse Tee? (eine)",
+   "einer"
+  ],
+  [
+   "gap",
+   "___ uns heute etwas unternehmen! (lassen)",
+   "Lass"
+  ],
+  [
+   "choice",
+   [
+    "Das passt mir leider nicht.",
+    "Das passt mich leider nicht.",
+    "Das passe mir leider nicht."
+   ],
+   "Das passt mir leider nicht."
+  ],
+  [
+   "gap",
+   "Kommst du am Mittwoch? – Nein, da ___ ich leider nicht. (können)",
+   "kann"
+  ],
+  [
+   "choice",
+   [
+    "Das Festival ist am August.",
+    "Das Festival ist im August.",
+    "Das Festival ist um August."
+   ],
+   "Das Festival ist im August."
+  ],
+  [
+   "gap",
+   "Der Film beginnt genau ___ halb acht.",
+   "um"
+  ],
+  [
+   "gap",
+   "Nach ___ Kurs gehen wir oft in ein Café. (der)",
+   "dem"
+  ],
+  [
+   "gap",
+   "Vor ___ Arbeit bringt Iryna ihre Tochter in den Kindergarten. (die)",
+   "der"
+  ],
+  [
+   "choice",
+   [
+    "Wir haben vor drei Jahren geheiratet.",
+    "Wir haben seit drei Jahren geheiratet.",
+    "Wir haben in drei Jahren geheiratet."
+   ],
+   "Wir haben vor drei Jahren geheiratet."
+  ],
+  [
+   "gap",
+   "Wir sehen uns ___ Samstag wieder. (nächst-)",
+   "nächsten"
+  ],
+  [
+   "gap",
+   "Er geht ___ Abend mit dem Hund spazieren. (jed-)",
+   "jeden"
+  ],
+  [
+   "choice",
+   [
+    "Am Dienstags gehe ich schwimmen.",
+    "Der Dienstags gehe ich schwimmen.",
+    "Dienstags gehe ich schwimmen."
+   ],
+   "Dienstags gehe ich schwimmen."
+  ],
+  [
+   "hear",
+   "Unsere Ausstellung ist täglich von zehn bis achtzehn Uhr geöffnet, mittwochs bis zwanzig Uhr.",
+   [
+    "bis 10 Uhr",
+    "bis 18 Uhr",
+    "bis 20 Uhr"
+   ],
+   "bis 20 Uhr"
+  ],
+  [
+   "listen",
+   "Können wir unser Treffen auf Montag verschieben?",
+   "Können wir unser Treffen auf Montag ___ ?",
+   "verschieben"
+  ],
+  [
+   "order",
+   "Sollen wir uns um sieben vor dem Theater treffen"
+  ],
+  [
+   "order",
+   "Am Samstag findet im Park ein Konzert statt"
+  ],
+  [
+   "rewrite",
+   "Wir gehen zusammen einkaufen. → Lass uns …",
+   "Lass uns zusammen einkaufen gehen."
+  ],
+  [
+   "rewrite",
+   "Am Freitag kann ich nicht. Ich muss länger arbeiten. → Am Freitag kann ich nicht, weil …",
+   "Am Freitag kann ich nicht, weil ich länger arbeiten muss."
+  ],
+  [
+   "hear",
+   "Also, dann sehen wir uns übermorgen um halb sechs am Bahnhof. Abgemacht!",
+   [
+    "morgen um 5.30 Uhr",
+    "übermorgen um 17.30 Uhr",
+    "übermorgen um 18.30 Uhr"
+   ],
+   "übermorgen um 17.30 Uhr"
+  ],
+  [
+   "gap",
+   "Ich backe einen Kuchen und du bringst die Getränke ___ . (mitbringen)",
+   "mit"
+  ],
+  [
+   "choice",
+   [
+    "Das Fest ist gestern stattgefunden.",
+    "Das Fest hat gestern stattgefunden.",
+    "Das Fest hat gestern stattgefindet."
+   ],
+   "Das Fest hat gestern stattgefunden."
+  ],
+  [
+   "gap",
+   "Unser Treffpunkt ist vor dem ___ Rathaus. (alt)",
+   "alten"
+  ],
+  [
+   "gap",
+   "Am Sonntag passt es mir ___ als am Samstag. (gut)",
+   "besser"
+  ],
+  [
+   "rewrite",
+   "Wann beginnt die Veranstaltung? → Weißt du, …",
+   "Weißt du, wann die Veranstaltung beginnt?"
+  ],
+  [
+   "speak",
+   "Da kann ich leider nicht. Geht es auch am Sonntag?"
+  ],
+  [
+   "speak",
+   "Also, wir treffen uns morgen um acht vor dem Kino."
+  ]
+ ]
+}

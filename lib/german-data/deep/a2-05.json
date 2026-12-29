@@ -1,0 +1,1135 @@
+{
+ "id": "a2-05",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Größer, schöner, am besten: Vergleichen",
+ "dialogue": {
+  "titleDe": "Stadt oder Dorf?",
+  "lines": [
+   [
+    "Oleh",
+    "Iryna, sieh mal, diese Anzeige! Die Wohnung ist viel größer als unsere Wohnung."
+   ],
+   [
+    "Iryna",
+    "Ist sie auch billiger?"
+   ],
+   [
+    "Oleh",
+    "Ja, sie kostet 200 Euro weniger. Aber sie ist in einem Dorf."
+   ],
+   [
+    "Iryna",
+    "Hm. Dann ist dein Weg zur Arbeit länger."
+   ],
+   [
+    "Oleh",
+    "Das stimmt. Mit dem Auto brauche ich 20 Minuten mehr."
+   ],
+   [
+    "Iryna",
+    "Und ich fahre am liebsten mit der Bahn. Gibt es dort einen Bahnhof?"
+   ],
+   [
+    "Oleh",
+    "Nein, nur einen Bus. Er fährt nicht so oft wie die Bahn."
+   ],
+   [
+    "Iryna",
+    "Hier in der Stadt sind auch die Geschäfte näher."
+   ],
+   [
+    "Oleh",
+    "Aber im Dorf ist es ruhiger, und die Luft ist besser."
+   ],
+   [
+    "Iryna",
+    "Vielleicht hast du recht. Wir können die Wohnung am Samstag besichtigen."
+   ],
+   [
+    "Oleh",
+    "Gute Idee! Ich rufe gleich an."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Sie ist nah am Bahnhof.",
+     "Sie ist groß und nicht so teuer.",
+     "Sie ist nah bei Olehs Arbeit."
+    ],
+    "answer": "Sie ist groß und nicht so teuer."
+   },
+   {
+    "options": [
+     "mit der Bahn",
+     "mit dem Bus",
+     "mit dem Auto"
+    ],
+    "answer": "mit der Bahn"
+   },
+   {
+    "options": [
+     "in die Wohnung einziehen",
+     "in der Stadt einkaufen",
+     "zu der Wohnung im Dorf fahren"
+    ],
+    "answer": "zu der Wohnung im Dorf fahren"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Köln ist so schön wie Bonn.",
+      ""
+     ],
+     [
+      "Der Bus ist genauso teuer wie die Bahn.",
+      ""
+     ],
+     [
+      "Bonn ist nicht so groß wie Köln.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Mein Bruder ist so groß wie ich.",
+    "Der Film war genauso langweilig wie das Buch.",
+    "Das Dorf ist nicht so laut wie die Stadt.",
+    "Ich koche nicht so gut wie meine Mutter."
+   ],
+   "checks": [
+    {
+     "options": [
+      "der Rock",
+      "Beide kosten gleich viel.",
+      "das Kleid"
+     ],
+     "show": "Der Rock ist nicht so teuer wie das Kleid.",
+     "answer": "das Kleid"
+    },
+    {
+     "options": [
+      "Mein Zimmer ist so groß wie dein Zimmer.",
+      "Mein Zimmer ist so groß als dein Zimmer.",
+      "Mein Zimmer ist so größer wie dein Zimmer."
+     ],
+     "answer": "Mein Zimmer ist so groß wie dein Zimmer."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "klein",
+      "kleiner"
+     ],
+     [
+      "schnell",
+      "schneller"
+     ],
+     [
+      "interessant",
+      "interessanter"
+     ],
+     [
+      "teuer",
+      "teurer"
+     ],
+     [
+      "dunkel",
+      "dunkler"
+     ]
+    ],
+    "say": [
+     "klein, kleiner",
+     "schnell, schneller",
+     "interessant, interessanter",
+     "teuer, teurer",
+     "dunkel, dunkler"
+    ]
+   },
+   "examples": [
+    "Die U-Bahn ist schneller als der Bus.",
+    "Hier ist die Miete etwas teurer.",
+    "Sprechen Sie bitte langsamer!",
+    "Der Test war viel schwieriger als die Hausaufgabe."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Der Tee ist mehr billig als der Kaffee.",
+      "Der Tee ist billiger als der Kaffee.",
+      "Der Tee ist billiger so der Kaffee."
+     ],
+     "answer": "Der Tee ist billiger als der Kaffee."
+    },
+    {
+     "options": [
+      "schöner als",
+      "schöner so",
+      "schön als"
+     ],
+     "show": "Ich finde den Park ___ den Zoo.",
+     "answer": "schöner als"
+    },
+    {
+     "options": [
+      "das Schlafzimmer",
+      "Beide sind gleich groß.",
+      "das Wohnzimmer"
+     ],
+     "say": "Das Schlafzimmer ist nicht so groß wie das Wohnzimmer.",
+     "answer": "das Wohnzimmer"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "alt",
+      "älter"
+     ],
+     [
+      "kalt",
+      "kälter"
+     ],
+     [
+      "lang",
+      "länger"
+     ],
+     [
+      "stark",
+      "stärker"
+     ],
+     [
+      "groß",
+      "größer"
+     ],
+     [
+      "oft",
+      "öfter"
+     ],
+     [
+      "jung",
+      "jünger"
+     ],
+     [
+      "kurz",
+      "kürzer"
+     ]
+    ],
+    "say": [
+     "alt, älter",
+     "kalt, kälter",
+     "lang, länger",
+     "stark, stärker",
+     "groß, größer",
+     "oft, öfter",
+     "jung, jünger",
+     "kurz, kürzer"
+    ]
+   },
+   "examples": [
+    "Meine Schwester ist drei Jahre älter als ich.",
+    "Heute ist es kälter als gestern.",
+    "Mit Musik ist die Party lauter.",
+    "Im Sommer sind die Tage länger."
+   ],
+   "checks": [
+    {
+     "options": [
+      "junger",
+      "jünger",
+      "mehr jung"
+     ],
+     "show": "Amina ist ___ als Jonas.",
+     "answer": "jünger"
+    },
+    {
+     "options": [
+      "läuter",
+      "lauter",
+      "mehr laut"
+     ],
+     "show": "Unsere Nachbarn sind heute ___ als am Montag.",
+     "answer": "lauter"
+    },
+    {
+     "options": [
+      "großer",
+      "grüßen",
+      "größer"
+     ],
+     "say": "größer",
+     "answer": "größer"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "klein",
+      "kleiner",
+      "am kleinsten"
+     ],
+     [
+      "warm",
+      "wärmer",
+      "am wärmsten"
+     ],
+     [
+      "alt",
+      "älter",
+      "am ältesten"
+     ],
+     [
+      "kurz",
+      "kürzer",
+      "am kürzesten"
+     ],
+     [
+      "groß",
+      "größer",
+      "am größten"
+     ]
+    ],
+    "say": [
+     "klein, kleiner, am kleinsten",
+     "warm, wärmer, am wärmsten",
+     "alt, älter, am ältesten",
+     "kurz, kürzer, am kürzesten",
+     "groß, größer, am größten"
+    ]
+   },
+   "examples": [
+    "Im Januar ist es hier am kältesten.",
+    "Diese Stiefel sind am schönsten.",
+    "Wer von euch läuft am schnellsten?",
+    "Mein Opa ist in unserer Familie am ältesten."
+   ],
+   "checks": [
+    {
+     "options": [
+      "am größten",
+      "am großten",
+      "am größesten"
+     ],
+     "show": "Köln, Bonn und Berlin: Berlin ist ___ .",
+     "answer": "am größten"
+    },
+    {
+     "options": [
+      "billigsten",
+      "am billigsten",
+      "am billiger"
+     ],
+     "show": "Ich war in drei Läden. Hier sind die Jeans ___ .",
+     "answer": "am billigsten"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "gut",
+      "besser",
+      "am besten"
+     ],
+     [
+      "gern",
+      "lieber",
+      "am liebsten"
+     ],
+     [
+      "viel",
+      "mehr",
+      "am meisten"
+     ],
+     [
+      "hoch",
+      "höher",
+      "am höchsten"
+     ],
+     [
+      "nah",
+      "näher",
+      "am nächsten"
+     ]
+    ],
+    "say": [
+     "gut, besser, am besten",
+     "gern, lieber, am liebsten",
+     "viel, mehr, am meisten",
+     "hoch, höher, am höchsten",
+     "nah, näher, am nächsten"
+    ]
+   },
+   "examples": [
+    "Amina spricht besser Französisch als ich.",
+    "Am Wochenende habe ich mehr Zeit.",
+    "Was isst du am liebsten?",
+    "Der Kölner Dom ist höher als unser Haus."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich trinke lieber Tee als Kaffee.",
+      "Ich trinke am liebsten Tee als Kaffee.",
+      "Ich trinke mehr gern Tee als Kaffee."
+     ],
+     "answer": "Ich trinke lieber Tee als Kaffee."
+    },
+    {
+     "options": [
+      "mehre",
+      "viel",
+      "mehr"
+     ],
+     "show": "Heute sind ___ Leute im Kurs als gestern.",
+     "answer": "mehr"
+    },
+    {
+     "options": [
+      "am gutesten",
+      "am bessersten",
+      "am besten"
+     ],
+     "show": "Am Vormittag lerne ich ___ .",
+     "answer": "am besten"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Der Tisch ist größer.",
+      "Ich möchte einen größeren Tisch."
+     ],
+     [
+      "Mein Bruder ist älter.",
+      "Das ist mein älterer Bruder."
+     ],
+     [
+      "Dieses Handy ist am billigsten.",
+      "Das ist das billigste Handy."
+     ],
+     [
+      "Diese Schuhe sind am schönsten.",
+      "Das sind die schönsten Schuhe."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Mein älterer Bruder wohnt in Wien.",
+    "Wir brauchen einen größeren Tisch.",
+    "Das billigste Handy kostet 90 Euro.",
+    "Hier gibt es den besten Kuchen in Köln!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "kleinere",
+      "kleiner",
+      "am kleinsten"
+     ],
+     "show": "Wir suchen eine ___ Wohnung.",
+     "answer": "kleinere"
+    },
+    {
+     "options": [
+      "am längsten Fluss",
+      "der längste Fluss",
+      "der längsten Fluss"
+     ],
+     "show": "Der Rhein ist ___ in Deutschland.",
+     "answer": "der längste Fluss"
+    },
+    {
+     "options": [
+      "besseren",
+      "besserer",
+      "bessere"
+     ],
+     "show": "Hast du einen ___ Plan für Samstag?",
+     "answer": "besseren"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Bei uns ist es wärmer als hier.",
+      ""
+     ],
+     [
+      "Der größte Unterschied ist, dass es hier so früh dunkel ist.",
+      ""
+     ],
+     [
+      "Ein Vorteil ist, dass die Busse öfter fahren.",
+      ""
+     ],
+     [
+      "Ein Nachteil ist, dass die Miete höher ist.",
+      ""
+     ],
+     [
+      "Ich finde die Stadt besser, weil …",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "In meiner Heimat ist es viel wärmer als hier.",
+    "Der Unterschied ist ziemlich groß.",
+    "Ich lebe lieber hier, weil ich mehr verdiene.",
+    "Mein Deutsch wird immer besser."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich wohne gern hier, und das Dorf ist klein.",
+      "Ich wohne hier genauso gern wie in Köln.",
+      "Ich wohne gern hier, weil es ruhiger ist."
+     ],
+     "answer": "Ich wohne gern hier, weil es ruhiger ist."
+    },
+    {
+     "options": [
+      "Das ist ein Nachteil.",
+      "Das ist ein Vorteil.",
+      "Das ist kein Unterschied."
+     ],
+     "answer": "Das ist ein Vorteil."
+    },
+    {
+     "options": [
+      "Es wird immer teuer.",
+      "Es wird immer teurer.",
+      "Es ist genauso teuer."
+     ],
+     "answer": "Es wird immer teurer."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Deutschland: groß, größer, am größten",
+   "de": "Berlin ist die größte Stadt in Deutschland. Hier leben mehr als 3,6 Millionen Menschen. Hamburg hat ungefähr 1,9 Millionen Einwohner. München ist kleiner als Hamburg, aber dort sind die Mieten am höchsten.\nDer höchste Berg ist die Zugspitze. Sie liegt im Süden und ist 2962 Meter hoch. Der Rhein ist der längste Fluss in Deutschland. Der größte See ist der Bodensee. Er ist bis zu 251 Meter tief.\nUnd die Tiere? In Deutschland gibt es ungefähr zweimal so viele Schweine wie Rinder. Im Norden sieht man besonders viele Kühe, und am Meer leben viele Vögel.",
+   "checks": [
+    {
+     "options": [
+      "Berlin",
+      "Hamburg",
+      "München"
+     ],
+     "answer": "München"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Hamburg hat weniger Einwohner als Berlin.",
+     "answer": "Richtig"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "In Deutschland gibt es mehr Rinder als Schweine.",
+     "answer": "Falsch"
+    },
+    {
+     "options": [
+      "Kein See in Deutschland ist größer.",
+      "Kein See in Deutschland ist kleiner.",
+      "Er ist der höchste Berg."
+     ],
+     "answer": "Kein See in Deutschland ist größer."
+    }
+   ]
+  },
+  {
+   "kind": "chat",
+   "titleDe": "Wo lebst du am liebsten?",
+   "de": "Jonas: Ich bin in Köln geboren und bleibe hier. Die Leute sind besonders freundlich, finde ich. Im Dorf ist es mir zu langweilig.\n\nPriya: Meine Stadt in Indien ist sehr groß. Köln ist viel kleiner und ruhiger. Das gefällt mir! Aber das Essen zu Hause ist besser, besonders das Obst.\n\nDiego: Am liebsten möchte ich in einem Dorf leben. Dort ist die Luft besser, und man ist schneller in der Natur. Leider gibt es dort weniger Arbeit. Deshalb wohne ich in der Stadt.",
+   "checks": [
+    {
+     "options": [
+      "Jonas",
+      "Priya",
+      "Diego"
+     ],
+     "answer": "Priya"
+    },
+    {
+     "options": [
+      "Diego",
+      "Priya",
+      "Jonas"
+     ],
+     "answer": "Diego"
+    },
+    {
+     "options": [
+      "Dort ist die Luft besser.",
+      "Dort ist es sehr teuer.",
+      "Dort passiert zu wenig."
+     ],
+     "answer": "Dort passiert zu wenig."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Köln ist mehr groß als Bonn.",
+   "Köln ist größer als Bonn."
+  ],
+  [
+   "Mein Bruder ist älter wie ich.",
+   "Mein Bruder ist älter als ich."
+  ],
+  [
+   "Er ist so alt als ich.",
+   "Er ist so alt wie ich."
+  ],
+  [
+   "Ich trinke gerner Tee.",
+   "Ich trinke lieber Tee."
+  ],
+  [
+   "Dieses Handy ist das am billigsten.",
+   "Dieses Handy ist am billigsten."
+  ],
+  [
+   "Wir suchen eine größer Wohnung.",
+   "Wir suchen eine größere Wohnung."
+  ],
+  [
+   "Ich habe jetzt mehre Zeit.",
+   "Ich habe jetzt mehr Zeit."
+  ]
+ ],
+ "cloze": {
+  "text": "Liebe Frau Berger,\nseit zwei Wochen wohne ich in Bonn. Die Stadt ist {0} als Köln und nicht so laut. Ich habe jetzt ein {1} Zimmer: 20 Quadratmeter! Das alte Zimmer hatte nur 12. Leider bezahle ich jeden Monat 40 Euro {2}. Aber mein Weg zur Arbeit ist {3}: Ich brauche nur zehn Minuten. Abends gehe ich gern am Rhein spazieren. Dort ist es {4}. Das mache ich {5} als fernsehen. Und das Essen im Restaurant ist genauso gut {6} in Köln!\nViele Grüße\nDiego",
+  "gaps": [
+   [
+    [
+     "klein",
+     "am kleinsten",
+     "kleiner"
+    ],
+    "kleiner"
+   ],
+   [
+    [
+     "größeres",
+     "größer",
+     "größere"
+    ],
+    "größeres"
+   ],
+   [
+    [
+     "viel",
+     "mehr",
+     "mehre"
+    ],
+    "mehr"
+   ],
+   [
+    [
+     "kürzer",
+     "kurzer",
+     "am kurz"
+    ],
+    "kürzer"
+   ],
+   [
+    [
+     "schönsten",
+     "am schöner",
+     "am schönsten"
+    ],
+    "am schönsten"
+   ],
+   [
+    [
+     "gern",
+     "lieber",
+     "am liebsten"
+    ],
+    "lieber"
+   ],
+   [
+    [
+     "als",
+     "wie",
+     "so"
+    ],
+    "wie"
+   ]
+  ]
+ },
+ "produce": {
+  "starts": [
+   [
+    "Ich bin älter als …",
+    "Ich bin älter als mein Bruder, aber jünger als meine Schwester."
+   ],
+   [
+    "Am liebsten esse ich …",
+    "Am liebsten esse ich Fisch mit Reis."
+   ],
+   [
+    "In meiner Heimat ist …",
+    "In meiner Heimat ist es im Sommer viel wärmer als hier."
+   ],
+   [
+    "Stadt oder Dorf? Ich finde … besser, weil …",
+    "Ich finde die Stadt besser, weil es dort mehr Arbeit gibt."
+   ],
+   [
+    "Meine beste Freundin …",
+    "Meine beste Freundin ist kleiner als ich und lacht mehr."
+   ]
+  ],
+  "min": 25,
+  "max": 40,
+  "model": "Der Winter ist hier länger und kälter als in Marokko. Die Städte sind genauso laut. Das Obst schmeckt mir zu Hause besser. Aber ich lebe lieber hier, weil ich in Köln mehr verdiene."
+ },
+ "words": [
+  [
+   "vergleichen",
+   "verb",
+   "Wir vergleichen die Preise.",
+   "",
+   "hat verglichen"
+  ],
+  [
+   "der Unterschied",
+   "noun",
+   "Wo ist der Unterschied?",
+   "die Unterschiede",
+   ""
+  ],
+  [
+   "der Vorteil",
+   "noun",
+   "Die Wohnung hat viele Vorteile.",
+   "die Vorteile",
+   ""
+  ],
+  [
+   "der Nachteil",
+   "noun",
+   "Der Preis ist ein Nachteil.",
+   "die Nachteile",
+   ""
+  ],
+  [
+   "genauso",
+   "adverb",
+   "Ich finde beide genauso schön.",
+   "",
+   ""
+  ],
+  [
+   "ziemlich",
+   "adverb",
+   "Es ist heute ziemlich kalt.",
+   "",
+   ""
+  ],
+  [
+   "besonders",
+   "adverb",
+   "Der Salat schmeckt besonders gut.",
+   "",
+   ""
+  ],
+  [
+   "sogar",
+   "adverb",
+   "Er arbeitet sogar am Sonntag.",
+   "",
+   ""
+  ],
+  [
+   "wenigstens",
+   "adverb",
+   "Das Zimmer ist klein, aber wenigstens billig.",
+   "",
+   ""
+  ],
+  [
+   "total",
+   "adverb",
+   "Der Film war total langweilig.",
+   "",
+   ""
+  ],
+  [
+   "berühmt",
+   "adjective",
+   "Der Kölner Dom ist berühmt.",
+   "",
+   ""
+  ],
+  [
+   "beliebt",
+   "adjective",
+   "Dieses Café ist sehr beliebt.",
+   "",
+   ""
+  ],
+  [
+   "stark",
+   "adjective",
+   "Der Kaffee ist mir zu stark.",
+   "",
+   "stärker, am stärksten"
+  ],
+  [
+   "schwach",
+   "adjective",
+   "Nach der Krankheit war sie noch schwach.",
+   "",
+   "schwächer, am schwächsten"
+  ],
+  [
+   "hart",
+   "adjective",
+   "Das Brot von gestern ist hart.",
+   "",
+   "härter, am härtesten"
+  ],
+  [
+   "weich",
+   "adjective",
+   "Das Kissen ist schön weich.",
+   "",
+   ""
+  ],
+  [
+   "tief",
+   "adjective",
+   "Vorsicht, hier ist der See tief!",
+   "",
+   ""
+  ],
+  [
+   "schlimm",
+   "adjective",
+   "Der Unfall war zum Glück nicht schlimm.",
+   "",
+   ""
+  ],
+  [
+   "die Natur",
+   "noun",
+   "Am Sonntag sind wir gern in der Natur.",
+   "",
+   ""
+  ],
+  [
+   "die Landschaft",
+   "noun",
+   "Die Landschaft am Rhein ist schön.",
+   "die Landschaften",
+   ""
+  ],
+  [
+   "die Luft",
+   "noun",
+   "Im Wald ist die Luft besser.",
+   "",
+   ""
+  ],
+  [
+   "der Einwohner",
+   "noun",
+   "Unser Dorf hat 900 Einwohner.",
+   "die Einwohner",
+   ""
+  ],
+  [
+   "die Menge",
+   "noun",
+   "Das ist eine große Menge Geld.",
+   "die Mengen",
+   ""
+  ],
+  [
+   "der Vogel",
+   "noun",
+   "Im Garten singt ein Vogel.",
+   "die Vögel",
+   ""
+  ],
+  [
+   "die Kuh",
+   "noun",
+   "Die Kühe stehen neben dem Haus.",
+   "die Kühe",
+   ""
+  ],
+  [
+   "das Rind",
+   "noun",
+   "Ist das Fleisch vom Rind?",
+   "die Rinder",
+   ""
+  ],
+  [
+   "das Schwein",
+   "noun",
+   "Das Schwein ist sehr intelligent.",
+   "die Schweine",
+   ""
+  ]
+ ],
+ "also": {
+  "24": [
+   "Das Auto ist viel teurer als das Rad",
+   "Das Auto ist teurer"
+  ],
+  "25": [
+   "Das Buch ist nicht so gut",
+   "Das Buch ist nicht genauso gut wie der Film"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Die Bluse kostet 30 Euro. Der Pullover ist zehn Euro teurer.",
+   [
+    "30 Euro",
+    "20 Euro",
+    "40 Euro"
+   ],
+   "40 Euro"
+  ],
+  [
+   "choice",
+   [
+    "Der Zug ist so voll wie gestern.",
+    "Der Zug ist so voll als gestern.",
+    "Der Zug ist so voller wie gestern."
+   ],
+   "Der Zug ist so voll wie gestern."
+  ],
+  [
+   "match",
+   [
+    [
+     "gut",
+     "besser"
+    ],
+    [
+     "viel",
+     "mehr"
+    ],
+    [
+     "gern",
+     "lieber"
+    ],
+    [
+     "hoch",
+     "höher"
+    ],
+    [
+     "nah",
+     "näher"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Der Koffer ist mehr schwer als die Tasche.",
+    "Der Koffer ist schwerer als die Tasche.",
+    "Der Koffer ist schwer als die Tasche."
+   ],
+   "Der Koffer ist schwerer als die Tasche."
+  ],
+  [
+   "gap",
+   "Das Sofa ist ___ als mein Bett. (weich)",
+   "weicher"
+  ],
+  [
+   "gap",
+   "Im Winter sind die Nächte ___ als im Sommer. (lang)",
+   "länger"
+  ],
+  [
+   "gap",
+   "Diese Hose ist ___ als die andere. (dunkel)",
+   "dunkler"
+  ],
+  [
+   "gap",
+   "Die Musik im Café ist heute ___ als sonst. (laut)",
+   "lauter"
+  ],
+  [
+   "hear",
+   "Mein Opa ist jünger als meine Oma.",
+   [
+    "die Oma",
+    "der Opa",
+    "Beide sind gleich alt."
+   ],
+   "die Oma"
+  ],
+  [
+   "gap",
+   "Mein Kaffee ist nicht so stark ___ dein Kaffee.",
+   "wie"
+  ],
+  [
+   "gap",
+   "Heute war der Bus pünktlicher ___ gestern.",
+   "als"
+  ],
+  [
+   "listen",
+   "Mit dem Fahrrad bin ich schneller als mit dem Auto.",
+   "Mit dem Fahrrad bin ich ___ als mit dem Auto.",
+   "schneller"
+  ],
+  [
+   "choice",
+   [
+    "Im August ist es wärmsten.",
+    "Im August ist es am wärmer.",
+    "Im August ist es am wärmsten."
+   ],
+   "Im August ist es am wärmsten."
+  ],
+  [
+   "gap",
+   "Welcher Weg ist am ___ ? (kurz)",
+   "kürzesten"
+  ],
+  [
+   "gap",
+   "Priya ist im Kurs am ___ . (fleißig)",
+   "fleißigsten"
+  ],
+  [
+   "gap",
+   "Welche Farbe gefällt dir am ___ ? (gut)",
+   "besten"
+  ],
+  [
+   "choice",
+   [
+    "Ich fahre mehr gern mit dem Rad als mit dem Bus.",
+    "Ich fahre besten mit dem Rad als mit dem Bus.",
+    "Ich fahre lieber mit dem Rad als mit dem Bus."
+   ],
+   "Ich fahre lieber mit dem Rad als mit dem Bus."
+  ],
+  [
+   "gap",
+   "In diesem Job habe ich ___ Pausen als früher. (viel)",
+   "mehr"
+  ],
+  [
+   "gap",
+   "Wir möchten ein ___ Auto kaufen. (klein)",
+   "kleineres"
+  ],
+  [
+   "gap",
+   "Oleh braucht einen ___ Schrank. (hoch)",
+   "höheren"
+  ],
+  [
+   "choice",
+   [
+    "Das ist der teuerste Mantel im Laden.",
+    "Das ist am teuersten Mantel im Laden.",
+    "Das ist der teuersten Mantel im Laden."
+   ],
+   "Das ist der teuerste Mantel im Laden."
+  ],
+  [
+   "gap",
+   "Sofia ist meine ___ Tochter. (jung, Superlativ)",
+   "jüngste"
+  ],
+  [
+   "order",
+   "Deine Wohnung ist viel heller als meine Wohnung"
+  ],
+  [
+   "rewrite",
+   "Das Rad ist billig. Das Auto ist teuer. → Das Auto ist …",
+   "Das Auto ist teurer als das Rad."
+  ],
+  [
+   "rewrite",
+   "Der Film ist besser als das Buch. → Das Buch ist nicht …",
+   "Das Buch ist nicht so gut wie der Film."
+  ],
+  [
+   "order",
+   "Ein Vorteil ist, dass wir mehr Platz haben"
+  ],
+  [
+   "choice",
+   [
+    "Ich ziehe um, weil die Miete wird immer höher.",
+    "Ich ziehe um, weil die Miete immer höher wird.",
+    "Ich ziehe um, weil die Miete immer hoch wird."
+   ],
+   "Ich ziehe um, weil die Miete immer höher wird."
+  ],
+  [
+   "gap",
+   "Früher ___ das Brot nicht so teuer. (sein)",
+   "war"
+  ],
+  [
+   "listen",
+   "Die Bäckerei liegt näher als der Supermarkt.",
+   "Die Bäckerei liegt ___ als der Supermarkt.",
+   "näher"
+  ],
+  [
+   "gap",
+   "Oleh hilft ___ Nachbarn öfter als ich. (unser, Singular)",
+   "unserem"
+  ],
+  [
+   "speak",
+   "Mein Bruder ist größer als ich."
+  ],
+  [
+   "speak",
+   "Am liebsten trinke ich Tee."
+  ]
+ ]
+}

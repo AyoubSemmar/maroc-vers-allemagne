@@ -1,0 +1,1106 @@
+{
+ "id": "a2-15",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Könnten Sie mir bitte helfen? Höflich sein",
+ "dialogue": {
+  "titleDe": "Ein Tisch für zwei",
+  "lines": [
+   [
+    "Kellner",
+    "Guten Abend! Haben Sie reserviert?"
+   ],
+   [
+    "Arjun",
+    "Ja, einen Tisch für zwei Personen. Mein Name ist Nair."
+   ],
+   [
+    "Kellner",
+    "Hier am Fenster, bitte. Was möchten Sie trinken?"
+   ],
+   [
+    "Arjun",
+    "Ich hätte gern ein Mineralwasser."
+   ],
+   [
+    "Priya",
+    "Und ich hätte gern einen Saft. Dürfte ich Sie etwas fragen? Ist in der Suppe Fleisch?"
+   ],
+   [
+    "Kellner",
+    "Nein, nur Bohnen, Zwiebeln und Tomaten."
+   ],
+   [
+    "Priya",
+    "Sehr gut, dann nehme ich die Suppe. Könnten Sie sie bitte nicht so scharf machen?"
+   ],
+   [
+    "Kellner",
+    "Natürlich, gern. Und für Sie?"
+   ],
+   [
+    "Arjun",
+    "Ich würde gern die Nudeln probieren. Sind da Nüsse drin? Ich bin allergisch."
+   ],
+   [
+    "Kellner",
+    "Ja, leider. Aber wir könnten die Nudeln ohne Nüsse kochen."
+   ],
+   [
+    "Arjun",
+    "Das wäre sehr nett. Vielen Dank!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Sie mag keine Bohnen.",
+     "Sie isst kein Fleisch.",
+     "Sie ist allergisch."
+    ],
+    "answer": "Sie isst kein Fleisch."
+   },
+   {
+    "options": [
+     "nicht so scharf",
+     "ohne Zwiebeln",
+     "mit viel Salz"
+    ],
+    "answer": "nicht so scharf"
+   },
+   {
+    "options": [
+     "ein anderes Restaurant",
+     "eine Suppe mit Nüssen",
+     "Nudeln ohne Nüsse"
+    ],
+    "answer": "Nudeln ohne Nüsse"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Fenster zu!",
+      ""
+     ],
+     [
+      "Mach bitte das Fenster zu.",
+      ""
+     ],
+     [
+      "Kannst du bitte das Fenster zumachen?",
+      ""
+     ],
+     [
+      "Könntest du bitte das Fenster zumachen?",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Könnten Sie bitte etwas lauter sprechen?",
+    "Könntest du mir das Salz geben?",
+    "Mach bitte das Licht aus!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Hilf mir mal!",
+      "Helfen Sie mir sofort!",
+      "Könnten Sie mir bitte helfen?"
+     ],
+     "answer": "Könnten Sie mir bitte helfen?"
+    },
+    {
+     "options": [
+      "Satz 3",
+      "Satz 1",
+      "Satz 2"
+     ],
+     "say": "Satz 1: Tür zu! Satz 2: Mach bitte die Tür zu. Satz 3: Könntest du bitte die Tür zumachen?",
+     "answer": "Satz 3"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ich",
+      "konnte",
+      "könnte"
+     ],
+     [
+      "du",
+      "konntest",
+      "könntest"
+     ],
+     [
+      "er, sie, es",
+      "konnte",
+      "könnte"
+     ],
+     [
+      "wir",
+      "konnten",
+      "könnten"
+     ],
+     [
+      "ihr",
+      "konntet",
+      "könntet"
+     ],
+     [
+      "sie, Sie",
+      "konnten",
+      "könnten"
+     ]
+    ],
+    "say": [
+     "ich konnte, ich könnte",
+     "du konntest, du könntest",
+     "er konnte, er könnte",
+     "wir konnten, wir könnten",
+     "ihr konntet, ihr könntet",
+     "Sie konnten, Sie könnten"
+    ]
+   },
+   "examples": [
+    "Könntet ihr am Samstag einen Salat mitbringen?",
+    "Könnte ich bitte die Speisekarte haben?",
+    "Wir könnten heute zusammen kochen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Könnten",
+      "Könntet",
+      "Könntest"
+     ],
+     "show": "___ ihr mir beim Umzug helfen?",
+     "answer": "Könntet"
+    },
+    {
+     "options": [
+      "eine höfliche Frage",
+      "gestern"
+     ],
+     "say": "Könnten Sie das bitte wiederholen?",
+     "answer": "eine höfliche Frage"
+    },
+    {
+     "options": [
+      "Könnten Sie mir bitte bringen die Rechnung?",
+      "Könnten Sie bringen mir bitte die Rechnung?",
+      "Könnten Sie mir bitte die Rechnung bringen?"
+     ],
+     "answer": "Könnten Sie mir bitte die Rechnung bringen?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ich",
+      "hatte",
+      "hätte"
+     ],
+     [
+      "du",
+      "hattest",
+      "hättest"
+     ],
+     [
+      "er, sie, es",
+      "hatte",
+      "hätte"
+     ],
+     [
+      "wir",
+      "hatten",
+      "hätten"
+     ],
+     [
+      "ihr",
+      "hattet",
+      "hättet"
+     ],
+     [
+      "sie, Sie",
+      "hatten",
+      "hätten"
+     ]
+    ],
+    "say": [
+     "ich hatte, ich hätte",
+     "du hattest, du hättest",
+     "er hatte, er hätte",
+     "wir hatten, wir hätten",
+     "ihr hattet, ihr hättet",
+     "Sie hatten, Sie hätten"
+    ]
+   },
+   "examples": [
+    "Ich hätte gern zwei Kilo Orangen.",
+    "Hätten Sie morgen Vormittag Zeit?",
+    "Meine Frau hätte gern einen Tee mit Zitrone."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich hatte gern einen Tee.",
+      "Ich hätte gern einen Tee.",
+      "Ich habe gern einen Tee, bitte sofort."
+     ],
+     "answer": "Ich hätte gern einen Tee."
+    },
+    {
+     "options": [
+      "ein Hamburger",
+      "einen Hamburger",
+      "einem Hamburger"
+     ],
+     "show": "Wir hätten gern ___ und zwei Portionen Nudeln.",
+     "answer": "einen Hamburger"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ich",
+      "würde"
+     ],
+     [
+      "du",
+      "würdest"
+     ],
+     [
+      "er, sie, es",
+      "würde"
+     ],
+     [
+      "wir",
+      "würden"
+     ],
+     [
+      "ihr",
+      "würdet"
+     ],
+     [
+      "sie, Sie",
+      "würden"
+     ]
+    ],
+    "say": [
+     "ich würde",
+     "du würdest",
+     "er würde",
+     "wir würden",
+     "ihr würdet",
+     "Sie würden"
+    ]
+   },
+   "examples": [
+    "Ich würde gern einen Tisch für vier Personen reservieren.",
+    "Würden Sie mir bitte das Gericht erklären?",
+    "Wir würden lieber draußen essen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "hätte gern",
+      "könnte gern",
+      "würde gern"
+     ],
+     "show": "Ich ___ eine Pizza bestellen.",
+     "answer": "würde gern"
+    },
+    {
+     "options": [
+      "hätte gern",
+      "würde gern",
+      "wäre gern"
+     ],
+     "show": "Meine Tochter ___ ein Eis.",
+     "answer": "hätte gern"
+    },
+    {
+     "options": [
+      "Würdest du mir bitte den Zucker gibst?",
+      "Würdest du mir bitte den Zucker geben?",
+      "Würdest du geben mir bitte den Zucker?"
+     ],
+     "answer": "Würdest du mir bitte den Zucker geben?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Das wäre nett.",
+      ""
+     ],
+     [
+      "Wäre es möglich, dass …?",
+      ""
+     ],
+     [
+      "Wie wäre es am Freitag?",
+      ""
+     ],
+     [
+      "Dürfte ich Sie etwas fragen?",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Könntest du mir helfen? Das wäre toll!",
+    "Wäre es möglich, dass ich später bezahle?",
+    "Dürfte ich kurz telefonieren?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Das wäre sehr nett!",
+      "Das war sehr nett!",
+      "Das wird sehr nett!"
+     ],
+     "answer": "Das wäre sehr nett!"
+    },
+    {
+     "options": [
+      "Müssen Sie hier sitzen?",
+      "Du, weg hier!",
+      "Dürfte ich hier sitzen?"
+     ],
+     "answer": "Dürfte ich hier sitzen?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Könnten Sie mir bitte helfen?",
+      "Ja, natürlich."
+     ],
+     [
+      "Könntest du mir dein Rad leihen?",
+      "Gern. Wann brauchst du es?"
+     ],
+     [
+      "Würden Sie am Samstag arbeiten?",
+      "Tut mir leid, das geht leider nicht, weil ich einen Kurs habe."
+     ]
+    ],
+    "say": [
+     "Könnten Sie mir bitte helfen? Ja, natürlich.",
+     "Könntest du mir dein Rad leihen? Gern. Wann brauchst du es?",
+     "Würden Sie am Samstag arbeiten? Tut mir leid, das geht leider nicht, weil ich einen Kurs habe."
+    ]
+   },
+   "examples": [
+    "Ja, gern! Ich komme gleich.",
+    "Tut mir leid, das geht nicht, weil ich arbeiten muss.",
+    "Leider habe ich keine Zeit, aber ich könnte dir morgen helfen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Nein, am Sonntag nicht!",
+      "Warum? Das ist dein Problem.",
+      "Tut mir leid, am Sonntag habe ich Besuch."
+     ],
+     "answer": "Tut mir leid, am Sonntag habe ich Besuch."
+    },
+    {
+     "options": [
+      "Nein danke, ich bin satt.",
+      "Ja, gern!",
+      "Nein, der Kuchen ist nicht gut."
+     ],
+     "answer": "Nein danke, ich bin satt."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ist da Fleisch drin?",
+      "Nein, das Gericht ist vegetarisch."
+     ],
+     [
+      "Entschuldigung, das ist nicht mein Essen.",
+      "Oh, das tut mir leid. Ich bringe Ihnen sofort das richtige Gericht."
+     ],
+     [
+      "Wir würden gern zahlen.",
+      "Zusammen oder getrennt?"
+     ],
+     [
+      "Getrennt, bitte.",
+      "Dann bekomme ich 13,50 Euro von Ihnen."
+     ]
+    ],
+    "say": [
+     "Ist da Fleisch drin? Nein, das Gericht ist vegetarisch.",
+     "Entschuldigung, das ist nicht mein Essen. Oh, das tut mir leid. Ich bringe Ihnen sofort das richtige Gericht.",
+     "Wir würden gern zahlen. Zusammen oder getrennt?",
+     "Getrennt, bitte. Dann bekomme ich dreizehn Euro fünfzig von Ihnen."
+    ]
+   },
+   "examples": [
+    "Ich bin allergisch gegen Nüsse.",
+    "Entschuldigung, das Fleisch ist leider kalt.",
+    "Wir würden gern zahlen, bitte."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Die Suppe ist hässlich!",
+      "Entschuldigung, die Suppe ist mir zu salzig.",
+      "Entschuldigung, die Suppe ist mir zu süß."
+     ],
+     "answer": "Entschuldigung, die Suppe ist mir zu salzig."
+    },
+    {
+     "options": [
+      "Stimmt so.",
+      "Getrennt, bitte.",
+      "Die Rechnung, bitte."
+     ],
+     "answer": "Stimmt so."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "sign",
+   "titleDe": "Speisekarte: Restaurant am Markt",
+   "de": "Vorspeisen\nTomatensuppe mit Brot: 5,50 Euro\nKleiner Salat mit Käse und Nüssen: 6,00 Euro\n\nHauptgerichte\nNudeln mit Bohnen und Zwiebeln (vegetarisch, scharf!): 11,50 Euro\nFisch mit Kartoffeln und Zitrone: 16,00 Euro\nWurst vom Rind mit Pommes frites: 10,50 Euro\n\nNachspeisen\nOrangenkuchen (ohne Nüsse): 4,50 Euro\nEis (Schokolade oder Zitrone): 3,80 Euro\n\nHaben Sie eine Allergie? Fragen Sie bitte unser Team!",
+   "checks": [
+    {
+     "options": [
+      "die Wurst",
+      "den Fisch",
+      "die Nudeln"
+     ],
+     "answer": "die Nudeln"
+    },
+    {
+     "options": [
+      "der Salat",
+      "die Tomatensuppe",
+      "Beide sind möglich."
+     ],
+     "answer": "die Tomatensuppe"
+    },
+    {
+     "options": [
+      "den Kuchen",
+      "ein Eis",
+      "die Suppe"
+     ],
+     "answer": "ein Eis"
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Rezept: Bohnensuppe für vier Personen",
+   "de": "Zutaten: 500 Gramm Bohnen, 2 Zwiebeln, 3 Kartoffeln, 2 Tomaten, 1 Liter Wasser, etwas Öl, Salz und Pfeffer\n\nZuerst wäscht man das Gemüse und schneidet es klein. Dann nimmt man einen großen Topf und brät die Zwiebeln fünf Minuten in Öl. Danach gibt man die Kartoffeln, die Bohnen und das Wasser in den Topf. Jetzt kocht man alles 25 Minuten. Zum Schluss kommen die Tomaten, Salz und Pfeffer in die Suppe. Man kann auch eine Wurst in die Suppe geben. Ohne Wurst ist das Gericht vegetarisch. Mit Brot schmeckt es besonders gut!",
+   "checks": [
+    {
+     "options": [
+      "die Kartoffeln",
+      "die Tomaten",
+      "die Zwiebeln"
+     ],
+     "answer": "die Zwiebeln"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "In diese Suppe muss man Fleisch geben.",
+     "answer": "Falsch"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Die Suppe kocht fast eine halbe Stunde.",
+     "answer": "Richtig"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Konnten Sie mir bitte helfen?",
+   "Könnten Sie mir bitte helfen?"
+  ],
+  [
+   "Ich hätte gern ein Kaffee.",
+   "Ich hätte gern einen Kaffee."
+  ],
+  [
+   "Ich würde gern eine Pizza.",
+   "Ich hätte gern eine Pizza."
+  ],
+  [
+   "Könnten Sie mir bringen die Rechnung?",
+   "Könnten Sie mir die Rechnung bringen?"
+  ],
+  [
+   "Ich würde gern bezahle.",
+   "Ich würde gern bezahlen."
+  ],
+  [
+   "Ich will einen Tee.",
+   "Ich hätte gern einen Tee."
+  ],
+  [
+   "Nein, geht nicht.",
+   "Tut mir leid, das geht leider nicht."
+  ]
+ ],
+ "cloze": {
+  "text": "Sehr geehrte Damen und Herren,\nich {0} gern für Samstagabend einen Tisch reservieren. Wir sind sechs Personen und {1} gern einen Tisch am Fenster. {2} es möglich, dass wir schon um 18 Uhr kommen? Meine Tochter ist allergisch {3} Nüsse. {4} Sie mir bitte schreiben, ob in den Nudeln Nüsse sind? Das {5} sehr nett.\nVielen {6} und freundliche Grüße\nIryna Koval",
+  "gaps": [
+   [
+    [
+     "würde",
+     "hätte",
+     "könnte"
+    ],
+    "würde"
+   ],
+   [
+    [
+     "würden",
+     "hätten",
+     "hatten"
+    ],
+    "hätten"
+   ],
+   [
+    [
+     "Wäre",
+     "War",
+     "Hätte"
+    ],
+    "Wäre"
+   ],
+   [
+    [
+     "für",
+     "ohne",
+     "gegen"
+    ],
+    "gegen"
+   ],
+   [
+    [
+     "Konnten",
+     "Könntet",
+     "Könnten"
+    ],
+    "Könnten"
+   ],
+   [
+    [
+     "wäre",
+     "würde",
+     "hätte"
+    ],
+    "wäre"
+   ],
+   [
+    [
+     "Danke",
+     "Dank",
+     "danken"
+    ],
+    "Dank"
+   ]
+  ]
+ },
+ "produce": {
+  "starts": [
+   [
+    "Karte: „Salz“",
+    "Könntest du mir bitte das Salz geben?"
+   ],
+   [
+    "Karte: „Tisch für drei Personen“",
+    "Guten Tag, ich würde gern einen Tisch für drei Personen reservieren."
+   ],
+   [
+    "Karte: „Fenster“",
+    "Entschuldigung, könnten Sie bitte das Fenster aufmachen?"
+   ],
+   [
+    "Könnten Sie mir morgen helfen?",
+    "Tut mir leid, morgen geht es nicht, weil ich arbeiten muss."
+   ],
+   [
+    "Möchten Sie noch etwas trinken?",
+    "Ja, gern. Ich hätte gern noch ein Mineralwasser."
+   ]
+  ],
+  "min": 25,
+  "max": 40,
+  "model": "Sehr geehrte Damen und Herren,\nich würde gern für Freitag um 19 Uhr einen Tisch für zehn Personen reservieren. Hätten Sie auch vegetarische Gerichte? Das wäre wichtig für uns.\nVielen Dank und freundliche Grüße\nAmina Haddad"
+ },
+ "words": [
+  [
+   "das Gericht",
+   "noun",
+   "Dieses Gericht ist sehr beliebt.",
+   "die Gerichte",
+   ""
+  ],
+  [
+   "die Vorspeise",
+   "noun",
+   "Als Vorspeise nehme ich einen Salat.",
+   "die Vorspeisen",
+   ""
+  ],
+  [
+   "die Portion",
+   "noun",
+   "Eine kleine Portion, bitte.",
+   "die Portionen",
+   ""
+  ],
+  [
+   "das Rezept",
+   "noun",
+   "Das Rezept ist von meiner Oma.",
+   "die Rezepte",
+   ""
+  ],
+  [
+   "die Zutaten",
+   "noun",
+   "Hast du alle Zutaten gekauft?",
+   "die Zutaten",
+   ""
+  ],
+  [
+   "braten",
+   "verb",
+   "Diego brät das Fleisch in Öl.",
+   "",
+   "brät, hat gebraten"
+  ],
+  [
+   "die Suppe",
+   "noun",
+   "Im Winter esse ich oft Suppe.",
+   "die Suppen",
+   ""
+  ],
+  [
+   "die Nudel",
+   "noun",
+   "Sofia isst am liebsten Nudeln.",
+   "die Nudeln",
+   ""
+  ],
+  [
+   "die Bohne",
+   "noun",
+   "Die Bohnen sind noch hart.",
+   "die Bohnen",
+   ""
+  ],
+  [
+   "die Zwiebel",
+   "noun",
+   "Ich brauche noch zwei Zwiebeln.",
+   "die Zwiebeln",
+   ""
+  ],
+  [
+   "die Wurst",
+   "noun",
+   "Ist in der Wurst Schweinefleisch?",
+   "die Würste",
+   ""
+  ],
+  [
+   "die Pizza",
+   "noun",
+   "Wir teilen eine große Pizza.",
+   "die Pizzas",
+   ""
+  ],
+  [
+   "der Hamburger",
+   "noun",
+   "Der Hamburger ist ohne Zwiebeln.",
+   "die Hamburger",
+   ""
+  ],
+  [
+   "das Eis",
+   "noun",
+   "Im Sommer essen wir jeden Tag ein Eis.",
+   "",
+   ""
+  ],
+  [
+   "die Orange",
+   "noun",
+   "Diese Orangen sind sehr süß.",
+   "die Orangen",
+   ""
+  ],
+  [
+   "die Zitrone",
+   "noun",
+   "Zum Fisch esse ich gern Zitrone.",
+   "die Zitronen",
+   ""
+  ],
+  [
+   "die Nuss",
+   "noun",
+   "Im Kuchen sind Nüsse.",
+   "die Nüsse",
+   ""
+  ],
+  [
+   "das Mineralwasser",
+   "noun",
+   "Ein Mineralwasser ohne Kohlensäure, bitte.",
+   "",
+   ""
+  ],
+  [
+   "der Zucker",
+   "noun",
+   "Nehmen Sie Zucker in den Kaffee?",
+   "",
+   ""
+  ],
+  [
+   "der Pfeffer",
+   "noun",
+   "Hier fehlt noch Pfeffer.",
+   "",
+   ""
+  ],
+  [
+   "scharf",
+   "adjective",
+   "Vorsicht, die Suppe ist scharf!",
+   "",
+   "schärfer, am schärfsten"
+  ],
+  [
+   "süß",
+   "adjective",
+   "Der Tee ist mir zu süß.",
+   "",
+   ""
+  ],
+  [
+   "salzig",
+   "adjective",
+   "Das Wasser im Meer ist salzig.",
+   "",
+   ""
+  ],
+  [
+   "fett",
+   "adjective",
+   "Die Wurst ist mir zu fett.",
+   "",
+   ""
+  ],
+  [
+   "lecker",
+   "adjective",
+   "Deine Nudeln sind wirklich lecker!",
+   "",
+   ""
+  ],
+  [
+   "allergisch",
+   "adjective",
+   "Mein Sohn ist allergisch gegen Milch.",
+   "",
+   ""
+  ],
+  [
+   "ein paar",
+   "expression",
+   "Ich brauche noch ein paar Tomaten.",
+   "",
+   ""
+  ],
+  [
+   "höflich",
+   "adjective",
+   "Der Kellner ist sehr höflich.",
+   "",
+   ""
+  ],
+  [
+   "das Trinkgeld",
+   "noun",
+   "Wir geben fünf Euro Trinkgeld.",
+   "die Trinkgelder",
+   ""
+  ]
+ ],
+ "also": {
+  "15": [
+   "Könnten Sie bitte mir die Karte bringen",
+   "Könnten Sie mir die Karte bitte bringen"
+  ],
+  "16": [
+   "Ich würde die Suppe gern probieren"
+  ],
+  "17": [
+   "Könntest du mir bitte 20 Euro leihen",
+   "Könntest du mir 20 Euro leihen bitte"
+  ],
+  "18": [
+   "Ich hätte gerne den Fisch mit Reis",
+   "Ich hätte gern den Fisch mit Reis bitte",
+   "Ich hätte gerne den Fisch mit Reis bitte",
+   "Ich hätte bitte gern den Fisch mit Reis"
+  ],
+  "19": [
+   "Würden Sie einen Moment warten",
+   "Würden Sie einen Moment bitte warten"
+  ],
+  "21": [
+   "auf"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Könnten Sie mir das bitte erklären?",
+   [
+    "Die Person bittet jetzt um Hilfe.",
+    "Die Person erzählt von gestern.",
+    "Die Person sagt Nein."
+   ],
+   "Die Person bittet jetzt um Hilfe."
+  ],
+  [
+   "choice",
+   [
+    "Bringen Sie mir einen Löffel, sofort!",
+    "Ich will jetzt einen Löffel!",
+    "Könnten Sie mir bitte einen Löffel bringen?"
+   ],
+   "Könnten Sie mir bitte einen Löffel bringen?"
+  ],
+  [
+   "match",
+   [
+    [
+     "Salz",
+     "salzig"
+    ],
+    [
+     "Zucker",
+     "süß"
+    ],
+    [
+     "viel Öl",
+     "fett"
+    ],
+    [
+     "viel Pfeffer",
+     "scharf"
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "___ du mir bitte das Messer geben? (können)",
+   "Könntest"
+  ],
+  [
+   "gap",
+   "___ ihr am Freitag ein paar Getränke mitbringen? (können)",
+   "Könntet"
+  ],
+  [
+   "gap",
+   "Wir ___ morgen zusammen essen gehen. (können)",
+   "könnten"
+  ],
+  [
+   "gap",
+   "Ich ___ gern ein Kilo Bohnen. (haben)",
+   "hätte"
+  ],
+  [
+   "gap",
+   "Was ___ Sie gern als Vorspeise? (haben)",
+   "hätten"
+  ],
+  [
+   "choice",
+   [
+    "Ich hätte gern einen Kochkurs machen.",
+    "Ich würde gern einen Kochkurs machen.",
+    "Ich würde gern einen Kochkurs mache."
+   ],
+   "Ich würde gern einen Kochkurs machen."
+  ],
+  [
+   "gap",
+   "Arjun ___ gern das neue Restaurant besuchen. (werden)",
+   "würde"
+  ],
+  [
+   "gap",
+   "___ Sie bitte hier unterschreiben? (werden)",
+   "Würden"
+  ],
+  [
+   "listen",
+   "Ich hätte gern eine kleine Portion Nudeln.",
+   "Ich ___ gern eine kleine Portion Nudeln.",
+   "hätte"
+  ],
+  [
+   "choice",
+   [
+    "Ich würde gern einen Orangensaft.",
+    "Ich hätte gern einen Orangensaft.",
+    "Ich wäre gern einen Orangensaft."
+   ],
+   "Ich hätte gern einen Orangensaft."
+  ],
+  [
+   "hear",
+   "Tut mir leid, am Freitag haben wir leider keinen Tisch mehr. Aber am Samstag um acht hätten wir noch einen Tisch frei.",
+   [
+    "am Freitag",
+    "an keinem Tag",
+    "am Samstag"
+   ],
+   "am Samstag"
+  ],
+  [
+   "order",
+   "Könnten Sie mir bitte die Karte bringen"
+  ],
+  [
+   "order",
+   "Ich würde gern die Suppe probieren"
+  ],
+  [
+   "rewrite",
+   "Kannst du mir 20 Euro leihen? → Könntest …",
+   "Könntest du mir 20 Euro leihen?"
+  ],
+  [
+   "rewrite",
+   "Ich will den Fisch mit Reis. → Ich hätte …",
+   "Ich hätte gern den Fisch mit Reis."
+  ],
+  [
+   "rewrite",
+   "Warten Sie einen Moment! → Würden …",
+   "Würden Sie bitte einen Moment warten?"
+  ],
+  [
+   "choice",
+   [
+    "Tut mir leid, ich habe heute einen Termin.",
+    "Nein, keine Lust!",
+    "Ja, gern. Um wie viel Uhr?"
+   ],
+   "Tut mir leid, ich habe heute einen Termin."
+  ],
+  [
+   "gap",
+   "Ich bin allergisch ___ Nüsse.",
+   "gegen"
+  ],
+  [
+   "listen",
+   "Einen Salat ohne Zwiebeln, bitte.",
+   "Einen Salat ohne ___ , bitte.",
+   "Zwiebeln"
+  ],
+  [
+   "choice",
+   [
+    "Stimmt das?",
+    "Stimmt so.",
+    "Das stimmt nicht."
+   ],
+   "Stimmt so."
+  ],
+  [
+   "hear",
+   "Das macht zusammen 36 Euro. – 40 Euro, bitte.",
+   [
+    "4 Euro",
+    "6 Euro",
+    "40 Euro"
+   ],
+   "4 Euro"
+  ],
+  [
+   "gap",
+   "Die Suppe ist mir zu scharf. Haben Sie auch ein nicht so ___ Gericht? (scharf)",
+   "scharfes"
+  ],
+  [
+   "gap",
+   "Mit dem ___ Rezept schmeckt der Kuchen besser. (neu)",
+   "neuen"
+  ],
+  [
+   "gap",
+   "Diese Orangen sind ___ als die Zitronen. (süß)",
+   "süßer"
+  ],
+  [
+   "order",
+   "Ich weiß nicht, ob da Nüsse drin sind"
+  ],
+  [
+   "gap",
+   "Ich habe die Zwiebeln schon ___ . (braten)",
+   "gebraten"
+  ],
+  [
+   "speak",
+   "Könnten Sie mir bitte ein Messer bringen?"
+  ],
+  [
+   "speak",
+   "Ich hätte gern eine Suppe und ein Mineralwasser."
+  ]
+ ]
+}

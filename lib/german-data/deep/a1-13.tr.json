@@ -1,0 +1,663 @@
+{
+ "title": "-ebilmek, zorunda olmak, izinli olmak, istemek — Können, müssen, dürfen, wollen",
+ "intro": "Daha geç gelebilir miyim? Ödemek zorunda mıyım? Buraya park edebilir miyim? Bu tür sorular için altı küçük fiile ihtiyacınız var. Kendilerine özgü biçimleri vardır ve ikinci fiili cümlenin sonuna iterler. Onlarla kapılarda, apartmanlarda ve sınavda gördüğünüz tabelaları da anlarsınız.",
+ "goals": [
+  "neyi yapabildiğinizi, yapmak zorunda olduğunuzu, istediğinizi ve neye izinli olduğunuzu söylemek",
+  "ikinci fiili sona koymak",
+  "**nicht müssen** ile **nicht dürfen**'i birbirinden ayırmak",
+  "izin istemek ve böyle bir soruya cevap vermek",
+  "apartmandaki, dükkândaki ve okuldaki tabelaları anlamak"
+ ],
+ "dialogue": {
+  "scene": "Diego'nun Almanca kursundaki ilk günü. Öğretmen Frau Berger'e bazı soruları var. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun.",
+  "lines": [
+   "Kursa hoş geldiniz! Sorunuz var mı?",
+   "Evet. Burada cep telefonumu kullanabilir miyim?",
+   "Arada evet. Ders sırasında telefonla konuşmanız yasak.",
+   "Tabii. Cuma günü saat dokuza kadar çalışmak zorundayım. Daha geç gelebilir miyim?",
+   "Evet, sorun değil. Aramanıza gerek yok. Artık biliyorum.",
+   "Çok teşekkür ederim! Peki sınav ne zaman?",
+   "On iki Haziran'da. Sınava girmek istiyor musunuz?",
+   "Evet! Patronum Almancayı çabuk öğrenmem gerektiğini söylüyor."
+  ],
+  "checks": [
+   [
+    "Diego cep telefonunu ne zaman kullanabilir?",
+    "Frau Berger şöyle diyor: „In der Pause ja.“",
+    "Ders sırasında telefonla konuşmak yasak.",
+    "Arada serbest."
+   ],
+   [
+    "Cuma günü ne olacak?",
+    "Diego dokuza kadar çalışıyor ve soruyor: „Kann ich später kommen?“",
+    "Geliyor, ama daha geç.",
+    "früher daha erken demektir. Önce dokuza kadar çalışıyor."
+   ],
+   [
+    "Diego cuma günü ne yapmak zorunda?",
+    "„Sie müssen nicht anrufen“: aramaya gerek yok, çünkü artık biliyor.",
+    "müssen nicht, gerekli olmadığı anlamına gelir.",
+    "Aramak yasak değil. Sadece gerekli değil."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Bir cümlede iki fiil",
+   "text": "**Ich kann gut kochen.** cümlesine bakın. İki fiil var. **kann**, onu yapabildiğimi söyler. **kochen** ise neyi yapabildiğimi söyler.\n\nİlk fiil 2. konumda durur ve kişiye göre değişir. İkinci fiil en **sonda** durur ve mastar halinde, yani sözlükteki biçimiyle kalır: kochen, arbeiten, kaufen.\n\nGeri kalan her şey ikisinin arasındadır: Oleh **will** heute ein Auto **kaufen**.\n\nkönnen gibi fiillere **kip fiilleri** (Modalverben) denir. Birini zaten biliyorsunuz: Ich **möchte** einen Kurs **machen**. Ötekiler de aynı şekilde çalışır.\n\nZaman önce gelse de kip fiili yine 2. konumdadır: Heute **muss** ich **arbeiten**.\n\nİki fiil arasında zu da virgül de yoktur.",
+   "note": "Türkçede bu anlamlar tek sözcükte toplanır: yüzebilirim, gelmek zorundayım. Almancada iki ayrı fiil vardır ve ikincisi en sona gider.",
+   "head": [
+    "1. konum",
+    "2. konum",
+    "ortada",
+    "son"
+   ],
+   "examples": [
+    "Biraz Almanca konuşabiliyorum.",
+    "Amina bugün saat sekize kadar çalışmak zorunda.",
+    "Priya Köln'de çalışmak istiyor.",
+    "Çocuklar burada oynayabilir."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "kann 2. konumda, sprechen sonda.",
+     "sprechen, Arabisch'ten sonra, en sonda durmalıdır.",
+     "İkinci fiil değişmez: spreche değil, sprechen."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "heute 1. konumda, muss 2. konumda, lernen sonda.",
+     "Fiil 2. konumda olmalı, bu yüzden ich ondan sonra gelir.",
+     "lernen en son sözcük olmalıdır."
+    ]
+   ]
+  },
+  {
+   "title": "Biçimler",
+   "text": "Kip fiilleri iki bakımdan özeldir.\n\n**1. ich ile er/sie aynı biçimi alır ve ek yoktur:** ich kann, er kann. Hiçbir zaman -e ya da -t eklemeyin: „er kannt“ olmaz.\n\n**2. Ünlü tekilde değişir:** k**ö**nnen → ich k**a**nn, m**ü**ssen → ich m**u**ss, d**ü**rfen → ich d**a**rf, w**o**llen → ich w**i**ll. sollen o'sunu korur: ich soll.\n\nwir, ihr, sie ve Sie ile ünlü mastardaki gibidir, ekler de bildiğiniz eklerdir: wir können, ihr könnt.\n\n**möchten** -e alır: ich möchte, er möchte.\n\nİlk iki sütunu iyi öğrenin. Konuşurken en çok ich ve du biçimlerine ihtiyacınız olur. Her satırı dinleyin ve yüksek sesle tekrarlayın.",
+   "head": [
+    "mastar",
+    "ich, er, sie (tek kişi)",
+    "du",
+    "wir, Sie, sie (birçok kişi)",
+    "ihr"
+   ],
+   "examples": [
+    "İyi futbol oynayabiliyor.",
+    "Yarın çalışmak zorunda mısın?",
+    "Bir kahve içmek ister misiniz?",
+    "Sofia bugün bahçede oynayabilir."
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "mein Bruder = er: er kann, eksiz.",
+     "Kip fiilinin er biçiminde -t yoktur.",
+     "könnt, ihr içindir."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "du musst.",
+     "muss, ich ve er içindir.",
+     "müsst, ihr içindir."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "ihr dürft, ü ile.",
+     "a yalnızca tekilde vardır: ich darf, du darfst.",
+     "dürfen, wir ve Sie içindir."
+    ]
+   ]
+  },
+  {
+   "title": "Ne anlama gelirler?",
+   "text": "**können**: yapabilirsiniz ya da mümkündür.\n**müssen**: gereklidir. Başka seçenek yoktur.\n**dürfen**: izin verilmiştir. Bir kişi ya da kural evet diyor.\n**wollen**: güçlü bir istek ya da plan.\n**möchten**: kibar bir istek. Dükkânda ya da restoranda hep bunu seçin.\n**sollen**: başka biri bunu yapmanızı istiyor.\n\nSonuncuyu müssen ile karşılaştırın:\n\n• Ich **muss** Frau Klein anrufen. Gereklidir.\n• Ich **soll** Frau Klein anrufen. Patronum bunu istiyor.\n\n**ich will** ile dikkatli olun. Güçlü bir sözdür ve kafede ya da bir dairede bir şey isterken kaba gelir.\n\nkönnen'in dillerle kısa bir kullanımı vardır: Ich **kann Deutsch**. sprechen'i atlayabilirsiniz.",
+   "note": "ich will, İngilizcedeki „I will“ gibi gelecek zaman değil, „istiyorum“ demektir. Kafede ich möchte deyin.",
+   "head": [
+    "fiil",
+    "örnek",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "-ebilmek",
+     "zorunda olmak, gerekmek",
+     "izinli olmak, -ebilmek",
+     "istemek",
+     "arzu etmek (kibar istek)",
+     "-meli, -mesi istenmek"
+    ]
+   ],
+   "examples": [
+    "Yüzme havuzunda yemek de yiyebilirsiniz.",
+    "Formu imzalamak zorundasınız.",
+    "Oğlum Bonn'da okumak istiyor.",
+    "Bayan Berger metni okumamız gerektiğini söylüyor."
+   ],
+   "checks": [
+    [
+     "Hangi fiil uygun?",
+     "Patron bunu sizden istiyor: sollen.",
+     "Bu onun isteği, sizin değil.",
+     "Kimse yapabilip yapamadığınızı sormuyor."
+    ],
+    [
+     "Kibarca nasıl sipariş verirsiniz?",
+     "möchten sipariş için kibar biçimdir.",
+     "Dil bilgisi doğru, ama kafede kaba gelir.",
+     "müssen burada ikinci bir fiil ister, çay da gerekli bir şey değildir."
+    ]
+   ]
+  },
+  {
+   "title": "nicht müssen mi, nicht dürfen mü?",
+   "text": "Bu ikisi birbirine benzer, ama anlamları çok farklıdır. İş yerinde bunları karıştırmak sorun yaratabilir.\n\n**Sie müssen nicht warten.** Beklemeniz gerekmiyor. Gidebilirsiniz, ama kalabilirsiniz de. Siz karar verirsiniz.\n\n**Sie dürfen hier nicht warten.** Yasak. Başka bir yere gitmek zorundasınız.\n\nKendinize şunu sorun: istersem yapabilir miyim?\n\n• Evet → **nicht müssen**\n• Hayır → **nicht dürfen**\n\nTabelalarda nicht dürfen yerine **verboten** yazar: Rauchen verboten.\n\n**kein** ile de aynıdır: Du **musst kein** Geld mitbringen (gerekmiyor). Kinder **dürfen kein** Bier kaufen (yasak).",
+   "note": "Türkçede „gerek yok“ (nicht müssen) ile „yasak“ (nicht dürfen) ayrıdır. müssen nicht'i „yapmamalısın“ diye çevirmeyin: bu yanlış olur.",
+   "head": [
+    "cümle",
+    "kısaca",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "gereklidir",
+     "gerekmiyor, siz karar verirsiniz",
+     "izin var",
+     "yasak"
+    ]
+   ],
+   "examples": [
+    "Yarın resmi tatil. Çalışmam gerekmiyor.",
+    "Kalkmanıza gerek yok. Yatakta kalın.",
+    "Burada sigara içmek yasak.",
+    "Çocukların bira satın alması yasak."
+   ],
+   "checks": [
+    [
+     "Tabela ne demek?",
+     "Tabela yasak olduğunu söylüyor: nicht dürfen.",
+     "Bu yalnızca park etmenin gerekmediği anlamına gelir. Yine de edebilirdiniz.",
+     "Tabela tam tersini söylüyor."
+    ],
+    [
+     "Hangi cümle uygun?",
+     "Bugün şart değil, yarın da olur: nicht müssen.",
+     "Bugün ödemek yasak değil.",
+     "Seçme hakkınız var, yani bugün gerekli değil."
+    ]
+   ]
+  },
+  {
+   "title": "aufstehen, mitkommen ve nicht",
+   "text": "İki parçalı fiilleri biliyorsunuz: Ich **stehe** um sechs Uhr **auf**. Kip fiiliyle iki parça yeniden birleşir ve **tek sözcük olarak sonda** durur:\n\nIch **muss** um sechs Uhr **aufstehen**.\n\nEvet/hayır sorusunda kip fiili başa gelir: **Kannst** du mitkommen? Soru sözcüğü varsa ikinci sırada gelir: Wo **müssen** wir umsteigen? İkinci fiil yine sonda kalır.\n\n**nicht** nereye gider? İkinci fiilin önüne: Er kann **nicht anrufen**. heute, morgen, hier gibi küçük sözcükler nicht'ten önce gelir: Sie dürfen hier **nicht parken**.\n\nBazı sözcükler ikinci fiile sıkı bağlıdır. Onun yanında kalırlar ve nicht onlardan önce gelir: gut ya da früh gibi bir sözcük ve gittiğiniz yer. Er kann **nicht gut schwimmen**. Ich muss heute **nicht nach Bonn fahren**.\n\nSie dürfen **nicht hier** parken da duyabilirsiniz. Anlamı: burada değil, başka bir yerde.",
+   "head": [
+    "kip fiili olmadan",
+    "kip fiiliyle"
+   ],
+   "examples": [
+    "Bugün daha alışverişe gitmem gerekiyor.",
+    "Köpeğim de gelebilir mi?",
+    "Ne zaman taşınmak istiyorsunuz?",
+    "Yarın gelemiyoruz."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "aussteigen yeniden tek sözcük olur ve sonda durur.",
+     "Kip fiiliyle iki parça birlikte kalır: aussteigen.",
+     "Küçük parça aus ortada tek başına durmaz."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "nicht ikinci fiilin önünde durur, kochen en son sözcüktür.",
+     "kochen en son sözcük olmalıdır.",
+     "Kip fiili 2. konumda olmalıdır."
+    ]
+   ]
+  },
+  {
+   "title": "man ve tabela dili",
+   "text": "Kurallar tek bir kişi için değil, herkes içindir. Bunun için Almancada küçük bir sözcük vardır: **man**: genel olarak insanlar, herhangi biri. Fiil er ile olduğu gibi çekilir: man **kann**, man **darf**, man **trinkt**.\n\nman küçük m ve tek n ile yazılır. **der Mann** ise erkek bir kişidir.\n\nTabelalar kısadır. Kişiyi, çoğu zaman fiili de atlarlar. Kafanızda man ile tam bir cümle kurun:\n\nRauchen verboten → Hier **darf man nicht** rauchen.\n\nKapılarda en sık gördüğünüz sözcükler:\n\n• **geöffnet** – **geschlossen**. Konuşmada: Das Geschäft ist **auf** ya da **zu**.\n• **Eingang** – **Ausgang**\n• **Ziehen** – **Drücken**. Ziehen, kapının size doğru geldiği demektir. Drücken ise sizden uzaklaştığı demektir.\n• **Achtung! Vorsicht!** Dikkatli olun.",
+   "head": [
+    "tabelada",
+    "anlamı"
+   ],
+   "examples": [
+    "Almanya'da çok kahve içilir.",
+    "Buradan bilet nereden alınır?",
+    "Kapı otomatik açılıyor.",
+    "Postane bugün açık mı, kapalı mı?"
+   ],
+   "checks": [
+    [
+     "Bir dükkânın önünde duruyorsunuz. Tabela ne demek?",
+     "geschlossen = zu. Bugün kimse alışveriş yapamaz.",
+     "Sigarayla ilgili tabelada Rauchen verboten yazar.",
+     "Kapı için Ziehen yazardı."
+    ],
+    [
+     "Hangi sözcükler uygun?",
+     "Soruda fiil man'dan önce gelir, man'ın biçimi er biçimidir: kann.",
+     "Soru sözcüğünden sonra fiil gelmelidir.",
+     "man er biçimini alır: kannst değil, kann."
+    ]
+   ]
+  },
+  {
+   "title": "İzin istemek ve cevap vermek",
+   "text": "**Darf ich …?** sorar: izin var mı? **Kann ich …?** sorar: mümkün mü? Günlük hayatta insanlar izin isterken ikisini de kullanır. Darf ich biraz daha kibardır.\n\n**Können Sie …?** başka birinden sizin için bir şey yapmasını ister. İçine **bitte** koyun, her dairede yeterince kibar olur.\n\nCevap vermeyi de öğrenin. Bu, konuşma sınavının 3. bölümüdür.\n\n**Evet:** Ja, natürlich. / Ja, klar. / Ja, das ist in Ordnung.\n**Evet, yaparım:** Ja, gern. / Ja, sofort.\n**Hayır:** Nein, das geht leider nicht. / Tut mir leid, das geht nicht.\n\nTek başına kısa bir nein sert gelir. **leider** ekleyin ya da bir neden söyleyin.",
+   "head": [
+    "soru",
+    "cevap",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "Pencereyi açabilir miyim? – Evet, tabii.",
+     "Burada bekleyebilir miyim? – Evet, elbette.",
+     "Kartla ödeyebilir miyim? – Hayır, maalesef mümkün değil.",
+     "Tekrar eder misiniz, lütfen? – Evet, memnuniyetle."
+    ]
+   ],
+   "examples": [
+    "Burada sigara içebilir miyim? – Hayır, yasak.",
+    "Bugün daha erken gidebilir miyim? – Evet, sorun değil.",
+    "Randevu alabilir miyiz? – Tabii. Ne zaman?",
+    "Işığı açabilir misiniz, lütfen? – Evet, hemen."
+   ],
+   "checks": [
+    [
+     "Cevaba hangi soru uyar?",
+     "Cevap yasak olduğunu söylüyor. Demek ki soru izinle ilgiliydi: Darf ich …?",
+     "Muss ich …? gerekli olup olmadığını sorar.",
+     "Kendi isteğini başkasına böyle sormaz kimse."
+    ],
+    [
+     "Biri sizden yardım istiyor. Ne dersiniz?",
+     "Memnuniyetle yaparsınız: Ja, gern.",
+     "Kişi izin değil, yardımınızı istiyor.",
+     "Kişi sizin zorunda olup olmadığınızı sormuyor."
+    ]
+   ]
+  },
+  {
+   "title": "mögen, gern, möchten",
+   "text": "Bu üçü birbirine yakındır, yan yana bakın.\n\n**mögen + isim** (Almanca: Nomen): bir şeyi ya da bir kişiyi seversiniz. Ich **mag** Tee. Ich mag meinen Kurs.\n\n**fiil + gern**: bir şeyi yapmayı seversiniz. Ich **trinke gern** Tee. Ich lese gern. Etkinlikler için normal yol budur.\n\n**möchten**: şimdi ya da ileride bir şey istiyorsunuz ve bunu kibarca söylüyorsunuz. Ich **möchte** einen Tee.\n\nBu yüzden kafede Ich mag Tee demek size çay getirtmez. Yalnızca garsona kendiniz hakkında bir şey anlatır.\n\nmögen'in biçimleri: ich **mag**, du **magst**, er **mag**, wir **mögen**, ihr **mögt**, sie **mögen**. Kalıp, öteki kip fiillerinden bildiğiniz gibidir. **kein** ile bir şeyi sevmediğinizi söylersiniz: Ich mag **keinen** Fisch.",
+   "head": [
+    "ne kullanılır",
+    "örnek",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "genel olarak seversiniz",
+     "yapmayı seversiniz",
+     "şimdi bir tane istiyorsunuz",
+     "yapmak istiyorsunuz"
+    ]
+   ],
+   "examples": [
+    "Köpekleri sever misiniz?",
+    "Balık sevmiyor.",
+    "Öğretmenimizi seviyoruz.",
+    "Müzik dinlemeyi severim."
+   ],
+   "checks": [
+    [
+     "Yemek yapmayı seviyorsunuz. Hangi cümle doğru?",
+     "Etkinlik için: fiil + gern.",
+     "koche burada yanlış biçim; etkinlik için Almanca fiil + gern kullanır.",
+     "Fiil 2. konumda olmalıdır: Ich koche gern."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "Genel olarak seviyor: sie mag.",
+     "möchte şimdiki bir istektir. sehr burada onunla uymaz.",
+     "mögt, ihr içindir."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Apartman kapısındaki tabelayı okuyun. Cümle doğru mu (richtig), yanlış mı (falsch)?",
+   "checks": [
+    [
+     "Doğru mu, yanlış mı?",
+     "„Vor dieser Tür dürfen keine Fahrräder stehen.“ Yani sizin bisikletiniz de orada duramaz.",
+     "keine Fahrräder şu demektir: hiçbiri."
+    ]
+   ]
+  },
+  {
+   "task": "Yüzme havuzundaki tabelayı okuyun.",
+   "checks": [
+    [
+     "Doğru mu, yanlış mı?",
+     "„Heute geschlossen!“ Yarın saat 8'de yeniden açılıyor.",
+     "Tabelada bugün için geschlossen yazıyor. Yalnızca yarın geöffnet."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "„Kinder bis 6 Jahre: Eintritt frei.“ Beş, altının altındadır.",
+     "5 euro altı yaşından büyük herkes içindir. Tabeladaki son sözlere bakın."
+    ]
+   ]
+  },
+  {
+   "task": "12 numaralı odanın kapısındaki tabelayı okuyun.",
+   "checks": [
+    [
+     "Bugün burada sınavınız var. Hangi cümle doğru?",
+     "„Handys aus!“: cep telefonu kapalı olmalı.",
+     "„Handys aus!“ Yani odada kimse telefon edemez.",
+     "„Ab 9 Uhr ist die Tür zu.“ Saat onda içeri giremezsiniz."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "İkinci fiil sonda durur.",
+  "ich ve er eksizdir: er kann.",
+  "Kip fiilinden sonra zu yoktur.",
+  "Tabela yasak olduğunu söylüyor: nicht dürfen. nicht müssen yalnızca gerekmediği demektir.",
+  "Sonda aufstehen tek sözcüktür.",
+  "Etkinlikler için Almanca fiil + gern kullanır.",
+  "Ich will kafede kaba gelir. Ich möchte kibardır."
+ ],
+ "cloze": {
+  "task": "Tom, Diego'nun oturduğu daireye taşınıyor. Diego'nun mesajını okuyun ve her boşluk için doğru sözcüğü seçin.",
+  "why": [
+   "du kannst.",
+   "Yasak: nicht dürfen. dürft, ihr içindir.",
+   "Gerekmiyor, çünkü bol kahve var: nicht müssen, du musst.",
+   "Ev sahibi bunu istiyor: sollen, wir ile de sollen.",
+   "möchte'den sonra ikinci fiil mastardır: grillen.",
+   "kannst'tan sonra fiil sonda tek sözcüktür: mitbringen."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce sizinle ilgili: yüksek sesle cevaplayın. Sonra örnek cevaba bakın.",
+  "startsText": [
+   "İyi yemek yapabilirim.",
+   "Bugün daha mutfağı temizlemem gerekiyor.",
+   "Yazın Türkiye'ye gitmek istiyorum.",
+   "Pencereyi açabilir miyim?",
+   "Balık sevmem."
+  ],
+  "task": "Siz yokken bir arkadaşınız evinizde kalıyor. Kısa bir mesaj yazın (30-55 sözcük).",
+  "points": [
+   "arkadaşınızın neyi kullanabileceği",
+   "evde ya da apartmanda neyin yasak olduğu",
+   "arkadaşınızın neyi yapmak ya da almak zorunda olmadığı",
+   "ne zaman döneceğiniz"
+  ],
+  "check": [
+   "Dört noktanın hepsi hakkında bir şey yazdım.",
+   "İkinci fiil her cümlenin sonunda.",
+   "nicht dürfen yasak olan şeyler, nicht müssen gerekmeyen şeyler için.",
+   "Bir selamlama ve bir kapanış var."
+  ]
+ },
+ "words": [
+  [
+   "-ebilmek",
+   "Bugün yemek yapabilir misin?"
+  ],
+  [
+   "zorunda olmak, gerekmek",
+   "Şimdi gitmemiz gerekiyor."
+  ],
+  [
+   "izinli olmak, -ebilmek",
+   "Buraya park edebilir miyim?"
+  ],
+  [
+   "istemek",
+   "Ne içmek istiyorsun?"
+  ],
+  [
+   "-meli, -mesi istenmek",
+   "Ne zaman gelmeliyim?"
+  ],
+  [
+   "yasak",
+   "Burada park etmek yasak."
+  ],
+  [
+   "izin vermek",
+   "Patron buna izin vermiyor."
+  ],
+  [
+   "izinli, serbest",
+   "Burada buna izin var mı?"
+  ],
+  [
+   "sigara içmek",
+   "Kocam sigara içmez."
+  ],
+  [
+   "dikkat",
+   "Dikkat, merdiven!"
+  ],
+  [
+   "dikkat",
+   "Dikkat, tren geliyor!"
+  ],
+  [
+   "düzen",
+   "Mutfakta düzen yok."
+  ],
+  [
+   "tamam, sorun değil",
+   "Sorun değil."
+  ],
+  [
+   "giriş",
+   "Giriş solda."
+  ],
+  [
+   "çıkış",
+   "Affedersiniz, çıkış nerede?"
+  ],
+  [
+   "giriş ücreti",
+   "Giriş ücreti sekiz euro."
+  ],
+  [
+   "park etmek",
+   "Evin önüne park edilebilir."
+  ],
+  [
+   "kullanmak",
+   "Lütfen merdiveni kullanın."
+  ],
+  [
+   "açmak",
+   "Fırın ne zaman açılıyor?"
+  ],
+  [
+   "açık",
+   "Banka saat 16'ya kadar açık."
+  ],
+  [
+   "kapatmak",
+   "Lütfen kapıyı kapatın."
+  ],
+  [
+   "kapalı",
+   "Kafe bugün kapalı."
+  ],
+  [
+   "çekmek",
+   "İtmeyin, çekin."
+  ],
+  [
+   "itmek, basmak",
+   "Buraya basın."
+  ],
+  [
+   "otomatik",
+   "Işık otomatik yanıyor."
+  ],
+  [
+   "ders",
+   "Ders saat dokuzda başlıyor."
+  ],
+  [
+   "sınav",
+   "Sınav Haziran'da."
+  ],
+  [
+   "plan",
+   "Yarın için planın var mı?"
+  ],
+  [
+   "açık olmak (konuşmada)",
+   "Pencere açık."
+  ],
+  [
+   "kapalı olmak (konuşmada)",
+   "Postane bugün kapalı."
+  ],
+  [
+   "kaybolmuş olmak, gitmiş olmak",
+   "Anahtarım yok!"
+  ],
+  [
+   "dolu, meşgul",
+   "Tuvalet dolu."
+  ]
+ ],
+ "practice": [
+  [
+   "Cümle ne demek?",
+   "nicht dürfen = verboten."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "er/sie kann eksizdir, schwimmen sonda durur."
+  ],
+  [
+   "Her tabelayı uyan cümleyle eşleştirin.",
+   "Besetzt: içeride biri var, beklersiniz. Drücken: itin, kapı açılır."
+  ],
+  [
+   "Doğru biçimi yazın.",
+   "du darfst."
+  ],
+  [
+   "Doğru biçimi yazın.",
+   "meine Tochter = sie: sie kann."
+  ],
+  [
+   "Doğru biçimi yazın.",
+   "ihr müsst."
+  ],
+  [
+   "Doğru biçimi yazın.",
+   "du willst."
+  ],
+  [
+   "Doğru biçimi yazın.",
+   "ich soll: patronum bunu istiyor."
+  ],
+  [
+   "Sözcükleri sıraya koyun: Bugün evimi temizlemek zorundayım.",
+   "muss 2. konumda, putzen sonda."
+  ],
+  [
+   "Kurs ücretsiz. Bir arkadaşınıza ne dersiniz?",
+   "Ödemeye gerek yok: nicht müssen, burada nichts ile. İkinci fiil mastardır: bezahlen."
+  ],
+  [
+   "Bebek uyuyor. Arkadaşınıza ne dersiniz?",
+   "Şu anda izin yok: nicht dürfen."
+  ],
+  [
+   "Hangi fiil uygun? Doğru biçimi yazın.",
+   "Pazar günü gerekli değil: ich muss nicht."
+  ],
+  [
+   "Hangi fiil uygun? Doğru biçimi yazın.",
+   "verboten = nicht dürfen."
+  ],
+  [
+   "Sözcükleri sıraya koyun. Bir arkadaşınızdan ışığı kapatmasını istiyorsunuz.",
+   "Önce Kannst du gelir, ausmachen sonda tek sözcüktür."
+  ],
+  [
+   "müssen ile söyleyin.",
+   "ich stehe … auf → ich muss … aufstehen."
+  ],
+  [
+   "können ile söyleyin.",
+   "du kaufst … ein → kannst du … einkaufen?"
+  ],
+  [
+   "man ile söyleyin.",
+   "verboten = man darf nicht."
+  ],
+  [
+   "Dinleyin ve eksik sözcüğü yazın.",
+   "wir wollen."
+  ],
+  [
+   "Dinleyin ve eksik sözcüğü yazın.",
+   "İkinci fiil sonda, mastar halinde."
+  ],
+  [
+   "Pasta seviyorsunuz. Hangi cümle doğru?",
+   "mögen: ich mag, eksiz."
+  ],
+  [
+   "Sözcükleri sıraya koyun. Oleh'in yarın ne zaman çalışmak zorunda olduğunu soruyorsunuz.",
+   "Soru sözcüğü, kip fiili, kişi, zaman, ikinci fiil."
+  ],
+  [
+   "Dinleyin. Nereden giriliyor?",
+   "der Eingang giriş, der Ausgang çıkıştır."
+  ],
+  [
+   "Almanca söyleyin: Burada bekleyebilir miyim?",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Yavaş konuşabilir misiniz, lütfen?",
+   ""
+  ],
+  [
+   "Doğru artikeli yazın.",
+   "mit + Dativ: der Zug → dem Zug."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Kişiye zu gerekir: der Arzt → zum Arzt."
+  ],
+  [
+   "ein sözcüğünün doğru biçimini yazın.",
+   "der Kaffee → einen Kaffee."
+  ],
+  [
+   "Sözcükleri sıraya koyun: Mutfakta sigara içilmez. Yerle başlayın.",
+   "Yer 1. konumda, sonra darf, sonra man."
+  ],
+  [
+   "Sınav ne zaman?",
+   "achten ayın 8'idir. halb zehn 9:30'dur, ona yarım saat var."
+  ],
+  [
+   "„o“ anlamına gelen doğru sözcüğü yazın.",
+   "das Fenster → es."
+  ]
+ ]
+}

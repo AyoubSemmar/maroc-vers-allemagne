@@ -1,0 +1,722 @@
+{
+ "title": "Lütfen bana yardım edin! Ricalar ve talimatlar — Bitte helfen Sie mir!",
+ "intro": "“Lütfen kapıyı kapatın.” “Asansöre binin.” “Bana yardım edebilir misiniz?” Her gün insanlardan bir şey istersiniz, başkaları da size talimat verir: işte, doktorda, kursta. Bu derste bunun için kullanılan fiil biçimini, onu nasıl kibarlaştıracağınızı ve nasıl cevap vereceğinizi öğreneceksiniz. Sınavın konuşma bölümünün 3. kısmı tam olarak budur.",
+ "goals": [
+  "bir arkadaştan, yabancı birinden veya bir gruptan bir şey yapmasını istemek: **Komm! Kommen Sie! Kommt!**",
+  "lesen, essen, fahren, warten ve sein fiillerinin doğru biçimini kullanmak",
+  "birine ne yapmaması gerektiğini söylemek",
+  "bir ricayı **bitte, mal, Könnten Sie …?** ile kibarlaştırmak",
+  "bir ricaya evet veya hayır diye cevap vermek"
+ ],
+ "dialogue": {
+  "scene": "Almanca kursu başlıyor. Frau Berger öğrencilere Sie diye hitap ediyor, öğrenciler ise birbirlerine du diyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve ricaları arayın.",
+  "lines": [
+   "Günaydın! Lütfen oturun.",
+   "Frau Berger, dışarısı çok gürültülü. Pencereyi kapatabilir miyim?",
+   "Evet, tabii. Lütfen kapıyı da kapatın.",
+   "Amina, bana bir tükenmez kalem ödünç ver, lütfen!",
+   "Al, Priya'nın kalemini kullan.",
+   "Şimdi lütfen 20. sayfadaki metni okuyun.",
+   "„Ratschlag“ kelimesini açıklayabilir misiniz?",
+   "Evet, memnuniyetle. „Bol su için!“ Bu bir tavsiyedir.",
+   "Diego, bir dakika! Kalemi bana geri ver, lütfen.",
+   "Ah, özür dilerim! Buyur."
+  ],
+  "checks": [
+   [
+    "Diego neyi kapatıyor?",
+    "Pencereyi soruyor, Frau Berger de şöyle diyor: „auch die Tür“.",
+    "auch “de/da” demektir: kapıyı da kapatıyor.",
+    "Önce pencereyi soruyor."
+   ],
+   [
+    "Diego'nun Amina'dan neye ihtiyacı var?",
+    "„leih mir bitte mal einen Kugelschreiber“",
+    "Kimse kitap istemiyor.",
+    "Su sadece Frau Berger'in örneğinde geçiyor."
+   ],
+   [
+    "Soruyu okuyun ve cevaplayın.",
+    "Frau Berger'e soruyor: „Könnten Sie bitte das Wort … erklären?“",
+    "Kalemi ona Amina veriyor.",
+    "Priya burada hiçbir şey söylemiyor."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Üç biçim: Kommen Sie! Komm! Kommt!",
+   "text": "Birinin bir şey yapmasını istediğinizde fiilin özel bir biçimini kullanırsınız. Buna emir kipi (**Imperativ**) denir. Fiil en başta durur; ondan önce sadece bitte, bir isim veya dann gibi kısa bir kelime gelebilir. Onu ricalar, talimatlar ve tavsiyeler için kullanırsınız.\n\nÜç biçim vardır, çünkü insanlara üç şekilde hitap edilir:\n\n• **Sie** (resmi): normal biçim, arkasında Sie ile: **Kommen Sie!**\n• **du** (bir arkadaş, aile): du olmadan ve -st olmadan: **Komm!**\n• **ihr** (iki veya daha çok arkadaş): ihr olmadan normal biçim: **Kommt!**\n\nKişi bildiren kelimeyi sadece Sie biçiminde söylersiniz. Soru işaretli **Kommen Sie?** bir sorudur ve sesiniz yükselir. **Kommen Sie!** ise ricadır ve sesiniz alçalır.\n\n**bitte** başta, fiilden sonra (Sie biçiminde Sie'den sonra) veya sonda durabilir. Ricanın sonuna ünlem işareti veya nokta konur.",
+   "head": [
+    "Sie",
+    "du",
+    "ihr"
+   ],
+   "tableCells": [
+    [
+     "(gel)",
+     "(sor)",
+     "(iç)",
+     "(kal)"
+    ]
+   ],
+   "note": "Türkçede de “Gel!”, “Gelin!” ayrımı vardır. Ama Almancada resmi biçimde Sie kelimesi mutlaka söylenir: Kommen **Sie**! Sadece “Kommen!” demeyin.",
+   "examples": [
+    "Lütfen saat dokuzda gelin, Herr Keller.",
+    "Bol bol çay iç, Amina!",
+    "Çocuklar, lütfen burada kalın!",
+    "Lütfen adınızı harf harf söyleyin."
+   ],
+   "checks": [
+    [
+     "Arkadaşınız Priya'ya sesleniyorsunuz. Ne dersiniz?",
+     "Tek arkadaş: du biçimi, -st olmadan.",
+     "Bu, Sie diye hitap ettiğiniz kişiler içindir.",
+     "Bu, iki veya daha çok arkadaş içindir."
+    ],
+    [
+     "İki arkadaşa sesleniyorsunuz. Ne dersiniz?",
+     "İki arkadaş: ihr biçimi, ihr kelimesi olmadan.",
+     "Bu, tek bir arkadaş içindir.",
+     "ihr kelimesi düşer ve fiil en başta durur."
+    ]
+   ]
+  },
+  {
+   "title": "du biçimi: Lies! Iss! Nimm!",
+   "text": "Şimdiki zamandaki du biçiminden yola çıkın; du'yu ve **-st** ekini atın:\n\ndu machst → **Mach!** du nimmst → **Nimm!** du hilfst → **Hilf!**\n\nGördüğünüz gibi du biçimindeki i veya ie ünlüsü kalır: nehmen, ama du n**i**mmst, N**i**mm!\n\nBazı fiillerin kökünde, yani -en'den önceki kısımda s, ß veya z vardır: **les**-en, **ess**-en. Bunlarda du biçimine sadece -t eklenir, çünkü zaten bir s sesi vardır: du lies**t**, du iss**t**. Bu yüzden burada sadece **-t** atılır: **Lies! Iss!**\n\nSie ve ihr biçimlerinde bu değişiklik olmaz: Lesen Sie! Lest! – Nehmen Sie! Nehmt! – Essen Sie! Esst!",
+   "head": [
+    "fiil",
+    "şimdiki zaman",
+    "rica"
+   ],
+   "tableCells": [
+    [
+     "(yapmak)",
+     "(okumak)",
+     "(yemek)",
+     "(almak)",
+     "(vermek)",
+     "(yardım etmek)",
+     "(konuşmak)"
+    ]
+   ],
+   "examples": [
+    "Lütfen e-postayı oku!",
+    "Elmayı ye!",
+    "S-Bahn'a bin!",
+    "Tuzu ver bana, lütfen!"
+   ],
+   "checks": [
+    [
+     "Bir arkadaşınıza sesleniyorsunuz. Hangi biçim uyar?",
+     "du liest → -t olmadan: Lies!",
+     "Ünlü değişir: du liest, yani Lies.",
+     "Sondaki -t eki düşer."
+    ],
+    [
+     "Bir arkadaşınıza sesleniyorsunuz. Hangi biçim uyar?",
+     "du nimmst → -st olmadan: Nimm!",
+     "Ünlü değişir: du nimmst, yani Nimm.",
+     "Sondaki -st eki düşer."
+    ]
+   ]
+  },
+  {
+   "title": "Fahr! ve Warte!: iki küçük grup",
+   "text": "**1. grup: du biçiminde a'sı ä olan fiiller.** Ricada iki nokta kaybolur: du fährst → **Fahr!** du schläfst → **Schlaf!** du läufst → **Lauf!** tragen ve halten de böyledir: Trag! Halt!\n\nYani i ve ie kalır (Nimm! Lies!), ama bu ä tekrar a olur. Mastarda zaten ä varsa hiçbir şey değişmez: erklären → **Erklär!**\n\n**2. grup: ekten önce -t veya -d olan ve ünlüsü değişmeyen fiiller.** Sonlarına bir **-e** gerekir, çünkü onsuz söylemek zordur: du wartest → **Warte!** du arbeitest → **Arbeite!** du antwortest → **Antworte!** öffnen fiili de buraya girer: **Öffne!** entschuldigen de: **Entschuldige!**\n\nDiğer fiillerde de bazen fazladan bir -e görürsünüz: Komme! Fahre! Bu mümkündür, ama bugün çoğu kişi Komm! ve Fahr! der. Lies, Iss, Nimm, Gib, Hilf ve Sprich'e -e eklenmez.",
+   "head": [
+    "fiil",
+    "şimdiki zaman",
+    "rica"
+   ],
+   "tableCells": [
+    [
+     "(araç kullanmak, gitmek)",
+     "(uyumak)",
+     "(koşmak, yürümek)",
+     "(beklemek)",
+     "(cevap vermek)",
+     "(açmak)"
+    ]
+   ],
+   "examples": [
+    "Lütfen yavaş sür!",
+    "İyi uykular!",
+    "Bekle, geliyorum!",
+    "Bana bugün cevap ver, lütfen."
+   ],
+   "checks": [
+    [
+     "Arkadaşınız işte hasta. Ne dersiniz?",
+     "du fährst'teki ä tekrar a olur: Fahr!",
+     "Ricada ä kullanılmaz.",
+     "Sondaki -st düşer ve ä kalmaz."
+    ],
+    [
+     "Jonas'a sesleniyorsunuz. Hangi biçim uyar?",
+     "warten'de ekten önce -t vardır, bu yüzden -e gerekir: Warte!",
+     "Ricada sondaki -st düşer.",
+     "Bu, iki veya daha çok arkadaş içindir."
+    ]
+   ]
+  },
+  {
+   "title": "Sei! Seien Sie! – ve “yapma” demek",
+   "text": "**sein** fiilinin kendine özgü biçimleri vardır: **Seien Sie** vorsichtig! **Sei** vorsichtig! **Seid** vorsichtig! Bunları leise, pünktlich veya vorsichtig (dikkatli) gibi kelimelerle kullanırsınız.\n\n**haben** de ekini kaybeder: du hast → **Hab** keine Angst! Yazıda Habe biçimini de görürsünüz.\n\nBirinin bir şeyi **yapmaması** gerektiğinde, diğer cümlelerdeki gibi nicht ve kein kullanırsınız:\n\n• artikelsiz veya ein'li isimle **kein**: Trinken Sie **keinen** Kaffee!\n• diğer durumlarda **nicht**: Vergiss den Schlüssel **nicht**! Fahr **nicht** so schnell!\n\nBu üç biçimde fiil en başta durur, bu yüzden nicht başa gelemez.\n\nLevhalarda çoğu zaman başka bir biçim okursunuz: önünde nicht olan mastar: Bitte nicht rauchen! Bu herkes içindir.",
+   "head": [
+    "kişi",
+    "sein",
+    "haben"
+   ],
+   "tableCells": [
+    [
+     "(resmi)",
+     "(bir arkadaş)",
+     "(iki veya daha çok arkadaş)"
+    ],
+    [
+     "(Dikkatli olun!)",
+     "(Dikkatli ol!)",
+     "(Dikkatli olun!)"
+    ],
+    [
+     "(Korkmayın!)",
+     "(Korkma!)",
+     "(Korkmayın!)"
+    ]
+   ],
+   "note": "Türkçede olumsuzluk fiilin içindedir: “gitme”. Almancada ise ayrı bir kelime eklenir ve fiil başta kalır: Fahr **nicht** so schnell!",
+   "examples": [
+    "Lütfen saat sekizde burada ol!",
+    "Lütfen sessiz olun!",
+    "O kadar hızlı sürme!",
+    "Akşamları kahve içmeyin."
+   ],
+   "checks": [
+    [
+     "Bir müşteriye sesleniyorsunuz. Hangi cümle doğru?",
+     "Sie ile sein: Seien Sie.",
+     "Sind Sie …? bir sorudur.",
+     "Biçim Seien'dir, sonunda -en ile."
+    ],
+    [
+     "Arkadaşınıza sesleniyorsunuz. Hangi biçim uyar?",
+     "du ile sein: Sei.",
+     "du bist şimdiki zamandır. Ricanın kendi biçimi vardır.",
+     "Seid iki veya daha çok arkadaş içindir."
+    ],
+    [
+     "Pencere kapalı kalmalı. Hangi cümle doğru?",
+     "Fiil başta, nicht de das Fenster'den sonra durur.",
+     "nicht burada başta duramaz.",
+     "Sondaki -st düşer: Öffne!"
+    ]
+   ]
+  },
+  {
+   "title": "Ruf mich an! Setzen Sie sich!",
+   "text": "İki parçalı fiillerde, diğer cümlelerdeki gibi küçük parça sona gider:\n\n• anrufen: **Ruf** mich **an**! **Rufen** Sie mich **an**!\n• zumachen: **Mach** die Tür **zu**! **Machen** Sie die Tür **zu**!\n\nmich, dir, ihn ve benzeri kelimeler fiilin hemen arkasında, Sie biçiminde ise Sie'den sonra durur: Rufen Sie **mich** an!\n\n**sich setzen** (oturmak) fiili, kişiye uyan ikinci bir küçük kelime ister:\n\n• du: Setz **dich**!\n• ihr: Setzt **euch**!\n• Sie: Setzen Sie **sich**!\n\n**sich setzen** ile **sitzen**'i karıştırmayın. Önce oturursunuz (Ich setze mich), sonra oturuyorsunuzdur (Ich sitze).",
+   "head": [
+    "fiil",
+    "Sie",
+    "du"
+   ],
+   "tableCells": [
+    [
+     "(aramak)",
+     "(kapatmak)",
+     "(yanına almak)",
+     "(oturmak)"
+    ],
+    [
+     "(Beni arayın!)",
+     "(Kapıyı kapatın!)",
+     "(Kimliğinizi yanınıza alın!)",
+     "(Oturun!)"
+    ]
+   ],
+   "examples": [
+    "Lütfen beni saat beşte al!",
+    "Lütfen ışığı açın.",
+    "Resme tıklayın!",
+    "Yarın bizi arayın!"
+   ],
+   "checks": [
+    [
+     "Saat geç oldu, kardeşiniz hâlâ yatakta. Ne dersiniz?",
+     "aufstehen iki parçalıdır: Steh … auf!",
+     "Fiil bölünmeli: başta steh, sonda auf.",
+     "Sondaki -st düşer."
+    ],
+    [
+     "Hangi kelime eksik?",
+     "Sie ile sich setzen: Setzen Sie sich.",
+     "Sie zaten var.",
+     "dich, du ile kullanılır: Setz dich!"
+    ]
+   ]
+  },
+  {
+   "title": "Nasıl kibar konuşulur",
+   "text": "Mach das Fenster zu! bir emir gibi duyulur. İyi arkadaşlar arasında sorun olmayabilir, ama işte veya yabancılara karşı kaba gelir. Bunu yumuşatabilirsiniz:\n\n1. **bitte** ekleyin: Mach bitte das Fenster zu!\n2. **mal** ekleyin: Mach bitte mal das Fenster zu! Bu küçük kelimenin burada kendi başına bir anlamı yoktur. Ricayı küçük ve samimi yapar. Çoğunlukla du ile sık sık söylenir.\n3. **können** ile soru sorun: Kannst du bitte …? Können Sie bitte …?\n4. **Könnten Sie …?** ile sorun. Bu daha da kibardır. Kalıp olarak öğrenin: Könnten Sie mir bitte helfen? Arkadaşlar arasında Könntest du …? de duyabilirsiniz.\n\n3. ve 4. maddede ikinci fiil sonda ve bölünmeden durur: Können Sie bitte das Fenster **zumachen**?\n\nBir şey istediğinizde şöyle de sorabilirsiniz: **Kann ich bitte** ein Glas Wasser **haben**?",
+   "head": [
+    "rica",
+    "nasıl duyulur"
+   ],
+   "tableCells": [
+    [
+     "(Pencereyi kapat!)",
+     "(Lütfen pencereyi kapat.)",
+     "(Pencereyi kapatabilir misin lütfen?)",
+     "(Pencereyi kapatabilir misiniz lütfen?)"
+    ],
+    [
+     "emir",
+     "samimi, arkadaşlar arasında",
+     "kibar, arkadaşlar arasında",
+     "çok kibar, Sie dediğiniz kişilerle"
+    ]
+   ],
+   "examples": [
+    "Bir saniye!",
+    "Bana yardım edebilir misiniz lütfen?",
+    "Bunu bir daha söyleyebilir misiniz lütfen?",
+    "Bir bardak su alabilir miyim lütfen?"
+   ],
+   "checks": [
+    [
+     "Sokakta bir kadınla konuşuyorsunuz. Ne dersiniz?",
+     "bitte ile Könnten Sie …? yabancı biri için doğrudur.",
+     "Bu bir arkadaş içindir ve bitte olmadan kaba gelir.",
+     "bitte ve mir olmadan emir gibi duyulur."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "anmachen sonda, bölünmeden durur.",
+     "İkinci fiil son kelime olmalı.",
+     "können'den sonra fiil bölünmez: anmachen."
+    ]
+   ]
+  },
+  {
+   "title": "Evet mi hayır mı: nasıl cevap verilir",
+   "text": "Her rica bir cevap ister. Sınavda cevap için de puan alırsınız.\n\n**Evet diyorsanız:** Ja, gern. / Natürlich. / Ja, sofort. / Kein Problem. Biri bir şey istiyorsa onu verir ve **Hier, bitte.** dersiniz. Kısa bir zamana ihtiyacınız varsa **Einen Moment, bitte.** deyin.\n\n**Hayır diyorsanız,** kısa bir „Nein“ soğuk gelir. Üzgün olduğunuzu söyleyin ve bir neden belirtin:\n\n1. **Tut mir leid,** …\n2. neden: ich brauche ihn. / ich habe keine Zeit. / das geht nicht.\n\nNedeni söylerken çoğu zaman ihn, sie veya es gerekir: Der Stuhl? Tut mir leid, ich brauche **ihn**. Das Buch? Ich brauche **es**.\n\n**Das geht nicht** bir şeyin mümkün olmadığı anlamına gelir.\n\nKarşınızdaki Danke! der, siz de Bitte! veya Gern geschehen! diye cevap verirsiniz.",
+   "head": [
+    "rica",
+    "evet",
+    "hayır"
+   ],
+   "tableCells": [
+    [
+     "(Bana yardım edebilir misiniz?)",
+     "(Lütfen bana anahtarı verin.)",
+     "(Buraya oturabilir miyim?)",
+     "(Lütfen kaloriferi açın.)"
+    ],
+    [
+     "(Evet, memnuniyetle.)",
+     "(Buyurun.)",
+     "(Tabii.)",
+     "(Evet, hemen.)"
+    ],
+    [
+     "(Üzgünüm, vaktim yok.)",
+     "(Üzgünüm, bende yok.)",
+     "(Hayır, maalesef olmaz. Yer dolu.)",
+     "(Bu mümkün değil. Bozuk.)"
+    ]
+   ],
+   "examples": [
+    "Sorun değil, ben hallederim.",
+    "Bir dakika, lütfen.",
+    "Üzgünüm, bu olmaz.",
+    "Üzgünüm, benim de ona ihtiyacım var."
+   ],
+   "checks": [
+    [
+     "Biri size bunu soruyor. Hangi cevap uyar?",
+     "Evet diyorsunuz, ama biraz zamana ihtiyacınız var.",
+     "Bu, „Wie geht es Ihnen?“ sorusunun cevabıdır.",
+     "Bunu biri size teşekkür ettikten sonra söylersiniz."
+    ],
+    [
+     "Biri telefonunuzu istiyor, ama ona ihtiyacınız var. Hangi cevap uyar?",
+     "das Handy → es.",
+     "ihn der-kelimeleri içindir. Burada das Handy.",
+     "Bununla telefonu vermiş olursunuz."
+    ]
+   ]
+  },
+  {
+   "title": "Konuşma bölümü 3. kısım: kartlar",
+   "text": "Küçük bir grupta oturursunuz ve üzerinde bir eşyanın resmi olan bir kart alırsınız. Başka birinden bu resme uygun bir şey istersiniz. O kişi cevap verir. Sonra biri size sorar ve siz cevap verirsiniz. Bu kısım konuşmanın 15 puanından 6 puanını verir.\n\n1. Bu ne? Kelimeyi artikeliyle düşünün: der Stuhl.\n2. Ne isteyebilirsiniz? **onu almak** (Geben Sie mir bitte …), **onunla bir şey yapmak** (aufmachen, zumachen, anmachen, ausmachen) veya **yardım almak**.\n3. **bitte** ile kısa, kibar bir cümle söyleyin.\n4. Diğerlerini dinleyin ve ricalarına bir cümleyle cevap verin.\n\nResmin üzerindeki çarpı veya 🚭 gibi bir işaret, bir şeyin yasak olduğunu gösterir. O zaman ricanızda **nicht** veya **kein** gerekir: Rauchen Sie hier bitte nicht.\n\nSınavda grubunuzdaki kişiler için Sie her zaman güvenli bir seçimdir.",
+   "head": [
+    "kart",
+    "olası rica"
+   ],
+   "tableCells": [
+    [
+     "(su)",
+     "(sandalye)",
+     "(kapı)",
+     "(cep telefonu)",
+     "(tükenmez kalem)",
+     "(bavul)"
+    ],
+    [
+     "(Lütfen bana suyu verin.)",
+     "(Sandalyeyi alabilir miyim lütfen?)",
+     "(Lütfen kapıyı açın.)",
+     "(Lütfen telefonunuzu kapatın.)",
+     "(Bana bir kalem ödünç verebilir misiniz lütfen?)",
+     "(Bavulumda bana yardım edebilir misiniz lütfen?)"
+    ]
+   ],
+   "examples": [
+    "Lütfen bana kitabı verin. – Evet, buyurun.",
+    "Lütfen lambayı açın. – Evet, memnuniyetle.",
+    "Gazeteyi alabilir miyim lütfen? – Üzgünüm, şu an okuyorum.",
+    "Lütfen burada sigara içmeyin. – Ah, özür dilerim!"
+   ],
+   "checks": [
+    [
+     "Bu sizin kartınız. Ne dersiniz?",
+     "bitte ile açık bir rica.",
+     "Bu sadece eşyanın adını söyler. Görev ise rica etmek.",
+     "Bu, hobiler ve zevkler hakkında bir soru, rica değil."
+    ],
+    [
+     "Bu sizin kartınız. Ne dersiniz?",
+     "İşaret sigara içmenin yasak olduğunu gösterir, bu yüzden nicht gerekir.",
+     "Bu, kişiden burada sigara içmesini ister.",
+     "Bununla sigara istemiş olursunuz. İşaret tam tersini söylüyor."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Ev sahibi Herr Keller bu duyuruyu binaya asmış.",
+   "checks": [
+    [
+     "Soruyu okuyun ve cevaplayın.",
+     "Asansör bozuk: „Nehmen Sie bitte die Treppe.“",
+     "Asansör kaputt.",
+     "Onu sadece sorunuz varsa ararsınız."
+    ],
+    [
+     "Sigara nerede içilebilir?",
+     "„Rauchen Sie nicht im Haus“: dışarıda içmek mümkün.",
+     "die Treppe binanın içindedir.",
+     "der Aufzug binanın içindedir ve bozuktur."
+    ]
+   ]
+  },
+  {
+   "task": "Oleh eve geliyor ve Iryna'nın bu notunu buluyor.",
+   "checks": [
+    [
+     "Soruyu okuyun ve cevaplayın.",
+     "„kauf Milch und Brot“",
+     "Pasta almıyor. Misafirler için zaten bir pasta var.",
+     "Iryna ondan iki şey almasını istiyor."
+    ],
+    [
+     "Soruyu okuyun ve cevaplayın.",
+     "„Er ist für unsere Gäste.“",
+     "Onu yememeli: „Iss den Kuchen bitte nicht!“",
+     "Sofia sadece 15 Uhr cümlesinde geçiyor: Oleh onu alacak."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "du liest → Lies! du biçimindeki ie kalır.",
+  "du biçiminde sondaki -st düşer.",
+  "du fährst'teki ä tekrar a olur.",
+  "sein fiilinin kendi biçimi vardır: Seien Sie.",
+  "anrufen bölünür: Ruf … an! Fiil en başta durur.",
+  "sich setzen, Sie'den sonra sich ister.",
+  "geben: kişi yönelme halinde durur, mir."
+ ],
+ "cloze": {
+  "task": "Amina bir haftalığına yok. Priya her gün onun evine gidiyor ve bu notu buluyor. Amina Priya'ya du diyor. Her boşluk için doğru kelimeyi seçin.",
+  "why": [
+   "du nimmst → -st olmadan: Nimm.",
+   "Yine du: du machst → mach. aufmachen bölünür, auf sonda durur.",
+   "du vergisst → -t olmadan: Vergiss.",
+   "du ile sein: Sei.",
+   "du isst → -t olmadan: Iss.",
+   "Fiil anrufen: ruf mich an."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun, konuşma bölümünün 3. kısmındaki gibi. Her kartta bir eşya var. Kibar bir rica söyleyin ve bir cevap verin. Sonra örnek çözüme bakın.",
+  "startsText": [
+   "Bana kitabı verebilir misiniz lütfen? – Tabii. Buyurun.",
+   "Lütfen pencereyi açın. – Üzgünüm, bu olmaz. Bozuk.",
+   "Bir kahve alabilir miyim lütfen? – Evet, memnuniyetle. Sütlü mü?",
+   "Lütfen müziği kapatın. – Ah, özür dilerim! Evet, hemen.",
+   "Lütfen bana gözlüğümü verin. – Nerede? – Şurada, masanın üstünde."
+  ],
+  "task": "Arkadaşınız bir Almanca kursuna başlıyor ve biraz heyecanlı. Ona tavsiyelerinizi içeren bir mesaj yazın (25 ila 40 kelime). du diye hitap edin.",
+  "points": [
+   "Arkadaşınız ne sıklıkta ve ne kadar süre çalışmalı?",
+   "Okumaya veya konuşmaya ne yardımcı olur?",
+   "Hatalar hakkında ne dersiniz?",
+   "Bir sorusu olursa arkadaşınız ne yapabilir?"
+  ],
+  "check": [
+   "Dört maddenin hepsi hakkında bir şey yazdım.",
+   "du biçiminde en az üç rica kullandım.",
+   "du biçimlerinde sonda -st yok.",
+   "Lies, Sprich, Nimm doğru ünlüye sahip.",
+   "Başta selamlama, sonda adım var."
+  ]
+ },
+ "words": [
+  [
+   "rica etmek (bir şey için)",
+   "Sizden yardım rica ediyorum."
+  ],
+  [
+   "rica",
+   "Bir ricam var."
+  ],
+  [
+   "tavsiye etmek",
+   "Bugün ne tavsiye edersiniz?"
+  ],
+  [
+   "tavsiye, öğüt",
+   "Tavsiye güzel."
+  ],
+  [
+   "açıklamak",
+   "Bunu açıklayabilir misiniz lütfen?"
+  ],
+  [
+   "vermek",
+   "Lütfen bana adresinizi verin."
+  ],
+  [
+   "almak",
+   "Lütfen otobüse binin."
+  ],
+  [
+   "ödünç vermek; ödünç almak",
+   "Bana 20 avro ödünç verebilir misin?"
+  ],
+  [
+   "açmak",
+   "Aç lütfen!"
+  ],
+  [
+   "kapatmak",
+   "Dükkan saat sekizde kapanıyor."
+  ],
+  [
+   "koymak (yatık olarak)",
+   "Gazeteyi lütfen oraya koy."
+  ],
+  [
+   "koymak (dik olarak)",
+   "Çiçekleri nereye koyayım?"
+  ],
+  [
+   "oturmak, oturuyor olmak",
+   "Mutfakta oturuyoruz."
+  ],
+  [
+   "oturmak (yerine geçmek)",
+   "Otur lütfen!"
+  ],
+  [
+   "ricayı samimi yapan küçük kelime",
+   "Bir yardım et bana, lütfen!"
+  ],
+  [
+   "an, dakika",
+   "Bir dakika, lütfen!"
+  ],
+  [
+   "bavul",
+   "Bavul çok ağır."
+  ],
+  [
+   "kalorifer, ısıtıcı",
+   "Kalorifer açık."
+  ],
+  [
+   "dikkatli",
+   "Lütfen dikkatli sürün!"
+  ],
+  [
+   "yazdırmak",
+   "Bileti yazdırmam lazım."
+  ],
+  [
+   "yazıcı",
+   "Yazıcı ofiste."
+  ],
+  [
+   "faks",
+   "Ofisimizde faks yok."
+  ],
+  [
+   "tıklamak",
+   "Fotoğrafa tıkla!"
+  ],
+  [
+   "kullanmak",
+   "Trende internet kullanıyorum."
+  ],
+  [
+   "sigara içen kişi",
+   "Oleh sigara içmez."
+  ],
+  [
+   "kokmak",
+   "Ekmek güzel kokuyor."
+  ],
+  [
+   "parlamak; ayrıca: gibi görünmek",
+   "Bugün güneş parlıyor."
+  ],
+  [
+   "… yapabilir misiniz? (çok kibar)",
+   "Yavaş konuşabilir misiniz lütfen?"
+  ],
+  [
+   "Bu olmaz.",
+   "Üzgünüm, bu olmaz."
+  ]
+ ],
+ "practice": [
+  [
+   "Patronunuz Frau Schmitz ile konuşuyorsunuz. Hangi cümle doğru?",
+   "Frau Schmitz'e Sie dersiniz: Trinken Sie."
+  ],
+  [
+   "Bir arkadaş için ricayı yazın.",
+   "du liest → -t olmadan: lies."
+  ],
+  [
+   "Bir arkadaş için ricayı yazın.",
+   "du sprichst → -st olmadan: sprich."
+  ],
+  [
+   "Bir arkadaş için ricayı yazın.",
+   "du fährst → -st ve ä olmadan: fahr."
+  ],
+  [
+   "Bir çocuk için ricayı yazın.",
+   "warten'de ekten önce -t var, bu yüzden -e gerekir: warte."
+  ],
+  [
+   "Bir çocuk için ricayı yazın.",
+   "du isst → -t olmadan: iss."
+  ],
+  [
+   "İki veya daha çok çocuk için ricayı yazın.",
+   "ihr ile sein: seid, sonda d ile."
+  ],
+  [
+   "Kibar ricayı yazın.",
+   "Sie ile sein: seien Sie."
+  ],
+  [
+   "Bir arkadaş için ricayı yazın.",
+   "du hast → hab. habe de olur."
+  ],
+  [
+   "Dinleyin. Konuşan kişi kime sesleniyor?",
+   "Macht iki veya daha çok arkadaş için kullanılan biçimdir."
+  ],
+  [
+   "Dinleyin. Konuşan kişi kime sesleniyor?",
+   "Nimm tek bir arkadaş için kullanılan biçimdir."
+  ],
+  [
+   "Fiili ve ricayı eşleştirin.",
+   "sein – sei. Diğerlerinde ünlü du biçimindekiyle aynıdır."
+  ],
+  [
+   "Kelimeleri sıraya koyun: Lütfen beni bu akşam ara.",
+   "Fiil başta, sonra mich, en sonda an."
+  ],
+  [
+   "Kelimeleri sıraya koyun: Lütfen ışığı kapatın.",
+   "Fiil başta, sonra Sie, en sonda aus."
+  ],
+  [
+   "Şimdi du diyorsunuz. Aynı ricayı yazın.",
+   "öffnen -e ister: Öffne."
+  ],
+  [
+   "Şimdi du diyorsunuz. Aynı ricayı yazın.",
+   "du gibst → -st olmadan: Gib."
+  ],
+  [
+   "Sokakta bir adamla konuşuyorsunuz. Hangi cümle kibar?",
+   "bitte ile Könnten Sie …? yabancı biri için doğrudur."
+  ],
+  [
+   "Daha kibar söyleyin.",
+   "Könnten Sie'den sonra ikinci fiil sonda durur."
+  ],
+  [
+   "Dinleyin. Biri size bunu soruyor. Hangi cevap uyar?",
+   "Hier, bitte ile kalemi verirsiniz."
+  ],
+  [
+   "Biri sandalyenizi istiyor, ama ona ihtiyacınız var. Ne dersiniz?",
+   "der Stuhl → ihn, Tut mir leid ile."
+  ],
+  [
+   "Bir arkadaşınızla konuşuyorsunuz. Hangi cümle doğru?",
+   "Fiil -t olmadan başta, nicht de die Karte'den sonra durur."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "Sie ile sich setzen: sich."
+  ],
+  [
+   "sich kelimesinin doğru biçimini yazın.",
+   "du ile kelime dich olur."
+  ],
+  [
+   "Söyleyin: Bunu bir daha açıklayabilir misiniz lütfen?",
+   ""
+  ],
+  [
+   "Kelimeleri sıraya koyun: Lütfen asansörde sigara içmeyin.",
+   "Fiil ve Sie başta. nicht yer bildiren sözden önce durur."
+  ],
+  [
+   "Doğru biçimi yazın.",
+   "der Drucker = er ve reparieren belirtme hali ister: ihn."
+  ],
+  [
+   "zu'yu artikelle yazın.",
+   "die Kasse: zu + der = zur."
+  ],
+  [
+   "Fiilin doğru biçimini yazın.",
+   "man dürfen: man darf."
+  ],
+  [
+   "İsmi doğru biçimde yazın.",
+   "zwei çoğul ister: Gläser."
+  ],
+  [
+   "Doğru biçimi yazın.",
+   "helfen yönelme hali ister: ich → mir."
+  ],
+  [
+   "Söyleyin: Lütfen kapıyı kapatın!",
+   ""
+  ]
+ ]
+}

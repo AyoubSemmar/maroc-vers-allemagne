@@ -1,0 +1,1227 @@
+{
+ "id": "a2-11",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Beim Arzt und in der Apotheke",
+ "dialogue": {
+  "titleDe": "Was fehlt Ihnen?",
+  "lines": [
+   [
+    "Ärztin",
+    "Guten Tag, Herr Rojas. Was fehlt Ihnen?"
+   ],
+   [
+    "Diego",
+    "Ich habe seit drei Tagen Husten und mir tut der Hals weh."
+   ],
+   [
+    "Ärztin",
+    "Haben Sie auch Fieber?"
+   ],
+   [
+    "Diego",
+    "Ja, gestern Abend hatte ich 38,5.",
+    "Ja, gestern Abend hatte ich achtunddreißig Komma fünf."
+   ],
+   [
+    "Ärztin",
+    "Machen Sie bitte den Mund auf. – Ja, der Hals ist ganz rot. Und jetzt atmen Sie bitte."
+   ],
+   [
+    "Diego",
+    "Ist es die Grippe?"
+   ],
+   [
+    "Ärztin",
+    "Nein, nur eine starke Erkältung. Sie sollten sich ausruhen und viel trinken."
+   ],
+   [
+    "Diego",
+    "Kann ich morgen wieder in der Küche arbeiten?"
+   ],
+   [
+    "Ärztin",
+    "Nein, auf keinen Fall. Sie bekommen eine Krankmeldung bis Freitag. Und ich verschreibe Ihnen ein Mittel gegen den Husten."
+   ],
+   [
+    "Diego",
+    "Vielen Dank. Muss ich noch einmal kommen?"
+   ],
+   [
+    "Ärztin",
+    "Nur wenn es nicht besser wird. Gute Besserung!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Er hat die Grippe.",
+     "Er hat eine Erkältung.",
+     "Er hat Magenschmerzen."
+    ],
+    "answer": "Er hat eine Erkältung."
+   },
+   {
+    "options": [
+     "sich ausruhen und viel trinken",
+     "morgen wieder arbeiten",
+     "viel sprechen"
+    ],
+    "answer": "sich ausruhen und viel trinken"
+   },
+   {
+    "options": [
+     "am Freitag",
+     "morgen",
+     "nur, wenn es nicht besser wird"
+    ],
+    "answer": "nur, wenn es nicht besser wird"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "der Hals",
+      "Mir tut der Hals weh.",
+      "Ich habe Halsschmerzen."
+     ],
+     [
+      "der Rücken",
+      "Mir tut der Rücken weh.",
+      "Ich habe Rückenschmerzen."
+     ],
+     [
+      "der Magen",
+      "Mir tut der Magen weh.",
+      "Ich habe Magenschmerzen."
+     ],
+     [
+      "das Ohr",
+      "Mir tut das Ohr weh.",
+      "Ich habe Ohrenschmerzen."
+     ],
+     [
+      "der Zahn",
+      "Mir tut der Zahn weh.",
+      "Ich habe Zahnschmerzen."
+     ],
+     [
+      "der Kopf",
+      "Mir tut der Kopf weh.",
+      "Ich habe Kopfschmerzen."
+     ]
+    ],
+    "say": [
+     "Mir tut der Hals weh. Ich habe Halsschmerzen.",
+     "Mir tut der Rücken weh. Ich habe Rückenschmerzen.",
+     "Mir tut der Magen weh. Ich habe Magenschmerzen.",
+     "Mir tut das Ohr weh. Ich habe Ohrenschmerzen.",
+     "Mir tut der Zahn weh. Ich habe Zahnschmerzen.",
+     "Mir tut der Kopf weh. Ich habe Kopfschmerzen."
+    ]
+   },
+   "examples": [
+    "Ich habe seit gestern Magenschmerzen.",
+    "Mir ist seit heute Morgen schwindlig.",
+    "Es tut hier weh, wenn ich atme.",
+    "Ich bin stark erkältet."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Mir tut die Augen weh.",
+      "Ich tue die Augen weh.",
+      "Mir tun die Augen weh."
+     ],
+     "answer": "Mir tun die Augen weh."
+    },
+    {
+     "options": [
+      "Ich habe seit drei Tagen Fieber.",
+      "Ich hatte vor drei Tagen Fieber.",
+      "Ich habe für drei Tage Fieber."
+     ],
+     "answer": "Ich habe seit drei Tagen Fieber."
+    },
+    {
+     "options": [
+      "Ihr Bauch tut weh.",
+      "Ihr Zahn tut weh.",
+      "Sie hat Husten."
+     ],
+     "say": "Guten Tag, ich brauche schnell einen Termin. Seit heute Nacht tut mir ein Zahn weh.",
+     "answer": "Ihr Zahn tut weh."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ich",
+      "sollte",
+      "Ich sollte mehr schlafen."
+     ],
+     [
+      "du",
+      "solltest",
+      "Du solltest viel trinken."
+     ],
+     [
+      "er, sie, es",
+      "sollte",
+      "Sie sollte zum Arzt gehen."
+     ],
+     [
+      "wir",
+      "sollten",
+      "Wir sollten mehr Sport machen."
+     ],
+     [
+      "ihr",
+      "solltet",
+      "Ihr solltet nicht rauchen."
+     ],
+     [
+      "sie, Sie",
+      "sollten",
+      "Sie sollten im Bett bleiben."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Du solltest viel Tee trinken.",
+    "Sie sollten heute nicht Auto fahren.",
+    "Er sollte unbedingt mit einem Arzt sprechen.",
+    "Was sollte ich gegen den Husten nehmen?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Du solltest bleiben im Bett.",
+      "Du solltest im Bett bleiben.",
+      "Du solltest im Bett zu bleiben."
+     ],
+     "answer": "Du solltest im Bett bleiben."
+    },
+    {
+     "options": [
+      "solltet",
+      "sollten",
+      "solltest"
+     ],
+     "show": "Ihr ___ nicht so viel rauchen.",
+     "answer": "solltet"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "sich ausruhen",
+      "Ruh dich aus!",
+      "Ruht euch aus!",
+      "Ruhen Sie sich aus!"
+     ],
+     [
+      "sich setzen",
+      "Setz dich!",
+      "Setzt euch!",
+      "Setzen Sie sich!"
+     ],
+     [
+      "sich waschen",
+      "Wasch dich!",
+      "Wascht euch!",
+      "Waschen Sie sich!"
+     ],
+     [
+      "im Bett bleiben",
+      "Bleib im Bett!",
+      "Bleibt im Bett!",
+      "Bleiben Sie im Bett!"
+     ],
+     [
+      "nicht aufstehen",
+      "Steh nicht auf!",
+      "Steht nicht auf!",
+      "Stehen Sie nicht auf!"
+     ]
+    ],
+    "say": [
+     "Ruh dich aus! Ruht euch aus! Ruhen Sie sich aus!",
+     "Setz dich! Setzt euch! Setzen Sie sich!",
+     "Wasch dich! Wascht euch! Waschen Sie sich!",
+     "Bleib im Bett! Bleibt im Bett! Bleiben Sie im Bett!",
+     "Steh nicht auf! Steht nicht auf! Stehen Sie nicht auf!"
+    ]
+   },
+   "examples": [
+    "Setzen Sie sich bitte und machen Sie den Mund auf.",
+    "Ruh dich aus und trink viel Wasser!",
+    "Kinder, wascht euch bitte!",
+    "Fahren Sie heute nicht Auto!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Beeilen sich Sie bitte!",
+      "Beeilen Sie dich bitte!",
+      "Beeilen Sie sich bitte!"
+     ],
+     "answer": "Beeilen Sie sich bitte!"
+    },
+    {
+     "options": [
+      "Sie müssen weniger arbeiten.",
+      "Sie könnten weniger arbeiten.",
+      "Arbeiten Sie weniger!"
+     ],
+     "answer": "Sie könnten weniger arbeiten."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ich",
+      "Ich wasche mich.",
+      "Ich wasche mir die Hände."
+     ],
+     [
+      "du",
+      "Du wäschst dich.",
+      "Du wäschst dir die Hände."
+     ],
+     [
+      "er, sie, es",
+      "Er wäscht sich.",
+      "Er wäscht sich die Hände."
+     ],
+     [
+      "wir",
+      "Wir waschen uns.",
+      "Wir waschen uns die Hände."
+     ],
+     [
+      "ihr",
+      "Ihr wascht euch.",
+      "Ihr wascht euch die Hände."
+     ],
+     [
+      "sie, Sie",
+      "Sie waschen sich.",
+      "Sie waschen sich die Hände."
+     ]
+    ],
+    "say": [
+     "Ich wasche mich. Ich wasche mir die Hände.",
+     "Du wäschst dich. Du wäschst dir die Hände.",
+     "Er wäscht sich. Er wäscht sich die Hände.",
+     "Wir waschen uns. Wir waschen uns die Hände.",
+     "Ihr wascht euch. Ihr wascht euch die Hände.",
+     "Sie waschen sich. Sie waschen sich die Hände."
+    ]
+   },
+   "examples": [
+    "Ich putze mir nach dem Essen die Zähne.",
+    "Zieh dir bitte warme Socken an!",
+    "Sofia wäscht sich gerade die Haare.",
+    "Habt ihr euch die Hände gewaschen?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "mich",
+      "mir",
+      "sich"
+     ],
+     "show": "Ich wasche ___ jeden Morgen die Haare.",
+     "answer": "mir"
+    },
+    {
+     "options": [
+      "Du solltest dich warm anziehen.",
+      "Du solltest dir warm anziehen.",
+      "Du solltest sich warm anziehen."
+     ],
+     "answer": "Du solltest dich warm anziehen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "sich verletzen",
+      "Ich habe mich verletzt."
+     ],
+     [
+      "sich schneiden",
+      "Ich habe mich geschnitten."
+     ],
+     [
+      "sich den Arm brechen",
+      "Ich habe mir den Arm gebrochen."
+     ],
+     [
+      "sich wehtun",
+      "Ich habe mir wehgetan."
+     ],
+     [
+      "fallen",
+      "Ich bin gefallen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Diego hat sich bei der Arbeit geschnitten.",
+    "Ich habe mir das Bein gebrochen.",
+    "Sie ist auf der Treppe gefallen und hat sich verletzt.",
+    "Hast du dir wehgetan?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich habe mich den Fuß gebrochen.",
+      "Ich bin mir den Fuß gebrochen.",
+      "Ich habe mir den Fuß gebrochen."
+     ],
+     "answer": "Ich habe mir den Fuß gebrochen."
+    },
+    {
+     "options": [
+      "Er ist gefallen.",
+      "Er hat sich geschnitten.",
+      "Er hatte einen Unfall mit dem Auto."
+     ],
+     "say": "Ich bin heute Morgen zu Fuß zur Arbeit gegangen. Es war glatt und ich bin auf der Straße gefallen. Jetzt tut mir die Hand weh.",
+     "answer": "Er ist gefallen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Waren Sie schon einmal bei uns?",
+      "Nein, ich bin neu."
+     ],
+     [
+      "Ist es dringend?",
+      "Ja, ich habe hohes Fieber."
+     ],
+     [
+      "Wie sind Sie versichert?",
+      "Gesetzlich."
+     ],
+     [
+      "Geht es heute um elf?",
+      "Ja, das passt. Was soll ich mitbringen?"
+     ],
+     [
+      "Bringen Sie bitte Ihre Versichertenkarte mit.",
+      "Ja, mache ich. Vielen Dank!"
+     ]
+    ],
+    "say": [
+     "Waren Sie schon einmal bei uns? Nein, ich bin neu.",
+     "Ist es dringend? Ja, ich habe hohes Fieber.",
+     "Wie sind Sie versichert? Gesetzlich.",
+     "Geht es heute um elf? Ja, das passt. Was soll ich mitbringen?",
+     "Bringen Sie bitte Ihre Versichertenkarte mit. Ja, mache ich. Vielen Dank!"
+    ]
+   },
+   "examples": [
+    "Sind Sie zum ersten Mal in unserer Praxis?",
+    "Die Ärztin hat mir Tabletten verschrieben.",
+    "Ich brauche eine Überweisung zum Facharzt.",
+    "Die Untersuchung dauert nur zehn Minuten."
+   ],
+   "checks": [
+    {
+     "options": [
+      "ein Rezept",
+      "eine Überweisung",
+      "eine Krankmeldung"
+     ],
+     "answer": "eine Überweisung"
+    },
+    {
+     "options": [
+      "Ja, ich bin neu hier.",
+      "Ja, ich habe eine Versichertenkarte.",
+      "Ja, ich habe starke Schmerzen."
+     ],
+     "answer": "Ja, ich habe starke Schmerzen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Guten Tag, was kann ich für Sie tun?",
+      "Haben Sie etwas gegen Schnupfen?"
+     ],
+     [
+      "Ja. Dieses Mittel hilft gut.",
+      "Wie oft soll ich es nehmen?"
+     ],
+     [
+      "Dreimal täglich nach dem Essen.",
+      "Kann ich danach Auto fahren?"
+     ],
+     [
+      "Nein, es macht müde.",
+      "Gut. Was kostet es?"
+     ],
+     [
+      "7 Euro 80. Gute Besserung!",
+      "Danke. Auf Wiedersehen!"
+     ]
+    ],
+    "say": [
+     "Guten Tag, was kann ich für Sie tun? Haben Sie etwas gegen Schnupfen?",
+     "Ja. Dieses Mittel hilft gut. Wie oft soll ich es nehmen?",
+     "Dreimal täglich nach dem Essen. Kann ich danach Auto fahren?",
+     "Nein, es macht müde. Gut. Was kostet es?",
+     "Sieben Euro achtzig. Gute Besserung! Danke. Auf Wiedersehen!"
+    ]
+   },
+   "examples": [
+    "Haben Sie ein Mittel gegen Halsschmerzen?",
+    "Nehmen Sie die Tabletten dreimal täglich nach dem Essen.",
+    "Machen Sie abends etwas Salbe auf den Rücken.",
+    "Brauche ich für dieses Medikament ein Rezept?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "vor dem Essen",
+      "nach dem Essen",
+      "vor dem Schlafen"
+     ],
+     "say": "Nehmen Sie die Tabletten zweimal täglich, morgens und abends, immer vor dem Essen.",
+     "answer": "vor dem Essen"
+    },
+    {
+     "options": [
+      "Haben Sie etwas von dem Husten?",
+      "Haben Sie etwas gegen den Husten?",
+      "Haben Sie etwas gegen dem Husten?"
+     ],
+     "answer": "Haben Sie etwas gegen den Husten?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "112",
+      "Jemand atmet nicht."
+     ],
+     [
+      "112",
+      "Es gibt einen schweren Unfall."
+     ],
+     [
+      "116 117",
+      "Sonntag, 39 Grad Fieber"
+     ],
+     [
+      "der Hausarzt",
+      "Montag, Husten und Schnupfen"
+     ]
+    ],
+    "say": [
+     "eins eins zwei",
+     "eins eins zwei",
+     "eins eins sechs, eins eins sieben",
+     "der Hausarzt"
+    ]
+   },
+   "examples": [
+    "Kommen Sie bitte schnell! Mein Nachbar atmet nicht.",
+    "Wir warten seit zwei Stunden in der Notaufnahme.",
+    "Der Krankenwagen ist schon unterwegs."
+   ],
+   "checks": [
+    {
+     "options": [
+      "112",
+      "116 117",
+      "die Nummer vom Hausarzt"
+     ],
+     "answer": "116 117"
+    },
+    {
+     "options": [
+      "Ich habe einen Termin um zehn.",
+      "Kann ich morgen kommen?",
+      "Ein Mann liegt in der Bahnhofstraße auf dem Boden und antwortet nicht."
+     ],
+     "answer": "Ein Mann liegt in der Bahnhofstraße auf dem Boden und antwortet nicht."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "sign",
+   "titleDe": "Praxis Dr. Wolf, Hausärztin",
+   "de": "Liebe Patientinnen und Patienten,\nunsere Praxis ist vom 2. bis zum 13. August geschlossen. Rezepte können Sie noch bis Freitag, 30. Juli, bestellen.\nWenn es dringend ist, hilft Ihnen in dieser Zeit die Praxis Dr. Lang in der Bahnhofstraße 20, Telefon 0221 000015. Bitte rufen Sie dort vorher an und bringen Sie Ihre Versichertenkarte mit.\nAbends und am Wochenende bekommen Sie Hilfe unter der Nummer 116 117, bei Lebensgefahr unter 112.\nAb Montag, 16. August, sind wir wieder für Sie da.",
+   "checks": [
+    {
+     "options": [
+      "Ich rufe Dr. Lang an.",
+      "Ich gehe zu Dr. Wolf.",
+      "Ich rufe die 116 117 an."
+     ],
+     "answer": "Ich rufe Dr. Lang an."
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Im August kann man jeden Tag Rezepte bei Dr. Wolf bestellen.",
+     "answer": "Falsch"
+    },
+    {
+     "options": [
+      "am 13. August",
+      "am 16. August",
+      "am 30. Juli"
+     ],
+     "answer": "am 16. August"
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Saft gegen Husten: So nehmen Sie das Mittel",
+   "de": "Für wen?\nFür Erwachsene und Kinder ab 6 Jahren. Wenn Sie schwanger sind, sprechen Sie bitte zuerst mit Ihrem Arzt.\n\nWie oft und wie viel?\nErwachsene: dreimal täglich 10 ml, nach dem Essen.\nKinder: zweimal täglich 5 ml, nach dem Essen.\nNehmen Sie den Saft nicht länger als fünf Tage. Wenn der Husten dann nicht besser ist, sollten Sie zum Arzt gehen.\n\nVorsicht!\nDer Saft kann müde machen. Fahren Sie dann nicht Auto.\nDie offene Flasche gehört in den Kühlschrank.",
+   "checks": [
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Ein Kind mit vier Jahren kann den Saft nehmen.",
+     "answer": "Falsch"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Erwachsene nehmen am Tag 30 ml.",
+     "answer": "Richtig"
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Wenn der Husten nach einer Woche noch da ist, nimmt man den Saft einfach weiter.",
+     "answer": "Falsch"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich bin schlecht.",
+   "Mir ist schlecht."
+  ],
+  [
+   "Ich wasche mich die Hände.",
+   "Ich wasche mir die Hände."
+  ],
+  [
+   "Ich habe mich den Arm gebrochen.",
+   "Ich habe mir den Arm gebrochen."
+  ],
+  [
+   "Du solltest zu Hause zu bleiben.",
+   "Du solltest zu Hause bleiben."
+  ],
+  [
+   "Ruhen Sie dich aus!",
+   "Ruhen Sie sich aus!"
+  ],
+  [
+   "Ich habe Husten für drei Tage.",
+   "Ich habe seit drei Tagen Husten."
+  ],
+  [
+   "Haben Sie etwas gegen dem Schnupfen?",
+   "Haben Sie etwas gegen den Schnupfen?"
+  ]
+ ],
+ "cloze": {
+  "text": "Sehr geehrte Frau Berger,\nleider {0} ich diese Woche nicht zum Kurs kommen. Ich bin gestern auf der Treppe {1} und habe {2} den Arm gebrochen. Die Ärztin hat gesagt, ich {3} zwei Wochen zu Hause bleiben. Der Arm tut noch {4}, aber es geht mir schon besser. Könnten Sie {5} bitte die Hausaufgaben schicken?\nMit freundlichen Grüßen\nDiego Rojas",
+  "gaps": [
+   [
+    [
+     "könnt",
+     "kannst",
+     "kann"
+    ],
+    "kann"
+   ],
+   [
+    [
+     "gefallen",
+     "gefallt",
+     "fallen"
+    ],
+    "gefallen"
+   ],
+   [
+    [
+     "mich",
+     "mir",
+     "sich"
+    ],
+    "mir"
+   ],
+   [
+    [
+     "soll",
+     "sollst",
+     "sollen"
+    ],
+    "soll"
+   ],
+   [
+    [
+     "krank",
+     "schlecht",
+     "weh"
+    ],
+    "weh"
+   ],
+   [
+    [
+     "ich",
+     "mich",
+     "mir"
+    ],
+    "mir"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 40,
+  "starts": [
+   [
+    "Ärztin: „Was fehlt Ihnen?“",
+    "Ich habe seit zwei Tagen Fieber und mir tut der Hals weh."
+   ],
+   [
+    "Ihr Freund ist erkältet. Geben Sie einen Rat.",
+    "Du solltest dich ausruhen und viel trinken."
+   ],
+   [
+    "Apotheke: „Schnupfen“",
+    "Guten Tag, haben Sie ein Mittel gegen Schnupfen?"
+   ],
+   [
+    "Kollegin: „Was ist passiert?“",
+    "Ich habe mir in der Küche die Hand verletzt."
+   ],
+   [
+    "Was machen Sie für Ihre Gesundheit?",
+    "Ich gehe oft zu Fuß und esse viel Obst."
+   ]
+  ],
+  "model": "Sehr geehrte Damen und Herren,\nleider kann ich am Donnerstag um neun Uhr nicht zu meinem Termin kommen, weil ich arbeiten muss. Könnten Sie mir bitte einen neuen Termin geben? Nachmittags passt es mir gut.\nMit freundlichen Grüßen\nPriya Nair"
+ },
+ "words": [
+  [
+   "der Hals",
+   "noun",
+   "Mein Hals ist ganz rot.",
+   "die Hälse",
+   ""
+  ],
+  [
+   "der Magen",
+   "noun",
+   "Kaffee ist nicht gut für meinen Magen.",
+   "die Mägen",
+   ""
+  ],
+  [
+   "das Ohr",
+   "noun",
+   "Ich höre auf dem linken Ohr schlecht.",
+   "die Ohren",
+   ""
+  ],
+  [
+   "der Rücken",
+   "noun",
+   "Schwimmen ist gut für den Rücken.",
+   "die Rücken",
+   ""
+  ],
+  [
+   "der Zahn",
+   "noun",
+   "Dieser Zahn ist kaputt.",
+   "die Zähne",
+   ""
+  ],
+  [
+   "die Gesundheit",
+   "noun",
+   "Obst ist gut für die Gesundheit.",
+   "",
+   ""
+  ],
+  [
+   "die Krankheit",
+   "noun",
+   "Diese Krankheit ist nicht gefährlich.",
+   "die Krankheiten",
+   ""
+  ],
+  [
+   "die Erkältung",
+   "noun",
+   "Ich habe eine leichte Erkältung.",
+   "die Erkältungen",
+   ""
+  ],
+  [
+   "die Grippe",
+   "noun",
+   "Meine Kollegin hat Grippe und liegt im Bett.",
+   "",
+   ""
+  ],
+  [
+   "der Husten",
+   "noun",
+   "Der Husten ist nachts besonders schlimm.",
+   "",
+   ""
+  ],
+  [
+   "husten",
+   "verb",
+   "Er hat die ganze Nacht gehustet.",
+   "",
+   "hat gehustet"
+  ],
+  [
+   "der Schnupfen",
+   "noun",
+   "Mit Schnupfen kann ich nicht gut schlafen.",
+   "",
+   ""
+  ],
+  [
+   "erkältet sein",
+   "phrase",
+   "Sofia ist erkältet und bleibt zu Hause.",
+   "",
+   "ist erkältet, ist erkältet gewesen"
+  ],
+  [
+   "schwindlig",
+   "adjective",
+   "Auf dem Schiff war mir schwindlig.",
+   "",
+   ""
+  ],
+  [
+   "fit sein",
+   "phrase",
+   "Nach dem Urlaub bin ich wieder fit.",
+   "",
+   "ist fit, ist fit gewesen"
+  ],
+  [
+   "atmen",
+   "verb",
+   "Atmen Sie bitte ganz ruhig.",
+   "",
+   "atmet, hat geatmet"
+  ],
+  [
+   "der Hausarzt",
+   "noun",
+   "Mein Hausarzt kennt mich seit Jahren.",
+   "die Hausärzte",
+   ""
+  ],
+  [
+   "der Facharzt",
+   "noun",
+   "Beim Facharzt muss man oft lange auf einen Termin warten.",
+   "die Fachärzte",
+   ""
+  ],
+  [
+   "die Versichertenkarte",
+   "noun",
+   "Haben Sie Ihre Versichertenkarte dabei?",
+   "die Versichertenkarten",
+   ""
+  ],
+  [
+   "untersuchen",
+   "verb",
+   "Der Arzt untersucht das Kind.",
+   "",
+   "hat untersucht"
+  ],
+  [
+   "die Untersuchung",
+   "noun",
+   "Vor der Untersuchung dürfen Sie nichts essen.",
+   "die Untersuchungen",
+   ""
+  ],
+  [
+   "verschreiben",
+   "verb",
+   "Können Sie mir etwas gegen die Schmerzen verschreiben?",
+   "",
+   "hat verschrieben"
+  ],
+  [
+   "beraten",
+   "verb",
+   "In der Apotheke hat man mich gut beraten.",
+   "",
+   "berät, hat beraten"
+  ],
+  [
+   "das Mittel",
+   "noun",
+   "Tee mit Zitrone ist ein altes Mittel gegen Erkältungen.",
+   "die Mittel",
+   ""
+  ],
+  [
+   "die Salbe",
+   "noun",
+   "Diese Salbe ist für die Hände.",
+   "die Salben",
+   ""
+  ],
+  [
+   "(sich) verletzen",
+   "verb",
+   "Bei dem Unfall hat sich niemand verletzt.",
+   "",
+   "hat sich verletzt"
+  ],
+  [
+   "(sich) schneiden",
+   "verb",
+   "Vorsicht, schneide dich nicht!",
+   "",
+   "hat sich geschnitten"
+  ],
+  [
+   "sich etwas brechen",
+   "verb",
+   "Amina hat sich den Finger gebrochen.",
+   "",
+   "bricht sich, hat sich gebrochen"
+  ],
+  [
+   "der Krankenwagen",
+   "noun",
+   "Rufen Sie bitte einen Krankenwagen!",
+   "die Krankenwagen",
+   ""
+  ],
+  [
+   "die Notaufnahme",
+   "noun",
+   "Die Notaufnahme ist Tag und Nacht geöffnet.",
+   "die Notaufnahmen",
+   ""
+  ],
+  [
+   "schwanger",
+   "adjective",
+   "Meine Schwester ist im sechsten Monat schwanger.",
+   "",
+   ""
+  ],
+  [
+   "schädlich",
+   "adjective",
+   "Rauchen ist schädlich.",
+   "",
+   ""
+  ],
+  [
+   "unbedingt",
+   "adverb",
+   "Den Film musst du unbedingt sehen!",
+   "",
+   ""
+  ]
+ ],
+ "also": {
+  "20": [
+   "schädlich"
+  ],
+  "21": [
+   "Sie sollten im Bett heute bleiben"
+  ],
+  "22": [
+   "Ich habe mir das Bein gestern gebrochen"
+  ],
+  "26": [
+   "da"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Guten Morgen, ich habe seit zwei Tagen Husten und Schnupfen. Fieber habe ich nicht.",
+   [
+    "Husten und Fieber",
+    "Husten und Schnupfen",
+    "Schnupfen und Fieber"
+   ],
+   "Husten und Schnupfen"
+  ],
+  [
+   "match",
+   [
+    [
+     "Mir tut der Magen weh.",
+     "Ich habe zu viel gegessen."
+    ],
+    [
+     "Mir tun die Ohren weh.",
+     "Die Musik war sehr laut."
+    ],
+    [
+     "Mir tun die Füße weh.",
+     "Ich bin den ganzen Tag gelaufen."
+    ],
+    [
+     "Ich habe Zahnschmerzen.",
+     "Ich muss zum Zahnarzt."
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Ich bin heute schlecht im Magen.",
+    "Mich ist heute schlecht.",
+    "Mir ist heute schlecht."
+   ],
+   "Mir ist heute schlecht."
+  ],
+  [
+   "gap",
+   "Ich habe ___ einer Woche Rückenschmerzen.",
+   "seit"
+  ],
+  [
+   "gap",
+   "Du ___ weniger Kaffee trinken. (sollen: Rat)",
+   "solltest"
+  ],
+  [
+   "gap",
+   "Herr Keller, Sie ___ mit dieser Hand nicht arbeiten. (sollen: Rat)",
+   "sollten"
+  ],
+  [
+   "choice",
+   [
+    "Ihr solltet nicht so spät essen.",
+    "Ihr sollt nicht so spät zu essen.",
+    "Ihr solltet nicht essen so spät."
+   ],
+   "Ihr solltet nicht so spät essen."
+  ],
+  [
+   "gap",
+   "Setzen Sie ___ bitte, Frau Nair.",
+   "sich"
+  ],
+  [
+   "gap",
+   "Du bist krank. Ruh ___ aus!",
+   "dich"
+  ],
+  [
+   "choice",
+   [
+    "Ich wasche sich vor dem Essen die Hände.",
+    "Ich wasche mir vor dem Essen die Hände.",
+    "Ich wasche mich vor dem Essen die Hände."
+   ],
+   "Ich wasche mir vor dem Essen die Hände."
+  ],
+  [
+   "gap",
+   "Hast du ___ schon die Zähne geputzt?",
+   "dir"
+  ],
+  [
+   "gap",
+   "Ich ziehe ___ schnell an, dann können wir gehen.",
+   "mich"
+  ],
+  [
+   "gap",
+   "Ich ziehe ___ nur noch die Schuhe an.",
+   "mir"
+  ],
+  [
+   "choice",
+   [
+    "Diego hat sich in der Küche geschnitten.",
+    "Diego ist sich in der Küche geschnitten.",
+    "Diego hat sich in der Küche geschneidet."
+   ],
+   "Diego hat sich in der Küche geschnitten."
+  ],
+  [
+   "hear",
+   "Praxis Doktor Wolf, guten Tag. Heute haben wir leider keinen Termin mehr. Kommen Sie bitte morgen um Viertel nach elf.",
+   [
+    "heute um 11.15 Uhr",
+    "morgen um 11.15 Uhr",
+    "morgen um 11.45 Uhr"
+   ],
+   "morgen um 11.15 Uhr"
+  ],
+  [
+   "match",
+   [
+    [
+     "das Rezept",
+     "Damit gehe ich in die Apotheke."
+    ],
+    [
+     "die Krankmeldung",
+     "Mein Chef braucht sie."
+    ],
+    [
+     "die Überweisung",
+     "Ich gehe damit zum Facharzt."
+    ],
+    [
+     "die Versichertenkarte",
+     "Ich habe sie von der Krankenkasse."
+    ]
+   ]
+  ],
+  [
+   "listen",
+   "Die Ärztin hat mir eine Salbe verschrieben.",
+   "Die Ärztin hat mir eine Salbe ___ .",
+   "verschrieben"
+  ],
+  [
+   "hear",
+   "Nehmen Sie von den Tabletten morgens eine und abends zwei, bitte nach dem Essen.",
+   [
+    "zwei",
+    "drei",
+    "vier"
+   ],
+   "drei"
+  ],
+  [
+   "choice",
+   [
+    "Haben Sie ein Mittel gegen der Schnupfen?",
+    "Haben Sie ein Mittel gegen dem Schnupfen?",
+    "Haben Sie ein Mittel gegen den Schnupfen?"
+   ],
+   "Haben Sie ein Mittel gegen den Schnupfen?"
+  ],
+  [
+   "gap",
+   "Rauchen ist ___ für die Gesundheit. (gut ↔ …)",
+   "schlecht"
+  ],
+  [
+   "order",
+   "Sie sollten heute im Bett bleiben"
+  ],
+  [
+   "order",
+   "Ich habe mir gestern das Bein gebrochen"
+  ],
+  [
+   "rewrite",
+   "Trinken Sie viel Wasser! → Sie sollten …",
+   "Sie sollten viel Wasser trinken."
+  ],
+  [
+   "rewrite",
+   "Du musst dich beeilen. → Beeil …",
+   "Beeil dich!"
+  ],
+  [
+   "choice",
+   [
+    "116 117 anrufen",
+    "112 anrufen",
+    "einen Termin machen"
+   ],
+   "112 anrufen"
+  ],
+  [
+   "gap",
+   "Ich gehe zum Arzt, ___ mein Rücken wehtut.",
+   "weil"
+  ],
+  [
+   "gap",
+   "Heute geht es mir schon ___ als gestern. (gut)",
+   "besser"
+  ],
+  [
+   "rewrite",
+   "Wann ist die Praxis geöffnet? → Können Sie mir sagen, …",
+   "Können Sie mir sagen, wann die Praxis geöffnet ist?"
+  ],
+  [
+   "gap",
+   "Nehmen Sie die Tabletten mit ___ Glas Wasser. (ein)",
+   "einem"
+  ],
+  [
+   "order",
+   "Wenn ich Fieber habe, bleibe ich zu Hause"
+  ],
+  [
+   "speak",
+   "Ich habe seit drei Tagen Halsschmerzen."
+  ],
+  [
+   "speak",
+   "Du solltest unbedingt zum Arzt gehen."
+  ]
+ ]
+}

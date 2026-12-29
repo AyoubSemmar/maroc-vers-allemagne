@@ -1,0 +1,1102 @@
+{
+ "id": "a2-10",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Es wird kalt: Wetter und Natur",
+ "dialogue": {
+  "titleDe": "Heute ist es aber kalt!",
+  "lines": [
+   [
+    "Herr Schmitt",
+    "Guten Morgen, Frau Nair! Heute ist es aber kalt, oder?"
+   ],
+   [
+    "Priya",
+    "Ja, sehr! Im Radio haben sie gesagt: minus drei Grad."
+   ],
+   [
+    "Herr Schmitt",
+    "Und es wird noch kälter. Am Wochenende schneit es."
+   ],
+   [
+    "Priya",
+    "Wirklich? In meiner Stadt in Indien schneit es nie."
+   ],
+   [
+    "Herr Schmitt",
+    "Dann müssen Sie am Sonntag in den Park gehen. Das ist schön!"
+   ],
+   [
+    "Priya",
+    "Gute Idee! Wird es am Sonntag auch sonnig?"
+   ],
+   [
+    "Herr Schmitt",
+    "Am Morgen ist es noch bewölkt, aber am Nachmittag scheint die Sonne."
+   ],
+   [
+    "Priya",
+    "Dann gehe ich mit meinem Mann am Nachmittag spazieren."
+   ],
+   [
+    "Herr Schmitt",
+    "Aber Vorsicht, die Wege können glatt sein! Ah, da kommt mein Bus. Schönen Tag noch!"
+   ],
+   [
+    "Priya",
+    "Danke, Ihnen auch!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "3 Grad",
+     "minus 3 Grad",
+     "minus 13 Grad"
+    ],
+    "answer": "minus 3 Grad"
+   },
+   {
+    "options": [
+     "Es regnet.",
+     "Es ist bewölkt.",
+     "Die Sonne scheint."
+    ],
+    "answer": "Die Sonne scheint."
+   },
+   {
+    "options": [
+     "Man kann im Park fallen.",
+     "Der Bus kommt zu spät.",
+     "In Köln schneit es nie."
+    ],
+    "answer": "Man kann im Park fallen."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Es regnet.",
+      "Heute regnet es."
+     ],
+     [
+      "Es schneit.",
+      "In den Bergen schneit es."
+     ],
+     [
+      "Es ist heiß.",
+      "Im Sommer ist es heiß."
+     ],
+     [
+      "Es gibt ein Gewitter.",
+      "Am Abend gibt es ein Gewitter."
+     ],
+     [
+      "Es sind 25 Grad.",
+      "Morgen sind es 25 Grad."
+     ]
+    ],
+    "say": [
+     "Es regnet. Heute regnet es.",
+     "Es schneit. In den Bergen schneit es.",
+     "Es ist heiß. Im Sommer ist es heiß.",
+     "Es gibt ein Gewitter. Am Abend gibt es ein Gewitter.",
+     "Es sind fünfundzwanzig Grad. Morgen sind es fünfundzwanzig Grad."
+    ]
+   },
+   "examples": [
+    "Im Januar schneit es in den Bergen oft.",
+    "Heute Abend gibt es ein Gewitter.",
+    "Draußen sind es nur fünf Grad.",
+    "Wir fahren mit dem Bus, weil es stark regnet."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Im Winter ist sehr kalt.",
+      "Im Winter ist es sehr kalt.",
+      "Im Winter es ist sehr kalt."
+     ],
+     "answer": "Im Winter ist es sehr kalt."
+    },
+    {
+     "options": [
+      "Es regnet.",
+      "Es schneit.",
+      "Die Sonne scheint."
+     ],
+     "say": "Ich gehe heute nicht spazieren, weil es so stark regnet.",
+     "answer": "Es regnet."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "die Sonne",
+      "sonnig",
+      "Es ist sonnig."
+     ],
+     [
+      "der Wind",
+      "windig",
+      "Es ist windig."
+     ],
+     [
+      "der Nebel",
+      "neblig",
+      "Es ist neblig."
+     ],
+     [
+      "die Wolke",
+      "bewölkt",
+      "Es ist bewölkt."
+     ]
+    ],
+    "say": [
+     "die Sonne, sonnig. Es ist sonnig.",
+     "der Wind, windig. Es ist windig.",
+     "der Nebel, neblig. Es ist neblig.",
+     "die Wolke, bewölkt. Es ist bewölkt."
+    ]
+   },
+   "examples": [
+    "Der Himmel ist bewölkt, aber es ist trocken.",
+    "Am Morgen ist der Nebel auf der Autobahn gefährlich.",
+    "Es war ein sonniger Tag.",
+    "Zieh die nassen Schuhe aus!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "sonnig",
+      "windig",
+      "neblig"
+     ],
+     "show": "Heute Morgen ist es sehr ___ .",
+     "answer": "neblig"
+    },
+    {
+     "options": [
+      "Der Wind ist heute sehr kalt.",
+      "Es der Wind ist heute sehr kalt.",
+      "Es ist heute sehr Wind."
+     ],
+     "answer": "Der Wind ist heute sehr kalt."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Es gibt hier viel Schnee.",
+      "Hier gibt es viel Schnee."
+     ],
+     [
+      "Es geht mir gut.",
+      "Heute geht es mir gut."
+     ],
+     [
+      "Es ist schon spät.",
+      "Jetzt ist es schon spät."
+     ],
+     [
+      "Es klappt.",
+      "Der Plan klappt."
+     ],
+     [
+      "Es tut weh.",
+      "Mein Fuß tut weh."
+     ]
+    ],
+    "say": [
+     "Es gibt hier viel Schnee. Hier gibt es viel Schnee.",
+     "Es geht mir gut. Heute geht es mir gut.",
+     "Es ist schon spät. Jetzt ist es schon spät.",
+     "Es klappt. Der Plan klappt.",
+     "Es tut weh. Mein Fuß tut weh."
+    ]
+   },
+   "examples": [
+    "Wie geht es dir? – Heute geht es mir gut.",
+    "Hat es mit dem Termin geklappt?",
+    "Mir ist kalt. Kannst du bitte das Fenster zumachen?",
+    "Gibt es hier im Winter viel Schnee?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich bin zu warm.",
+      "Mich ist zu warm.",
+      "Mir ist zu warm."
+     ],
+     "answer": "Mir ist zu warm."
+    },
+    {
+     "options": [
+      "Seit gestern geht mir besser.",
+      "Seit gestern geht es mir besser.",
+      "Seit gestern es geht mir besser."
+     ],
+     "answer": "Seit gestern geht es mir besser."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ich",
+      "werde",
+      "Ich werde müde."
+     ],
+     [
+      "du",
+      "wirst",
+      "Du wirst nass!"
+     ],
+     [
+      "er, sie, es",
+      "wird",
+      "Es wird kalt."
+     ],
+     [
+      "wir",
+      "werden",
+      "Wir werden besser."
+     ],
+     [
+      "ihr",
+      "werdet",
+      "Werdet ihr krank?"
+     ],
+     [
+      "sie, Sie",
+      "werden",
+      "Die Tage werden kürzer."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Im Herbst wird es früh dunkel.",
+    "Zieh eine Jacke an, sonst wirst du krank.",
+    "Im Mai werden die Tage länger.",
+    "Gestern ist es plötzlich sehr kalt geworden."
+   ],
+   "checks": [
+    {
+     "options": [
+      "wird",
+      "werde",
+      "werden"
+     ],
+     "show": "Morgen ___ es wieder wärmer.",
+     "answer": "wird"
+    },
+    {
+     "options": [
+      "Wir haben nass geworden.",
+      "Wir sind nass gewerdet.",
+      "Wir sind nass geworden."
+     ],
+     "answer": "Wir sind nass geworden."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Es wird dunkel.",
+      "dunkel",
+      ""
+     ],
+     [
+      "Ich werde dich anrufen.",
+      "anrufen",
+      ""
+     ],
+     [
+      "Hier wird gebaut.",
+      "gebaut",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Nach dem Regen wurde der Himmel wieder blau.",
+    "Am Wochenende wird es viel schneien.",
+    "Die Straße wird heute repariert."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Etwas ist jetzt anders als vorher.",
+      "Jemand putzt die Treppe jeden Freitag.",
+      "Die Treppe ist immer sauber."
+     ],
+     "show": "Die Treppe wird jeden Freitag geputzt.",
+     "answer": "Jemand putzt die Treppe jeden Freitag."
+    },
+    {
+     "options": [
+      "Er wird dir helfen.",
+      "Das Wasser wird heiß.",
+      "Hier wird ein Haus gebaut."
+     ],
+     "answer": "Das Wasser wird heiß."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Im Norden ist es bewölkt.",
+      ""
+     ],
+     [
+      "An der Küste ist es windig.",
+      ""
+     ],
+     [
+      "In den Bergen schneit es.",
+      ""
+     ],
+     [
+      "Am Tag wird es bis zu 25 Grad warm.",
+      ""
+     ],
+     [
+      "In der Nacht sind es minus 3 Grad.",
+      ""
+     ],
+     [
+      "Morgen wird es wärmer als heute.",
+      ""
+     ]
+    ],
+    "say": [
+     "Im Norden ist es bewölkt.",
+     "An der Küste ist es windig.",
+     "In den Bergen schneit es.",
+     "Am Tag wird es bis zu fünfundzwanzig Grad warm.",
+     "In der Nacht sind es minus drei Grad.",
+     "Morgen wird es wärmer als heute."
+    ]
+   },
+   "examples": [
+    "An der Küste gibt es am Abend einen Sturm.",
+    "Am Tag werden es bis zu dreißig Grad.",
+    "In der Nacht wird es noch kälter, bis minus fünf Grad.",
+    "Vorsicht, auf den Straßen kann es glatt sein!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "sonnig und warm",
+      "windig, mit viel Regen",
+      "kalt, mit Schnee"
+     ],
+     "say": "Und nun das Wetter für morgen. Im Süden scheint die Sonne und es wird bis zu zwanzig Grad warm. Aber im Norden regnet es den ganzen Tag und es ist sehr windig.",
+     "answer": "windig, mit viel Regen"
+    },
+    {
+     "options": [
+      "13 Grad",
+      "3 Grad",
+      "minus 3 Grad"
+     ],
+     "say": "Am Tag haben wir morgen dreizehn Grad. In der Nacht wird es viel kälter, bis minus drei Grad.",
+     "answer": "minus 3 Grad"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Frühling",
+      "März, April, Mai",
+      "Es wird wärmer."
+     ],
+     [
+      "der Sommer",
+      "Juni, Juli, August",
+      "Es ist oft heiß."
+     ],
+     [
+      "der Herbst",
+      "September, Oktober, November",
+      "Es ist oft neblig und windig."
+     ],
+     [
+      "der Winter",
+      "Dezember, Januar, Februar",
+      "Es wird früh dunkel."
+     ]
+    ],
+    "say": [
+     "Frühling: März, April, Mai. Es wird wärmer.",
+     "Sommer: Juni, Juli, August. Es ist oft heiß.",
+     "Herbst: September, Oktober, November. Es ist oft neblig und windig.",
+     "Winter: Dezember, Januar, Februar. Es wird früh dunkel."
+    ]
+   },
+   "examples": [
+    "Wenn der Wind stark ist, kann man hier gut surfen.",
+    "Wenn es heiß ist, trinke ich viel Wasser.",
+    "Bleib zu Hause, wenn es ein Gewitter gibt!",
+    "Ich friere immer, wenn ich keine Mütze trage."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wenn es ist kalt, ziehe ich eine Mütze an.",
+      "Wenn es kalt ist, ich ziehe eine Mütze an.",
+      "Wenn es kalt ist, ziehe ich eine Mütze an."
+     ],
+     "answer": "Wenn es kalt ist, ziehe ich eine Mütze an."
+    },
+    {
+     "options": [
+      "Dann nehme ich einen Schirm mit.",
+      "Dann gehen wir am See baden.",
+      "Dann friert das Wasser."
+     ],
+     "show": "Der Wetterbericht sagt: 15 Grad und viel Regen.",
+     "answer": "Dann nehme ich einen Schirm mit."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Schönes Wetter heute!",
+      "Ja, endlich wieder Sonne!"
+     ],
+     [
+      "Heute ist es kalt, oder?",
+      "Ja, wirklich! Und so windig."
+     ],
+     [
+      "Was für ein Regen!",
+      "Ja, furchtbar! Hoffentlich wird es bald besser."
+     ],
+     [
+      "Schönen Tag noch!",
+      "Danke, Ihnen auch!"
+     ]
+    ],
+    "say": [
+     "Schönes Wetter heute! Ja, endlich wieder Sonne!",
+     "Heute ist es kalt, oder? Ja, wirklich! Und so windig.",
+     "Was für ein Regen! Ja, furchtbar! Hoffentlich wird es bald besser.",
+     "Schönen Tag noch! Danke, Ihnen auch!"
+    ]
+   },
+   "examples": [
+    "Endlich scheint die Sonne wieder!",
+    "Hoffentlich bleibt das Wetter so.",
+    "So ein Regen! Haben Sie keinen Schirm dabei?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Oder was?",
+      "Ja, ich bin kalt.",
+      "Ja, wirklich! Und morgen wird es noch kälter."
+     ],
+     "answer": "Ja, wirklich! Und morgen wird es noch kälter."
+    },
+    {
+     "options": [
+      "Wie viel verdienen Sie?",
+      "So ein Wind heute, oder?",
+      "Schönen Tag noch!"
+     ],
+     "answer": "So ein Wind heute, oder?"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Das Wetter am Wochenende",
+   "de": "Samstag:\nAm Morgen ist es im Norden neblig. An der Küste wird es am Nachmittag sehr windig, bei nur 8 Grad. In der Mitte ist es bewölkt, aber trocken. Im Süden scheint lange die Sonne und es wird bis zu 17 Grad warm. Am Abend regnet es in den Bergen.\n\nNacht zum Sonntag:\nEs wird überall kälter, im Osten bis minus 2 Grad. Vorsicht: Auf den Straßen kann es dort glatt sein.\n\nSonntag:\nIm Westen gibt es Regen und Wind. Im Osten wird es sonnig, aber es bleibt kalt: 4 Grad.",
+   "checks": [
+    {
+     "options": [
+      "an die Küste",
+      "in den Süden",
+      "in den Osten"
+     ],
+     "answer": "in den Süden"
+    },
+    {
+     "options": [
+      "Es ist neblig.",
+      "Es gibt einen starken Sturm.",
+      "Die Straßen sind vielleicht glatt."
+     ],
+     "answer": "Die Straßen sind vielleicht glatt."
+    },
+    {
+     "options": [
+      "Richtig",
+      "Falsch"
+     ],
+     "show": "Am Sonntag bleibt es im Westen trocken.",
+     "answer": "Falsch"
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Grüße aus den Bergen",
+   "de": "Liebe Amina,\nwir sind seit Freitag in den Bergen. Am ersten Tag war das Wetter leider schlecht: Es hat nur geregnet und wir sind im Hotel geblieben. Aber dann ist es in der Nacht kalt geworden und es hat geschneit! Am Samstag war der Himmel blau und alles war weiß. Oleh ist Ski gefahren. Sofia und ich haben im Schnee gespielt. Nach zwei Stunden haben wir gefroren, weil unsere Schuhe nass waren. Dann haben wir im Café heiße Schokolade getrunken.\nHeute ist es neblig, deshalb gehen wir ins Schwimmbad. Und wie ist das Wetter in Köln?\nLiebe Grüße\nIryna",
+   "checks": [
+    {
+     "options": [
+      "Sie sind Ski gefahren.",
+      "Sie sind im Hotel geblieben.",
+      "Sie sind ins Schwimmbad gegangen."
+     ],
+     "answer": "Sie sind im Hotel geblieben."
+    },
+    {
+     "options": [
+      "Ihre Schuhe waren nass.",
+      "Es war neblig.",
+      "Das Café war geschlossen."
+     ],
+     "answer": "Ihre Schuhe waren nass."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Heute regnet.",
+   "Heute regnet es."
+  ],
+  [
+   "Ich bin kalt.",
+   "Mir ist kalt."
+  ],
+  [
+   "Morgen es wird warm.",
+   "Morgen wird es warm."
+  ],
+  [
+   "Wir haben nass geworden.",
+   "Wir sind nass geworden."
+  ],
+  [
+   "Es bekommt dunkel.",
+   "Es wird dunkel."
+  ],
+  [
+   "Es ist sehr Wind heute.",
+   "Es ist sehr windig heute."
+  ],
+  [
+   "Wenn es regnet, wir bleiben zu Hause.",
+   "Wenn es regnet, bleiben wir zu Hause."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo Jonas,\nwie {0} das Wetter bei euch? Hier {1} es seit drei Tagen und alle Straßen sind nass. Aber ab morgen {2} es endlich schön. Im Radio haben sie gesagt: Sonne und bis {3} 22 Grad. Wenn es am Sonntag {4} bleibt, können wir im Garten grillen. Abends ist {5} aber noch kühl. Also bring eine Jacke mit!\nViele Grüße\nOleh",
+  "gaps": [
+   [
+    [
+     "hat",
+     "gibt",
+     "ist"
+    ],
+    "ist"
+   ],
+   [
+    [
+     "regnen",
+     "regnet",
+     "geregnet"
+    ],
+    "regnet"
+   ],
+   [
+    [
+     "wird",
+     "werde",
+     "werden"
+    ],
+    "wird"
+   ],
+   [
+    [
+     "nach",
+     "auf",
+     "zu"
+    ],
+    "zu"
+   ],
+   [
+    [
+     "nass",
+     "trocken",
+     "Regen"
+    ],
+    "trocken"
+   ],
+   [
+    [
+     "er",
+     "es",
+     "sie"
+    ],
+    "es"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 40,
+  "starts": [
+   [
+    "Wie ist das Wetter heute?",
+    "Heute ist es bewölkt und kühl, aber es regnet nicht."
+   ],
+   [
+    "Welche Jahreszeit gefällt Ihnen am besten? Warum?",
+    "Mir gefällt der Frühling am besten, weil es dann wärmer wird."
+   ],
+   [
+    "Wenn es am Wochenende regnet, …",
+    "Wenn es am Wochenende regnet, bleibe ich zu Hause und lese."
+   ],
+   [
+    "Wie ist der Winter in Ihrer Heimat?",
+    "In meiner Heimat ist es im Winter nicht so kalt wie hier."
+   ],
+   [
+    "Nachbar: „Schönes Wetter heute!“",
+    "Ja, endlich! Hoffentlich bleibt es so."
+   ]
+  ],
+  "model": "Liebe Priya,\nhier ist es heute neblig und kalt. Ich bleibe zu Hause und koche eine Suppe. Aber am Wochenende wird es sonnig. Dann gehe ich im Wald spazieren. Wie ist das Wetter bei dir?\nLiebe Grüße\nAmina"
+ },
+ "words": [
+  [
+   "die Jahreszeit",
+   "noun",
+   "Der Herbst ist eine schöne Jahreszeit.",
+   "die Jahreszeiten",
+   ""
+  ],
+  [
+   "der Wetterbericht",
+   "noun",
+   "Hast du den Wetterbericht gehört?",
+   "die Wetterberichte",
+   ""
+  ],
+  [
+   "die Temperatur",
+   "noun",
+   "Die Temperatur liegt heute bei 20 Grad.",
+   "die Temperaturen",
+   ""
+  ],
+  [
+   "minus",
+   "adverb",
+   "Heute Morgen waren es minus acht Grad.",
+   "",
+   ""
+  ],
+  [
+   "der Himmel",
+   "noun",
+   "Der Himmel ist heute ganz blau.",
+   "",
+   ""
+  ],
+  [
+   "die Wolke",
+   "noun",
+   "Am Himmel ist keine Wolke.",
+   "die Wolken",
+   ""
+  ],
+  [
+   "bewölkt",
+   "adjective",
+   "Am Nachmittag ist es bewölkt.",
+   "",
+   ""
+  ],
+  [
+   "sonnig",
+   "adjective",
+   "Unser Balkon ist sehr sonnig.",
+   "",
+   ""
+  ],
+  [
+   "windig",
+   "adjective",
+   "Auf der Brücke ist es immer windig.",
+   "",
+   ""
+  ],
+  [
+   "der Nebel",
+   "noun",
+   "Bei Nebel muss man langsam fahren.",
+   "",
+   ""
+  ],
+  [
+   "neblig",
+   "adjective",
+   "Im November ist es oft neblig.",
+   "",
+   ""
+  ],
+  [
+   "das Gewitter",
+   "noun",
+   "Der Hund hat Angst, wenn es ein Gewitter gibt.",
+   "die Gewitter",
+   ""
+  ],
+  [
+   "der Sturm",
+   "noun",
+   "Der Sturm hat viele Bäume kaputt gemacht.",
+   "die Stürme",
+   ""
+  ],
+  [
+   "schneien",
+   "verb",
+   "Es hat die ganze Nacht geschneit.",
+   "",
+   "hat geschneit"
+  ],
+  [
+   "heiß",
+   "adjective",
+   "Vorsicht, der Tee ist heiß!",
+   "",
+   ""
+  ],
+  [
+   "die Hitze",
+   "noun",
+   "Bei dieser Hitze kann ich nicht schlafen.",
+   "",
+   ""
+  ],
+  [
+   "kühl",
+   "adjective",
+   "Abends wird es kühl.",
+   "",
+   ""
+  ],
+  [
+   "frieren",
+   "verb",
+   "Ich friere. Kannst du die Heizung anmachen?",
+   "",
+   "hat gefroren"
+  ],
+  [
+   "nass",
+   "adjective",
+   "Meine Haare sind noch nass.",
+   "",
+   ""
+  ],
+  [
+   "trocken",
+   "adjective",
+   "Ist die Wäsche schon trocken?",
+   "",
+   ""
+  ],
+  [
+   "glatt",
+   "adjective",
+   "Fahr vorsichtig, die Straße ist glatt!",
+   "",
+   ""
+  ],
+  [
+   "die Küste",
+   "noun",
+   "Wir machen Urlaub an der Küste.",
+   "die Küsten",
+   ""
+  ],
+  [
+   "der Mond",
+   "noun",
+   "Heute Nacht sieht man den Mond gut.",
+   "",
+   ""
+  ],
+  [
+   "der Ski",
+   "noun",
+   "Im Winter fahren viele Leute Ski.",
+   "die Ski",
+   ""
+  ],
+  [
+   "surfen",
+   "verb",
+   "Diego möchte im Sommer am Meer surfen.",
+   "",
+   "hat gesurft"
+  ]
+ ],
+ "also": {
+  "21": [
+   "Wenn morgen die Sonne scheint, dann gehen wir schwimmen"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Heute bleibt es den ganzen Tag neblig, aber morgen wird es sonnig.",
+   [
+    "neblig",
+    "sonnig",
+    "windig"
+   ],
+   "sonnig"
+  ],
+  [
+   "match",
+   [
+    [
+     "die Sonne",
+     "sonnig"
+    ],
+    [
+     "der Wind",
+     "windig"
+    ],
+    [
+     "der Nebel",
+     "neblig"
+    ],
+    [
+     "die Wolke",
+     "bewölkt"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Im Herbst regnet oft.",
+    "Im Herbst es regnet oft.",
+    "Im Herbst regnet es oft."
+   ],
+   "Im Herbst regnet es oft."
+  ],
+  [
+   "gap",
+   "Heute Nacht hat ___ in den Bergen geschneit.",
+   "es"
+  ],
+  [
+   "gap",
+   "Der Himmel ist grau und ___ . (die Wolke)",
+   "bewölkt"
+  ],
+  [
+   "choice",
+   [
+    "Es ist heute sehr neblig.",
+    "Es ist heute sehr Nebel.",
+    "Der Nebel ist heute sehr neblig."
+   ],
+   "Es ist heute sehr neblig."
+  ],
+  [
+   "gap",
+   "___ ihr abends auch so schnell müde? (werden)",
+   "Werdet"
+  ],
+  [
+   "gap",
+   "Nimm einen Schirm mit, du ___ sonst nass! (werden)",
+   "wirst"
+  ],
+  [
+   "choice",
+   [
+    "Es hat sehr heiß geworden.",
+    "Es ist sehr heiß geworden.",
+    "Es wird sehr heiß geworden."
+   ],
+   "Es ist sehr heiß geworden."
+  ],
+  [
+   "hear",
+   "Am Tag werden es bis zu neunzehn Grad, in der Nacht nur neun Grad.",
+   [
+    "9 Grad",
+    "19 Grad",
+    "90 Grad"
+   ],
+   "19 Grad"
+  ],
+  [
+   "listen",
+   "Vorsicht, auf den Straßen ist es heute glatt!",
+   "Vorsicht, auf den Straßen ist es heute ___ !",
+   "glatt"
+  ],
+  [
+   "gap",
+   "___ ist kalt. Hast du eine Jacke für mich? (ich)",
+   "Mir"
+  ],
+  [
+   "choice",
+   [
+    "Heute geht es mir nicht gut.",
+    "Heute geht mir nicht gut.",
+    "Heute es geht mir nicht gut."
+   ],
+   "Heute geht es mir nicht gut."
+  ],
+  [
+   "gap",
+   "Jetzt ist ___ schon halb elf.",
+   "es"
+  ],
+  [
+   "hear",
+   "Im Westen regnet es am Samstag. Im Osten bleibt es trocken, aber es wird kalt.",
+   [
+    "Es regnet.",
+    "Es ist trocken und kalt.",
+    "Es ist trocken und warm."
+   ],
+   "Es ist trocken und kalt."
+  ],
+  [
+   "match",
+   [
+    [
+     "Es wird kalt.",
+     "Zieh eine warme Jacke an!"
+    ],
+    [
+     "Es regnet stark.",
+     "Nimm einen Schirm mit!"
+    ],
+    [
+     "Es ist sehr heiß.",
+     "Trink viel Wasser!"
+    ],
+    [
+     "Die Straße ist glatt.",
+     "Fahr langsam!"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Das Fahrrad wird alt.",
+    "Er wird sein Fahrrad reparieren.",
+    "Hier werden Fahrräder repariert."
+   ],
+   "Hier werden Fahrräder repariert."
+  ],
+  [
+   "order",
+   "Am Wochenende wird es noch wärmer"
+  ],
+  [
+   "order",
+   "Wenn es schneit, fahren wir mit dem Bus"
+  ],
+  [
+   "rewrite",
+   "Es ist im Januar oft sehr kalt. → Im Januar …",
+   "Im Januar ist es oft sehr kalt."
+  ],
+  [
+   "rewrite",
+   "Heute scheint die Sonne. Wir gehen schwimmen. → Wenn morgen …",
+   "Wenn morgen die Sonne scheint, gehen wir schwimmen."
+  ],
+  [
+   "rewrite",
+   "Das Wetter ist schlecht. (gestern) → Gestern ist das Wetter …",
+   "Gestern ist das Wetter schlecht geworden."
+  ],
+  [
+   "choice",
+   [
+    "Danke, Sie auch!",
+    "Danke, Ihnen auch!",
+    "Danke, Ihr auch!"
+   ],
+   "Danke, Ihnen auch!"
+  ],
+  [
+   "gap",
+   "Heute ist es ___ als gestern. (kalt)",
+   "kälter"
+  ],
+  [
+   "gap",
+   "Bei dem schlechten Wetter ziehe ich meine ___ Schuhe an. (warm)",
+   "warmen"
+  ],
+  [
+   "choice",
+   [
+    "Ich nehme die Bahn, weil die Straßen sind glatt.",
+    "Ich nehme die Bahn, weil glatt sind die Straßen.",
+    "Ich nehme die Bahn, weil die Straßen glatt sind."
+   ],
+   "Ich nehme die Bahn, weil die Straßen glatt sind."
+  ],
+  [
+   "gap",
+   "Wir sind letzten Winter in die Berge ___ . (fahren)",
+   "gefahren"
+  ],
+  [
+   "order",
+   "Ich weiß nicht, ob es morgen regnet"
+  ],
+  [
+   "speak",
+   "Morgen wird es sonnig und warm."
+  ],
+  [
+   "speak",
+   "Wenn es regnet, bleiben wir zu Hause."
+  ]
+ ]
+}

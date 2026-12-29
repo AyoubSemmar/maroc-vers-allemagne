@@ -1,0 +1,1201 @@
+{
+ "id": "a2-22",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Eine Wohnung finden",
+ "dialogue": {
+  "titleDe": "Ist die Wohnung noch frei?",
+  "lines": [
+   [
+    "Herr Keller",
+    "Keller, guten Tag."
+   ],
+   [
+    "Diego",
+    "Guten Tag, Herr Keller. Hier ist Diego Rojas. Ich habe Ihre Anzeige gelesen. Ist die Wohnung noch frei?"
+   ],
+   [
+    "Herr Keller",
+    "Ja. Für wie viele Personen suchen Sie?"
+   ],
+   [
+    "Diego",
+    "Nur für mich. Ich bin Azubi in einem Restaurant."
+   ],
+   [
+    "Herr Keller",
+    "Gut. Die Wohnung ist klein, 38 Quadratmeter, aber modern."
+   ],
+   [
+    "Diego",
+    "Das passt mir. Wie hoch ist die Miete?"
+   ],
+   [
+    "Herr Keller",
+    "Die Kaltmiete ist 430 Euro, und die Nebenkosten sind 110 Euro."
+   ],
+   [
+    "Diego",
+    "Also 540 Euro warm. Und die Kaution?"
+   ],
+   [
+    "Herr Keller",
+    "Zwei Kaltmieten, das sind 860 Euro."
+   ],
+   [
+    "Diego",
+    "Gut. Wann kann ich die Wohnung besichtigen?"
+   ],
+   [
+    "Herr Keller",
+    "Passt Ihnen Donnerstag um halb sechs?"
+   ],
+   [
+    "Diego",
+    "Ja, sehr gut. Vielen Dank und bis Donnerstag!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "430 Euro",
+     "540 Euro",
+     "860 Euro"
+    ],
+    "answer": "540 Euro"
+   },
+   {
+    "options": [
+     "nur Diego",
+     "Diego und ein Freund",
+     "Diego und Herr Keller"
+    ],
+    "answer": "nur Diego"
+   },
+   {
+    "options": [
+     "am Donnerstag um 18.30 Uhr",
+     "am Donnerstag um 16.30 Uhr",
+     "am Donnerstag um 17.30 Uhr"
+    ],
+    "answer": "am Donnerstag um 17.30 Uhr"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "2 ZKB",
+      "zwei Zimmer, Küche, Bad",
+      ""
+     ],
+     [
+      "EG",
+      "das Erdgeschoss",
+      ""
+     ],
+     [
+      "3. OG",
+      "das dritte Obergeschoss",
+      ""
+     ],
+     [
+      "45 qm",
+      "45 Quadratmeter",
+      ""
+     ],
+     [
+      "KM, WM",
+      "die Kaltmiete, die Warmmiete",
+      ""
+     ],
+     [
+      "NK",
+      "die Nebenkosten",
+      ""
+     ],
+     [
+      "EBK",
+      "die Einbauküche",
+      ""
+     ],
+     [
+      "Kt.",
+      "die Kaution",
+      ""
+     ],
+     [
+      "ab sofort",
+      "ab heute",
+      ""
+     ]
+    ],
+    "say": [
+     "zwei Zimmer, Küche, Bad",
+     "das Erdgeschoss",
+     "das dritte Obergeschoss",
+     "fünfundvierzig Quadratmeter",
+     "die Kaltmiete, die Warmmiete",
+     "die Nebenkosten",
+     "die Einbauküche",
+     "die Kaution",
+     "ab sofort"
+    ]
+   },
+   "examples": [
+    "Die Wohnung hat zwei Zimmer, eine Küche und ein Bad.",
+    "Sie liegt im dritten Stock und hat einen Balkon.",
+    "Unsere Wohnung ist im Erdgeschoss.",
+    "Das Angebot ist bis zum 31. Mai gültig."
+   ],
+   "checks": [
+    {
+     "show": "1 ZKB, 2. OG, 35 qm, ab 1.9.",
+     "options": [
+      "Die Wohnung ist im zweiten Stock.",
+      "Die Wohnung hat zwei Zimmer.",
+      "Die Wohnung ist jetzt sofort frei."
+     ],
+     "answer": "Die Wohnung ist im zweiten Stock."
+    },
+    {
+     "show": "3 ZKB, EG, EBK, 74 qm",
+     "options": [
+      "Die Wohnung hat vier Zimmer.",
+      "Die Wohnung ist im ersten Stock.",
+      "In der Küche gibt es schon Möbel."
+     ],
+     "answer": "In der Küche gibt es schon Möbel."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "die Kaltmiete",
+      "600 Euro",
+      ""
+     ],
+     [
+      "die Nebenkosten",
+      "150 Euro",
+      ""
+     ],
+     [
+      "die Warmmiete",
+      "750 Euro",
+      ""
+     ],
+     [
+      "die Kaution",
+      "1200 Euro",
+      ""
+     ]
+    ],
+    "say": [
+     "Die Kaltmiete ist sechshundert Euro.",
+     "Die Nebenkosten sind hundertfünfzig Euro.",
+     "Die Warmmiete ist siebenhundertfünfzig Euro.",
+     "Die Kaution ist tausendzweihundert Euro."
+    ]
+   },
+   "examples": [
+    "Wie hoch sind die Nebenkosten?",
+    "Die Warmmiete ist 750 Euro im Monat.",
+    "Strom und Internet sind nicht in der Warmmiete.",
+    "Ist die Heizung in den Nebenkosten?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "500 Euro",
+      "620 Euro",
+      "380 Euro"
+     ],
+     "answer": "620 Euro"
+    },
+    {
+     "options": [
+      "1200 Euro",
+      "1400 Euro",
+      "1600 Euro"
+     ],
+     "answer": "1200 Euro"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Wer?",
+      "Ich heiße Oleh Koval und bin 34 Jahre alt."
+     ],
+     [
+      "Wie viele Personen?",
+      "Ich suche eine Wohnung für drei Personen."
+     ],
+     [
+      "Arbeit?",
+      "Ich arbeite als Fahrer."
+     ],
+     [
+      "Besichtigung?",
+      "Wann können wir die Wohnung besichtigen?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Guten Tag, ich habe Ihre Anzeige gelesen.",
+    "Wir sind drei Personen und haben keine Haustiere.",
+    "Ich arbeite seit zwei Jahren bei einer Firma in Köln.",
+    "Sie können mich ab 17 Uhr anrufen."
+   ],
+   "checks": [
+    {
+     "show": "Guten Tag, mein Name ist Iryna Koval. Wir sind drei Personen. Mein Mann arbeitet als Fahrer, und ich lerne Deutsch.",
+     "options": [
+      "die Personen",
+      "die Arbeit",
+      "die Besichtigung"
+     ],
+     "answer": "die Besichtigung"
+    },
+    {
+     "options": [
+      "Guten Tag, hier ist Nair. Ist die Wohnung noch frei?",
+      "Hallo, gib mir bitte die Wohnung!",
+      "Wann bekomme ich den Schlüssel?"
+     ],
+     "answer": "Guten Tag, hier ist Nair. Ist die Wohnung noch frei?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Gehört ein Keller zur Wohnung?",
+      "Ja, und ein Platz in der Garage."
+     ],
+     [
+      "Ist es hier ruhig?",
+      "Ja, nur am Morgen ist es ein bisschen laut."
+     ],
+     [
+      "Wer renoviert die Wohnung?",
+      "Das machen wir vor dem Umzug."
+     ],
+     [
+      "Wann kann ich einziehen?",
+      "Ab dem ersten März."
+     ]
+    ],
+    "say": [
+     "Gehört ein Keller zur Wohnung? Ja, und ein Platz in der Garage.",
+     "Ist es hier ruhig? Ja, nur am Morgen ist es ein bisschen laut.",
+     "Wer renoviert die Wohnung? Das machen wir vor dem Umzug.",
+     "Wann kann ich einziehen? Ab dem ersten März."
+    ]
+   },
+   "examples": [
+    "Gibt es einen Supermarkt in der Nähe?",
+    "Nebenan wohnt eine Familie mit zwei Kindern.",
+    "Die Wohnung ist preiswert, aber sie liegt außerhalb.",
+    "Wann haben Sie das Bad renoviert?"
+   ],
+   "checks": [
+    {
+     "show": "Die Schule ist in der Nähe ___ Bahnhof.",
+     "options": [
+      "zum",
+      "vom",
+      "den"
+     ],
+     "answer": "vom"
+    },
+    {
+     "show": "Frau Sommer wohnt nebenan.",
+     "options": [
+      "Sie wohnt direkt neben uns.",
+      "Sie wohnt weit weg von uns.",
+      "Sie wohnt unter uns."
+     ],
+     "answer": "Sie wohnt direkt neben uns."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "1.",
+      "den Mietvertrag genau lesen",
+      ""
+     ],
+     [
+      "2.",
+      "den Vertrag unterschreiben",
+      ""
+     ],
+     [
+      "3.",
+      "die Kaution überweisen",
+      ""
+     ],
+     [
+      "4.",
+      "die Schlüssel bekommen",
+      ""
+     ],
+     [
+      "5.",
+      "alle Schäden fotografieren",
+      ""
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich möchte den Vertrag zu Hause in Ruhe lesen.",
+    "Können wir einen Termin für die Schlüssel vereinbaren?",
+    "Wir haben alle Schäden fotografiert.",
+    "Er hat seine Wohnung im März gekündigt."
+   ],
+   "checks": [
+    {
+     "show": "„Ich bin im Ausland. Überweisen Sie heute 900 Euro Kaution, dann schicke ich Ihnen den Schlüssel.“",
+     "options": [
+      "Ich überweise das Geld heute.",
+      "Ich überweise kein Geld.",
+      "Ich schicke ihm meinen Pass."
+     ],
+     "answer": "Ich überweise kein Geld."
+    },
+    {
+     "show": "Wir ziehen im Herbst um. Wir müssen unsere Wohnung ___ .",
+     "options": [
+      "kündigen",
+      "einziehen",
+      "funktionieren"
+     ],
+     "answer": "kündigen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Die Heizung ist kaputt.",
+      "Können Sie bitte heute noch kommen?"
+     ],
+     [
+      "Es kommt kein warmes Wasser.",
+      "Bitte schicken Sie einen Techniker."
+     ],
+     [
+      "Im Keller gibt es keinen Strom.",
+      "Können Sie das bitte kontrollieren?"
+     ],
+     [
+      "Das Fenster schließt nicht.",
+      "Wann kann der Handwerker kommen?"
+     ]
+    ],
+    "say": [
+     "Die Heizung ist kaputt. Können Sie bitte heute noch kommen?",
+     "Es kommt kein warmes Wasser. Bitte schicken Sie einen Techniker.",
+     "Im Keller gibt es keinen Strom. Können Sie das bitte kontrollieren?",
+     "Das Fenster schließt nicht. Wann kann der Handwerker kommen?"
+    ]
+   },
+   "examples": [
+    "Seit Montag funktioniert die Heizung im Bad nicht.",
+    "Können Sie bitte einen Techniker schicken?",
+    "Der Hausmeister hat die Lampe schon repariert.",
+    "Wann passt es Ihnen? Ich bin ab 16 Uhr zu Hause."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Die Dusche funktioniert kein.",
+      "Die Dusche nicht funktioniert.",
+      "Die Dusche funktioniert nicht."
+     ],
+     "answer": "Die Dusche funktioniert nicht."
+    },
+    {
+     "options": [
+      "Bis Montag.",
+      "Seit Montag.",
+      "Am nächsten Montag."
+     ],
+     "answer": "Seit Montag."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Die Heizung wird am Montag repariert.",
+      ""
+     ],
+     [
+      "Die Treppe wird jede Woche geputzt.",
+      ""
+     ],
+     [
+      "Die Fenster werden geputzt.",
+      ""
+     ],
+     [
+      "Der Strom wird kontrolliert.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Am Dienstag wird das Wasser im Haus kontrolliert.",
+    "Die Mülltonnen werden am Freitag abgeholt.",
+    "Im Sommer werden alle Balkone renoviert.",
+    "Der Müll wird hier getrennt."
+   ],
+   "checks": [
+    {
+     "show": "Der Aufzug wird am Mittwoch kontrolliert.",
+     "options": [
+      "Jemand kontrolliert am Mittwoch den Aufzug.",
+      "Der Aufzug kontrolliert am Mittwoch das Haus.",
+      "Sie müssen am Mittwoch den Aufzug kontrollieren."
+     ],
+     "answer": "Jemand kontrolliert am Mittwoch den Aufzug."
+    },
+    {
+     "show": "Die Garage wird nächste Woche renoviert.",
+     "options": [
+      "Die Garage ist schon fertig.",
+      "Die Mieter sollen die Garage renovieren.",
+      "Nächste Woche arbeitet jemand in der Garage."
+     ],
+     "answer": "Nächste Woche arbeitet jemand in der Garage."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Von 22 bis 6 Uhr ist Ruhe.",
+      ""
+     ],
+     [
+      "Grillen ist auf dem Balkon verboten.",
+      ""
+     ],
+     [
+      "Katzen und Hunde sind erlaubt.",
+      ""
+     ],
+     [
+      "Fahrräder bitte in den Keller stellen.",
+      ""
+     ],
+     [
+      "Bitte Müll trennen!",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Bitte trennen Sie Papier, Bio und Glas.",
+    "Nach 22 Uhr darf man die Nachbarn nicht stören.",
+    "Sind Haustiere in der Wohnung erlaubt?",
+    "Die Mülltonnen stehen hinter dem Haus."
+   ],
+   "checks": [
+    {
+     "show": "Rauchen ist im Aufzug verboten.",
+     "options": [
+      "Im Aufzug darf man nicht rauchen.",
+      "Im Aufzug muss man nicht rauchen.",
+      "Im Aufzug soll man rauchen."
+     ],
+     "answer": "Im Aufzug darf man nicht rauchen."
+    },
+    {
+     "options": [
+      "um 23 Uhr ein Buch lesen",
+      "um 11 Uhr staubsaugen",
+      "um 23 Uhr laut Musik hören"
+     ],
+     "answer": "um 23 Uhr laut Musik hören"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "ad",
+   "titleDe": "Vier Wohnungen",
+   "de": "A\n2 ZKB, 58 qm, 3. OG ohne Aufzug, Balkon. KM 520 €, NK 130 €. Im Zentrum, ab sofort.\n\nB\n3 ZKB, 78 qm, EG, Garten und Garage. KM 690 €, NK 160 €. Ruhig, außerhalb, Kindergarten nebenan. Ab 1.6.\n\nC\n1 ZKB, 32 qm, 5. OG mit Aufzug, EBK, modern. WM 480 €. In der Nähe vom Bahnhof. Keine Haustiere!\n\nD\n2 ZKB, 60 qm, EG, EBK. KM 640 €, NK 140 €, Kt. 2 KM. Hunde erlaubt. Bus direkt vor dem Haus.",
+   "checks": [
+    {
+     "options": [
+      "Anzeige A",
+      "Anzeige B",
+      "Anzeige D"
+     ],
+     "answer": "Anzeige B"
+    },
+    {
+     "options": [
+      "Anzeige A",
+      "Anzeige C",
+      "Anzeige D"
+     ],
+     "answer": "Anzeige D"
+    },
+    {
+     "options": [
+      "Anzeige C",
+      "Anzeige A",
+      "Anzeige D"
+     ],
+     "answer": "Anzeige C"
+    },
+    {
+     "options": [
+      "Anzeige A",
+      "Anzeige B",
+      "keine Anzeige"
+     ],
+     "answer": "keine Anzeige"
+    }
+   ]
+  },
+  {
+   "kind": "sign",
+   "titleDe": "An alle Mieterinnen und Mieter",
+   "de": "Liebe Mieterinnen und Mieter,\nim Mai wird in unserem Haus viel repariert:\n\nMontag, 10. Mai: Alle Heizungen werden kontrolliert. Der Techniker kommt in jede Wohnung. Bitte seien Sie von 8 bis 12 Uhr zu Hause.\nMittwoch, 12. Mai: Der Aufzug wird repariert. Bitte benutzen Sie die Treppe.\nFreitag, 14. Mai: Die Garage wird renoviert. Bitte parken Sie an diesem Tag auf der Straße.\n\nPasst Ihnen der Termin am Montag nicht? Dann rufen Sie bitte den Hausmeister an: Herr Brandt, Telefon 0221 000000.\nVielen Dank!\nIhre Hausverwaltung",
+   "checks": [
+    {
+     "options": [
+      "am Vormittag zu Hause sein",
+      "ihre Heizung reparieren",
+      "die Treppe benutzen"
+     ],
+     "answer": "am Vormittag zu Hause sein"
+    },
+    {
+     "show": "Am Mittwoch kann man mit dem Aufzug fahren.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "show": "Am Freitag soll man nicht in der Garage parken.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich suche für eine Wohnung.",
+   "Ich suche eine Wohnung."
+  ],
+  [
+   "Ich möchte die Wohnung morgen besuchen.",
+   "Ich möchte die Wohnung morgen besichtigen."
+  ],
+  [
+   "Wir wohnen in dritten Stock.",
+   "Wir wohnen im dritten Stock."
+  ],
+  [
+   "Die Heizung nicht funktioniert.",
+   "Die Heizung funktioniert nicht."
+  ],
+  [
+   "Der Park ist in die Nähe von der Wohnung.",
+   "Der Park ist in der Nähe von der Wohnung."
+  ],
+  [
+   "Ich möchte ein Termin vereinbaren.",
+   "Ich möchte einen Termin vereinbaren."
+  ],
+  [
+   "Wir ziehen am Freitag in der Wohnung ein.",
+   "Wir ziehen am Freitag in die Wohnung ein."
+  ]
+ ],
+ "cloze": {
+  "text": "Sehr geehrte Frau Lang,\nich habe Ihre {0} im Internet gelesen. Ist die Wohnung im Erdgeschoss noch {1}? Meine Schwester und ich suchen eine Wohnung für zwei {2}. Ich arbeite seit einem Jahr {3} einem Krankenhaus. Wir haben keine Haustiere und rauchen nicht. Wie {4} ist die Warmmiete? Und wann können wir die Wohnung {5}?\nMit freundlichen Grüßen\nAmina Haddad",
+  "gaps": [
+   [
+    [
+     "Kaution",
+     "Garage",
+     "Anzeige"
+    ],
+    "Anzeige"
+   ],
+   [
+    [
+     "frei",
+     "voll",
+     "rund"
+    ],
+    "frei"
+   ],
+   [
+    [
+     "Person",
+     "Personen",
+     "Persone"
+    ],
+    "Personen"
+   ],
+   [
+    [
+     "in",
+     "mit",
+     "zu"
+    ],
+    "in"
+   ],
+   [
+    [
+     "lang",
+     "weit",
+     "hoch"
+    ],
+    "hoch"
+   ],
+   [
+    [
+     "besichtigen",
+     "vereinbaren",
+     "kündigen"
+    ],
+    "besichtigen"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 30,
+  "max": 40,
+  "starts": [
+   [
+    "Für wie viele Personen suchen Sie?",
+    "Für zwei Personen, meinen Mann und mich."
+   ],
+   [
+    "Was machen Sie beruflich?",
+    "Ich arbeite als Verkäuferin in einem Supermarkt."
+   ],
+   [
+    "Haben Sie Haustiere?",
+    "Nein, wir haben keine Haustiere."
+   ],
+   [
+    "Wann möchten Sie einziehen?",
+    "Am liebsten im Juni."
+   ],
+   [
+    "Wann passt Ihnen die Besichtigung?",
+    "Am Samstag ab zehn Uhr."
+   ]
+  ],
+  "model": "Sehr geehrte Frau Lang,\nIhre Wohnung gefällt uns sehr. Mein Name ist Oleh Koval, und ich arbeite als Fahrer. Wir sind drei Personen: meine Frau, unsere Tochter und ich. Wann können wir die Wohnung besichtigen?\nMit freundlichen Grüßen\nOleh Koval"
+ },
+ "words": [
+  [
+   "einziehen",
+   "verb",
+   "Wir ziehen im Mai ein.",
+   "",
+   "ist eingezogen"
+  ],
+  [
+   "der Umzug",
+   "noun",
+   "Beim Umzug helfen uns Freunde.",
+   "die Umzüge",
+   ""
+  ],
+  [
+   "renovieren",
+   "verb",
+   "Wir renovieren gerade das Bad.",
+   "",
+   "hat renoviert"
+  ],
+  [
+   "das Erdgeschoss",
+   "noun",
+   "Die Praxis ist im Erdgeschoss.",
+   "die Erdgeschosse",
+   ""
+  ],
+  [
+   "der Keller",
+   "noun",
+   "Im Keller steht eine Waschmaschine.",
+   "die Keller",
+   ""
+  ],
+  [
+   "die Garage",
+   "noun",
+   "Das Auto steht in der Garage.",
+   "die Garagen",
+   ""
+  ],
+  [
+   "der Vertrag",
+   "noun",
+   "Der Vertrag ist ein Jahr gültig.",
+   "die Verträge",
+   ""
+  ],
+  [
+   "kündigen",
+   "verb",
+   "Sie hat ihre Wohnung gekündigt.",
+   "",
+   "hat gekündigt"
+  ],
+  [
+   "vereinbaren",
+   "verb",
+   "Ich möchte einen Termin vereinbaren.",
+   "",
+   "hat vereinbart"
+  ],
+  [
+   "der Handwerker",
+   "noun",
+   "Der Handwerker kommt um acht.",
+   "die Handwerker",
+   ""
+  ],
+  [
+   "der Techniker",
+   "noun",
+   "Der Techniker repariert den Aufzug.",
+   "die Techniker",
+   ""
+  ],
+  [
+   "kontrollieren",
+   "verb",
+   "Bitte kontrollieren Sie die Rechnung!",
+   "",
+   "hat kontrolliert"
+  ],
+  [
+   "stören",
+   "verb",
+   "Störe ich dich gerade?",
+   "",
+   "hat gestört"
+  ],
+  [
+   "die Ruhe",
+   "noun",
+   "Ich brauche ein bisschen Ruhe.",
+   "",
+   ""
+  ],
+  [
+   "die Nähe",
+   "noun",
+   "Gibt es hier in der Nähe eine Apotheke?",
+   "",
+   "in der Nähe von + Dativ"
+  ],
+  [
+   "nebenan",
+   "adverb",
+   "Nebenan ist ein Kindergarten.",
+   "",
+   ""
+  ],
+  [
+   "außerhalb",
+   "adverb",
+   "Sie wohnen außerhalb von Bonn.",
+   "",
+   "von + Dativ"
+  ],
+  [
+   "eng",
+   "adjective",
+   "Das Bad ist sehr eng.",
+   "",
+   ""
+  ],
+  [
+   "modern",
+   "adjective",
+   "Die Küche ist modern.",
+   "",
+   ""
+  ],
+  [
+   "preiswert",
+   "adjective",
+   "Das Restaurant ist gut und preiswert.",
+   "",
+   ""
+  ],
+  [
+   "die Kaltmiete",
+   "noun",
+   "Die Kaltmiete ist 450 Euro.",
+   "die Kaltmieten",
+   ""
+  ],
+  [
+   "die Warmmiete",
+   "noun",
+   "Wie hoch ist die Warmmiete?",
+   "die Warmmieten",
+   ""
+  ],
+  [
+   "die Kaution",
+   "noun",
+   "Die Kaution bekommen Sie später zurück.",
+   "die Kautionen",
+   ""
+  ],
+  [
+   "der Mietvertrag",
+   "noun",
+   "Wir haben den Mietvertrag unterschrieben.",
+   "die Mietverträge",
+   ""
+  ],
+  [
+   "der Mieter",
+   "noun",
+   "Der Mieter im ersten Stock ist sehr nett.",
+   "die Mieter",
+   ""
+  ],
+  [
+   "die Besichtigung",
+   "noun",
+   "Die Besichtigung ist am Samstag um elf.",
+   "die Besichtigungen",
+   ""
+  ],
+  [
+   "der Hausmeister",
+   "noun",
+   "Der Hausmeister hat einen Schlüssel für den Keller.",
+   "die Hausmeister",
+   ""
+  ],
+  [
+   "die Hausordnung",
+   "noun",
+   "Die Hausordnung hängt neben dem Eingang.",
+   "die Hausordnungen",
+   ""
+  ],
+  [
+   "der Strom",
+   "noun",
+   "Der Strom ist teuer.",
+   "",
+   ""
+  ],
+  [
+   "das Gas",
+   "noun",
+   "Wir kochen mit Gas.",
+   "",
+   ""
+  ],
+  [
+   "trennen",
+   "verb",
+   "Wir trennen Papier und Glas.",
+   "",
+   "hat getrennt"
+  ],
+  [
+   "die Mülltonne",
+   "noun",
+   "Die Mülltonne ist schon voll.",
+   "die Mülltonnen",
+   ""
+  ],
+  [
+   "der Schaden",
+   "noun",
+   "Ich habe den Schaden fotografiert.",
+   "die Schäden",
+   ""
+  ],
+  [
+   "funktionieren",
+   "verb",
+   "Der Herd funktioniert wieder.",
+   "",
+   "hat funktioniert"
+  ]
+ ],
+ "also": {
+  "5": [
+   "die Nebenkosten"
+  ],
+  "8": [
+   "Können wir einen Termin morgen vereinbaren"
+  ],
+  "12": [
+   "Mietkaution"
+  ],
+  "16": [
+   "Parken ist verboten",
+   "Parken ist hier nicht erlaubt"
+  ],
+  "19": [
+   "wecken"
+  ],
+  "22": [
+   "Im Keller gibt es kein Licht seit gestern"
+  ],
+  "23": [
+   "Vertrag"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "EG",
+     "Erdgeschoss"
+    ],
+    [
+     "NK",
+     "Nebenkosten"
+    ],
+    [
+     "EBK",
+     "Einbauküche"
+    ],
+    [
+     "WM",
+     "Warmmiete"
+    ],
+    [
+     "Kt.",
+     "Kaution"
+    ]
+   ]
+  ],
+  [
+   "hear",
+   "Die Kaltmiete ist 560 Euro, und die Nebenkosten sind 140 Euro.",
+   [
+    "560 Euro",
+    "650 Euro",
+    "140 Euro"
+   ],
+   "560 Euro"
+  ],
+  [
+   "hear",
+   "Die Wohnung ist im vierten Stock und hat 65 Quadratmeter.",
+   [
+    "56 Quadratmeter",
+    "65 Quadratmeter",
+    "75 Quadratmeter"
+   ],
+   "65 Quadratmeter"
+  ],
+  [
+   "choice",
+   [
+    "Man kann bis Juli dort wohnen.",
+    "Die Wohnung kostet 170 Euro.",
+    "Die Wohnung ist im Juli frei."
+   ],
+   "Die Wohnung ist im Juli frei."
+  ],
+  [
+   "gap",
+   "Kaltmiete und ___ zusammen sind die Warmmiete.",
+   "Nebenkosten"
+  ],
+  [
+   "listen",
+   "Können Sie morgen einen Handwerker schicken?",
+   "Können Sie morgen einen ___ schicken?",
+   "Handwerker"
+  ],
+  [
+   "order",
+   "Wir suchen eine Wohnung mit drei Zimmern"
+  ],
+  [
+   "order",
+   "Können wir morgen einen Termin vereinbaren"
+  ],
+  [
+   "choice",
+   [
+    "Die Wohnung liegt in der Nähe vom Park.",
+    "Die Wohnung liegt in die Nähe vom Park.",
+    "Die Wohnung liegt in der Nähe den Park."
+   ],
+   "Die Wohnung liegt in der Nähe vom Park."
+  ],
+  [
+   "gap",
+   "Unser Büro ist ___ Erdgeschoss. (in + dem)",
+   "im"
+  ],
+  [
+   "choice",
+   [
+    "Im Bad funktioniert das Licht kein.",
+    "Im Bad funktioniert das Licht nicht.",
+    "Im Bad das Licht nicht funktioniert."
+   ],
+   "Im Bad funktioniert das Licht nicht."
+  ],
+  [
+   "gap",
+   "Bitte überweisen Sie die ___ erst nach der Unterschrift.",
+   "Kaution"
+  ],
+  [
+   "choice",
+   [
+    "Jemand putzt am Montag die Fenster.",
+    "Sie müssen am Montag die Fenster putzen.",
+    "Die Fenster putzen am Montag das Haus."
+   ],
+   "Jemand putzt am Montag die Fenster."
+  ],
+  [
+   "choice",
+   [
+    "Der Keller ist seit Juni fertig.",
+    "Im Juni renoviert jemand den Keller.",
+    "Der Keller wird im Juni eine Garage."
+   ],
+   "Im Juni renoviert jemand den Keller."
+  ],
+  [
+   "choice",
+   [
+    "Im Garten darf man nicht grillen.",
+    "Man muss im Garten grillen.",
+    "Auf dem Balkon darf man nicht grillen."
+   ],
+   "Auf dem Balkon darf man nicht grillen."
+  ],
+  [
+   "rewrite",
+   "Man darf hier nicht parken. (verboten) → Parken …",
+   "Parken ist hier verboten."
+  ],
+  [
+   "rewrite",
+   "Der Aufzug ist kaputt. (funktionieren) → Der Aufzug …",
+   "Der Aufzug funktioniert nicht."
+  ],
+  [
+   "gap",
+   "Wir ___ am ersten August in die Wohnung ein. (einziehen)",
+   "ziehen"
+  ],
+  [
+   "gap",
+   "Es ist 23 Uhr. Bitte leise, wir dürfen die Nachbarn nicht ___ !",
+   "stören"
+  ],
+  [
+   "hear",
+   "Guten Tag, hier ist Lang. Am Mittwoch habe ich leider keine Zeit. Kommen Sie bitte am Donnerstag um 17 Uhr 30 zur Besichtigung.",
+   [
+    "am Mittwoch um halb sechs",
+    "am Donnerstag um halb sechs",
+    "am Donnerstag um halb sieben"
+   ],
+   "am Donnerstag um halb sechs"
+  ],
+  [
+   "gap",
+   "In Deutschland ___ man den Müll. (trennen)",
+   "trennt"
+  ],
+  [
+   "order",
+   "Im Keller gibt es seit gestern kein Licht"
+  ],
+  [
+   "gap",
+   "Vor dem Umzug unterschreiben Mieter und Vermieter den ___ .",
+   "Mietvertrag"
+  ],
+  [
+   "choice",
+   [
+    "Ich habe mein Rad in den Keller gestellt.",
+    "Ich habe mein Rad in dem Keller gestellt.",
+    "Ich habe mein Rad in den Keller gestanden."
+   ],
+   "Ich habe mein Rad in den Keller gestellt."
+  ],
+  [
+   "gap",
+   "Die Küche gefällt ___ sehr gut. (wir)",
+   "uns"
+  ],
+  [
+   "gap",
+   "Das ist der Schlüssel ___ meiner Nachbarin. Sie hat ihn hier vergessen.",
+   "von"
+  ],
+  [
+   "rewrite",
+   "Ich schicke Ihnen das Foto. → Ich schicke es …",
+   "Ich schicke es Ihnen."
+  ],
+  [
+   "gap",
+   "Letztes Jahr ___ wir nach Bonn umgezogen. (haben oder sein)",
+   "sind"
+  ],
+  [
+   "speak",
+   "Guten Tag, ist die Wohnung noch frei?"
+  ],
+  [
+   "speak",
+   "Seit gestern kommt kein warmes Wasser."
+  ]
+ ]
+}

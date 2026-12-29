@@ -1,0 +1,1229 @@
+{
+ "id": "a2-02",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Wohin bist du gefahren? Perfekt mit sein",
+ "dialogue": {
+  "titleDe": "Was ist passiert?",
+  "lines": [
+   [
+    "Priya",
+    "Diego, dein Arm! Was ist passiert?"
+   ],
+   [
+    "Diego",
+    "Ich bin gestern vom Fahrrad gefallen."
+   ],
+   [
+    "Priya",
+    "Oh nein! Wie ist das passiert?"
+   ],
+   [
+    "Diego",
+    "Wir sind zum See gefahren, zwei Freunde und ich. Im Wald ist plötzlich ein Hund gekommen."
+   ],
+   [
+    "Priya",
+    "Und dann?"
+   ],
+   [
+    "Diego",
+    "Ich habe laut gerufen. Der Hund ist weggelaufen und ich bin gefallen."
+   ],
+   [
+    "Priya",
+    "Bist du zum Arzt gegangen?"
+   ],
+   [
+    "Diego",
+    "Ja, heute Morgen. Zum Glück ist alles in Ordnung, aber ich darf eine Woche nicht Rad fahren."
+   ],
+   [
+    "Priya",
+    "Und wie bist du heute zum Kurs gekommen?"
+   ],
+   [
+    "Diego",
+    "Mit dem Bus. Aber ich bin zu früh ausgestiegen und zwanzig Minuten zu Fuß gegangen!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "am See",
+     "im Wald",
+     "in der Stadt"
+    ],
+    "answer": "im Wald"
+   },
+   {
+    "options": [
+     "Er ist gefallen.",
+     "Er ist zu Diego gelaufen.",
+     "Er ist weggelaufen."
+    ],
+    "answer": "Er ist weggelaufen."
+   },
+   {
+    "options": [
+     "mit dem Bus und zu Fuß",
+     "mit dem Fahrrad",
+     "zu Fuß, nicht mit dem Bus"
+    ],
+    "answer": "mit dem Bus und zu Fuß"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "ich",
+      "bin gefahren",
+      "Ich bin mit dem Zug gefahren."
+     ],
+     [
+      "du",
+      "bist gefahren",
+      "Bist du nach Bonn gefahren?"
+     ],
+     [
+      "er, sie, es",
+      "ist gefahren",
+      "Sie ist nach Hause gefahren."
+     ],
+     [
+      "wir",
+      "sind gefahren",
+      "Wir sind zum See gefahren."
+     ],
+     [
+      "ihr",
+      "seid gefahren",
+      "Seid ihr zusammen gefahren?"
+     ],
+     [
+      "sie",
+      "sind gefahren",
+      "Meine Eltern sind mit dem Bus gefahren."
+     ],
+     [
+      "Sie",
+      "sind gefahren",
+      "Sind Sie mit dem Auto gefahren?"
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Am Samstag sind wir nach Mainz gefahren.",
+    "Wann bist du nach Hause gekommen?",
+    "Meine Kollegin ist heute nicht gekommen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Sind",
+      "Habt",
+      "Seid"
+     ],
+     "show": "___ ihr mit dem Bus gekommen?",
+     "answer": "Seid"
+    },
+    {
+     "options": [
+      "Gestern ist Oleh nach Hamburg gefahren.",
+      "Gestern Oleh ist nach Hamburg gefahren.",
+      "Gestern ist Oleh gefahren nach Hamburg."
+     ],
+     "answer": "Gestern ist Oleh nach Hamburg gefahren."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "gehen",
+      "gegangen",
+      "Sofia ist zu Fuß gegangen."
+     ],
+     [
+      "fahren",
+      "gefahren",
+      "Wir sind mit der S-Bahn gefahren."
+     ],
+     [
+      "fliegen",
+      "geflogen",
+      "Leila ist nach Wien geflogen."
+     ],
+     [
+      "laufen",
+      "gelaufen",
+      "Ich bin schnell gelaufen."
+     ],
+     [
+      "kommen",
+      "gekommen",
+      "Der Bus ist zu spät gekommen."
+     ],
+     [
+      "reisen",
+      "gereist",
+      "Wir sind viel gereist."
+     ],
+     [
+      "wandern",
+      "gewandert",
+      "Er ist drei Stunden gewandert."
+     ],
+     [
+      "joggen",
+      "gejoggt",
+      "Bist du heute schon gejoggt?"
+     ],
+     [
+      "schwimmen",
+      "geschwommen",
+      "Sie ist im See geschwommen."
+     ],
+     [
+      "reiten",
+      "geritten",
+      "Sie ist eine Stunde geritten."
+     ],
+     [
+      "fallen",
+      "gefallen",
+      "Die Lampe ist vom Tisch gefallen."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Am Sonntag sind wir im Wald spazieren gegangen.",
+    "Unser Flugzeug ist über das Meer geflogen.",
+    "Heute habe ich zehn Minuten geduscht."
+   ],
+   "checks": [
+    {
+     "options": [
+      "habe",
+      "bin",
+      "ist"
+     ],
+     "show": "Ich ___ am Samstag zwei Stunden gewandert.",
+     "answer": "bin"
+    },
+    {
+     "options": [
+      "Wir sind die ganze Nacht getanzt.",
+      "Wir haben zum Bahnhof gelaufen.",
+      "Wir haben die ganze Nacht getanzt."
+     ],
+     "answer": "Wir haben die ganze Nacht getanzt."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "abfahren",
+      "abgefahren",
+      "Der Zug ist pünktlich abgefahren."
+     ],
+     [
+      "einsteigen",
+      "eingestiegen",
+      "Wir sind in Köln eingestiegen."
+     ],
+     [
+      "umsteigen",
+      "umgestiegen",
+      "Bist du in Bonn umgestiegen?"
+     ],
+     [
+      "aussteigen",
+      "ausgestiegen",
+      "Sie ist am Marktplatz ausgestiegen."
+     ],
+     [
+      "ankommen",
+      "angekommen",
+      "Um elf sind wir angekommen."
+     ],
+     [
+      "mitfahren",
+      "mitgefahren",
+      "Mein Cousin ist mitgefahren."
+     ],
+     [
+      "ausgehen",
+      "ausgegangen",
+      "Am Freitag sind wir ausgegangen."
+     ],
+     [
+      "umziehen",
+      "umgezogen",
+      "Im Mai sind wir umgezogen."
+     ],
+     [
+      "verreisen",
+      "verreist",
+      "Unsere Nachbarn sind verreist."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Wir sind gut angekommen.",
+    "Entschuldigung, ich bin falsch ausgestiegen.",
+    "Wann seid ihr umgezogen?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "umgestiegen",
+      "geumsteigt",
+      "umgesteigt"
+     ],
+     "show": "Wir sind in Mainz ___ . (umsteigen)",
+     "answer": "umgestiegen"
+    },
+    {
+     "options": [
+      "Sie ist in den Zug eingestiegen.",
+      "Sie ist am Bahnhof aus dem Zug gegangen.",
+      "Sie ist am Bahnhof umgestiegen."
+     ],
+     "say": "Ich bin am Bahnhof ausgestiegen.",
+     "answer": "Sie ist am Bahnhof aus dem Zug gegangen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "gehen",
+      "weggegangen",
+      "zurückgegangen"
+     ],
+     [
+      "fahren",
+      "weggefahren",
+      "zurückgefahren"
+     ],
+     [
+      "laufen",
+      "weggelaufen",
+      "zurückgelaufen"
+     ],
+     [
+      "kommen",
+      "–",
+      "zurückgekommen"
+     ],
+     [
+      "geben (haben!)",
+      "–",
+      "zurückgegeben"
+     ]
+    ],
+    "say": [
+     "weggegangen, zurückgegangen",
+     "weggefahren, zurückgefahren",
+     "weggelaufen, zurückgelaufen",
+     "zurückgekommen",
+     "zurückgegeben"
+    ]
+   },
+   "examples": [
+    "Die Katze ist gestern weggelaufen.",
+    "Diego ist am Sonntag aus Berlin zurückgekommen.",
+    "Haben Sie den Schlüssel schon zurückgegeben?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich bin das Fahrrad zurückgegeben.",
+      "Ich habe das Fahrrad gezurückgeben.",
+      "Ich habe das Fahrrad zurückgegeben."
+     ],
+     "answer": "Ich habe das Fahrrad zurückgegeben."
+    },
+    {
+     "options": [
+      "zurückgegeben",
+      "weggefahren",
+      "weggefahrt"
+     ],
+     "show": "Der Bus war schon da. Aber dann ist er ___ .",
+     "answer": "weggefahren"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "aufwachen",
+      "aufgewacht",
+      "Das Baby ist aufgewacht."
+     ],
+     [
+      "aufstehen",
+      "aufgestanden",
+      "Ich bin um sechs aufgestanden."
+     ],
+     [
+      "einschlafen",
+      "eingeschlafen",
+      "Wir sind sofort eingeschlafen."
+     ],
+     [
+      "wachsen",
+      "gewachsen",
+      "Der Baum ist schnell gewachsen."
+     ],
+     [
+      "werden",
+      "geworden",
+      "Es ist dunkel geworden."
+     ],
+     [
+      "sterben",
+      "gestorben",
+      "Ihre Oma ist gestorben."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Heute bin ich zu spät aufgestanden.",
+    "Meine Schwester ist Lehrerin geworden.",
+    "Mein Papa ist auf dem Sofa eingeschlafen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich habe lange geschlafen.",
+      "Ich bin lange geschlafen.",
+      "Ich habe lange eingeschlafen."
+     ],
+     "answer": "Ich habe lange geschlafen."
+    },
+    {
+     "options": [
+      "gewerdet",
+      "geworden sein",
+      "geworden"
+     ],
+     "show": "Oh, deine Kinder sind aber groß ___ !",
+     "answer": "geworden"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "bleiben",
+      "geblieben",
+      "Wir sind bis Sonntag geblieben."
+     ],
+     [
+      "passieren",
+      "passiert",
+      "Der Unfall ist am Abend passiert."
+     ],
+     [
+      "sein",
+      "gewesen",
+      "Ich bin in Rom gewesen. = Ich war in Rom."
+     ]
+    ],
+    "say": [
+     "Wir sind bis Sonntag geblieben.",
+     "Der Unfall ist am Abend passiert.",
+     "Ich bin in Rom gewesen. Ich war in Rom."
+    ]
+   },
+   "examples": [
+    "Gestern ist mir etwas passiert.",
+    "Warum seid ihr nur einen Tag geblieben?",
+    "Zum Glück ist nichts passiert."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Was hat passiert?",
+      "Was ist passiert?",
+      "Was ist gepassiert?"
+     ],
+     "answer": "Was ist passiert?"
+    },
+    {
+     "options": [
+      "ist",
+      "hat",
+      "sind"
+     ],
+     "show": "Amina ___ nur eine Stunde geblieben.",
+     "answer": "ist"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich bin nach Köln gefahren.",
+      "Ich habe das Auto gefahren."
+     ],
+     [
+      "Sie ist nach Rom geflogen.",
+      "Sie hat das Flugzeug geflogen."
+     ],
+     [
+      "Ich bin um elf eingeschlafen.",
+      "Ich habe gut geschlafen."
+     ],
+     [
+      "Wir sind zum Bahnhof gelaufen.",
+      "Wir haben am Bahnhof gewartet."
+     ],
+     [
+      "Er ist zu Hause geblieben.",
+      "Er hat zu Hause gearbeitet."
+     ]
+    ],
+    "say": [
+     "Ich bin nach Köln gefahren. Ich habe das Auto gefahren.",
+     "Sie ist nach Rom geflogen. Sie hat das Flugzeug geflogen.",
+     "Ich bin um elf eingeschlafen. Ich habe gut geschlafen.",
+     "Wir sind zum Bahnhof gelaufen. Wir haben am Bahnhof gewartet.",
+     "Er ist zu Hause geblieben. Er hat zu Hause gearbeitet."
+    ]
+   },
+   "examples": [
+    "Oleh hat früher einen Bus gefahren.",
+    "Wir sind eine Stunde gewandert und haben dann gegessen.",
+    "Das Pferd hat unter einem Baum gestanden."
+   ],
+   "checks": [
+    {
+     "options": [
+      "ist",
+      "hat",
+      "habt"
+     ],
+     "show": "Wer ___ den Lkw nach Hamburg gefahren?",
+     "answer": "hat"
+    },
+    {
+     "options": [
+      "hat",
+      "hast",
+      "habe"
+     ],
+     "show": "Ich ___ am Strand gelegen und ein Buch gelesen.",
+     "answer": "habe"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Wohin bist du gefahren?",
+      "Nach Mainz."
+     ],
+     [
+      "Mit wem bist du gefahren?",
+      "Mit meiner Schwester."
+     ],
+     [
+      "Was habt ihr dort gemacht?",
+      "Wir sind am Fluss spazieren gegangen."
+     ],
+     [
+      "Wie lange seid ihr geblieben?",
+      "Bis zum Abend."
+     ],
+     [
+      "Wie war es?",
+      "Sehr schön, aber ein bisschen kalt."
+     ]
+    ],
+    "say": [
+     "Wohin bist du gefahren? Nach Mainz.",
+     "Mit wem bist du gefahren? Mit meiner Schwester.",
+     "Was habt ihr dort gemacht? Wir sind am Fluss spazieren gegangen.",
+     "Wie lange seid ihr geblieben? Bis zum Abend.",
+     "Wie war es? Sehr schön, aber ein bisschen kalt."
+    ]
+   },
+   "examples": [
+    "Zuerst sind wir zum Fluss gegangen.",
+    "Danach haben wir Fotos gemacht.",
+    "Am Abend waren wir müde, aber glücklich."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Danach wir sind zurückgefahren.",
+      "Danach sind wir zurückgefahren.",
+      "Danach sind zurückgefahren wir."
+     ],
+     "answer": "Danach sind wir zurückgefahren."
+    },
+    {
+     "options": [
+      "… und sind dann nach Hause gegangen.",
+      "… und dann nach Hause gegangen.",
+      "… und haben dann nach Hause gegangen."
+     ],
+     "answer": "… und sind dann nach Hause gegangen."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Aus der Zeitung: Max macht einen Ausflug",
+   "de": "Köln. Am Sonntag ist ein Pferd allein durch die Stadt gelaufen. Das Tier ist ungefähr um sechs Uhr aus einem Garten weggelaufen. Dann ist es über eine Brücke gegangen und eine Stunde am Fluss geblieben. Viele Leute haben das Pferd fotografiert. Eine Frau hat die Polizei angerufen. Um acht Uhr ist Herr Lorenz gekommen. Das Pferd gehört ihm. „Ich bin aufgewacht und Max war weg“, hat er erzählt. Zum Glück ist nichts passiert. Herr Lorenz und Max sind zusammen nach Hause gegangen.",
+   "checks": [
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Das Pferd ist mit Herrn Lorenz über die Brücke gegangen.",
+     "answer": "falsch"
+    },
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Viele Leute haben Fotos gemacht.",
+     "answer": "richtig"
+    },
+    {
+     "options": [
+      "Ein Nachbar hat ihn angerufen.",
+      "Die Polizei hat ihn geweckt.",
+      "Er ist aufgewacht und hat es gesehen."
+     ],
+     "answer": "Er ist aufgewacht und hat es gesehen."
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Drei Tage auf der Insel",
+   "de": "Hallo Jonas,\nwir sind zurück! Am Freitag sind Arjun und ich nach Norderney gefahren. Das ist eine Insel im Norden. Zuerst sind wir mit dem Zug gefahren und dann mit dem Schiff. Wir sind um vier Uhr angekommen und sofort zum Strand gegangen. Arjun ist geschwommen, aber für mich war das Wasser zu kalt. Ich habe viel fotografiert.\nIn der Nacht ist dann etwas passiert: Wir haben im Zelt geschlafen, und plötzlich hat es geregnet. Unser Zelt war nicht gut, alles ist nass geworden! Am Samstag haben wir ein Zimmer genommen. Wir sind bis Sonntag geblieben. Gestern bin ich im Zug eingeschlafen, und wir sind zu spät ausgestiegen!\nViele Grüße\nPriya",
+   "checks": [
+    {
+     "options": [
+      "Sie hat geschlafen.",
+      "Das Wetter war schlecht.",
+      "Das Wasser war zu kalt."
+     ],
+     "answer": "Das Wasser war zu kalt."
+    },
+    {
+     "options": [
+      "im Zelt",
+      "in einem Zimmer",
+      "im Zug"
+     ],
+     "answer": "in einem Zimmer"
+    },
+    {
+     "options": [
+      "Sie sind zu spät ausgestiegen.",
+      "Das Schiff ist nicht gefahren.",
+      "Der Zug ist ausgefallen."
+     ],
+     "answer": "Sie sind zu spät ausgestiegen."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich habe nach Berlin gefahren.",
+   "Ich bin nach Berlin gefahren."
+  ],
+  [
+   "Er hat zu Hause geblieben.",
+   "Er ist zu Hause geblieben."
+  ],
+  [
+   "Ich bin um sieben aufgesteht.",
+   "Ich bin um sieben aufgestanden."
+  ],
+  [
+   "Was hat passiert?",
+   "Was ist passiert?"
+  ],
+  [
+   "Wir sind gut geschlafen.",
+   "Wir haben gut geschlafen."
+  ],
+  [
+   "Der Zug ist angekommt.",
+   "Der Zug ist angekommen."
+  ],
+  [
+   "Sie ist gestern bis acht gearbeitet.",
+   "Sie hat gestern bis acht gearbeitet."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo Marek,\nwie war dein Wochenende? Am Sonntag {0} wir mit Freunden zum Rhein gefahren. Zuerst {1} wir zwei Stunden gewandert. Danach haben wir am Fluss {2}. Sofia {3} viele Fotos gemacht. Plötzlich {4} es dunkel geworden und es hat geregnet. Wir sind schnell zum Auto {5}. Im Auto {6} Sofia sofort eingeschlafen. Sie war so müde!\nBis bald\nOleh",
+  "gaps": [
+   [
+    [
+     "haben",
+     "sind",
+     "seid"
+    ],
+    "sind"
+   ],
+   [
+    [
+     "habt",
+     "haben",
+     "sind"
+    ],
+    "sind"
+   ],
+   [
+    [
+     "gegessen",
+     "geesst",
+     "essen"
+    ],
+    "gegessen"
+   ],
+   [
+    [
+     "ist",
+     "hat",
+     "war"
+    ],
+    "hat"
+   ],
+   [
+    [
+     "ist",
+     "hat",
+     "hatte"
+    ],
+    "ist"
+   ],
+   [
+    [
+     "gelauft",
+     "laufen",
+     "gelaufen"
+    ],
+    "gelaufen"
+   ],
+   [
+    [
+     "hat",
+     "ist",
+     "bin"
+    ],
+    "ist"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 45,
+  "starts": [
+   [
+    "Letzten Sommer bin ich …",
+    "Letzten Sommer bin ich nach Marokko geflogen."
+   ],
+   [
+    "Am Sonntag sind wir …",
+    "Am Sonntag sind wir am Rhein spazieren gegangen."
+   ],
+   [
+    "Ich bin … geblieben.",
+    "Ich bin zwei Wochen geblieben."
+   ],
+   [
+    "Heute bin ich um … Uhr …",
+    "Heute bin ich um halb sieben aufgestanden."
+   ],
+   [
+    "Plötzlich …",
+    "Plötzlich hat es geregnet."
+   ]
+  ],
+  "model": "Hallo Samir,\nam Samstag bin ich mit meiner Cousine zum See gefahren. Zuerst sind wir geschwommen, dann haben wir gegessen. Plötzlich war meine Tasche weg! Ein Hund ist mit der Tasche weggelaufen. Zum Glück ist er zurückgekommen. Es war lustig.\nViele Grüße\nLuisa"
+ },
+ "words": [
+  [
+   "passieren",
+   "verb",
+   "Das ist mir noch nie passiert.",
+   "",
+   "ist passiert"
+  ],
+  [
+   "fallen",
+   "verb",
+   "Das Kind ist vom Stuhl gefallen.",
+   "",
+   "fällt, ist gefallen"
+  ],
+  [
+   "sterben",
+   "verb",
+   "Sein Hund ist gestern gestorben.",
+   "",
+   "stirbt, ist gestorben"
+  ],
+  [
+   "wachsen",
+   "verb",
+   "Kinder wachsen schnell.",
+   "",
+   "wächst, ist gewachsen"
+  ],
+  [
+   "aufwachen",
+   "verb",
+   "Ich wache immer um sechs auf.",
+   "",
+   "ist aufgewacht"
+  ],
+  [
+   "einschlafen",
+   "verb",
+   "Sofia schläft nicht gern allein ein.",
+   "",
+   "schläft ein, ist eingeschlafen"
+  ],
+  [
+   "verreisen",
+   "verb",
+   "Verreist ihr im August?",
+   "",
+   "ist verreist"
+  ],
+  [
+   "joggen",
+   "verb",
+   "Jonas joggt jeden Morgen.",
+   "",
+   "ist gejoggt"
+  ],
+  [
+   "reiten",
+   "verb",
+   "Meine Enkelin lernt reiten.",
+   "",
+   "ist geritten"
+  ],
+  [
+   "spazieren gehen",
+   "verb",
+   "Gehst du mit mir spazieren?",
+   "",
+   "ist spazieren gegangen"
+  ],
+  [
+   "der Spaziergang",
+   "noun",
+   "Der Spaziergang war sehr schön.",
+   "die Spaziergänge",
+   ""
+  ],
+  [
+   "ausgehen",
+   "verb",
+   "Heute Abend gehen wir aus.",
+   "",
+   "ist ausgegangen"
+  ],
+  [
+   "mitfahren",
+   "verb",
+   "Möchtest du im Auto mitfahren?",
+   "",
+   "fährt mit, ist mitgefahren"
+  ],
+  [
+   "unterwegs sein",
+   "phrase",
+   "Oleh ist oft mit dem Lkw unterwegs.",
+   "",
+   "ist unterwegs, war unterwegs"
+  ],
+  [
+   "fotografieren",
+   "verb",
+   "Hier darf man nicht fotografieren.",
+   "",
+   "hat fotografiert"
+  ],
+  [
+   "plötzlich",
+   "adverb",
+   "Plötzlich war das Licht aus.",
+   "",
+   ""
+  ],
+  [
+   "ungefähr",
+   "adverb",
+   "Der Weg dauert ungefähr eine Stunde.",
+   "",
+   ""
+  ],
+  [
+   "zu Ende",
+   "expression",
+   "Der Film ist um zehn zu Ende.",
+   "",
+   ""
+  ],
+  [
+   "zum Glück",
+   "expression",
+   "Zum Glück hatte ich einen Regenschirm.",
+   "",
+   ""
+  ],
+  [
+   "der Berg",
+   "noun",
+   "Der Berg ist fast 3000 Meter hoch.",
+   "die Berge",
+   ""
+  ],
+  [
+   "der Wald",
+   "noun",
+   "Im Wald ist es schön ruhig.",
+   "die Wälder",
+   ""
+  ],
+  [
+   "der Fluss",
+   "noun",
+   "Der Rhein ist ein Fluss.",
+   "die Flüsse",
+   ""
+  ],
+  [
+   "der Strand",
+   "noun",
+   "Am Strand kann man gut joggen.",
+   "die Strände",
+   ""
+  ],
+  [
+   "die Insel",
+   "noun",
+   "Auf der Insel gibt es keine Autos.",
+   "die Inseln",
+   ""
+  ],
+  [
+   "das Schiff",
+   "noun",
+   "Das Schiff ist um neun abgefahren.",
+   "die Schiffe",
+   ""
+  ],
+  [
+   "das Zelt",
+   "noun",
+   "Unser Zelt ist sehr klein.",
+   "die Zelte",
+   ""
+  ],
+  [
+   "das Tier",
+   "noun",
+   "Welches Tier magst du am liebsten?",
+   "die Tiere",
+   ""
+  ],
+  [
+   "das Pferd",
+   "noun",
+   "Das Pferd heißt Max.",
+   "die Pferde",
+   ""
+  ],
+  [
+   "nass",
+   "adjective",
+   "Meine Schuhe sind ganz nass.",
+   "",
+   ""
+  ]
+ ],
+ "also": {
+  "8": [
+   "ist"
+  ],
+  "20": [
+   "Wir sind danach im Wald gewandert",
+   "Im Wald sind wir danach gewandert"
+  ],
+  "23": [
+   "Oleh ist zu spät zum Kurs gekommen",
+   "zu spät gekommen",
+   "Oleh ist zu spät angekommen"
+  ],
+  "29": [
+   "Gestern bin ich müde gewesen"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Am Samstag bin ich mit dem Fahrrad nach Bonn gefahren. Am Abend bin ich mit dem Zug zurückgefahren.",
+   [
+    "mit dem Fahrrad",
+    "mit dem Auto",
+    "mit dem Zug"
+   ],
+   "mit dem Zug"
+  ],
+  [
+   "match",
+   [
+    [
+     "ich",
+     "bin gefahren"
+    ],
+    [
+     "du",
+     "bist gefahren"
+    ],
+    [
+     "sie (eine Frau)",
+     "ist gefahren"
+    ],
+    [
+     "wir",
+     "sind gefahren"
+    ],
+    [
+     "ihr",
+     "seid gefahren"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Leila hat nach Wien geflogen.",
+    "Leila ist geflogen nach Wien.",
+    "Leila ist heute nach Wien geflogen."
+   ],
+   "Leila ist heute nach Wien geflogen."
+  ],
+  [
+   "gap",
+   "Wann ___ du heute aufgestanden?",
+   "bist"
+  ],
+  [
+   "gap",
+   "Ich ___ gestern zwei Stunden telefoniert.",
+   "habe"
+  ],
+  [
+   "gap",
+   "Meine Großeltern ___ nur einen Tag geblieben.",
+   "sind"
+  ],
+  [
+   "gap",
+   "Um wie viel Uhr ___ ihr angekommen?",
+   "seid"
+  ],
+  [
+   "gap",
+   "Er ___ den ganzen Tag im Büro gesessen.",
+   "hat"
+  ],
+  [
+   "gap",
+   "Heute bin ich zur Arbeit ___ . (laufen)",
+   "gelaufen"
+  ],
+  [
+   "gap",
+   "Sofia ist sehr ___ . Das Kleid ist zu klein! (wachsen)",
+   "gewachsen"
+  ],
+  [
+   "gap",
+   "Wir sind im Meer ___ . (schwimmen)",
+   "geschwommen"
+  ],
+  [
+   "gap",
+   "Der Film war langweilig. Ich bin ___ . (einschlafen)",
+   "eingeschlafen"
+  ],
+  [
+   "listen",
+   "Sind Sie in Frankfurt umgestiegen?",
+   "Sind Sie in Frankfurt ___ ?",
+   "umgestiegen"
+  ],
+  [
+   "listen",
+   "Meine Kollegin ist schon weggegangen.",
+   "Meine Kollegin ist schon ___ .",
+   "weggegangen"
+  ],
+  [
+   "choice",
+   [
+    "Das Glas ist vom Tisch gefallt.",
+    "Das Glas ist vom Tisch gefallen.",
+    "Das Glas hat vom Tisch gefallen."
+   ],
+   "Das Glas ist vom Tisch gefallen."
+  ],
+  [
+   "choice",
+   [
+    "Hast du das Geld zurückgegeben?",
+    "Bist du das Geld zurückgegeben?",
+    "Hast du das Geld gezurückgeben?"
+   ],
+   "Hast du das Geld zurückgegeben?"
+  ],
+  [
+   "match",
+   [
+    [
+     "der Bus",
+     "ist abgefahren"
+    ],
+    [
+     "ein Foto",
+     "habe ich gemacht"
+    ],
+    [
+     "meine Schwester",
+     "ist Ärztin geworden"
+    ],
+    [
+     "ihr",
+     "seid geblieben"
+    ],
+    [
+     "ich",
+     "bin aufgewacht"
+    ]
+   ]
+  ],
+  [
+   "hear",
+   "Entschuldigung, ich komme zu spät. Ich bin in den Bus gestiegen und eingeschlafen. Dann bin ich zu spät ausgestiegen.",
+   [
+    "Der Bus ist nicht gekommen.",
+    "Die Person hat im Bus geschlafen.",
+    "Die Person ist zu spät aufgestanden."
+   ],
+   "Die Person hat im Bus geschlafen."
+  ],
+  [
+   "hear",
+   "Was ist passiert? – Ich habe die Tür zugemacht, und der Schlüssel war noch in der Wohnung!",
+   [
+    "Der Schlüssel ist kaputt.",
+    "Die Person hat keinen Schlüssel.",
+    "Die Person ist verreist."
+   ],
+   "Die Person hat keinen Schlüssel."
+  ],
+  [
+   "order",
+   "Danach sind wir im Wald gewandert"
+  ],
+  [
+   "order",
+   "Wie lange seid ihr dort geblieben"
+  ],
+  [
+   "rewrite",
+   "Ich fahre mit dem Zug. → Gestern …",
+   "Gestern bin ich mit dem Zug gefahren."
+  ],
+  [
+   "rewrite",
+   "Der Kurs beginnt um neun. Oleh kommt um zehn. → Oleh ist zu spät …",
+   "Oleh ist zu spät gekommen."
+  ],
+  [
+   "rewrite",
+   "Wir stehen früh auf. → Am Sonntag …",
+   "Am Sonntag sind wir früh aufgestanden."
+  ],
+  [
+   "choice",
+   [
+    "Oleh hat gestern den Bus gefahren.",
+    "Oleh ist gestern den Bus gefahren.",
+    "Oleh hat gestern den Bus gefahrt."
+   ],
+   "Oleh hat gestern den Bus gefahren."
+  ],
+  [
+   "gap",
+   "Am Morgen habe ich die Tür ___ . (abschließen)",
+   "abgeschlossen"
+  ],
+  [
+   "gap",
+   "Hast du die Tickets schon ___ ? (bezahlen)",
+   "bezahlt"
+  ],
+  [
+   "choice",
+   [
+    "Wir sind mit unserer Kinder gereist.",
+    "Wir sind mit unseren Kindern gereist.",
+    "Wir sind mit unsere Kinder gereist."
+   ],
+   "Wir sind mit unseren Kindern gereist."
+  ],
+  [
+   "rewrite",
+   "Ich bin müde. → Gestern …",
+   "Gestern war ich müde."
+  ],
+  [
+   "speak",
+   "Wir sind am Sonntag spazieren gegangen."
+  ],
+  [
+   "speak",
+   "Was ist gestern passiert?"
+  ]
+ ]
+}

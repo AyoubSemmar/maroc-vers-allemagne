@@ -1,0 +1,1233 @@
+{
+ "id": "a2-08",
+ "level": "A2",
+ "draft": true,
+ "titleDe": "Früher war alles anders: war, hatte, es gab",
+ "dialogue": {
+  "titleDe": "Das alte Foto",
+  "lines": [
+   [
+    "Amina",
+    "Wer ist der Junge auf dem Foto?"
+   ],
+   [
+    "Jonas",
+    "Das bin ich, mit acht Jahren! Ich war damals in der Grundschule."
+   ],
+   [
+    "Amina",
+    "Und der Mann neben der Tafel?"
+   ],
+   [
+    "Jonas",
+    "Das war Herr Winter, unser Direktor. Er war sehr streng."
+   ],
+   [
+    "Amina",
+    "Hattest du gute Noten?"
+   ],
+   [
+    "Jonas",
+    "In Sport hatte ich immer eine Eins. Aber in Mathe war ich nicht so gut."
+   ],
+   [
+    "Amina",
+    "In meiner Schule gab es andere Noten. Zwanzig Punkte waren sehr gut!"
+   ],
+   [
+    "Jonas",
+    "Und was hast du am Nachmittag gemacht?"
+   ],
+   [
+    "Amina",
+    "Ich war oft bei meiner Oma. Sie hatte viele Tiere und viele Geschichten."
+   ],
+   [
+    "Jonas",
+    "Meine Oma hatte immer Schokolade!"
+   ],
+   [
+    "Amina",
+    "Ja, die Zeit war schön. Wir hatten viel Freiheit!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "ein Lehrer für Sport",
+     "der Direktor",
+     "der Opa von Jonas"
+    ],
+    "answer": "der Direktor"
+   },
+   {
+    "options": [
+     "in Sport",
+     "in Mathe",
+     "in allen Fächern"
+    ],
+    "answer": "in Sport"
+   },
+   {
+    "options": [
+     "in der Schule",
+     "bei Jonas",
+     "bei ihrer Oma"
+    ],
+    "answer": "bei ihrer Oma"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "ich",
+      "war",
+      "hatte"
+     ],
+     [
+      "du",
+      "warst",
+      "hattest"
+     ],
+     [
+      "er, sie, es",
+      "war",
+      "hatte"
+     ],
+     [
+      "wir",
+      "waren",
+      "hatten"
+     ],
+     [
+      "ihr",
+      "wart",
+      "hattet"
+     ],
+     [
+      "sie, Sie",
+      "waren",
+      "hatten"
+     ]
+    ],
+    "say": [
+     "ich war, ich hatte",
+     "du warst, du hattest",
+     "er war, er hatte",
+     "wir waren, wir hatten",
+     "ihr wart, ihr hattet",
+     "Sie waren, Sie hatten"
+    ]
+   },
+   "examples": [
+    "Mein Opa war arm, aber er hatte viele Freunde.",
+    "Wart ihr früher oft im Zoo?",
+    "Unsere Lehrerin war streng, aber nett.",
+    "Hattest du eine Puppe oder einen Ball?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "waren",
+      "hatten",
+      "hatte"
+     ],
+     "show": "Meine Eltern ___ früher kein Auto.",
+     "answer": "hatten"
+    },
+    {
+     "options": [
+      "Wart",
+      "Waren",
+      "Hattet"
+     ],
+     "show": "___ ihr gestern im Kino?",
+     "answer": "Wart"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Es gibt einen Aufzug.",
+      "Früher gab es keinen Aufzug."
+     ],
+     [
+      "Es gibt hier Internet.",
+      "Früher gab es hier kein Internet."
+     ],
+     [
+      "Es gibt eine Schule im Dorf.",
+      "Früher gab es keine Schule im Dorf."
+     ],
+     [
+      "Gibt es hier ein Kino?",
+      "Gab es hier früher ein Kino?"
+     ]
+    ],
+    "say": [
+     "Es gibt einen Aufzug. Früher gab es keinen Aufzug.",
+     "Es gibt hier Internet. Früher gab es hier kein Internet.",
+     "Es gibt eine Schule im Dorf. Früher gab es keine Schule im Dorf.",
+     "Gibt es hier ein Kino? Gab es hier früher ein Kino?"
+    ]
+   },
+   "examples": [
+    "In meiner Klasse gab es vierzig Kinder.",
+    "Bei uns gab es am Freitag immer Fisch.",
+    "Gab es bei euch in der Schule Mittagessen?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Früher es gab hier keinen Bus.",
+      "Früher gaben es hier keinen Bus.",
+      "Früher gab es hier keinen Bus."
+     ],
+     "answer": "Früher gab es hier keinen Bus."
+    },
+    {
+     "options": [
+      "einen",
+      "ein",
+      "einem"
+     ],
+     "show": "In unserem Dorf gab es nur ___ Arzt.",
+     "answer": "einen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "früher",
+      "Früher hatten wir einen Hund."
+     ],
+     [
+      "damals",
+      "Damals gab es noch keine Handys."
+     ],
+     [
+      "als Kind",
+      "Als Kind war ich sehr klein."
+     ],
+     [
+      "mit sechs Jahren",
+      "Mit sechs Jahren hatte ich eine Brille."
+     ],
+     [
+      "vor zehn Jahren",
+      "Vor zehn Jahren war hier ein Zoo."
+     ],
+     [
+      "in meiner Kindheit",
+      "In meiner Kindheit waren die Winter kalt."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Als Kind war ich gern im Zirkus.",
+    "Mit zehn Jahren bin ich allein mit dem Bus gefahren.",
+    "Damals war ein Ticket nach Marokko sehr teuer."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Als ein Kind war ich faul.",
+      "Als Kind war ich faul.",
+      "Als Kind ich war faul."
+     ],
+     "answer": "Als Kind war ich faul."
+    },
+    {
+     "options": [
+      "Vor sechs Jahren hatte ich schon ein Fahrrad.",
+      "Seit sechs Jahren hatte ich schon ein Fahrrad.",
+      "Mit sechs Jahren hatte ich schon ein Fahrrad."
+     ],
+     "answer": "Mit sechs Jahren hatte ich schon ein Fahrrad."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "kommen",
+      "ist gekommen",
+      "kam",
+      "Sie kam um acht nach Hause."
+     ],
+     [
+      "gehen",
+      "ist gegangen",
+      "ging",
+      "Ich ging zu Fuß zur Schule."
+     ],
+     [
+      "sagen",
+      "hat gesagt",
+      "sagte",
+      "Der Lehrer sagte nichts."
+     ],
+     [
+      "finden",
+      "hat gefunden",
+      "fand",
+      "Ich fand den Film gut."
+     ],
+     [
+      "wissen",
+      "hat gewusst",
+      "wusste",
+      "Er wusste die Antwort nicht."
+     ],
+     [
+      "denken",
+      "hat gedacht",
+      "dachte",
+      "Ich dachte oft an meine Heimat."
+     ]
+    ],
+    "say": 3
+   },
+   "examples": [
+    "Mit sieben Jahren kam ich nach Köln.",
+    "Meine Mutter sagte oft: „Lern einen Beruf!“",
+    "Am Samstag ging mein Vater immer zum Fußball."
+   ],
+   "checks": [
+    {
+     "options": [
+      "sagte",
+      "gesagt",
+      "sagten"
+     ],
+     "show": "Meine Oma ___ immer: „Iss langsam!“ (sagen)",
+     "answer": "sagte"
+    },
+    {
+     "options": [
+      "jeden Tag",
+      "morgen",
+      "gestern"
+     ],
+     "say": "Mein Bruder kam sehr spät nach Hause.",
+     "answer": "gestern"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ich",
+      "machte",
+      "schrieb"
+     ],
+     [
+      "du",
+      "machtest",
+      "schriebst"
+     ],
+     [
+      "er, sie, es",
+      "machte",
+      "schrieb"
+     ],
+     [
+      "wir",
+      "machten",
+      "schrieben"
+     ],
+     [
+      "ihr",
+      "machtet",
+      "schriebt"
+     ],
+     [
+      "sie, Sie",
+      "machten",
+      "schrieben"
+     ]
+    ],
+    "say": [
+     "ich machte, ich schrieb",
+     "du machtest, du schriebst",
+     "er machte, er schrieb",
+     "wir machten, wir schrieben",
+     "ihr machtet, ihr schriebt",
+     "Sie machten, Sie schrieben"
+    ]
+   },
+   "examples": [
+    "Sie wohnte damals in einem Dorf am Meer.",
+    "Er las jeden Morgen die Zeitung.",
+    "Die Familie fuhr mit dem Schiff nach Spanien."
+   ],
+   "checks": [
+    {
+     "options": [
+      "arbeiten",
+      "backen",
+      "haben"
+     ],
+     "show": "Er arbeitete in einer Bäckerei.",
+     "answer": "arbeiten"
+    },
+    {
+     "options": [
+      "scheinen",
+      "schreiben",
+      "schlafen"
+     ],
+     "show": "Meine Tante schrieb viele Briefe.",
+     "answer": "schreiben"
+    },
+    {
+     "options": [
+      "verstehen",
+      "stellen",
+      "aufstehen"
+     ],
+     "show": "Um sechs Uhr stand sie auf.",
+     "answer": "aufstehen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich arbeite in Köln.",
+      "Ich habe in Fes gearbeitet.",
+      "Er arbeitete in Fes."
+     ],
+     [
+      "Wir kochen zusammen.",
+      "Meine Oma hat gekocht.",
+      "Die Großmutter kochte."
+     ],
+     [
+      "Ich fahre mit der Bahn.",
+      "Ich bin Rad gefahren.",
+      "Sie fuhr mit dem Rad."
+     ],
+     [
+      "Ich habe wenig Zeit.",
+      "Ich hatte viel Zeit.",
+      "Sie hatte viel Zeit."
+     ],
+     [
+      "Es gibt viele Autos.",
+      "Es gab wenige Autos.",
+      "Es gab wenige Autos."
+     ]
+    ],
+    "say": [
+     "Heute arbeite ich in Köln. Früher habe ich in Fes gearbeitet. Er arbeitete in Fes.",
+     "Heute kochen wir zusammen. Früher hat meine Oma gekocht. Die Großmutter kochte.",
+     "Heute fahre ich mit der Bahn. Früher bin ich Rad gefahren. Sie fuhr mit dem Rad.",
+     "Heute habe ich wenig Zeit. Früher hatte ich viel Zeit. Sie hatte viel Zeit.",
+     "Heute gibt es viele Autos. Früher gab es wenige Autos."
+    ]
+   },
+   "examples": [
+    "Früher habe ich viele Briefe geschrieben, heute schreibe ich Nachrichten.",
+    "Als Kind hatte ich keine Freizeit, denn wir waren arm.",
+    "Meine Kinder haben heute mehr Freiheit."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich bin früher keinen Computer gehabt.",
+      "Früher hatte ich keinen Computer.",
+      "Früher habe ich keinen Computer."
+     ],
+     "answer": "Früher hatte ich keinen Computer."
+    },
+    {
+     "options": [
+      "Sie macht 2015 das Abitur.",
+      "Sie ist 2015 das Abitur gemacht.",
+      "Sie hat 2015 das Abitur gemacht."
+     ],
+     "show": "Sie machte 2015 das Abitur.",
+     "answer": "Sie hat 2015 das Abitur gemacht."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Mathematik (Mathe)",
+      ""
+     ],
+     [
+      "Biologie",
+      ""
+     ],
+     [
+      "Chemie",
+      ""
+     ],
+     [
+      "Physik",
+      ""
+     ],
+     [
+      "Geschichte",
+      ""
+     ],
+     [
+      "Geografie (Erdkunde)",
+      ""
+     ],
+     [
+      "Sozialkunde (Politik)",
+      ""
+     ],
+     [
+      "Kunst",
+      ""
+     ],
+     [
+      "Musik",
+      ""
+     ],
+     [
+      "Sport",
+      ""
+     ],
+     [
+      "Religion",
+      ""
+     ],
+     [
+      "Latein",
+      ""
+     ]
+    ],
+    "say": [
+     "Mathematik, Mathe",
+     "Biologie",
+     "Chemie",
+     "Physik",
+     "Geschichte",
+     "Geografie, Erdkunde",
+     "Sozialkunde, Politik",
+     "Kunst",
+     "Musik",
+     "Sport",
+     "Religion",
+     "Latein"
+    ]
+   },
+   "examples": [
+    "Mein Lieblingsfach war Geschichte.",
+    "In Physik hatte ich leider eine Fünf.",
+    "Auf der Klassenfahrt haben wir viel gelacht."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wunderbar, das ist die beste Note!",
+      "Oh, das tut mir leid.",
+      "Hat sie die Prüfung nicht bestanden?"
+     ],
+     "answer": "Wunderbar, das ist die beste Note!"
+    },
+    {
+     "options": [
+      "Ich war gut an Mathe.",
+      "Ich war gut in Mathe.",
+      "Ich hatte gut in Mathe."
+     ],
+     "answer": "Ich war gut in Mathe."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "war – wahr",
+      ""
+     ],
+     [
+      "wir – vier",
+      ""
+     ],
+     [
+      "v = f",
+      "viel, Vater, vier, vor, verkaufen"
+     ],
+     [
+      "v = w",
+      "November, Visum, Universität"
+     ],
+     [
+      "w",
+      "war, wir, wissen, Schwester"
+     ]
+    ],
+    "say": [
+     "war, wahr",
+     "wir, vier",
+     "viel, Vater, vier, vor, verkaufen",
+     "November, Visum, Universität",
+     "war, wir, wissen, Schwester"
+    ]
+   },
+   "examples": [
+    "Die Geschichte war gut, und sie ist wahr!",
+    "Im November waren wir viel zu Hause.",
+    "Wir waren vier Kinder."
+   ],
+   "checks": [
+    {
+     "options": [
+      "wir",
+      "vier",
+      "war"
+     ],
+     "say": "vier",
+     "answer": "vier"
+    },
+    {
+     "options": [
+      "viel",
+      "Vater",
+      "November"
+     ],
+     "answer": "November"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Aus der Zeitung: Eine Lehrerin erzählt",
+   "de": "Ilse Kramer ist heute 84 Jahre alt. Früher war sie Lehrerin in einem Dorf. „Unsere Schule hatte nur einen Raum“, sagt sie. „Es gab eine Tafel und einen Ofen, aber keine Heizung. Im Winter war es sehr kalt.“ In ihrer Klasse waren 45 Kinder. Viele Familien waren arm. Die Kinder kamen zu Fuß zur Schule, und am Nachmittag arbeiteten sie im Garten oder im Haus.\nFrau Kramer war nicht streng. „Angst ist schlecht für Kinder“, sagt sie. Ab 1970 fuhr ein Bus, und die Kinder gingen in der Stadt zur Schule. Auch Frau Kramer arbeitete dann in der Stadt, noch 35 Jahre.",
+   "checks": [
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Die Schule im Dorf war klein.",
+     "answer": "richtig"
+    },
+    {
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "show": "Die Kinder hatten am Nachmittag frei.",
+     "answer": "falsch"
+    },
+    {
+     "options": [
+      "Sie war Rentnerin.",
+      "Sie arbeitete weiter im Dorf.",
+      "Sie arbeitete in der Stadt."
+     ],
+     "answer": "Sie arbeitete in der Stadt."
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Meine Schule in Kochi",
+   "de": "Liebe Frau Berger,\nhier ist mein Text zum Thema „Schule früher“. Ich bin in Indien zur Schule gegangen. Unsere Schule war sehr groß: Es gab zweitausend Schülerinnen und keine Jungen. In meiner Klasse waren wir fünfzig. Der Unterricht hat um halb neun begonnen, und wir hatten sechs Tage in der Woche Schule. Meine Lieblingsfächer waren Chemie und Englisch. In Sport war ich leider nicht gut.\nDie Direktorin war streng, aber klug. Sie hat oft gesagt: „Ein Fehler ist kein Problem. Aber lernt etwas!“ Das habe ich nicht vergessen.\nViele Grüße\nPriya Nair",
+   "checks": [
+    {
+     "options": [
+      "Mädchen und Jungen",
+      "nur Mädchen",
+      "nur Kinder aus ihrer Straße"
+     ],
+     "answer": "nur Mädchen"
+    },
+    {
+     "options": [
+      "Sie hatte am Samstag und Sonntag frei.",
+      "Sie war sehr gut in Sport.",
+      "Chemie war für sie interessant."
+     ],
+     "answer": "Chemie war für sie interessant."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Früher ich hatte viel Zeit.",
+   "Früher hatte ich viel Zeit."
+  ],
+  [
+   "Als ein Kind war ich oft krank.",
+   "Als Kind war ich oft krank."
+  ],
+  [
+   "Früher es gab kein Internet.",
+   "Früher gab es kein Internet."
+  ],
+  [
+   "Damals gab es kein Aufzug.",
+   "Damals gab es keinen Aufzug."
+  ],
+  [
+   "Wir hattet einen Hund.",
+   "Wir hatten einen Hund."
+  ],
+  [
+   "Er kamt um acht.",
+   "Er kam um acht."
+  ],
+  [
+   "Meine Familie hatte früher arm.",
+   "Meine Familie war früher arm."
+  ]
+ ],
+ "cloze": {
+  "text": "Meine Kindheit\n{0} Kind habe ich in einem Dorf in Kolumbien gewohnt. Unser Haus {1} klein, aber wir hatten viele Tiere. Es {2} kein Kino, aber zweimal im Jahr war ein Zirkus im Dorf. {3} sechs Jahren bin ich in die Schule gekommen. Meine Lehrerin war streng, und ich {4} oft Angst. Später war Musik mein Lieblingsfach. Meine Oma {5} immer: „Lern etwas!“ Heute lerne ich in Köln {6} Beruf.",
+  "gaps": [
+   [
+    [
+     "Als",
+     "Wie",
+     "Wenn"
+    ],
+    "Als"
+   ],
+   [
+    [
+     "hatte",
+     "war",
+     "waren"
+    ],
+    "war"
+   ],
+   [
+    [
+     "gibt",
+     "gaben",
+     "gab"
+    ],
+    "gab"
+   ],
+   [
+    [
+     "Mit",
+     "Seit",
+     "Als"
+    ],
+    "Mit"
+   ],
+   [
+    [
+     "war",
+     "hatte",
+     "hattest"
+    ],
+    "hatte"
+   ],
+   [
+    [
+     "sagte",
+     "sagten",
+     "gesagt"
+    ],
+    "sagte"
+   ],
+   [
+    [
+     "ein",
+     "einem",
+     "einen"
+    ],
+    "einen"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 25,
+  "max": 45,
+  "starts": [
+   [
+    "Als Kind war ich …",
+    "Als Kind war ich oft bei meinen Großeltern."
+   ],
+   [
+    "In meiner Schule gab es …",
+    "In meiner Schule gab es keine Computer."
+   ],
+   [
+    "Mein Lieblingsfach war …",
+    "Mein Lieblingsfach war Biologie."
+   ],
+   [
+    "Früher hatten wir …",
+    "Früher hatten wir viele Tiere."
+   ],
+   [
+    "Heute …",
+    "Heute gibt es in meinem Dorf ein Schwimmbad."
+   ]
+  ],
+  "model": "Als Kind war ich in einer Schule in Lagos. Es gab viele Schüler, aber wenige Bücher. Unser Lehrer war streng. Mein Lieblingsfach war Geschichte. Am Nachmittag haben wir Fußball gespielt. Früher hatten wir keinen Computer. Heute lernen die Kinder dort mit dem Handy."
+ },
+ "words": [
+  [
+   "früher",
+   "adverb",
+   "Früher war hier ein Wald.",
+   "",
+   ""
+  ],
+  [
+   "damals",
+   "adverb",
+   "Damals war ich noch nicht verheiratet.",
+   "",
+   ""
+  ],
+  [
+   "als Kind",
+   "expression",
+   "Als Kind hatte ich lange Haare.",
+   "",
+   ""
+  ],
+  [
+   "es gab",
+   "phrase",
+   "Gestern gab es Pizza.",
+   "",
+   "+ Akkusativ; heute: es gibt"
+  ],
+  [
+   "die Kindheit",
+   "noun",
+   "Meine Kindheit war sehr glücklich.",
+   "",
+   ""
+  ],
+  [
+   "die Grundschule",
+   "noun",
+   "Die Grundschule beginnt um acht Uhr.",
+   "die Grundschulen",
+   ""
+  ],
+  [
+   "das Fach",
+   "noun",
+   "Welches Fach war schwer für dich?",
+   "die Fächer",
+   ""
+  ],
+  [
+   "die Note",
+   "noun",
+   "Seine Noten sind sehr gut.",
+   "die Noten",
+   ""
+  ],
+  [
+   "das Zeugnis",
+   "noun",
+   "Am Freitag bekommen die Kinder ihr Zeugnis.",
+   "die Zeugnisse",
+   ""
+  ],
+  [
+   "das Abitur",
+   "noun",
+   "Meine Cousine hat 2020 das Abitur gemacht.",
+   "",
+   ""
+  ],
+  [
+   "der Direktor",
+   "noun",
+   "Der Direktor spricht mit den Eltern.",
+   "die Direktoren",
+   "die Direktorin"
+  ],
+  [
+   "die Klassenfahrt",
+   "noun",
+   "Die Klassenfahrt nach Berlin war lustig.",
+   "die Klassenfahrten",
+   ""
+  ],
+  [
+   "die Tafel",
+   "noun",
+   "Das Wort steht an der Tafel.",
+   "die Tafeln",
+   ""
+  ],
+  [
+   "die Geschichte",
+   "noun",
+   "Oma, erzähl uns bitte eine Geschichte!",
+   "die Geschichten",
+   ""
+  ],
+  [
+   "rechnen",
+   "verb",
+   "Sofia rechnet schon sehr gut.",
+   "",
+   "hat gerechnet"
+  ],
+  [
+   "streng",
+   "adjective",
+   "Mein Vater war nie streng.",
+   "",
+   ""
+  ],
+  [
+   "klug",
+   "adjective",
+   "Deine Tochter ist sehr klug.",
+   "",
+   ""
+  ],
+  [
+   "intelligent",
+   "adjective",
+   "Pferde sind intelligent.",
+   "",
+   ""
+  ],
+  [
+   "dumm",
+   "adjective",
+   "Ich habe etwas vergessen. Das war dumm.",
+   "",
+   ""
+  ],
+  [
+   "arm",
+   "adjective",
+   "Die Familie war arm.",
+   "",
+   ""
+  ],
+  [
+   "reich",
+   "adjective",
+   "Sein Onkel ist reich.",
+   "",
+   ""
+  ],
+  [
+   "die Freiheit",
+   "noun",
+   "Freiheit ist sehr wichtig für mich.",
+   "die Freiheiten",
+   ""
+  ],
+  [
+   "der Zoo",
+   "noun",
+   "Der Zoo ist heute geschlossen.",
+   "die Zoos",
+   ""
+  ],
+  [
+   "der Zirkus",
+   "noun",
+   "Im Sommer kommt der Zirkus.",
+   "die Zirkusse",
+   ""
+  ],
+  [
+   "der Ball",
+   "noun",
+   "Die Kinder spielen mit dem Ball.",
+   "die Bälle",
+   ""
+  ],
+  [
+   "die Puppe",
+   "noun",
+   "Die Puppe heißt Lotte.",
+   "die Puppen",
+   ""
+  ],
+  [
+   "die Süßigkeiten",
+   "noun",
+   "Süßigkeiten gab es nur am Sonntag.",
+   "",
+   "Singular: die Süßigkeit"
+  ],
+  [
+   "die Schokolade",
+   "noun",
+   "Möchtest du ein Stück Schokolade?",
+   "die Schokoladen",
+   ""
+  ],
+  [
+   "der Ofen",
+   "noun",
+   "Der Ofen in der Küche ist sehr alt.",
+   "die Öfen",
+   ""
+  ]
+ ],
+ "also": {
+  "19": [
+   "Früher gab es einen Zoo hier"
+  ],
+  "21": [
+   "Es gab in meiner Klasse keine Mädchen",
+   "Es gab keine Mädchen in meiner Klasse",
+   "Keine Mädchen gab es in meiner Klasse"
+  ],
+  "22": [
+   "Ich war mit vier Jahren im Kindergarten",
+   "Im Kindergarten war ich mit vier Jahren"
+  ]
+ },
+ "practice": [
+  [
+   "hear",
+   "Früher hatten wir einen Garten und viele Tiere. Heute wohnen wir in der Stadt und haben nur einen Balkon.",
+   [
+    "einen Garten",
+    "einen Balkon",
+    "viele Tiere"
+   ],
+   "einen Balkon"
+  ],
+  [
+   "match",
+   [
+    [
+     "ich",
+     "war und hatte"
+    ],
+    [
+     "du",
+     "warst und hattest"
+    ],
+    [
+     "wir",
+     "waren und hatten"
+    ],
+    [
+     "ihr",
+     "wart und hattet"
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Wo ___ du mit zehn Jahren? (sein)",
+   "warst"
+  ],
+  [
+   "gap",
+   "Meine Lehrer ___ sehr nett. (sein)",
+   "waren"
+  ],
+  [
+   "gap",
+   "Mein Bruder ___ immer gute Noten. (haben)",
+   "hatte"
+  ],
+  [
+   "gap",
+   "___ ihr früher ein Haustier? (haben)",
+   "Hattet"
+  ],
+  [
+   "choice",
+   [
+    "Früher gab es hier keinen Supermarkt.",
+    "Früher gab es hier kein Supermarkt.",
+    "Früher war es hier keinen Supermarkt."
+   ],
+   "Früher gab es hier keinen Supermarkt."
+  ],
+  [
+   "gap",
+   "Vor fünfzig Jahren ___ es noch keine Handys. (geben)",
+   "gab"
+  ],
+  [
+   "listen",
+   "Damals hatten wir kein Telefon.",
+   "___ hatten wir kein Telefon.",
+   "Damals"
+  ],
+  [
+   "choice",
+   [
+    "Als Kind Jonas hatte Angst im Zoo.",
+    "Als Kind hatte Jonas Angst im Zoo.",
+    "Als ein Kind hatte Jonas Angst im Zoo."
+   ],
+   "Als Kind hatte Jonas Angst im Zoo."
+  ],
+  [
+   "gap",
+   "___ sieben Jahren war ich lange krank. (Ich war sieben.)",
+   "Mit"
+  ],
+  [
+   "match",
+   [
+    [
+     "er kam",
+     "kommen"
+    ],
+    [
+     "sie ging",
+     "gehen"
+    ],
+    [
+     "ich dachte",
+     "denken"
+    ],
+    [
+     "er wusste",
+     "wissen"
+    ],
+    [
+     "sie fand",
+     "finden"
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Mein Opa ___ jeden Tag um sechs nach Hause. (kommen)",
+   "kam"
+  ],
+  [
+   "gap",
+   "Die Ärztin ___ : „Bleiben Sie bitte im Bett!“ (sagen)",
+   "sagte"
+  ],
+  [
+   "gap",
+   "Ich ___ um neun Uhr schlafen, denn ich war müde. (gehen)",
+   "ging"
+  ],
+  [
+   "choice",
+   [
+    "fragen",
+    "lesen",
+    "fahren"
+   ],
+   "fahren"
+  ],
+  [
+   "choice",
+   [
+    "Sie hat in Rom gelebt.",
+    "Sie ist in Rom gelebt.",
+    "Sie lebt in Rom."
+   ],
+   "Sie hat in Rom gelebt."
+  ],
+  [
+   "rewrite",
+   "Ich habe oft Fieber. → Als Kind …",
+   "Als Kind hatte ich oft Fieber."
+  ],
+  [
+   "rewrite",
+   "Es gibt hier einen Zoo. → Früher …",
+   "Früher gab es hier einen Zoo."
+  ],
+  [
+   "rewrite",
+   "Meine Eltern sind streng. → Damals …",
+   "Damals waren meine Eltern streng."
+  ],
+  [
+   "order",
+   "In meiner Klasse gab es keine Mädchen"
+  ],
+  [
+   "order",
+   "Mit vier Jahren war ich im Kindergarten"
+  ],
+  [
+   "hear",
+   "In Kunst hatte ich eine Eins, in Chemie eine Drei und in Latein leider eine Fünf.",
+   [
+    "Kunst",
+    "Chemie",
+    "Latein"
+   ],
+   "Latein"
+  ],
+  [
+   "hear",
+   "Wir waren vier Kinder zu Hause, drei Mädchen und ein Junge.",
+   [
+    "vier",
+    "drei",
+    "fünf"
+   ],
+   "vier"
+  ],
+  [
+   "gap",
+   "Im ___ stehen die Noten von allen Fächern.",
+   "Zeugnis"
+  ],
+  [
+   "choice",
+   [
+    "Mein Papa ist gestern lange gearbeitet.",
+    "Mein Papa hat gestern lange gearbeitet.",
+    "Mein Papa hatte gestern lange arbeiten."
+   ],
+   "Mein Papa hat gestern lange gearbeitet."
+  ],
+  [
+   "gap",
+   "Als Kind ___ ich oft vom Fahrrad gefallen.",
+   "bin"
+  ],
+  [
+   "gap",
+   "Früher habe ich viele Bücher ___ . (lesen)",
+   "gelesen"
+  ],
+  [
+   "gap",
+   "Ich war oft bei ___ Tante. (mein)",
+   "meiner"
+  ],
+  [
+   "speak",
+   "Als Kind war ich oft im Zoo."
+  ],
+  [
+   "speak",
+   "Früher gab es kein Internet."
+  ]
+ ]
+}
