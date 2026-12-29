@@ -1,0 +1,705 @@
+{
+ "title": "Halo dan sampai jumpa — Hallo und auf Wiedersehen",
+ "intro": "Ungkapan-ungkapan ini Anda pakai setiap hari: kepada tetangga di tangga, di toko, di tempat kerja, di telepon. Ungkapannya pendek dan tetap, jadi bisa dihafalkan sebagai satu kesatuan. Pertanyaan pentingnya selalu: orang ini dipanggil **du** atau **Sie**? Di akhir pelajaran Anda bisa memulai dan mengakhiri percakapan dengan sopan.",
+ "goals": [
+  "memberi salam pada jam berapa pun",
+  "memilih antara **du** dan **Sie**",
+  "bertanya kabar seseorang dan menjawabnya",
+  "berterima kasih, meminta maaf, dan menanggapinya",
+  "memperkenalkan orang lain dan berpamitan, juga di telepon"
+ ],
+ "dialogue": {
+  "scene": "Amina bertemu rekan kerjanya, Jonas, di halte bus. Lalu datang Bu Berger, guru bahasa Jerman Amina. Dengarkan: bagaimana Amina dan Jonas saling berbicara, dan bagaimana mereka berbicara kepada Bu Berger?",
+  "lines": [
+   "Halo, Amina! Apa kabar?",
+   "Baik sekali, terima kasih. Kamu sendiri?",
+   "Lumayan. Saya capek.",
+   "Oh, itu Bu Berger. Bu Berger, ini Jonas Weber, seorang rekan kerja.",
+   "Selamat siang, Bu Berger. Senang berkenalan dengan Anda!",
+   "Selamat siang, Pak Weber! Apa kabar Anda?",
+   "Baik, terima kasih. Anda sendiri?",
+   "Baik juga, terima kasih. Ah, busnya! Sampai jumpa!",
+   "Sampai jumpa, Bu Berger! Semoga hari Anda menyenangkan!",
+   "Dah, Amina! Sampai besok!"
+  ],
+  "checks": [
+   [
+    "Apa yang Jonas ceritakan tentang dirinya kepada Amina, rekan kerjanya?",
+    "Ia menjawab: „Es geht. **Ich bin müde.**“ Ia capek.",
+    "Ini jawaban Amina.",
+    "Bu Berger mengatakan ini saat melihat bus."
+   ],
+   [
+    "Bu Berger menanyakan kabar Jonas. Bagaimana Jonas bertanya balik?",
+    "Jonas memakai bentuk sopan kepada Bu Berger: „Und **Ihnen**?“",
+    "Amina mengatakan ini kepada Jonas. Mereka saling memakai du.",
+    "Begitulah Jonas bertanya kepada Amina di awal."
+   ],
+   [
+    "Bagaimana Jonas berpamitan kepada Amina?",
+    "**Bis morgen** artinya: Sampai besok.",
+    "Amina dan Bu Berger memakai bentuk sopan ini.",
+    "Amina mengatakan ini kepada Bu Berger."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Salam sepanjang hari",
+   "text": "Salam bergantung pada waktu. Jam di tabel hanya patokan. Ada orang yang mengatakan **Guten Morgen** sampai jam sebelas, ada yang sudah berganti ke **Guten Tag** jam sembilan.\n\n**Hallo** bisa dipakai sepanjang hari. Kesannya ramah dan tidak terlalu resmi. Di banyak toko Anda juga mendengarnya.\n\nHati-hati dengan **Gute Nacht**. Itu bukan salam pertemuan. Anda mengatakannya kalau seseorang mau tidur. Kalau bertemu orang jam sembilan malam, katakan Guten Abend.\n\nBentuknya **Guten** Morgen, **Guten** Tag, **Guten** Abend, tetapi **Gute** Nacht. Alasannya artikel: der Morgen, der Tag, der Abend, tetapi die Nacht. Tata bahasa ini akan Anda pelajari nanti. Sekarang hafalkan keempat salam itu sebagai ungkapan tetap.\n\nDi Jerman, orang juga menyapa orang yang tidak dikenal di ruangan kecil, misalnya di ruang tunggu atau di lift. Cukup Hallo atau Guten Tag yang pendek.",
+   "note": "„Selamat malam“ bisa berarti salam atau pamit tidur. Dalam bahasa Jerman keduanya berbeda: **Guten Abend** saat bertemu, **Gute Nacht** hanya saat mau tidur.",
+   "head": [
+    "salam",
+    "kapan"
+   ],
+   "tableCells": [
+    [
+     "(Selamat pagi!)",
+     "(Selamat siang! Halo!)",
+     "(Selamat malam!)",
+     "(Selamat tidur!)",
+     "(Halo!)"
+    ],
+    [
+     "",
+     "",
+     "",
+     "sebelum seseorang tidur",
+     ""
+    ]
+   ],
+   "examples": [
+    "Selamat pagi, Bu Berger!",
+    "Selamat siang, saya Oleh Koval.",
+    "Selamat malam, Pak Keller!",
+    "Selamat tidur, Sofia!"
+   ],
+   "checks": [
+    [
+     "Anda masuk ke restoran jam 8 malam. Apa yang Anda katakan?",
+     "Mulai kira-kira jam 18 Anda mengatakan **Guten Abend**.",
+     "Ini hanya dikatakan kalau seseorang mau tidur.",
+     "Ini untuk pagi hari."
+    ],
+    [
+     "Jam 14 di sebuah kantor. Salam mana yang cocok?",
+     "Dari kira-kira jam 10 sampai 18: **Guten Tag**.",
+     "Masih terlalu awal. Malam mulai kira-kira jam 18.",
+     "Sudah terlambat. Pagi sudah lewat."
+    ]
+   ]
+  },
+  {
+   "title": "du atau Sie?",
+   "text": "Bahasa Jerman punya dua kata untuk orang yang Anda ajak bicara.\n\n**du**: satu orang dari keluarga Anda, teman, anak, dan sering juga orang di kelas atau tim Anda.\n\n**Sie**: orang dewasa yang tidak Anda kenal, di kantor, di dokter, di kebanyakan toko, dengan pemilik rumah sewaan Anda. **Sie** dengan arti ini selalu memakai huruf kapital, begitu juga **Ihnen**. Dipakai untuk satu orang dan untuk beberapa orang.\n\nKalau ragu terhadap orang dewasa, pakai Sie. Itu pilihan yang sopan. Biasanya orang yang lebih tua atau atasan yang menawarkan du: „**Sagen wir du?**“\n\nDengan Sie, Anda memakai **Herr** atau **Frau** + nama keluarga: Herr Weber, Frau Nair. Jangan taruh nama depan setelahnya. **Frau** dipakai untuk setiap perempuan dewasa, menikah atau belum. Kata Fräulein tidak dipakai lagi.\n\nDalam pidato atau pengumuman Anda mendengar **Meine Damen und Herren**. Kalau berbicara kepada satu perempuan, katakan Frau + nama keluarga, bukan Dame.",
+   "note": "Du mirip „kamu“, Sie mirip „Anda“. Hati-hati: setelah „Pak“ atau „Bu“ kita sering memakai nama depan, tetapi setelah **Herr** dan **Frau** harus nama keluarga.",
+   "head": [
+    "du",
+    "Sie"
+   ],
+   "examples": [
+    "Apakah Anda Bu Nair?",
+    "Apakah kamu Sofia?",
+    "Kita pakai du saja? Saya Jonas.",
+    "Hadirin sekalian, selamat malam!"
+   ],
+   "checks": [
+    [
+     "Pemilik rumah sewaan Anda bernama Peter Keller. Bagaimana Anda menyapanya?",
+     "**Herr** + nama keluarga.",
+     "Setelah Herr Anda perlu nama keluarga, bukan nama depan.",
+     "Nama keluarga saja terdengar kasar. Taruh **Herr** di depannya."
+    ],
+    [
+     "Tetangga baru, kira-kira berumur 60 tahun, berdiri di depan pintu Anda. Bagaimana Anda menanyakan namanya?",
+     "Anda tidak mengenalnya dan ia orang dewasa: **Sie**.",
+     "Ini untuk anak-anak dan teman.",
+     "Dengan huruf kecil, **sie** berarti mereka: Siapa nama mereka?"
+    ]
+   ]
+  },
+  {
+   "title": "Apa kabar? Wie geht es Ihnen? Wie geht's?",
+   "text": "Kepada orang yang Anda panggil **Sie**, Anda berkata: **Wie geht es Ihnen?** Kepada teman: **Wie geht es dir?** atau lebih pendek, **Wie geht's?**\n\nJawabannya pendek: Danke, gut. Lalu Anda bertanya balik:\n\n• setelah Sie: **Und Ihnen?**\n• setelah du: **Und dir?**\n\n**Ihnen** dan **dir** artinya „kepada Anda“ dan „kepadamu“. Pertanyaan Jermannya sebenarnya: Bagaimana keadaannya bagi Anda? Karena itu jawaban lengkapnya **Mir geht es gut**: Bagi saya keadaannya baik. Jangan katakan „Ich bin gut“. Itu artinya Anda pandai dalam sesuatu.\n\nDengan **Ich bin …** Anda bisa mengatakan perasaan Anda: müde (capek), glücklich (bahagia), zufrieden (puas).\n\nOrang menanyakan ini kalau sudah sedikit saling kenal. Teman sering menjawab dengan jujur. Di tempat kerja, **Danke, gut** yang pendek itu biasa.",
+   "note": "„Saya baik“ jangan diterjemahkan kata demi kata menjadi „Ich bin gut“. Katakan **Mir geht es gut** atau cukup **Gut, danke**.",
+   "head": [
+    "perasaan Anda",
+    "jawaban"
+   ],
+   "tableCells": [
+    [
+     "sangat baik",
+     "baik",
+     "tidak buruk, tetapi tidak baik juga",
+     "buruk, misalnya Anda sakit atau cemas"
+    ],
+    [
+     "(Baik sekali, terima kasih!)",
+     "(Baik, terima kasih.)",
+     "(Lumayan.)",
+     "(Kurang baik.)"
+    ]
+   ],
+   "examples": [
+    "Saya baik-baik saja. Anda sendiri?",
+    "Lumayan, terima kasih. Kamu sendiri?",
+    "Saya sangat capek.",
+    "Apakah Anda puas?"
+   ],
+   "checks": [
+    [
+     "Atasan Anda bertanya: Wie geht es Ihnen? Apa jawaban Anda?",
+     "Atasan Anda memakai Sie, jadi Anda bertanya balik dengan **Ihnen**.",
+     "**dir** untuk teman. Atasan Anda memanggil Anda Sie.",
+     "Pertanyaannya **Wie geht es Ihnen?**, jadi Anda bertanya balik dengan Ihnen."
+    ],
+    [
+     "Keadaan Anda tidak baik, tetapi juga tidak buruk. Apa yang Anda katakan?",
+     "**Es geht** artinya lumayan.",
+     "Ini artinya sangat baik.",
+     "Ini artinya: Saya pergi (berjalan kaki)."
+    ]
+   ]
+  },
+  {
+   "title": "Berpamitan, juga di telepon",
+   "text": "**Auf Wiedersehen** sopan dan cocok di mana saja kalau Anda melihat orangnya. Di dalamnya ada **wieder** (lagi) dan **sehen** (melihat).\n\nDi telepon orang tidak saling melihat, hanya saling mendengar. Karena itu Anda mengatakan **Auf Wiederhören**. Dalam percakapan pribadi orang cukup mengatakan Tschüss.\n\n**Tschüss** terdengar ramah. Sekarang kata ini juga bisa dipakai di toko dan dengan tetangga yang Anda panggil Sie.\n\nDengan **Bis …** Anda mengatakan kapan akan bertemu lagi: Bis bald (segera), Bis morgen (besok).\n\nSering sekali diikuti harapan baik: **Schönen Tag noch!** Malam hari menjadi Schönen Abend noch! Jawabannya **Danke, gleichfalls!** Artinya: Anda juga. Anda bisa juga mengatakan Danke, Ihnen auch! atau kepada teman, Danke, dir auch!",
+   "head": [
+    "ungkapan",
+    "kapan"
+   ],
+   "tableCells": [
+    [
+     "(Sampai jumpa!)",
+     "(Sampai jumpa! di telepon)",
+     "(Dah!)",
+     "(Sampai ketemu lagi!)",
+     "(Semoga harimu menyenangkan!)",
+     "(Terima kasih, Anda juga!)"
+    ],
+    [
+     "sopan, Anda melihat orangnya",
+     "sopan, di telepon",
+     "ramah",
+     "sebentar lagi akan bertemu lagi",
+     "harapan baik saat berpisah",
+     "jawaban untuk harapan baik"
+    ]
+   ],
+   "examples": [
+    "Sampai jumpa, Pak Keller!",
+    "Dah, Priya! Sampai besok!",
+    "Terima kasih banyak, sampai jumpa! (di telepon)",
+    "Selamat menikmati malam Anda! – Terima kasih, Anda juga!"
+   ],
+   "checks": [
+    [
+     "Anda sudah membuat janji temu di telepon. Bagaimana Anda mengakhiri panggilan?",
+     "Di telepon orang saling mendengar: **hören**.",
+     "Di sini ada **sehen** (melihat). Di telepon Anda tidak melihat orangnya.",
+     "Ini salam untuk memulai."
+    ],
+    [
+     "Pelayan toko berkata: Schönen Tag noch! Apa jawaban Anda?",
+     "Anda berterima kasih dan mengharapkan hal yang sama untuknya.",
+     "Ini jawaban untuk **Danke**.",
+     "Ini jawaban untuk **Wie geht's?**"
+    ]
+   ]
+  },
+  {
+   "title": "danke dan bitte",
+   "text": "Anda bisa berterima kasih dalam tiga ukuran: **Danke!**, **Danke schön!**, dan **Vielen Dank!** Yang terakhir sedikit lebih kuat. Ada juga kata kerjanya: **Ich danke Ihnen.**\n\nDalam bahasa Jerman orang biasanya menanggapi ucapan terima kasih. **Bitte!** atau **Bitte schön!** selalu tepat. **Gern geschehen!** artinya Anda senang bisa membantu.\n\n**bitte** punya empat tugas:\n\n1. tolong: Einen Tee, bitte! (Tolong, satu teh!)\n2. jawaban untuk danke: Danke! – Bitte!\n3. ini silakan, saat Anda memberikan sesuatu: Bitte schön, das Brot! (Ini rotinya, silakan!)\n4. sebagai pertanyaan, **Wie bitte?**: Anda tidak mendengar atau tidak mengerti sesuatu.\n\nKalau ada yang menawarkan sesuatu, jawablah dengan jelas. **Ja, bitte** artinya ya. **Nein, danke** artinya tidak. Kalau Anda hanya mengatakan Danke sambil sedikit menggelengkan kepala, orang mengerti tidak.",
+   "head": [
+    "A berkata",
+    "B berkata"
+   ],
+   "tableCells": [
+    [
+     "(Makasih!)",
+     "(Terima kasih!)",
+     "(Terima kasih banyak!)",
+     "(Mau teh?)"
+    ],
+    [
+     "(Sama-sama!)",
+     "(Sama-sama!)",
+     "(Dengan senang hati!)",
+     "(Ya, boleh. / Tidak, terima kasih.)"
+    ]
+   ],
+   "examples": [
+    "Terima kasih banyak, Bu Nair!",
+    "Saya berterima kasih kepada Anda.",
+    "Ini airnya, silakan!",
+    "Maaf, apa? Tolong sekali lagi."
+   ],
+   "checks": [
+    [
+     "Anda menahan pintu agar tetap terbuka. Seorang perempuan berkata: Vielen Dank! Apa yang Anda katakan?",
+     "Ini jawaban ramah untuk ucapan terima kasih.",
+     "Ini jawaban untuk **Wie geht es Ihnen?**",
+     "Ini artinya Anda mau sesuatu yang ditawarkan kepada Anda."
+    ],
+    [
+     "Seseorang menawarkan kopi, tetapi Anda tidak mau. Apa yang Anda katakan?",
+     "Jelas dan sopan.",
+     "Ini artinya ya.",
+     "Ini dikatakan saat Anda memberikan sesuatu kepada seseorang."
+    ]
+   ]
+  },
+  {
+   "title": "Maaf: Entschuldigung, Es tut mir leid, leider",
+   "text": "**Entschuldigung!** punya dua kegunaan:\n\n• Anda ingin berbicara dengan seseorang: Entschuldigung, sind Sie Frau Berger? (Permisi, apakah Anda Bu Berger?)\n• Anda membuat kesalahan kecil, misalnya menginjak kaki orang.\n\nBentuk yang lebih panjang dan sangat sopan adalah **Entschuldigen Sie bitte!**\n\n**Es tut mir leid** lebih kuat. Anda menyesal atas sesuatu: Anda terlambat, atau tidak bisa membantu. Dalam percakapan sehari-hari **Es** sering dihilangkan: Tut mir leid!\n\n**leider** artinya sayangnya. Dipakai untuk kabar buruk: Der Bus ist leider nicht hier. (Sayangnya busnya tidak ada di sini.) Kata ini membuat „tidak“ terdengar lebih halus.\n\nKalau seseorang meminta maaf kepada Anda, jawablah **Kein Problem!** atau **Macht nichts!** Keduanya berarti semuanya baik-baik saja.",
+   "head": [
+    "ungkapan",
+    "keadaan"
+   ],
+   "tableCells": [
+    [
+     "(Permisi, …?)",
+     "(Maaf!)",
+     "(Saya minta maaf.)",
+     "(Maaf, apa?)"
+    ],
+    [
+     "Anda ingin bertanya sesuatu",
+     "kesalahan kecil",
+     "Anda menyesali sesuatu",
+     "Anda tidak mendengar sesuatu"
+    ]
+   ],
+   "examples": [
+    "Permisi, apakah ini bus ke Köln?",
+    "Oh, maaf! – Tidak apa-apa!",
+    "Maaf, saya tidak mengerti.",
+    "Sayangnya Bu Berger tidak ada di sini."
+   ],
+   "checks": [
+    [
+     "Anda ingin bertanya sesuatu kepada orang asing di jalan. Bagaimana Anda memulai?",
+     "Dengan kata ini Anda meminta perhatian dengan sopan.",
+     "Dengan ini Anda mengatakan bahwa Anda menyesali sesuatu.",
+     "Ini jawaban untuk ucapan terima kasih."
+    ],
+    [
+     "Seseorang berkata: Entschuldigung! Hanya hal kecil. Apa jawaban Anda?",
+     "Artinya: Tidak apa-apa.",
+     "Orang tidak berterima kasih atas kesalahan.",
+     "Ini artinya Anda tidak mendengar orang itu."
+    ]
+   ]
+  },
+  {
+   "title": "Memperkenalkan seseorang: Das ist …",
+   "text": "Anda memperkenalkan seseorang dengan **Das ist …** Kata **das** tetap dipakai untuk laki-laki maupun perempuan: Das ist Herr Weber. Das ist Frau Nair.\n\nOrang yang lain berkata **Freut mich!** (Senang berkenalan!) atau cukup Guten Tag.\n\nOrang yang sangat sopan mulai dengan **Darf ich vorstellen?** (Boleh saya perkenalkan?). Kalau memperkenalkan diri sendiri, cukup sebut nama Anda: Guten Tag, ich bin Priya Nair. Bentuk yang sangat sopan: Darf ich mich vorstellen?\n\nKatakan siapa orang itu:\n\n• **ein Freund**, **eine Freundin**: seorang teman. Orang yang Anda kenal dekat.\n• **ein Bekannter**, **eine Bekannte**: orang yang Anda kenal, tetapi tidak dekat. Banyak orang di Jerman memakai kata Freund hanya untuk orang yang benar-benar dekat.\n\nHati-hati dengan **mein Freund** dan **meine Freundin** (teman saya): sering sekali artinya pasangan atau pacar. Untuk teman biasa katakan **ein Freund** atau **eine Freundin**.\n\nKepada tamu atau orang baru di tim, Anda berkata **Willkommen!** atau Herzlich willkommen!\n\nOrang sering berjabat tangan saat pertama kali bertemu di kantor. Kalau seseorang tidak mau, anggukan yang ramah sudah cukup.",
+   "head": [
+    "ungkapan",
+    "arti"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Ini Bu Nair.",
+     "Ini Jonas, seorang teman.",
+     "Boleh saya perkenalkan? Ini Pak Keller.",
+     "Senang berkenalan!",
+     "Selamat datang!"
+    ]
+   ],
+   "examples": [
+    "Ini Diego. Ia juga belajar bahasa Jerman.",
+    "Ini Iryna, seorang kenalan.",
+    "Selamat datang di kursus!"
+   ],
+   "checks": [
+    [
+     "Anda memperkenalkan Bu Nair kepada rekan kerja. Apa yang Anda katakan?",
+     "**Das ist** dipakai untuk siapa pun.",
+     "Perkenalkan orang dengan **Das ist**, juga untuk perempuan.",
+     "Ini artinya: Kamu Bu Nair. Anda bukan sedang berbicara kepadanya."
+    ],
+    [
+     "Seseorang memperkenalkan rekan kerja baru kepada Anda. Bagaimana Anda menanggapi?",
+     "Anda senang berkenalan dengan orang itu.",
+     "Ini jawaban untuk permintaan maaf.",
+     "Ini dikatakan saat Anda pergi."
+    ]
+   ]
+  },
+  {
+   "title": "Di meja makan, di tempat kerja, di daerah lain",
+   "text": "Beberapa ungkapan hanya untuk satu keadaan.\n\n**Guten Appetit!** Semua orang di meja mengatakannya sebelum makan. Jawabannya: Danke, gleichfalls! atau cukup Guten Appetit!\n\n**Mahlzeit!** Ungkapan ini terdengar di tempat kerja sekitar tengah hari, saat orang berpapasan menuju makan siang. Di situ ungkapan ini adalah salam. Jawabannya Mahlzeit! juga.\n\nDi akhir pesan orang menulis **Viele Grüße** atau, kepada teman, **Liebe Grüße**. Nama Anda ditulis di baris berikutnya, dan tidak ada koma setelah Grüße. Kata bendanya **der Gruß** (salam).\n\nDi beberapa daerah salamnya berbeda. Kata-kata ini cukup Anda mengerti saja, Guten Tag benar di mana pun:\n\n• **Moin!** di utara, kapan saja sepanjang hari\n• **Grüß Gott!** di selatan dan di Austria\n• **Servus!** di selatan dan di Austria, untuk halo dan untuk pamit di antara teman\n• **Grüezi!** di Swiss",
+   "head": [
+    "ungkapan",
+    "di mana"
+   ],
+   "tableCells": [
+    [
+     "(Selamat makan!)",
+     "(salam saat makan siang)",
+     "(Salam hangat)",
+     "(Halo!)",
+     "(Halo!)",
+     "(Halo!)"
+    ],
+    [
+     "di meja, sebelum makan",
+     "di tempat kerja, sekitar tengah hari",
+     "di akhir pesan",
+     "(utara)",
+     "(selatan dan Austria)",
+     "(Swiss)"
+    ]
+   ],
+   "examples": [
+    "Selamat makan! – Terima kasih, Anda juga!",
+    "Halo, Pak Weber! (saat makan siang)",
+    "Salam hangat dari Köln! (di akhir pesan)"
+   ],
+   "checks": [
+    [
+     "Makanan sudah di meja, dan semua siap makan. Apa yang Anda katakan?",
+     "Ini dikatakan sebelum mulai makan.",
+     "Ini jawaban untuk ucapan terima kasih.",
+     "Ini dikatakan saat tamu datang."
+    ],
+    [
+     "Di Hamburg seorang tetangga berkata **Moin!** kepada Anda pada sore hari. Apa artinya?",
+     "**Moin** adalah salam di utara untuk sepanjang hari.",
+     "Bunyinya mirip, tetapi orang mengatakannya juga pada sore dan malam hari.",
+     "Ini salam saat bertemu, bukan pamit."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Oleh menulis pesan kepada gurunya. **Ich komme zu spät** artinya: Saya akan terlambat. Bacalah dan jawab.",
+   "checks": [
+    [
+     "Mengapa Oleh menulis?",
+     "Ia menulis: „Der Bus ist noch nicht hier.“",
+     "Ia tidak menulis apa-apa tentang rasa capek.",
+     "Ia tidak menulis apa-apa tentang bagaimana kursusnya."
+    ],
+    [
+     "Jam berapa kira-kira saat ia menulis?",
+     "Ia menyapa gurunya dengan **Guten Morgen**.",
+     "Pada siang hari ia akan menulis **Guten Tag**.",
+     "Jam sembilan malam ia akan menulis **Guten Abend**."
+    ],
+    [
+     "Kata mana yang menunjukkan bahwa ia menyesal?",
+     "Dengan ungkapan ini Anda mengatakan bahwa Anda menyesal.",
+     "Ini artinya: Sampai ketemu lagi.",
+     "Ini kata-kata terakhir dalam sebuah pesan."
+    ]
+   ]
+  },
+  {
+   "task": "Anda melihat papan ini. **Heute** artinya hari ini, **Salat** artinya salad, **im** artinya di.",
+   "checks": [
+    [
+     "Di mana papan itu?",
+     "Ada makanan, dan tertulis **Guten Appetit**.",
+     "Di bus tidak ada yang menyajikan ikan dan salad.",
+     "Di kamar di rumah atau di hotel tidak ada papan berisi makanan hari ini."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Kata bendanya die Nacht, jadi yang benar **Gute**. Guten dipakai dengan Morgen, Tag, dan Abend.",
+  "Setelah Herr dan Frau Anda memakai **nama keluarga**.",
+  "Pertanyaan ini perlu **Ihnen** (bagi Anda).",
+  "„Ich bin gut“ artinya Anda pandai dalam sesuatu.",
+  "Anda bertanya balik dengan kata dari pertanyaannya: Wie geht es **dir**?",
+  "**am Telefon** artinya di telepon. Di sana Anda mendengar orangnya, tidak melihatnya: **hören**.",
+  "Jawaban untuk ucapan terima kasih adalah **Bitte!** atau Gern geschehen!"
+ ],
+ "cloze": {
+  "task": "Jam 19. Priya dan suaminya Arjun bertemu pemilik rumah sewaan mereka di tangga. **Und selbst?** adalah cara pendek dan ramah untuk bertanya balik: Anda sendiri? Pilih kata yang tepat untuk setiap bagian kosong.",
+  "why": [
+   "Jam 19. **Nacht** hanya untuk waktu tidur.",
+   "**Herr** + nama keluarga untuk laki-laki.",
+   "Mereka saling memanggil Herr dan Frau, jadi dipakai Sie: Wie geht es **Ihnen**?",
+   "Jawaban pendeknya **Danke, gut**.",
+   "Anda memperkenalkan orang dengan **Das ist**.",
+   "Ungkapan tetapnya **Freut mich!**",
+   "**Bis bald!** artinya: Sampai ketemu lagi!"
+  ]
+ },
+ "produce": {
+  "startsTask": "Seseorang mengatakan kalimat-kalimat ini kepada Anda. Jawablah dengan suara keras. Lalu lihat contoh jawabannya.",
+  "startsText": [
+   "Baik, terima kasih. Anda sendiri?",
+   "Dengan senang hati!",
+   "Tidak apa-apa!",
+   "Selamat siang, Bu Berger. Senang berkenalan!",
+   "Terima kasih, Anda juga!"
+  ],
+  "task": "Tulis pesan pendek kepada teman dari kursus Anda (10 sampai 25 kata).",
+  "points": [
+   "Sapa teman Anda.",
+   "Tanyakan kabarnya.",
+   "Katakan kabar Anda.",
+   "Berpamitanlah dengan Bis … dan tulis nama Anda."
+  ],
+  "check": [
+   "Saya memakai **dir**, bukan Ihnen, karena ia teman.",
+   "Kalimat diawali huruf kapital.",
+   "Ada tanda tanya setelah pertanyaan.",
+   "Ada salam di awal dan pamit di akhir."
+  ]
+ },
+ "words": [
+  [
+   "halo",
+   "Halo, Diego!"
+  ],
+  [
+   "dah",
+   "Dah, sampai ketemu lagi!"
+  ],
+  [
+   "selamat pagi",
+   "Selamat pagi, Pak Weber!"
+  ],
+  [
+   "selamat siang, halo",
+   "Selamat siang, Bu Nair!"
+  ],
+  [
+   "selamat malam (saat bertemu)",
+   "Selamat malam dan selamat datang!"
+  ],
+  [
+   "selamat tidur",
+   "Selamat tidur, sampai besok!"
+  ],
+  [
+   "bertemu lagi; Auf Wiedersehen! = Sampai jumpa!",
+   "Sampai jumpa, Bu Nair!"
+  ],
+  [
+   "mendengar lagi; Auf Wiederhören! = Sampai jumpa! (telepon)",
+   "Terima kasih dan sampai jumpa!"
+  ],
+  [
+   "sampai ketemu lagi",
+   "Sampai ketemu lagi, Priya!"
+  ],
+  [
+   "Tuan, Pak; pria",
+   "Di mana Pak Weber?"
+  ],
+  [
+   "perempuan; Ibu, Nyonya",
+   "Perempuan itu bernama Iryna."
+  ],
+  [
+   "nyonya, wanita",
+   "Wanita itu berasal dari Köln."
+  ],
+  [
+   "terima kasih",
+   "Tidak, terima kasih."
+  ],
+  [
+   "berterima kasih",
+   "Kami berterima kasih kepada Anda."
+  ],
+  [
+   "ucapan terima kasih",
+   "Terima kasih banyak, Amina!"
+  ],
+  [
+   "tolong; sama-sama; ini silakan",
+   "Tolong, rotinya!"
+  ],
+  [
+   "memaafkan",
+   "Permisi, maaf!"
+  ],
+  [
+   "permintaan maaf; permisi, maaf",
+   "Permisi, siapa nama Anda?"
+  ],
+  [
+   "diterima dengan senang, selamat datang",
+   "Selamat datang, Pak Koval!"
+  ],
+  [
+   "selera makan; Guten Appetit! = Selamat makan!",
+   "Selamat makan, Sofia!"
+  ],
+  [
+   "sangat",
+   "Buku itu sangat bagus."
+  ],
+  [
+   "capek",
+   "Apakah kamu capek?"
+  ],
+  [
+   "bahagia",
+   "Kami sangat bahagia."
+  ],
+  [
+   "puas",
+   "Pak Keller puas."
+  ],
+  [
+   "sayangnya",
+   "Sayangnya itu salah."
+  ],
+  [
+   "teman (laki-laki); die Freundin = teman (perempuan)",
+   "Diego seorang teman."
+  ],
+  [
+   "kenalan",
+   "Pak Lang seorang kenalan."
+  ],
+  [
+   "terkenal",
+   "Hotel itu terkenal."
+  ],
+  [
+   "memperkenalkan (diri)",
+   "Boleh saya memperkenalkan diri? Saya Priya Nair."
+  ],
+  [
+   "salam",
+   "Salam hangat dan sampai ketemu lagi!"
+  ],
+  [
+   "lumayan, biasa saja",
+   "Lumayan, terima kasih."
+  ]
+ ],
+ "practice": [
+  [
+   "Pasangkan salam dengan waktunya.",
+   "Sebelum tidur: Gute Nacht. Yang lain mengikuti waktu."
+  ],
+  [
+   "Dengarkan. Apa yang Anda dengar?",
+   "Anda mendengar **Guten Abend**: Selamat malam."
+  ],
+  [
+   "Dengarkan. Apa yang Anda dengar?",
+   "Anda mendengar **Wiederhören**: orangnya sedang di telepon."
+  ],
+  [
+   "Seorang rekan kerja berkata: Danke schön! Apa jawaban Anda?",
+   "Jawaban untuk ucapan terima kasih adalah **Bitte schön!**"
+  ],
+  [
+   "Anda menginjak kaki seseorang di bus. Apa yang Anda katakan?",
+   "Untuk kesalahan kecil: **Entschuldigung!**"
+  ],
+  [
+   "Anda bertemu seorang gadis kecil di gedung tempat tinggal dan menanyakan namanya. Apa yang Anda katakan?",
+   "Kepada anak-anak Anda memakai **du**."
+  ],
+  [
+   "Anda tidak mendengar apa yang dikatakan dokter. Apa yang Anda katakan?",
+   "**Wie bitte?** meminta diulang."
+  ],
+  [
+   "Tulis kata yang hilang: dir atau Ihnen.",
+   "Anda mengatakan Herr Weber, jadi dipakai Sie: **Ihnen**."
+  ],
+  [
+   "Tulis kata yang hilang: dir atau Ihnen.",
+   "Anda memakai nama depan dan Hallo, jadi dipakai du: **dir**."
+  ],
+  [
+   "Tulis bentuk yang benar dari **gut**.",
+   "Kata bendanya die Nacht: **Gute** Nacht!"
+  ],
+  [
+   "Tulis kata yang hilang.",
+   "Ungkapan tetapnya Es **tut** mir leid."
+  ],
+  [
+   "Tulis kata benda yang sekeluarga dengan **danken**.",
+   "danken – der **Dank**: Vielen Dank!"
+  ],
+  [
+   "Dengarkan dan tulis kata yang hilang.",
+   "**leider** = sayangnya."
+  ],
+  [
+   "Dengarkan dan tulis kata yang hilang.",
+   "**Willkommen** memakai ll dan mm."
+  ],
+  [
+   "Dengarkan. Bagaimana kabar orang itu?",
+   "Anda mendengar **Nicht so gut**: kurang baik."
+  ],
+  [
+   "Pasangkan kalimat dengan tanggapannya.",
+   "Setiap ungkapan punya jawabannya sendiri. **gleichfalls** mengembalikan harapan baik."
+  ],
+  [
+   "Susun kata-katanya: Bagaimana kabar Anda hari ini?",
+   "Wie – geht – es – Ihnen – heute."
+  ],
+  [
+   "Susun kata-katanya: Permisi, apakah Anda Pak Weber?",
+   "Pertama **Entschuldigung**, lalu pertanyaan dengan kata kerja di depan."
+  ],
+  [
+   "Susun kata-katanya: Ini Priya, seorang teman perempuan dari Köln.",
+   "Anda memperkenalkan Priya dengan **Das ist**. Lalu Anda mengatakan siapa dia."
+  ],
+  [
+   "Katakan dengan sopan memakai **Sie**.",
+   "du heißt – **Sie heißen**."
+  ],
+  [
+   "Sekarang Anda berbicara kepada Frau Berger. Tulis kalimat sopannya.",
+   "Kepada Frau Berger Anda memakai Sie, jadi **dir** menjadi **Ihnen**."
+  ],
+  [
+   "Perkuat kalimatnya dengan **sehr**.",
+   "**sehr** ada sebelum müde."
+  ],
+  [
+   "Ucapkan: Baik sekali, terima kasih. Anda sendiri?",
+   ""
+  ],
+  [
+   "Ucapkan: Sampai jumpa! Semoga hari Anda menyenangkan!",
+   ""
+  ],
+  [
+   "Dengarkan ejaannya. Nama keluarga apa itu?",
+   "Anda mendengar K, O, V, A, L. V disebut Vau."
+  ],
+  [
+   "Dengarkan. Kata mana yang Anda dengar?",
+   "Anda mendengar embusan napas di awal dan e pendek: **Herr**."
+  ],
+  [
+   "Baris mana yang ditulis dengan benar?",
+   "Huruf kapital untuk kata pertama, untuk kata benda Tag dan Frau, serta untuk nama."
+  ],
+  [
+   "Tulis bentuk jamaknya.",
+   "der Freund, die **Freunde**."
+  ],
+  [
+   "Seseorang mengatakan **gleichfalls** dan Anda tidak mengenal kata itu. Apa yang Anda tanyakan?",
+   "Anda menanyakan artinya: **Was bedeutet …?**"
+  ],
+  [
+   "Ucapkan: Saya minta maaf. Bagaimana menulisnya?",
+   ""
+  ]
+ ]
+}
