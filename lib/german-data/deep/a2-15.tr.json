@@ -1,0 +1,604 @@
+{
+ "title": "Bana yardım edebilir misiniz, lütfen? Kibar olmak — Könnten Sie mir bitte helfen? Höflich sein",
+ "intro": "**Gib mir Wasser!** doğru bir Almanca cümledir, ama bunu duymak hiç kimsenin hoşuna gitmez. Üç küçük biçim cümlenizi nazik yapar: **könnte, würde, hätte**. Bu derste onları bütün kişilerle öğreneceksiniz, kibarca evet ve hayır demeyi öğreneceksiniz ve hepsini bir restoranda kullanacaksınız: yer ayırtmak, sipariş vermek, yemeğin içinde ne olduğunu sormak, şikâyet etmek ve ödemek.",
+ "goals": [
+  "kibarca rica etmek: **Könnten Sie mir bitte helfen?**",
+  "**Ich hätte gern …** ile sipariş vermek",
+  "ne yapmak istediğinizi söylemek: **Ich würde gern …**",
+  "kibarca evet ya da hayır demek ve bir neden söylemek",
+  "restoranda malzemeleri sormak, kibarca şikâyet etmek ve ödemek"
+ ],
+ "dialogue": {
+  "scene": "Priya ile Arjun bir restoranda. Priya et yemiyor, Arjun'un da fındık, ceviz gibi kuruyemişlere alerjisi var. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun; **hätte, könnte, würde** ve **wäre** kelimelerini arayın.",
+  "lines": [
+   "İyi akşamlar! Rezervasyonunuz var mı?",
+   "Evet, iki kişilik bir masa. Adım Nair.",
+   "Buraya, pencerenin yanına buyurun. Ne içmek istersiniz?",
+   "Ben bir maden suyu rica ediyorum.",
+   "Ben de bir meyve suyu rica ediyorum. Size bir şey sorabilir miyim? Çorbada et var mı?",
+   "Hayır, yalnızca fasulye, soğan ve domates var.",
+   "Çok güzel, o zaman çorbayı alıyorum. Onu daha az acı yapabilir misiniz, lütfen?",
+   "Elbette, memnuniyetle. Ya siz?",
+   "Ben makarnayı denemek isterdim. İçinde fındık, ceviz gibi bir şey var mı? Alerjim var.",
+   "Evet, maalesef. Ama makarnayı kuruyemişsiz pişirebiliriz.",
+   "Bu çok iyi olur. Çok teşekkür ederim!"
+  ],
+  "checks": [
+   [
+    "Priya çorbayı neden soruyor?",
+    "İçinde et olup olmadığını öğrenmek istiyor.",
+    "Çorbayı alıyor ve çorbada fasulye var.",
+    "Alerjisi olan kişi Priya değil, Arjun."
+   ],
+   [
+    "Priya çorbasını nasıl istiyor?",
+    "„Könnten Sie sie bitte nicht so scharf machen?“",
+    "İçinde soğan var ve bu onun için sorun değil.",
+    "Hiç kimse tuzdan söz etmiyor."
+   ],
+   [
+    "Garson Arjun'a ne öneriyor?",
+    "„Wir könnten die Nudeln ohne Nüsse kochen.“",
+    "Hiç kimse başka bir restorandan söz etmiyor.",
+    "Çorba Priya için ve içinde kuruyemiş yok."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Emirden kibar ricaya",
+   "text": "Birinin pencereyi kapatmasını istiyorsunuz. Almancada bunu dört şekilde söyleyebilirsiniz. Tablo çok doğrudan olandan çok kibar olana doğru gider.\n\nİlk satır yalnızca acil durumlar içindir ya da kızgın olduğunuzda kullanılır. **Mach bitte …** aile ve arkadaşlar için uygundur. **Kannst du …?** nazik ve normaldir. **Könntest du bitte …?** ya da **Könnten Sie bitte …?** kibardır. Bunu tanımadığınız kişilerle, patronunuzla, bir dairede ve büyük bir şey rica ederken kullanırsınız.\n\nDeğişiklik küçüktür: ka**nn**st yerine k**ö**nntest dersiniz. Anlam aynıdır. Yalnızca ton daha yumuşaktır.\n\n**bitte** her satırda işe yarar. Genellikle kişiden sonra durur: Könnten Sie **bitte** das Fenster zumachen? können ile olduğu gibi ikinci fiil sonda durur.\n\nSesiniz de önemlidir. Sorunun sonunda sesinizi biraz yükseltin.",
+   "head": [
+    "ne söylersiniz",
+    "kulağa nasıl gelir"
+   ],
+   "tableCells": [
+    null,
+    [
+     "çok doğrudan, bir emir",
+     "nazik, aile ve arkadaşlar için",
+     "normal ve nazik",
+     "kibar"
+    ]
+   ],
+   "examples": [
+    "Biraz daha yüksek sesle konuşabilir misiniz, lütfen?",
+    "Bana tuzu verebilir misin?",
+    "Işığı kapat, lütfen!"
+   ],
+   "checks": [
+    [
+     "Gişedeki kadını tanımıyorsunuz. Ne dersiniz?",
+     "Könnten Sie … bitte …? kibardır ve tanımadığınız biri için doğrudur.",
+     "Bu, du biçimidir. Ona Sie dersiniz.",
+     "sofort bunu öfkeli bir emre çevirir."
+    ],
+    [
+     "Üç cümle dinleyin. En kibarı hangisi?",
+     "Könntest du bitte …? en yumuşak biçimdir.",
+     "Tür zu! sert bir emirdir.",
+     "Mach bitte … naziktir, ama könntest'li bir sorudan daha doğrudandır."
+    ]
+   ]
+  },
+  {
+   "title": "ich könnte, du könntest: bütün kişiler",
+   "text": "**könnte**, können fiilinin geçmiş zamanı olan konnte'den gelir. Ekleri o dersten biliyorsunuz. Yeni olan yalnızca iki noktadır.\n\nNoktalar anlamı değiştirir:\n\n• Ich **konnte** nicht kommen. = Mümkün değildi (geçmiş).\n• **Könnten** Sie morgen kommen? = kibar bir soru (şimdi ya da sonra).\n\nBu yüzden **ö** derken acele etmeyin: dudaklar o'daki gibi yuvarlak, dil ise e'deki gibi önde durur. Tabloyu çalın ve tekrar edin.\n\nkönnte'yi bir fikir ya da öneri için de kullanırsınız: Wir **könnten** eine Pizza bestellen. Bu, wollen ile kurulan bir plandan daha yumuşaktır.\n\nCümle, können ile kurulan her cümle gibidir: könnte 2. konumda ya da soruda en başta durur, öteki fiil ise sonda.",
+   "note": "Almancadaki ö, Türkçedeki ö ile hemen hemen aynıdır: könnte, “gönül” kelimesindeki ö gibi. Ama Türkçede “-ebilir misiniz?” tek başına yeterince kibardır; Almancada kibarlığı ö gösterir: Können Sie …? normal, Könnten Sie …? daha kibardır.",
+   "head": [
+    "kişi",
+    "geçmiş",
+    "kibar"
+   ],
+   "examples": [
+    "Cumartesi günü bir salata getirebilir misiniz? (arkadaşlara)",
+    "Menüyü alabilir miyim, lütfen?",
+    "Bugün birlikte yemek yapabiliriz."
+   ],
+   "checks": [
+    [
+     "İki arkadaşınızdan yardım istiyorsunuz. Hangi biçim uygun?",
+     "İki arkadaşa ihr dersiniz: ihr könntet.",
+     "Könnten, wir ve Sie içindir.",
+     "Könntest tek bir arkadaş içindir: du."
+    ],
+    [
+     "Dinleyin. Konu dün mü, yoksa bu kibar bir soru mu?",
+     "ö duyuyorsunuz: Könnten Sie …? Şimdi bir şey rica ediyor.",
+     "Dün için o duyardınız: konnten. Burada ö duyuyorsunuz."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "bringen en sonda durur.",
+     "İkinci fiil sonda durmalıdır.",
+     "İkinci fiil sonda durmalıdır."
+    ]
+   ]
+  },
+  {
+   "title": "Ich hätte gern …: sipariş vermek",
+   "text": "**Ich hätte gern …** kalıbını restorandan zaten biliyorsunuz. hatte'den gelir; onu da yine iki nokta kibar yapar.\n\n**Bir nesne** istediğinizde kullanın: Ich **hätte gern** einen Salat. Bunu fırında, pazarda, mağazada ve telefonda söylersiniz: Ich hätte gern einen Termin. Ondan sonra belirtme hâli (Akkusativ) gelir. (das Kilo, **das Kilogramm** kelimesinin kısa biçimidir.)\n\nIch möchte'den daha yumuşak, Ich will'den ise çok daha yumuşaktır. **Ich will** einen Kaffee kulağa kaba gelir.\n\nGarson şöyle sorabilir: Was **hätten Sie gern**? Arkadaşlarla ise: Was **hättest du gern**?\n\nKarşınızdakinde belki olan bir şeyi de böyle sorabilirsiniz: **Hätten Sie** noch einen Tisch frei? **Hättest du** kurz Zeit?\n\nBir şey **yapmak** istiyorsanız başka bir kelime gerekir. O da sonraki adımda.",
+   "head": [
+    "kişi",
+    "geçmiş",
+    "kibar"
+   ],
+   "examples": [
+    "İki kilo portakal rica ediyorum.",
+    "Yarın öğleden önce vaktiniz olur mu?",
+    "Eşim (kadın) limonlu bir çay rica ediyor."
+   ],
+   "checks": [
+    [
+     "Bir kafede sipariş veriyorsunuz. Hangi cümle kibar ve doğru?",
+     "İki noktalı hätte, gern ve belirtme hâli.",
+     "Noktasız hatte geçmiş zamandır.",
+     "Sipariş için hätte gerekir, sofort da kulağa kaba gelir."
+    ],
+    [
+     "Hangi kelimeler uygun?",
+     "hätte gern belirtme hâli ister: einen.",
+     "Bu yalın hâldir, özne içindir.",
+     "Bu yönelme hâlidir. Belirtme hâli gerekir."
+    ]
+   ]
+  },
+  {
+   "title": "Ich würde gern …: ne yapmak istersiniz?",
+   "text": "**Bir eylem** için **würde** kullanırsınız, mastar da sonda durur: Ich **würde gern** am Fenster **sitzen**.\n\nYani iki kalıbınız var:\n\n• bir nesne: Ich **hätte gern** einen Tisch.\n• bir eylem: Ich **würde gern** einen Tisch **reservieren**.\n\nSie ya da du ile bu da kibar bir ricadır: **Würden Sie** bitte einen Moment **warten**? Anlamı Könnten Sie … warten? ile aynıdır.\n\nBazı fiillerin kendi biçimi vardır ve würde istemezler. Şimdi üçünü biliyorsunuz: haben – **hätte**, sein – **wäre**, können – **könnte**. Bu yüzden Ich hätte gern Zeit dersiniz.\n\nNoktaları yine dinleyin. u ile **wurde**, werden'in geçmiş zamanıdır: Er wurde Koch. ü ile **würde** kibar biçimdir.\n\nlieber ile bir seçim yaparsınız: Ich **würde lieber** draußen sitzen.",
+   "note": "Türkçede “isterdim” hem nesneyle hem fiille kullanılır: “Bir çay isterdim”, “Çay içmek isterdim”. Almancada bunları ayırırsınız: Ich hätte gern einen Tee. Ama: Ich würde gern einen Tee trinken.",
+   "head": [
+    "kişi",
+    "kibar"
+   ],
+   "examples": [
+    "Dört kişilik bir masa ayırtmak istiyorum.",
+    "Bana bu yemeği anlatır mısınız, lütfen?",
+    "Biz dışarıda yemeyi tercih ederdik."
+   ],
+   "checks": [
+    [
+     "Hangi kelimeler uygun?",
+     "bestellen bir eylemdir: würde gern + mastar.",
+     "hätte gern bir nesne ister, örneğin eine Pizza.",
+     "Bir istek için würde gern denir."
+    ],
+    [
+     "Hangi kelimeler uygun?",
+     "ein Eis bir nesnedir ve ikinci bir fiil yoktur: hätte gern.",
+     "würde sonda ikinci bir fiil ister.",
+     "wäre, sein'dan gelir. Çocuk bir dondurma istiyor."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "würdest önde, mastar geben sonda.",
+     "würdest'ten sonra mastar gerekir: geben.",
+     "geben sonda durmalıdır."
+    ]
+   ]
+  },
+  {
+   "title": "Das wäre nett: iki yardımcı daha",
+   "text": "**wäre**, sein'dan gelir: iki noktalı war ve bir e. A2'de ona birkaç kalıpta ihtiyacınız olur. Onları ezberleyin:\n\n• **Das wäre nett.** Biri yardım önerdiğinde ya da kendi ricanızdan sonra söylersiniz.\n• **Wäre es möglich, dass …?** Bu çok kibardır. dass'tan sonra fiil sonda durur: Wäre es möglich, dass wir am Fenster **sitzen**?\n• **Wie wäre es am Freitag?** Bir gün önerirsiniz.\n\n**dürfte**, dürfen'den gelir. **Dürfte ich …?** sorusu, Darf ich …? sorusunun çok kibar biçimidir: **Dürfte ich** Sie etwas fragen? Dürfte ich hier sitzen?\n\nEn kibar biçimi her zaman kullanmayın. Arkadaşlar arasında Kannst du …? tamamen yeterlidir. Tanımadığınız biriyle, telefonda ya da resmî bir e-postada daha uzun biçimler iyi bir izlenim bırakır.",
+   "head": [
+    "kalıp",
+    "ne zaman söylersiniz"
+   ],
+   "tableCells": [
+    null,
+    [
+     "biri yardım öneriyor",
+     "büyük ya da alışılmadık bir rica",
+     "bir zaman öneriyorsunuz",
+     "tanımadığınız birine soru sormadan önce"
+    ]
+   ],
+   "examples": [
+    "Bana yardım edebilir misin? Harika olur!",
+    "Daha sonra ödemem mümkün mü acaba?",
+    "Kısa bir telefon görüşmesi yapabilir miyim?"
+   ],
+   "checks": [
+    [
+     "Komşunuz diyor ki: „Ich könnte Ihr Paket abholen.“ Ne cevap verirsiniz?",
+     "Size şimdi yardım öneriyor. Çok iyi olacağını söylersiniz.",
+     "war geçmiş zamandır. O bunu henüz yapmadı.",
+     "wird, werden'in şimdiki zamanıdır. Kalıp bu değildir."
+    ],
+    [
+     "Trendesiniz ve tanımadığınız bir adamın yanına oturmak istiyorsunuz. Ne dersiniz?",
+     "Dürfte ich …? çok kibarca izin ister.",
+     "Orada oturmak zorunda olup olmadığını soruyorsunuz. Bu başka bir şeydir.",
+     "Bu kabadır."
+    ]
+   ]
+  },
+  {
+   "title": "Evet, elbette. Hayır, üzgünüm: kibarca cevap vermek",
+   "text": "Konuşma sınavının 3. bölümünde partnerinizle bir şey kararlaştırırsınız. Biri sorar ya da önerir, öteki cevap verir. Cevap da önemlidir.\n\n**Evet** kısadır: Ja, natürlich. / Gern. / Kein Problem. Tek başına **Gern** şu demektir: evet, seve seve yaparım.\n\n**Hayır** üç adım ister:\n\n1. **Tut mir leid** ya da **Leider**: üzgün olduğunuzu söylersiniz.\n2. **weil** ya da ikinci bir cümle: bir neden söylersiniz.\n3. Bir fikir: ne mümkün? Aber ich **könnte** morgen kommen.\n\nYalnızca Nein demek Almancada arkadaşlar arasında bile kulağa sert gelir. weil ile söylenen bir neden onu yumuşatır. Her şeyi anlatmak zorunda değilsiniz. Weil ich einen Termin habe yeter.\n\nBiri size yemek ikram ediyor ve siz istemiyor musunuz? **Nein danke, ich bin satt** (= tokum) ya da yalnızca Nein, vielen Dank deyin. Almancada tek başına danke çoğu zaman hayır demektir.",
+   "head": [
+    "rica",
+    "cevap"
+   ],
+   "examples": [
+    "Evet, seve seve! Hemen geliyorum.",
+    "Üzgünüm, bu mümkün değil, çünkü çalışmam gerekiyor.",
+    "Maalesef vaktim yok, ama yarın sana yardım edebilirim."
+   ],
+   "checks": [
+    [
+     "Bir iş arkadaşınız soruyor: „Könntest du am Sonntag für mich arbeiten?“ Yapamıyorsunuz. Hangi cevap kibar?",
+     "Üzgün olduğunuzu ve nedenini söylüyorsunuz.",
+     "Yalnızca hayır diyor. Ne bir neden ne de nazik bir kelime var.",
+     "Bu kabadır."
+    ],
+    [
+     "Bir arkadaşınız soruyor: „Möchtest du noch ein Stück Kuchen?“ Siz doydunuz. Ne dersiniz?",
+     "Teşekkür eder ve kısa bir neden söylersiniz.",
+     "O zaman bir dilim daha alırsınız.",
+     "Bu, pastayı yapan kişiyi kırar."
+    ]
+   ]
+  },
+  {
+   "title": "Restoranda: sormak, şikâyet etmek, ödemek",
+   "text": "**Yemeği sormak.** Yiyemediğiniz şeyi söyleyin: Ist da Fleisch **drin**? (drin = içinde.) Ich bin **allergisch gegen** Nüsse. gegen belirtme hâli ister. Az yemek istiyorsanız **eine kleine Portion** isteyin.\n\n**Şikâyet etmek.** Önce Entschuldigung, sonra sorun, sonra kibar bir rica: Entschuldigung, die Suppe ist kalt. **Könnten Sie** sie bitte warm machen?\n\n**Ödemek.** Wir würden gern zahlen ya da Zahlen, bitte! deyin. Garson sorar: Zusammen oder getrennt? Almanya'da arkadaşlar çoğu zaman ayrı ayrı öder.\n\n**Bahşiş, das Trinkgeld.** Zorunlu değildir, ama restoranda memnun kaldıysanız âdettir: yaklaşık yüzde beş ila on. Genellikle masaya bırakılmaz. Öderken toplam tutarı söylersiniz. Hesap 27,50 euroysa şöyle dersiniz: **30 Euro, bitte.** Ya da: **Stimmt so.** O zaman paranın üstü garsonda kalır.\n\nYemekten önce **Guten Appetit!** denir (afiyet olsun).",
+   "head": [
+    "müşteri",
+    "garson"
+   ],
+   "examples": [
+    "Kuruyemişlere alerjim var.",
+    "Affedersiniz, et maalesef soğuk.",
+    "Hesabı ödemek istiyoruz, lütfen."
+   ],
+   "checks": [
+    [
+     "Çorbanız fazla tuzlu. Bunu nasıl kibarca söylersiniz?",
+     "Entschuldigung ile başlıyor ve sorunu söylüyorsunuz.",
+     "hässlich bir şeyin görünüşü içindir ve burada kabadır.",
+     "süß şekerin tadıdır. Sizin çorbanızda fazla tuz var."
+    ],
+    [
+     "Hesap 18,20 euro. 20 euroluk bir banknot veriyorsunuz ve para üstü istemiyorsunuz. Ne dersiniz?",
+     "Paranın üstü garsona bahşiş olarak kalır.",
+     "Bu, herkesin kendi hesabını ödediği anlamına gelir.",
+     "Hesap zaten sizde."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Arkadaşlarınızla bir restorandasınız ve menüyü okuyorsunuz. Hauptgericht ana yemektir, Nachspeise ise en sonda gelen tatlıdır. Kime ne uygun?",
+   "checks": [
+    [
+     "Priya et de balık da yemiyor. Bir ana yemek istiyor. Ne alır?",
+     "Makarna vejetaryen.",
+     "Wurst vom Rind ettir (sığır sosisi).",
+     "Balık yemiyor."
+    ],
+    [
+     "Arjun'un kuruyemişlere alerjisi var. Hangi başlangıç onun için uygun?",
+     "İçinde yalnızca domates ve ekmek var.",
+     "Salatada peynir ve kuruyemiş var.",
+     "Salatada kuruyemiş var."
+    ],
+    [
+     "Sofia tatlı bir şey istiyor, ama portakal sevmiyor. Ne alır?",
+     "Dondurma tatlıdır ve içinde portakal yok.",
+     "Kek portakalla yapılıyor.",
+     "Çorba başlangıçtır ve tatlı değildir."
+    ]
+   ]
+  },
+  {
+   "task": "Diego iş yerinde bu çorbayı pişiriyor. Tariflerde sık sık **man** okursunuz: herkesin bunu böyle yaptığını söyler. Burada yeni olanlar: **klein schneiden** = küçük küçük doğramak, **gibt … in den Topf** = tencereye koyar.",
+   "checks": [
+    [
+     "Tencereye ilk önce ne giriyor?",
+     "Soğanlar beş dakika yağda kavruluyor.",
+     "Patatesler soğanlardan sonra geliyor.",
+     "Domatesler en son geliyor."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Bir sosis ekleyebilirsiniz, ama zorunda değilsiniz: „Ohne Wurst ist das Gericht vegetarisch.“",
+     "Son satırları okuyun: sosis yalnızca bir seçenektir."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Su, fasulye ve patatesler 25 dakika pişiyor.",
+     "Sayıyı arayın: 25 Minuten."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Noktasız biçim geçmiş zamandır. Kibar biçimde ö vardır.",
+  "hätte gern belirtme hâli ister: einen.",
+  "Bir nesne için hätte gerekir. würde ikinci bir fiil ister.",
+  "İkinci fiil en sonda durur.",
+  "würde'den sonra fiil mastar biçimindedir.",
+  "İlk cümle doğru Almancadır, ama kafede kulağa kaba gelir.",
+  "Kibar bir hayır, üzgün olduğunuzu söyleyerek başlar ve bir neden verir."
+ ],
+ "cloze": {
+  "task": "Iryna bir restorana yazıyor. Her boşluk için doğru kelimeyi seçin.",
+  "why": [
+   "reservieren bir eylemdir: ich würde gern … reservieren.",
+   "Masa bir nesnedir: wir hätten gern.",
+   "Kalıp şudur: Wäre es möglich, dass …?",
+   "allergisch gegen + belirtme hâli denir. Konuşmada auf da duyarsınız.",
+   "Sie ile kibar bir rica: Könnten Sie …?",
+   "Kalıp şudur: Das wäre nett.",
+   "Vielen Dank diye yazılır."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun. Karttaki nesneyi ya da eylemi kibarca rica edin. Sonra örnek cevaba bakın. Son iki kartta size sorulan soruya cevap verin.",
+  "startsText": [
+   "Bana tuzu verebilir misin, lütfen?",
+   "İyi günler, üç kişilik bir masa ayırtmak istiyorum.",
+   "Affedersiniz, pencereyi açabilir misiniz, lütfen?",
+   "Üzgünüm, yarın olmaz, çünkü çalışmam gerekiyor.",
+   "Evet, memnuniyetle. Bir maden suyu daha rica ediyorum."
+  ],
+  "task": "Almanca kursunuzla bir akşam yemeği planlıyorsunuz. Bir restorana yazın (25 ila 40 kelime).",
+  "points": [
+   "Bir masa rica edin: gün, saat, kaç kişi.",
+   "Yemekle ilgili bir soru sorun.",
+   "Restorana teşekkür edin."
+  ],
+  "check": [
+   "Üç maddenin hepsi hakkında bir şey yazdım.",
+   "Bir nesne için hätte gern, bir eylem için würde gern kullanıyorum.",
+   "İkinci fiil sonda duruyor.",
+   "Sie, resmî bir selamlama ve adımı soyadımı kullanıyorum."
+  ]
+ },
+ "words": [
+  [
+   "yemek (menüdeki, tabaktaki); ayrıca: mahkeme",
+   "Bu yemek çok seviliyor."
+  ],
+  [
+   "başlangıç (ana yemekten önceki yemek)",
+   "Başlangıç olarak bir salata alıyorum."
+  ],
+  [
+   "porsiyon",
+   "Küçük bir porsiyon, lütfen."
+  ],
+  [
+   "yemek tarifi; ayrıca: doktorun yazdığı reçete",
+   "Tarif büyükannemden."
+  ],
+  [
+   "malzemeler (çoğunlukla çoğul)",
+   "Bütün malzemeleri aldın mı?"
+  ],
+  [
+   "kızartmak, kavurmak",
+   "Diego eti yağda kızartıyor."
+  ],
+  [
+   "çorba",
+   "Kışın sık sık çorba içerim."
+  ],
+  [
+   "makarna; erişte (çoğunlukla çoğul)",
+   "Sofia en çok makarna yemeyi sever."
+  ],
+  [
+   "fasulye",
+   "Fasulyeler hâlâ sert."
+  ],
+  [
+   "soğan",
+   "İki soğana daha ihtiyacım var."
+  ],
+  [
+   "sosis, sucuk, salam",
+   "Sosiste domuz eti var mı?"
+  ],
+  [
+   "pizza",
+   "Büyük bir pizzayı paylaşıyoruz."
+  ],
+  [
+   "hamburger",
+   "Hamburger soğansız."
+  ],
+  [
+   "dondurma; ayrıca: buz",
+   "Yazın her gün bir dondurma yeriz."
+  ],
+  [
+   "portakal",
+   "Bu portakallar çok tatlı."
+  ],
+  [
+   "limon",
+   "Balığın yanında limonu severim."
+  ],
+  [
+   "ceviz, fındık gibi sert kabuklu kuruyemiş",
+   "Kekte ceviz, fındık var."
+  ],
+  [
+   "maden suyu, şişe suyu (Kohlensäure = içindeki gaz)",
+   "Gazsız bir maden suyu, lütfen."
+  ],
+  [
+   "şeker (toz ya da küp)",
+   "Kahvenize şeker alır mısınız?"
+  ],
+  [
+   "karabiber",
+   "Buna biraz daha karabiber lazım."
+  ],
+  [
+   "acı; bıçak için: keskin",
+   "Dikkat, çorba acı!"
+  ],
+  [
+   "tatlı; ayrıca: şirin, sevimli",
+   "Çay bana fazla tatlı."
+  ],
+  [
+   "tuzlu",
+   "Denizdeki su tuzludur."
+  ],
+  [
+   "yağlı",
+   "Sosis bana fazla yağlı."
+  ],
+  [
+   "lezzetli",
+   "Makarnan gerçekten çok lezzetli!"
+  ],
+  [
+   "alerjisi olan (gegen + Akkusativ = bir şeye)",
+   "Oğlumun süte alerjisi var."
+  ],
+  [
+   "birkaç, biraz (küçük p; büyük harfle ein Paar = birbirine ait iki nesne)",
+   "Birkaç domatese daha ihtiyacım var."
+  ],
+  [
+   "kibar, nazik",
+   "Garson çok kibar."
+  ],
+  [
+   "bahşiş",
+   "Beş euro bahşiş veriyoruz."
+  ]
+ ],
+ "practice": [
+  [
+   "ö mü, o mu? Dinleyin. Kişi ne yapıyor?",
+   "ö duyuyorsunuz: Könnten Sie … bitte …? şu anda yapılan kibar bir ricadır."
+  ],
+  [
+   "Restorandasınız ve bir kaşığa ihtiyacınız var. Hangi cümle kibar?",
+   "Könnten Sie … bitte …? kibar biçimdir."
+  ],
+  [
+   "Yemeğin tadı nasıl? Eşleştirin.",
+   "Soldaki, yemeğin içindedir; sağdaki, tadının nasıl olduğunu söyler."
+  ],
+  [
+   "Kibarca rica edin. ö'lü biçimi yazın.",
+   "du könntest."
+  ],
+  [
+   "Kibarca rica edin. ö'lü biçimi yazın.",
+   "ihr könntet."
+  ],
+  [
+   "Bir öneride bulunuyorsunuz. ö'lü biçimi yazın.",
+   "wir könnten."
+  ],
+  [
+   "Pazardasınız. Kibar biçimi yazın.",
+   "ich hätte gern + nesne."
+  ],
+  [
+   "Garson soruyor. Kibar biçimi yazın.",
+   "Sie hätten: Was hätten Sie gern?"
+  ],
+  [
+   "Hangi cümle doğru?",
+   "machen bir eylemdir: würde gern + sonda mastar."
+  ],
+  [
+   "ü'lü kibar biçimi yazın.",
+   "er würde + sonda mastar."
+  ],
+  [
+   "Kibarca rica edin. ü'lü biçimi yazın.",
+   "Sie würden: Würden Sie …?"
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "İki noktalı hätte: kibar biçim."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Meyve suyu bir nesnedir ve ikinci bir fiil yoktur: hätte gern."
+  ],
+  [
+   "Bir restoranı arıyorsunuz. Ne zaman gelebilirsiniz? Dinleyin ve seçin.",
+   "Cuma günü boş masa yok. Cumartesi saat sekizde bir masa var."
+  ],
+  [
+   "Kelimeleri sıraya koyun. könnten ile başlayın: Bana menüyü getirebilir misiniz, lütfen?",
+   "Könnten Sie başta, bringen sonda."
+  ],
+  [
+   "Kelimeleri sıraya koyun. ich ile başlayın: Çorbayı denemek isterdim.",
+   "würde 2. konumda, probieren sonda."
+  ],
+  [
+   "Soruyu daha kibar yapın.",
+   "kannst → könntest. Geri kalanı aynı kalır."
+  ],
+  [
+   "Bunu kibarca söyleyin.",
+   "hätte gern + belirtme hâli."
+  ],
+  [
+   "bitte ile kibar bir soru kurun.",
+   "Würden Sie bitte …, warten de sonda."
+  ],
+  [
+   "Bir arkadaşınız soruyor: „Könntest du heute Abend zu mir kommen?“ Gelemiyorsunuz. Hangi cevap kibar?",
+   "Üzgün olduğunuzu ve nedenini söylersiniz."
+  ],
+  [
+   "Eksik kelimeyi yazın.",
+   "allergisch gegen + belirtme hâli denir. Konuşmada auf da duyarsınız."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "die Zwiebel, çoğulu die Zwiebeln."
+  ],
+  [
+   "Hesap 27 euro. 30 euro veriyorsunuz ve para üstü istemiyorsunuz. Ne dersiniz?",
+   "Stimmt so: paranın üstü kalsın."
+  ],
+  [
+   "Bahşiş ne kadar? Dinleyin ve seçin.",
+   "40 − 36 = 4 euro."
+  ],
+  [
+   "Sıfatı ekiyle yazın.",
+   "das Gericht → ein scharfes Gericht."
+  ],
+  [
+   "Sıfatı ekiyle yazın.",
+   "mit dem + -en."
+  ],
+  [
+   "Karşılaştırma biçimini (Komparativ) yazın.",
+   "süß + -er, sonra als."
+  ],
+  [
+   "Kelimeleri sıraya koyun. ich ile başlayın: İçinde kuruyemiş olup olmadığını bilmiyorum.",
+   "ob'dan sonra fiil en sonda durur."
+  ],
+  [
+   "Fiili Perfekt biçiminde yazın.",
+   "braten → hat gebraten."
+  ],
+  [
+   "Almanca söyleyin: Bana bir bıçak getirebilir misiniz, lütfen?",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Bir çorba ve bir maden suyu rica ediyorum.",
+   ""
+  ]
+ ]
+}

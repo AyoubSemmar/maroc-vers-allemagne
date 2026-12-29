@@ -1,0 +1,606 @@
+{
+ "title": "Anna'nın arabası: bu kimin? — Annas Auto, das Auto von Anna: Wem gehört das?",
+ "intro": "Kurs odasında bir sandalyenin üzerinde bir çanta duruyor. Kimin? Biri kalem istiyor, sizde de bir tane var. Bu derste bir şeyin kime ait olduğunu söylemeyi öğreneceksiniz: **Annas Auto**, **das Auto von meinem Bruder**, **Das gehört mir**. Ayrıca **meins**, **einer**, **keins** gibi kısa kelimeleri öğreneceksiniz. Böylece ismi tekrarlamak zorunda kalmazsınız. Dersin sonunda kayıp bir çantayı kayıp eşya bürosuna bildirebileceksiniz.",
+ "goals": [
+  "bir şeyin kime ait olduğunu söylemek: **Annas Auto**, **das Auto von meinem Bruder**, **Das gehört mir**",
+  "**Wem gehört …?** diye sormak",
+  "ismi tekrarlamadan konuşmak: **meiner, meine, meins, einer, keins, welche**",
+  "**jemand, niemand, alles, man** ve **eigen** kelimelerini kullanmak",
+  "kaybettiğiniz bir eşyayı tarif etmek"
+ ],
+ "dialogue": {
+  "scene": "Priya çantasını kaybetti. Kayıp eşya bürosuna gidiyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve **meine**, **welche** gibi yanında isim olmadan tek başına duran kısa kelimeleri arayın.",
+  "lines": [
+   "Merhaba! Size nasıl yardımcı olabilirim?",
+   "Merhaba! Dün tramvayda çantamı kaybettim.",
+   "Çanta nasıl bir şey?",
+   "Küçük ve siyah. İçinde bir cüzdan ve bir kamera da vardı.",
+   "Burada üç siyah çanta var. Biri sizin mi?",
+   "Hayır, benimki daha küçük.",
+   "O zaman bir de bu var. Kameranın üzerinde “Arjun Nair” yazıyor.",
+   "Evet, bu benimki! Bu da Arjun'un kamerası. O benim kocam.",
+   "Her şey hâlâ içinde mi?",
+   "Cüzdan burada. Ama eldivenlerim kaybolmuş. Eldiven buldunuz mu?",
+   "Evet, burada var. Bunlar sizinkiler mi?",
+   "Hayır, benimkiler mavi. Ama çok teşekkür ederim!"
+  ],
+  "checks": [
+   [
+    "Priya'nın çantası nasıl?",
+    "Şöyle diyor: „Sie ist klein und schwarz.“",
+    "Onun çantası küçük. Öteki çantalar daha büyük.",
+    "Mavi olan çanta değil, eldivenleri."
+   ],
+   [
+    "Kamera kimin?",
+    "„Das ist Arjuns Kamera. Er ist mein Mann.“",
+    "Çanta onun, ama kameranın Arjun'un olduğunu söylüyor.",
+    "Görevli yalnızca kameranın üzerindeki adı görmüş."
+   ],
+   [
+    "Sonunda hâlâ eksik olan ne?",
+    "Görevli ona eldivenler gösteriyor, ama Priya'nınkiler mavi. Yani hâlâ kayıp.",
+    "„Die Geldbörse ist da.“",
+    "Kamera orada: üzerinde kocasının adı yazıyor."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "İsim + s",
+   "text": "**Annas Auto**, Anna'nın arabası demektir. Kişinin adına **-s** eklersiniz, arkasından eşya gelir. Kesme işareti de der, die, das da yoktur: **Annas Auto**, **Olehs Schlüssel**, **Frau Bergers Kurs**.\n\nBu, kişi adlarıyla, Mama, Papa, Oma ve Opa ile (Mamas Tasche), şehir ve ülke adlarıyla olur: Deutschlands Hauptstadt.\n\nBazı adlar zaten s sesiyle biter: **Jonas, Max, Moritz, Felix**. Orada ikinci bir s duyulmaz. Bu yüzden yazıda **s, ß, x, z** harflerinden sonra yalnızca bir **kesme işareti** koyarsınız: Jonas' Fahrrad. Konuşurken adın kendisi gibi okunur. Birçok kişi bunun yerine **das Fahrrad von Jonas** der.",
+   "note": "Sıra Türkçedeki gibidir: önce sahip, sonra eşya (Anna'nın arabası – Annas Auto). Ama Türkçede özel addan sonra kesme işareti gelir, Almancada gelmez: Annas. Eşya da ek almaz: Auto. Dükkân ve restoran adlarında kesme işareti görebilirsiniz, kendi metinlerinizde kullanmayın.",
+   "head": [
+    "ad",
+    "ad + eşya"
+   ],
+   "examples": [
+    "Oleh'in anahtarı masanın üzerinde.",
+    "Bu, Priya'nın paltosu mu?",
+    "Frau Berger'in kursu saat dokuzda başlıyor.",
+    "Burası Jonas'ın odası."
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "Ad + s, kesme işareti olmadan.",
+     "Kesme işareti burada yanlış. Amina a ile biter.",
+     "-s eksik. Eşyanın ona ait olduğunu bu harf gösterir."
+    ],
+    [
+     "Motosiklet Moritz'in. Bunu nasıl yazarsınız?",
+     "z'den sonra yalnızca kesme işareti yazılır.",
+     "z'den sonra bir s daha gelmez.",
+     "Adın önüne artikel gelmez, kesme işareti de eksik."
+    ]
+   ]
+  },
+  {
+   "title": "von + yönelme hâli: geri kalan her şey için",
+   "text": "-s yalnızca adlarla olur. **mein Bruder**, **die Nachbarn** ya da **unser Kind** için **von + yönelme hâli** (Dativ) kullanırsınız. Önce eşya, sonra **von**, sonra sahip gelir: **das Auto von meinem Bruder**.\n\nYönelme hâlinin biçimlerini biliyorsunuz: der ve das kelimelerinde de**m**, meine**m**, die kelimelerinde de**r**, meine**r**, çoğulda de**n**, meine**n**.\n\nAdlarla ikisi de doğrudur: **Annas Auto** ya da **das Auto von Anna**.\n\nPeki ich, du, er …? O zaman normalde mein, dein, sein kullanırsınız: **mein Auto**. Ama birkaç kişiden birini söylemek istiyorsanız **ein Freund von mir**, **eine Schwester von ihr** dersiniz.",
+   "head": [
+    "sahip",
+    "eşya + von + sahip"
+   ],
+   "examples": [
+    "Burası ev arkadaşımın odası.",
+    "Komşumuzun (kadın) çocukları çok cana yakın.",
+    "Bir arkadaşım çizgi roman biriktiriyor.",
+    "Bu, patronunun (kadın) arabası mı?"
+   ],
+   "checks": [
+    [
+     "Hangisi doğru?",
+     "die Schwester → von'dan sonra yönelme hâli: meiner.",
+     "von'dan sonra yönelme hâli gerekir, meine olmaz.",
+     "meinem, der ve das kelimeleri içindir."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "Eltern çoğuldur. Çoğulun yönelme hâli: meinen Eltern.",
+     "meine Eltern, von olmadan kullanılan biçimdir.",
+     "meiner tek bir kadın içindir, örneğin meiner Mutter."
+    ]
+   ]
+  },
+  {
+   "title": "Wem gehört das? – Das gehört mir",
+   "text": "**gehören** fiili bir eşyanın kime ait olduğunu söyler. **Eşya** öznedir, **kişi** ise **yönelme hâlinde** durur: Das Auto gehört **mir**. Das Auto gehört **meinem Bruder**.\n\nFiil eşyaya bakar: tek eşya **gehört**, birden çok eşya **gehören**.\n\nSoru **Wem** ile başlar. Bu, yönelme hâlinin soru kelimesidir: **Wem gehört** die Tasche? **Wem gehören** die Schuhe?\n\nEşyanın sahibine **der Besitzer** ya da **die Besitzerin** denir.\n\nBir şeyin kime ait olduğunu söylerken gehören'den sonra von da zu da gelmez: Das gehört Anna.\n\nKitaplarda ve mektuplarda **Wessen** Tasche ist das? da okuyabilirsiniz. Anlamı aynıdır. Onu yalnızca anlamanız yeter.",
+   "head": [
+    "gehören ile",
+    "aynı şey, gehören olmadan"
+   ],
+   "examples": [
+    "Kapının önündeki bavul kimin?",
+    "Fotoğraf makinesi babamın.",
+    "Çizgi romanlar senin mi?",
+    "Müzik aleti okula ait."
+   ],
+   "checks": [
+    [
+     "Biri soruyor: „Wem gehört der Schirm?“ Hangi cevap doğru?",
+     "gehören'den sonra kişi yönelme hâlinde durur: meinem Chef.",
+     "mein Chef öznenin biçimidir. Burada yönelme hâli gerekir.",
+     "gehören'den sonra von gelmez."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "diese Handschuhe çoğuldur: gehören.",
+     "gehört tek eşya içindir.",
+     "gehörst, du içindir."
+    ]
+   ]
+  },
+  {
+   "title": "Tanımak için: die Adresse des Vermieters",
+   "text": "Formlarda, tabelalarda ve resmî mektuplarda sık sık başka bir biçim görürsünüz: **die Adresse des Vermieters**. Anlamı **die Adresse von dem Vermieter** ile aynıdır. Bu biçime **tamlayan hâli** (Genitiv) denir. Bu derste onu yalnızca anlamanız yeter. Konuşurken ve yazarken von kullanın.\n\nNasıl okunur?\n\n• **des** + **-s** ya da **-es** ile biten isim: sahip bir der ya da das kelimesidir. **des Vermieters** = von dem Vermieter, **des Kindes** = von dem Kind. Birkaç isim bunun yerine -n ya da -en alır: des Kunden = von dem Kunden.\n• **der** + isim: sahip bir die kelimesi ya da çoğuldur. **der Chefin** = von der Chefin, **der Kinder** = von den Kindern.\n\nYani böyle bir kalıbın ortasındaki küçük **der** “bir erkek” demek değildir. İki ismi soldan sağa okuyun: önce eşya, sonra sahip.",
+   "head": [
+    "formlarda ve tabelalarda",
+    "aynı şey von ile"
+   ],
+   "examples": [
+    "Lütfen çocuğun adını buraya yazın.",
+    "Ev sahibinin adresi sözleşmede yazıyor.",
+    "Burada anne babanın imzası eksik."
+   ],
+   "checks": [
+    [
+     "Kayıp eşya bürosunun formunda bunu okuyorsunuz. Oraya ne yazarsınız?",
+     "des Besitzers = von dem Besitzer.",
+     "Form büronun değil, sahibin numarasını istiyor.",
+     "Formda eşyanın üzerindeki bir numara sorulmuyor."
+    ],
+    [
+     "Araba kimin?",
+     "der Nachbarin = von der Nachbarin: tek bir kadın.",
+     "O zaman das Auto des Nachbarn olurdu.",
+     "O zaman -in olmadan das Auto der Nachbarn olurdu."
+    ]
+   ]
+  },
+  {
+   "title": "meiner, meine, meins: isim olmadan",
+   "text": "Herkes anahtarlardan söz ettiğinizi biliyor. O zaman Schlüssel kelimesini tekrarlamanız gerekmez: Das ist **meiner**.\n\nArtık duyulmayan artikeli bu kelime göstermelidir:\n\n• **der** Schlüssel → mein**er**\n• **die** Tasche → mein**e**\n• **das** Handy → mein**s**\n• **die** Handschuhe (çoğul) → mein**e**\n\nKarşılaştırın: ismin önünde **mein** Schlüssel ve **mein** Handy dersiniz. İsim olmayınca ek gerekir: **meiner**, **meins**.\n\nÖteki kelimeler de böyledir: deiner, deine, **deins**; seiner, seine, **seins**; ihrer, ihre, **ihrs**; unserer, unsere, **unsers**; Ihrer, Ihre, **Ihrs**. Özenli yazılarda -es ile uzun biçimi de görürsünüz: meines, unseres.",
+   "head": [
+    "artikel",
+    "isimle",
+    "isim olmadan"
+   ],
+   "examples": [
+    "Bu senin kalemin mi? – Evet, benimki.",
+    "Bisikletim bozuk. Seninkini alabilir miyim?",
+    "Bu bizim hesabımız değil. Sizinki mi?",
+    "Oleh'in piyanosu eski, onunki (kadın) yeni."
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "der Koffer → meiner.",
+     "mein'dan sonra bir isim gerekir.",
+     "meins bir das kelimesi içindir."
+    ],
+    [
+     "Dinleyin. Hangi eşya olabilir?",
+     "-s duyuyorsunuz: meins bir das kelimesi içindir.",
+     "der Rucksack → meiner.",
+     "die Kamera → meine."
+    ]
+   ]
+  },
+  {
+   "title": "einer, keiner, welche ve belirtme hâli",
+   "text": "**ein** ve **kein**, mein gibidir: der Löffel → **einer, keiner**; die Tasse → **eine, keine**; das Messer → **eins, keins**.\n\nBelirtme hâlinde (Akkusativ) her zamanki gibi yalnızca der kelimesi değişir: Ich habe **einen**. Ich habe **keinen**. Kann ich **deinen** nehmen?\n\nPeki çoğul? ein'ın çoğulu yoktur, bu yüzden **welche** kullanırsınız: Hast du Stifte? – Ja, ich habe **welche**. Burada welche soru kelimesi değildir. “Birkaç tane, biraz” demektir. Sayılamayan şeyler için de kullanılır, örneğin süt: Ist noch Milch da? – Ja, da ist noch **welche**. Böyle kelimelerde ek yine artikeli gösterir: Ich habe Kaffee gekauft. Möchtest du **welchen**? Olumsuzu **keine** kelimesidir.\n\nDinlerken kelimenin sonu önemlidir: **eins** mi **einen** mi, **meins** mı **meinen** mi? Karşınızdakinin hangi eşyadan söz ettiğini bu ek söyler.\n\nmit, von, bei … kelimelerinden sonra bildiğiniz yönelme hâli biçimlerini kullanırsınız: mit **meinem**, mit **einer**.",
+   "note": "Türkçede “Kalemin var mı?” sorusuna yalnızca “Evet, var” deriz. Almancada haben'in yanına mutlaka bir kelime gerekir: Ja, ich habe einen. / Ja, ich habe welche.",
+   "head": [
+    "kelime",
+    "yalın hâl",
+    "belirtme hâli"
+   ],
+   "examples": [
+    "Tabağa mı ihtiyacın var? Burada bir tane var.",
+    "Kendime bir dondurma alıyorum. Sen de bir tane ister misin?",
+    "Kalın çorap arıyorum. Sizde var mı?",
+    "Hayır, maalesef hiç kalmadı."
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "Briefmarken çoğuldur: welche.",
+     "eins tek bir das kelimesi içindir.",
+     "einen tek bir der kelimesi içindir."
+    ],
+    [
+     "Bir cevap duyuyorsunuz. Soru neydi?",
+     "keinen, bir der kelimesinin belirtme hâlidir: der Topf.",
+     "das Messer → keins.",
+     "die Gabel → keine."
+    ]
+   ]
+  },
+  {
+   "title": "jemand, niemand, alles, man ve eigen",
+   "text": "Bu küçük kelimeler, adını söyleyemediğiniz ya da söylemek istemediğiniz kişi ve nesneler içindir. Onlarla fiil **er** biçimini alır: Jemand **hat** angerufen. Alles **ist** weg. Yalnızca **alle** çoğuldur: Alle **suchen**.\n\n**alle** = bütün insanlar, **alles** = bütün nesneler.\n\n**man**, genel olarak insanlar demektir. Küçük m ve tek n ile yazılır.\n\nBelirtme hâlinde sık sık **jemanden** ve **niemanden** duyar ve okursunuz: Ich kenne hier niemanden. Kısa biçim de doğrudur: Ich kenne hier niemand.\n\n**eigen**, bir şeyi başkasıyla paylaşmadığınızı söyler. mein, dein, ein … kelimelerinden sonra durur ve sıfat eklerini alır: mein **eigenes** Zimmer, ein **eigener** Schlüssel, meine **eigene** Wohnung.",
+   "note": "Türkçede “Kimse evde değildi” derken fiil de olumsuzdur. Almancada niemand ve nichts zaten olumsuzdur, yanına bir de nicht gelmez: Niemand war zu Hause.",
+   "head": [
+    "kelime",
+    "örnek"
+   ],
+   "tableCells": [
+    [
+     "(biri)",
+     "(hiç kimse)",
+     "(bir şey)",
+     "(hiçbir şey)",
+     "(her şey)",
+     "(herkes)",
+     "(genel olarak insanlar)",
+     "(hiçbir yerde)"
+    ],
+    null
+   ],
+   "examples": [
+    "Cüzdanımı gören var mı?",
+    "Burada henüz kimseyi tanımıyorum.",
+    "Paylaştığımız evde herkesin kendi odası var.",
+    "Çok teşekkür ederim, her şey yolunda."
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "Büroda bir kişi çalışır: niemand.",
+     "nichts nesneler içindir.",
+     "nirgends yerler içindir."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "alles ile fiil er, sie, es biçimini alır: ist.",
+     "sind, alle ya da bir çoğul ile kullanılır.",
+     "seid, ihr içindir."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "das Zimmer → ein eigenes Zimmer.",
+     "eigene bir die kelimesi içindir: eine eigene Wohnung.",
+     "eigener bir der kelimesi içindir: ein eigener Schrank."
+    ]
+   ]
+  },
+  {
+   "title": "Bir şey kaybettim: eşyayı tarif etmek",
+   "text": "Birçok şehirde bir **Fundbüro** (kayıp eşya bürosu) vardır. İnsanlar sokakta, otobüste ya da parkta buldukları eşyaları oraya getirir. Bu eşyalara **Fundsachen** denir.\n\nBir şey kaybettiğinizde oraya gidin ya da telefon edin. Sorular hemen hemen hep aynıdır. Bu yüzden cevaplarınızı şu sırayla hazırlayabilirsiniz:\n\n1. Ne kaybettiniz? Ich habe **einen Rucksack** verloren. (belirtme hâli)\n2. Nerede ve ne zaman? **gestern Abend im Bus**\n3. Nasıl bir şey? Renk, büyüklük, eski mi yeni mi: Er ist **blau und ziemlich groß**.\n4. İçinde ne vardı? **Im Rucksack waren** …\n5. Üzerinde ad yazıyor mu?\n\nEşyayı almaya giderken pasaportunuzu ya da kimliğinizi yanınıza alın.\n\nOnu bir daha bulamazsanız bir bit pazarına bakın. Orada az paraya **gebrauchte** (ikinci el) eşya alabilirsiniz. Ya da iki kişi bir şeyi değiş tokuş eder (**tauschen** … **aus**): Wir tauschen unsere Comics aus.",
+   "head": [
+    "soru",
+    "cevap"
+   ],
+   "examples": [
+    "Trende gri bir eldiven kaybettim.",
+    "Cüzdanda 40 euro ve kimliğim vardı.",
+    "Acaba bir gözlük bulan var mı?",
+    "Bit pazarından ikinci el bir bisiklet aldım."
+   ],
+   "checks": [
+    [
+     "Görevli soruyor: „Wie sieht die Jacke aus?“ Hangi cevap uygun?",
+     "Wie sieht … aus? rengi, büyüklüğü ve biçimi sorar.",
+     "Bu, Wem gehört die Jacke? sorusunun cevabıdır.",
+     "Bu, Wo war die Jacke? sorusunun cevabıdır."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "verlieren – hat verloren.",
+     "verlieren, haben ile kullanılır.",
+     "Doğru biçim verloren'dir."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Bir süpermarkette dört küçük ilan asılı. Kişinin neye ihtiyacı olduğunu okuyun. Hangi ilan uygun? Goethe sınavının böyle bir bölümünde (okuma, 4. bölüm) kişilerden biri için uygun ilan yoktur.",
+   "checks": [
+    [
+     "Hangi ilan uygun?",
+     "Üç kadın bir ev arkadaşı arıyor ve ona kendi odasını veriyorlar.",
+     "B'deki kişi insan değil, çizgi roman arıyor.",
+     "D uygun: paylaşılan bir evde bir oda."
+    ],
+    [
+     "Hangi ilan uygun?",
+     "B'deki kişi çizgi roman biriktiriyor, gelip alıyor ve para ödüyor.",
+     "Bit pazarında kıyafet, tabak çanak ve bisiklet var. B çok daha uygun.",
+     "B uygun: „Haben Sie welche im Keller?“"
+    ],
+    [
+     "Hangi ilan uygun?",
+     "Kimse gitar satmıyor.",
+     "A'da bir müzik aleti var, ama bu bir piyano ve 400 euro.",
+     "C'deki listeye bakın: kıyafet, tabak çanak, bisiklet. Orada müzik aleti yok."
+    ]
+   ]
+  },
+  {
+   "task": "Diego, Lena ve Tim ile aynı evi paylaşıyor. Mesajlarını okuyun. **übrigens** = bu arada, aklıma gelmişken.",
+   "checks": [
+    [
+     "Büyük tencere kimin?",
+     "Tim şöyle yazıyor: „das ist meiner“.",
+     "Lena yalnızca kimin olduğunu soruyor.",
+     "Diego'nun tenceresi daha küçük."
+    ],
+    [
+     "Lena ne almış?",
+     "„Da habe ich deine genommen“: deine = deine Milch.",
+     "Tencere hâlâ mutfakta.",
+     "Eldiven Tim'in odasında."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Eldiven Tim'in odasında ve Diego'ya ait.",
+     "Diego „Mir!“ yazıyor: eldiven onun."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Ad, kesme işareti olmadan -s alır. Kesme işareti yalnızca s, ß, x, z harflerinden sonra yazılır.",
+  "Eşyanın önündeki -s adlar içindir. mein Bruder için von + yönelme hâli kullanın.",
+  "gehören yönelme hâli ister.",
+  "gehören'den sonra von gelmez.",
+  "İsim yoksa ek gerekir: der Stift → meiner.",
+  "haben bir nesne ister. Çoğulda, isim söylenmiyorsa bu welche'dir.",
+  "alles ile fiil er, sie, es biçimini alır."
+ ],
+ "cloze": {
+  "task": "Amina, Jonas'a yazıyor. Her boşluk için doğru kelimeyi seçin.",
+  "why": [
+   "Bir yerden söz ediyor: nirgends = hiçbir yerde.",
+   "der Schlüssel, isim olmadan: meiner.",
+   "gehören + yönelme hâli, von olmadan: der neuen Kollegin.",
+   "Kim olduğu bilinmeyen bir kişi: jemand.",
+   "von + yönelme hâli: die Nachbarin → von meiner Nachbarin.",
+   "das Fahrrad → deins. Belirtme hâlinde de biçim aynıdır."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun. İki kartta, karttaki kelimeyle başka birine bir soru sorun. Sonra sizinle ilgili cümleleri tamamlayın. Ardından örnek cevaba bakın.",
+  "startsText": [
+   "Ceket kimin?",
+   "Kalemin var mı? Benimkini bulamıyorum.",
+   "Benim telefonum küçük, kız kardeşimin telefonu daha büyük.",
+   "Ne yazık ki kendi arabam yok.",
+   "Bir keresinde cüzdanımı kaybettim."
+  ],
+  "task": "Almanca kursunda bir şey kaybettiniz. Gruba yazın (25 ila 40 kelime).",
+  "points": [
+   "Neyi, nerede ve ne zaman kaybettiniz?",
+   "Nasıl bir şey ya da içinde ne vardı?",
+   "Birinin onu bulup bulmadığını sorun ve size nasıl ulaşabileceklerini yazın."
+  ],
+  "check": [
+   "Üç maddenin hepsi hakkında bir şey yazdım.",
+   "Kaybolan eşya belirtme hâlinde: meinen Schlüssel, meine Tasche, mein Handy.",
+   "jemand, welche ya da meiner / meine / meins kelimelerinden birini en az bir kez kullandım.",
+   "Bir selamlama ve adımla biten bir kapanış var."
+  ]
+ },
+ "words": [
+  [
+   "kayıp eşya bürosu",
+   "Kayıp eşya bürosu belediye binasında."
+  ],
+  [
+   "bulunan eşyalar, kayıp eşyalar",
+   "Kayıp eşyalar büroda duruyor."
+  ],
+  [
+   "cüzdan (ayrıca: das Portemonnaie)",
+   "Cüzdanım yok!"
+  ],
+  [
+   "sahip (kadın: die Besitzerin)",
+   "Sahibini arıyoruz."
+  ],
+  [
+   "kaybolmak, ortadan yok olmak",
+   "Yüzüğüm kayboldu."
+  ],
+  [
+   "eldiven",
+   "Kışın eldivene ihtiyacım var."
+  ],
+  [
+   "kamera, fotoğraf makinesi",
+   "Kamera pahalıydı."
+  ],
+  [
+   "fotoğraf makinesi",
+   "Dedemin hâlâ eski bir fotoğraf makinesi var."
+  ],
+  [
+   "hiçbir yerde (zıddı: überall)",
+   "Pasaportu hiçbir yerde bulamıyorum."
+  ],
+  [
+   "ev arkadaşlarıyla paylaşılan ev (kısaltma: die Wohngemeinschaft)",
+   "Diego, ev arkadaşlarıyla paylaşılan bir evde oturuyor."
+  ],
+  [
+   "ev arkadaşı (kadın: die Mitbewohnerin)",
+   "Ev arkadaşım yemek yapmayı sever."
+  ],
+  [
+   "kendi (başkasıyla paylaşılmayan)",
+   "Kendi evim olsun istiyorum."
+  ],
+  [
+   "benimki, benim",
+   "Dondurma benim!"
+  ],
+  [
+   "seninki, senin",
+   "Benim odam seninkinden daha küçük."
+  ],
+  [
+   "ikinci el, kullanılmış",
+   "Dolap ikinci el."
+  ],
+  [
+   "motosiklet",
+   "İşe motosikletle gidiyor."
+  ],
+  [
+   "biriktirmek, toplamak",
+   "Pul biriktiriyor musun?"
+  ],
+  [
+   "çizgi roman",
+   "Sofia çizgi roman okumayı sever."
+  ],
+  [
+   "müzik aleti, enstrüman",
+   "Bir müzik aleti çalıyor musun?"
+  ],
+  [
+   "gitar",
+   "Tim her akşam gitar çalıyor."
+  ],
+  [
+   "piyano",
+   "Piyano çok gürültülü."
+  ],
+  [
+   "değiş tokuş etmek",
+   "Kitaplarımızı değiş tokuş ediyoruz."
+  ]
+ ],
+ "practice": [
+  [
+   "Bir adam bir motosikletten söz ediyor. Motosiklet kimin? Dinleyin ve seçin.",
+   "nicht mir, sondern meiner Schwester: doğru olan, sondern'den sonra gelendir."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Ad + s, adın önünde de artikel yok."
+  ],
+  [
+   "Aynı anlama gelen cümleleri eşleştirin.",
+   "mir – mein, dir – dein, ihm – sein, ihr – ihr, uns – unser."
+  ],
+  [
+   "Bir eldiven buldunuz. Hangi soru doğru?",
+   "gehören + yönelme hâli: soru kelimesi Wem'dir."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "von + yönelme hâli: der Bruder → meinem Bruder."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "gehören + yönelme hâli: die Kollegin → unserer Kollegin."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "Fiil eşyaya bakar: tek gitar, bu yüzden gehört. den Nachbarn yönelme hâlidir ve fiili değiştirmez."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "von + çoğulun yönelme hâli: meinen Großeltern."
+  ],
+  [
+   "gehören ile söyleyin.",
+   "gehören'den sonra ad, -s ve von olmadan durur."
+  ],
+  [
+   "gehören olmadan söyleyin. „Das ist“ ile başlayın.",
+   "Lukas s ile biter: yalnızca kesme işareti. das Klavier von Lukas da doğrudur."
+  ],
+  [
+   "Bir ev kiralıyorsunuz ve form dolduruyorsunuz. Formda „Telefonnummer des Vermieters“ yazıyor. Ne yazarsınız?",
+   "des Vermieters = von dem Vermieter, kısaca: vom Vermieter."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "der Rucksack, isim olmadan: meiner."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "das Zelt, isim olmadan: unsers. Uzun biçim unseres de doğrudur."
+  ],
+  [
+   "Kişi ne ikram ediyor? Dinleyin ve seçin.",
+   "einen duyuyorsunuz: belirtme hâlinde bir der kelimesi, der Kaffee."
+  ],
+  [
+   "Biri bir eşya istemiş. Hangisini? Dinleyin ve seçin.",
+   "keins duyuyorsunuz: bir das kelimesi, das Handtuch."
+  ],
+  [
+   "Hangisi doğru?",
+   "der Schirm, haben'den sonra belirtme hâli, isim olmadan: einen."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "Kerzen çoğuldur: welche."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "der Teller burada öznedir: deiner."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "jemand = bir kişi, ama kim olduğunu bilmiyorsunuz."
+  ],
+  [
+   "Gece ve hiç ışık yok. Hangisi doğru?",
+   "sehen bir nesne ister: nichts. nirgends yerler içindir. kein ise isimsiz ve eksiz tek başına duramaz."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "alles ile fiil er, sie, es biçimini alır."
+  ],
+  [
+   "Sıfatı doğru ekle yazın.",
+   "das Auto → ein eigenes Auto."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Das ist“ ile başlayın: Bu, ev arkadaşımın bisikleti.",
+   "Önce eşya, sonra von + yönelme hâlinde sahip."
+  ],
+  [
+   "Kelimeleri sıraya koyun: Masanın üzerindeki eldivenler kimin?",
+   "Önce Wem, sonra fiil, sonra eşyalar."
+  ],
+  [
+   "Anonsu dinleyin. Sahibi cüzdanı nereden alabilir?",
+   "Cüzdan tuvalette bulunmuş, ama sahibi onu an der Kasse alıyor."
+  ],
+  [
+   "Fiili geçmiş zamanda yazın.",
+   "verlieren – hat verloren."
+  ],
+  [
+   "İki bisikleti karşılaştırıyorsunuz. Hangi cümle doğru?",
+   "alt – älter, ä ile, sonra als."
+  ],
+  [
+   "Sıfatı doğru ekle yazın.",
+   "mit dem'den sonra sıfat -en alır."
+  ],
+  [
+   "Kelimeleri sıraya koyun. „Ich bin“ ile başlayın: Telefonum kaybolduğu için kızgınım.",
+   "weil'den sonra fiil sona gider: verschwunden ist."
+  ],
+  [
+   "Daha kibar sorun.",
+   "Könnte ich …, Kann ich …'dan daha kibardır. Geri kalanı aynı kalır."
+  ],
+  [
+   "Almanca söyleyin: Siyah sırt çantası kimin?",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Bu benim anahtarım değil. Benimki daha küçük.",
+   ""
+  ]
+ ]
+}
