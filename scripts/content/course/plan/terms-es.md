@@ -87,3 +87,15 @@ Neutral Latin American Spanish. Give the German term in brackets the first time 
 | Verein, Probetraining, Gegner | club (Verein), entrenamiento de prueba, rival | asociación deportiva |
 | Infinitiv mit zu; Modalverb; Bescheid geben | infinitivo con zu; verbo modal; avisar | |
 | lassen (+ Infinitiv); Kostenvoranschlag, Werkstatt, Reifen | mandar (a) hacer algo / hacer que alguien lo haga; presupuesto, taller, llantas | neumáticos |
+| Baumarkt; Zange, Bohrmaschine, leihen | tienda de bricolaje; alicates (pinzas), taladro; pedir prestado / prestar, in a shop: alquilar | |
+| Relativsatz: das kleine Wort (der, dem, denen) | pronombre relativo; "la palabra pequeña" in simple explanations | |
+| Präposition eines Verbs (fester Partner); da-Wort, wo-Wort | la preposición "compañera" del verbo; palabra con da-, palabra con wo- | |
+| Streit, Vorwurf, verzeihen | pelea, reproche, perdonar | |
+| Anzeige; VB, Festpreis; Zustand; Käuferschutz; Vorschlag (price) | anuncio; negociable, precio fijo; estado; protección al comprador; propuesta / oferta | |
+| adjective ending "zeigt der/die/das" | la terminación "muestra" el artículo | |
+| Adjektive als Nomen; Verwandte, Bekannte; Angestellte; Pfingsten | adjetivos convertidos en sustantivos; parientes, conocido; empleado; Pentecostés | |
+| n-Deklination; Buchstabe; Tierpark; füttern, fressen, stechen | declinación en -n (n-Deklination); letra; parque de animales / zoológico; dar de comer, comer (animales), picar | |
+| dessen, deren; Präposition mit Genitiv | cuyo (in German it follows the owner); preposiciones con genitivo | |
+| Stadtmauer, Fähre, Gebiet, Gegend, Umgebung, Ufer | muralla, ferri, zona / territorio, zona, alrededores, orilla | |
+| Führerschein, Vorfahrt, Gehweg, Kreisverkehr, Einbahnstraße, wenden, Einfahrt | licencia de manejo, preferencia de paso, banqueta (acera), glorieta (rotonda), calle de un solo sentido, dar vuelta, entrada para autos | |
+| Konjunktiv II; real / nicht real; an deiner Stelle | Konjunktiv II (keep the German name); real / irreal; yo que tú, en tu lugar | |
