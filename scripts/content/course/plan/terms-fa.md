@@ -43,6 +43,7 @@ Give the German term in brackets the first time a lesson uses it. After that use
 | Ausbildung; Abschluss; anerkennen (A2) | کارآموزی، دورهٔ کارآموزی; مدرک; به رسمیت شناختن | |
 | Bewerbung, sich bewerben; Lebenslauf; Vorstellungsgespräch (A2) | درخواست کار، برای کار درخواست دادن; رزومه; مصاحبهٔ شغلی | |
 | reflexive verb; mich, dich, sich (A2) | فعل بازتابی (reflexives Verb); ضمیر بازتابی | انعکاسی |
+| umlaut, the dots on ä ö ü (all levels) | first time in a lesson: اوملاوت (دو نقطهٔ روی حرف), then اوملاوت; without umlaut = بدون اوملاوت | دو نقطه (also = colon), بدون نقطه |
 | indirect question (ob, wo … inside a sentence) (A2) | سؤال غیرمستقیم; سؤال داخل جمله | |
 | Anmeldung (address); Aufenthaltstitel; Amt (A2) | ثبت آدرس; مجوز اقامت; اداره | |
 | Werkstatt; Reinigung; Friseur; Metzger (A2) | تعمیرگاه; خشک‌شویی; آرایشگاه، آرایشگر; قصابی | |
