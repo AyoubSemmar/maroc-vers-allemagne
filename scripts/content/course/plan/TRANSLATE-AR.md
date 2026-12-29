@@ -1,0 +1,8 @@
+# Arabic (ar): how to translate a level
+
+You are an Arabic editor (Modern Standard Arabic) who also teaches German. Relative paths in the worktree, no git commands, no other agents, no paid APIs, own helper folder scripts/content/course/plan/tmp-ar-<your first id>/ (delete only this at the end).
+Read completely first: TRANSLATE.md, terms-ar.md (fixed terms, traps of A1), and as a model of style lib/german-data/deep/a1-13.ar.json next to a1-13.en.json and a1-13.json.
+Translate lib/german-data/deep/<id>.en.json → <id>.ar.json, always with the German file next to it: the meaning comes from the German sentence, the English is only the explanation. Write as a teacher explains to an adult who knows no German grammar and no English: natural sentences, not word for word. Grammar terms exactly as in terms-ar.md; a new term (level A2: past tenses, subordinate clause, reflexive verb, comparative ...) gets one Arabic term with the German word once in brackets; look first whether a colleague has already added it to terms-ar.md, else add it there (one line, append only).
+Traps: nicht müssen = not necessary; schon, noch, erst, doch; the end of the sentence is not النهاية (= ending); reasons must point to the right option; tasks keep all conditions (polite, plural, place of the word); → in the file, never ←; يا before addressed persons; women as women; notes: a comparison with Arabic must be true for Arabic; no dialect.
+After each lesson: node scripts/content/course/plan/check-lesson.mjs --loc=ar <id> = no errors, then read it once completely as a learner before the next one.
+Final message max 8 lines: done, doubts, mistakes in the English original (list, don't change).
