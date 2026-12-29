@@ -53,6 +53,20 @@ Give the German term in brackets the first time a lesson uses it. After that use
 | wenn; als (time); wann (A2) | اگر، وقتی (هر بار); وقتی (یک بار در گذشته); کی؟ | |
 | Regal; Sessel; Kissen; Schublade (A2) | قفسه; مبل تک‌نفره; بالش، کوسن; کشو | |
 | action (Wohin?) / already there (Wo?) (A2) | جای تازه / از قبل آنجاست | |
+| deshalb; trotzdem; sonst; außerdem (A2) | برای همین; با این حال; وگرنه; علاوه بر این | |
+| letter: Anrede; Gruß (closing); Betreff; Anlage; formal (A2) | سلامِ اول نامه; خداحافظی; موضوع نامه; پیوست; رسمی | |
+| zusagen, absagen; sich melden; SMS (A2) | قبول کردن، لغو کردن; تماس گرفتن، خبر دادن; پیامک | |
+| Kaltmiete; Warmmiete; Nebenkosten; Kaution (A2) | first time with the German word: اجاره بدون / با هزینه‌های جانبی; هزینه‌های جانبی; ودیعه (note: not رهن), then the German word is fine | رهن |
+| Mieter; Mietvertrag; Hausmeister; Hausordnung; Besichtigung; kündigen (Wohnung) (A2) | مستأجر; قرارداد اجاره; سرایدار; مقررات ساختمان; بازدید; قرارداد را فسخ کردن | |
+| Genitiv; Fundbüro; WG; Mitbewohner; Flohmarkt; gebraucht (A2) | حالت اضافی (Genitiv); دفتر اشیای گمشده; خانهٔ اشتراکی; هم‌خانه; بازار دست‌دوم‌فروشی; دست دوم | |
+| Komparativ, Superlativ (A2) | صفت برتر (Komparativ)، صفت برترین (Superlativ) | تفضیلی / عالی |
+| aim, reason; um … zu, damit; App; Datei; herunterladen, hochladen; Passwort; Webseite; Akku; WLAN (A2) | هدف، دلیل; تا، برای اینکه; اپ; فایل; دانلود کردن، آپلود کردن; رمز عبور; وب‌سایت; باتری; وای‌فای | |
+| umtauschen; zurückgeben; Quittung; Garantie; sich beschweren (A2) | عوض کردن; پس دادن; رسید; گارانتی; شکایت کردن | |
+| Girokonto; Geldautomat; abheben; Überweisung; Filiale; Paket; Einschreiben; Kündigung (A2) | حساب جاری; خودپرداز; پول گرفتن از خودپرداز، برداشت کردن; انتقال بانکی; شعبه; بستهٔ پستی; نامهٔ سفارشی; فسخ قرارداد | |
+| Relativsatz (A2) | جملهٔ موصولی (Relativsatz); the small word der / den = کلمهٔ کوچک، «برمی‌گردد به …»; note: «که» is both das and dass | |
+| Station (review lesson); Techniker (A2) | ایستگاه 1; تکنسین | |
+| Kita; Erzieherin; Elternabend; Klassenlehrerin; Sekretariat; Stundenplan; Zeugnis; Sprechstunde; Abschnitt (A2) | مهدکودک; مربی; جلسهٔ اولیا; معلم کلاس; دفتر مدرسه; برنامهٔ هفتگی; کارنامه; ساعت ملاقات; برگهٔ جداشدنی | |
+| alle zwei Wochen; jeder; einige; manche; beide (A2) | هر دو هفته یک بار; هر; چند، چند تا; بعضی; هر دو | |
 
 ## Writing
 
