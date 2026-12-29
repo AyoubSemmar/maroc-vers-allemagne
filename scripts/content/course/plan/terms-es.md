@@ -118,3 +118,10 @@ Neutral Latin American Spanish. Give the German term in brackets the first time 
 | Widerruf, Reklamation, Mangel, Garantie, Kulanz | desistimiento (Widerruf), reclamación, defecto, garantía, cortesía comercial | |
 | Mahnung, Kündigung (contract), Mindestlaufzeit, Rate, Zinsen, Verbraucherzentrale | recordatorio de pago (Mahnung), cancelación del contrato, duración mínima, cuota (plazo), intereses, centro de atención al consumidor | |
 | Modalpartikel (mal, doch, denn, ja, halt, eben, wohl) | partícula modal; "palabra pequeña" | |
+| Bund, Bundesland, Gemeinde; Bundeskanzler, Bundestag, Bürgermeister, Stadtrat | la Federación, estado federado, municipio; canciller federal, el Bundestag, alcalde, concejo municipal | |
+| Einbürgerung, sich einbürgern lassen; Staatsbürgerschaft; Aufenthaltserlaubnis; Niederlassungserlaubnis | naturalización, naturalizarse; ciudadanía; permiso de residencia temporal; permiso de residencia permanente | nacionalizar |
+| schließlich; erst + time | al final, finalmente; no … hasta, no antes de | por fin (= endlich), recién |
+| Akkusativ, Dativ (in Spanish sentences) | acusativo, dativo | Akkusativ / Dativ alone |
+| Partner in der Prüfung; Altersheim; Stau | la persona que hace el examen contigo; residencia de ancianos; embotellamiento | pareja; asilo; atorado |
+| German words or sentences (also wrong ones) inside Spanish text | „…“ | “…” (only for Spanish) |
+| Modul, Modellsatz, Antwortbogen, Aufsicht; Folie, Vortrag (exam) | módulo, examen modelo, hoja de respuestas, vigilante; diapositiva, presentación | |
