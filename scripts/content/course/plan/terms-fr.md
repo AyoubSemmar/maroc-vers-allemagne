@@ -56,3 +56,4 @@ Give the German term in brackets the first time a lesson uses it: l'accusatif (A
 | genitive, relative clause (A2) | le génitif (Genitiv), la proposition relative | |
 | main clause, indirect question (A2) | la proposition principale, la question indirecte | |
 - Kita = crèche (Kita); Kindergarten = jardin d’enfants; Ausbildung = formation; Hausverwaltung = le bureau qui gère l’immeuble; Dienstplan = planning (homework A2)
+| Wechselpräpositionen (A2) | les prépositions mixtes (Wechselpräpositionen) | |

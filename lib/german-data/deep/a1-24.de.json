@@ -12,13 +12,13 @@
   "scene": "Diego ist in einem Teil der Stadt, den er nicht kennt. Er fragt eine Frau auf der Straße. Hören Sie zuerst zu und antworten Sie auf die Fragen. Lesen Sie dann den Text und zeichnen Sie den Weg auf ein Blatt Papier.",
   "lines": [
    "Verzeihung, ich suche den Bahnhof. Wie ist der Weg?",
-   "Laufen Sie immer nach vorne, bis Sie zu dem Licht in Rot und Grün kommen. Dort biegen Sie nach links ab.",
+   "Laufen Sie immer nach vorne, bis Sie das Licht in Rot, Gelb und Grün sehen. Dort biegen Sie nach links ab.",
    "Gut, beim Licht für die Autos nach links. Und was kommt danach?",
-   "Danach laufen Sie über die Brücke. Bei der Straße Nummer 2 auf der rechten Seite biegen Sie ab. Dort finden Sie den Bahnhof.",
+   "Danach laufen Sie über die Brücke. Auf der rechten Seite kommt eine Straße und dann noch eine. Dort biegen Sie ab. Dort finden Sie den Bahnhof.",
    "Ist es ein langer Weg?",
    "Wenn Sie laufen, ungefähr 20 Minuten. Mit dem Bus sind es nur 5.",
    "Und wo kann ich in den Bus einsteigen?",
-   "Gleich dort, bei der Post. Der Bus Nummer 12 bringt Sie zum Bahnhof.",
+   "Gleich dort, bei der Post. Der Bus mit der Nummer 12 bringt Sie zum Bahnhof.",
    "Ich danke Ihnen sehr!",
    "Bitte, das habe ich gern gemacht. Einen schönen Tag für Sie!"
   ],
@@ -54,7 +54,7 @@
    "examples": [
     "Verzeihung, ich suche den Platz, wo der Bus hält. Wie ist der Weg?",
     "Ich will laufen. Wie ist der Weg zum Platz mit dem Markt?",
-    "Ich suche ein Haus für Geld-Sachen. Gibt es hier eines?",
+    "Ich brauche Geld. Wo kann ich hier welches holen?",
     "Ist ein großes Geschäft für Essen nicht weit von hier?"
    ],
    "checks": [
@@ -80,10 +80,10 @@
     "Satz"
    ],
    "examples": [
-    "Laufen Sie ohne Wechsel nach vorne, ungefähr 300 Meter.",
+    "Laufen Sie ungefähr 300 Meter nach vorne, nicht nach links und nicht nach rechts.",
     "Wo sich die Straßen treffen, biegen Sie nach rechts ab.",
-    "Bei der Straße Nummer 3 auf der linken Seite biegen Sie ab.",
-    "Das Haus für Geld-Sachen ist gleich dort, beim Hotel."
+    "Auf der linken Seite kommen drei Straßen. Bei der letzten biegen Sie ab.",
+    "Sehen Sie das Hotel dort? Direkt daneben bekommen Sie Geld."
    ],
    "checks": [
     [
@@ -109,7 +109,7 @@
    ],
    "examples": [
     "Für den Weg zur Arbeit nehme ich die S-Bahn.",
-    "Oleh bringt den großen Wagen nach Hamburg.",
+    "Oleh bringt viele Sachen mit einem sehr großen Auto nach Hamburg.",
     "Heute nehme ich kein Fahrzeug, ich laufe.",
     "Amina und ihre Kollegin fahren zusammen nach Bonn."
    ],
@@ -146,9 +146,9 @@
    ],
    "examples": [
     "Ist Berlin das Ziel von diesem Zug?",
-    "Wenn es warm ist, ist unsere Reise in die Türkei.",
-    "Am nächsten Tag besuche ich den Arzt.",
-    "Die Zeit ist schon weit. Wir gehen heim."
+    "Im Juli und August besuchen wir die Türkei.",
+    "Morgen habe ich einen Termin in der Arztpraxis.",
+    "Es ist schon 23 Uhr. Wir gehen jetzt in unsere Wohnung."
    ],
    "checks": [
     [
@@ -234,7 +234,7 @@
    "checks": [
     [
      "Welche Frage ist richtig?",
-     "Fragewort, Verb, Person, und um am Ende.",
+     "W-Wort, Verb, Person, und um am Ende.",
      "umsteigen hat zwei Teile. Nur steigen steht auf Position 2.",
      "Der kleine Teil um geht ganz ans Ende."
     ],
@@ -264,10 +264,10 @@
     ]
    ],
    "examples": [
-    "Die Information aus dem Lautsprecher ist mir nicht klar.",
+    "Der Lautsprecher ist zu leise. Was hat die Frau gesagt?",
     "Startet der Zug nach Bonn heute am Gleis Nummer 8?",
     "Wir sind 20 Minuten später als im Plan.",
-    "Um welche Zeit geht es weiter nach Trier?"
+    "Um wie viel Uhr kann ich nach Trier fahren?"
    ],
    "checks": [
     [
@@ -361,7 +361,7 @@
    "Verzeihung, ich suche die Post. Wie ist der Weg?",
    "Für den Weg zur Arbeit nehme ich die Straßenbahn.",
    "Samstag und Sonntag bin ich in Hamburg, ich reise dorthin.",
-   "Heute spät am Tag bin ich in meiner Wohnung.",
+   "Heute ab 18 Uhr bin ich in meiner Wohnung.",
    "Ich möchte ein Ticket für Mainz. Wo startet der Zug?"
   ],
   "task": "Ein Freund besucht Sie. Schreiben Sie eine kurze Nachricht und erklären Sie den Weg vom Bahnhof oder von der Haltestelle zu Ihrer Wohnung (30 bis 55 Wörter).",
@@ -397,7 +397,7 @@
   ],
   [
    "das Licht in Rot, Gelb und Grün an der Straße",
-   "Bei dem Licht für die Autos stehen viele Wagen."
+   "Es ist Rot, und viele Autos stehen dort."
   ],
   [
    "die Stelle, wo sich zwei Straßen treffen",
@@ -405,19 +405,19 @@
   ],
   [
    "ein Weg über Wasser oder über eine Straße",
-   "Nach dem Weg über das Wasser kommt ein Restaurant."
+   "Gehen Sie über das Wasser, dort ist ein Restaurant."
   ],
   [
    "eine große freie Fläche in der Stadt",
-   "Viele Menschen sind auf der freien Fläche in der Stadt."
+   "Viele Menschen stehen vor dem Rathaus in der Mitte."
   ],
   [
    "der Ort für Briefe und Pakete",
    "Wo kann ich hier Briefe schicken?"
   ],
   [
-   "ein Haus für Geld-Sachen",
-   "Das Haus für Geld-Sachen ist beim großen Geschäft."
+   "dort hat man sein Konto und bekommt Geld",
+   "Geld bekommen Sie direkt beim großen Geschäft."
   ],
   [
    "eine Tafel mit einer Information",
@@ -449,7 +449,7 @@
   ],
   [
    "an diesem Ort, weiter weg",
-   "Die Wohnung von meiner Schwester ist an diesem Ort."
+   "Siehst du das gelbe Haus? Da wohnt meine Schwester."
   ],
   [
    "an diesen Ort",
@@ -485,18 +485,18 @@
   ],
   [
    "ein großes Auto für schwere Dinge",
-   "Der große Wagen für die Waren ist sehr lang."
+   "Er ist 16 Meter lang."
   ],
   [
    "eine breite Straße für schnelle Autos",
-   "Sehr viele Wagen sind auf der großen, schnellen Straße."
+   "Auf dieser breiten Straße gibt es immer viele Autos."
   ],
   [
    "der Platz, wo Bus oder Bahn stoppt",
    "Gleich dort stoppt der Bus."
   ],
   [
-   "der große Platz für die Züge",
+   "dort fahren die Züge ab und kommen an",
    "Nach der Brücke kommt der Ort für die Züge."
   ],
   [
@@ -504,7 +504,7 @@
    "Wir stehen am Zug und warten dort."
   ],
   [
-   "der Weg für den Zug, mit einer Nummer",
+   "dort fährt oder steht der Zug; es hat eine Nummer",
    "Der Zug wartet bei der Nummer 9."
   ],
   [
@@ -517,11 +517,11 @@
   ],
   [
    "die Fahrt anfangen",
-   "Zu welcher Zeit startet der Bus?"
+   "Um wie viel Uhr startet der Bus?"
   ],
   [
    "am Ziel sein",
-   "Zu welcher Zeit sind wir in Köln?"
+   "Um wie viel Uhr sind wir in Köln?"
   ],
   [
    "in ein Fahrzeug gehen",
@@ -536,7 +536,7 @@
    "In Mainz nehmen Sie einen anderen Zug."
   ],
   [
-   "nicht stattfinden, nicht fahren",
+   "nicht fahren; auch: es gibt es heute nicht",
    "Heute fahren viele Züge nicht."
   ],
   [
@@ -549,11 +549,11 @@
   ],
   [
    "ein Papier für die Fahrt, das man kauft",
-   "Haben Sie ein Papier, dass Sie für die Fahrt bezahlt haben?"
+   "Haben Sie für die Fahrt bezahlt? Zeigen Sie mir bitte das Papier."
   ],
   [
    "ein anderes Wort für Fahrkarte",
-   "Meine Karte für die Fahrt ist im Telefon."
+   "Ich habe kein Papier, ich zeige es auf dem Telefon."
   ],
   [
    "in beide Richtungen, also auch die Rückfahrt",
@@ -573,7 +573,7 @@
   ],
   [
    "eine Information aus dem Lautsprecher",
-   "Die Information aus dem Lautsprecher ist sehr laut."
+   "Man hört den Lautsprecher am ganzen Bahnhof."
   ],
   [
    "Worte aus dem Lautsprecher, die eine Information sagen",
@@ -654,11 +654,11 @@
    "ihr steigt … um."
   ],
   [
-   "Bringen Sie die Wörter in die richtige Reihenfolge. Sie erklären den Weg zur Straße Nummer 1 auf der rechten Seite.",
+   "Bringen Sie die Wörter in die richtige Reihenfolge. Sie erklären einem Mann den Weg.",
    "Nehmen Sie, dann die Straße, dann die Richtung."
   ],
   [
-   "Bringen Sie die Wörter in die richtige Reihenfolge. Sie erklären, was man beim Licht für die Autos tut.",
+   "Bringen Sie die Wörter in die richtige Reihenfolge. Sie erklären einer Frau den Weg. Fangen Sie mit dem Ort an.",
    "Der Ort ist auf Position 1, darum kommt jetzt das Verb: gehen Sie."
   ],
   [
@@ -678,11 +678,11 @@
    "Man geht aus dem Gebäude hinaus: aus dem Haus."
   ],
   [
-   "Sprechen Sie: Sie fragen höflich nach dem Weg zur Bahn unter der Erde.",
+   "Sprechen Sie: Sie suchen die U-Bahn. Fragen Sie eine Frau auf der Straße höflich nach dem Weg. Fangen Sie mit **Entschuldigung** an und benutzen Sie **kommen**.",
    ""
   ],
   [
-   "Sprechen Sie: Sie kaufen höflich eine Karte nach Hamburg für beide Richtungen.",
+   "Sprechen Sie: Sie sind am Schalter. Sie wollen nach Hamburg fahren und auch wieder nach Hause. Sagen Sie, was Sie möchten. Fangen Sie mit **Eine Fahrkarte** an und sagen Sie am Ende **bitte**.",
    ""
   ],
   [

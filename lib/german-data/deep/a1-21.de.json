@@ -11,15 +11,15 @@
  "dialogue": {
   "scene": "Diego ruft Priya an. Er und Jonas haben für heute einen Plan. Hören Sie zuerst und beantworten Sie die Fragen. Lesen Sie dann den Text und suchen Sie die Fragen.",
   "lines": [
-   "Guten Tag, Priya! Hast du jetzt Arbeit?",
-   "Nein, im Moment übe ich Deutsch. Was ist der Grund für deine Frage?",
+   "Guten Tag, Priya! Bist du jetzt im Büro?",
+   "Nein, im Moment übe ich Deutsch. Was möchtest du denn?",
    "Heute machen Jonas und ich Essen. Bist du dabei?",
-   "Kann sein. Zu welcher Zeit macht ihr das Essen?",
+   "Kann sein. Macht ihr das Essen jetzt oder am Abend?",
    "In ein paar Minuten! Bist du nicht dabei?",
-   "Klar bin ich dabei! An welchem Ort seid ihr?",
+   "Klar bin ich dabei! Seid ihr im Park oder zu Hause?",
    "Wir sind in unserer Wohnung.",
    "Und was ist mit Amina? Ist sie dabei?",
-   "Das ist mir nicht bekannt. Wahrscheinlich ja.",
+   "Ich bin nicht sicher. Wahrscheinlich ja.",
    "Schön, ich bin schnell da. Bis in ein paar Minuten!"
   ],
   "checks": [
@@ -56,7 +56,7 @@
     "Bist du heute dabei?",
     "Möchtest du schlafen?",
     "Macht Jonas jetzt Essen?",
-    "Ist Ihnen die Adresse bekannt?"
+    "Können Sie mir die Adresse geben?"
    ],
    "checks": [
     [
@@ -67,7 +67,7 @@
     ],
     [
      "Machen Sie aus diesem Satz eine Frage.",
-     "Das Verb geht auf Platz 1.",
+     "Das Verb geht auf Position 1.",
      "Jetzt steht das Verb am Ende. Es muss am Anfang stehen.",
      "Das Verb behält seine Endung: Oleh lern**t**."
     ]
@@ -93,10 +93,10 @@
     ]
    ],
    "examples": [
-    "Hast du morgen Arbeit? – Ja, morgen ist ein Arbeitstag für mich.",
+    "Bist du morgen im Büro? – Ja, morgen bin ich dort.",
     "Sind Sie heute dabei? – Nein, heute bin ich nicht dabei.",
     "Stimmt das? – Ja, ganz sicher.",
-    "An welchem Ort ist Diego? – Das ist mir nicht bekannt."
+    "Ich suche Diego. – Tut mir leid, ich habe ihn nicht gesehen."
    ],
    "checks": [
     [
@@ -126,7 +126,7 @@
     "Bist du nicht müde? – Oh ja, ich will sofort schlafen!",
     "Hat Jonas heute keine Arbeit? – So ist es, er ist in seiner Wohnung.",
     "Ist Lernen nichts für dich? – Das stimmt nicht, ich lerne täglich!",
-    "Diese Frau ist eine andere als Frau Berger. – Das ist falsch, sie ist es!"
+    "Diese Frau heißt nicht Berger. – Das ist falsch, sie heißt so!"
    ],
    "checks": [
     [
@@ -160,10 +160,10 @@
     ]
    ],
    "examples": [
-    "Deutsch ist ebenfalls mein Lernfach.",
-    "Bist du ebenfalls erst seit kurzer Zeit hier?",
-    "Olehs Wohnung ist in Köln. Priyas Wohnung ebenfalls.",
-    "Wir sind ebenso wenig dabei."
+    "Du lernst Deutsch, und ich mache das genauso.",
+    "Ich bin erst seit heute hier. Ist das bei dir genauso?",
+    "Oleh und Priya haben beide eine Wohnung in Köln.",
+    "Ihr kommt nicht, und bei uns ist es genauso."
    ],
    "checks": [
     [
@@ -203,10 +203,10 @@
     null
    ],
    "examples": [
-    "Zu welcher Zeit ist der Bus da?",
-    "Was ist der Grund für dein Lachen?",
-    "Was ist euer Ziel? (zu Freunden)",
-    "Zu welcher Zeit sind Sie da, Frau Lang?"
+    "Um wie viel Uhr ist der Bus da?",
+    "Was ist denn so lustig?",
+    "Geht ihr in die Stadt oder in den Park? (zu Freunden)",
+    "Um wie viel Uhr sind Sie da, Frau Lang?"
    ],
    "checks": [
     [
@@ -247,7 +247,7 @@
    ],
    "examples": [
     "Ist Ihre Wohnung in Köln?",
-    "An welchem Ort ist Ihre Wohnung?",
+    "In welcher Stadt ist Ihre Wohnung?",
     "Meine Wohnung ist in Köln. Und Ihre?"
    ],
    "checks": [
@@ -315,7 +315,7 @@
     "Holen Sie jeden Tag Brot im Geschäft?",
     "Machen Sie häufig Fisch zum Essen?",
     "Was ist der Preis für das Handy?",
-    "Mein Getränk ist Tee. Und Ihres?"
+    "In meiner Tasse ist Tee. Und bei Ihnen?"
    ],
    "checks": [
     [
@@ -356,8 +356,8 @@
  "produce": {
   "startsTask": "Üben Sie Teil 2 der Sprechprüfung. Jede Zeile ist eine Karte mit einem Thema und einem Wort. Stellen Sie laut eine Frage mit Sie und antworten Sie selbst. Sehen Sie dann eine mögliche Frage und Antwort an. Viele andere Fragen sind auch richtig.",
   "startsText": [
-   "Nehmen Sie häufig Tee? – Ja, täglich.",
-   "Was ist Ihr Getränk am Morgen? – Immer Kaffee.",
+   "Mögen Sie Tee? – Ja, ich habe täglich eine Tasse Tee.",
+   "Tee oder Kaffee am Morgen? – Für mich immer Kaffee.",
    "Haben Sie Söhne oder Töchter? – Ja, Sofia, 6 Jahre.",
    "Wie ist der Name von Ihrer Straße? – Tulpenstraße.",
    "Erledigen Sie immer die Aufgaben für zu Hause? – Nein, nur ab und zu.",
@@ -384,20 +384,20 @@
    "Genau, so ist es."
   ],
   [
-   "Antwort: Das stimmt so keinesfalls.",
-   "Falsch, so ist es keinesfalls."
+   "Antwort: Das stimmt nicht. Oder: Das möchte ich nicht.",
+   "Das stimmt nicht."
   ],
   [
    "Antwort „ja“ gegen ein „nein“ oder eine Frage mit „nicht“",
-   "Hast du heute keinen Unterricht zu Hause? – Das stimmt nicht!"
+   "Übst du heute gar nichts? – Natürlich übe ich!"
   ],
   [
    "ebenso, genauso",
-   "Hindi ist ebenfalls eine Sprache von Arjun."
+   "Arjun kann Englisch und Deutsch und dazu noch Hindi."
   ],
   [
-   "bei mir ebenso wenig",
-   "Ich bin ebenso wenig dabei."
+   "ein Nein, und bei mir ist es genauso",
+   "Du bleibst zu Hause, und ich bleibe zu Hause."
   ],
   [
    "es kann sein, nicht sicher",
@@ -405,7 +405,7 @@
   ],
   [
    "eine Information im Kopf haben",
-   "Kennen Sie die Nummer vom Haus?"
+   "Können Sie mir sagen, welche Nummer das Haus hat?"
   ],
   [
    "etwas denken, aber nicht sicher sein",
@@ -413,23 +413,23 @@
   ],
   [
    "wenn zwei oder mehr Leute miteinander reden",
-   "Das Reden miteinander hat eine große Bedeutung."
+   "Wir müssen miteinander sprechen!"
   ],
   [
    "die Sache, über die man spricht",
-   "Wie ist der Name von der Sache im Gespräch?"
+   "Worüber sprechen wir heute?"
   ],
   [
-   "der Mann an Ihrer Seite, beim Üben oder im Leben",
-   "Der Name von meinem Mann beim Üben ist Arjun."
+   "ein Mann: Sie üben mit ihm oder leben mit ihm",
+   "Ich übe im Kurs mit Arjun."
   ],
   [
-   "die Frau an Ihrer Seite, beim Üben oder im Leben",
-   "Der Name von meiner Frau beim Üben ist Iryna."
+   "eine Frau: Sie üben mit ihr oder leben mit ihr",
+   "Ich übe im Kurs mit Iryna."
   ],
   [
    "ohne zu warten, jetzt",
-   "Meine Antwort kommt ohne Warten."
+   "Sie müssen nicht warten, ich schreibe jetzt."
   ],
   [
    "in ein paar Minuten",
@@ -449,7 +449,7 @@
   ],
   [
    "mit großer Bedeutung",
-   "Die Frage zählt sehr."
+   "Vergessen Sie diese Frage nicht!"
   ],
   [
    "gut zu verstehen; als Antwort: sicher",
@@ -491,11 +491,11 @@
   ],
   [
    "Machen Sie eine Frage mit dem Verb am Anfang.",
-   "Das Verb geht auf Platz 1 und behält seine Endung."
+   "Das Verb geht auf Position 1 und behält seine Endung."
   ],
   [
    "Machen Sie eine höfliche Frage mit dem Verb am Anfang.",
-   "Das Verb geht auf Platz 1, dann Sie."
+   "Das Verb geht auf Position 1, dann Sie."
   ],
   [
    "Hören Sie die Frage. Welche Antwort passt?",
@@ -550,11 +550,11 @@
    "Ihr Satz hat nicht: auch nicht."
   ],
   [
-   "Ordnen Sie die Wörter: Fragen Sie, ob Berlin ebenfalls der Wohnort von Frau Kaya ist.",
+   "Ordnen Sie die Wörter: Sie wohnen in Berlin. Ist das bei Frau Kaya genauso? Fragen Sie.",
    "Verb, Person, auch, Ort."
   ],
   [
-   "Ordnen Sie die Wörter: Fragen Sie Ihre Freunde nach dem Grund: Heute ist bei ihnen kein Lernen.",
+   "Ordnen Sie die Wörter: Ihre Freunde sitzen heute nur vor dem Fernseher. Fragen Sie nach dem Grund.",
    "W-Wort, Verb, Person, Zeit, nicht."
   ],
   [
@@ -586,7 +586,7 @@
    "leider heißt: das ist schade. Es macht das Nein höflich."
   ],
   [
-   "Sie trinken Tee. Fragen Sie höflich: Macht die andere Person das ebenfalls?",
+   "Sie trinken Tee. Fragen Sie eine Frau im Kurs höflich, ob es bei ihr genauso ist. Benutzen Sie das Verb **trinken**.",
    ""
   ],
   [
@@ -610,7 +610,7 @@
    "Wie alt ist die Nummer 1, dann das Verb, dann die Person."
   ],
   [
-   "Jemand fragt: „Kommst du nicht?“ Sagen Sie: Das ist falsch, Sie sind in ein paar Minuten da. Benutzen Sie „kommen“.",
+   "Jemand fragt: „Kommst du nicht?“ Aber Sie sind in ein paar Minuten da! Antworten Sie mit dem richtigen kurzen Wort und dann mit „kommen“ und „gleich“.",
    ""
   ]
  ]

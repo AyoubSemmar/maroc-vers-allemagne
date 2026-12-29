@@ -80,3 +80,24 @@ Give the German term in brackets the first time a lesson uses it. After that one
 - Address: masculine singular. Never حضرتك for Sie: use أنت and add (بصيغة الاحترام) when the difference matters.
 - An addressed name always takes يا: مرحباً يا Amina! صباح الخير يا سيدة Berger!
 - When masculine and feminine "you" are compared, write the vowel: «أنتَ» و«أنتِ».
+
+## New in A2 (append only, one line per term)
+
+- Perfekt = الماضي التام (Perfekt). Präteritum (war, hatte, konnte) = الماضي البسيط (Präteritum).
+- participle (Partizip) = التصريف الثالث (Partizip).
+- haben / sein in the Perfekt = الفعل المساعد. regular / irregular verb = فعل منتظم / فعل غير منتظم.
+- main clause = الجملة الرئيسية (Hauptsatz). subordinate clause = الجملة الفرعية (Nebensatz). weil, dass, wenn, und, aber = أداة ربط.
+- reflexive verb = الفعل الانعكاسي (reflexives Verb); mich, dich, sich = الضمير الانعكاسي.
+- comparative = صيغة المقارنة (Komparativ). superlative = صيغة التفضيل (Superlativ).
+- preposition = حرف الجر (Präposition). in, an, auf … with two cases = حروف الجر المزدوجة (Wechselpräpositionen).
+- der Fall (case) = الحالة. dative plural = حالة الجر في الجمع.
+- ordinal number (erste, zweite) = العدد الترتيبي.
+- W-word = أداة الاستفهام (W-Wort). language partner = شريك، شريكة.
+- indirect question = السؤال غير المباشر (indirekte Frage).
+- the verb that changes with the person = الفعل المصرَّف, first mention: الفعل الذي يتغير حسب الشخص.
+- genitive = حالة الإضافة (Genitiv).
+- final clause: um … zu, damit = الهدف (Wozu?), weil = السبب (Warum?). um … zu / damit in a gloss = لكي.
+- relative clause = جملة الصلة (Relativsatz); der, die, das, den in it = الكلمة الصغيرة، مثل «الذي / التي».
+- wird/werden + participle = المبني للمجهول (Passiv). Kaltmiete = الإيجار بلا المصاريف الإضافية, Nebenkosten = المصاريف الإضافية, Kaution = مبلغ الضمان, Vermieter = صاحب البيت (المؤجّر), Hausmeister = حارس العمارة.
+- polite könnte / würde / hätte / wäre = الصيغة المهذّبة (not صيغة الاحترام, that is Sie). werden + infinitive = صيغة خاصة بالمستقبل (Futur). sollte (advice) = من الأفضل أن، ينبغي أن.
+- Krankmeldung = شهادة مرض, Überweisung (doctor) = تحويل, Überweisung (bank) = تحويل بنكي, Rezept = وصفة, Hausarzt = طبيب الأسرة, Facharzt = طبيب مختص, Notaufnahme = قسم الطوارئ.

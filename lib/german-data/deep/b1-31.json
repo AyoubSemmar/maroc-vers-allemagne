@@ -1,0 +1,1299 @@
+{
+ "id": "b1-31",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "In der Klinik: Gesundheit, Versicherung, Telefon",
+ "dialogue": {
+  "titleDe": "Vor der Operation",
+  "lines": [
+   [
+    "Amina",
+    "Guten Morgen, Herr Ahrens. Haben Sie gut geschlafen?"
+   ],
+   [
+    "Herr Ahrens",
+    "Leider nicht. Ich habe die ganze Nacht geschwitzt, und das Knie tut immer noch weh."
+   ],
+   [
+    "Amina",
+    "Wie stark sind die Schmerzen auf einer Skala von null bis zehn?"
+   ],
+   [
+    "Herr Ahrens",
+    "Im Liegen vielleicht drei. Aber sobald ich das Bein bewege, sieben."
+   ],
+   [
+    "Amina",
+    "Das schreibe ich auf. Nehmen Sie im Moment ein Schmerzmittel?"
+   ],
+   [
+    "Herr Ahrens",
+    "Nein. Die letzte Tablette habe ich gestern Mittag genommen."
+   ],
+   [
+    "Amina",
+    "Gut. Jetzt wird noch Ihr Blutdruck gemessen. Halten Sie den Arm bitte ganz ruhig."
+   ],
+   [
+    "Herr Ahrens",
+    "Ich habe Angst vor der Operation. Die Ärztin hat gestern so schnell gesprochen."
+   ],
+   [
+    "Amina",
+    "Dann sage ich ihr sofort Bescheid. Sie soll es Ihnen noch einmal in Ruhe erklären."
+   ],
+   [
+    "Herr Ahrens",
+    "Danke. Das beruhigt mich."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Wenn er im Bett liegt.",
+     "Wenn er das Bein bewegt.",
+     "Wenn der Blutdruck gemessen wird."
+    ],
+    "answer": "Wenn er das Bein bewegt."
+   },
+   {
+    "options": [
+     "Sie erklärt ihm die Operation selbst.",
+     "Sie gibt ihm eine Tablette.",
+     "Sie spricht mit der Ärztin."
+    ],
+    "answer": "Sie spricht mit der Ärztin."
+   },
+   {
+    "options": [
+     "richtig",
+     "falsch"
+    ],
+    "answer": "falsch"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Wo genau tut es weh?",
+      "In der rechten Schulter, besonders hier vorn."
+     ],
+     [
+      "Seit wann haben Sie das?",
+      "Seitdem ich am Sonntag eine schwere Kiste gehoben habe."
+     ],
+     [
+      "Wie stark ist der Schmerz?",
+      "Auf einer Skala von null bis zehn ungefähr sechs."
+     ],
+     [
+      "Wann wird es schlimmer?",
+      "Je länger ich sitze, desto schlimmer wird es."
+     ],
+     [
+      "Was hilft Ihnen?",
+      "Wenn ich mich hinlege, spüre ich fast nichts."
+     ],
+     [
+      "Nehmen Sie etwas dagegen?",
+      "Ja, seit drei Tagen ein Schmerzmittel, zweimal täglich."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Der Schmerz kommt immer nachts und geht bis in den Fuß.",
+    "Seit dem Unfall kann ich zwei Finger nicht richtig bewegen.",
+    "Sobald ich etwas esse, geht es mir besser."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich hatte sie nach zwei Wochen.",
+      "Ich habe sie, seitdem ich umgezogen bin.",
+      "Ich habe sie vor zwei Wochen."
+     ],
+     "answer": "Ich habe sie, seitdem ich umgezogen bin."
+    },
+    {
+     "say": "Im Büro ist es am schlimmsten. Am Wochenende, wenn ich viel spazieren gehe, merke ich fast nichts.",
+     "options": [
+      "Bewegung",
+      "Sitzen",
+      "ein Medikament"
+     ],
+     "answer": "Bewegung"
+    },
+    {
+     "options": [
+      "dann",
+      "als",
+      "desto"
+     ],
+     "answer": "desto"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Finger",
+      "Ich habe mir den Finger verbrannt."
+     ],
+     [
+      "die Schulter",
+      "Er hat sich an der Schulter verletzt."
+     ],
+     [
+      "das Knie",
+      "Sie hat sich das Knie gestoßen."
+     ],
+     [
+      "der Knochen",
+      "Der Knochen ist zum Glück nicht gebrochen."
+     ],
+     [
+      "die Nase",
+      "Ihm läuft seit Tagen die Nase."
+     ],
+     [
+      "die Haut",
+      "Meine Haut ist rot und sehr trocken."
+     ],
+     [
+      "die Lippe",
+      "Ihre Lippe blutet ein bisschen."
+     ],
+     [
+      "die Brust",
+      "Mir tut die Brust weh, wenn ich atme."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Du bist ja ganz blass! Setz dich lieber hin.",
+    "Hast du dir die Hand gebrochen oder nur gestoßen?",
+    "Nach drei Nachtdiensten war sie völlig erschöpft."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich habe mich die Nase gebrochen.",
+      "Ich bin mir die Nase gebrochen.",
+      "Ich habe mir die Nase gebrochen."
+     ],
+     "answer": "Ich habe mir die Nase gebrochen."
+    },
+    {
+     "options": [
+      "ihm",
+      "sich",
+      "ihn"
+     ],
+     "answer": "sich"
+    },
+    {
+     "say": "Woche, Bauch, Milch",
+     "options": [
+      "Milch",
+      "Woche",
+      "Bauch"
+     ],
+     "answer": "Milch"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Sie husten seit zwei Wochen.",
+      "in die Hausarztpraxis"
+     ],
+     [
+      "Ein Spezialist soll die Haut ansehen.",
+      "mit der Überweisung zum Facharzt"
+     ],
+     [
+      "Samstagabend: hohes Fieber, die Praxis ist zu.",
+      "116 117 anrufen"
+     ],
+     [
+      "Ihr Vater hat starke Schmerzen in der Brust und bekommt keine Luft.",
+      "sofort 112 anrufen"
+     ],
+     [
+      "Die Wunde ist tief und hört nicht auf zu bluten.",
+      "in die Notaufnahme"
+     ],
+     [
+      "Ihr Knie soll im Mai operiert werden.",
+      "in die Klinik"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Was kostet die Untersuchung, wenn die Kasse sie nicht bezahlt?",
+    "Ich bin gesetzlich versichert. Hier ist meine Karte.",
+    "Muss ich für die Tropfen etwas dazuzahlen?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "116 117 anrufen",
+      "bis Montag warten",
+      "eine E-Mail an die Praxis schreiben"
+     ],
+     "answer": "116 117 anrufen"
+    },
+    {
+     "options": [
+      "Muss ich die Rechnung heute bezahlen oder erst nächste Woche?",
+      "Kann ich die Karte morgen zeigen, oder brauchen Sie sie jetzt?",
+      "Übernimmt das die Krankenkasse, oder muss ich es selbst bezahlen?"
+     ],
+     "answer": "Übernimmt das die Krankenkasse, oder muss ich es selbst bezahlen?"
+    },
+    {
+     "options": [
+      "116 117 anrufen",
+      "112 anrufen",
+      "einen Termin beim Facharzt machen"
+     ],
+     "answer": "112 anrufen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Könnten Sie mir das bitte mit einfachen Wörtern erklären?"
+     ],
+     [
+      "",
+      "Habe ich Sie richtig verstanden, dass ich vorher nichts essen darf?"
+     ],
+     [
+      "",
+      "Was kann bei der Operation passieren?"
+     ],
+     [
+      "",
+      "Gibt es noch eine andere Möglichkeit?"
+     ],
+     [
+      "",
+      "Ich möchte das erst in Ruhe lesen, bevor ich unterschreibe."
+     ],
+     [
+      "",
+      "Ich brauche jemanden, der für mich übersetzt."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Wie lange muss ich nach der Operation in der Klinik bleiben?",
+    "Mein Mann lässt sich nächste Woche an der Schulter operieren.",
+    "Ich habe eine Allergie gegen ein Schmerzmittel. Steht das in meinen Papieren?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich unterschreibe schon mal und frage dann zu Hause meinen Bruder.",
+      "Einen Moment bitte. Den letzten Teil habe ich noch nicht verstanden.",
+      "Geben Sie mir bitte nur das Papier, dann brauchen wir kein Gespräch."
+     ],
+     "answer": "Einen Moment bitte. Den letzten Teil habe ich noch nicht verstanden."
+    },
+    {
+     "options": [
+      "Das habe ich leider noch nie gehört.",
+      "Könnten Sie bitte jemanden holen, der Arabisch spricht?",
+      "Das heißt also, ich darf ab Mitternacht nichts mehr trinken?"
+     ],
+     "answer": "Das heißt also, ich darf ab Mitternacht nichts mehr trinken?"
+    },
+    {
+     "options": [
+      "Er lässt sich am Freitag untersuchen.",
+      "Er lässt sich am Freitag zu untersuchen.",
+      "Er lässt am Freitag untersucht."
+     ],
+     "answer": "Er lässt sich am Freitag untersuchen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich nehme dem Patienten Blut ab.",
+      "Dem Patienten wird Blut abgenommen."
+     ],
+     [
+      "Ich verbinde die Wunde.",
+      "Die Wunde wird verbunden."
+     ],
+     [
+      "Ich gebe der Patientin eine Spritze.",
+      "Der Patientin wird eine Spritze gegeben."
+     ],
+     [
+      "Ich wechsle das Pflaster.",
+      "Das Pflaster wird gewechselt."
+     ],
+     [
+      "Wir heben die Patientin zu zweit.",
+      "Die Patientin wird zu zweit gehoben."
+     ],
+     [
+      "Ich beruhige Herrn Ahrens.",
+      "Herr Ahrens wird beruhigt."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Frau Moreno, ich helfe Ihnen jetzt beim Aufstehen.",
+    "Das piekst kurz, dann ist es vorbei.",
+    "Die Infektion wird mit einem starken Medikament behandelt."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Der Patientin werden die Tropfen gegeben.",
+      "Die Patientin werden die Tropfen gegeben.",
+      "Der Patientin wird die Tropfen gegeben."
+     ],
+     "answer": "Der Patientin werden die Tropfen gegeben."
+    },
+    {
+     "say": "Einen Augenblick, ich verbinde Sie mit der Chirurgie.",
+     "options": [
+      "Jemand kümmert sich um Ihre Wunde.",
+      "Sie sprechen gleich mit einer anderen Person.",
+      "Sie sollen später noch einmal anrufen."
+     ],
+     "answer": "Sie sprechen gleich mit einer anderen Person."
+    },
+    {
+     "options": [
+      "Arm!",
+      "Herr Ahrens, Ihnen ist gerade Blut abgenommen worden.",
+      "Herr Ahrens, ich nehme Ihnen jetzt etwas Blut ab."
+     ],
+     "answer": "Herr Ahrens, ich nehme Ihnen jetzt etwas Blut ab."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "nicht auf leeren Magen",
+      "Iss vorher etwas."
+     ],
+     [
+      "höchstens drei Tabletten täglich",
+      "Nimm nicht mehr als drei am Tag."
+     ],
+     [
+      "nicht zusammen mit Alkohol einnehmen",
+      "Trink kein Bier und keinen Wein dazu."
+     ],
+     [
+      "kann müde machen",
+      "Fahr danach lieber nicht Auto."
+     ],
+     [
+      "für Kinder unzugänglich aufbewahren",
+      "Kinder dürfen das Mittel nicht finden."
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Darf ich die Tropfen auch nehmen, wenn ich schwanger bin?",
+    "Welche Nebenwirkungen kann das Mittel haben?",
+    "Das Schmerzmittel wirkt erst nach einer halben Stunde."
+   ],
+   "checks": [
+    {
+     "options": [
+      "acht",
+      "eine",
+      "drei"
+     ],
+     "answer": "drei"
+    },
+    {
+     "options": [
+      "eine Nebenwirkung",
+      "eine Wirkung",
+      "eine Therapie"
+     ],
+     "answer": "eine Nebenwirkung"
+    },
+    {
+     "say": "Nehmen Sie morgens und abends eine Tablette, am besten zum Essen. Und in dieser Zeit bitte keine Milch dazu trinken, sonst wirkt das Mittel nicht richtig.",
+     "options": [
+      "die Tablette zum Essen nehmen",
+      "die Tablette mit Milch nehmen",
+      "abends eine Tablette nehmen"
+     ],
+     "answer": "die Tablette mit Milch nehmen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Guten Tag, mein Name ist Rojas. Es geht um das Ergebnis meiner Untersuchung."
+     ],
+     [
+      "",
+      "Können Sie mich bitte mit der Station drei verbinden?"
+     ],
+     [
+      "",
+      "Könnten Sie ihr bitte ausrichten, dass ich angerufen habe?"
+     ],
+     [
+      "",
+      "Also am Dienstag um 8.40 Uhr, richtig?"
+     ],
+     [
+      "",
+      "R wie Richard, O wie Otto, J wie Julius."
+     ],
+     [
+      "",
+      "Dann bis Dienstag. Vielen Dank und auf Wiederhören!"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Frau Dr. Lang ist gerade in einer Untersuchung. Kann ich ihr etwas ausrichten?",
+    "Sie erreichen mich ab 16 Uhr unter dieser Nummer.",
+    "Ich rufe an, weil ich meinen Termin verschieben muss."
+   ],
+   "checks": [
+    {
+     "say": "Praxis Doktor Lang, guten Tag. – Guten Tag, hier ist Iryna Koval. Ich war letzten Dienstag bei Ihnen, da wurde mir Blut abgenommen. Liegen die Ergebnisse schon vor? – Einen Moment. Ja, sie sind gestern gekommen. Aber ich darf Ihnen am Telefon nichts dazu sagen. Frau Doktor Lang möchte mit Ihnen sprechen. – Ist es etwas Schlimmes? – Machen Sie sich keine Sorgen, das macht sie immer so. Können Sie morgen um Viertel vor zwölf kommen? – Da arbeite ich leider. Geht es auch nach vier? – Ja, um halb fünf ist noch etwas frei. – Gut, dann komme ich um halb fünf.",
+     "options": [
+      "Sie will sich Blut abnehmen lassen.",
+      "Sie fragt nach einem Ergebnis.",
+      "Sie fühlt sich heute schlechter."
+     ],
+     "answer": "Sie fragt nach einem Ergebnis."
+    },
+    {
+     "say": "Können Sie morgen um Viertel vor zwölf kommen? – Da arbeite ich leider. Geht es auch nach vier? – Ja, um halb fünf ist noch etwas frei. – Gut, dann komme ich um halb fünf.",
+     "options": [
+      "morgen um 11.45 Uhr",
+      "morgen um 17.30 Uhr",
+      "morgen um 16.30 Uhr"
+     ],
+     "answer": "morgen um 16.30 Uhr"
+    },
+    {
+     "options": [
+      "Könnten Sie ihm bitte etwas ausrichten?",
+      "Könnten Sie ihn bitte etwas ausrichten?",
+      "Könnten Sie mich bitte ausrichten?"
+     ],
+     "answer": "Könnten Sie ihm bitte etwas ausrichten?"
+    }
+   ]
+  },
+  {
+   "examples": [
+    "Seitdem ich regelmäßig schwimme, schlafe ich viel besser.",
+    "Er war lange abhängig von Tabletten. Heute geht es ihm gut.",
+    "Unsere neue Kollegin ist gehörlos. Wir schreiben ihr oder sprechen mit den Händen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "von",
+      "nach",
+      "auf"
+     ],
+     "answer": "nach"
+    },
+    {
+     "options": [
+      "Er ist gehörlos.",
+      "Er ist taubstumm.",
+      "Er ist stumm."
+     ],
+     "answer": "Er ist gehörlos."
+    },
+    {
+     "say": "Um zehn bin ich todmüde und gehe ins Bett. Aber um drei liege ich wieder wach und denke an die Arbeit. Und dann klingelt um sechs der Wecker.",
+     "options": [
+      "Er geht zu spät ins Bett.",
+      "Er schläft abends nicht ein.",
+      "Er wacht nachts auf."
+     ],
+     "answer": "Er wacht nachts auf."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Ihre Operation: So bereiten Sie sich vor",
+   "de": "Liebe Patientin, lieber Patient,\nin wenigen Tagen werden Sie in unserer Klinik operiert. Damit alles gut klappt, bitten wir Sie um Ihre Mithilfe.\n\nVor dem Tag der Operation\nEine Ärztin oder ein Arzt erklärt Ihnen, was gemacht wird und welche Risiken es gibt. Nehmen Sie sich für dieses Gespräch Zeit und schreiben Sie Ihre Fragen vorher auf. Wenn Sie nicht gut Deutsch sprechen, sagen Sie uns bitte spätestens drei Tage vorher Bescheid. Wir suchen dann jemanden, der übersetzt. Informieren Sie uns auch über Allergien und bringen Sie eine Liste Ihrer Medikamente mit.\n\nAm Tag der Operation\nEssen Sie nach Mitternacht nichts mehr. Wasser dürfen Sie bis zwei Stunden vor dem Termin trinken. Bitte schminken Sie sich nicht und lassen Sie Schmuck zu Hause.\n\nWenn Sie noch am selben Tag entlassen werden\nSie dürfen 24 Stunden lang nicht Auto fahren. Lassen Sie sich deshalb abholen. In der ersten Nacht sollte ein Erwachsener bei Ihnen sein. Bei starken Schmerzen oder wenn die Wunde blutet, rufen Sie uns bitte sofort an, auch nachts.",
+   "checks": [
+    {
+     "show": "Wer eine Übersetzung braucht, muss selbst jemanden mitbringen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "show": "Am Morgen vor der Operation ist ein Glas Wasser erlaubt, aber kein Brötchen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    },
+    {
+     "show": "Nach der Operation können Patienten allein mit dem eigenen Auto nach Hause fahren.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Tabletten gegen Schmerzen und Fieber",
+   "de": "Wie viel und wie oft?\nErwachsene nehmen bei Bedarf eine Tablette, höchstens drei am Tag. Warten Sie zwischen zwei Tabletten mindestens sechs Stunden. Nehmen Sie die Tabletten mit viel Wasser und nicht auf leeren Magen ein.\n\nWann dürfen Sie das Mittel nicht nehmen?\nNehmen Sie es nicht, wenn Sie schon einmal allergisch auf ein Schmerzmittel reagiert haben. Schwangere sollten vorher mit ihrer Ärztin sprechen. Trinken Sie während der Behandlung keinen Alkohol. Nehmen Sie keine anderen Schmerzmittel dazu.\n\nWelche Nebenwirkungen sind möglich?\nHäufig: Magenschmerzen. Selten: rote Haut oder Schwindel. Wenn Sie schlecht Luft bekommen, rufen Sie sofort 112 an.\n\nWie lange?\nOhne ärztlichen Rat nicht länger als drei Tage.",
+   "checks": [
+    {
+     "options": [
+      "um 12 Uhr",
+      "am nächsten Tag",
+      "um 15 Uhr"
+     ],
+     "answer": "um 15 Uhr"
+    },
+    {
+     "options": [
+      "zum Arzt gehen",
+      "ein anderes Schmerzmittel dazu nehmen",
+      "vier Tabletten am Tag nehmen"
+     ],
+     "answer": "zum Arzt gehen"
+    },
+    {
+     "options": [
+      "Sie bekommen rote Haut.",
+      "Ihnen tut der Bauch weh.",
+      "Sie bekommen keine Luft."
+     ],
+     "answer": "Ihnen tut der Bauch weh."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich habe mich den Arm gebrochen.",
+   "Ich habe mir den Arm gebrochen."
+  ],
+  [
+   "Ich habe seit gestern Kopfschmerzen gehabt.",
+   "Ich habe seit gestern Kopfschmerzen."
+  ],
+  [
+   "Den Patienten werden Blut abgenommen.",
+   "Den Patienten wird Blut abgenommen."
+  ],
+  [
+   "Können Sie sie bitte etwas ausrichten?",
+   "Können Sie ihr bitte etwas ausrichten?"
+  ],
+  [
+   "Je mehr ich mich bewege, desto ich habe Schmerzen.",
+   "Je mehr ich mich bewege, desto stärker sind die Schmerzen."
+  ],
+  [
+   "Ich nehme ein Mittel für Kopfschmerzen.",
+   "Ich nehme ein Mittel gegen Kopfschmerzen."
+  ],
+  [
+   "Ich lasse mich morgen zu untersuchen.",
+   "Ich lasse mich morgen untersuchen."
+  ]
+ ],
+ "cloze": {
+  "text": "Liebe Mama,\nmach dir bitte keine Sorgen, es geht mir schon besser. Am Montag bin ich auf der Treppe gestürzt und habe {0} das Knie verletzt. Zuerst habe ich fast nichts gespürt, aber dann ist es immer {1} geworden. In der Notaufnahme musste ich drei Stunden warten, {2} ich nur ein leichter Fall war. Dann {3} ich gründlich untersucht. Zum Glück ist nichts gebrochen. Der Arzt hat mir ein Mittel {4} die Schmerzen verschrieben. Ich soll das Bein eine Woche lang nicht {5}. Ein Kollege hilft mir beim Einkaufen. Ich habe ihn gebeten, meinem Chef {6}, dass ich diese Woche nicht komme.\nLiebe Grüße\nMarek",
+  "gaps": [
+   [
+    [
+     "mich",
+     "mir",
+     "sich"
+    ],
+    "mir"
+   ],
+   [
+    [
+     "schlimmer",
+     "schlimm",
+     "am schlimmsten"
+    ],
+    "schlimmer"
+   ],
+   [
+    [
+     "obwohl",
+     "seitdem",
+     "weil"
+    ],
+    "weil"
+   ],
+   [
+    [
+     "werde",
+     "wurde",
+     "würde"
+    ],
+    "wurde"
+   ],
+   [
+    [
+     "gegen",
+     "für",
+     "von"
+    ],
+    "gegen"
+   ],
+   [
+    [
+     "behandeln",
+     "spüren",
+     "bewegen"
+    ],
+    "bewegen"
+   ],
+   [
+    [
+     "ausrichten",
+     "auszurichten",
+     "ausgerichtet"
+    ],
+    "auszurichten"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 85,
+  "max": 125,
+  "starts": [
+   [
+    "Wo genau tut es weh, und seit wann?",
+    "Mir tut seit Freitag der linke Fuß weh, besonders hier unten."
+   ],
+   [
+    "Je …, desto …",
+    "Je länger ich stehe, desto stärker wird der Schmerz."
+   ],
+   [
+    "Haben Sie Allergien?",
+    "Ja, ich habe eine Allergie gegen Nüsse."
+   ],
+   [
+    "Sie haben ein Wort nicht verstanden. Was sagen Sie?",
+    "Entschuldigung, dieses Wort kenne ich nicht. Könnten Sie es einfacher erklären?"
+   ],
+   [
+    "Der Anrufbeantworter der Praxis: Piep!",
+    "Guten Tag, mein Name ist Rojas, R-O-J-A-S. Ich möchte meinen Termin am Montag verschieben. Bitte rufen Sie mich zurück: 0221 000038, ich wiederhole: 0221 000038. Vielen Dank!"
+   ]
+  ],
+  "model": "Auf dem Foto sieht man ein Wartezimmer mit fünf Personen. Links sitzt eine Frau, die sehr blass ist. Neben ihr liest ein älterer Mann eine Zeitschrift, und ein Kind spielt auf dem Boden. Wahrscheinlich warten sie schon lange.\nBei uns in Kolumbien geht man oft zuerst in die Apotheke, während man hier einen Termin beim Hausarzt macht. Am Anfang fand ich das kompliziert. Letztes Jahr habe ich mir in der Küche die Hand verbrannt. In der Notaufnahme wurde die Wunde sofort verbunden, und man hat mir alles in Ruhe erklärt. Gut finde ich, dass ich nur meine Karte zeigen musste. Weniger gut ist, dass man auf einen Termin beim Facharzt manchmal Monate wartet."
+ },
+ "words": [
+  [
+   "der Notfall",
+   "noun",
+   "Das ist ein Notfall, kommen Sie schnell!",
+   "die Notfälle",
+   ""
+  ],
+  [
+   "die Klinik",
+   "noun",
+   "Meine Tante arbeitet in einer großen Klinik.",
+   "die Kliniken",
+   ""
+  ],
+  [
+   "operieren",
+   "verb",
+   "Mein Vater wird morgen operiert.",
+   "",
+   "operiert, hat operiert; oft Passiv: ich werde operiert"
+  ],
+  [
+   "der Pfleger",
+   "noun",
+   "Der Pfleger bringt mir gleich ein Glas Wasser.",
+   "die Pfleger",
+   "Frau: die Pflegerin"
+  ],
+  [
+   "pflegen",
+   "verb",
+   "Sie pflegt seit zwei Jahren ihre Mutter.",
+   "",
+   "pflegt, hat gepflegt"
+  ],
+  [
+   "behandeln",
+   "verb",
+   "Diese Krankheit kann man gut behandeln.",
+   "",
+   "behandelt, hat behandelt"
+  ],
+  [
+   "die Wunde",
+   "noun",
+   "Die Wunde muss sauber bleiben.",
+   "die Wunden",
+   ""
+  ],
+  [
+   "das Blut",
+   "noun",
+   "Auf deinem Hemd ist Blut!",
+   "",
+   ""
+  ],
+  [
+   "bluten",
+   "verb",
+   "Deine Nase blutet, hier ist ein Taschentuch.",
+   "",
+   "blutet, hat geblutet"
+  ],
+  [
+   "das Pflaster",
+   "noun",
+   "Hast du ein Pflaster für meinen Fuß?",
+   "die Pflaster",
+   ""
+  ],
+  [
+   "die Spritze",
+   "noun",
+   "Vor Spritzen habe ich keine Angst.",
+   "die Spritzen",
+   ""
+  ],
+  [
+   "die Infektion",
+   "noun",
+   "Mit dieser Infektion sollten Sie im Bett bleiben.",
+   "die Infektionen",
+   ""
+  ],
+  [
+   "der Virus",
+   "noun",
+   "Im Kindergarten geht gerade ein Virus um.",
+   "die Viren",
+   "auch: das Virus"
+  ],
+  [
+   "das Schmerzmittel",
+   "noun",
+   "Ohne Schmerzmittel konnte ich nicht schlafen.",
+   "die Schmerzmittel",
+   ""
+  ],
+  [
+   "die Therapie",
+   "noun",
+   "Die Therapie dauert sechs Wochen.",
+   "die Therapien",
+   ""
+  ],
+  [
+   "wirken",
+   "verb",
+   "Der Tee wirkt gut gegen Husten.",
+   "",
+   "wirkt, hat gewirkt"
+  ],
+  [
+   "die Wirkung",
+   "noun",
+   "Die Wirkung hält ungefähr acht Stunden an.",
+   "die Wirkungen",
+   ""
+  ],
+  [
+   "die Nebenwirkung",
+   "noun",
+   "Bei mir hatte die Spritze keine Nebenwirkungen.",
+   "die Nebenwirkungen",
+   ""
+  ],
+  [
+   "die Allergie",
+   "noun",
+   "Im Frühling ist meine Allergie besonders stark.",
+   "die Allergien",
+   "gegen + Akkusativ"
+  ],
+  [
+   "die Krankenversicherung",
+   "noun",
+   "Ihre Krankenversicherung schickt Ihnen eine neue Karte.",
+   "die Krankenversicherungen",
+   ""
+  ],
+  [
+   "der Atem",
+   "noun",
+   "Halten Sie bitte kurz den Atem an!",
+   "",
+   ""
+  ],
+  [
+   "blass",
+   "adjective",
+   "Warum bist du so blass?",
+   "",
+   ""
+  ],
+  [
+   "die Brust",
+   "noun",
+   "Der Husten sitzt tief in der Brust.",
+   "die Brüste",
+   "für den ganzen Teil des Körpers nur Singular"
+  ],
+  [
+   "das Knie",
+   "noun",
+   "Beim Treppensteigen tun mir die Knie weh.",
+   "die Knie",
+   ""
+  ],
+  [
+   "der Knochen",
+   "noun",
+   "Milch ist gut für die Knochen.",
+   "die Knochen",
+   ""
+  ],
+  [
+   "die Haut",
+   "noun",
+   "Ihre Haut verträgt keine Sonne.",
+   "die Häute",
+   "meist Singular"
+  ],
+  [
+   "die Nase",
+   "noun",
+   "Mir läuft die Nase.",
+   "die Nasen",
+   ""
+  ],
+  [
+   "der Finger",
+   "noun",
+   "Der Ring passt nicht mehr an meinen Finger.",
+   "die Finger",
+   ""
+  ],
+  [
+   "die Schulter",
+   "noun",
+   "Er trägt das Kind auf den Schultern.",
+   "die Schultern",
+   ""
+  ],
+  [
+   "der Nerv",
+   "noun",
+   "Der Zahnarzt sagt, der Nerv ist gesund.",
+   "die Nerven",
+   "jemandem auf die Nerven gehen"
+  ],
+  [
+   "schwitzen",
+   "verb",
+   "Bei dieser Hitze schwitzt jeder.",
+   "",
+   "schwitzt, hat geschwitzt"
+  ],
+  [
+   "der Schlaf",
+   "noun",
+   "Kinder brauchen viel Schlaf.",
+   "",
+   ""
+  ],
+  [
+   "erschöpft",
+   "adjective",
+   "Nach dem Umzug waren wir total erschöpft.",
+   "",
+   ""
+  ],
+  [
+   "bewegen",
+   "verb",
+   "Bewegen Sie bitte den linken Arm!",
+   "",
+   "(sich) bewegen; bewegt, hat bewegt"
+  ],
+  [
+   "die Bewegung",
+   "noun",
+   "Jede Bewegung tut ihm weh.",
+   "die Bewegungen",
+   ""
+  ],
+  [
+   "beruhigen",
+   "verb",
+   "Der Vater beruhigt das weinende Kind.",
+   "",
+   "(sich) beruhigen; beruhigt, hat beruhigt"
+  ],
+  [
+   "die Sucht",
+   "noun",
+   "Sie hat ihre Sucht nach vielen Jahren besiegt.",
+   "die Süchte",
+   "süchtig nach + Dativ"
+  ],
+  [
+   "blind",
+   "adjective",
+   "Der Hund hilft einem blinden Mann über die Straße.",
+   "",
+   ""
+  ],
+  [
+   "taub",
+   "adjective",
+   "Meine Oma ist auf einem Ohr taub.",
+   "",
+   "auch: gehörlos"
+  ],
+  [
+   "verbinden",
+   "verb",
+   "Bleiben Sie dran, ich verbinde Sie.",
+   "",
+   "verbindet, verband, hat verbunden"
+  ],
+  [
+   "ausrichten",
+   "verb",
+   "Richten Sie Ihrer Frau bitte Grüße aus!",
+   "",
+   "jemandem etwas ausrichten; richtet aus, hat ausgerichtet"
+  ],
+  [
+   "spüren",
+   "verb",
+   "Spüren Sie etwas, wenn ich hier drücke?",
+   "",
+   "spürt, hat gespürt"
+  ],
+  [
+   "heben",
+   "verb",
+   "Nach der Operation darf er nichts Schweres heben.",
+   "",
+   "hebt, hob, hat gehoben"
+  ]
+ ],
+ "also": {
+  "17": [
+   "Könnten Sie mir das noch einmal erklären?",
+   "Könnten Sie mir das noch einmal bitte erklären?",
+   "Könnten Sie das bitte noch einmal erklären?"
+  ],
+  "23": [
+   "Ich lasse mein Knie morgen untersuchen"
+  ],
+  "26": [
+   "Bevor ich es unterschreibe, lese ich das Formular.",
+   "Bevor ich unterschreibe, lese ich das Formular."
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "Wo tut es weh?",
+     "Im linken Knie."
+    ],
+    [
+     "Seit wann?",
+     "Seit vorgestern."
+    ],
+    [
+     "Wie stark?",
+     "Ungefähr fünf von zehn."
+    ],
+    [
+     "Wann wird es schlimmer?",
+     "Sobald ich laufe."
+    ],
+    [
+     "Was nehmen Sie dagegen?",
+     "Dreimal täglich zehn Tropfen."
+    ]
+   ]
+  ],
+  [
+   "match",
+   [
+    [
+     "Der Finger blutet.",
+     "ein Pflaster"
+    ],
+    [
+     "Der Kopf tut weh.",
+     "ein Schmerzmittel"
+    ],
+    [
+     "Man hustet die ganze Nacht.",
+     "ein Hustensaft"
+    ],
+    [
+     "Man möchte zum Facharzt.",
+     "eine Überweisung"
+    ],
+    [
+     "Man versteht den Arzt nicht.",
+     "eine Dolmetscherin"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Ich rufe 116 117 an.",
+    "Ich rufe 112 an.",
+    "Ich fahre morgen mit ihm zum Hausarzt."
+   ],
+   "Ich rufe 112 an."
+  ],
+  [
+   "hear",
+   "Sie erreichen die Station unter null zwei zwei eins, null null null null vierundzwanzig.",
+   [
+    "0221 000042",
+    "0221 000074",
+    "0221 000024"
+   ],
+   "0221 000024"
+  ],
+  [
+   "gap",
+   "Beim Kochen habe ich mir ___ Hand verbrannt.",
+   "die"
+  ],
+  [
+   "gap",
+   "Seit dem Training tut ___ die Schulter weh.",
+   "mir"
+  ],
+  [
+   "gap",
+   "Ich habe ___ im Urlaub erkältet, deshalb huste ich noch.",
+   "mich"
+  ],
+  [
+   "choice",
+   [
+    "Die Wunde wird jeden Morgen verbunden.",
+    "Die Wunde verbindet jeden Morgen.",
+    "Die Wunde hat jeden Morgen verbunden."
+   ],
+   "Die Wunde wird jeden Morgen verbunden."
+  ],
+  [
+   "gap",
+   "Vor dem Frühstück ___ den Patienten Blut abgenommen.",
+   "wird"
+  ],
+  [
+   "listen",
+   "Können Sie mir bitte ein neues Pflaster geben?",
+   "Können Sie mir bitte ein neues ___ geben?",
+   "Pflaster"
+  ],
+  [
+   "gap",
+   "Das Mittel hilft schnell. Die ___ beginnt schon nach zehn Minuten. (wirken)",
+   "Wirkung"
+  ],
+  [
+   "gap",
+   "Sie sitzen zu viel. Ihnen fehlt ___ . (sich bewegen)",
+   "Bewegung"
+  ],
+  [
+   "hear",
+   "Guten Tag, Frau Simon, hier ist die Klinik am Park. Es geht um Ihren Termin am Donnerstag um neun. Es bleibt alles, wie wir es besprochen haben. Nur eine Bitte: Wir haben noch keine Liste Ihrer Medikamente. Bitte bringen Sie sie am Donnerstag mit. Vielen Dank!",
+   [
+    "einen neuen Termin machen",
+    "eine Liste mitbringen",
+    "heute noch in die Klinik kommen"
+   ],
+   "eine Liste mitbringen"
+  ],
+  [
+   "choice",
+   [
+    "Ein Junge, der zehn ist.",
+    "Ein Baby, das Fieber hat.",
+    "Ein Mädchen, das vierzehn ist."
+   ],
+   "Ein Mädchen, das vierzehn ist."
+  ],
+  [
+   "gap",
+   "Haben Sie etwas ___ meine Allergie? Mir läuft den ganzen Tag die Nase.",
+   "gegen"
+  ],
+  [
+   "order",
+   "Je mehr ich trinke, desto besser fühle ich mich"
+  ],
+  [
+   "rewrite",
+   "Erklären Sie mir das noch einmal! → Könnten Sie …",
+   "Könnten Sie mir das bitte noch einmal erklären?"
+  ],
+  [
+   "choice",
+   [
+    "Könnten Sie ihr bitte ausrichten, dass ich später komme?",
+    "Könnten Sie sie bitte verbinden, dass ich später komme?",
+    "Könnten Sie ihr bitte beruhigen, dass ich später komme?"
+   ],
+   "Könnten Sie ihr bitte ausrichten, dass ich später komme?"
+  ],
+  [
+   "listen",
+   "Bleiben Sie bitte am Apparat, ich verbinde Sie mit der Abteilung.",
+   "Bleiben Sie bitte am Apparat, ich ___ Sie mit der Abteilung.",
+   "verbinde"
+  ],
+  [
+   "hear",
+   "Was kann ich für Sie tun? – Ach, wissen Sie, eigentlich tut mir nichts weh. Aber ich bin den ganzen Tag müde und kann mich bei der Arbeit nicht konzentrieren. – Wie viele Stunden schlafen Sie denn? – Vier, höchstens fünf. Dann bin ich wach.",
+   [
+    "Er hat starke Schmerzen.",
+    "Er braucht eine Krankmeldung wegen einer Verletzung.",
+    "Er schläft zu wenig."
+   ],
+   "Er schläft zu wenig."
+  ],
+  [
+   "rewrite",
+   "Die Pflegerin misst zweimal täglich den Blutdruck. → Der Blutdruck …",
+   "Der Blutdruck wird zweimal täglich gemessen."
+  ],
+  [
+   "gap",
+   "Er hat eine schwere Kiste ___ . Jetzt kann er nicht mehr gerade stehen. (heben)",
+   "gehoben"
+  ],
+  [
+   "order",
+   "Ich lasse morgen mein Knie untersuchen"
+  ],
+  [
+   "choice",
+   [
+    "Meine Nachbarin ist taubstumm und spricht mit den Händen.",
+    "Meine Nachbarin ist gehörlos und spricht mit den Händen.",
+    "Meine Nachbarin ist gehörloses und spricht mit den Händen."
+   ],
+   "Meine Nachbarin ist gehörlos und spricht mit den Händen."
+  ],
+  [
+   "gap",
+   "Viele Menschen sind abhängig ___ ihrem Handy.",
+   "von"
+  ],
+  [
+   "rewrite",
+   "Ich lese das Formular. Dann unterschreibe ich es. → Bevor …",
+   "Bevor ich das Formular unterschreibe, lese ich es."
+  ],
+  [
+   "choice",
+   [
+    "Ich bezahle und schicke die Rechnung an die Versicherung.",
+    "Ich zeige in der Praxis noch einmal meine Karte.",
+    "Ich warte, bis die Praxis die Kasse anruft."
+   ],
+   "Ich bezahle und schicke die Rechnung an die Versicherung."
+  ],
+  [
+   "hear",
+   "Liebe Besucherinnen und Besucher, unsere Besuchszeit endet heute um zwanzig Uhr. Bitte verabschieden Sie sich jetzt von Ihren Angehörigen. Die Cafeteria im Erdgeschoss ist noch bis zwanzig Uhr dreißig geöffnet.",
+   [
+    "für Patienten, die heute entlassen werden",
+    "für Leute, die jemanden besucht haben",
+    "für Pfleger, die Nachtdienst haben"
+   ],
+   "für Leute, die jemanden besucht haben"
+  ],
+  [
+   "gap",
+   "Die Frau, für ___ ich übersetzt habe, wird heute operiert.",
+   "die"
+  ],
+  [
+   "rewrite",
+   "Sie hat Schmerzen. Sie nimmt keine Tabletten. → Obwohl …",
+   "Obwohl sie Schmerzen hat, nimmt sie keine Tabletten."
+  ],
+  [
+   "speak",
+   "Ich messe jetzt Ihren Blutdruck. Halten Sie den Arm bitte ruhig."
+  ],
+  [
+   "speak",
+   "Könnten Sie mich bitte mit Frau Doktor Lang verbinden?"
+  ]
+ ]
+}

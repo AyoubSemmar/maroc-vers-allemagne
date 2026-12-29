@@ -13,13 +13,13 @@
   "lines": [
    "Sind diese Leute auf dem Bild deine Verwandten, Oleh?",
    "Genau. Hier siehst du Iryna, ich bin mit ihr verheiratet. Und hier ist Sofia, unser Kind.",
-   "Wie viele Jahre hat euer Mädchen?",
-   "Sie hat 6 Jahre. Hast du selbst auch Söhne oder Töchter?",
+   "Wann ist euer Kind geboren?",
+   "Vor 6 Jahren. Und du? Hast du auch einen Sohn oder eine Tochter?",
    "Nein, bis jetzt nicht. Ich und mein Ehemann leben ohne Familie in Deutschland.",
    "Und an welchem Ort leben dein Vater und deine Mutter?",
-   "In Indien. Dort lebt auch meine Schwester. Ihr Ehemann behandelt Kranke.",
+   "In Indien. Dort lebt auch meine Schwester. Ihr Ehemann arbeitet im Krankenhaus.",
    "Gibt es bei dir auch einen Bruder?",
-   "Genau. Er ist nicht verheiratet. Er mag seine Arbeit und sein Tier, das bellt, sehr gern."
+   "Genau. Er ist nicht verheiratet. Seine Arbeit und sein Tier findet er toll."
   ],
   "checks": [
    [
@@ -54,7 +54,7 @@
    "examples": [
     "Gibt es bei Ihnen Brüder oder Schwestern?",
     "Bei mir sind es 2 Brüder und 1 Schwester.",
-    "Opa und Oma haben schon viele Jahre.",
+    "Opa und Oma sind schon über 80.",
     "Unsere große Familie hat sehr viele Personen."
    ],
    "checks": [
@@ -81,7 +81,7 @@
     "dein (du)"
    ],
    "examples": [
-    "Hier sehen Sie meinen kleinen Jungen.",
+    "Hier sehen Sie mein Kind, es ist ein Junge.",
     "Mama macht sehr gutes Essen.",
     "Gehört dieser Wagen dir?",
     "An welchem Ort haben deine Brüder ihre Arbeit?"
@@ -128,7 +128,7 @@
      "der Sohn: kein -e."
     ],
     [
-     "Die Tochter gehört zu Herr Keller. Welches Wort passt?",
+     "Die Tochter gehört zu Herrn Keller. Welches Wort passt?",
      "Der Besitzer ist ein Mann: sein. die Tochter: -e dazu.",
      "Der Besitzer ist ein Mann, also sein-, nicht ihr-.",
      "die Tochter braucht das -e."
@@ -187,9 +187,9 @@
    "examples": [
     "Das Mädchen, das zu uns gehört, heißt Sofia.",
     "Gehört der Hund zu dir und den anderen?",
-    "Wie viele Jahre haben die Söhne und Töchter von euch?",
+    "Wann sind eure Söhne und Töchter geboren?",
     "Oleh und Iryna wollen ihr Mädchen finden.",
-    "Frau Lang, welche Arbeit hat der Mann an Ihrer Seite?"
+    "Frau Lang, Sie sind verheiratet. Welchen Beruf hat Ihr Ehemann?"
    ],
    "checks": [
     [
@@ -199,7 +199,7 @@
      "-en ist nur für der-Wörter nach Verben wie suchen."
     ],
     [
-     "Sie sprechen höflich mit Herr Blum. Welches Wort passt?",
+     "Sie sprechen höflich mit Herrn Blum. Welches Wort passt?",
      "Sie → Ihre, mit großem Buchstaben.",
      "Mit kleinem Buchstaben heißt es: die Familie von einer Frau oder von mehreren.",
      "eure ist für Freunde, nicht für eine Person mit Sie."
@@ -258,7 +258,7 @@
     "Ich habe keine Ehefrau und keinen Ehemann, ich bin ledig.",
     "Die Ehe von meiner Schwester ist zu Ende.",
     "Leider lebt mein Opa nicht mehr.",
-    "Unser Junge heißt Adam und hat 4 Jahre."
+    "Der Name von unserem Jungen ist Adam. Vor 4 Jahren ist er geboren."
    ],
    "checks": [
     [
@@ -339,7 +339,7 @@
   "startsTask": "5 Fragen über Sie, wie in der Sprechprüfung oder in einem Gespräch. Antworten Sie laut. Sehen Sie dann eine mögliche Antwort an.",
   "startsText": [
    "Ja, ich habe eine Ehefrau, sie heißt Iryna.",
-   "Ja, ich habe ein Mädchen. Sie hat 6 Jahre.",
+   "Ja, ein Mädchen. Es ist vor 6 Jahren geboren.",
    "Ja, ich habe einen Bruder, der Yassin heißt.",
    "Mama und Papa leben in Indien.",
    "Mein Ehemann macht Programme für den Computer."
@@ -361,39 +361,39 @@
  "words": [
   [
    "Vater, Mutter, Kinder und andere Verwandte",
-   "Wir sind sehr viele Leute zu Hause."
+   "Wir sind sehr viele Personen: Eltern, Kinder, Großeltern …"
   ],
   [
-   "Vater und Mutter (nur Mehrzahl)",
-   "Mama und Papa haben Freude am Essenmachen."
+   "Vater und Mutter (nur Plural)",
+   "Mama und Papa sind gern in der Küche."
   ],
   [
    "ein Junge oder Mann mit denselben Eltern",
-   "Er unterrichtet in einer Schule und gehört zu ihr."
+   "Die zwei haben dieselben Eltern. Er arbeitet in einer Schule."
   ],
   [
    "ein Mädchen oder eine Frau mit denselben Eltern",
    "Die Tochter von seinen Eltern lernt in Bonn an der Universität."
   ],
   [
-   "Brüder und Schwestern (nur Mehrzahl)",
+   "Brüder und Schwestern (nur Plural)",
    "Ich habe 3 Brüder und Schwestern."
   ],
   [
    "ein männliches Kind von jemandem",
-   "Ihr Junge tritt mit Freude den Ball."
+   "Der Junge von ihr hat oft einen Ball am Fuß."
   ],
   [
    "ein weibliches Kind von jemandem",
    "Unser Mädchen übt, sich im Wasser zu bewegen."
   ],
   [
-   "die Eltern von Vater oder Mutter (nur Mehrzahl)",
+   "die Eltern von Vater oder Mutter (nur Plural)",
    "Oma und Opa leben in Bonn."
   ],
   [
    "die Mutter von Vater oder Mutter",
-   "Die Mama von ihrer Mama hat 85 Jahre."
+   "Die Mama von ihrer Mama ist vor 85 Jahren geboren."
   ],
   [
    "der Vater von Vater oder Mutter",
@@ -401,11 +401,11 @@
   ],
   [
    "die Mutter der Eltern (im Alltag)",
-   "Meine Großmutter nimmt gern Tee."
+   "Für die Mama von meiner Mama ist Tee das beste Getränk."
   ],
   [
    "der Vater der Eltern (im Alltag)",
-   "Mein Großvater hat ein Tier, das bellt."
+   "Der Papa von meinem Papa hat ein Tier. Es macht „wau, wau!“."
   ],
   [
    "die Schwester von Vater oder Mutter",
@@ -421,11 +421,11 @@
   ],
   [
    "die Frau in einer Ehe (Wort im Formular)",
-   "Seine Frau hat als Beruf: Essen machen."
+   "Er ist verheiratet. Seine Frau hat einen Beruf in der Küche."
   ],
   [
    "mit jemandem eine Ehe beginnen",
-   "Am Ende der Woche wird ein Paar Mann und Frau."
+   "Am Samstag werden die zwei Mann und Frau."
   ],
   [
    "mit einem Ehemann oder einer Ehefrau",
@@ -453,7 +453,7 @@
   ],
   [
    "wissen, wer eine Person ist oder wie ein Ort ist",
-   "Deine Schwester ist mir nicht neu."
+   "Ich weiß, wer deine Schwester ist."
   ],
   [
    "zum ersten Mal mit jemandem sprechen",
@@ -465,7 +465,7 @@
   ],
   [
    "ein großer Mensch, kein Kind mehr",
-   "2 große Leute und 1 Junge, bitte."
+   "2 Personen über 18 und 1 Junge, bitte."
   ],
   [
    "ohne andere Leute",
@@ -481,7 +481,7 @@
   ],
   [
    "für jemanden sorgen",
-   "Mein Mann sorgt für die Söhne und Töchter."
+   "Die Kinder brauchen etwas? Mein Mann ist für sie da."
   ]
  ],
  "practice": [
@@ -566,8 +566,8 @@
    "nicht steht vor dem Ort."
   ],
   [
-   "Ordnen Sie die Wörter: Fragen Sie eine Freundin: An welchem Ort hat ihr Mann im Moment seine Arbeit?",
-   "Fragewort, Verb, dann die Person."
+   "Ordnen Sie die Wörter: Fragen Sie eine Freundin: Ihr Mann hat eine neue Firma. In welcher Stadt ist sie?",
+   "W-Wort, Verb, dann die Person."
   ],
   [
    "Schreiben Sie ihr mit der richtigen Endung.",
@@ -586,7 +586,7 @@
    "wir → unser. die Oma: unsere."
   ],
   [
-   "Ordnen Sie die Wörter: Sagen Sie, dass der Bruder Ihrer Eltern ein Rätsel für Sie ist. Benutzen Sie „verstehen“.",
+   "Ordnen Sie die Wörter: Der Bruder von Ihrer Mutter spricht sehr schnell, und das ist ein Problem für Sie.",
    "meinen Onkel steht vor nicht, und nicht ist am Ende."
   ],
   [
@@ -606,7 +606,7 @@
    "Das Verb steht zuerst."
   ],
   [
-   "Sagen Sie: Der Mann an Ihrer Seite lebt in Köln. Sein Beruf: Fahrer. Benutzen Sie „wohnen“ und „arbeiten als“.",
+   "Sprechen Sie über Ihren Ehemann. Sein Zuhause ist in Köln, sein Beruf ist Fahrer. Sagen Sie das in einem Satz. Benutzen Sie „wohnen“ und „arbeiten als“.",
    ""
   ],
   [

@@ -1,0 +1,1255 @@
+{
+ "id": "b1-34",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "So geht das nicht: Verträge, Geld, Beschwerden",
+ "dialogue": {
+  "titleDe": "Das kaputte Handy",
+  "lines": [
+   [
+    "Verkäufer",
+    "Guten Tag! Was kann ich für Sie tun?"
+   ],
+   [
+    "Diego",
+    "Guten Tag. Ich möchte dieses Handy reklamieren. Ich habe es vor drei Wochen bei Ihnen gekauft, und seit gestern lädt es nicht mehr."
+   ],
+   [
+    "Verkäufer",
+    "Haben Sie es fallen lassen?"
+   ],
+   [
+    "Diego",
+    "Nein. Ich habe auch ein anderes Kabel ausprobiert. Hier ist die Quittung."
+   ],
+   [
+    "Verkäufer",
+    "Dann schicken Sie es bitte an den Hersteller. Die Adresse steht im Heft."
+   ],
+   [
+    "Diego",
+    "Es tut mir leid, aber damit bin ich nicht einverstanden. Ich habe das Gerät bei Ihnen gekauft. Für den Mangel sind Sie verantwortlich, nicht der Hersteller."
+   ],
+   [
+    "Verkäufer",
+    "Sie haben recht. Wir können es reparieren lassen. Das dauert ungefähr drei Wochen."
+   ],
+   [
+    "Diego",
+    "So lange kann ich nicht auf mein Handy verzichten. Ich hätte lieber ein neues Gerät."
+   ],
+   [
+    "Verkäufer",
+    "Das Modell ist gerade nicht da. Am Freitag bekommen wir wieder welche. Wären Sie damit einverstanden?"
+   ],
+   [
+    "Diego",
+    "Ja, das ist ein gutes Angebot. Könnten Sie mir das bitte kurz schriftlich geben?"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Es ist auf den Boden gefallen.",
+     "Der Akku lädt nicht mehr.",
+     "Das Kabel fehlt."
+    ],
+    "answer": "Der Akku lädt nicht mehr."
+   },
+   {
+    "options": [
+     "Diego soll ein teureres Handy kaufen.",
+     "Diego soll die Quittung suchen.",
+     "Diego soll sich selbst an den Hersteller wenden."
+    ],
+    "answer": "Diego soll sich selbst an den Hersteller wenden."
+   },
+   {
+    "options": [
+     "Diego bekommt am Freitag ein neues Handy.",
+     "Diego bekommt sofort sein Geld zurück.",
+     "Das Handy wird drei Wochen lang repariert."
+    ],
+    "answer": "Diego bekommt am Freitag ein neues Handy."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "verlängert sich auf unbestimmte Zeit",
+      ""
+     ],
+     [
+      "Mindestlaufzeit: 12 Monate",
+      ""
+     ],
+     [
+      "Kündigungsfrist: ein Monat",
+      ""
+     ],
+     [
+      "monatlich zum Ersten",
+      ""
+     ],
+     [
+      "einmalige Gebühr",
+      ""
+     ]
+    ]
+   },
+   "examples": [
+    "Der Anbieter hat den Preis erhöht, ohne mich zu fragen.",
+    "Ich habe die Zeitung für ein halbes Jahr abonniert.",
+    "Die Vertreterin war nett, aber ich habe nichts unterschrieben."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Er muss noch bis September 2028 bleiben.",
+      "Er kann mit einer Frist von einem Monat kündigen.",
+      "Der Vertrag ist automatisch zu Ende."
+     ],
+     "answer": "Er kann mit einer Frist von einem Monat kündigen."
+    },
+    {
+     "options": [
+      "9,99 Euro",
+      "34,98 Euro",
+      "24,99 Euro"
+     ],
+     "answer": "24,99 Euro"
+    },
+    {
+     "options": [
+      "Ich lese das zuerst in Ruhe. Lassen Sie mir die Unterlagen da.",
+      "Gut, wenn es nur für die Information ist.",
+      "Verschwinden Sie, Sie Verbrecher!"
+     ],
+     "answer": "Ich lese das zuerst in Ruhe. Lassen Sie mir die Unterlagen da."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      ""
+     ]
+    ]
+   },
+   "examples": [
+    "Der Käufer kann zwischen Reparatur und neuem Gerät wählen.",
+    "Der Pullover, den ich bestellt habe, ist mir zu eng. Ich widerrufe den Kauf.",
+    "Ich habe die Lampe reklamiert, weil sie nach zwei Tagen kaputt war."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Sie hat vierzehn Tage Zeit für den Widerruf.",
+      "Der Hersteller muss ihr einen anderen Mantel schicken.",
+      "Sie kann nur fragen, ob das Geschäft den Mantel zurücknimmt."
+     ],
+     "answer": "Sie kann nur fragen, ob das Geschäft den Mantel zurücknimmt."
+    },
+    {
+     "options": [
+      "der Verkäufer",
+      "der Hersteller",
+      "die Verbraucherzentrale"
+     ],
+     "answer": "der Verkäufer"
+    },
+    {
+     "options": [
+      "einen Rucksack aus dem Internet",
+      "eine Torte mit dem Namen Ihres Kindes",
+      "eine Lampe, die Sie am Telefon bestellt haben"
+     ],
+     "answer": "eine Torte mit dem Namen Ihres Kindes"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "kaufen",
+      "der Kauf, der Einkauf"
+     ],
+     [
+      "zahlen",
+      "die Zahlung"
+     ],
+     [
+      "einzahlen",
+      "die Einzahlung"
+     ],
+     [
+      "einnehmen",
+      "die Einnahme"
+     ],
+     [
+      "verlieren",
+      "der Verlust"
+     ],
+     [
+      "gewinnen",
+      "der Gewinn"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich habe kein Bargeld dabei. Kann ich mit Karte zahlen?",
+    "Wir finanzieren das Auto mit einem Kredit von der Bank.",
+    "Der Betrag wird am Monatsende vom Konto abgebucht."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Mit den Raten ist der Fernseher billiger.",
+      "Mit den Raten zahlt man mehr als 1.000 Euro.",
+      "Beide Angebote kosten gleich viel."
+     ],
+     "answer": "Mit den Raten zahlt man mehr als 1.000 Euro."
+    },
+    {
+     "options": [
+      "Ich möchte Geld abheben.",
+      "Ich möchte Geld leihen.",
+      "Ich möchte Geld einzahlen."
+     ],
+     "answer": "Ich möchte Geld einzahlen."
+    },
+    {
+     "options": [
+      "Verlust",
+      "Gewinn",
+      "Betrag"
+     ],
+     "answer": "Verlust"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Ich habe die Rechnung schon bezahlt. Den Beleg lege ich bei."
+     ],
+     [
+      "",
+      "Der Betrag stimmt nicht. Bitte prüfen Sie die Rechnung."
+     ],
+     [
+      "",
+      "Könnte ich die Summe in drei Raten bezahlen?"
+     ],
+     [
+      "",
+      "Mit Ihrer Firma habe ich keinen Vertrag geschlossen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Er hat Schulden, obwohl er gut verdient.",
+    "Die Beratung hat mir geholfen, meine Ausgaben zu ordnen.",
+    "Wegen eines Fehlers wurde der Betrag doppelt abgebucht."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Er wirft die Mahnung weg, weil er schon bezahlt hat.",
+      "Er bezahlt sicherheitshalber noch einmal.",
+      "Er schreibt der Firma und schickt den Beleg mit."
+     ],
+     "answer": "Er schreibt der Firma und schickt den Beleg mit."
+    },
+    {
+     "say": "Guten Tag, hier ist Lindner. Ich habe heute eine Mahnung über 180 Euro von Ihnen bekommen. Die Rechnung ist richtig, aber ich kann im Moment nicht alles auf einmal bezahlen. Wäre es möglich, jeden Monat 60 Euro zu überweisen? Bitte rufen Sie mich zurück.",
+     "options": [
+      "in Raten zahlen",
+      "weniger bezahlen",
+      "die Rechnung noch einmal bekommen"
+     ],
+     "answer": "in Raten zahlen"
+    },
+    {
+     "options": [
+      "eine Firma aus einer Internetanzeige",
+      "die Schuldnerberatung der Stadt",
+      "der Vertreter an der Tür"
+     ],
+     "answer": "die Schuldnerberatung der Stadt"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "bis zum 28. Juni",
+      ""
+     ],
+     [
+      "innerhalb von zwei Wochen",
+      ""
+     ],
+     [
+      "innerhalb eines Monats",
+      ""
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Das Regal, das Sie geliefert haben, ist nicht komplett. Es fehlen vier Schrauben.",
+    "Bitte teilen Sie mir bis Freitag mit, wann ich das neue Gerät bekomme.",
+    "Ich möchte das Gerät nicht behalten und bitte um mein Geld."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Seit dem 10. Juni geht das Gerät nach fünf Minuten von allein aus.",
+      "Das Gerät ist einfach schrecklich, und ich ärgere mich sehr darüber.",
+      "Mit dem Gerät stimmt irgendetwas nicht, bitte tun Sie etwas."
+     ],
+     "answer": "Seit dem 10. Juni geht das Gerät nach fünf Minuten von allein aus."
+    },
+    {
+     "options": [
+      "Ich bitte Sie, dass mir ein neues Gerät schicken.",
+      "Ich bitte Ihnen, mir ein neues Gerät zu schicken.",
+      "Ich bitte Sie, mir ein neues Gerät zu schicken."
+     ],
+     "answer": "Ich bitte Sie, mir ein neues Gerät zu schicken."
+    },
+    {
+     "options": [
+      "möglichst bald",
+      "bis zum 28. Juni",
+      "wenn Sie Zeit haben"
+     ],
+     "answer": "bis zum 28. Juni"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Hiermit kündige ich mein Abonnement."
+     ],
+     [
+      "",
+      "zum 31. August 2027 / zum nächstmöglichen Termin"
+     ],
+     [
+      "",
+      "Bitte bestätigen Sie mir den Eingang meiner Kündigung."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich habe rechtzeitig gekündigt, aber der Beitrag wurde trotzdem abgebucht.",
+    "Haben Sie schon eine Bestätigung erhalten?",
+    "Er hat sein Konto aufgelöst und das Geld mitgenommen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "warum sie den Vertrag nicht mehr will",
+      "welcher Vertrag gemeint ist",
+      "wie lange sie schon Kundin ist"
+     ],
+     "answer": "welcher Vertrag gemeint ist"
+    },
+    {
+     "options": [
+      "Ich schicke die Kündigung noch einmal, und zwar als Einschreiben.",
+      "Ich warte, bis das Geld wieder abgebucht wird.",
+      "Ich lösche die E-Mail, weil sie nicht angekommen ist."
+     ],
+     "answer": "Ich schicke die Kündigung noch einmal, und zwar als Einschreiben."
+    },
+    {
+     "options": [
+      "für das Fitnessstudio",
+      "für den Handyvertrag",
+      "für den Mietvertrag"
+     ],
+     "answer": "für den Mietvertrag"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Sie haben mich betrogen!",
+      "Der Betrag auf der Rechnung ist höher als im Vertrag."
+     ],
+     [
+      "Ich will sofort mein Geld!",
+      "Ich möchte mein Geld bis zum 28. Juni zurückhaben."
+     ],
+     [
+      "Das ist mir egal!",
+      "Das verstehe ich, aber es löst mein Problem nicht."
+     ],
+     [
+      "Sie antworten ja nie!",
+      "Auf meine E-Mail vom 3. Juni habe ich noch keine Antwort bekommen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich verstehe, dass Sie viel zu tun haben. Trotzdem brauche ich heute eine Lösung.",
+    "Der Verkäufer ist mir entgegengekommen: Ich zahle nur die Hälfte.",
+    "Eine kurze Entschuldigung hätte mir genügt."
+   ],
+   "checks": [
+    {
+     "options": [
+      "So geht das nicht! Ich erwarte sofort eine Antwort.",
+      "Ihre Mitarbeiter können nicht einmal Gläser einpacken.",
+      "Leider war ein Glas zerbrochen, als das Paket ankam."
+     ],
+     "answer": "Leider war ein Glas zerbrochen, als das Paket ankam."
+    },
+    {
+     "options": [
+      "Ich habe Ihnen das schon dreimal erklärt.",
+      "Wenn Sie die Lieferung bezahlen, behalte ich den Tisch.",
+      "Der Tisch hat einen Fleck."
+     ],
+     "answer": "Wenn Sie die Lieferung bezahlen, behalte ich den Tisch."
+    },
+    {
+     "say": "Ich habe Ihnen am 3. und am 12. Juni geschrieben und keine Antwort erhalten. Ich erwarte, dass Sie mir bis Freitag das Geld zurückzahlen. Sonst wende ich mich an die Verbraucherzentrale.",
+     "options": [
+      "Stufe drei: bestimmt, aber höflich",
+      "Stufe eins: ganz vorsichtig",
+      "Gar keine Stufe: Er beleidigt jemanden."
+     ],
+     "answer": "Stufe drei: bestimmt, aber höflich"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "49,90 €",
+      "neunundvierzig Euro neunzig"
+     ],
+     [
+      "0,85 €",
+      "fünfundachtzig Cent"
+     ],
+     [
+      "1.250 €",
+      "eintausendzweihundertfünfzig Euro"
+     ],
+     [
+      "Kundennummer 30 18 75",
+      "dreißig, achtzehn, fünfundsiebzig"
+     ],
+     [
+      "3,5 %",
+      "drei Komma fünf Prozent"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich rufe wegen einer falschen Rechnung an.",
+    "Einen Augenblick bitte, ich notiere mir Ihren Namen.",
+    "Die Rechnung wurde falsch berechnet: Es sind nur zwei Monate, nicht drei."
+   ],
+   "checks": [
+    {
+     "say": "Meine Kundennummer ist dreiundvierzig, sechzehn, siebenundachtzig.",
+     "options": [
+      "34 16 78",
+      "43 16 87",
+      "43 60 87"
+     ],
+     "answer": "43 16 87"
+    },
+    {
+     "options": [
+      "Ich fasse zusammen: Der Techniker kommt am Montag.",
+      "Mit wem spreche ich, bitte?",
+      "Ich melde mich vielleicht noch einmal."
+     ],
+     "answer": "Ich fasse zusammen: Der Techniker kommt am Montag."
+    },
+    {
+     "say": "Ihr Beitrag beträgt neununddreißig Euro neunzig im Monat. Dazu kommt einmalig eine Gebühr von fünfzehn Euro. Im ersten Monat zahlen Sie also vierundfünfzig Euro neunzig.",
+     "options": [
+      "jeden Monat 54,90 Euro",
+      "zuerst 39,90 Euro, später 15 Euro",
+      "zuerst 54,90 Euro, später 39,90 Euro"
+     ],
+     "answer": "zuerst 54,90 Euro, später 39,90 Euro"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "mail",
+   "titleDe": "Post vom Fitnessstudio",
+   "de": "Fitnessstudio Rheinpark\nKundennummer: 30 18 75\nKöln, 21. Juni 2027\n\nIhre Kündigung vom 14. Juni\n\nSehr geehrte Frau Koval,\nwir haben Ihre Kündigung erhalten. Schade, dass Sie uns verlassen möchten! Ihr Vertrag hat eine Mindestlaufzeit von zwölf Monaten und endet deshalb am 31. August 2027. Bis dahin können Sie selbstverständlich weiter bei uns trainieren. Der monatliche Beitrag von 29,90 Euro wird noch im Juli und im August abgebucht.\nBitte geben Sie Ihre Chipkarte spätestens am letzten Tag am Empfang ab. Für verlorene Karten müssen wir 10 Euro berechnen.\nVielleicht möchten Sie nur eine Pause machen? Dann kommen wir Ihnen gern entgegen: Sie können Ihren Vertrag für höchstens drei Monate unterbrechen, ohne in dieser Zeit etwas zu bezahlen. Der Vertrag verlängert sich dann allerdings um dieselbe Zeit. Falls Sie sich für dieses Angebot interessieren, melden Sie sich bitte bis zum 15. Juli bei uns. Sonst müssen Sie nichts weiter tun.\nMit freundlichen Grüßen\nSven Hartwig",
+   "checks": [
+    {
+     "options": [
+      "bis Mitte Juni",
+      "bis Ende August",
+      "bis Mitte Juli"
+     ],
+     "answer": "bis Ende August"
+    },
+    {
+     "show": "Iryna muss noch zweimal den Beitrag bezahlen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    },
+    {
+     "options": [
+      "bis zum 15. Juli noch einmal schreiben",
+      "10 Euro für die Karte bezahlen",
+      "nur die Karte abgeben"
+     ],
+     "answer": "nur die Karte abgeben"
+    },
+    {
+     "show": "Nach einer Pause von zwei Monaten endet der Vertrag trotzdem im August.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Eine freundliche Erinnerung",
+   "de": "Rechnung Nr. 2027-0618 vom 3. Mai\n\nSehr geehrter Herr Koval,\nsicher haben Sie es nur vergessen: Für die Reparatur Ihrer Heizung ist noch ein Betrag von 146,50 Euro offen. Bitte überweisen Sie die Summe bis zum 18. Juni auf unser Konto und geben Sie dabei die Nummer der Rechnung an.\nFalls Sie in den letzten Tagen bereits gezahlt haben, betrachten Sie dieses Schreiben bitte als erledigt. Haben Sie Fragen zur Rechnung, oder möchten Sie in Raten zahlen? Rufen Sie uns einfach an: 0221 000063.\nMit freundlichen Grüßen\nHeizungsbau Brandt",
+   "checks": [
+    {
+     "options": [
+      "noch einmal zahlen",
+      "die Heizung prüfen lassen",
+      "nichts"
+     ],
+     "answer": "nichts"
+    },
+    {
+     "options": [
+      "Er kann anrufen und nach Raten fragen.",
+      "Er kann einen Teil der Rechnung streichen.",
+      "Er kann bis zur zweiten Mahnung warten."
+     ],
+     "answer": "Er kann anrufen und nach Raten fragen."
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Am Schwarzen Brett im Supermarkt",
+   "de": "Dein Magazin für Köln! Zwei Hefte gratis lesen. Wer nicht innerhalb von zwei Wochen nach dem zweiten Heft absagt, erhält das Magazin weiter für 4,50 Euro im Monat. Danach jederzeit mit einer Frist von einem Monat kündbar.",
+   "checks": [
+    {
+     "options": [
+      "Man bekommt keine Hefte mehr.",
+      "Man bekommt ein Abonnement und muss zahlen.",
+      "Man bekommt noch zwei Hefte gratis."
+     ],
+     "answer": "Man bekommt ein Abonnement und muss zahlen."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich kündige von meinem Vertrag.",
+   "Ich kündige meinen Vertrag."
+  ],
+  [
+   "Das Handy, dass ich gekauft habe, ist kaputt.",
+   "Das Handy, das ich gekauft habe, ist kaputt."
+  ],
+  [
+   "Ich bitte Ihnen, mir zu antworten.",
+   "Ich bitte Sie, mir zu antworten."
+  ],
+  [
+   "Ich warte Ihre Antwort bis zum 28. Juni.",
+   "Ich erwarte Ihre Antwort bis zum 28. Juni."
+  ],
+  [
+   "Das Gerät geht nicht, obwohl ist es neu.",
+   "Das Gerät geht nicht, obwohl es neu ist."
+  ],
+  [
+   "Ich habe das Geld auf mein Konto bezahlt.",
+   "Ich habe das Geld auf mein Konto eingezahlt."
+  ]
+ ],
+ "cloze": {
+  "text": "Betreff: Rechnung vom 2. Juni\nSehr geehrte Damen und Herren,\nin der Rechnung, {0} ich gestern erhalten habe, stimmt etwas nicht. Sie berechnen mir 59,80 Euro, {1} in meinem Vertrag nur 29,90 Euro stehen. Vielleicht ist es {2} Versehens doppelt berechnet worden. Ich bitte Sie, die Rechnung {3} prüfen und mir {4} von zwei Wochen eine neue zu schicken. Den richtigen {5} überweise ich dann sofort. Eine Kopie des Vertrags {6} ich bei.\nMit freundlichen Grüßen\nMarek Nowak",
+  "gaps": [
+   [
+    [
+     "der",
+     "die",
+     "dass"
+    ],
+    "die"
+   ],
+   [
+    [
+     "weil",
+     "obwohl",
+     "damit"
+    ],
+    "obwohl"
+   ],
+   [
+    [
+     "wegen eines",
+     "trotz eines",
+     "während eines"
+    ],
+    "wegen eines"
+   ],
+   [
+    [
+     "um",
+     "zum",
+     "zu"
+    ],
+    "zu"
+   ],
+   [
+    [
+     "innerhalb",
+     "bis",
+     "seit"
+    ],
+    "innerhalb"
+   ],
+   [
+    [
+     "Schein",
+     "Betrag",
+     "Verlust"
+    ],
+    "Betrag"
+   ],
+   [
+    [
+     "nehme",
+     "stelle",
+     "lege"
+    ],
+    "lege"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 90,
+  "max": 135,
+  "starts": [
+   [
+    "Sie haben eine Jacke gekauft. Der Reißverschluss ist nach zwei Tagen kaputt.",
+    "Guten Tag, ich möchte diese Jacke reklamieren. Der Reißverschluss ist schon nach zwei Tagen kaputtgegangen."
+   ],
+   [
+    "Auf der Rechnung im Restaurant steht ein Getränk zu viel.",
+    "Entschuldigung, hier stimmt etwas nicht. Wir hatten nur zwei Getränke, nicht drei."
+   ],
+   [
+    "Der Techniker ist nicht gekommen. Sie rufen an.",
+    "Ich habe den ganzen Vormittag gewartet, aber der Techniker ist nicht gekommen. Wann kann er kommen?"
+   ],
+   [
+    "Der Verkäufer bietet Ihnen einen Gutschein an. Sie möchten Ihr Geld.",
+    "Vielen Dank, aber ein Gutschein hilft mir leider nicht. Ich hätte lieber mein Geld zurück."
+   ],
+   [
+    "Sie haben am Telefon eine Lösung gefunden. Sichern Sie das Ergebnis!",
+    "Ich fasse zusammen: Sie schicken mir bis Freitag ein neues Gerät. Könnten Sie mir das bitte per E-Mail bestätigen?"
+   ]
+  ],
+  "model": "Betreff: Bestellung Nr. 4471 – Kaffeemaschine defekt\nSehr geehrte Damen und Herren,\nam 24. Mai habe ich in Ihrem Online-Shop eine Kaffeemaschine bestellt, die am 28. Mai geliefert wurde. Zuerst war ich sehr zufrieden. Seit dem 10. Juni wird das Wasser jedoch nicht mehr heiß, obwohl ich das Gerät genau nach der Anleitung benutze. Ich habe es auch an einer anderen Steckdose ausprobiert, leider ohne Erfolg.\nIch bitte Sie deshalb, mir eine neue Maschine zu schicken und das defekte Gerät kostenlos abzuholen. Bitte teilen Sie mir bis zum 28. Juni mit, wann das möglich ist. Eine Kopie der Rechnung lege ich bei.\nVielen Dank für Ihre Mühe!\nMit freundlichen Grüßen\nDiego Rojas"
+ },
+ "words": [
+  [
+   "der Anbieter",
+   "noun",
+   "Unser Anbieter hat das Internet abgeschaltet.",
+   "die Anbieter",
+   ""
+  ],
+  [
+   "das Abonnement",
+   "noun",
+   "Das Abonnement kostet zwölf Euro im Monat.",
+   "die Abonnements",
+   "kurz: das Abo, die Abos"
+  ],
+  [
+   "abonnieren",
+   "verb",
+   "Meine Eltern haben zwei Zeitungen abonniert.",
+   "",
+   "abonniert, hat abonniert"
+  ],
+  [
+   "der Vertreter",
+   "noun",
+   "Ein Vertreter wollte mir eine Versicherung verkaufen.",
+   "die Vertreter",
+   "Frau: die Vertreterin"
+  ],
+  [
+   "der Katalog",
+   "noun",
+   "Früher haben wir Möbel im Katalog ausgesucht.",
+   "die Kataloge",
+   ""
+  ],
+  [
+   "die Reklame",
+   "noun",
+   "In meinem Briefkasten liegt nur Reklame.",
+   "",
+   "= Werbung"
+  ],
+  [
+   "die Konkurrenz",
+   "noun",
+   "Bei der Konkurrenz ist das Rad billiger.",
+   "",
+   ""
+  ],
+  [
+   "der Kauf",
+   "noun",
+   "Der Kauf einer Wohnung will gut überlegt sein.",
+   "die Käufe",
+   ""
+  ],
+  [
+   "der Käufer",
+   "noun",
+   "Für das alte Auto habe ich schon einen Käufer.",
+   "die Käufer",
+   "Frau: die Käuferin"
+  ],
+  [
+   "behalten",
+   "verb",
+   "Den Rest können Sie behalten.",
+   "",
+   "behält, behielt, hat behalten"
+  ],
+  [
+   "der Mangel",
+   "noun",
+   "Das Fahrrad hat einen kleinen Mangel.",
+   "die Mängel",
+   "auch: der Mangel an + Dativ (z. B. an Zeit)"
+  ],
+  [
+   "reklamieren",
+   "verb",
+   "Ich habe die Schuhe sofort reklamiert.",
+   "",
+   "reklamiert, hat reklamiert"
+  ],
+  [
+   "die Reklamation",
+   "noun",
+   "Für Reklamationen gehen Sie bitte in den ersten Stock.",
+   "die Reklamationen",
+   ""
+  ],
+  [
+   "die Beschwerde",
+   "noun",
+   "Ihre Beschwerde wird geprüft.",
+   "die Beschwerden",
+   ""
+  ],
+  [
+   "der Widerruf",
+   "noun",
+   "Für den Widerruf haben Sie vierzehn Tage Zeit.",
+   "die Widerrufe",
+   ""
+  ],
+  [
+   "garantieren",
+   "verb",
+   "Wir garantieren Ihnen eine schnelle Lieferung.",
+   "",
+   "garantiert, hat garantiert"
+  ],
+  [
+   "komplett",
+   "adjective",
+   "Das Spiel ist nicht mehr komplett.",
+   "",
+   ""
+  ],
+  [
+   "der Inhalt",
+   "noun",
+   "Prüfen Sie den Inhalt des Pakets!",
+   "die Inhalte",
+   ""
+  ],
+  [
+   "das Bargeld",
+   "noun",
+   "Auf dem Markt braucht man oft Bargeld.",
+   "",
+   ""
+  ],
+  [
+   "die Münze",
+   "noun",
+   "Der Automat nimmt nur Münzen.",
+   "die Münzen",
+   ""
+  ],
+  [
+   "der Schein",
+   "noun",
+   "Können Sie einen Schein wechseln?",
+   "die Scheine",
+   "kurz für: der Geldschein"
+  ],
+  [
+   "einzahlen",
+   "verb",
+   "Ich zahle jeden Monat hundert Euro auf das Sparkonto ein.",
+   "",
+   "zahlt ein, hat eingezahlt"
+  ],
+  [
+   "die Zahlung",
+   "noun",
+   "Wir haben Ihre Zahlung erhalten.",
+   "die Zahlungen",
+   ""
+  ],
+  [
+   "der Betrag",
+   "noun",
+   "Bitte geben Sie den genauen Betrag ein.",
+   "die Beträge",
+   ""
+  ],
+  [
+   "die Summe",
+   "noun",
+   "Die Summe steht unten rechts.",
+   "die Summen",
+   ""
+  ],
+  [
+   "der Beitrag",
+   "noun",
+   "Der Beitrag für den Verein ist gering.",
+   "die Beiträge",
+   ""
+  ],
+  [
+   "gering",
+   "adjective",
+   "Die Kosten sind gering.",
+   "",
+   ""
+  ],
+  [
+   "die Mehrwertsteuer",
+   "noun",
+   "Alle Preise enthalten die Mehrwertsteuer.",
+   "",
+   "kurz: die MwSt."
+  ],
+  [
+   "berechnen",
+   "verb",
+   "Für die Lieferung berechnen wir nichts.",
+   "",
+   "berechnet, hat berechnet"
+  ],
+  [
+   "die Rate",
+   "noun",
+   "Die letzte Rate ist im Dezember fällig.",
+   "die Raten",
+   ""
+  ],
+  [
+   "die Zinsen",
+   "noun",
+   "Zurzeit sind die Zinsen hoch.",
+   "",
+   "meist Plural"
+  ],
+  [
+   "die Schulden",
+   "noun",
+   "Endlich habe ich keine Schulden mehr!",
+   "",
+   "meist Plural"
+  ],
+  [
+   "die Mahnung",
+   "noun",
+   "Die zweite Mahnung kostet fünf Euro extra.",
+   "die Mahnungen",
+   ""
+  ],
+  [
+   "der Gewinn",
+   "noun",
+   "Die Firma hat dieses Jahr Gewinn gemacht.",
+   "die Gewinne",
+   ""
+  ],
+  [
+   "der Verlust",
+   "noun",
+   "Der Verlust war größer als erwartet.",
+   "die Verluste",
+   ""
+  ],
+  [
+   "einnehmen",
+   "verb",
+   "Beim Schulfest haben wir 800 Euro eingenommen.",
+   "",
+   "nimmt ein, nahm ein, hat eingenommen"
+  ],
+  [
+   "die Einnahme",
+   "noun",
+   "Die Einnahmen sind höher als die Ausgaben.",
+   "die Einnahmen",
+   ""
+  ],
+  [
+   "finanziell",
+   "adjective",
+   "Seine Eltern unterstützen ihn finanziell.",
+   "",
+   ""
+  ],
+  [
+   "entgegenkommen",
+   "verb",
+   "Der Vermieter ist uns beim Preis entgegengekommen.",
+   "",
+   "kommt entgegen, kam entgegen, ist entgegengekommen; + Dativ"
+  ],
+  [
+   "genügen",
+   "verb",
+   "Eine kurze Nachricht genügt.",
+   "",
+   "genügt, hat genügt"
+  ],
+  [
+   "versichern",
+   "verb",
+   "Haben Sie Ihr Fahrrad versichert?",
+   "",
+   "versichert, hat versichert"
+  ],
+  [
+   "auflösen",
+   "verb",
+   "Die Tablette muss man in Wasser auflösen.",
+   "",
+   "löst auf, hat aufgelöst"
+  ]
+ ],
+ "also": {
+  "17": [
+   "Hiermit kündige ich zum nächstmöglichen Termin meinen Vertrag"
+  ],
+  "20": [
+   "Ich möchte mein Geld zurück.",
+   "Ich möchte mein Geld zurückbekommen.",
+   "Ich möchte bitte mein Geld zurückhaben.",
+   "Ich möchte bitte mein Geld zurück.",
+   "Ich möchte bitte mein Geld zurückbekommen."
+  ],
+  "28": [
+   "Ich lasse meinen Computer von einem Techniker reparieren."
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "der Schein",
+     "Geld aus Papier"
+    ],
+    [
+     "die Münze",
+     "Geld aus Metall"
+    ],
+    [
+     "die Rate",
+     "ein Teil, den man jeden Monat zahlt"
+    ],
+    [
+     "die Schulden",
+     "Geld, das man noch zurückgeben muss"
+    ]
+   ]
+  ],
+  [
+   "match",
+   [
+    [
+     "Die Uhr ist stehen geblieben.",
+     "Bitte reparieren Sie sie."
+    ],
+    [
+     "Die online gekauften Schuhe sind zu klein.",
+     "Ich widerrufe den Kauf."
+    ],
+    [
+     "Der Betrag ist zu hoch.",
+     "Bitte korrigieren Sie die Rechnung."
+    ],
+    [
+     "Es fehlen zwei Schrauben.",
+     "Bitte schicken Sie mir die fehlenden Teile."
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "die Zeit zwischen Rechnung und Mahnung",
+    "die Zeit, die ein Vertrag mindestens dauert",
+    "die Zeit, in der ein Geschäft geöffnet ist"
+   ],
+   "die Zeit, die ein Vertrag mindestens dauert"
+  ],
+  [
+   "hear",
+   "Ich habe bei Ihnen einen grünen Teppich bestellt. Die Größe stimmt, und er ist auch pünktlich gekommen. Aber er ist grau!",
+   [
+    "die Größe",
+    "die Lieferzeit",
+    "die Farbe"
+   ],
+   "die Farbe"
+  ],
+  [
+   "gap",
+   "Der Drucker, ___ ich bei Ihnen gekauft habe, druckt nur schwarze Seiten.",
+   "den"
+  ],
+  [
+   "gap",
+   "Das Paket, ___ gestern angekommen ist, war offen.",
+   "das"
+  ],
+  [
+   "gap",
+   "Ich bitte Sie, mir den Betrag ___ . (zurückzahlen)",
+   "zurückzuzahlen"
+  ],
+  [
+   "listen",
+   "Überweisen Sie den Betrag bitte bis Freitag.",
+   "Überweisen Sie den ___ bitte bis Freitag.",
+   "Betrag"
+  ],
+  [
+   "gap",
+   "Bitte antworten Sie mir bis ___ 15. Juli.",
+   "zum"
+  ],
+  [
+   "choice",
+   [
+    "Bitte senden Sie mir das fehlende Teil zu.",
+    "Bitte zahlen Sie mir den Kaufpreis zurück.",
+    "Bitte holen Sie das Gerät wieder ab."
+   ],
+   "Bitte senden Sie mir das fehlende Teil zu."
+  ],
+  [
+   "hear",
+   "Liebe Kundinnen und Kunden, unsere Kasse im Erdgeschoss ist heute geschlossen. Bitte zahlen Sie im zweiten Stock. Reklamationen nehmen wir wie immer im ersten Stock an. Bitte halten Sie Ihre Quittung bereit.",
+   [
+    "im zweiten Stock bezahlen",
+    "in den ersten Stock gehen",
+    "an der Kasse im Erdgeschoss warten"
+   ],
+   "in den ersten Stock gehen"
+  ],
+  [
+   "gap",
+   "Wegen ___ Fehlers im Computer haben Sie zwei Rechnungen bekommen. (ein)",
+   "eines"
+  ],
+  [
+   "gap",
+   "Ich habe eine Mahnung bekommen, ___ ich pünktlich bezahlt habe.",
+   "obwohl"
+  ],
+  [
+   "rewrite",
+   "Die Lampe ist kaputt. Ich habe sie online bestellt. → Die Lampe, …",
+   "Die Lampe, die ich online bestellt habe, ist kaputt."
+  ],
+  [
+   "choice",
+   [
+    "Sie sind wirklich die schlechteste Firma, die ich kenne!",
+    "Vielleicht könnten Sie sich ja irgendwann mal melden.",
+    "Ich erwarte Ihre Antwort bis zum 9. Juli."
+   ],
+   "Ich erwarte Ihre Antwort bis zum 9. Juli."
+  ],
+  [
+   "listen",
+   "Bitte bestätigen Sie mir meine Kündigung schriftlich.",
+   "Bitte bestätigen Sie mir meine ___ schriftlich.",
+   "Kündigung"
+  ],
+  [
+   "order",
+   "Hiermit kündige ich meinen Vertrag zum nächstmöglichen Termin"
+  ],
+  [
+   "gap",
+   "Die Tasche war ein Geschenk. Ich habe sie natürlich ___ . (Ich gebe sie nicht zurück.)",
+   "behalten"
+  ],
+  [
+   "choice",
+   [
+    "Münzen",
+    "Zinsen",
+    "Gewinne"
+   ],
+   "Zinsen"
+  ],
+  [
+   "rewrite",
+   "Geben Sie mir mein Geld zurück! → Ich möchte …",
+   "Ich möchte mein Geld zurückhaben."
+  ],
+  [
+   "gap",
+   "Vielen Dank für Ihre pünktliche ___ . (zahlen)",
+   "Zahlung"
+  ],
+  [
+   "hear",
+   "Der Tisch hat einen Kratzer, sonst ist er in Ordnung. – Das tut mir leid. Wir könnten ihn abholen, oder Sie behalten ihn und zahlen 40 Euro weniger. – Dann behalte ich ihn. Den Kratzer sieht man fast nicht.",
+   [
+    "Er zahlt weniger.",
+    "Er bekommt einen neuen Tisch.",
+    "Der Tisch wird abgeholt."
+   ],
+   "Er zahlt weniger."
+  ],
+  [
+   "order",
+   "Ich bitte Sie, mir eine neue Rechnung zu schicken"
+  ],
+  [
+   "gap",
+   "Sie können das Gerät ___ eines Monats zurückgeben.",
+   "innerhalb"
+  ],
+  [
+   "rewrite",
+   "Das Radio ist neu. Trotzdem funktioniert es nicht. → Das Radio funktioniert nicht, …",
+   "Das Radio funktioniert nicht, obwohl es neu ist."
+  ],
+  [
+   "choice",
+   [
+    "Wunsch – Frist – Mangel – Kauf",
+    "Frist – Mangel – Kauf – Wunsch",
+    "Kauf – Mangel – Wunsch – Frist"
+   ],
+   "Kauf – Mangel – Wunsch – Frist"
+  ],
+  [
+   "gap",
+   "Das Sofa wurde eine Woche zu spät ___ . (liefern)",
+   "geliefert"
+  ],
+  [
+   "rewrite",
+   "Ein Techniker repariert meinen Computer. → Ich lasse …",
+   "Ich lasse meinen Computer reparieren."
+  ],
+  [
+   "gap",
+   "___ Sie mir bitte sagen, wo ich mich beschweren kann? (können, sehr höflich)",
+   "Könnten"
+  ],
+  [
+   "order",
+   "Wenn ich den Vertrag gelesen hätte, hätte ich nicht unterschrieben"
+  ],
+  [
+   "speak",
+   "Es tut mir leid, aber damit bin ich nicht einverstanden."
+  ],
+  [
+   "speak",
+   "Meine Kundennummer ist zweiundfünfzig, siebzehn, neunzig. Es geht um meine letzte Rechnung."
+  ]
+ ]
+}

@@ -11,14 +11,14 @@
  "dialogue": {
   "scene": "Priya ist im Büro der Sprachschule (das Kursbüro). Frau Lang schreibt ihre Adresse und Telefonnummer auf. Hören Sie zuerst und antworten Sie auf die Fragen. Lesen Sie dann den Text.",
   "lines": [
-   "Hallo, Frau Nair! An welchem Ort wohnen Sie?",
+   "Hallo, Frau Nair! In welcher Straße und in welcher Stadt wohnen Sie?",
    "Ich wohne in der Tulpenstraße, Haus 16, in Köln.",
    "Nicht so schnell, bitte. Ist es die 60?",
    "Nein, die 16: erst eine 1, dann eine 6.",
    "Vielen Dank. Und welche Nummer hat Ihr Telefon?",
    "Die Nummer ist 0221 000 83.",
    "Prima. Was ist Ihr Alter?",
-   "Ich habe schon 29 Jahre gelebt. Und wie teuer ist das Buch?",
+   "Ich bin vor 29 Jahren geboren. Und wie teuer ist das Buch?",
    "Für das Buch zahlt man 14,50 €.",
    "14,50 €. Hier ist das Geld!"
   ],
@@ -53,7 +53,7 @@
    ],
    "examples": [
     "Hier ist das Zimmer mit der 9.",
-    "Schlagen Sie bitte Blatt 10 auf.",
+    "Öffnen Sie bitte das Buch und lesen Sie bei der Nummer 10.",
     "Die dritte Übung stimmt."
    ],
    "checks": [
@@ -80,7 +80,7 @@
    ],
    "examples": [
     "Hier kommt der Bus mit der 17.",
-    "Schlagen Sie bitte Blatt 16 auf.",
+    "Öffnen Sie bitte das Buch und lesen Sie bei der Nummer 16.",
     "Die 15. Übung stimmt nicht."
    ],
    "checks": [
@@ -107,7 +107,7 @@
    ],
    "examples": [
     "Für das Hotel zahlt man 80 Euro.",
-    "Hier sehen Sie Blatt 30.",
+    "Unten im Buch sehen Sie die Nummer 30.",
     "Für das Radio zahlt man ungefähr 40 Euro."
    ],
    "checks": [
@@ -162,8 +162,8 @@
    ],
    "examples": [
     "Hier kommt der Bus mit der 21.",
-    "Oleh hat schon 34 Jahre gelebt.",
-    "Hier sehen Sie Blatt 57.",
+    "Oleh ist vor 34 Jahren geboren.",
+    "Unten im Buch sehen Sie die Nummer 57.",
     "Für das Hotel zahlt man 99 Euro."
    ],
    "checks": [
@@ -198,8 +198,8 @@
    "examples": [
     "Wie viel zahlt man für das Brot?",
     "Für das Brot zahlt man 3,20 €.",
-    "Wie viel zahlt man für das Telefon zum Mitnehmen?",
-    "Für das Telefon zum Mitnehmen zahlt man bloß 65 Euro."
+    "Wie viel zahlt man für das Telefon für unterwegs?",
+    "Für das Telefon für unterwegs zahlt man bloß 65 Euro."
    ],
    "checks": [
     [
@@ -243,7 +243,7 @@
    ],
    "examples": [
     "Unter welcher Nummer kann man Sie anrufen?",
-    "An welchem Ort wohnst du?",
+    "In welcher Straße und in welcher Stadt wohnst du?",
     "Am Anfang meiner Nummer steht 0228.",
     "Ich wohne in der Tulpenstraße, Haus 8, in Köln."
    ],
@@ -288,7 +288,7 @@
    ],
    "examples": [
     "Frau Lang, ich möchte etwas wissen.",
-    "Was ist Sofias Alter? – Sie hat 6 Jahre gelebt.",
+    "Was ist Sofias Alter? – 6 Jahre.",
     "Ihr Zimmer hat die 11."
    ],
    "checks": [
@@ -349,9 +349,9 @@
  "produce": {
   "startsTask": "Üben Sie Teil 1 der Sprechprüfung: Zahlen sagen. Lesen Sie die Karte und antworten Sie laut. Sagen Sie Ihre eigenen Zahlen und schauen Sie dann die Musterantwort an.",
   "startsText": [
-   "Man ruft mich unter 0221 000 64 an.",
+   "Unter 0221 000 64 kann man mich anrufen.",
    "Die Zahl für meinen Ort ist 50600.",
-   "Ich habe schon 32 Jahre gelebt.",
+   "Ich bin vor 32 Jahren geboren.",
    "Für das Brot zahlt man 3,40 €.",
    "Für das Radio zahlt man 95 Euro."
   ],
@@ -380,11 +380,11 @@
   ],
   [
    "Zahl zum Anrufen",
-   "Meine Zahl zum Anrufen ist neu."
+   "Man kann mich jetzt unter einer anderen Nummer anrufen."
   ],
   [
    "kleines Telefon für unterwegs",
-   "Das Telefon zum Mitnehmen ist winzig."
+   "Das Telefon für unterwegs ist winzig."
   ],
   [
    "erste Ziffern bei einem Anruf, für den Ort",
@@ -392,7 +392,7 @@
   ],
   [
    "Straße, Haus und Ort, wo man wohnt",
-   "An welchem Ort wohnen Sie?"
+   "In welcher Straße und in welcher Stadt wohnen Sie?"
   ],
   [
    "Zahl für den Ort bei Briefen (kurz: PLZ)",
@@ -404,7 +404,7 @@
   ],
   [
    "Geld in Deutschland (nach Zahlen: Euro)",
-   "Mir gehören bloß 10 Euro."
+   "In meiner Tasche sind bloß 10 Euro."
   ],
   [
    "kleines Geld, 100 davon sind 1 Euro (nach Zahlen: Cent)",
@@ -428,7 +428,7 @@
   ],
   [
    "man muss wenig bezahlen",
-   "Für das Telefon zum Mitnehmen zahlt man wenig."
+   "Für das Telefon für unterwegs zahlt man wenig."
   ],
   [
    "nicht zu viel Geld für gute Sachen",
@@ -443,12 +443,12 @@
    "Sofia ist noch ein kleines Kind."
   ],
   [
-   "wie viele Jahre jemand lebt (Wort auf Formularen)",
+   "wie viele Jahre jemand schon lebt (Wort auf Formularen)",
    "Jahre: 34"
   ],
   [
    "12 Monate",
-   "Das Baby lebt seit 12 Monaten."
+   "Das Baby ist vor 12 Monaten geboren."
   ],
   [
    "so fragt man nach der Menge",
@@ -565,7 +565,7 @@
    "Welche Hausnummer gehört zusammen und ist Nummer 1. Dann kommt das Verb."
   ],
   [
-   "Ordnen Sie die Wörter: Sie sagen, dass man für das Gerät mit den Sendungen bloß 90 Euro zahlt.",
+   "Ordnen Sie die Wörter: Sie finden den Preis für das Gerät gut.",
    "Das Radio, dann das Verb. nur steht vor dem Preis."
   ],
   [
@@ -589,11 +589,11 @@
    "Wie alt → Alter, was kostet → Preis, wo → in, woher → aus."
   ],
   [
-   "Sagen Sie: Ihr Alter ist 26.",
+   "Sie sind vor 26 Jahren geboren. Sagen Sie Ihr Alter in einem ganzen Satz.",
    ""
   ],
   [
-   "Sagen Sie: Sie fragen nach dem Preis für das Zimmer.",
+   "Sie sind in einem Hotel. Fragen Sie nach dem Preis für das Zimmer. Beginnen Sie mit **Was**.",
    ""
   ]
  ]

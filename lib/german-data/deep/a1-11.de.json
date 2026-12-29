@@ -11,12 +11,12 @@
  "dialogue": {
   "scene": "Jonas und Amina arbeiten zusammen. Sie sprechen über Samstag. Hören Sie zuerst zu und antworten Sie auf die Fragen. Lesen Sie dann den Text und schauen Sie auf das letzte Wort in jedem Satz.",
   "lines": [
-   "Amina, um welche Zeit bist du am Samstag aus dem Bett?",
+   "Amina, wie lange bleibst du am Samstag im Bett?",
    "Erst um 10 Uhr! An diesem Tag habe ich frei.",
    "Um 11 Uhr gehe ich in die Geschäfte. Gehst du mit mir?",
    "Ja, das mache ich gern. Ich brauche Brot und Milch, denn ich habe nichts davon.",
    "Schön, um halb elf telefoniere ich mit dir. Spät am Tag machen wir Essen auf dem Grill. Willst du auch dabei sein?",
-   "Ja, klar! Ich habe dann einen Salat dabei. Um welche Zeit beginnt es bei euch?",
+   "Ja, klar! Ich habe dann einen Salat dabei. Um wie viel Uhr beginnt es bei euch?",
    "Um 7 Uhr am Abend. Priya und Arjun sind auch dabei.",
    "Toll! Wir sehen uns am Samstag!"
   ],
@@ -52,7 +52,7 @@
     "Ende"
    ],
    "examples": [
-    "Es wird hell, weil ich auf den Schalter für die Lampe drücke.",
+    "Ich drücke auf den Schalter, und es ist hell.",
     "Oleh geht zu seiner Tochter und nimmt sie mit nach Hause.",
     "Heute machen wir Ordnung im Schrank.",
     "Um 4 Uhr ist meine Arbeit vorbei."
@@ -112,9 +112,9 @@
     "Ende"
    ],
    "examples": [
-    "Am nächsten Tag komme ich sehr zeitig aus dem Bett.",
+    "Morgen bleibe ich nicht lange im Bett.",
     "Oleh geht um 3 Uhr zu Sofia und nimmt sie mit.",
-    "Diego telefoniert heute spät am Tag mit seiner Familie.",
+    "Diego telefoniert heute nach 18 Uhr mit seiner Familie.",
     "Als Erstes mache ich Ordnung, danach mache ich Essen."
    ],
    "checks": [
@@ -134,7 +134,7 @@
   },
   {
    "title": "Fragen",
-   "text": "Auch in der Frage steht das kleine Wort am Ende.\n\n**Frage mit Antwort ja oder nein:** Das Verb ist das erste Wort.\nDu stehst früh auf. → **Stehst** du früh **auf**?\n\n**Frage mit wann, was, wo:** Zuerst kommt das Fragewort, dann das Verb.\n**Wann fängt** der Kurs **an**? **Was bringst** du **mit**?\n\nMit einer Frage können Sie auch freundlich um etwas bitten: **Machst du bitte das Licht aus?** Das ist ein guter Satz für den dritten Teil der Sprechprüfung.\n\nEine kurze Antwort ist genug: Ja, gern. Ja, natürlich. Nein, leider nicht.\n\nAuf die Frage Kommst du mit? können Sie antworten: Ja, ich komme mit. Auch in der Antwort steht das kleine Wort am Ende.",
+   "text": "Auch in der Frage steht das kleine Wort am Ende.\n\n**Frage mit Antwort ja oder nein:** Das Verb ist das erste Wort.\nDu stehst früh auf. → **Stehst** du früh **auf**?\n\n**Frage mit wann, was, wo:** Zuerst kommt das W-Wort, dann das Verb.\n**Wann fängt** der Kurs **an**? **Was bringst** du **mit**?\n\nMit einer Frage können Sie auch freundlich um etwas bitten: **Machst du bitte das Licht aus?** Das ist ein guter Satz für den dritten Teil der Sprechprüfung.\n\nEine kurze Antwort ist genug: Ja, gern. Ja, natürlich. Nein, leider nicht.\n\nAuf die Frage Kommst du mit? können Sie antworten: Ja, ich komme mit. Auch in der Antwort steht das kleine Wort am Ende.",
    "head": [
     "Anfang",
     "in der Mitte",
@@ -143,8 +143,8 @@
    "examples": [
     "Gehst du heute in die Geschäfte?",
     "Geht ihr zu den Kindern und nehmt sie mit nach Hause?",
-    "Um welche Zeit ist Ihre Arbeit vorbei?",
-    "Kannst du bitte die Lampe dunkel machen?"
+    "Um wie viel Uhr ist Ihre Arbeit vorbei?",
+    "Es ist zu hell. Drückst du bitte auf den Schalter?"
    ],
    "checks": [
     [
@@ -155,7 +155,7 @@
     ],
     [
      "Welche Frage ist richtig?",
-     "Fragewort, Verb, Person, auf am Ende.",
+     "W-Wort, Verb, Person, auf am Ende.",
      "Das Verb muss direkt nach wann kommen.",
      "Das Verb muss sich trennen: stehst … auf."
     ]
@@ -171,9 +171,9 @@
    ],
    "examples": [
     "Bist du heute nicht bei uns dabei?",
-    "Früh aus dem Bett kommen mag ich nicht.",
+    "Am Morgen bleibe ich gern lange im Bett.",
     "Ich habe keinen Kuchen dabei.",
-    "Der Film hat noch keinen Anfang."
+    "Der Film beginnt erst später."
    ],
    "checks": [
     [
@@ -236,7 +236,7 @@
    "examples": [
     "Willst du vielleicht auch dabei sein?",
     "Heute will ich keine Ordnung machen.",
-    "Unser Wunsch für Samstag ist Tanzen.",
+    "Am Samstag wollen wir uns zur Musik bewegen.",
     "Welches Getränk hätten Sie gern?"
    ],
    "checks": [
@@ -270,8 +270,8 @@
    ],
    "examples": [
     "Als Erstes komme ich aus dem Bett und nehme eine Dusche.",
-    "Danach ziehe ich Kleidung an und esse am Morgen.",
-    "Später drücke ich den Schalter, es wird dunkel, und ich gehe.",
+    "Danach nehme ich meine Kleidung, und dann gibt es Brot und Kaffee.",
+    "Später drücke ich auf den Schalter, es ist dunkel, und ich gehe.",
     "Spät am Tag brennt die Lampe, in der Nacht nicht."
    ],
    "checks": [
@@ -354,10 +354,10 @@
   "startsTask": "Zuerst kurze Antworten über Ihren Tag, wie im Teil 2 der Sprechprüfung. Sagen Sie sie laut. Schauen Sie dann eine mögliche Antwort an.",
   "startsText": [
    "Um 6:30 Uhr komme ich aus dem Bett.",
-   "Als Erstes dusche ich, danach esse ich am Morgen.",
+   "Als Erstes gehe ich unter das Wasser, danach gibt es Brot und Kaffee.",
    "Samstags mache ich Ordnung und gehe in die Geschäfte.",
    "Um 8 Uhr beginnt meine Arbeit.",
-   "Heute spät am Tag will ich mit meiner Familie telefonieren."
+   "Heute nach 18 Uhr will ich mit meiner Familie telefonieren."
   ],
   "task": "Ihr Vermieter Herr Keller möchte am Donnerstagvormittag mit einer Firma kommen. Sie sind dann nicht zu Hause. Schreiben Sie ihm eine Nachricht (30 bis 45 Wörter). Fangen Sie mit „Guten Tag, Herr Keller,“ an und schreiben Sie am Ende „Viele Grüße“ und Ihren Namen.",
   "points": [
@@ -378,7 +378,7 @@
    "Um 7 Uhr verlassen wir das Bett."
   ],
   [
-   "sich unter fließendem Wasser sauber machen",
+   "sich sauber machen, das Wasser kommt von oben",
    "Jeden Morgen stehe ich unter dem Wasser und werde sauber."
   ],
   [
@@ -419,7 +419,7 @@
   ],
   [
    "beginnen",
-   "Um welche Zeit beginnt der Film?"
+   "Um wie viel Uhr beginnt der Film?"
   ],
   [
    "der erste Teil, der Start",
@@ -430,11 +430,11 @@
    "Um 12 Uhr ist der Kurs vorbei."
   ],
   [
-   "mit dem Telefon mit jemandem sprechen wollen",
-   "Telefonierst du heute spät mit mir?"
+   "eine Telefonnummer wählen und mit jemandem sprechen",
+   "Telefonieren wir heute nach 18 Uhr?"
   ],
   [
-   "ein Gespräch am Telefon, das jemand startet",
+   "das Telefon klingelt, jemand möchte sprechen",
    "Dieses Telefongespräch ist sehr wichtig."
   ],
   [
@@ -443,7 +443,7 @@
   ],
   [
    "zu jemandem gehen und ihn mitnehmen",
-   "Um 4 Uhr gehen wir zu den Kindern und nehmen sie nach Hause."
+   "Um 4 Uhr gehen wir zu den Kindern und dann mit ihnen nach Hause."
   ],
   [
    "etwas dabei haben, wenn man kommt",
@@ -498,12 +498,12 @@
    "Die Lampe ist schön."
   ],
   [
-   "die Augen zu haben und in der Nacht ruhen",
-   "Das Kind ist schon im Traum."
+   "im Bett sein und die Augen zu haben",
+   "Das Kind hat die Augen schon zu."
   ],
   [
    "nicht aufhören, mehr machen",
-   "Morgen machen wir mit dem Lernen noch mehr."
+   "Heute sind wir fertig. Morgen üben wir wieder."
   ]
  ],
  "practice": [
@@ -564,12 +564,12 @@
    "Das Verb kommt zuerst, an bleibt am Ende."
   ],
   [
-   "Bringen Sie die Wörter in die richtige Reihenfolge. Oleh holt Sofia zu einer bestimmten Zeit.",
+   "Bringen Sie die Wörter in die richtige Reihenfolge. Um 16 Uhr fährt Oleh zu Sofias Schule.",
    "Zeit, Verb, Person, und ab am Ende."
   ],
   [
    "Bringen Sie die Wörter in die richtige Reihenfolge. Sie fragen nach dem Beginn der Pause.",
-   "Fragewort, Verb, die Pause, an."
+   "W-Wort, Verb, die Pause, an."
   ],
   [
    "Welcher Satz ist richtig?",
@@ -592,7 +592,7 @@
    "möchtest zuerst, das ganze Verb am Ende."
   ],
   [
-   "Bringen Sie die Wörter in die richtige Reihenfolge. Priya will an diesem Tag nicht in die Geschäfte.",
+   "Bringen Sie die Wörter in die richtige Reihenfolge. Am Samstag sind die Geschäfte für Priya zu voll.",
    "Das ganze Verb steht am Ende, und nicht steht davor."
   ],
   [
@@ -628,11 +628,11 @@
    "Zeit, Verb, Person, seine Mutter, und an am Ende."
   ],
   [
-   "Sprechen Sie: Am Samstag bleiben Sie lange im Bett.",
+   "Sprechen Sie: Am Samstag schlafen Sie lange. Fangen Sie mit dem Tag an und benutzen Sie **aufstehen** und **nicht früh**.",
    ""
   ],
   [
-   "Sprechen Sie: Sie fragen einen Freund, ob er am Sonntag dabei sein will.",
+   "Sprechen Sie: Sie gehen am Sonntag in den Park. Fragen Sie einen Freund, ob er auch will. Benutzen Sie **möchtest** und **mitkommen**.",
    ""
   ]
  ]

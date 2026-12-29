@@ -13,13 +13,13 @@
   "lines": [
    "Hallo! Wie heißt Ihre Familie, bitte?",
    "So heiße ich mit dem Familiennamen: Nair.",
-   "Sagen Sie mir die Buchstaben, bitte?",
+   "Welche Buchstaben hat der Name?",
    "Ich sage jetzt jeden Buchstaben: N, A, I, R.",
-   "Vielen Dank. Und wie ruft man Sie?",
+   "Vielen Dank. Und wie nennen Ihre Freunde Sie?",
    "Priya. P, R, I, Y, A.",
    "Schreibt man ein J oder ein Y?",
    "Ein Y, bitte.",
-   "Vielen Dank, Frau Nair. Jetzt habe ich Sie korrekt aufgeschrieben."
+   "Vielen Dank, Frau Nair. Jetzt stimmen alle Buchstaben."
   ],
   "checks": [
    [
@@ -32,7 +32,7 @@
     "Herr Lang weiß nicht, wie man den Namen schreibt. Was fragt er?",
     "Diese Frage heißt: Mit welchen Buchstaben schreibt man das?",
     "So fragt man nach dem Sinn. Ein Familienname braucht hier keine Erklärung.",
-    "So fragt er nach dem Namen, mit dem man sie ruft."
+    "So fragt er nach dem Namen, den ihre Freunde benutzen."
    ],
    [
     "Welcher Buchstabe kommt nach dem I in **Priya**?",
@@ -221,7 +221,7 @@
     [
      "Hören Sie. Welches Wort hören Sie?",
      "Sie hören **ö**: Zunge wie bei e, Lippen rund. Das Wort heißt: eine Antwort für ein Rätsel oder Problem finden.",
-     "Hier sind die Lippen nicht rund: ein langes e. Das Wort macht man mit einem Buch.",
+     "Hier sind die Lippen nicht rund: ein langes e. Das macht man mit einem Buch.",
      "Hier ist die Zunge hinten: ein langes o. Das Wort heißt: mit Zetteln entscheiden, wer gewinnt."
     ]
    ]
@@ -245,10 +245,10 @@
     ]
    ],
    "examples": [
-    "Mit welchen Buchstaben macht man das?",
+    "Welche Buchstaben hat das Wort?",
     "Sagen Sie bitte jeden Buchstaben von Ihrem Namen.",
     "Meine Familie heißt Keller: K, E, Doppel-L, E, R.",
-    "Man ruft mich Jonas: J wie Jacke."
+    "Meine Freunde nennen mich Jonas: J wie Jacke."
    ],
    "checks": [
     [
@@ -265,7 +265,7 @@
     ],
     [
      "Jemand sagt **Punkt** in einer E-Mail-Adresse. Was tippen Sie?",
-     "**der Punkt** ist der kleine Fleck am Ende von einem Satz.",
+     "**der Punkt** ist das kleine Zeichen am Ende von einem Satz.",
      "Dieses Zeichen liest man „ät“.",
      "Das ist Minus oder Bindestrich."
     ]
@@ -304,7 +304,7 @@
     "Hier sehen Sie ein Auto.",
     "Hier sehen Sie Eltern mit Kindern.",
     "Jetzt kommt die dritte Aufgabe.",
-    "Die Häuser wurden erst vor Kurzem gebaut."
+    "Die Häuser sind nicht alt."
    ],
    "checks": [
     [
@@ -367,7 +367,7 @@
    "checks": [
     [
      "Welches Wort beginnt mit demselben Klang wie **Wasser**?",
-     "In diesem Wort aus vielen Sprachen klingt **V** wie W.",
+     "In diesem Wort aus einer anderen Sprache klingt **V** wie W.",
      "Das ist ein deutsches Wort: V klingt wie F.",
      "F hat keine Stimme."
     ],
@@ -403,7 +403,7 @@
      "(die sprechende Person)",
      "(man liest darin)",
      "(die Zahl 6)",
-     "(Sprache in Österreich)"
+     "(die Sprache in Deutschland und Österreich)"
     ],
     [
      "ein Klang, Lippen etwas rund",
@@ -500,12 +500,12 @@
  ],
  "reading": [
   {
-   "task": "Hier ist das Formular von Priya für den Kurs. **Anmeldung** heißt: Man schreibt sich für etwas ein. Die erste Zeile sagt: Bitte nur mit großen Buchstaben schreiben! Lesen Sie das Formular und antworten Sie.",
+   "task": "Hier ist das Formular von Priya für den Kurs. **Anmeldung** heißt: Priya sagt, dass sie in den Kurs kommen will. Die erste Zeile sagt: Bitte nur mit großen Buchstaben schreiben! Lesen Sie das Formular und antworten Sie.",
    "checks": [
     [
      "Welches Wort steht vor dem Familiennamen?",
      "**der Familienname** ist der Name der Familie: Nair.",
-     "**der Vorname** ist der Name, mit dem man Sie ruft: Priya.",
+     "**der Vorname** ist der Name, den Freunde benutzen: Priya.",
      "Hier steht die E-Mail-Adresse."
     ],
     [
@@ -516,7 +516,7 @@
     ],
     [
      "Priya liest ihre E-Mail-Adresse laut vor. Was sagt sie zwischen **priya** und **nair**?",
-     "Der kleine Fleck ist **der Punkt**.",
+     "Das kleine Zeichen unten ist **der Punkt**.",
      "„ät“ ist das Zeichen @. Es kommt nach nair.",
      "Dort steht ein Punkt, kein Strich."
     ]
@@ -546,7 +546,7 @@
  "produce": {
   "startsTask": "Sprechen Sie diese Zeilen mit Ihrem eigenen Namen. Sehen Sie dann ein Beispiel an.",
   "startsText": [
-   "Man ruft mich Oleh.",
+   "Meine Freunde nennen mich Oleh.",
    "Meine Familie heißt Koval.",
    "Ich sage jeden Buchstaben: O, L, E, H.",
    "Meine Adresse für E-Mails ist oleh Punkt koval ät example Punkt com."
@@ -580,8 +580,8 @@
    "Die Person heißt Weber."
   ],
   [
-   "wie Freunde Sie rufen",
-   "Man ruft sie Iryna."
+   "der Name, den Freunde benutzen",
+   "Ihre Freunde nennen sie Iryna."
   ],
   [
    "der Teil vom Namen, den alle in der Familie haben",
@@ -596,8 +596,8 @@
    "Im Buch sieht man es."
   ],
   [
-   "mit den Ohren wahrnehmen",
-   "Ich bekomme die Wörter ins Ohr."
+   "die Ohren benutzen",
+   "Die Wörter kommen in mein Ohr."
   ],
   [
    "mit den Augen Wörter verstehen",
@@ -612,7 +612,7 @@
    "Reden Sie bitte nicht so schnell!"
   ],
   [
-   "etwas mit dem Mund mitteilen",
+   "Wörter zu einer Person sprechen",
    "Was erzählt Frau Berger?"
   ],
   [
@@ -730,7 +730,7 @@
    "**Doppel-D** heißt dd: **Haddad**."
   ],
   [
-   "Ordnen Sie die Wörter: Sie fragen, mit welchen Buchstaben man das in der deutschen Sprache macht.",
+   "Ordnen Sie die Wörter: Sie kennen die Buchstaben von einem deutschen Wort nicht und fragen danach.",
    "Wie – schreibt – man – das – auf Deutsch."
   ],
   [
@@ -739,18 +739,18 @@
   ],
   [
    "Hören Sie. Welche E-Mail-Adresse hören Sie?",
-   "**Punkt** ist der kleine Fleck und **ät** ist das Zeichen @. Das Wort Minus kommt nicht."
+   "**Punkt** ist das kleine Zeichen unten und **ät** ist das Zeichen @. Das Wort Minus kommt nicht."
   ],
   [
    "Hören Sie. Welches Wort hören Sie?",
    "Sie hören kurzes o + i, geschrieben **äu**: Häuser (Gebäude). **heiser** (mit rauer Stimme) hat a + i, **Haus** hat a + u."
   ],
   [
-   "Sagen Sie: Sie fragen, mit welchen Buchstaben man etwas macht.",
+   "Sie hören ein neues Wort, aber Sie kennen die Buchstaben nicht. Fragen Sie. Fangen Sie mit **Wie** an.",
    ""
   ],
   [
-   "Sagen Sie: Sie erzählen, dass Sie Texte lesen und Deutsch reden.",
+   "Was machen Sie mit der deutschen Sprache? Sagen Sie einen Satz mit **lesen** und **sprechen**.",
    ""
   ]
  ]

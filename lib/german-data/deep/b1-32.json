@@ -1,0 +1,1357 @@
+{
+ "id": "b1-32",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Schule, Ausbildung, Anerkennung",
+ "dialogue": {
+  "titleDe": "Noch kein Bescheid",
+  "lines": [
+   [
+    "Priya",
+    "Leila, hast du schon etwas wegen deiner Anerkennung gehört?"
+   ],
+   [
+    "Leila",
+    "Nein, ich warte noch auf den Bescheid. Vor zwei Wochen wollte die Behörde noch eine Übersetzung haben."
+   ],
+   [
+    "Priya",
+    "Du hast doch so viel Erfahrung! Kannst du nicht einfach anfangen?"
+   ],
+   [
+    "Leila",
+    "Leider nicht. Ohne Anerkennung darf man hier nicht als Ärztin arbeiten. Wie war das bei dir?"
+   ],
+   [
+    "Priya",
+    "Einfacher. Für meine Stelle im Büro war das nicht nötig. Trotzdem lasse ich mein Zeugnis jetzt bewerten."
+   ],
+   [
+    "Leila",
+    "Warum denn, wenn du es nicht musst?"
+   ],
+   [
+    "Priya",
+    "Damit andere Firmen verstehen, was mein Abschluss wert ist."
+   ],
+   [
+    "Leila",
+    "Das ist klug. Ich besuche jeden Dienstag ein Seminar, in dem wir Gespräche mit Patienten üben."
+   ],
+   [
+    "Priya",
+    "Und wenn in deinem Studium etwas fehlt?"
+   ],
+   [
+    "Leila",
+    "Dann mache ich eine Prüfung oder einen Kurs. Ich gebe nicht auf!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Weil sie keine Erfahrung hat.",
+     "Weil die Behörde noch nicht entschieden hat.",
+     "Weil sie eine Prüfung nicht bestanden hat."
+    ],
+    "answer": "Weil die Behörde noch nicht entschieden hat."
+   },
+   {
+    "options": [
+     "Sie möchte später bessere Chancen haben.",
+     "Ihre Chefin verlangt es.",
+     "Ohne Bewertung verliert sie ihre Stelle."
+    ],
+    "answer": "Sie möchte später bessere Chancen haben."
+   },
+   {
+    "options": [
+     "Sie geht zur Behörde.",
+     "Sie unterrichtet einen Kurs.",
+     "Sie übt Gespräche für ihren Beruf."
+    ],
+    "answer": "Sie übt Gespräche für ihren Beruf."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "die Krippe",
+      "",
+      "der Kindergarten"
+     ],
+     [
+      "der Kindergarten",
+      "",
+      "die Grundschule"
+     ],
+     [
+      "die Grundschule",
+      "",
+      "eine weiterführende Schule"
+     ],
+     [
+      "das Gymnasium",
+      "",
+      "das Abitur"
+     ],
+     [
+      "die Realschule",
+      "",
+      "eine Ausbildung oder das Gymnasium"
+     ],
+     [
+      "die Gesamtschule",
+      "",
+      "je nach Abschluss alles möglich"
+     ],
+     [
+      "die Hochschule, die Universität",
+      "",
+      "der Beruf"
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Meine Nichte ist vier und geht noch in den Kindergarten.",
+    "An einer Gesamtschule kann man verschiedene Abschlüsse machen.",
+    "Er hat seinen Schulabschluss mit dreißig nachgeholt."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Nein, dafür muss man gleich nach der Grundschule auf das Gymnasium gehen.",
+      "Ja, sie kann danach noch das Abitur machen.",
+      "Ja, sie kann sofort mit dem Studium beginnen."
+     ],
+     "answer": "Ja, sie kann danach noch das Abitur machen."
+    },
+    {
+     "options": [
+      "die Grundschule",
+      "die Krippe",
+      "die Realschule"
+     ],
+     "answer": "die Grundschule"
+    },
+    {
+     "say": "Nächsten Sommer kommt er endlich in die Schule. Er freut sich schon und will jeden Tag seinen Rucksack packen.",
+     "options": [
+      "ungefähr zwei",
+      "ungefähr zehn",
+      "ungefähr fünf"
+     ],
+     "answer": "ungefähr fünf"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "das Gymnasium",
+      "Gym-NA-si-um"
+     ],
+     [
+      "das Semester",
+      "Se-MES-ter"
+     ],
+     [
+      "das Institut",
+      "In-sti-TUT"
+     ],
+     [
+      "der Professor",
+      "Pro-FES-sor"
+     ],
+     [
+      "die Professoren",
+      "Pro-fes-SO-ren"
+     ],
+     [
+      "die Theorie",
+      "The-o-RIE"
+     ],
+     [
+      "die Methode",
+      "Me-THO-de"
+     ],
+     [
+      "die Philosophie",
+      "Phi-lo-so-PHIE"
+     ],
+     [
+      "die Intelligenz",
+      "In-tel-li-GENZ"
+     ],
+     [
+      "die Wissenschaft",
+      "WIS-sen-schaft"
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Die Professorin erklärt die Theorie mit einem Beispiel.",
+    "Im dritten Semester mache ich ein Praktikum an einem Institut.",
+    "Mittags treffen wir uns in der Mensa."
+   ],
+   "checks": [
+    {
+     "say": "die Professoren",
+     "options": [
+      "FES",
+      "PRO",
+      "SO"
+     ],
+     "answer": "SO"
+    },
+    {
+     "options": [
+      "am Anfang",
+      "am Ende",
+      "in der Mitte"
+     ],
+     "answer": "am Ende"
+    },
+    {
+     "options": [
+      "Sie diskutieren mit den anderen.",
+      "Sie essen zu Mittag.",
+      "Sie wohnen dort."
+     ],
+     "answer": "Sie diskutieren mit den anderen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "eine duale Ausbildung"
+     ],
+     [
+      "",
+      "eine Fortbildung"
+     ],
+     [
+      "",
+      "eine Umschulung"
+     ],
+     [
+      "",
+      "die Meisterprüfung"
+     ],
+     [
+      "",
+      "ein Kurs an der Volkshochschule"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Diego lernt drei Tage pro Woche im Restaurant und zwei Tage in der Berufsschule.",
+    "Mein Bruder sucht noch eine Lehrstelle als Elektriker.",
+    "Nach seinem Unfall machte er eine Umschulung zum Bürokaufmann."
+   ],
+   "checks": [
+    {
+     "options": [
+      "eine Umschulung",
+      "eine Fortbildung",
+      "einen Schulabschluss"
+     ],
+     "answer": "eine Umschulung"
+    },
+    {
+     "options": [
+      "Man lernt nur in der Schule.",
+      "Man braucht dafür das Abitur.",
+      "Man verdient schon während der Ausbildung Geld."
+     ],
+     "answer": "Man verdient schon während der Ausbildung Geld."
+    },
+    {
+     "say": "Ich habe einen Kurs gefunden, in dem man lernt, mit neuen Computern zu arbeiten. Er dauert vier Monate und ist ziemlich teuer. Bevor ich mich anmelde, muss ich wissen, wer das bezahlt.",
+     "options": [
+      "wo es einen Computerkurs gibt",
+      "ob er einen Bildungsgutschein bekommt",
+      "wie man einen Kurs beendet"
+     ],
+     "answer": "ob er einen Bildungsgutschein bekommt"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Was fehlt noch?",
+      "Bitte reichen Sie eine Übersetzung Ihres Zeugnisses nach."
+     ],
+     [
+      "Zählt mein Abschluss?",
+      "Ihre Ausbildung wird vollständig anerkannt."
+     ],
+     [
+      "Zählt nur ein Teil?",
+      "Ihre Ausbildung wird teilweise anerkannt."
+     ],
+     [
+      "Was muss ich noch tun?",
+      "Sie können eine Prüfung ablegen oder an einem Lehrgang teilnehmen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich möchte wissen, ob mein Abschluss in Deutschland anerkannt wird.",
+    "Welche Unterlagen brauchen Sie, und müssen sie übersetzt werden?",
+    "Als Koch darf man auch ohne Anerkennung arbeiten."
+   ],
+   "checks": [
+    {
+     "options": [
+      "ein Koch aus Italien",
+      "eine Krankenpflegerin aus Brasilien",
+      "eine Programmiererin aus Indien"
+     ],
+     "answer": "eine Krankenpflegerin aus Brasilien"
+    },
+    {
+     "options": [
+      "Mein Abschluss ist hier wertlos.",
+      "Ich darf sofort ohne Einschränkung arbeiten.",
+      "Ein Teil fehlt, aber ich kann ihn nachholen."
+     ],
+     "answer": "Ein Teil fehlt, aber ich kann ihn nachholen."
+    },
+    {
+     "options": [
+      "Können Sie mir sagen, wie lange die Prüfung meiner Unterlagen dauert?",
+      "Können Sie mir sagen, wie lange dauert die Prüfung meiner Unterlagen?",
+      "Können Sie mir sagen, wie lange die Prüfung meiner Unterlagen zu dauern?"
+     ],
+     "answer": "Können Sie mir sagen, wie lange die Prüfung meiner Unterlagen dauert?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Meine Tochter erzählt gern von Ihrem Unterricht."
+     ],
+     [
+      "",
+      "Wie verhält er sich in der Klasse?"
+     ],
+     [
+      "",
+      "Mir ist aufgefallen, dass sie vor jeder Klassenarbeit Bauchschmerzen hat."
+     ],
+     [
+      "",
+      "Gibt es an der Schule eine Förderung in Mathe?"
+     ],
+     [
+      "",
+      "Könnten wir in vier Wochen noch einmal darüber sprechen?"
+     ],
+     [
+      "",
+      "Das sehe ich etwas anders. Zu Hause ist er ganz ruhig."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Er ist manchmal frech, aber er hilft anderen Kindern gern.",
+    "Statt ihn zu bestrafen, sollten wir herausfinden, warum er so wütend ist.",
+    "Zweimal in der Woche bekommt sie Nachhilfe in Englisch."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Mein Sohn hat mir etwas erzählt, was mir Sorgen macht. Haben Sie auch etwas bemerkt?",
+      "Warum passen Sie nie auf die Kinder auf?",
+      "Sie müssen das andere Kind heute noch bestrafen."
+     ],
+     "answer": "Mein Sohn hat mir etwas erzählt, was mir Sorgen macht. Haben Sie auch etwas bemerkt?"
+    },
+    {
+     "say": "Rechnen kann Ihr Sohn sehr gut. Aber er liest noch langsam und versteht deshalb manche Aufgaben nicht. Wir haben mittwochs eine kleine Gruppe, da wäre noch ein Platz frei.",
+     "options": [
+      "Er soll mehr Rechnen üben.",
+      "Er soll die Schule wechseln.",
+      "Er soll in der Schule Hilfe beim Lesen bekommen."
+     ],
+     "answer": "Er soll in der Schule Hilfe beim Lesen bekommen."
+    },
+    {
+     "options": [
+      "bestraft",
+      "gefördert",
+      "befreit"
+     ],
+     "answer": "gefördert"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Sehr geehrte Frau Peters,"
+     ],
+     [
+      "",
+      "ich schreibe Ihnen wegen meiner Tochter Ana aus der Klasse 3b."
+     ],
+     [
+      "",
+      "Am Freitag, dem 12. März, heiratet ihre Tante in Bremen."
+     ],
+     [
+      "",
+      "Könnten Sie Ana bitte an diesem Tag vom Unterricht befreien?"
+     ],
+     [
+      "",
+      "Vielen Dank! Mit freundlichen Grüßen"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Den Unterrichtsstoff holt sie natürlich zu Hause nach.",
+    "Mein Sohn ist krank und kann heute nicht zur Schule kommen.",
+    "Seit wann ist Ihr Kind vom Sport befreit?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Meine Tochter war gestern nicht da, weil wir gefeiert haben.",
+      "Meine Tochter kommt nächsten Monat nicht. Bitte notieren Sie das.",
+      "Könnten Sie meine Tochter an diesem Tag bitte vom Unterricht befreien?"
+     ],
+     "answer": "Könnten Sie meine Tochter an diesem Tag bitte vom Unterricht befreien?"
+    },
+    {
+     "options": [
+      "befreit",
+      "begleitet",
+      "bestraft"
+     ],
+     "answer": "befreit"
+    },
+    {
+     "options": [
+      "die Bitte",
+      "der Grund",
+      "der Tag"
+     ],
+     "answer": "der Grund"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "1",
+      "sehr gut",
+      ""
+     ],
+     [
+      "2",
+      "gut",
+      ""
+     ],
+     [
+      "3",
+      "befriedigend",
+      ""
+     ],
+     [
+      "4",
+      "ausreichend",
+      ""
+     ],
+     [
+      "5",
+      "mangelhaft",
+      ""
+     ],
+     [
+      "6",
+      "ungenügend",
+      ""
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "In Biologie habe ich eine Eins, in Kunst nur eine Vier.",
+    "Mit einer Fünf in Mathe kann man das Schuljahr oft trotzdem schaffen.",
+    "Die Arbeit wurde mit „befriedigend“ bewertet."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Mia: „Ich habe eine Vier.“",
+      "Tom: „Ich habe eine Zwei.“",
+      "Jan: „Ich habe eine Fünf.“"
+     ],
+     "answer": "Tom: „Ich habe eine Zwei.“"
+    },
+    {
+     "options": [
+      "2",
+      "5",
+      "4"
+     ],
+     "answer": "4"
+    },
+    {
+     "say": "Ich dachte, ich falle durch. Aber es wurde doch noch eine Vier!",
+     "options": [
+      "Sie hat gerade noch bestanden.",
+      "Sie hat nicht bestanden.",
+      "Sie war besser als alle anderen."
+     ],
+     "answer": "Sie hat gerade noch bestanden."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Bei uns waren 45 Kinder in einer Klasse.",
+      "An der Schule meines Sohnes sind es 24."
+     ],
+     [
+      "Wir lernten viel auswendig.",
+      "Hier wird mehr diskutiert."
+     ],
+     [
+      "Mittags gingen alle nach Hause.",
+      "Hier bleiben viele Kinder bis zum Nachmittag."
+     ],
+     [
+      "Alle Kinder gingen bis zur neunten Klasse in dieselbe Schule.",
+      "Hier wechselt man meistens nach der vierten Klasse."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Der Lehrer, an den ich mich am liebsten erinnere, unterrichtete Geschichte.",
+    "Im Gegensatz zu früher haben heute fast alle Schüler ein Handy.",
+    "Ein Nachteil ist, dass man sich so früh entscheiden muss."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Meine Schule war klein, während ist die Schule meiner Kinder sehr groß.",
+      "Meine Schule war klein, während die Schule meiner Kinder sehr groß ist.",
+      "Meine Schule war klein, im Gegensatz die Schule meiner Kinder sehr groß ist."
+     ],
+     "answer": "Meine Schule war klein, während die Schule meiner Kinder sehr groß ist."
+    },
+    {
+     "options": [
+      "zu Deutschland",
+      "von Deutschland",
+      "als Deutschland"
+     ],
+     "answer": "zu Deutschland"
+    },
+    {
+     "say": "Unsere Schule war arm, wir hatten nicht einmal genug Bücher. Aber die Lehrer haben sich für jeden von uns Zeit genommen. Das findet man heute selten.",
+     "options": [
+      "die guten Bücher",
+      "die moderne Schule",
+      "wie die Lehrer mit den Schülern umgingen"
+     ],
+     "answer": "wie die Lehrer mit den Schülern umgingen"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "ad",
+   "titleDe": "Programm der Volkshochschule",
+   "de": "A  Zurück ins Lernen\nSie möchten Ihren Schulabschluss nachholen? In zwei Semestern bereiten wir Sie auf die Prüfung vor. Unterricht montags bis donnerstags, 18–21 Uhr. Deutsch mindestens B1.\n\nB  Mathe ohne Angst\nFür Eltern, die ihren Kindern bei den Hausaufgaben helfen wollen. Sechs Abende, jeweils mittwochs um 19.30 Uhr. Vorkenntnisse sind nicht nötig.\n\nC  Computer am Arbeitsplatz\nTabellen, Texte, Präsentationen: Zwei Wochen Vollzeit, 9–16 Uhr. Am Ende steht ein Test mit Zertifikat. Der Kurs kann von der Agentur für Arbeit bezahlt werden.\n\nD  Deutsch für die Pflege (B2)\nGespräche mit Patienten, Berichte, Telefonate. Samstags 10–15 Uhr, zwölf Termine. Für Menschen, die bereits in der Pflege arbeiten oder auf ihre Anerkennung warten.\n\nE  Philosophie im Park\nWas ist Glück? Was ist gerecht? Beim Spazierengehen diskutieren wir über große Fragen. Sonntags, 11 Uhr, kostenlos und ohne Anmeldung.",
+   "checks": [
+    {
+     "show": "Rosa war Krankenschwester in Brasilien. Sie arbeitet unter der Woche in einer Küche und hofft, bald wieder in ihrem Beruf zu arbeiten.",
+     "options": [
+      "Kurs D",
+      "Kurs A",
+      "Kurs C"
+     ],
+     "answer": "Kurs D"
+    },
+    {
+     "show": "Marek möchte abends Spanisch lernen, weil er im Sommer nach Spanien fährt.",
+     "options": [
+      "Kurs E",
+      "Kurs D",
+      "kein Kurs"
+     ],
+     "answer": "kein Kurs"
+    },
+    {
+     "show": "Der Sohn von Frau Roth bringt schlechte Noten nach Hause. Sie versteht seine Aufgaben selbst nicht mehr.",
+     "options": [
+      "Kurs A",
+      "Kurs B",
+      "Kurs C"
+     ],
+     "answer": "Kurs B"
+    },
+    {
+     "show": "Tarik ist zurzeit arbeitslos. Er sucht etwas Kurzes mit Zertifikat, das er nicht selbst bezahlen muss.",
+     "options": [
+      "Kurs C",
+      "Kurs E",
+      "Kurs A"
+     ],
+     "answer": "Kurs C"
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Der erste Schultag",
+   "de": "Liebe Familie Duarte,\nam Donnerstag, dem 2. September, beginnt für Rafael die Schule. Wir freuen uns auf ihn!\n\nDie Feier für die neuen Kinder fängt um 9.30 Uhr in der Sporthalle an. Danach gehen die Kinder mit ihrer Lehrerin in die Klasse, während die Eltern im Hof einen Kaffee trinken können. Um 12 Uhr holen Sie Rafael bitte wieder ab. In Deutschland bekommen Kinder an diesem Tag von der Familie eine „Schultüte“ mit kleinen Geschenken und Süßigkeiten. Falls Sie dabei Hilfe brauchen: Am 25. August basteln wir nachmittags gemeinsam Schultüten.\n\nIn den ersten Wochen sollten Sie Ihren Sohn zur Schule begleiten. Später können viele Kinder den Weg mit Freunden gehen. Wenn Sie nach dem Unterricht eine Betreuung brauchen, füllen Sie bitte das Formular in der Anlage aus. Wir haben allerdings nicht genug Plätze für alle. Eltern, die beide arbeiten, bekommen sie zuerst.\n\nHaben Sie Fragen? Ich habe jeden Montag von 14 bis 15 Uhr Sprechstunde.\nMit freundlichen Grüßen\nJulia Peters, Klassenlehrerin",
+   "checks": [
+    {
+     "options": [
+      "Sie gehen mit in die Klasse.",
+      "Sie warten, während die Kinder im Unterricht sind.",
+      "Sie basteln mit den Kindern."
+     ],
+     "answer": "Sie warten, während die Kinder im Unterricht sind."
+    },
+    {
+     "options": [
+      "Die Kinder müssen immer allein gehen.",
+      "Die Lehrerin holt die Kinder zu Hause ab.",
+      "Am Anfang soll ein Erwachsener mitgehen."
+     ],
+     "answer": "Am Anfang soll ein Erwachsener mitgehen."
+    },
+    {
+     "options": [
+      "ein Kind, dessen Eltern beide berufstätig sind",
+      "ein Kind, das weit weg wohnt",
+      "ein Kind, das zuerst angemeldet wird"
+     ],
+     "answer": "ein Kind, dessen Eltern beide berufstätig sind"
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Eine kurze Bitte",
+   "de": "Sehr geehrte Frau Peters,\nmein Sohn Rafael (Klasse 1a) hat am Mittwoch um zehn Uhr einen wichtigen Termin beim Augenarzt. Könnten Sie ihn bitte ab der dritten Stunde vom Unterricht befreien? Die Hausaufgaben macht er natürlich trotzdem. Vielen Dank für Ihr Verständnis!\nMit freundlichen Grüßen\nPaulo Duarte",
+   "checks": [
+    {
+     "show": "Rafael bleibt am Mittwoch den ganzen Tag zu Hause.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Meine Tochter hat einen Eins in Mathe.",
+   "Meine Tochter hat eine Eins in Mathe."
+  ],
+  [
+   "Ich lerne an der Universität Medizin seit drei Jahren.",
+   "Ich studiere seit drei Jahren Medizin."
+  ],
+  [
+   "Können Sie mir sagen, ob wird mein Abschluss anerkannt?",
+   "Können Sie mir sagen, ob mein Abschluss anerkannt wird?"
+  ],
+  [
+   "Im Gegensatz zu mein Land gibt es hier keine Uniform.",
+   "Im Gegensatz zu meinem Land gibt es hier keine Uniform."
+  ],
+  [
+   "Bei uns ist die Schule kostenlos, während hier kostet sie Geld.",
+   "Bei uns ist die Schule kostenlos, während sie hier Geld kostet."
+  ],
+  [
+   "Mein Sohn geht in Gymnasium.",
+   "Mein Sohn geht aufs Gymnasium."
+  ],
+  [
+   "Der Professor, dem ich gefragt habe, war sehr nett.",
+   "Der Professor, den ich gefragt habe, war sehr nett."
+  ]
+ ],
+ "cloze": {
+  "text": "Sehr geehrte Damen und Herren,\nich bin Grundschullehrerin und habe in Marokko sechs Jahre lang {0}. Seit einem Jahr lebe ich in Köln. Nun möchte ich gern wissen, {1} ich mit meinem Abschluss auch hier arbeiten darf. Man hat mir gesagt, dass ich dafür eine {2} brauche. Können Sie mir sagen, welche Unterlagen {3} werden müssen? Mein Zeugnis ist auf Arabisch und Französisch.\nIch weiß, dass die Prüfung der Papiere lange {4}. Deshalb würde ich in dieser Zeit gern schon etwas tun, {5} besser Deutsch zu lernen. Gibt es Kurse, {6} man Fachsprache für die Schule lernen kann?\nIch danke Ihnen im Voraus für Ihre Hilfe.\nMit freundlichen Grüßen\nSalma Idrissi",
+  "gaps": [
+   [
+    [
+     "besucht",
+     "unterrichtet",
+     "unterhalten"
+    ],
+    "unterrichtet"
+   ],
+   [
+    [
+     "dass",
+     "ob",
+     "wenn"
+    ],
+    "ob"
+   ],
+   [
+    [
+     "Anerkennung",
+     "Förderung",
+     "Strafe"
+    ],
+    "Anerkennung"
+   ],
+   [
+    [
+     "übersetzen",
+     "übersetzt",
+     "zu übersetzen"
+    ],
+    "übersetzt"
+   ],
+   [
+    [
+     "dauern",
+     "dauere",
+     "dauert"
+    ],
+    "dauert"
+   ],
+   [
+    [
+     "damit",
+     "um",
+     "für"
+    ],
+    "um"
+   ],
+   [
+    [
+     "in dem",
+     "denen",
+     "in denen"
+    ],
+    "in denen"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 100,
+  "max": 140,
+  "starts": [
+   [
+    "Als Kind ging ich in …",
+    "Als Kind ging ich in eine kleine Schule am Rand der Stadt."
+   ],
+   [
+    "Der Lehrer / Die Lehrerin, an … ich mich gern erinnere, …",
+    "Die Lehrerin, an die ich mich gern erinnere, unterrichtete Musik."
+   ],
+   [
+    "Bei uns …, während hier …",
+    "Bei uns trugen alle eine Uniform, während die Kinder hier anziehen, was sie möchten."
+   ],
+   [
+    "Ein Vorteil der dualen Ausbildung ist, dass …",
+    "Ein Vorteil der dualen Ausbildung ist, dass man schon Geld verdient."
+   ],
+   [
+    "Wenn ich noch einmal zur Schule gehen könnte, …",
+    "Wenn ich noch einmal zur Schule gehen könnte, würde ich mehr Fragen stellen."
+   ]
+  ],
+  "model": "Ich möchte über die Schule in Indien und in Deutschland sprechen. Ich besuchte eine Schule nur für Mädchen. Wir waren fünfzig in einer Klasse, trugen eine Uniform und lernten viel auswendig. In Deutschland sind die Klassen kleiner, und die Schüler dürfen mehr fragen und diskutieren. Das gefällt mir, weil man dabei lernt, seine Meinung zu sagen.\nIm Gegensatz zu meiner Schule müssen sich die Kinder hier aber sehr früh trennen: Nach der vierten Klasse gehen einige aufs Gymnasium und andere auf die Realschule. Ich finde das schwierig, denn mit zehn Jahren weiß man noch nicht, was man später werden will. Gut ist, dass man einen Abschluss auch später nachholen kann. Ich wünsche mir, dass jedes Kind die Hilfe bekommt, die es braucht."
+ },
+ "words": [
+  [
+   "die Krippe",
+   "noun",
+   "Die Kleine geht seit Mai in die Krippe.",
+   "die Krippen",
+   ""
+  ],
+  [
+   "das Gymnasium",
+   "noun",
+   "Das Gymnasium liegt gleich neben dem Park.",
+   "die Gymnasien",
+   "aufs Gymnasium gehen"
+  ],
+  [
+   "die Realschule",
+   "noun",
+   "Auf der Realschule war Chemie mein Lieblingsfach.",
+   "die Realschulen",
+   ""
+  ],
+  [
+   "die Gesamtschule",
+   "noun",
+   "In unserem Viertel wird eine neue Gesamtschule gebaut.",
+   "die Gesamtschulen",
+   ""
+  ],
+  [
+   "der Schulabschluss",
+   "noun",
+   "Welchen Schulabschluss haben Sie?",
+   "die Schulabschlüsse",
+   ""
+  ],
+  [
+   "die Hochschule",
+   "noun",
+   "Sie hat an einer Hochschule in Aachen studiert.",
+   "die Hochschulen",
+   ""
+  ],
+  [
+   "die Fachhochschule",
+   "noun",
+   "An der Fachhochschule gibt es viele Praktika.",
+   "die Fachhochschulen",
+   ""
+  ],
+  [
+   "die Volkshochschule",
+   "noun",
+   "Freitags lernt er an der Volkshochschule Gitarre.",
+   "die Volkshochschulen",
+   "kurz: die VHS"
+  ],
+  [
+   "das Semester",
+   "noun",
+   "Das Semester beginnt im Oktober.",
+   "die Semester",
+   ""
+  ],
+  [
+   "das Seminar",
+   "noun",
+   "Im Seminar sitzen nur zwölf Personen.",
+   "die Seminare",
+   ""
+  ],
+  [
+   "das Institut",
+   "noun",
+   "Das Institut hat heute geschlossen.",
+   "die Institute",
+   ""
+  ],
+  [
+   "der Professor",
+   "noun",
+   "Der Professor hat dienstags Sprechstunde.",
+   "die Professoren",
+   "Frau: die Professorin"
+  ],
+  [
+   "die Mensa",
+   "noun",
+   "In der Mensa gibt es heute Tomatensuppe.",
+   "die Mensen",
+   ""
+  ],
+  [
+   "die Wissenschaft",
+   "noun",
+   "Die Wissenschaft kennt noch keine Antwort.",
+   "die Wissenschaften",
+   ""
+  ],
+  [
+   "der Wissenschaftler",
+   "noun",
+   "Der Wissenschaftler arbeitet an einem neuen Medikament.",
+   "die Wissenschaftler",
+   "Frau: die Wissenschaftlerin"
+  ],
+  [
+   "die Theorie",
+   "noun",
+   "In der Theorie klingt das gut.",
+   "die Theorien",
+   ""
+  ],
+  [
+   "theoretisch",
+   "adjective",
+   "Der theoretische Teil der Prüfung ist schriftlich.",
+   "",
+   ""
+  ],
+  [
+   "die Methode",
+   "noun",
+   "Mit dieser Methode lernt man Wörter schneller.",
+   "die Methoden",
+   ""
+  ],
+  [
+   "die Intelligenz",
+   "noun",
+   "Eine Note sagt wenig über die Intelligenz.",
+   "",
+   ""
+  ],
+  [
+   "testen",
+   "verb",
+   "Heute wird das Hörverstehen getestet.",
+   "",
+   "testet, hat getestet"
+  ],
+  [
+   "unterrichten",
+   "verb",
+   "Frau Berger unterrichtet auch Englisch.",
+   "",
+   "unterrichtet, hat unterrichtet"
+  ],
+  [
+   "die Klassenarbeit",
+   "noun",
+   "Morgen schreiben wir eine Klassenarbeit.",
+   "die Klassenarbeiten",
+   ""
+  ],
+  [
+   "ausreichend",
+   "adjective",
+   "Seine Leistung war nur ausreichend.",
+   "",
+   "als Note: 4"
+  ],
+  [
+   "mangelhaft",
+   "adjective",
+   "Der Brief war sprachlich mangelhaft.",
+   "",
+   "als Note: 5"
+  ],
+  [
+   "die Nachhilfe",
+   "noun",
+   "Er gibt einem Nachbarskind Nachhilfe.",
+   "",
+   ""
+  ],
+  [
+   "fördern",
+   "verb",
+   "Der Verein fördert junge Musiker.",
+   "",
+   "fördert, hat gefördert"
+  ],
+  [
+   "die Förderung",
+   "noun",
+   "Für das Projekt gibt es eine Förderung von der Stadt.",
+   "die Förderungen",
+   ""
+  ],
+  [
+   "betreuen",
+   "verb",
+   "Zwei Studentinnen betreuen die Kinder am Nachmittag.",
+   "",
+   "betreut, hat betreut"
+  ],
+  [
+   "der Betreuer",
+   "noun",
+   "Der Betreuer spielt mit den Kindern Fußball.",
+   "die Betreuer",
+   "Frau: die Betreuerin"
+  ],
+  [
+   "das Heim",
+   "noun",
+   "Meine Großmutter lebt in einem Heim für ältere Menschen.",
+   "die Heime",
+   ""
+  ],
+  [
+   "begleiten",
+   "verb",
+   "Soll ich dich zum Arzt begleiten?",
+   "",
+   "begleitet, hat begleitet"
+  ],
+  [
+   "frech",
+   "adjective",
+   "Sei nicht so frech zu deiner Oma!",
+   "",
+   ""
+  ],
+  [
+   "bestrafen",
+   "verb",
+   "Wer zu schnell fährt, wird bestraft.",
+   "",
+   "bestraft, hat bestraft"
+  ],
+  [
+   "die Strafe",
+   "noun",
+   "Für Fahren ohne Ticket gibt es eine Strafe.",
+   "die Strafen",
+   ""
+  ],
+  [
+   "befreit",
+   "adjective",
+   "Rentner sind hier vom Eintritt befreit.",
+   "",
+   "befreit von + Dativ; Verb: befreien"
+  ],
+  [
+   "die Lehre",
+   "noun",
+   "Nach der Schule machte sie eine Lehre als Friseurin.",
+   "die Lehren",
+   ""
+  ],
+  [
+   "der Lehrling",
+   "noun",
+   "Der Lehrling räumt nach der Arbeit die Werkstatt auf.",
+   "die Lehrlinge",
+   "auch für Frauen; offiziell: der/die Auszubildende"
+  ],
+  [
+   "die Lehrstelle",
+   "noun",
+   "In unserem Betrieb ist noch eine Lehrstelle frei.",
+   "die Lehrstellen",
+   ""
+  ],
+  [
+   "der Meister",
+   "noun",
+   "Der Meister kontrolliert jede Reparatur.",
+   "die Meister",
+   "Frau: die Meisterin"
+  ],
+  [
+   "die Fortbildung",
+   "noun",
+   "Am Montag bin ich auf einer Fortbildung.",
+   "die Fortbildungen",
+   ""
+  ],
+  [
+   "die Umschulung",
+   "noun",
+   "Die Umschulung dauert zwei Jahre.",
+   "die Umschulungen",
+   ""
+  ],
+  [
+   "der Bildungsgutschein",
+   "noun",
+   "Mit dem Bildungsgutschein bezahlt das Amt den Kurs.",
+   "die Bildungsgutscheine",
+   ""
+  ],
+  [
+   "die Anerkennung",
+   "noun",
+   "Die Anerkennung hat fünf Monate gedauert.",
+   "die Anerkennungen",
+   ""
+  ]
+ ],
+ "also": {
+  "16": [
+   "Könnten Sie bitte meinen Sohn am Freitag vom Unterricht befreien",
+   "Könnten Sie meinen Sohn am Freitag bitte vom Unterricht befreien",
+   "Könnten Sie am Freitag bitte meinen Sohn vom Unterricht befreien",
+   "Könnten Sie bitte am Freitag meinen Sohn vom Unterricht befreien",
+   "Könnten Sie am Freitag meinen Sohn bitte vom Unterricht befreien"
+  ],
+  "17": [
+   "Ich möchte wissen, ob hier mein Zeugnis anerkannt wird."
+  ],
+  "28": [
+   "Ein Nachteil ist, dass man wenig Geld am Anfang verdient"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "ein Kind, das zwei ist",
+     "die Krippe"
+    ],
+    [
+     "ein Kind, das sieben ist",
+     "die Grundschule"
+    ],
+    [
+     "eine Schülerin, die das Abitur macht",
+     "das Gymnasium"
+    ],
+    [
+     "ein Lehrling",
+     "die Berufsschule"
+    ],
+    [
+     "ein Erwachsener, der abends Italienisch lernt",
+     "die Volkshochschule"
+    ]
+   ]
+  ],
+  [
+   "match",
+   [
+    [
+     "1",
+     "sehr gut"
+    ],
+    [
+     "3",
+     "befriedigend"
+    ],
+    [
+     "4",
+     "ausreichend"
+    ],
+    [
+     "5",
+     "mangelhaft"
+    ],
+    [
+     "6",
+     "ungenügend"
+    ]
+   ]
+  ],
+  [
+   "hear",
+   "das Gymnasium",
+   [
+    "gym",
+    "na",
+    "um"
+   ],
+   "na"
+  ],
+  [
+   "hear",
+   "Die Professoren haben das neue Institut eröffnet.",
+   [
+    "einer",
+    "keiner",
+    "mehrere"
+   ],
+   "mehrere"
+  ],
+  [
+   "gap",
+   "Mittags isst sie mit anderen Studierenden in der ___ .",
+   "Mensa"
+  ],
+  [
+   "choice",
+   [
+    "eine Umschulung",
+    "eine Fortbildung",
+    "eine Nachhilfe"
+   ],
+   "eine Umschulung"
+  ],
+  [
+   "gap",
+   "Herr Winter ___ Mathematik und Sport. (der Unterricht)",
+   "unterrichtet"
+  ],
+  [
+   "gap",
+   "Ohne ___ darf er hier nicht als Lehrer arbeiten. (anerkennen)",
+   "Anerkennung"
+  ],
+  [
+   "gap",
+   "Kinder mit wenig Deutsch bekommen eine besondere ___ . (fördern)",
+   "Förderung"
+  ],
+  [
+   "choice",
+   [
+    "Sie geht seit August in Gymnasium.",
+    "Sie geht seit August zum das Gymnasium.",
+    "Sie geht seit August aufs Gymnasium."
+   ],
+   "Sie geht seit August aufs Gymnasium."
+  ],
+  [
+   "listen",
+   "Im nächsten Semester schreibe ich meine Abschlussarbeit.",
+   "Im nächsten ___ schreibe ich meine Abschlussarbeit.",
+   "Semester"
+  ],
+  [
+   "gap",
+   "Als Kind ___ ich jeden Tag vier Kilometer zu Fuß zur Schule. (gehen)",
+   "ging"
+  ],
+  [
+   "gap",
+   "Damals ___ alle Schülerinnen eine blaue Uniform. (tragen)",
+   "trugen"
+  ],
+  [
+   "hear",
+   "Guten Tag, hier ist die Grundschule am Kanal. Wegen des schlechten Wetters findet der Ausflug nicht morgen statt, sondern erst nächsten Dienstag. Morgen haben alle Kinder normalen Unterricht. Wenn Ihr Kind am Dienstag nicht mitfahren kann, schreiben Sie uns bitte eine kurze Nachricht.",
+   [
+    "ihr Kind morgen zu Hause lassen",
+    "nur schreiben, wenn ihr Kind am Dienstag keine Zeit hat",
+    "ihr Kind morgen früher abholen"
+   ],
+   "nur schreiben, wenn ihr Kind am Dienstag keine Zeit hat"
+  ],
+  [
+   "choice",
+   [
+    "Am Montag feiern wir ein wichtiges religiöses Fest.",
+    "Könnten Sie meinen Sohn an diesem Tag befreien?",
+    "Vielen Dank für Ihre Hilfe!"
+   ],
+   "Am Montag feiern wir ein wichtiges religiöses Fest."
+  ],
+  [
+   "order",
+   "Könnten Sie meinen Sohn bitte am Freitag vom Unterricht befreien"
+  ],
+  [
+   "rewrite",
+   "Wird mein Zeugnis hier anerkannt? → Ich möchte wissen, …",
+   "Ich möchte wissen, ob mein Zeugnis hier anerkannt wird."
+  ],
+  [
+   "rewrite",
+   "Mein Bruder studierte. Ich machte eine Lehre. → Mein Bruder studierte, …",
+   "Mein Bruder studierte, während ich eine Lehre machte."
+  ],
+  [
+   "gap",
+   "Im Gegensatz ___ meiner Schwester war ich nie gut in Chemie.",
+   "zu"
+  ],
+  [
+   "choice",
+   [
+    "Meine Klasse war im zweiten Stock.",
+    "Ein Vorteil ist, dass die Klassen hier kleiner sind als bei uns.",
+    "Früher gab es in jeder Klasse eine Tafel."
+   ],
+   "Ein Vorteil ist, dass die Klassen hier kleiner sind als bei uns."
+  ],
+  [
+   "listen",
+   "Vor der Klassenarbeit war er sehr nervös.",
+   "Vor der ___ war er sehr nervös.",
+   "Klassenarbeit"
+  ],
+  [
+   "hear",
+   "Ihr Sohn ist im Unterricht sehr still, Frau Demir. Er meldet sich fast nie. – Zu Hause redet er den ganzen Tag! Meinen Sie, er braucht Nachhilfe? – Damit würde ich noch warten. Er versteht ja alles. Ich möchte, dass er in der Theatergruppe mitmacht. – Das ist eine schöne Idee. Und wenn es nicht hilft? – Dann sprechen wir nach den Ferien noch einmal.",
+   [
+    "Der Sohn bekommt Nachhilfe.",
+    "Der Sohn wechselt nach den Ferien die Klasse.",
+    "Der Sohn soll Theater spielen."
+   ],
+   "Der Sohn soll Theater spielen."
+  ],
+  [
+   "gap",
+   "Der Lehrer, an ___ ich oft denke, ist letztes Jahr in Rente gegangen.",
+   "den"
+  ],
+  [
+   "gap",
+   "Die Werkstatt ___ liegt am Hafen. (der Meister)",
+   "des Meisters"
+  ],
+  [
+   "rewrite",
+   "Man muss die Unterlagen übersetzen. → Die Unterlagen …",
+   "Die Unterlagen müssen übersetzt werden."
+  ],
+  [
+   "choice",
+   [
+    "Er braucht Hilfe, denn das ist zu wenig.",
+    "Er war einer der Besten in der Klasse.",
+    "Er hat fünf Fehler gemacht."
+   ],
+   "Er braucht Hilfe, denn das ist zu wenig."
+  ],
+  [
+   "gap",
+   "Ich lerne abends Mathe, ___ ich meiner Tochter helfen kann.",
+   "damit"
+  ],
+  [
+   "order",
+   "Ein Nachteil ist, dass man am Anfang wenig Geld verdient"
+  ],
+  [
+   "gap",
+   "Wenn ich damals mehr Geld ___ , würde ich heute vielleicht studieren. (haben)",
+   "gehabt hätte"
+  ],
+  [
+   "rewrite",
+   "Er ging nicht zur Schule. Er half seinem Vater auf dem Feld. → Statt zur Schule …",
+   "Statt zur Schule zu gehen, half er seinem Vater auf dem Feld."
+  ],
+  [
+   "speak",
+   "Bietet die Schule auch Nachhilfe in Deutsch an?"
+  ],
+  [
+   "speak",
+   "Ich ging in eine kleine Schule, während meine Kinder in eine große gehen."
+  ]
+ ]
+}

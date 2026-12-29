@@ -1,0 +1,53 @@
+# Ukrainian terms for the course (settled with the A1 lessons, use them in every level)
+
+Give the German term in brackets the first time a lesson uses it. After that only the Ukrainian term, never a bare "Akkusativ" with a Ukrainian ending.
+
+| Idea | Ukrainian | Not |
+|---|---|---|
+| noun, article | іменник; артикль. In explanations: слова з der / die / das | "чоловічі слова" |
+| singular, plural | однина, множина | |
+| nominative, accusative, dative, genitive | називний / знахідний / давальний / родовий відмінок (Nominativ …) | "в Akkusativ", "аккузатив" |
+| subject, object | підмет, прямий додаток | |
+| verb, infinitive, stem, ending | дієслово, інфінітив (Infinitiv), основа дієслова, закінчення | "неозначена форма", "корінь" |
+| person (who does it) | особа | |
+| modal verb | модальне дієслово | |
+| separable verb | дієслово з двох частин; once in a1-11: відокремлюваний префікс (trennbares Verb) | "роздільне дієслово" |
+| imperative | наказовий спосіб (Imperativ); in tasks: прохання | |
+| question word | питальне слово; first use: слово на W | "W-слово", "W-запитання" |
+| yes/no question | запитання «так/ні» | |
+| position | на 1-му / 2-му місці, у кінці речення | "на позиції 2" |
+| vowel, consonant, syllable, stress | голосний, приголосний (masculine), склад, наголос | "голосна", "приголосна" |
+| letter | літера; з великої / малої літери | mixing with "буква" in one lesson |
+| past tense in A1 | минулий час; Perfekt: перфект (Perfekt) | |
+| conjunction, preposition, pronoun, adjective | сполучник, прийменник, займенник, прикметник | |
+| main / subordinate clause (A2, B1) | головне речення (Hauptsatz), підрядне речення (Nebensatz) | |
+| comparative, superlative; passive (A2, B1) | вищий, найвищий ступінь; пасивний стан (Passiv) | |
+| reflexive verb; relative clause (A2, B1) | зворотне дієслово; означальне підрядне речення (Relativsatz) | |
+| exam: take / pass | складати іспит (eine Prüfung machen) / успішно скласти (bestehen) | "здавати іспит" |
+| parts of the exam | читання (Lesen), аудіювання (Hören), письмо (Schreiben), усний іспит (Sprechen); частина 1, 2, 3 | |
+| Punkte / a point of the task | бали / пункт | |
+| ankreuzen, Antwortbogen, Formular | позначити хрестиком, бланк відповідей, анкета | "бланк", "формуляр" for Formular |
+| Termin | прийом (doctor, office), зустріч (work) | "термін" |
+
+## How things are written
+
+- Learner = ви, вас, ваш with a small letter, also in letters and dialogues. du = ти. ihr = ви with (до друзів); Sie, where the sentence alone does not show it, with (ввічливо).
+- Herr / Frau with a name = пан / пані: пан Келлер, пане Келлере, пані Бергер. Names with г, not ґ: Бергер, Дієго, Ланг, Фогт. Women: Аміна, Прія, Ірина. Vocative in speech: Аміно, Дієго, Пріє.
+- German words and sentences in „…“, Ukrainian in «…». Apostrophe ' as in ім'я. No English “…”.
+- Floors: add one. im ersten Stock = на другому поверсі, Erdgeschoss = перший поверх; where it may confuse add (по-німецьки — на першому). In a "why" about "1. Stock" keep the German.
+- Verb cards: infinitive, normally imperfective (вставати); both aspects only if the meaning needs it. Noun cards: singular.
+- Learner sentences: checks "Я написав(-ла)", own facts "Я народився (народилася)".
+- Order tasks: "Складіть речення зі слів: …". Checks: "Я написав(-ла) про всі чотири пункти."
+
+## Ten traps found in A1
+
+1. ihr as "ти": Warum lernt ihr …? = Чому ви не вчитеся? (до друзів), not "Чому ти не вчишся?"
+2. Du musst … = Тобі треба / Ти мусиш, not "Ви мусите". Look at the German person, not at the English "you".
+3. im dritten Stock = на четвертому поверсі, not "на третьому".
+4. doch = Ні, прийду! / Вчуся! / Ще й як!, not "Чому ж, прийду" (Russian почему же).
+5. nicht müssen = не треба, не обов'язково; nicht dürfen = не можна. sollen = "маю, треба" (somebody wants it), not "повинен" for everything.
+6. "Put the words in order" = Складіть речення зі слів, not "Розставте слова по порядку".
+7. im with a month: "im вживають із місяцем", not "для одного місяця", "самого місяця".
+8. Reasons: "Після zwei потрібна множина", not "Речення каже, що …", "zwei хоче …".
+9. A table cell or word card translates the German sentence: a question stays a question, polite stays polite.
+10. lieber: Ich sehe lieber fern = Мені більше подобається дивитися телевізор, not "Я краще дивлюся телевізор".

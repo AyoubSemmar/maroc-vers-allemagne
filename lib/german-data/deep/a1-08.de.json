@@ -14,11 +14,11 @@
    "Hier ist die Praxis von Doktor Lang. Hallo.",
    "Hallo, ich heiße Koval. Ich möchte zum Arzt kommen. Wann geht das?",
    "Können Sie am Montag um 8:30 Uhr kommen?",
-   "Nein, das geht nicht. Am frühen Tag bin ich bei der Arbeit. Kann ich auch nach dem Mittag kommen?",
+   "Nein, das geht nicht. Vor 12 Uhr bin ich bei der Arbeit. Kann ich auch nach dem Mittag kommen?",
    "Warten Sie kurz. Ja, das geht: Mittwoch um 3:15 Uhr am Nachmittag.",
    "Also Mittwoch um 15:15 Uhr. Gut, das passt für mich. Wie viel Zeit brauche ich beim Arzt?",
    "Ungefähr 20 Minuten. Möchten Sie noch etwas wissen?",
-   "Nein, danke schön. Tschüss am Telefon!"
+   "Nein, danke schön. Tschüss!"
   ],
   "checks": [
    [
@@ -44,7 +44,7 @@
  "steps": [
   {
    "title": "Nach der Uhrzeit fragen",
-   "text": "Es gibt zwei Fragen. Beide bedeuten das Gleiche:\n\n• **Wie spät ist es?**\n• **Wie viel Uhr ist es?**\n\nDie Antwort fängt mit **Es ist** … an. Bei der vollen Stunde sagen Sie dazu **Uhr**: Es ist drei Uhr. Im Gespräch kann man Uhr auch weglassen: Es ist drei.\n\nVorsicht bei der Zahl 1: **ein Uhr**, aber ohne Uhr sagt man **eins**.\n\nZwei Wörter verwechselt man leicht:\n\n• **Uhr** meint die Zeit, die die Uhr zeigt: um acht **Uhr** = um 8:00. Hier gibt es keine Mehrzahl (mehr als eins).\n• **die Stunde** ist eine Zeit von 60 Minuten: Wir warten acht **Stunden**.\n\ndie Uhr ist auch das Ding an der Wand oder am Arm. Nur dieses Wort hat eine Mehrzahl: zwei Uhren.\n\nBei fremden Menschen sagen Sie zuerst Entschuldigung.",
+   "text": "Es gibt zwei Fragen. Beide bedeuten das Gleiche:\n\n• **Wie spät ist es?**\n• **Wie viel Uhr ist es?**\n\nDie Antwort fängt mit **Es ist** … an. Bei der vollen Stunde sagen Sie dazu **Uhr**: Es ist drei Uhr. Im Gespräch kann man Uhr auch weglassen: Es ist drei.\n\nVorsicht bei der Zahl 1: **ein Uhr**, aber ohne Uhr sagt man **eins**.\n\nZwei Wörter verwechselt man leicht:\n\n• **Uhr** meint die Zeit, die die Uhr zeigt: um acht **Uhr** = um 8:00. Hier gibt es keinen Plural (mehr als eins).\n• **die Stunde** ist eine Zeit von 60 Minuten: Wir warten acht **Stunden**.\n\ndie Uhr ist auch das Ding an der Wand oder am Arm. Nur dieses Wort hat einen Plural: zwei Uhren.\n\nBei fremden Menschen sagen Sie zuerst Entschuldigung.",
    "head": [
     "Uhrzeit",
     "mit Uhr",
@@ -53,7 +53,7 @@
    "examples": [
     "Verzeihung, können Sie mir die Zeit sagen?",
     "Welche Zeit ist es jetzt?",
-    "Die Zeit ist schon bei der 5.",
+    "Oh, schon 5:00 Uhr!",
     "Wir bleiben 60 Minuten hier und warten."
    ],
    "checks": [
@@ -193,7 +193,7 @@
     ]
    ],
    "examples": [
-    "Für den Montag habe ich eine feste Zeit, zum Beispiel beim Arzt.",
+    "Am Montag muss ich zu einer festen Zeit beim Arzt sein.",
     "Der Kurs fängt um 9 Uhr an.",
     "Jonas hat Nachtarbeit.",
     "Wenn es Sommer ist, machen wir oft Essen auf dem Grill."
@@ -276,7 +276,7 @@
    "examples": [
     "Morgens ist Kaffee mein Getränk.",
     "Der Bus ist um 7:30 Uhr da.",
-    "Samstag am Abend sehen wir einen Film im Kino.",
+    "Am Samstag ab 18 Uhr sehen wir einen Film.",
     "Ich bin heute am Abend nicht frei."
    ],
    "checks": [
@@ -317,8 +317,8 @@
    "examples": [
     "Können wir uns auch Donnerstag treffen?",
     "Am Freitag bin ich nicht frei, das ist schade.",
-    "Ich bin erst 10 Minuten nach der Zeit da.",
-    "Um 9 Uhr ist die feste Zeit. Kommen Sie nicht zu spät!"
+    "Bitte warten Sie 10 Minuten auf mich.",
+    "Um 9 Uhr müssen Sie da sein. Kommen Sie nicht zu spät!"
    ],
    "checks": [
     [
@@ -419,11 +419,11 @@
   ],
   [
    "eine Dauer von 60 Minuten",
-   "60 Minuten sind zusammen so lang wie das."
+   "Jetzt ist es 3 Uhr. Nach 60 Minuten ist es 4 Uhr."
   ],
   [
    "ein kurzes Stück Zeit, so lang wie 60 Sekunden",
-   "Warten Sie bitte noch kurz, 5 davon."
+   "Ich bin gleich fertig, warten Sie bitte noch kurz."
   ],
   [
    "die kleinste Zeit auf der Uhr, sehr kurz",
@@ -431,7 +431,7 @@
   ],
   [
    "7 Tage zusammen",
-   "7 Tage sind zusammen so lang."
+   "Montag, Dienstag, Mittwoch … bis Sonntag: Es sind 7 Tage."
   ],
   [
    "ein Name wie Montag oder Freitag",
@@ -443,7 +443,7 @@
   ],
   [
    "der Tag nach Montag",
-   "Die feste Zeit ist einen Tag nach Montag."
+   "Einen Tag nach Montag muss ich da sein."
   ],
   [
    "der Tag in der Mitte der Woche",
@@ -463,7 +463,7 @@
   ],
   [
    "ein anderes Wort für Samstag, im Norden und Osten",
-   "Am Tag vor Sonntag machen wir Tanz."
+   "Am Tag vor Sonntag bewegen wir uns zur Musik."
   ],
   [
    "der Tag, an dem die Geschäfte meist zu sind",
@@ -479,11 +479,11 @@
   ],
   [
    "die Mitte vom Tag, um 12 Uhr",
-   "Um 12 Uhr ungefähr essen wir alle zusammen."
+   "Ungefähr um 12 Uhr essen wir alle zusammen."
   ],
   [
    "die Zeit nach dem Mittag",
-   "Nach dem Mittag machen die Kinder Spiele."
+   "Nach dem Mittag haben die Kinder Spaß mit Spielen."
   ],
   [
    "die Zeit, wenn der Tag zu Ende geht",
@@ -495,7 +495,7 @@
   ],
   [
    "nach der normalen Zeit; schon lange am Abend",
-   "Die Zeit ist weit, und ich möchte schlafen."
+   "Es ist schon 23 Uhr, und ich möchte schlafen."
   ],
   [
    "vor der normalen Zeit",
@@ -503,7 +503,7 @@
   ],
   [
    "nach der normalen Zeit, danach",
-   "Arjun ist heute erst nach der Zeit da."
+   "Arjun ist heute noch nicht da, wir müssen warten."
   ],
   [
    "genau zur richtigen Zeit",
@@ -511,11 +511,11 @@
   ],
   [
    "eine feste Uhrzeit, zum Beispiel beim Arzt",
-   "Um 10 Uhr ist die feste Zeit."
+   "Um 10 Uhr muss ich da sein."
   ],
   [
    "für ein Treffen eine neue Zeit machen",
-   "Ich brauche für meine feste Zeit einen anderen Tag."
+   "Ich kann nicht kommen. Geht es auch an einem anderen Tag?"
   ],
   [
    "so und so viel Zeit brauchen",
@@ -523,7 +523,7 @@
   ],
   [
    "anfangen",
-   "Zu welcher Zeit fängt der Kurs an?"
+   "Um wie viel Uhr fängt der Kurs an?"
   ],
   [
    "aufhören, zu Ende sein",
@@ -558,12 +558,12 @@
    "Die Zeitung ist nicht von heute, sie ist einen Tag alt."
   ],
   [
-   "der Erste, der nach diesem kommt",
-   "Die feste Zeit, die jetzt kommt, ist am Montag."
+   "kommt direkt danach",
+   "Am Montag müssen wir wieder da sein."
   ],
   [
    "ganz am Ende, danach kommt keiner mehr",
-   "Um 11 Uhr fährt der Bus zum letzten Mal."
+   "Nach 11 Uhr kommt kein Bus mehr."
   ]
  ],
  "practice": [
@@ -640,7 +640,7 @@
    "Zeit, Verb, Person oder Ding."
   ],
   [
-   "Bringen Sie die Wörter in die richtige Reihenfolge. Sie fragen, ob jemand an diesem Tag frei ist.",
+   "Bringen Sie die Wörter in die richtige Reihenfolge. Sie möchten mit Ihrem Vermieter einen Termin machen.",
    "Zuerst das Verb. Dann der Tag, dann die Uhrzeit."
   ],
   [
@@ -688,11 +688,11 @@
    "essen ändert sich: er isst."
   ],
   [
-   "Sprechen Sie: Sie brauchen eine feste Zeit nach dem Mittag.",
+   "Sprechen Sie: Sie rufen beim Arzt an. Sie möchten kommen, aber erst nach dem Mittag. Fangen Sie mit **Ich brauche** an.",
    ""
   ],
   [
-   "Sprechen Sie: Sie sind an diesem Tag leider nicht frei.",
+   "Sprechen Sie: Eine Freundin möchte Sie am Montag treffen, aber da müssen Sie arbeiten. Sagen Sie höflich Nein. Fangen Sie mit dem Tag an und benutzen Sie **Zeit**.",
    ""
   ]
  ]

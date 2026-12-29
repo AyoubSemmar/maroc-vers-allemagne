@@ -1,0 +1,709 @@
+{
+ "title": "Chez le médecin et à la pharmacie — Beim Arzt und in der Apotheke",
+ "intro": "Vous êtes malade, et il faut appeler un cabinet médical, expliquer où vous avez mal et comprendre ce que le médecin vous dit. Dans cette leçon, vous apprenez les mots du corps et des problèmes de santé, et deux points de grammaire dont vous avez besoin pour cela : les conseils avec **sollte**, et **mir** dans des phrases comme Ich wasche mir die Hände. Vous apprenez aussi qui appeler quand le cabinet est fermé.",
+ "goals": [
+  "dire ce qui ne va pas : **Mir ist schlecht. Ich habe seit drei Tagen Husten.**",
+  "comprendre et donner des conseils : **Sie sollten sich ausruhen.**",
+  "dire ce qui s'est passé : **Ich habe mir den Arm gebrochen.**",
+  "prendre rendez-vous et acheter un médicament",
+  "savoir quand appeler le 112 et quand le 116 117"
+ ],
+ "dialogue": {
+  "scene": "Diego ne se sent pas bien. Il est chez la médecin, Frau Dr. Wolf. Écoutez d'abord et répondez aux questions. Lisez ensuite le texte et cherchez les conseils.",
+  "lines": [
+   "Bonjour, monsieur Rojas. Qu'est-ce qui ne va pas ?",
+   "Je tousse depuis trois jours et j'ai mal à la gorge.",
+   "Est-ce que vous avez aussi de la fièvre ?",
+   "Oui, hier soir, j'avais 38,5.",
+   "Ouvrez la bouche, s'il vous plaît. – Oui, la gorge est toute rouge. Et maintenant, respirez profondément, s'il vous plaît.",
+   "Est-ce que c'est la grippe ?",
+   "Non, seulement un gros rhume. Vous devriez vous reposer et boire beaucoup.",
+   "Est-ce que je peux travailler de nouveau à la cuisine demain ?",
+   "Non, en aucun cas. Vous avez un arrêt de travail jusqu'à vendredi. Et je vous prescris un médicament contre la toux.",
+   "Merci beaucoup. Est-ce que je dois revenir ?",
+   "Seulement si ça ne va pas mieux. Bon rétablissement !"
+  ],
+  "checks": [
+   [
+    "Qu'est-ce qu'a Diego ?",
+    "„Nein, nur eine starke Erkältung.“",
+    "C'est lui qui pose cette question, et la médecin dit non.",
+    "Il parle de sa gorge, pas de son estomac."
+   ],
+   [
+    "Que doit faire Diego ?",
+    "„Sie sollten sich ausruhen und viel trinken.“",
+    "La médecin dit : auf keinen Fall.",
+    "La médecin ne dit pas cela."
+   ],
+   [
+    "Quand Diego doit-il revenir ?",
+    "Ce sont les derniers mots de la médecin. S'il va mieux, il n'a pas besoin de venir.",
+    "Vendredi est la fin de l'arrêt de travail.",
+    "Personne ne dit cela."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Was fehlt Ihnen? Dire ce qui ne va pas",
+   "text": "Le médecin demande : **Was fehlt Ihnen?** ou **Was kann ich für Sie tun?** Il y a quatre modèles de réponse.\n\n1. **Mir tut** … **weh** : Mir tut der Hals weh. Au pluriel : Mir **tun** die Ohren weh.\n2. **Ich habe** + mot + **-schmerzen** : Ich habe Rückenschmerzen. Ici, le mot n'a pas d'article. Aussi : Ich habe Husten, Schnupfen, Fieber.\n3. **Mir ist** schlecht. Mir ist schwindlig. La personne est au datif. **Mir ist schlecht** veut dire que vous avez envie de vomir (la nausée). Mir **geht es** schlecht est plus général : je ne vais pas bien.\n4. **Ich bin** erkältet. Ich bin allergisch **gegen** Nüsse.\n\nAjoutez depuis combien de temps, avec **seit** et le présent : Ich **habe** seit drei Tagen Husten.\n\n**Écoutez h et ch.** Au début, vous entendez h comme un souffle : **H**als, **h**usten. Après une voyelle, il est en général muet, et la voyelle est longue : Za**h**n, O**h**r. ch est grave dans Bau**ch** et clair dans schle**ch**t.",
+   "note": "Pour Mir ist schlecht, le français dit « j'ai envie de vomir » ou « j'ai la nausée ». « J'ai mal à la tête » se dit Mir tut der Kopf weh ou Ich habe Kopfschmerzen.",
+   "head": [
+    "partie du corps",
+    "avec wehtun",
+    "avec haben"
+   ],
+   "tableCells": [
+    [
+     "(gorge, cou)",
+     "(dos)",
+     "(estomac)",
+     "(oreille)",
+     "(dent)",
+     "(tête)"
+    ]
+   ],
+   "examples": [
+    "J'ai mal à l'estomac depuis hier.",
+    "J'ai des vertiges depuis ce matin.",
+    "Ça me fait mal ici quand je respire.",
+    "J'ai un gros rhume."
+   ],
+   "checks": [
+    [
+     "Quelle phrase est juste ?",
+     "Pluriel : tun. Et la personne est au datif.",
+     "die Augen est un pluriel, le verbe est donc tun.",
+     "Les yeux sont le sujet, et la personne est au datif : mir."
+    ],
+    [
+     "Vous avez eu de la fièvre il y a trois jours et vous l'avez encore. Que dites-vous ?",
+     "seit + présent : c'est encore le cas maintenant.",
+     "Cela veut dire que la fièvre est passée.",
+     "Pour la durée jusqu'à maintenant, il faut seit."
+    ],
+    [
+     "Écoutez. Quel est le problème ?",
+     "„Seit heute Nacht tut mir ein Zahn weh.“ Le h de Zahn est muet.",
+     "Vous entendez Zahn, pas Bauch.",
+     "La personne ne parle pas de toux."
+    ]
+   ]
+  },
+  {
+   "title": "Sie sollten : un bon conseil",
+   "text": "Pour un conseil, l'allemand emploie **sollte** et un infinitif à la fin : Sie **sollten** zum Arzt **gehen**. À votre avis, c'est une bonne idée, mais c'est l'autre personne qui décide.\n\nLes terminaisons sont celles que vous connaissez avec konnte et wollte : ich sollte, du solltest, er sollte. Dans une autre phrase, la même forme peut être le passé (Gestern sollte ich arbeiten). Mais quand vous parlez de **maintenant ou de plus tard**, sollte est un conseil.\n\nComparez avec **soll** :\n• Du **solltest** mehr schlafen. C'est mon conseil.\n• Ich **soll** mehr schlafen. Quelqu'un me l'a dit, par exemple le médecin.\n\n**nicht** en fait un conseil contre quelque chose : Sie sollten heute **nicht** arbeiten. **unbedingt** le rend plus fort : Du solltest **unbedingt** zum Arzt gehen!\n\nQuand des amis vous demandent **Was soll ich machen?**, répondez avec du solltest. C'est aimable, et ce n'est pas un ordre.",
+   "head": [
+    "personne",
+    "sollte",
+    "exemple"
+   ],
+   "examples": [
+    "Tu devrais boire beaucoup de thé.",
+    "Vous ne devriez pas conduire aujourd'hui.",
+    "Il devrait absolument parler avec un médecin.",
+    "Qu'est-ce que je devrais prendre contre la toux ?"
+   ],
+   "checks": [
+    [
+     "Votre ami est enrhumé. Quel conseil est juste ?",
+     "solltest en position 2, bleiben à la fin.",
+     "L'infinitif est à la fin.",
+     "Après sollte, il n'y a pas de zu."
+    ],
+    [
+     "Quelle forme convient ?",
+     "ihr prend -t : ihr solltet.",
+     "sollten va avec wir, sie et Sie.",
+     "solltest va avec du."
+    ]
+   ]
+  },
+  {
+   "title": "Ruhen Sie sich aus! Dire à quelqu'un quoi faire",
+   "text": "Le médecin emploie souvent l'impératif (Imperativ). Vous connaissez les trois formes : Trink! Trinkt! Trinken Sie! Maintenant, ajoutez des verbes avec **sich**.\n\nLe petit mot s'accorde avec la personne : du → **dich**, ihr → **euch**, Sie → **sich**. Il est juste après le verbe. Avec Sie, il vient après Sie : Ruhen **Sie sich** aus!\n\n**nicht** est devant la partie du verbe qui est à la fin : Steh **nicht** auf! Sans cette partie, il vient souvent en dernier : Rauchen Sie **nicht**!\n\nQuelle est la force d'une phrase ? De la plus forte à la plus douce :\n\n1. Sie **müssen** im Bett bleiben. Il n'y a pas le choix.\n2. **Bleiben Sie** im Bett! Une consigne claire.\n3. Sie **sollten** im Bett bleiben. Un bon conseil.\n4. Sie **könnten** einen Tee trinken. Seulement une idée.\n\nAvec un collègue ou un voisin, le numéro 3 ou 4 sonne le mieux. L'impératif avec **bitte** convient aussi.",
+   "head": [
+    "verbe",
+    "du",
+    "ihr",
+    "Sie"
+   ],
+   "tableCells": [
+    [
+     "(se reposer)",
+     "(s'asseoir)",
+     "(se laver)",
+     "(rester au lit)",
+     "(ne pas se lever)"
+    ]
+   ],
+   "examples": [
+    "Asseyez-vous, s'il vous plaît, et ouvrez la bouche.",
+    "Repose-toi et bois beaucoup d'eau !",
+    "Les enfants, lavez-vous, s'il vous plaît !",
+    "Ne conduisez pas aujourd'hui !"
+   ],
+   "checks": [
+    [
+     "Le taxi de Frau Klein attend. Que lui dites-vous ?",
+     "le verbe, puis Sie, puis sich.",
+     "sich vient après Sie, pas avant.",
+     "dich va avec du. Avec Sie, c'est sich."
+    ],
+    [
+     "Quelle phrase est la plus douce ?",
+     "könnten, c'est seulement une idée.",
+     "müssen ne laisse pas le choix.",
+     "L'impératif est une consigne claire."
+    ]
+   ]
+  },
+  {
+   "title": "Ich wasche mir die Hände : mir ou mich ?",
+   "text": "Vous connaissez Ich wasche **mich**. Maintenant, vous dites quelle partie : Ich wasche **mir die Hände**.\n\nPourquoi mich devient-il mir ? La phrase a maintenant une chose à l'accusatif : die Hände. Il reste le datif pour la personne, comme dans Ich gebe **dir das Buch**. Demandez-vous donc : **y a-t-il une autre chose à l'accusatif ?**\n\n• non → **mich, dich** : Ich kämme mich.\n• oui → **mir, dir** : Ich kämme mir **die Haare**.\n\nSeuls **ich** et **du** montrent la différence. sich, uns et euch sont pareils aux deux cas.\n\nRegardez maintenant l'article : l'allemand dit normalement **die** Hände, pas « meine Hände ». Le mot mir montre déjà à qui sont les mains.\n\nCela marche pour toute la matinée : Ich putze mir die Zähne. Ich ziehe mir **eine Jacke** an. Dans une question : Hast **du dir** die Hände gewaschen?",
+   "note": "Comme en français « je me lave les mains », l'allemand emploie l'article die. Mais en français « me » ne change pas ; en allemand, mich devient mir.",
+   "head": [
+    "personne",
+    "sans chose",
+    "avec une chose"
+   ],
+   "examples": [
+    "Je me brosse les dents après avoir mangé.",
+    "Mets des chaussettes chaudes, s'il te plaît !",
+    "Sofia est en train de se laver les cheveux.",
+    "Vous vous êtes lavé les mains ?"
+   ],
+   "checks": [
+    [
+     "Quel mot convient ?",
+     "Il y a une chose à l'accusatif (die Haare), donc : mir.",
+     "die Haare est déjà l'accusatif. La personne est au datif.",
+     "sich va avec er, sie et Sie."
+    ],
+    [
+     "Quelle phrase est juste ?",
+     "Pas d'autre chose à l'accusatif : dich.",
+     "warm n'est pas une chose. Sans chose, il faut dich.",
+     "sich ne va pas avec du."
+    ]
+   ]
+  },
+  {
+   "title": "Was ist passiert? Après un accident",
+   "text": "Après un accident, on demande : **Was ist passiert?** (qu'est-ce qui s'est passé ?) Vous répondez au parfait (Perfekt). La règle sur mir et mich est la même.\n\n• Ich habe **mich** verletzt. Pas d'autre chose.\n• Ich habe **mir den Arm** gebrochen. Le bras est la chose.\n• Ich habe **mich** geschnitten. Quand vous nommez le doigt avec **in den**, on entend les deux : mich ou mir in den Finger geschnitten.\n\n• Ich habe **mir** wehgetan. **wehtun** demande toujours le datif, même sans autre chose.\n\nCes verbes avec sich se forment tous avec **haben**. Seul fallen se forme avec sein : Ich **bin** auf der Treppe gefallen.\n\nRacontez-le en trois phrases : **où** vous étiez, **ce qui** s'est passé, **ce qui** fait mal maintenant. Ich war in der Küche. Ich habe mich geschnitten. Die Hand tut sehr weh.\n\nC'est arrivé au travail ou sur le chemin du travail ? Dites-le au médecin et à votre chef le jour même. Alors c'est l'assurance accidents de votre employeur (**Berufsgenossenschaft**) qui paie, pas votre assurance maladie. Si vous ne pouvez pas continuer à travailler, vous devez consulter un médecin spécial pour les accidents du travail, le **Durchgangsarzt**.",
+   "head": [
+    "verbe",
+    "ce qui s'est passé"
+   ],
+   "tableCells": [
+    [
+     "(se blesser)",
+     "(se couper)",
+     "(se casser le bras)",
+     "(se faire mal)",
+     "(tomber)"
+    ]
+   ],
+   "examples": [
+    "Diego s'est coupé au travail.",
+    "Je me suis cassé la jambe.",
+    "Elle est tombée dans l'escalier et s'est blessée.",
+    "Tu t'es fait mal ?"
+   ],
+   "checks": [
+    [
+     "Quelle phrase est juste ?",
+     "Une chose à l'accusatif (den Fuß), donc mir. Et haben.",
+     "den Fuß est à l'accusatif, la personne est donc mir.",
+     "Les verbes avec sich se forment avec haben."
+    ],
+    [
+     "Écoutez. Qu'est-il arrivé à Oleh ?",
+     "„Ich bin auf der Straße gefallen.“",
+     "Personne ne parle d'un couteau.",
+     "Il était à pied."
+    ]
+   ]
+  },
+  {
+   "title": "Le parcours chez le médecin",
+   "text": "Pour la plupart des problèmes, on va d'abord chez un **Hausarzt**, le médecin de famille. Vous pouvez choisir vous-même le cabinet. Pour les dents, vous appelez directement un dentiste.\n\n1. **Appelez et prenez rendez-vous.** Dites si vous êtes nouveau et si c'est urgent (**dringend**). On peut vous demander comment vous êtes assuré : **gesetzlich** (assurance publique, comme la plupart des gens) ou **privat**.\n2. **Apportez votre carte.** La **Versichertenkarte** est la carte de votre caisse d'assurance maladie. On l'appelle aussi Gesundheitskarte.\n3. **Le médecin vous examine** : untersuchen, die **Untersuchung** (l'examen).\n4. **Vous recevez ce qu'il vous faut** : un **Rezept** (une ordonnance) pour la pharmacie, une **Krankmeldung** (un arrêt de travail) pour le travail, ou une **Überweisung** vers un **Facharzt**, un médecin spécialiste d'un domaine comme les oreilles ou la peau.\n\nAttention, deux mots ont un deuxième sens : un Rezept peut aussi être une recette de cuisine, une Überweisung peut aussi être un virement d'argent.\n\nLe Rezept est en général électronique, et la pharmacie le lit avec votre carte. Si vous ne pouvez pas venir, annulez le rendez-vous à l'avance.",
+   "head": [
+    "cabinet médical",
+    "vous"
+   ],
+   "tableCells": [
+    [
+     "(Êtes-vous déjà venu chez nous ?)",
+     "(Est-ce urgent ?)",
+     "(Quelle assurance avez-vous ?)",
+     "(Est-ce que ça va aujourd'hui à onze heures ?)",
+     "(Apportez votre carte d'assuré, s'il vous plaît.)"
+    ],
+    [
+     "(Non, je suis nouveau.)",
+     "(Oui, j'ai une forte fièvre.)",
+     "(L'assurance publique.)",
+     "(Oui, ça va. Qu'est-ce que je dois apporter ?)",
+     "(Oui, d'accord. Merci beaucoup !)"
+    ]
+   ],
+   "examples": [
+    "Venez-vous pour la première fois dans notre cabinet ?",
+    "La médecin m'a prescrit des comprimés.",
+    "J'ai besoin d'une lettre pour un spécialiste.",
+    "L'examen ne dure que dix minutes."
+   ],
+   "checks": [
+    [
+     "Le médecin de famille ne peut pas dire ce que vous avez à l'oreille. Que recevez-vous pour voir le médecin suivant ?",
+     "Elle vous envoie chez un Facharzt.",
+     "Une ordonnance, vous la portez à la pharmacie.",
+     "Ceci est pour votre travail."
+    ],
+    [
+     "Le cabinet demande : „Ist es dringend?“ Quelle réponse convient ?",
+     "dringend = vous ne pouvez pas attendre. De fortes douleurs sont une bonne raison.",
+     "Cela répond à une autre question : Waren Sie schon einmal bei uns?",
+     "La question ne porte pas sur la carte."
+    ]
+   ]
+  },
+  {
+   "title": "À la pharmacie",
+   "text": "Vous trouvez les médicaments à l'**Apotheke** (pharmacie). Pour certains, il faut un Rezept, pour d'autres non, par exemple beaucoup de produits contre le rhume. Les personnes qui y travaillent donnent aussi des conseils : **beraten**.\n\nDemandez quelque chose **gegen** (contre) le problème : Haben Sie ein Mittel **gegen** Schnupfen? gegen demande l'accusatif : gegen **den** Husten.\n\nEnsuite, vous devez comprendre trois choses :\n\n• **Combien de fois ?** einmal, zweimal, dreimal **täglich** = par jour.\n• **Quand ?** **vor dem** Essen (avant le repas), **nach dem** Essen (après le repas), **vor dem** Schlafen (avant de dormir).\n• **Combien de temps ?** nicht länger als fünf Tage.\n\nPour une **Salbe** (pommade), vous entendez : zweimal täglich auf den Arm.\n\nDites ce qu'il est important de savoir sur vous : Ich bin **schwanger**. Ich bin allergisch gegen … Ich nehme noch andere Medikamente. Si vous ne comprenez pas, répétez sous forme de question : Also dreimal täglich nach dem Essen?",
+   "head": [
+    "pharmacie",
+    "vous"
+   ],
+   "tableCells": [
+    [
+     "(Bonjour, que puis-je faire pour vous ?)",
+     "(Oui. Ce produit est très efficace.)",
+     "(Trois fois par jour après les repas.)",
+     "(Non, ça donne sommeil.)",
+     "(7 euros 80. Bon rétablissement !)"
+    ],
+    [
+     "(Avez-vous quelque chose contre le nez qui coule ?)",
+     "(Combien de fois est-ce que je dois le prendre ?)",
+     "(Est-ce que je peux conduire après ?)",
+     "(Bien. Ça coûte combien ?)",
+     "(Merci. Au revoir !)"
+    ]
+   ],
+   "examples": [
+    "Avez-vous un médicament contre le mal de gorge ?",
+    "Prenez les comprimés trois fois par jour après les repas.",
+    "Le soir, mettez un peu de pommade sur le dos.",
+    "Est-ce qu'il me faut une ordonnance pour ce médicament ?"
+   ],
+   "checks": [
+    [
+     "Écoutez. Quand prend-on les comprimés ?",
+     "„… immer vor dem Essen.“",
+     "Vous entendez vor, pas nach.",
+     "La personne parle des repas."
+    ],
+    [
+     "Quelle question est juste ?",
+     "gegen + accusatif : den Husten.",
+     "Pour un produit qui agit contre une maladie, il faut gegen.",
+     "gegen demande l'accusatif, pas le datif."
+    ]
+   ]
+  },
+  {
+   "title": "112 ou 116 117 ?",
+   "text": "En Allemagne, il faut connaître deux numéros par cœur. Les deux appels sont gratuits, et les deux numéros fonctionnent jour et nuit.\n\nLe **112** est le numéro d'urgence quand **la vie est en danger** : une personne n'arrive pas à respirer, ne se réveille pas, a de très fortes douleurs à la poitrine, ou il y a eu un grave accident. Alors le **Krankenwagen** (l'ambulance) arrive. Dites où vous êtes, ce qui s'est passé, combien de personnes ont besoin d'aide. Ensuite, attendez : la personne à l'autre bout pose des questions et c'est elle qui met fin à l'appel.\n\nLe **116 117** est pour les moments où les cabinets sont fermés, le soir ou le week-end. Vous êtes malade et vous ne pouvez pas attendre lundi, mais ce n'est pas dangereux. On vous dit quel médecin est ouvert près de chez vous. Ce numéro peut aussi vous aider à trouver un rendez-vous chez un spécialiste.\n\nLa **Notaufnahme** est le service des urgences d'un hôpital. Les personnes les plus gravement atteintes passent en premier ; avec un rhume, vous pouvez donc y attendre de longues heures.\n\nSi vous n'êtes pas sûr et que cela peut être dangereux, appelez le 112.",
+   "head": [
+    "qui aide",
+    "situation"
+   ],
+   "tableCells": [
+    [
+     "(vie en danger)",
+     "(vie en danger)",
+     "(cabinet fermé)",
+     "(cabinet ouvert)"
+    ],
+    [
+     "(Une personne ne respire pas.)",
+     "(Il y a eu un grave accident.)",
+     "(Dimanche, 39 de fièvre)",
+     "(Lundi, toux et nez qui coule)"
+    ]
+   ],
+   "examples": [
+    "Venez vite, s'il vous plaît ! Mon voisin ne respire pas.",
+    "Nous attendons aux urgences depuis deux heures.",
+    "L'ambulance est déjà en route."
+   ],
+   "checks": [
+    [
+     "C'est samedi soir. Vous avez mal à la gorge et 38,5 de fièvre. Quel numéro appelez-vous ?",
+     "Les cabinets sont fermés, mais ce n'est pas dangereux.",
+     "Ce numéro est pour les cas où la vie est en danger.",
+     "Le samedi soir, le cabinet est normalement fermé."
+    ],
+    [
+     "Un homme est allongé dans la rue et ne répond pas. Que dites-vous en premier au téléphone ?",
+     "Vous dites ce qui s'est passé et où.",
+     "En cas d'urgence, on n'a pas besoin de rendez-vous.",
+     "L'homme a besoin d'aide maintenant."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Cette affiche est sur la porte d'un cabinet médical. Lebensgefahr veut dire danger de mort. Lisez-la et répondez aux questions.",
+   "checks": [
+    [
+     "C'est mardi 3 août, 10 h. Vous avez une forte fièvre. Que faites-vous ?",
+     "Dr. Wolf est absente, et dans la journée, c'est Dr. Lang qui aide. Il faut appeler d'abord.",
+     "Le cabinet est fermé jusqu'au 13 août.",
+     "Ce numéro est pour le soir et le week-end."
+    ],
+    [
+     "Vrai ou faux ?",
+     "On ne peut les commander que jusqu'au vendredi 30 juillet.",
+     "Regardez les premières lignes : seulement jusqu'au 30 juillet."
+    ],
+    [
+     "Quand pouvez-vous revoir Dr. Wolf ?",
+     "„Ab Montag, 16. August, sind wir wieder für Sie da.“",
+     "Ce jour-là, le cabinet est encore fermé.",
+     "C'est avant les vacances."
+    ]
+   ]
+  },
+  {
+   "task": "Voici la notice qui se trouve dans une boîte de médicament. Hustensaft, ou ici en bref der Saft, est un médicament liquide contre la toux. Le DTZ a des textes comme celui-ci à la partie 4 de la compréhension écrite. Lisez les phrases et décidez : vrai ou faux ?",
+   "checks": [
+    [
+     "Vrai ou faux ?",
+     "„Kinder ab 6 Jahren“ : un enfant de quatre ans est trop jeune.",
+     "Regardez la première ligne : pour les enfants, seulement à partir de 6 ans."
+    ],
+    [
+     "Vrai ou faux ?",
+     "Les adultes prennent 10 ml trois fois par jour : 30 ml.",
+     "Trois fois 10 ml, cela fait 30 ml."
+    ],
+    [
+     "Vrai ou faux ?",
+     "„Nehmen Sie den Saft nicht länger als fünf Tage.“",
+     "Après cinq jours, il faut aller chez le médecin, et non continuer tout seul."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Pour la sensation à l'estomac : mir ist. „Ich bin schlecht“ veut dire qu'on est une mauvaise personne ou qu'on est mauvais dans quelque chose.",
+  "die Hände est à l'accusatif, la personne est donc au datif.",
+  "den Arm est à l'accusatif, la personne est donc mir.",
+  "Après sollte, il n'y a pas de zu.",
+  "Avec Sie, le petit mot est sich. dich va avec du.",
+  "C'est encore le cas maintenant : seit + datif et le présent.",
+  "gegen demande l'accusatif."
+ ],
+ "cloze": {
+  "task": "Diego écrit à sa professeure d'allemand. Choisissez le bon mot pour chaque trou.",
+  "why": [
+   "ich kann.",
+   "fallen – ist gefallen.",
+   "den Arm est la chose à l'accusatif, la personne est donc au datif.",
+   "ich soll : c'est la médecin qui l'a dit.",
+   "Le verbe est wehtun : Der Arm tut weh.",
+   "schicken : la personne est au datif, la chose (die Hausaufgaben) à l'accusatif."
+  ]
+ },
+ "produce": {
+  "startsTask": "Parlez d'abord. Lisez la situation et répondez à voix haute. Regardez ensuite une réponse possible.",
+  "startsText": [
+   "J'ai de la fièvre depuis deux jours et j'ai mal à la gorge.",
+   "Tu devrais te reposer et boire beaucoup.",
+   "Bonjour, avez-vous un médicament contre le nez qui coule ?",
+   "Je me suis blessé à la main dans la cuisine.",
+   "Je marche souvent et je mange beaucoup de fruits."
+  ],
+  "task": "Écrivez maintenant un message à un cabinet médical (25 à 40 mots). Vous avez un rendez-vous jeudi et vous ne pouvez pas venir.",
+  "points": [
+   "Dites à quel rendez-vous vous ne pouvez pas aller.",
+   "Dites pourquoi.",
+   "Demandez un nouveau rendez-vous."
+  ],
+  "check": [
+   "J'ai écrit quelque chose sur les trois points.",
+   "J'emploie Sie, pas du.",
+   "La demande d'un nouveau rendez-vous est polie : Könnten Sie … ou Haben Sie …?",
+   "Il y a une salutation et une formule de fin avec mon nom complet."
+  ]
+ },
+ "words": [
+  [
+   "gorge, cou",
+   "Ma gorge est toute rouge."
+  ],
+  [
+   "estomac",
+   "Le café n'est pas bon pour mon estomac."
+  ],
+  [
+   "oreille",
+   "J'entends mal de l'oreille gauche."
+  ],
+  [
+   "dos",
+   "La natation est bonne pour le dos."
+  ],
+  [
+   "dent",
+   "Cette dent est abîmée."
+  ],
+  [
+   "santé (Gesundheit! = à vos souhaits !)",
+   "Les fruits sont bons pour la santé."
+  ],
+  [
+   "maladie",
+   "Cette maladie n'est pas dangereuse."
+  ],
+  [
+   "rhume",
+   "J'ai un léger rhume."
+  ],
+  [
+   "grippe",
+   "Ma collègue a la grippe et elle est au lit."
+  ],
+  [
+   "toux",
+   "La toux est particulièrement forte la nuit."
+  ],
+  [
+   "tousser",
+   "Il a toussé toute la nuit."
+  ],
+  [
+   "nez qui coule, rhume",
+   "Avec le nez qui coule, je n'arrive pas à bien dormir."
+  ],
+  [
+   "être enrhumé",
+   "Sofia est enrhumée et reste à la maison."
+  ],
+  [
+   "pris de vertige (mir ist schwindlig)",
+   "Sur le bateau, j'avais la tête qui tournait."
+  ],
+  [
+   "être en forme",
+   "Après les vacances, je suis de nouveau en forme."
+  ],
+  [
+   "respirer",
+   "Respirez tout calmement, s'il vous plaît."
+  ],
+  [
+   "médecin de famille (une femme : die Hausärztin)",
+   "Mon médecin de famille me connaît depuis des années."
+  ],
+  [
+   "médecin spécialiste (une femme : die Fachärztin)",
+   "Chez le spécialiste, il faut souvent attendre longtemps pour avoir un rendez-vous."
+  ],
+  [
+   "carte d'assurance maladie",
+   "Avez-vous votre carte d'assuré sur vous ?"
+  ],
+  [
+   "examiner",
+   "Le médecin examine l'enfant."
+  ],
+  [
+   "examen (médical)",
+   "Avant l'examen, vous ne devez rien manger."
+  ],
+  [
+   "prescrire",
+   "Pouvez-vous me prescrire quelque chose contre la douleur ?"
+  ],
+  [
+   "conseiller",
+   "À la pharmacie, on m'a bien conseillé."
+  ],
+  [
+   "remède, médicament",
+   "Le thé au citron est un vieux remède contre le rhume."
+  ],
+  [
+   "pommade",
+   "Cette pommade est pour les mains."
+  ],
+  [
+   "se blesser",
+   "Personne n'a été blessé dans l'accident."
+  ],
+  [
+   "(se) couper",
+   "Attention, ne te coupe pas !"
+  ],
+  [
+   "se casser (un bras, une jambe)",
+   "Amina s'est cassé un doigt."
+  ],
+  [
+   "ambulance",
+   "Appelez une ambulance, s'il vous plaît !"
+  ],
+  [
+   "urgences (à l'hôpital)",
+   "Les urgences sont ouvertes jour et nuit."
+  ],
+  [
+   "enceinte",
+   "Ma sœur est enceinte de six mois."
+  ],
+  [
+   "nocif, mauvais pour la santé",
+   "Fumer est nocif."
+  ],
+  [
+   "absolument",
+   "Il faut absolument que tu voies ce film !"
+  ]
+ ],
+ "practice": [
+  [
+   "Qu'est-ce qu'a le patient ? Écoutez et choisissez.",
+   "„Fieber habe ich nicht.“ Donc seulement de la toux et le nez qui coule."
+  ],
+  [
+   "Associez le problème et la phrase qui va avec.",
+   "Pensez à la partie du corps : manger – Magen, musique – Ohren, marcher – Füße, dentiste – Zahn."
+  ],
+  [
+   "Vous avez envie de vomir. Quelle phrase est juste ?",
+   "La personne est au datif : mir ist schlecht."
+  ],
+  [
+   "La douleur est encore là. Écrivez le mot qui manque.",
+   "Du passé jusqu'à maintenant : seit + datif."
+  ],
+  [
+   "Donnez un conseil. Écrivez le verbe à la bonne forme.",
+   "Conseil avec du : du solltest."
+  ],
+  [
+   "Donnez un conseil. Écrivez le verbe à la bonne forme.",
+   "Conseil avec Sie : Sie sollten."
+  ],
+  [
+   "Quel conseil est juste ?",
+   "ihr solltet, sans zu, et l'infinitif à la fin."
+  ],
+  [
+   "Écrivez le mot qui manque.",
+   "Avec Sie, le petit mot est sich."
+  ],
+  [
+   "Écrivez le mot qui manque.",
+   "du → dich."
+  ],
+  [
+   "Vous vous lavez les mains. Quelle phrase est juste ?",
+   "die Hände est à l'accusatif, la personne est donc mir."
+  ],
+  [
+   "Écrivez le mot qui manque.",
+   "die Zähne est à l'accusatif, donc du → dir."
+  ],
+  [
+   "Écrivez le mot qui manque.",
+   "Pas d'autre chose à l'accusatif : mich."
+  ],
+  [
+   "Écrivez le mot qui manque.",
+   "die Schuhe est à l'accusatif, donc : mir."
+  ],
+  [
+   "Quelle phrase est juste ?",
+   "Les verbes avec sich se forment avec haben, et schneiden → geschnitten."
+  ],
+  [
+   "Quand est le rendez-vous ? Écoutez et choisissez.",
+   "Plus rien de libre aujourd'hui. morgen, et Viertel nach elf = 11 h 15."
+  ],
+  [
+   "Associez le document et la phrase.",
+   "Rezept – pharmacie, Krankmeldung – travail, Überweisung – spécialiste, carte – assurance maladie. damit = avec cela."
+  ],
+  [
+   "Écoutez et écrivez le mot qui manque.",
+   "verschreiben – hat verschrieben, sans ge-."
+  ],
+  [
+   "Combien de comprimés prenez-vous par jour ? Écoutez et choisissez.",
+   "Un le matin et deux le soir : trois."
+  ],
+  [
+   "Vous êtes à la pharmacie. Quelle question est juste ?",
+   "gegen + accusatif : der Schnupfen → den Schnupfen."
+  ],
+  [
+   "Écrivez le contraire de gut.",
+   "gut ↔ schlecht. schädlich convient aussi."
+  ],
+  [
+   "Mettez les mots dans l'ordre. Commencez par sie : vous devriez rester au lit aujourd'hui.",
+   "sollten en position 2, bleiben à la fin."
+  ],
+  [
+   "Mettez les mots dans l'ordre. Commencez par ich : je me suis cassé la jambe hier.",
+   "habe en position 2, puis mir, et gebrochen à la fin."
+  ],
+  [
+   "Rendez la phrase plus douce : donnez un conseil.",
+   "sollten, et l'infinitif va à la fin."
+  ],
+  [
+   "Dites-le à l'impératif.",
+   "du → dich, juste après le verbe."
+  ],
+  [
+   "Une femme est tombée d'une échelle et ne se réveille pas. Que faites-vous ?",
+   "La vie est en danger : 112."
+  ],
+  [
+   "Donnez la raison. Écrivez le mot qui manque.",
+   "Le verbe est à la fin et la phrase donne la raison : weil."
+  ],
+  [
+   "Comparez. Écrivez la bonne forme.",
+   "gut – besser."
+  ],
+  [
+   "Demandez plus poliment.",
+   "Dans une question indirecte, le verbe va à la fin : ist."
+  ],
+  [
+   "Écrivez le mot à la bonne forme.",
+   "mit + datif : das Glas → einem Glas."
+  ],
+  [
+   "Mettez les mots dans l'ordre. Commencez par wenn : quand j'ai de la fièvre, je reste à la maison.",
+   "Le verbe à la fin de la partie avec wenn, puis bleibe ich."
+  ],
+  [
+   "Dites : j'ai mal à la gorge depuis trois jours.",
+   ""
+  ],
+  [
+   "Dites : tu devrais absolument aller chez le médecin.",
+   ""
+  ]
+ ]
+}

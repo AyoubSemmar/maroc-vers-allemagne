@@ -1,0 +1,672 @@
+{
+ "title": "En route : billets, retard, indiquer le chemin — Unterwegs: Tickets, Verspätung, Wegbeschreibung",
+ "intro": "Votre train est supprimé, et l'annonce est finie au bout de dix secondes. Ou bien quelqu'un dans la rue vous demande son chemin. Dans cette leçon, vous achetez un billet, vous comprenez les panneaux et les annonces, et vous expliquez le chemin pas à pas. Vous apprenez aussi quand dire nach, in, an, auf ou zu, et comment faire une promesse avec **werden**.",
+ "goals": [
+  "acheter un billet au guichet et répondre aux questions",
+  "comprendre les annonces sur les retards, les quais et les trains supprimés",
+  "demander le chemin et l'expliquer : **an der Kirche vorbei, die Straße entlang**",
+  "dire où vous allez : **nach Bonn, ans Meer, in die Schweiz**",
+  "faire une promesse avec **werden** : Ich werde dich anrufen"
+ ],
+ "dialogue": {
+  "scene": "Diego est au guichet à Cologne. Il veut rendre visite à un ami. Écoutez d'abord et répondez aux questions. Lisez ensuite le texte et cherchez les mots qui concernent le billet.",
+  "lines": [
+   "Bonjour ! Un billet pour Hambourg, s'il vous plaît. Aller et retour.",
+   "Quand voulez-vous partir ?",
+   "Vendredi vers neuf heures. Et le retour dimanche soir.",
+   "Il y a un ICE à 9 h 10. Avec celui-là, vous n'avez pas besoin de changer.",
+   "Très bien. Ça coûte combien ?",
+   "En deuxième classe, 89 euros. Voulez-vous réserver une place ?",
+   "Oui, s'il vous plaît. Une place côté fenêtre.",
+   "Alors cela fait 99 euros.",
+   "Et le train part de quel quai ?",
+   "Du quai 5. Voici votre billet. Bon voyage !"
+  ],
+  "checks": [
+   [
+    "Quand Diego revient-il ?",
+    "„Und am Sonntagabend zurück.“",
+    "Vendredi, il va à Hambourg.",
+    "Il revient dimanche, mais pas le matin."
+   ],
+   [
+    "Que dit l'employée à propos du train ?",
+    "„Da müssen Sie nicht umsteigen.“",
+    "Personne ne parle d'un retard.",
+    "nicht umsteigen : il peut rester dans le même train."
+   ],
+   [
+    "Combien Diego paie-t-il à la fin ?",
+    "Avec la place réservée, cela fait 99 euros.",
+    "C'est le prix sans la réservation.",
+    "Ce nombre n'est pas dans la conversation."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Au guichet : Einmal nach Hamburg, bitte",
+   "text": "À la gare, vous pouvez acheter un billet au guichet, à l'automate ou dans une application. Au guichet, une courte phrase suffit : nombre, ville, jour. **Einmal nach Hamburg, bitte** veut dire un billet, **zweimal** veut dire deux.\n\nEnsuite, la personne au guichet pose des questions. Ces mots reviennent à chaque fois :\n\n• **einfach** = aller simple ; **hin und zurück** = aller et retour. Le premier trajet est die **Hinfahrt**, le deuxième die **Rückfahrt**.\n• **erste** ou **zweite Klasse**. La deuxième classe est moins chère.\n• **mit Reservierung** : vous payez un peu plus, et une place est à vous.\n\nPour le bus, le tramway et le S-Bahn, il y a la **Tageskarte** (un jour) et la **Monatskarte** (un mois). Il y a aussi un billet mensuel pour toute l'Allemagne, le Deutschlandticket. C'est un abonnement. Vous pouvez l'utiliser dans les bus, les tramways et les trains régionaux, mais pas dans les trains rapides de grandes lignes comme l'ICE.\n\nAchetez votre billet avant de monter. Dans la plupart des trains, on ne peut plus en acheter.",
+   "head": [
+    "au guichet",
+    "vous"
+   ],
+   "tableCells": [
+    [
+     "(Où voulez-vous aller ?)",
+     "(Aller simple ou aller et retour ?)",
+     "(Première ou deuxième classe ?)",
+     "(Voulez-vous réserver une place ?)",
+     "(Comment voulez-vous payer ?)"
+    ],
+    [
+     "(Un billet pour Hambourg, s'il vous plaît.)",
+     "(Aller et retour, s'il vous plaît.)",
+     "(Deuxième classe, s'il vous plaît.)",
+     "(Oui, s'il vous plaît. Une place côté couloir.)",
+     "(Par carte, s'il vous plaît.)"
+    ]
+   ],
+   "examples": [
+    "Deux billets pour Bonn, s'il vous plaît. Seulement l'aller.",
+    "Je voudrais une place côté fenêtre.",
+    "Est-ce que la carte mensuelle est aussi valable dans le bus ?",
+    "Est-ce que je dois changer ?"
+   ],
+   "checks": [
+    [
+     "Vous partez à Leipzig aujourd'hui et vous revenez demain. Qu'achetez-vous ?",
+     "hin und zurück = aller et retour.",
+     "Une Tageskarte est pour les bus et les tramways d'un même endroit, pour une journée.",
+     "Vous n'auriez alors pas de billet pour le retour."
+    ],
+    [
+     "Écoutez la question. Quelle réponse convient ?",
+     "„Erste oder zweite Klasse?“ – „Zweite, bitte.“",
+     "La question porte sur la classe, pas sur la ville.",
+     "La question porte sur la classe, pas sur la place."
+    ]
+   ]
+  },
+  {
+   "title": "Les annonces : écoutez trois choses",
+   "text": "Une annonce est rapide et forte, et souvent vous ne l'entendez qu'une fois. Vous n'avez pas besoin de chaque mot. Écoutez trois choses : **quel train, quelle heure ou quel quai, qu'est-ce qui change aujourd'hui**.\n\nL'ordre est presque toujours le même : d'abord le train et la ville, puis l'heure normale, puis la nouveauté. La nouveauté vient à la fin : „… hat heute etwa 20 Minuten Verspätung.“\n\nLes mots qui changent votre programme :\n• **Verspätung** : le train arrive plus tard. **etwa** = environ.\n• **fällt aus** (de ausfallen) : le train ne vient pas du tout.\n• **heute von Gleis 8** : un autre quai.\n• **der nächste Zug** : le train que vous pouvez prendre à la place.\n\nLa raison commence souvent par **wegen** (à cause de) : wegen einer Störung, wegen eines Unfalls. À l'écrit, wegen est suivi du génitif ; à l'oral, on entend souvent le datif. Pour l'instant, apprenez **wegen einer Störung** comme une seule expression. Avec les mots en die au singulier, les deux sonnent pareil : einer Störung.\n\nLes panneaux montrent les mêmes nouvelles en bref : **fällt aus**, **20 Min. später**, **heute Gleis 8**.",
+   "head": [
+    "annonce",
+    "ce que cela veut dire pour vous"
+   ],
+   "tableCells": [
+    null,
+    [
+     "vous attendez jusqu'à environ 10 h 34",
+     "votre train ne vient pas",
+     "la raison est une panne",
+     "allez à un autre quai",
+     "il y a un autre train à 10 h 45"
+    ]
+   ],
+   "examples": [
+    "Le train pour Bonn est supprimé aujourd'hui.",
+    "À cause d'une panne, le S-Bahn a du retard.",
+    "J'ai raté ma correspondance.",
+    "Est-ce que ce train va en direction de la gare centrale ?"
+   ],
+   "checks": [
+    [
+     "Vous voulez aller à Trèves. Écoutez. Que faites-vous ?",
+     "„… heute von Gleis 12.“",
+     "Le train n'a pas de retard. Il part d'un autre quai.",
+     "C'est le quai habituel, mais pas aujourd'hui."
+    ],
+    [
+     "Vous lisez sur le panneau : „14.05 Regionalzug nach Trier: fällt aus“. Qu'est-ce que cela veut dire ?",
+     "ausfallen = le train ne circule pas.",
+     "Ce serait 5 Min. später. 14.05 est l'heure de départ.",
+     "aussteigen est un autre verbe : descendre."
+    ]
+   ]
+  },
+  {
+   "title": "Wohin? nach, in, an, auf, zu",
+   "text": "Quand vous dites où vous allez, vous choisissez entre cinq petits mots. C'est le genre de lieu qui décide.\n\n• **nach** : les villes et les pays sans article : nach Wien, nach Spanien. Aussi nach Hause.\n• **in** + accusatif : les pays avec un article et les pièces ou les bâtiments où l'on entre : in die Schweiz, ins Hotel.\n• **an** + accusatif : l'eau : ans Meer, an den See, an die Küste.\n• **auf** + accusatif : les îles et certains lieux ouverts : auf die Insel, auf den Markt. Mais le nom d'une île sans article prend nach : nach Mallorca.\n• **zu** + datif : les personnes, et un lieu qui est votre but : zum Arzt, zum Bahnhof.\n\nQuand vous êtes sur place, la question est **Wo?** (où êtes-vous ?). Alors nach devient **in** (mais : nach Hause → **zu** Hause, nach Mallorca → **auf** Mallorca), zum Arzt devient **beim** Arzt, zum Bahnhof devient **am** Bahnhof. in, an, auf prennent alors le datif : Wir sind **am** Meer.\n\nParfois, deux sont possibles : **zur** Bank indique seulement la direction, **in die** Bank veut dire que vous entrez.\n\nAttention : **der See** est un lac, **die See** est la mer, comme das Meer.",
+   "note": "En français, on dit « à Vienne » pour y aller et pour y être. En allemand, on change : nach Wien (on y va), in Wien (on y est).",
+   "head": [
+    "mot",
+    "Wohin?",
+    "Wo?"
+   ],
+   "examples": [
+    "En juillet, nous prenons l'avion pour le Maroc.",
+    "Diego va au bord de la mer avec des amis.",
+    "Les touristes aiment aller sur cette île.",
+    "Tu viens avec moi à la bibliothèque ?"
+   ],
+   "checks": [
+    [
+     "Quelle phrase est juste ?",
+     "Italien n'a pas d'article : nach.",
+     "zu est pour les personnes et pour un but en ville, pas pour les pays.",
+     "auf est pour les îles et certains lieux ouverts."
+    ],
+    [
+     "Quels mots conviennent ?",
+     "das Meer, et Wohin? an + das = ans.",
+     "ins Meer veut dire dans l'eau.",
+     "nach est pour les villes et les pays sans article."
+    ]
+   ]
+  },
+  {
+   "title": "Le chemin : passer devant l'église, suivre la rue",
+   "text": "Vous connaissez geradeaus, links, rechts et an der Ampel. Avec quelques expressions de plus, vous pouvez décrire n'importe quel chemin.\n\n• **bis zu** + datif : bis zur Kreuzung, bis zum Park. Vous allez jusque-là et vous vous arrêtez.\n• **über** + accusatif : über die Brücke, über den Platz. Vous traversez.\n• **durch** + accusatif : durch den Park. Vous entrez et vous ressortez.\n• **an** … **vorbei** + datif : an der Kirche vorbei. L'église est à côté de vous, et vous continuez.\n• **entlang** + accusatif se place en général **après** le nom : die Straße entlang, den Fluss entlang. On entend aussi an + datif avec ce mot : **am** Fluss **entlang**.\n• **um die Ecke** : vous tournez au coin.\n\n**abbiegen** veut dire tourner : Biegen Sie an der Ampel links **ab**. En voiture et à pied, c'est le même mot.\n\nQuand on vous explique le chemin, répétez-le avec des mots courts : Also, geradeaus, dann links. Vous remarquez ainsi tout de suite s'il manque quelque chose. Sinon : Können Sie das bitte noch einmal sagen?",
+   "head": [
+    "mot",
+    "exemple"
+   ],
+   "tableCells": [
+    [
+     "(jusqu'à)",
+     "(par-dessus, à travers)",
+     "(à travers)",
+     "(devant, à côté de)",
+     "(le long de)",
+     "(autour, au coin)",
+     "(tourner)"
+    ]
+   ],
+   "examples": [
+    "Traversez la place du marché, puis suivez la Bahnhofstraße.",
+    "Tournez à droite au deuxième carrefour.",
+    "Tu passes devant la boulangerie, et tu es arrivé.",
+    "La pharmacie est juste au coin de la rue."
+   ],
+   "checks": [
+    [
+     "Quelle phrase est juste ?",
+     "an + datif, et vorbei à la fin.",
+     "Le lieu est au datif, et vorbei est à la fin.",
+     "an … vorbei demande le datif : an der Post."
+    ],
+    [
+     "Écoutez le chemin. Où la personne tourne-t-elle à gauche ?",
+     "D'abord le pont, puis à gauche.",
+     "Au feu, la personne continue tout droit.",
+     "La personne passe devant l'église à la fin."
+    ]
+   ]
+  },
+  {
+   "title": "hin et her : loin de moi, vers moi",
+   "text": "**hin** et **her** sont deux petits mots de direction. Pensez à la personne qui parle.\n\n• **hin** : loin de moi, vers un autre endroit. Ich gehe **hin**.\n• **her** : vers moi. Komm **her**!\n\nVous les connaissez déjà : wo**hin** demande le but, wo**her** demande d'où vient une personne, et **hin** und zurück, c'est l'aller et le retour. On sépare aussi wohin : **Wo** gehst du **hin**?\n\nIls s'ajoutent aussi à d'autres petits mots : **heraus** (dehors, vers moi), **herein** (dedans, vers moi). L'autre direction est hinaus, hinein. Quand vous frappez à une porte, vous entendez **Herein!**\n\nÀ l'oral, on raccourcit ces mots et on les emploie alors pour les deux directions : **raus** (dehors), **rein** (dedans), **rauf** (en haut), **runter** (en bas). Wir gehen **raus**. Komm **rein**! Dans une lettre officielle, employez les mots longs.\n\nTous fonctionnent comme la première partie d'un verbe en deux parties : ils sont à la fin. Ich gehe jetzt **raus**.",
+   "head": [
+    "long",
+    "à l'oral",
+    "exemple"
+   ],
+   "tableCells": [
+    [
+     "(dehors)",
+     "(dedans)",
+     "(en haut)",
+     "(en bas)"
+    ],
+    null,
+    [
+     "(Sors, le soleil brille !)",
+     "(Entre, il fait froid !)",
+     "(Monte, je suis au troisième étage.)",
+     "(Descends, le taxi est là !)"
+    ]
+   ],
+   "examples": [
+    "Le concert est au parc municipal. Tu y vas aussi ?",
+    "Frau Berger est dans son bureau. Entrez, je vous en prie.",
+    "Le temps est beau. On sort ?",
+    "L'ascenseur est en panne. Nous devons monter à pied."
+   ],
+   "checks": [
+    [
+     "Un visiteur frappe. Vous êtes dans la pièce. Que dites-vous ?",
+     "Le visiteur entre, vers vous : herein.",
+     "Cela envoie le visiteur dehors.",
+     "hin veut dire loin de vous."
+    ],
+    [
+     "Quel mot convient ?",
+     "D'ici vers la fête : hin.",
+     "her va vers la personne qui parle. La fête est ailleurs.",
+     "rein veut dire entrer dans une pièce."
+    ]
+   ]
+  },
+  {
+   "title": "Mit welchem Zug? welch- à trois cas",
+   "text": "**Welcher?** demande de choisir une chose parmi plusieurs : il y a trois trains, lequel voulez-vous dire ? Il prend les mêmes terminaisons que **der, die, das**. Vous les connaissez donc déjà.\n\n• der Zug → **Welcher** Zug fährt nach Kiel? (nominatif)\n• den Zug → **Welchen** Zug nimmst du? (accusatif)\n• mit dem Zug → Mit **welchem** Zug kommst du? (datif)\n\nLa préposition est devant welch-, au début de la question : **Von welchem** Gleis …? **In welche** Richtung …? **An welcher** Haltestelle …? Elle ne peut pas rester seule à la fin de la question.\n\nOn répond avec l'article ou avec dies- : Mit **dem** Zug um neun. In **diese** Richtung.\n\nDeux questions dont vous avez besoin tous les jours en ville : **Mit welcher Linie** komme ich zum Zoo? **An welcher Haltestelle** muss ich aussteigen?",
+   "head": [
+    "nom",
+    "nominatif",
+    "accusatif",
+    "datif"
+   ],
+   "examples": [
+    "De quel quai part l'ICE pour Berlin ?",
+    "Quel bus devons-nous prendre ?",
+    "Dans quelle rue habites-tu ?",
+    "Avec quelle ligne allez-vous au travail ?"
+   ],
+   "checks": [
+    [
+     "Quelle forme convient ?",
+     "in + datif (Wo?) : die Stadt → in welcher Stadt.",
+     "C'est le nominatif ou l'accusatif. Après in + Wo?, il faut le datif.",
+     "welchem va avec der et das. On dit die Stadt."
+    ],
+    [
+     "Quelle question est juste ?",
+     "D'abord mit, puis welch- au datif : der Bus → welchem Bus.",
+     "mit doit être au début, devant welchem.",
+     "mit demande le datif : welchem."
+    ]
+   ]
+  },
+  {
+   "title": "Ich werde dich anrufen : une promesse pour plus tard",
+   "text": "En allemand, on parle en général du futur avec le **présent** et un mot de temps : **Morgen fahre** ich nach Bonn. **Nächste Woche beginnt** der Kurs. C'est normal à l'oral, dans les messages et à l'examen.\n\nIl y a aussi une vraie forme du futur : **werden + infinitif**. werden est en position 2, l'infinitif à la fin : Ich **werde** dich morgen **anrufen**. Regardez du **wirst** et er **wird** : la voyelle change.\n\nQuand l'emploie-t-on ?\n• une promesse : Ich **werde** pünktlich **sein**.\n• un projet ferme : Wir **werden** im Herbst **umziehen**.\n• une annonce : Wir **werden** in wenigen Minuten Köln **erreichen**.\n\nVous n'avez donc pas souvent besoin d'employer cette forme, mais vous devez la comprendre. Un verbe en deux parties reste en un seul mot à la fin : anrufen, umziehen.\n\nNe le confondez pas avec wollen : Ich **will** kommen dit ce que je veux. Ich **werde** kommen dit que cela va se produire.",
+   "head": [
+    "personne",
+    "werden",
+    "exemple"
+   ],
+   "examples": [
+    "Je t'écrirai un message de la gare.",
+    "Est-ce que tu travailleras de nouveau lundi ?",
+    "Dans deux heures, nous serons à Hambourg.",
+    "Le train arrivera à Cologne à 18 h 40."
+   ],
+   "checks": [
+    [
+     "Quelle forme convient ?",
+     "der Kurs = er : er wird.",
+     "werdet va avec ihr.",
+     "werde va avec ich."
+    ],
+    [
+     "C'est dimanche. Que dit-on normalement à propos de demain ?",
+     "Un mot de temps et le présent suffisent.",
+     "Après morgen, le verbe doit venir tout de suite.",
+     "C'est le passé."
+    ]
+   ]
+  },
+  {
+   "title": "Sur la route : les infos routières à la radio",
+   "text": "Oleh est chauffeur. Dans son camion, il entend les informations routières plusieurs fois par jour. Ici aussi, vous écoutez trois choses : **quelle autoroute, où, quel est le problème**.\n\nLes autoroutes ont un A et un numéro : **A3**. Le lieu est donné avec **zwischen** … **und**. Puis vient le problème :\n\n• **der Stau** : les voitures sont arrêtées ou roulent très lentement. La longueur est en kilomètres.\n• **die Baustelle** : on y fait des travaux, la route est donc plus étroite.\n• **die Umleitung** : il faut prendre un autre chemin.\n• **gesperrt** : fermé à la circulation. Ce mot, il suffit de le comprendre.\n\n**vorwärts** veut dire vers l'avant. Dans un Stau, on n'avance que très lentement.\n\nÀ la compréhension orale de l'examen, vous entendez un texte comme celui-ci avec une question. Lisez la question avant d'écouter, et guettez le mot dont vous avez besoin : un nombre, un lieu, un conseil comme **Fahren Sie bitte** …",
+   "head": [
+    "mot",
+    "à la radio"
+   ],
+   "tableCells": [
+    [
+     "(bouchon)",
+     "(travaux, chantier)",
+     "(déviation)",
+     "(accident)"
+    ],
+    [
+     "(Cinq kilomètres de bouchon sur l'A3.)",
+     "(Travaux entre Cologne et Bonn.)",
+     "(Veuillez prendre la déviation par Siegburg.)",
+     "(Après un accident, la route est fermée.)"
+    ]
+   ],
+   "examples": [
+    "Il y a un bouchon sur l'A3 à cause de travaux.",
+    "La déviation passe par le centre-ville.",
+    "On n'avance que lentement.",
+    "Le vendredi après-midi, il y a toujours beaucoup de circulation."
+   ],
+   "checks": [
+    [
+     "Écoutez la radio. Quelle est la longueur du bouchon ?",
+     "„… acht Kilometer Stau.“",
+     "A3 est le nom de l'autoroute.",
+     "Vous entendez acht, pas achtzehn."
+    ],
+    [
+     "Vous voyez le panneau „Umleitung“. Qu'est-ce qu'il veut dire ?",
+     "Vous quittez le chemin normal et vous suivez les panneaux.",
+     "Ce serait le panneau d'un Parkplatz.",
+     "Le panneau ne dit rien sur la vitesse autorisée."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Cette affiche est à l'arrêt du tramway. Les Fahrgäste (voyageurs) sont les personnes qui prennent un bus ou un train. Lisez l'affiche et répondez aux questions.",
+   "checks": [
+    [
+     "Le 10 octobre, Amina veut aller de la gare centrale à l'hôpital. Que prend-elle ?",
+     "„Zwischen Hauptbahnhof und Krankenhaus fahren Busse.“",
+     "Le tramway ne va que jusqu'à la gare centrale.",
+     "L'affiche ne dit rien du S-Bahn."
+    ],
+    [
+     "Vrai ou faux ?",
+     "„Ihre Fahrkarten sind auch in den Bussen gültig.“",
+     "Regardez les dernières lignes : les billets sont aussi valables dans les bus."
+    ],
+    [
+     "Vrai ou faux ?",
+     "Six fois par heure du lundi au vendredi, seulement deux fois le week-end.",
+     "Comparez sechsmal et zweimal pro Stunde."
+    ]
+   ]
+  },
+  {
+   "task": "Jonas explique le chemin pour aller chez lui. Dessinez le chemin sur une feuille pendant que vous lisez. Répondez ensuite aux questions.",
+   "checks": [
+    [
+     "Où Diego descend-il du métro (U-Bahn) ?",
+     "„An der Haltestelle Stadtpark steigst du aus.“",
+     "Richtung Zoo indique seulement la direction du métro.",
+     "C'est là qu'il monte."
+    ],
+    [
+     "Que fait Diego après le pont ?",
+     "„Nach der Brücke biegst du links ab.“",
+     "Le parc vient avant le pont.",
+     "Cela vient plus tard, après l'église."
+    ],
+    [
+     "Où est l'appartement ?",
+     "„… direkt neben einer Bäckerei.“",
+     "Il passe devant l'église, puis il tourne à droite.",
+     "Le zoo est seulement dans le nom de la direction : Richtung Zoo."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Les villes et les pays sans article : nach.",
+  "Les pays avec un article : in + accusatif.",
+  "an … vorbei demande le datif.",
+  "entlang se place après le nom.",
+  "mit + datif : der Zug → welchem Zug.",
+  "ausfallen a deux parties : aus va à la fin.",
+  "Après werden, l'infinitif est sans zu."
+ ],
+ "cloze": {
+  "task": "Priya écrit à son mari depuis la gare. Choisissez le bon mot pour chaque trou.",
+  "why": [
+   "Vous êtes sur le quai : am Bahnsteig.",
+   "aus est à la fin de la phrase : ausfallen, der Zug fällt aus.",
+   "On dit Verspätung haben.",
+   "Après muss, l'infinitif est à la fin.",
+   "ich werde + infinitif : une promesse.",
+   "Arjun vient la chercher là-bas et la ramène à la maison : vom Hauptbahnhof abholen."
+  ]
+ },
+ "produce": {
+  "startsTask": "Parlez d'abord. La carte vous donne la situation. Dites une ou deux phrases, puis regardez une réponse possible.",
+  "startsText": [
+   "Bonjour ! Un billet pour Berlin vendredi, s'il vous plaît. Aller et retour.",
+   "Excusez-moi, comment fait-on pour aller à la poste ?",
+   "Allez tout droit jusqu'au feu, puis tournez à gauche.",
+   "Mon train a vingt minutes de retard. J'arrive plus tard.",
+   "Demain, je vais chez ma sœur en train."
+  ],
+  "task": "Écrivez maintenant un message (25 à 40 mots). Un ami vient vous rendre visite en bus ou en train. Expliquez-lui le chemin de l'arrêt jusque chez vous. Vous pouvez inventer les noms des rues.",
+  "points": [
+   "Où votre ami doit-il descendre ?",
+   "Par où doit-il passer ensuite, à pied ?",
+   "Qu'y a-t-il à côté de chez vous ?"
+  ],
+  "check": [
+   "J'ai écrit quelque chose sur les trois points.",
+   "J'ai employé au moins trois de ces mots : bis zu, über, durch, an … vorbei, entlang, abbiegen.",
+   "Après bis zu et an … vorbei, il y a un datif, après über et durch, un accusatif.",
+   "Il y a une salutation et une formule de fin avec mon nom."
+  ]
+ },
+ "words": [
+  [
+   "horaire (des trains, des bus)",
+   "L'horaire est affiché à l'arrêt."
+  ],
+  [
+   "moyen de transport",
+   "Quel moyen de transport préférez-vous utiliser ?"
+  ],
+  [
+   "circulation",
+   "Le matin, il y a beaucoup de circulation ici."
+  ],
+  [
+   "gare centrale",
+   "Le bus va à la gare centrale."
+  ],
+  [
+   "train rapide de grandes lignes (Intercity-Express)",
+   "L'ICE ne s'arrête pas dans toutes les villes."
+  ],
+  [
+   "ligne (de bus, de tramway)",
+   "La ligne 5 va à l'hôpital."
+  ],
+  [
+   "aller (trajet)",
+   "J'ai dormi pendant l'aller."
+  ],
+  [
+   "retour (trajet)",
+   "Le retour est dimanche soir."
+  ],
+  [
+   "réservation",
+   "Sans réservation, nous n'avons pas eu de place."
+  ],
+  [
+   "vol (en avion)",
+   "Le vol pour Casablanca dure presque quatre heures."
+  ],
+  [
+   "rater, manquer (un train, un bus)",
+   "Vite, nous allons rater le bus !"
+  ],
+  [
+   "être supprimé, annulé",
+   "Hier, le cours a été annulé."
+  ],
+  [
+   "panne, perturbation",
+   "Il y a une perturbation dans le métro."
+  ],
+  [
+   "à cause de",
+   "La rue est fermée à cause de travaux."
+  ],
+  [
+   "chantier, travaux",
+   "Il y a un chantier devant notre immeuble."
+  ],
+  [
+   "bouchon, embouteillage",
+   "Nous avons passé une heure dans un bouchon."
+  ],
+  [
+   "déviation",
+   "Aujourd'hui, le bus fait une déviation."
+  ],
+  [
+   "direction",
+   "Dans quelle direction devons-nous aller ?"
+  ],
+  [
+   "tourner (à gauche, à droite)",
+   "Ici, il est interdit de tourner à gauche."
+  ],
+  [
+   "le long de",
+   "Nous suivons lentement la rue."
+  ],
+  [
+   "devant (en passant)",
+   "Le bus passe devant le zoo."
+  ],
+  [
+   "vers l'avant",
+   "Dans un bouchon, on n'avance que lentement."
+  ],
+  [
+   "plan de la ville",
+   "Avez-vous un plan de Cologne ?"
+  ],
+  [
+   "touriste (une femme : die Touristin)",
+   "En été, il y a beaucoup de touristes ici."
+  ],
+  [
+   "visite à pied, circuit",
+   "La visite à pied de la vieille ville commence à deux heures."
+  ],
+  [
+   "tour, excursion",
+   "Nous avons fait une excursion à vélo."
+  ],
+  [
+   "hébergement",
+   "Nous cherchons un hébergement pas cher."
+  ],
+  [
+   "sac à dos",
+   "Mon passeport est dans le sac à dos."
+  ],
+  [
+   "mer (der See = le lac)",
+   "En été, beaucoup de gens vont au bord de la mer."
+  ]
+ ],
+ "practice": [
+  [
+   "Combien coûte le billet ? Écoutez et choisissez.",
+   "achtundsiebzig : d'abord huit, puis soixante-dix."
+  ],
+  [
+   "Vous êtes au guichet. Quelle phrase est juste ?",
+   "Les villes : nach."
+  ],
+  [
+   "Associez le mot et son sens.",
+   "hin = aller, zurück = retour. Dans un Stau, les voitures sont arrêtées ; avec une Umleitung, on prend un autre chemin."
+  ],
+  [
+   "Quand le train part-il aujourd'hui ? Écoutez et choisissez.",
+   "13 h 27 plus environ 30 minutes, cela fait à peu près 14 Uhr."
+  ],
+  [
+   "Vous voulez aller à Aix-la-Chapelle. De quel quai part le prochain train ?",
+   "Le train du quai 4 est supprimé. Le suivant part du Gleis 9."
+  ],
+  [
+   "Écrivez le verbe à la bonne forme.",
+   "ausfallen : er fällt … aus."
+  ],
+  [
+   "Quelle phrase dit où va le voyage de vacances ?",
+   "L'eau, et Wohin? : an + das = ans."
+  ],
+  [
+   "Écrivez le mot qui manque.",
+   "Le pays a un article : in + accusatif."
+  ],
+  [
+   "Écrivez le mot qui manque.",
+   "Un pays sans article : nach."
+  ],
+  [
+   "Écrivez l'article à la bonne forme.",
+   "über + accusatif quand on traverse quelque chose : der Platz → den Platz."
+  ],
+  [
+   "Écrivez l'article à la bonne forme.",
+   "an … vorbei + datif : die Bank → der Bank."
+  ],
+  [
+   "Écrivez l'article à la bonne forme.",
+   "durch + accusatif : der Park → den Park."
+  ],
+  [
+   "Quelle phrase est juste ?",
+   "Accusatif, et entlang après le nom."
+  ],
+  [
+   "Écoutez et écrivez le mot qui manque.",
+   "die Kreuzung : deux rues s'y croisent."
+  ],
+  [
+   "Mettez les mots dans l'ordre. Commencez par le verbe : tournez à gauche après le pont.",
+   "abbiegen : Biegen Sie vient en premier, ab est à la fin."
+  ],
+  [
+   "Écrivez le mot avec la bonne terminaison.",
+   "mit + datif : die Straßenbahn → welcher."
+  ],
+  [
+   "Écrivez le mot avec la bonne terminaison.",
+   "aus + datif : das Land → welchem."
+  ],
+  [
+   "Vous êtes dans le jardin, votre ami est encore dans la maison. Quelle phrase convient ?",
+   "L'ami sort de la maison vers vous : raus."
+  ],
+  [
+   "Écrivez le verbe à la bonne forme.",
+   "Une promesse : ich werde + infinitif."
+  ],
+  [
+   "Écrivez le verbe à la bonne forme.",
+   "ihr werdet."
+  ],
+  [
+   "Faites une promesse avec werden.",
+   "werden en position 2, schicken à la fin."
+  ],
+  [
+   "Dites-le en une seule phrase.",
+   "wegen einer Störung est une seule expression."
+  ],
+  [
+   "Oleh roule vers Dortmund et écoute la radio. Que doit-il faire ?",
+   "Le problème est sur l'A1. Le conseil vient à la fin : über die A3."
+  ],
+  [
+   "Mettez les mots dans l'ordre. Commencez par wir : nous avons raté le dernier bus.",
+   "haben en position 2, verpasst à la fin."
+  ],
+  [
+   "Quelle phrase sur hier est juste ?",
+   "D'un lieu à un autre : sein, et fliegen → geflogen."
+  ],
+  [
+   "Comparez. Écrivez la bonne forme.",
+   "schnell – schneller als."
+  ],
+  [
+   "Demandez plus poliment.",
+   "Dans une question indirecte, le verbe va à la fin : ist."
+  ],
+  [
+   "Mettez les mots dans l'ordre. Commencez par weil : comme le train a du retard, j'arrive plus tard.",
+   "Après weil, le verbe est à la fin. Ensuite vient tout de suite le verbe principal : komme ich."
+  ],
+  [
+   "Dites : excusez-moi, comment fait-on pour aller à la gare centrale ?",
+   ""
+  ],
+  [
+   "Dites : mon train a trente minutes de retard.",
+   ""
+  ]
+ ]
+}

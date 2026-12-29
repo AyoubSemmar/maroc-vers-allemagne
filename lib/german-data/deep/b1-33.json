@@ -1,0 +1,1200 @@
+{
+ "id": "b1-33",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Liebe Frau Berger: Private und halbformelle Briefe",
+ "dialogue": {
+  "titleDe": "Ein Brief für Frau Berger",
+  "lines": [
+   [
+    "Diego",
+    "Priya, ich habe den Geburtstagsbrief für Frau Berger angefangen. Hör mal!"
+   ],
+   [
+    "Priya",
+    "Gern. Lies vor!"
+   ],
+   [
+    "Diego",
+    "„Sehr geehrte Frau Berger, hiermit gratulieren wir Ihnen zum Geburtstag.“"
+   ],
+   [
+    "Priya",
+    "Das klingt wie ein Schreiben vom Amt! Wir kennen sie doch gut."
+   ],
+   [
+    "Diego",
+    "Dann schreibe ich einfach „Hallo, wie geht’s dir?“"
+   ],
+   [
+    "Priya",
+    "Nein, wir siezen sie ja. Nimm „Liebe Frau Berger“ und bleib bei „Sie“. Das ist freundlich und trotzdem höflich."
+   ],
+   [
+    "Diego",
+    "Gut. Und am Ende? „Mit freundlichen Grüßen“?"
+   ],
+   [
+    "Priya",
+    "„Herzliche Grüße“ passt besser zu diesem Anlass. Und danach kommt kein Komma."
+   ],
+   [
+    "Diego",
+    "Den Gutschein von der Buchhandlung lege ich bei. Soll ich alles mit der Hand schreiben?"
+   ],
+   [
+    "Priya",
+    "Bei deiner Schrift? Lieber nicht! Ich drucke den Brief aus, und dann unterschreiben alle."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Der Brief ist zu lang.",
+     "Er hat das Datum vergessen.",
+     "Der Ton ist zu formell."
+    ],
+    "answer": "Der Ton ist zu formell."
+   },
+   {
+    "options": [
+     "einen Gutschein für Bücher",
+     "ein Buch",
+     "ein Foto vom Kurs"
+    ],
+    "answer": "einen Gutschein für Bücher"
+   },
+   {
+    "options": [
+     "Weil sie sehr viele Fehler findet.",
+     "Weil man Diegos Schrift schlecht lesen kann.",
+     "Weil Frau Berger keine Briefe bekommt."
+    ],
+    "answer": "Weil man Diegos Schrift schlecht lesen kann."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "eine Freundin",
+      "Liebe Lena, / Hallo Lena,",
+      "Liebe Grüße / Bis bald"
+     ],
+     [
+      "zwei Freunde",
+      "Liebe Iryna, lieber Oleh,",
+      "Viele Grüße / Alles Liebe"
+     ],
+     [
+      "die Kursleiterin, ein Nachbar",
+      "Liebe Frau Berger, / Lieber Herr Schmitt,",
+      "Viele Grüße / Herzliche Grüße"
+     ],
+     [
+      "ein Kollege, den man siezt",
+      "Guten Tag, Herr Vogt,",
+      "Viele Grüße / Beste Grüße"
+     ],
+     [
+      "eine Behörde, eine Firma",
+      "Sehr geehrte Damen und Herren,",
+      "Mit freundlichen Grüßen"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Lieber Herr Schmitt, vielen Dank für Ihre schnelle Antwort.",
+    "Grüß bitte deine Eltern von mir!",
+    "Liebe Tante Olga, wir haben dein Paket erhalten."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Sehr geehrte Damen und Herren,",
+      "Lieber Herr Yilmaz,",
+      "Hi Trainer,"
+     ],
+     "answer": "Lieber Herr Yilmaz,"
+    },
+    {
+     "options": [
+      "Liebe Frau Berger,\nleider bin ich krank.",
+      "Liebe Frau Berger,\nLeider bin ich krank.",
+      "Liebe Frau Berger.\nleider bin ich krank."
+     ],
+     "answer": "Liebe Frau Berger,\nleider bin ich krank."
+    },
+    {
+     "options": [
+      "Viele Grüße,\nDiego",
+      "Viele grüße\nDiego",
+      "Viele Grüße\nDiego"
+     ],
+     "answer": "Viele Grüße\nDiego"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      ""
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "",
+      ""
+     ],
+     [
+      "",
+      ""
+     ]
+    ]
+   },
+   "examples": [
+    "Stell dir vor, wo ich letztes Wochenende war!",
+    "Am besten hat mir die Altstadt gefallen, weil dort keine Autos fahren.",
+    "Wie wäre es, wenn wir im Mai zusammen hinfahren?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Zuerst waren wir im Museum und dann im Konzert.",
+      "Am schönsten war das Konzert, denn ich liebe diese Musik.",
+      "Wollen wir zusammen ins Konzert gehen?"
+     ],
+     "answer": "Am schönsten war das Konzert, denn ich liebe diese Musik."
+    },
+    {
+     "options": [
+      "Ich schreibe Punkt eins noch schöner.",
+      "Ich fange den Brief noch einmal neu an.",
+      "Ich schreibe zwei kurze Sätze zu Punkt drei."
+     ],
+     "answer": "Ich schreibe zwei kurze Sätze zu Punkt drei."
+    },
+    {
+     "options": [
+      "Geht es dir wieder besser?",
+      "Hiermit teile ich Ihnen mit, dass das Fest vorbei ist.",
+      "Danke für die Aufmerksamkeit."
+     ],
+     "answer": "Geht es dir wieder besser?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Kurs am Mittwoch"
+     ],
+     [
+      "",
+      "es tut mir leid, dass ich gestern nicht im Kurs war."
+     ],
+     [
+      "",
+      "Ich musste kurzfristig für eine Kollegin arbeiten."
+     ],
+     [
+      "",
+      "Könnten Sie mir bitte sagen, welche Seiten ich wiederholen soll?"
+     ],
+     [
+      "",
+      "Vielen Dank für Ihr Verständnis!"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Wäre es möglich, den Test am Freitag nachzuholen?",
+    "Ich habe Ihre Nachricht erhalten und melde mich möglichst bald.",
+    "Nochmals vielen Dank für Ihre Mühe!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Könnte ich am Freitag bitte eine Stunde früher gehen?",
+      "Ich gehe am Freitag eine Stunde früher.",
+      "Lass mich am Freitag bitte früher gehen!"
+     ],
+     "answer": "Könnte ich am Freitag bitte eine Stunde früher gehen?"
+    },
+    {
+     "options": [
+      "behalten",
+      "bekommen",
+      "geschickt"
+     ],
+     "answer": "bekommen"
+    },
+    {
+     "say": "Guten Tag, Frau Nair, hier Vogt. Ich rufe wegen der Broschüre an. Ihre E-Mail ist angekommen, aber der Anhang fehlt. Könnten Sie mir die Datei nochmals senden? Am besten noch vor Mittag. Danke!",
+     "options": [
+      "Sie soll die Broschüre abholen.",
+      "Sie soll mittags zurückrufen.",
+      "Sie soll die Datei noch einmal schicken."
+     ],
+     "answer": "Sie soll die Datei noch einmal schicken."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Grund für Ihr Schreiben",
+      "Vielen Dank für die Einladung zum Straßenfest!"
+     ],
+     [
+      "ob Sie kommen",
+      "Leider bin ich an dem Samstag erst ab 16 Uhr frei."
+     ],
+     [
+      "was Sie mitbringen",
+      "Dafür bringe ich zwei Kuchen und außerdem eine Kanne Kaffee mit."
+     ],
+     [
+      "eine Frage",
+      "Übrigens: Darf meine Schwester auch kommen?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich arbeite bis fünf, deshalb komme ich etwas später.",
+    "Am Sonntag haben wir einen Ausflug gemacht. Dabei ist mir etwas Komisches passiert.",
+    "Das Hotel, das du mir empfohlen hast, war leider voll."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Leider",
+      "Deshalb",
+      "Außerdem"
+     ],
+     "answer": "Außerdem"
+    },
+    {
+     "options": [
+      "Am Samstag war ich bei Leila. Dort habe ich ihre Nachbarin kennengelernt, die sehr nett ist.",
+      "Ich war am Samstag bei Leila. Ich habe ihre Nachbarin kennengelernt. Ich finde sie nett.",
+      "Am Samstag ich war bei Leila, dort ich habe ihre Nachbarin kennengelernt."
+     ],
+     "answer": "Am Samstag war ich bei Leila. Dort habe ich ihre Nachbarin kennengelernt, die sehr nett ist."
+    },
+    {
+     "options": [
+      "Frage nach dem Parkplatz",
+      "Danke für die Einladung",
+      "Vorschlag für ein Treffen im nächsten Monat"
+     ],
+     "answer": "Danke für die Einladung"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Ich möchte mich ganz herzlich für das schöne Geschenk bedanken."
+     ],
+     [
+      "",
+      "Wir möchten mit euch feiern und laden euch herzlich ein."
+     ],
+     [
+      "",
+      "Leider kann ich nicht dabei sein, denn an diesem Tag heiratet mein Cousin."
+     ],
+     [
+      "",
+      "Herzlichen Glückwunsch zur bestandenen Prüfung!"
+     ],
+     [
+      "",
+      "Die Nachricht vom Tod Ihrer Frau hat mich sehr traurig gemacht."
+     ],
+     [
+      "",
+      "Könntest du vielleicht zwei Wochen lang meine Blumen gießen?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Bitte sagt uns bis zum 1. Juni Bescheid, ob ihr kommt.",
+    "Alles Gute für die Zukunft und viel Erfolg im neuen Job!",
+    "Zum Abschied schenken wir ihm eine Karte mit einem Foto von allen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Herzlichen Glückwunsch! Ich denke an Sie.",
+      "Mein herzliches Beileid. Wenn Sie möchten, koche ich diese Woche für Sie mit.",
+      "Woran ist Ihr Mann denn gestorben? Schreiben Sie mir bitte!"
+     ],
+     "answer": "Mein herzliches Beileid. Wenn Sie möchten, koche ich diese Woche für Sie mit."
+    },
+    {
+     "options": [
+      "zum",
+      "für die",
+      "zur"
+     ],
+     "answer": "zur"
+    },
+    {
+     "say": "Liebe Kolleginnen und Kollegen, nach elf Jahren in dieser Firma ziehe ich nach Leipzig. Am Freitag bringe ich Kuchen mit und möchte mich von euch allen verabschieden.",
+     "options": [
+      "ein Abschied",
+      "eine Verabredung",
+      "ein Geburtstag"
+     ],
+     "answer": "ein Abschied"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich will einen neuen Termin.",
+      "Könnte ich bitte einen neuen Termin bekommen?"
+     ],
+     [
+      "Ich habe Zeit nicht.",
+      "Leider habe ich keine Zeit."
+     ],
+     [
+      "Du hast mir nicht geantwortet!",
+      "Vielleicht hast du meine letzte Nachricht nicht gesehen."
+     ],
+     [
+      "Ich bin gefahren nach Bonn. Ich habe besucht meine Tante.",
+      "Letzte Woche bin ich nach Bonn gefahren und habe meine Tante besucht."
+     ],
+     [
+      "Es war gut. Alles war gut.",
+      "Das Essen war ausgezeichnet, und alle haben viel gelacht."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Lies deinen Text laut vor: Oft hörst du den Fehler, bevor du ihn siehst.",
+    "Im Augenblick kann ich noch nichts Genaues sagen.",
+    "Hinterlassen Sie bitte Ihre Rufnummer, damit ich Sie zurückrufen kann."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Man weiß nicht, ob Oleh kommt.",
+      "Der Ton ist unfreundlich.",
+      "Die Anrede passt nicht."
+     ],
+     "answer": "Man weiß nicht, ob Oleh kommt."
+    },
+    {
+     "options": [
+      "Schreiben Sie sofort, ob der Termin noch gilt!",
+      "Schreib mal, ob der Termin noch gilt.",
+      "Würden Sie mir bitte kurz schreiben, ob der Termin noch gilt?"
+     ],
+     "answer": "Würden Sie mir bitte kurz schreiben, ob der Termin noch gilt?"
+    },
+    {
+     "options": [
+      "Sagen Sie mir, wann beginnt der Kurs?",
+      "Könnten Sie mir bitte sagen, wann der Kurs beginnt?",
+      "Ich will bitte wissen, wann der Kurs beginnt."
+     ],
+     "answer": "Könnten Sie mir bitte sagen, wann der Kurs beginnt?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "bzw.",
+      "beziehungsweise"
+     ],
+     [
+      "d. h.",
+      "das heißt"
+     ],
+     [
+      "etc.",
+      "et cetera, und so weiter"
+     ],
+     [
+      "vgl.",
+      "vergleiche"
+     ],
+     [
+      "ca.",
+      "circa, ungefähr"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich freue mich, dass Sie uns Ihre Fotos gesendet haben.",
+    "Das Restaurant, das du empfohlen hast, war eine gute Empfehlung.",
+    "Er hat angerufen, ohne seinen Namen zu nennen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich hoffe, das das Paket ankommt.",
+      "Ich hoffe, dass das Paket ankommt.",
+      "Ich hoffe, dass dass Paket ankommt."
+     ],
+     "answer": "Ich hoffe, dass das Paket ankommt."
+    },
+    {
+     "options": [
+      "Haben Sie Ihre Schlüssel gefunden?",
+      "Haben Sie ihre Schlüssel gefunden?",
+      "Haben sie Ihre Schlüssel gefunden?"
+     ],
+     "answer": "Haben Sie Ihre Schlüssel gefunden?"
+    },
+    {
+     "options": [
+      "Sie hat vor im Herbst, nach Rom zu fahren.",
+      "Sie hat vor im Herbst nach Rom, zu fahren.",
+      "Sie hat vor, im Herbst nach Rom zu fahren."
+     ],
+     "answer": "Sie hat vor, im Herbst nach Rom zu fahren."
+    }
+   ]
+  },
+  {
+   "examples": [
+    "Bevor ich die E-Mail abschicke, lese ich sie noch einmal durch.",
+    "Der Brief liegt schon im Umschlag, nur die Briefmarke fehlt noch.",
+    "Bitte achte beim Lesen auf die Verben!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Der zweite Text bekommt sicher alle Punkte.",
+      "Der erste Text erfüllt die Aufgabe besser.",
+      "Beide Texte bekommen null Punkte."
+     ],
+     "answer": "Der erste Text erfüllt die Aufgabe besser."
+    },
+    {
+     "say": "Ich bin traurig, weil du kannst nicht kommen.",
+     "options": [
+      "Die Anrede fehlt.",
+      "Es ist das falsche Verb: haben statt sein.",
+      "Das Verb steht am falschen Platz."
+     ],
+     "answer": "Das Verb steht am falschen Platz."
+    },
+    {
+     "options": [
+      "Kommas und Buchstaben",
+      "ob alle Punkte da sind",
+      "ob der Text zum Leser passt"
+     ],
+     "answer": "Kommas und Buchstaben"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "mail",
+   "titleDe": "Post aus Freiburg",
+   "de": "Liebe Iryna,\nentschuldige, dass ich mich so lange nicht gemeldet habe! Seit unserem Umzug nach Freiburg ist so viel passiert, dass ich abends zu müde zum Schreiben war.\n\nDie neue Wohnung ist zwar kleiner als die alte, aber dafür haben wir jetzt einen Garten. Unsere Nachbarn haben uns gleich am ersten Tag Brot und Salz gebracht. Das ist hier ein alter Brauch, und ich habe mich riesig gefreut. Nur meine Arbeit fehlt mir. In der Buchhandlung, in der ich mich vorgestellt hatte, wurde die Stelle leider schon besetzt. Nächste Woche habe ich zwei weitere Gespräche.\n\nEigentlich wollten wir dich im Mai besuchen. Daraus wird aber nichts, weil Paolo keinen Urlaub bekommt. Deshalb habe ich eine andere Idee: Komm doch du mit Sofia zu uns! Vom 14. bis 17. Mai habe ich Zeit, und Platz haben wir genug, wenn Paolo auf dem Sofa schläft. Schreib mir bitte bald, ob das klappt. Dann reserviere ich für uns drei Karten für den Zirkus.\n\nLiebe Grüße, auch an Oleh\nCarla",
+   "checks": [
+    {
+     "show": "Carla hatte wenig Zeit zum Schreiben.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    },
+    {
+     "show": "Carla arbeitet jetzt in einer Buchhandlung.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "options": [
+      "Weil sie Hilfe im Garten braucht.",
+      "Weil Paolo im Mai nicht zu Hause ist.",
+      "Weil sie selbst nicht nach Köln fahren können."
+     ],
+     "answer": "Weil sie selbst nicht nach Köln fahren können."
+    },
+    {
+     "options": [
+      "Karten kaufen",
+      "bald antworten",
+      "ein Hotel suchen"
+     ],
+     "answer": "bald antworten"
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Vier Punkte, ein Text",
+   "de": "Sehr geehrte Frau Winkler,\nich interessiere mich für den Nähkurs, den Sie in Ihrer Broschüre anbieten. Leider habe ich am Mittwoch, an dem der Kurs beginnt, noch einen anderen Termin. Wäre es möglich, erst in der zweiten Woche anzufangen? Vorkenntnisse habe ich: In meiner Heimat habe ich zwei Jahre lang in einer Schneiderei gearbeitet.\nAußerdem möchte ich gern wissen, ob ich meine eigene Maschine mitbringen soll oder ob es im Kurs genügend Geräte gibt. Können Sie mir auch sagen, wie viel das Material kostet?\nSie erreichen mich am besten nachmittags unter der Rufnummer 0221 000052. Ich freue mich auf Ihre Antwort.\nMit freundlichen Grüßen\nMarta Silva",
+   "checks": [
+    {
+     "options": [
+      "Erfahrung – Grund – Material – erster Tag",
+      "Grund – erster Tag – Erfahrung – Material",
+      "Grund – Material – erster Tag – Erfahrung"
+     ],
+     "answer": "Grund – erster Tag – Erfahrung – Material"
+    },
+    {
+     "options": [
+      "ob sie später beginnen darf",
+      "ob der Kurs am Mittwoch ausfällt",
+      "ob sie an dem Tag früher gehen kann"
+     ],
+     "answer": "ob sie später beginnen darf"
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Vierzig Wörter",
+   "de": "Liebe Frau Berger,\nich möchte mich dafür entschuldigen, dass ich gestern so plötzlich gegangen bin. Meine Tochter war in der Schule gestürzt, und ich musste sie abholen. Es geht ihr schon besser. Könnten Sie mir bitte die Hausaufgaben mailen? Vielen Dank!\nViele Grüße\nIryna Koval",
+   "checks": [
+    {
+     "options": [
+      "Sie ist nicht zum Kurs gekommen.",
+      "Sie hat ihre Hausaufgaben vergessen.",
+      "Sie hat den Kurs früher verlassen."
+     ],
+     "answer": "Sie hat den Kurs früher verlassen."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Liebe Frau Berger,\nIch kann heute nicht kommen.",
+   "Liebe Frau Berger,\nich kann heute nicht kommen."
+  ],
+  [
+   "Mit freundlichen Grüßen,\nDiego Rojas",
+   "Mit freundlichen Grüßen\nDiego Rojas"
+  ],
+  [
+   "Liebe Frau Berger, kannst du mir helfen?",
+   "Liebe Frau Berger, können Sie mir helfen?"
+  ],
+  [
+   "Ich hoffe, dir bald zu sehen.",
+   "Ich hoffe, dich bald zu sehen."
+  ],
+  [
+   "Es tut mir leid, das ich nicht gekommen bin.",
+   "Es tut mir leid, dass ich nicht gekommen bin."
+  ],
+  [
+   "Herzlichen Glückwunsch für deine neue Arbeit!",
+   "Herzlichen Glückwunsch zu deiner neuen Arbeit!"
+  ],
+  [
+   "Ich schreibe Ihnen, weil ich habe eine Frage.",
+   "Ich schreibe Ihnen, weil ich eine Frage habe."
+  ]
+ ],
+ "cloze": {
+  "text": "Liebe Frau Aksoy,\nvielen Dank für {0} Karte! Ich habe mich sehr darüber gefreut, {1} Sie an mich gedacht haben. Die Prüfung ist gut gelaufen, und nächste Woche {2} ich das Zeugnis. {3} haben Sie mir im Winter so viel geholfen, dass ich mich gern bei Ihnen bedanken würde. Haben Sie Lust, am Sonntag zum Kaffee zu kommen? Ich könnte meinen besten Kuchen backen, {4} Sie noch gar nicht kennen. {5} habe ich noch Ihr Wörterbuch. Das gebe ich Ihnen dann zurück. Falls Sie am Sonntag schon eine {6} haben, passt es mir auch am Samstag.\nHerzliche Grüße\nAmina Haddad",
+  "gaps": [
+   [
+    [
+     "ihre",
+     "Ihre",
+     "deine"
+    ],
+    "Ihre"
+   ],
+   [
+    [
+     "das",
+     "ob",
+     "dass"
+    ],
+    "dass"
+   ],
+   [
+    [
+     "erhalte",
+     "behalte",
+     "verhalte"
+    ],
+    "erhalte"
+   ],
+   [
+    [
+     "Obwohl",
+     "Trotzdem",
+     "Außerdem"
+    ],
+    "Außerdem"
+   ],
+   [
+    [
+     "den",
+     "der",
+     "dem"
+    ],
+    "den"
+   ],
+   [
+    [
+     "Deshalb",
+     "Übrigens",
+     "Seitdem"
+    ],
+    "Übrigens"
+   ],
+   [
+    [
+     "Verabredung",
+     "Empfehlung",
+     "Schrift"
+    ],
+    "Verabredung"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 75,
+  "max": 105,
+  "starts": [
+   [
+    "Eine Freundin hat ihre Führerscheinprüfung bestanden.",
+    "Herzlichen Glückwunsch zur bestandenen Prüfung! Ich wusste, dass du es schaffst."
+   ],
+   [
+    "Sie können nicht zur Feier Ihres Nachbarn kommen.",
+    "Vielen Dank für die Einladung! Leider kann ich nicht kommen, weil ich an dem Abend arbeite."
+   ],
+   [
+    "Der Vater eines Kollegen ist gestorben.",
+    "Mein herzliches Beileid. Ich denke an dich und deine Familie."
+   ],
+   [
+    "Sie brauchen den Schlüssel der Nachbarin für eine Stunde.",
+    "Könnten Sie mir vielleicht kurz Ihren Kellerschlüssel leihen? Ich bringe ihn heute Abend zurück."
+   ],
+   [
+    "Sie beginnen drei Sätze mit „Ich“. Beginnen Sie anders: Ich war am Sonntag in Bonn.",
+    "Am Sonntag war ich in Bonn."
+   ]
+  ],
+  "model": "Liebe Leila,\nschade, dass du arbeiten musstest! Am Samstag sind Arjun und ich mit dem Zug nach Münster gefahren. Dort haben wir Fahrräder geliehen und die ganze Altstadt angesehen. Abends waren wir in einem kleinen Restaurant direkt am Kanal.\nAm besten hat mir der Markt gefallen, weil man dort so viele Sachen probieren konnte. Außerdem waren die Leute sehr freundlich. Nur das Wetter war leider nicht so toll.\nHast du am 20. Juni frei? Wir könnten zusammen nach Aachen fahren. Übrigens habe ich dir Käse mitgebracht!\nMelde dich bald!\nLiebe Grüße\nPriya"
+ },
+ "words": [
+  [
+   "der Anlass",
+   "noun",
+   "Zu welchem Anlass trägst du das schöne Kleid?",
+   "die Anlässe",
+   ""
+  ],
+  [
+   "das Schreiben",
+   "noun",
+   "Heute kam ein Schreiben von der Versicherung.",
+   "die Schreiben",
+   ""
+  ],
+  [
+   "die Schrift",
+   "noun",
+   "Deine Schrift ist sehr schön.",
+   "die Schriften",
+   ""
+  ],
+  [
+   "der Briefumschlag",
+   "noun",
+   "Hast du einen großen Briefumschlag für das Foto?",
+   "die Briefumschläge",
+   "kurz: der Umschlag"
+  ],
+  [
+   "der Briefträger",
+   "noun",
+   "Der Briefträger hat zweimal geklingelt.",
+   "die Briefträger",
+   "Frau: die Briefträgerin"
+  ],
+  [
+   "beilegen",
+   "verb",
+   "Ich lege dem Brief zwei Fotos bei.",
+   "",
+   "legt bei, hat beigelegt"
+  ],
+  [
+   "senden",
+   "verb",
+   "Senden Sie uns bitte Ihren Lebenslauf!",
+   "",
+   "sendet, hat gesendet (auch: sandte, hat gesandt)"
+  ],
+  [
+   "erhalten",
+   "verb",
+   "Zum Abschied erhielt er einen Blumenstrauß.",
+   "",
+   "erhält, erhielt, hat erhalten"
+  ],
+  [
+   "empfangen",
+   "verb",
+   "Die Gäste wurden mit Musik empfangen.",
+   "",
+   "empfängt, empfing, hat empfangen"
+  ],
+  [
+   "der Empfang",
+   "noun",
+   "Im Keller habe ich keinen Empfang.",
+   "die Empfänge",
+   ""
+  ],
+  [
+   "ausdrucken",
+   "verb",
+   "Kannst du mir die Tickets ausdrucken?",
+   "",
+   "druckt aus, hat ausgedruckt"
+  ],
+  [
+   "der Ausdruck",
+   "noun",
+   "Der Ausdruck ist zu hell.",
+   "die Ausdrucke",
+   "im Sinn von „Wort“: die Ausdrücke"
+  ],
+  [
+   "die Rufnummer",
+   "noun",
+   "Unter welcher Rufnummer sind Sie tagsüber erreichbar?",
+   "die Rufnummern",
+   ""
+  ],
+  [
+   "hinterlassen",
+   "verb",
+   "Er hat eine Nachricht auf der Mailbox hinterlassen.",
+   "",
+   "hinterlässt, hinterließ, hat hinterlassen"
+  ],
+  [
+   "die Verabredung",
+   "noun",
+   "Heute Abend habe ich eine Verabredung.",
+   "die Verabredungen",
+   ""
+  ],
+  [
+   "(sich) verabreden",
+   "verb",
+   "Wir haben uns für acht Uhr verabredet.",
+   "",
+   "verabredet sich, hat sich verabredet; mit + Dativ"
+  ],
+  [
+   "(sich) verabschieden",
+   "verb",
+   "Sie hat sich von allen Kollegen verabschiedet.",
+   "",
+   "verabschiedet sich, hat sich verabschiedet; von + Dativ"
+  ],
+  [
+   "der Abschied",
+   "noun",
+   "Der Abschied fiel uns schwer.",
+   "die Abschiede",
+   ""
+  ],
+  [
+   "grüßen",
+   "verb",
+   "Mein Nachbar grüßt immer freundlich.",
+   "",
+   "grüßt, hat gegrüßt"
+  ],
+  [
+   "winken",
+   "verb",
+   "Die Kinder winken aus dem Zug.",
+   "",
+   "winkt, hat gewinkt (oft auch: gewunken)"
+  ],
+  [
+   "die Rückkehr",
+   "noun",
+   "Nach ihrer Rückkehr rufe ich sie an.",
+   "",
+   ""
+  ],
+  [
+   "die Erklärung",
+   "noun",
+   "Für den Fehler gibt es eine einfache Erklärung.",
+   "die Erklärungen",
+   ""
+  ],
+  [
+   "der Augenblick",
+   "noun",
+   "Einen Augenblick, ich bin gleich bei Ihnen!",
+   "die Augenblicke",
+   ""
+  ],
+  [
+   "erwarten",
+   "verb",
+   "Am Sonntag erwarten wir Gäste.",
+   "",
+   "erwartet, hat erwartet"
+  ],
+  [
+   "annehmen",
+   "verb",
+   "Ich nehme deine Entschuldigung gern an.",
+   "",
+   "nimmt an, nahm an, hat angenommen"
+  ],
+  [
+   "möglichst",
+   "adverb",
+   "Komm bitte möglichst früh!",
+   "",
+   ""
+  ],
+  [
+   "nochmals",
+   "adverb",
+   "Ich habe die Rechnung nochmals geprüft.",
+   "",
+   ""
+  ],
+  [
+   "voraus",
+   "adverb",
+   "Unser Team ist den anderen weit voraus.",
+   "",
+   "im Voraus = vorher"
+  ],
+  [
+   "folgend",
+   "adjective",
+   "Bitte beantworten Sie die folgenden Fragen.",
+   "",
+   ""
+  ],
+  [
+   "sämtliche",
+   "adjective",
+   "Sämtliche Plätze waren besetzt.",
+   "",
+   "= alle"
+  ],
+  [
+   "lieb",
+   "adjective",
+   "Das ist aber lieb von dir!",
+   "",
+   ""
+  ],
+  [
+   "aufmerksam",
+   "adjective",
+   "Sie hört aufmerksam zu.",
+   "",
+   ""
+  ],
+  [
+   "die Buchhandlung",
+   "noun",
+   "Die Buchhandlung schließt um halb sieben.",
+   "die Buchhandlungen",
+   ""
+  ],
+  [
+   "die Broschüre",
+   "noun",
+   "In der Broschüre stehen alle Kurse.",
+   "die Broschüren",
+   ""
+  ]
+ ],
+ "also": {
+  "16": [
+   "Könnten Sie mir die Broschüre bitte schicken?",
+   "Könnten Sie mir die Broschüre schicken?",
+   "Könnten Sie bitte die Broschüre schicken?"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "eine Freundin",
+     "Hallo Carla,"
+    ],
+    [
+     "zwei Freunde",
+     "Liebe Carla, lieber Paolo,"
+    ],
+    [
+     "die Kursleiterin",
+     "Liebe Frau Berger,"
+    ],
+    [
+     "ein unbekannter Leser in einer Firma",
+     "Sehr geehrte Damen und Herren,"
+    ]
+   ]
+  ],
+  [
+   "match",
+   [
+    [
+     "bekommen",
+     "erhalten"
+    ],
+    [
+     "schicken",
+     "senden"
+    ],
+    [
+     "alle",
+     "sämtliche"
+    ],
+    [
+     "noch einmal",
+     "nochmals"
+    ],
+    [
+     "der Brief",
+     "das Schreiben"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Tschüssi und Küsschen\nJonas",
+    "Viele Grüße\nJonas Weber",
+    "Dein\nJonas"
+   ],
+   "Viele Grüße\nJonas Weber"
+  ],
+  [
+   "hear",
+   "Ich vermisse dich jetzt schon! Grüß die Kleinen von mir. Kuss, dein Papa.",
+   [
+    "Es ist jemand aus der Familie.",
+    "Es ist eine Kollegin, die er siezt.",
+    "Es ist jemand vom Amt."
+   ],
+   "Es ist jemand aus der Familie."
+  ],
+  [
+   "listen",
+   "Ich habe gehört, dass du bald umziehst.",
+   "Ich habe gehört, ___ du bald umziehst.",
+   "dass"
+  ],
+  [
+   "gap",
+   "Das Geschenk, ___ ihr mir geschickt habt, ist wunderschön.",
+   "das"
+  ],
+  [
+   "gap",
+   "Sehr geehrter Herr Klein, vielen Dank für ___ schnelle Hilfe.",
+   "Ihre"
+  ],
+  [
+   "gap",
+   "Herzlichen Glückwunsch ___ Hochzeit!",
+   "zur"
+  ],
+  [
+   "listen",
+   "Bitte antworten Sie mir möglichst bald.",
+   "Bitte antworten Sie mir ___ bald.",
+   "möglichst"
+  ],
+  [
+   "choice",
+   [
+    "Gestern haben wir uns am Bahnhof getroffen.",
+    "Ich konnte dich am Bahnhof nicht finden, weil dort so viele Leute waren.",
+    "Wie wäre es, wenn wir uns am Bahnhof treffen?"
+   ],
+   "Wie wäre es, wenn wir uns am Bahnhof treffen?"
+  ],
+  [
+   "gap",
+   "Ich muss los, ich habe um sechs eine ___ . (sich verabreden)",
+   "Verabredung"
+  ],
+  [
+   "gap",
+   "Hat sie deine Entschuldigung ___ ? (annehmen)",
+   "angenommen"
+  ],
+  [
+   "hear",
+   "Hallo Oleh, hier ist Marek. Unsere Verabredung morgen bleibt, wie sie ist. Ich habe nur eine Bitte: Du hast noch die Broschüre mit den Fahrplänen. Bring sie doch mit, dann können wir gleich alles planen. Bis morgen!",
+   [
+    "später kommen",
+    "etwas mitbringen",
+    "Fahrkarten kaufen"
+   ],
+   "etwas mitbringen"
+  ],
+  [
+   "choice",
+   [
+    "Ich schreibe dir, weil ich deine Hilfe brauche.",
+    "Ich schreibe dir, weil ich brauche deine Hilfe.",
+    "Ich schreibe dir weil, ich deine Hilfe brauche."
+   ],
+   "Ich schreibe dir, weil ich deine Hilfe brauche."
+  ],
+  [
+   "rewrite",
+   "Ich war am Wochenende bei meinen Eltern. → Am Wochenende …",
+   "Am Wochenende war ich bei meinen Eltern."
+  ],
+  [
+   "rewrite",
+   "Schicken Sie mir die Broschüre! → Könnten Sie …",
+   "Könnten Sie mir bitte die Broschüre schicken?"
+  ],
+  [
+   "gap",
+   "Vielen Dank für die Einladung! ___ muss ich an dem Tag arbeiten.",
+   "Leider"
+  ],
+  [
+   "gap",
+   "Mein Sohn hat Fieber. ___ kann ich heute nicht zum Elternabend kommen.",
+   "Deshalb"
+  ],
+  [
+   "listen",
+   "Soviel ich weiß, ist der Kurs schon voll.",
+   "___ ich weiß, ist der Kurs schon voll.",
+   "Soviel"
+  ],
+  [
+   "order",
+   "Ich möchte mich für den schönen Abend bedanken"
+  ],
+  [
+   "order",
+   "Wäre es möglich, den Termin zu verschieben"
+  ],
+  [
+   "choice",
+   [
+    "Das tut mir leid. Viel Glück!",
+    "Herzlichen Glückwunsch und alles Gute!",
+    "Mein herzliches Beileid. Ich bin für dich da."
+   ],
+   "Mein herzliches Beileid. Ich bin für dich da."
+  ],
+  [
+   "gap",
+   "Das Hotel, in ___ wir übernachtet haben, lag direkt am See.",
+   "dem"
+  ],
+  [
+   "hear",
+   "Ich freue mir sehr auf deinen Besuch.",
+   [
+    "Es muss „mich“ heißen.",
+    "Es muss „dein Besuch“ heißen.",
+    "Es muss „für deinen Besuch“ heißen."
+   ],
+   "Es muss „mich“ heißen."
+  ],
+  [
+   "rewrite",
+   "Die Karte ist schön. Du hast sie mir geschickt. → Die Karte, …",
+   "Die Karte, die du mir geschickt hast, ist schön."
+  ],
+  [
+   "choice",
+   [
+    "der Anlass",
+    "das Datum der Feier",
+    "der Ort"
+   ],
+   "das Datum der Feier"
+  ],
+  [
+   "rewrite",
+   "Er ging. Er verabschiedete sich nicht. → Er ging, ohne …",
+   "Er ging, ohne sich zu verabschieden."
+  ],
+  [
+   "gap",
+   "Zu ihrem Geburtstag ___ sie letztes Jahr über dreißig Karten. (erhalten)",
+   "erhielt"
+  ],
+  [
+   "order",
+   "Obwohl es regnete, hatten wir viel Spaß"
+  ],
+  [
+   "choice",
+   [
+    "Ich freue mich auf Ihre Antwort.",
+    "Ich erwarte Ihre Antwort heute noch.",
+    "Antwort bitte schnell!"
+   ],
+   "Ich freue mich auf Ihre Antwort."
+  ],
+  [
+   "speak",
+   "Liebe Frau Berger, ich möchte mich dafür entschuldigen, dass ich gestern zu spät gekommen bin."
+  ],
+  [
+   "speak",
+   "Herzlichen Glückwunsch zur neuen Wohnung! Ich hoffe, wir können uns bald treffen."
+  ]
+ ]
+}
