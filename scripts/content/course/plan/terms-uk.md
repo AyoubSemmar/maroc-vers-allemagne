@@ -29,6 +29,7 @@ Give the German term in brackets the first time a lesson uses it. After that onl
 | ankreuzen, Antwortbogen, Formular | позначити хрестиком, бланк відповідей, анкета | "бланк", "формуляр" for Formular |
 | Termin | прийом (doctor, office), зустріч (work) | "термін" |
 | participle (Perfekt) | дієприкметник (Partizip) | |
+| verb with a fixed preposition (A2) | дієслово з постійним прийменником | "керування" without explanation |
 | Präteritum / helping verb (Hilfsverb) | претерит (das Präteritum) / допоміжне дієслово | |
 | indirect question | непряме запитання; пряме запитання | |
 | greeting / subject line / attachment (A2 letters) | звертання (Anrede), тема листа (Betreff), додаток (Anlage) | |
@@ -56,3 +57,10 @@ Give the German term in brackets the first time a lesson uses it. After that onl
 8. Reasons: "Після zwei потрібна множина", not "Речення каже, що …", "zwei хоче …".
 9. A table cell or word card translates the German sentence: a question stays a question, polite stays polite.
 10. lieber: Ich sehe lieber fern = Мені більше подобається дивитися телевізор, not "Я краще дивлюся телевізор".
+
+## Added with a2-05, 09, 10, 11, 13, 15, 27, 28
+- participle (Partizip): дієприкметник; future with werden: майбутній час.
+- könnte / würde / hätte / wäre: увічлива форма (no "кон'юнктив"); advice with sollte: порада.
+- bis + time as a deadline: щонайпізніше в п'ятницю; "bis zum 31. Januar" possible: до 31 січня включно.
+- Praxis = кабінет лікаря; Krankmeldung = лікарняний; Überweisung (doctor) = направлення, (bank) = переказ; Gleis = колія; Facharzt = вузький спеціаліст.
+- Learner's own sentences in the past or with хотів би / вільний: add the feminine ending in brackets.
