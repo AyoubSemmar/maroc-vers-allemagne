@@ -1,0 +1,1285 @@
+{
+ "id": "b1-07",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Was sagen die Medien? Wiedergeben, was andere sagen",
+ "dialogue": {
+  "titleDe": "Ist das wirklich wahr?",
+  "lines": [
+   [
+    "Tim",
+    "Du, hast du schon gehört? Unser Schwimmbad macht für immer zu!"
+   ],
+   [
+    "Diego",
+    "Was? Wer sagt das denn?"
+   ],
+   [
+    "Tim",
+    "In unserer Hausgruppe hat jemand geschrieben, dass die Stadt kein Geld mehr dafür hat."
+   ],
+   [
+    "Diego",
+    "Und hat er auch geschrieben, woher er das weiß?"
+   ],
+   [
+    "Tim",
+    "Nein. Aber hundert Leute haben die Nachricht schon geteilt."
+   ],
+   [
+    "Diego",
+    "Das heißt gar nichts. Moment, ich sehe auf der Seite der Stadt nach. Hier steht, dass das Bad nur bis März geschlossen ist. Das Dach wird nämlich repariert."
+   ],
+   [
+    "Tim",
+    "Also nur ein Gerücht! Und ich habe es schon meinem Kollegen geschickt."
+   ],
+   [
+    "Diego",
+    "Dann schreib ihm schnell, dass es nicht stimmt."
+   ],
+   [
+    "Tim",
+    "Mache ich. Er wollte sowieso wissen, ob ich die Quelle kenne."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Sie schließt das Schwimmbad für immer.",
+     "Sie lässt das Dach reparieren.",
+     "Sie baut ein neues Schwimmbad."
+    ],
+    "answer": "Sie lässt das Dach reparieren."
+   },
+   {
+    "options": [
+     "Er sucht die Information an der richtigen Stelle.",
+     "Er fragt die Nachbarn.",
+     "Er teilt die Nachricht auch."
+    ],
+    "answer": "Er sucht die Information an der richtigen Stelle."
+   },
+   {
+    "options": [
+     "Die Nachricht war zu lang.",
+     "Tim hat die Nachricht selbst geschrieben.",
+     "Tim hat sie weitergeschickt, ohne sie zu prüfen."
+    ],
+    "answer": "Tim hat sie weitergeschickt, ohne sie zu prüfen."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Amina: „Ich habe heute frei.“",
+      "Amina sagt, dass sie heute frei hat."
+     ],
+     [
+      "Oleh: „Mein Bus kommt nicht.“",
+      "Oleh schreibt, dass sein Bus nicht kommt."
+     ],
+     [
+      "Lena: „Hast du Zeit?“",
+      "Lena fragt, ob ich Zeit habe."
+     ],
+     [
+      "Herr Keller: „Wann sind Sie zu Hause?“",
+      "Herr Keller will wissen, wann wir zu Hause sind."
+     ],
+     [
+      "Diego: „Wir haben gewonnen!“",
+      "Diego erzählt, dass sie gewonnen haben."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Hat sie dir gesagt, dass sie umzieht?",
+    "Der Reporter fragt eine Hörerin, wie oft sie Radio hört.",
+    "Mein Chef möchte wissen, ob ich am Samstag arbeiten kann."
+   ],
+   "checks": [
+    {
+     "show": "Iryna sagt zu Ihnen: „Ich suche meine Brille.“",
+     "options": [
+      "Iryna sagt, dass ich meine Brille suche.",
+      "Iryna sagt, dass sie sucht ihre Brille.",
+      "Iryna sagt, dass sie ihre Brille sucht."
+     ],
+     "answer": "Iryna sagt, dass sie ihre Brille sucht."
+    },
+    {
+     "say": "Haben Sie schon einmal in einer Bäckerei gearbeitet?",
+     "options": [
+      "Sie fragt, ob ich schon einmal in einer Bäckerei gearbeitet habe.",
+      "Sie fragt, wo ich gearbeitet habe.",
+      "Sie sagt, dass ich in einer Bäckerei gearbeitet habe."
+     ],
+     "answer": "Sie fragt, ob ich schon einmal in einer Bäckerei gearbeitet habe."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "heute",
+      "an diesem Tag"
+     ],
+     [
+      "morgen",
+      "am nächsten Tag"
+     ],
+     [
+      "gestern",
+      "am Tag vorher"
+     ],
+     [
+      "nächste Woche",
+      "in der Woche danach"
+     ],
+     [
+      "hier",
+      "dort"
+     ],
+     [
+      "jetzt",
+      "in diesem Moment"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Er hat mir im Mai geschrieben, dass er in der Woche danach umzieht.",
+    "Meine Schwester meint, ich arbeite zu viel.",
+    "Sie hat erzählt, dass es ihr dort nicht gefallen hat."
+   ],
+   "checks": [
+    {
+     "show": "Am 3. Mai sagte Carla: „Ich fliege morgen.“ Heute ist der 20. Mai.",
+     "options": [
+      "Carla hat gesagt, dass sie morgen fliegt.",
+      "Carla hat gesagt, dass sie am nächsten Tag fliegt.",
+      "Carla hat gesagt, dass sie heute fliegt."
+     ],
+     "answer": "Carla hat gesagt, dass sie am nächsten Tag fliegt."
+    },
+    {
+     "options": [
+      "Er sagt, dass er hat keine Zeit.",
+      "Er sagt, er keine Zeit hat.",
+      "Er sagt, er hat keine Zeit."
+     ],
+     "answer": "Er sagt, er hat keine Zeit."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Die Chefin: „Rufen Sie den Kunden an!“",
+      "Die Chefin sagt, ich soll den Kunden anrufen."
+     ],
+     [
+      "Der Arzt (zu Opa): „Rauchen Sie nicht!“",
+      "Der Arzt sagt, dass Opa nicht rauchen soll."
+     ],
+     [
+      "Oma: „Bringt Kuchen mit!“",
+      "Oma sagt, wir sollen Kuchen mitbringen."
+     ],
+     [
+      "Die Nachbarin: „Bitte machen Sie die Musik leiser.“",
+      "Die Nachbarin bittet uns, die Musik leiser zu machen."
+     ],
+     [
+      "Anna: „Grüß deine Frau!“",
+      "Ich soll dich von Anna grüßen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Herr Vogt hat angerufen. Du sollst ihn bitte zurückrufen.",
+    "Die Lehrerin hat uns gebeten, einen kurzen Bericht zu schreiben.",
+    "Sag ihm bitte, er soll auf mich warten."
+   ],
+   "checks": [
+    {
+     "show": "Die Kollegin sagt zu Ihnen: „Nimm bitte die Schlüssel mit!“",
+     "options": [
+      "Sie sagt, dass sie die Schlüssel mitnehmen soll.",
+      "Sie sagt, ich soll die Schlüssel mitnehmen.",
+      "Sie sagt, ich nehmen die Schlüssel mit."
+     ],
+     "answer": "Sie sagt, ich soll die Schlüssel mitnehmen."
+    },
+    {
+     "say": "Guten Tag, hier Autohaus Brandt. Ihr Mann kann das Auto ab vier Uhr abholen. Er möchte bitte den Fahrzeugschein mitbringen.",
+     "options": [
+      "Du sollst den Fahrzeugschein mitbringen.",
+      "Du sollst um vier Uhr anrufen.",
+      "Die Werkstatt bringt dir das Auto."
+     ],
+     "answer": "Du sollst den Fahrzeugschein mitbringen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "die Polizei",
+      "Laut Polizei war niemand verletzt."
+     ],
+     [
+      "eine Studie",
+      "Laut einer Studie lesen Kinder heute weniger Bücher."
+     ],
+     [
+      "die Stadt",
+      "Nach Angaben der Stadt beginnt der Bau im April."
+     ],
+     [
+      "ein Bericht",
+      "Dem Bericht zufolge fehlen überall Fachleute."
+     ],
+     [
+      "ein Nachbar",
+      "Ein Nachbar behauptet, dass er alles gesehen hat."
+     ],
+     [
+      "ein Experte",
+      "Der Experte vermutet, dass die Preise weiter steigen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Laut Wetterbericht schneit es am Wochenende.",
+    "Der Sender hat eine neue Sendung angekündigt.",
+    "Woher hast du das erfahren?"
+   ],
+   "checks": [
+    {
+     "show": "Laut ___ Umfrage sind die meisten Kunden zufrieden.",
+     "options": [
+      "eine",
+      "einen",
+      "einer"
+     ],
+     "answer": "einer"
+    },
+    {
+     "show": "Er sagt, er hat den Schauspieler gestern im Supermarkt getroffen. Ich glaube ihm nicht.",
+     "options": [
+      "Er behauptet, dass er ihn getroffen hat.",
+      "Er kündigt an, dass er ihn getroffen hat.",
+      "Er stellt fest, dass er ihn getroffen hat."
+     ],
+     "answer": "Er behauptet, dass er ihn getroffen hat."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Der Trainer sagte, er sei zufrieden.",
+      "Der Trainer hat gesagt, dass er zufrieden ist."
+     ],
+     [
+      "Die Firma erklärte, sie habe keine Schulden.",
+      "Die Firma sagt, dass sie keine Schulden hat."
+     ],
+     [
+      "Die Leiterin meinte, das könne lange dauern.",
+      "Die Leiterin meint, dass das lange dauern kann."
+     ],
+     [
+      "Er habe nichts gesehen, sagte der Mann.",
+      "Der Mann hat gesagt, dass er nichts gesehen hat."
+     ],
+     [
+      "Der Täter soll 30 Jahre alt sein.",
+      "Man sagt, dass der Täter 30 Jahre alt ist."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Der Zeuge sagte, er sei um acht nach Hause gekommen.",
+    "Sie werde bald eine Entscheidung treffen, sagte die Direktorin.",
+    "Das Restaurant soll sehr gut sein."
+   ],
+   "checks": [
+    {
+     "show": "„Der Sänger sagte, er sei krank.“",
+     "options": [
+      "Die Zeitung hat mit seinem Arzt gesprochen.",
+      "Die Zeitung gibt nur seine Worte weiter.",
+      "Die Zeitung meint, dass er lügt."
+     ],
+     "answer": "Die Zeitung gibt nur seine Worte weiter."
+    },
+    {
+     "show": "„Das neue Museum soll wunderschön sein.“",
+     "options": [
+      "Jemand muss das Museum schöner machen.",
+      "Der Sprecher war schon oft dort.",
+      "Man hört das, der Sprecher war noch nicht dort."
+     ],
+     "answer": "Man hört das, der Sprecher war noch nicht dort."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Der Sender hat 40 Mitarbeiter.",
+      ""
+     ],
+     [
+      "Die Sendung ist leider viel zu lang.",
+      ""
+     ],
+     [
+      "Jemand hat gehört, dass der Laden schließt.",
+      ""
+     ],
+     [
+      "Ich vermute, dass der Fehler bei der Technik lag.",
+      ""
+     ],
+     [
+      "Nur heute: das beste Angebot des Jahres!",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Teile nichts, was du nicht geprüft hast!",
+    "Beide Zeitungen berichten über das Fest, aber nur eine nennt Zahlen.",
+    "Gestern Abend hat es in einer Fabrik in Bonn gebrannt."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Der Zoo hat im letzten Jahr zwei junge Elefanten bekommen.",
+      "Der Zoo ist der schönste im ganzen Land.",
+      "Der Eintritt für den Zoo ist unverschämt teuer."
+     ],
+     "answer": "Der Zoo hat im letzten Jahr zwei junge Elefanten bekommen."
+    },
+    {
+     "say": "Achtung, liebe Freunde! Ein Bekannter von einem Kollegen hat gehört, dass es ab morgen kein Benzin mehr gibt. Schickt das schnell an alle!",
+     "options": [
+      "Das ist eine geprüfte Meldung.",
+      "Das ist wahrscheinlich ein Gerücht.",
+      "Das ist ein Kommentar."
+     ],
+     "answer": "Das ist wahrscheinlich ein Gerücht."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "50 %",
+      "Die Hälfte der Kollegen kommt mit dem Rad."
+     ],
+     [
+      "33 %",
+      "Ein Drittel der Gäste isst kein Fleisch."
+     ],
+     [
+      "1 von 5",
+      "Jeder Fünfte hat kein eigenes Auto."
+     ],
+     [
+      "mehr als 50 %",
+      "Die Mehrheit der Mieter ist dafür."
+     ],
+     [
+      "8 → 10",
+      "Der Preis ist um zwei auf zehn Euro gestiegen."
+     ],
+     [
+      "300 → 250",
+      "Die Zahl der Schüler ist um 50 auf 250 gesunken."
+     ],
+     [
+      "4,5 %",
+      "vier Komma fünf Prozent"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Im Durchschnitt brauche ich vierzig Minuten bis zur Arbeit.",
+    "Nur eine Minderheit der Hörer ruft im Studio an.",
+    "Zwei Drittel der Teilnehmer haben Kinder."
+   ],
+   "checks": [
+    {
+     "say": "Die Miete ist um fünfzig Euro auf siebenhundert Euro gestiegen.",
+     "options": [
+      "Vorher waren es 700 Euro.",
+      "Vorher waren es 650 Euro.",
+      "Vorher waren es 750 Euro."
+     ],
+     "answer": "Vorher waren es 650 Euro."
+    },
+    {
+     "show": "Die Mehrheit ___ Bewohner ist gegen den Plan.",
+     "options": [
+      "der",
+      "die",
+      "den"
+     ],
+     "answer": "der"
+    },
+    {
+     "show": "Zehn Leute sind im Raum. Fünf tragen eine Brille.",
+     "options": [
+      "jeder Fünfte",
+      "jeder Zehnte",
+      "jeder Zweite"
+     ],
+     "answer": "jeder Zweite"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Handy",
+      "50 %"
+     ],
+     [
+      "Fernsehen",
+      "25 %"
+     ],
+     [
+      "Radio",
+      "15 %"
+     ],
+     [
+      "Zeitung",
+      "10 %"
+     ]
+    ],
+    "say": [
+     "Handy: fünfzig Prozent",
+     "Fernsehen: fünfundzwanzig Prozent",
+     "Radio: fünfzehn Prozent",
+     "Zeitung: zehn Prozent"
+    ]
+   },
+   "examples": [
+    "Die Tabelle zeigt die Anzahl der Besucher in den letzten drei Jahren.",
+    "Knapp ein Drittel hat auf diese Frage nicht geantwortet.",
+    "An der Umfrage haben zweihundert Leute teilgenommen."
+   ],
+   "checks": [
+    {
+     "show": "48 von 100 Leuten kaufen im Internet ein.",
+     "options": [
+      "fast die Hälfte",
+      "mehr als die Hälfte",
+      "fast jeder Dritte"
+     ],
+     "answer": "fast die Hälfte"
+    },
+    {
+     "show": "Radio: 15 %, Zeitung: 10 %",
+     "options": [
+      "Das Radio wird seltener genannt als die Zeitung.",
+      "Mehr Leute nennen das Radio als die Zeitung.",
+      "Die Zeitung wird am häufigsten genannt."
+     ],
+     "answer": "Mehr Leute nennen das Radio als die Zeitung."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Nachrichten lese ich meistens auf dem Handy."
+     ],
+     [
+      "",
+      "Im Durchschnitt sehe ich eine Stunde am Tag fern."
+     ],
+     [
+      "",
+      "Die viele Werbung zwischen den Filmen stört mich."
+     ],
+     [
+      "",
+      "Beim Essen bleibt das Handy in der Tasche."
+     ],
+     [
+      "",
+      "Ich akzeptiere nur die notwendigen Cookies."
+     ],
+     [
+      "",
+      "Welche Daten haben Sie über mich gespeichert?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Das Spiel wird heute Abend live übertragen.",
+    "In der neuen Ausgabe steht ein Interview mit unserem Trainer.",
+    "Darf ich das Foto von euch in die Gruppe stellen?"
+   ],
+   "checks": [
+    {
+     "say": "Am Telefon ist jemand von Ihrer Bank: Nennen Sie mir bitte schnell Ihr Passwort, sonst ist Ihr Geld weg!",
+     "options": [
+      "Ich nenne das Passwort.",
+      "Ich nenne nur die Hälfte.",
+      "Ich lege auf und rufe selbst die Bank an."
+     ],
+     "answer": "Ich lege auf und rufe selbst die Bank an."
+    },
+    {
+     "show": "Über einem Text im Internet steht klein das Wort „Anzeige“.",
+     "options": [
+      "Eine Firma hat dafür bezahlt.",
+      "Die Polizei hat ihn geschrieben.",
+      "Der Text ist besonders wichtig."
+     ],
+     "answer": "Eine Firma hat dafür bezahlt."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Bohrmaschine statt Buch",
+   "de": "Seit einem Jahr kann man in der Stadtbibliothek nicht nur Bücher leihen, sondern auch Werkzeuge, Zelte und Spiele. Nun hat die Bibliothek zum ersten Mal Zahlen veröffentlicht. Rund 2.400 Menschen haben das neue Angebot genutzt, das ist jeder fünfte Besucher. Am beliebtesten sind die Werkzeuge. Allein die Bohrmaschine war in zwölf Monaten 180-mal unterwegs.\n\nDie Leiterin Karin Thoma zeigte sich überrascht. Sie habe vor allem mit jungen Familien gerechnet, sagte sie, aber fast ein Drittel der Nutzer sei über 60 Jahre alt. Viele von ihnen wollten keine teuren Geräte mehr kaufen, die sie nur einmal im Jahr brauchen. Ein Problem sei allerdings, dass manches Gerät schmutzig zurückkomme.\n\nNicht alle sind begeistert. Ein Händler aus der Innenstadt behauptet, dass er seitdem weniger Werkzeug verkauft. Zahlen dazu nannte er nicht.\n\nDie Stadt will das Angebot trotzdem erweitern. Laut Bibliothek soll es ab Herbst auch Nähmaschinen geben. Wer etwas leihen möchte, braucht nur einen Bibliotheksausweis. Bezahlen muss man nichts, aber wer ein Gerät kaputt macht, muss es ersetzen.",
+   "checks": [
+    {
+     "options": [
+      "Bücher sind heute nicht mehr so beliebt.",
+      "Die Bibliothek verkauft alte Werkzeuge.",
+      "Ein neues Angebot der Bibliothek wird gut angenommen."
+     ],
+     "answer": "Ein neues Angebot der Bibliothek wird gut angenommen."
+    },
+    {
+     "options": [
+      "Dass so viele ältere Leute kommen.",
+      "Dass die Werkzeuge so teuer sind.",
+      "Dass nur wenige Leute das Angebot kennen."
+     ],
+     "answer": "Dass so viele ältere Leute kommen."
+    },
+    {
+     "options": [
+      "Er hat genaue Zahlen genannt.",
+      "Man weiß nicht, ob seine Aussage stimmt.",
+      "Er findet das Angebot gut."
+     ],
+     "answer": "Man weiß nicht, ob seine Aussage stimmt."
+    },
+    {
+     "options": [
+      "Man bezahlt für jeden Tag etwas.",
+      "Man muss Mitglied in einem Verein sein.",
+      "Man muss ein kaputtes Gerät ersetzen."
+     ],
+     "answer": "Man muss ein kaputtes Gerät ersetzen."
+    }
+   ]
+  },
+  {
+   "kind": "chat",
+   "titleDe": "Bitte sofort teilen!",
+   "de": "ACHTUNG!!! Ab Montag darf man in der ganzen Stadt kein Wasser aus der Leitung mehr trinken! Der Bruder von einer Freundin arbeitet bei der Stadt, und der hat es ihr erzählt. In der Presse steht natürlich nichts darüber! Schickt das SOFORT an alle, die ihr kennt!!!",
+   "checks": [
+    {
+     "options": [
+      "Es gibt keine Quelle, die man prüfen kann.",
+      "Der Text ist zu kurz.",
+      "Im Text steht kein Wochentag."
+     ],
+     "answer": "Es gibt keine Quelle, die man prüfen kann."
+    },
+    {
+     "options": [
+      "Ich schicke es weiter, aber nur an die Familie.",
+      "Ich sehe auf der Internetseite der Stadt nach.",
+      "Ich kaufe sofort hundert Flaschen Wasser."
+     ],
+     "answer": "Ich sehe auf der Internetseite der Stadt nach."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Sie sagt, dass sie kommt morgen.",
+   "Sie sagt, dass sie morgen kommt."
+  ],
+  [
+   "Er fragt, dass ich Zeit habe.",
+   "Er fragt, ob ich Zeit habe."
+  ],
+  [
+   "Er fragt, wann beginnt der Kurs.",
+   "Er fragt, wann der Kurs beginnt."
+  ],
+  [
+   "Mein Chef sagt, dass komm früher!",
+   "Mein Chef sagt, ich soll früher kommen."
+  ],
+  [
+   "Sie hat mir gefragt, wo ich wohne.",
+   "Sie hat mich gefragt, wo ich wohne."
+  ],
+  [
+   "Laut die Polizei war niemand verletzt.",
+   "Laut Polizei war niemand verletzt."
+  ],
+  [
+   "Die Hälfte den Leuten ist dagegen.",
+   "Die Hälfte der Leute ist dagegen."
+  ]
+ ],
+ "cloze": {
+  "text": "Liebe Iryna,\ndu hast gefragt, {0} es im Kurs etwas Neues gibt. Ja! Gestern war eine Reporterin vom Radio bei uns. Sie wollte wissen, {1} lange wir schon Deutsch lernen und welche Medien wir nutzen. Mateus hat erzählt, dass {2} jeden Morgen beim Backen Radio hört. Leila liest lieber Zeitung, vor allem Berichte über Medizin.\nDie Reporterin hat uns {3}, eine kleine Umfrage zu machen. Das Ergebnis: Nur {4} Dritte sieht abends noch fern. Das hat mich überrascht! Frau Berger meint, wir {5} jetzt jeden Tag fünf Minuten Nachrichten hören.\n{6} Sender kommt der Bericht am Freitag um 17 Uhr. Hörst du zu?\nViele Grüße\nPriya",
+  "gaps": [
+   [
+    [
+     "dass",
+     "ob",
+     "wenn"
+    ],
+    "ob"
+   ],
+   [
+    [
+     "wie",
+     "wann",
+     "wer"
+    ],
+    "wie"
+   ],
+   [
+    [
+     "ich",
+     "ihn",
+     "er"
+    ],
+    "er"
+   ],
+   [
+    [
+     "gesagt",
+     "gebeten",
+     "gebetet"
+    ],
+    "gebeten"
+   ],
+   [
+    [
+     "jeder",
+     "alle",
+     "die"
+    ],
+    "jeder"
+   ],
+   [
+    [
+     "lassen",
+     "wollten",
+     "sollen"
+    ],
+    "sollen"
+   ],
+   [
+    [
+     "Zufolge",
+     "Laut",
+     "Angaben"
+    ],
+    "Laut"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 70,
+  "max": 110,
+  "starts": [
+   [
+    "Ihre Nachbarin sagt: „Ich fahre morgen in den Urlaub.“ → Meine Nachbarin sagt, …",
+    "Meine Nachbarin sagt, dass sie morgen in den Urlaub fährt."
+   ],
+   [
+    "Ein Freund fragt: „Hast du am Sonntag Zeit?“ → Er möchte wissen, …",
+    "Er möchte wissen, ob ich am Sonntag Zeit habe."
+   ],
+   [
+    "Ihre Ärztin sagt: „Trinken Sie mehr Wasser!“ → Die Ärztin sagt, …",
+    "Die Ärztin sagt, ich soll mehr Wasser trinken."
+   ],
+   [
+    "In der Grafik steht: 2023: 100 Besucher, 2026: 150 Besucher. → Die Zahl der Besucher …",
+    "Die Zahl der Besucher ist um fünfzig auf hundertfünfzig gestiegen."
+   ],
+   [
+    "Wie oft hören Sie Radio, lesen Sie Zeitung, sehen Sie fern?",
+    "Radio höre ich jeden Tag im Auto. Eine Zeitung lese ich selten, und fern sehe ich nur am Wochenende."
+   ]
+  ],
+  "model": "Liebe Olga,\ngestern habe ich im Radio eine interessante Sendung gehört. Es ging um die Frage, ob wir zu viel Zeit am Handy verbringen. Ein Lehrer hat erzählt, dass er sein Handy jeden Abend um acht ausschaltet. Er sagt, er schläft seitdem besser. Eine Journalistin meinte dagegen, dass nicht das Handy das Problem ist, sondern unsere Gewohnheiten.\nIch selbst sehe im Durchschnitt drei Stunden am Tag auf mein Handy. Das finde ich zu viel. Ab heute bleibt es beim Essen in der Tasche. Meine Kollegin hat gefragt, ob ich das wirklich schaffe!\nWie ist das bei dir?\nLiebe Grüße\nAmina"
+ },
+ "words": [
+  [
+   "die Medien",
+   "noun",
+   "Die Medien berichten jeden Tag darüber.",
+   "die Medien",
+   "fast immer Plural"
+  ],
+  [
+   "die Presse",
+   "noun",
+   "In der Presse habe ich nichts darüber gelesen.",
+   "",
+   ""
+  ],
+  [
+   "das Fernsehen",
+   "noun",
+   "Heute kommt ein guter Film im Fernsehen.",
+   "",
+   ""
+  ],
+  [
+   "der Sender",
+   "noun",
+   "Dieser Sender bringt nur Musik.",
+   "die Sender",
+   ""
+  ],
+  [
+   "das Magazin",
+   "noun",
+   "Beim Friseur lese ich gern Magazine.",
+   "die Magazine",
+   ""
+  ],
+  [
+   "die Ausgabe",
+   "noun",
+   "Hast du noch die Ausgabe von gestern?",
+   "die Ausgaben",
+   "auch: Ausgaben = Geld, das man ausgibt"
+  ],
+  [
+   "die Meldung",
+   "noun",
+   "Die Meldung kam kurz nach neun.",
+   "die Meldungen",
+   ""
+  ],
+  [
+   "der Bericht",
+   "noun",
+   "Ich muss noch einen Bericht über die Schicht schreiben.",
+   "die Berichte",
+   "über + Akkusativ"
+  ],
+  [
+   "die Reportage",
+   "noun",
+   "Im Radio lief eine Reportage über Fischer.",
+   "die Reportagen",
+   ""
+  ],
+  [
+   "der Reporter",
+   "noun",
+   "Der Reporter stellt den Besuchern Fragen.",
+   "die Reporter",
+   "Frau: die Reporterin"
+  ],
+  [
+   "der Moderator",
+   "noun",
+   "Der Moderator begrüßt seine Gäste.",
+   "die Moderatoren",
+   "Frau: die Moderatorin"
+  ],
+  [
+   "der Hörer",
+   "noun",
+   "Viele Hörer haben im Studio angerufen.",
+   "die Hörer",
+   "Frau: die Hörerin"
+  ],
+  [
+   "übertragen",
+   "verb",
+   "Der Sender überträgt das ganze Konzert.",
+   "",
+   "+ Akkusativ; überträgt, übertrug, hat übertragen"
+  ],
+  [
+   "veröffentlichen",
+   "verb",
+   "Sie hat ihr erstes Buch veröffentlicht.",
+   "",
+   "+ Akkusativ; hat veröffentlicht"
+  ],
+  [
+   "ankündigen",
+   "verb",
+   "Der Besuch war nicht angekündigt.",
+   "",
+   "+ Akkusativ; kündigt an, hat angekündigt"
+  ],
+  [
+   "behaupten",
+   "verb",
+   "Sie behauptet, dass sie mich nicht kennt.",
+   "",
+   "hat behauptet"
+  ],
+  [
+   "vermuten",
+   "verb",
+   "Ich vermute, dass er noch schläft.",
+   "",
+   "hat vermutet"
+  ],
+  [
+   "feststellen",
+   "verb",
+   "Zu Hause stellte ich fest, dass mein Geld weg war.",
+   "",
+   "stellt fest, hat festgestellt"
+  ],
+  [
+   "erfahren",
+   "verb",
+   "Wir haben erst heute von dem Unfall erfahren.",
+   "",
+   "von + Dativ; erfährt, erfuhr, hat erfahren"
+  ],
+  [
+   "offenbar",
+   "adverb",
+   "Der Lift ist offenbar kaputt.",
+   "",
+   ""
+  ],
+  [
+   "die Tatsache",
+   "noun",
+   "Es ist eine Tatsache, dass Wohnungen fehlen.",
+   "die Tatsachen",
+   ""
+  ],
+  [
+   "die Quelle",
+   "noun",
+   "Schreib bitte die Quelle unter das Foto!",
+   "die Quellen",
+   ""
+  ],
+  [
+   "das Gerücht",
+   "noun",
+   "Hör nicht auf solche Gerüchte!",
+   "die Gerüchte",
+   ""
+  ],
+  [
+   "die Werbung",
+   "noun",
+   "Vor dem Film kam zwanzig Minuten Werbung.",
+   "",
+   ""
+  ],
+  [
+   "die Daten",
+   "noun",
+   "Meine Daten gebe ich nicht jedem.",
+   "die Daten",
+   "Plural"
+  ],
+  [
+   "der Datenschutz",
+   "noun",
+   "Der Datenschutz gilt auch im Krankenhaus.",
+   "",
+   ""
+  ],
+  [
+   "die Studie",
+   "noun",
+   "Für diese Studie wurden tausend Leute gefragt.",
+   "die Studien",
+   ""
+  ],
+  [
+   "die Umfrage",
+   "noun",
+   "Machst du bei unserer Umfrage mit?",
+   "die Umfragen",
+   ""
+  ],
+  [
+   "die Statistik",
+   "noun",
+   "Laut Statistik werden die Menschen älter.",
+   "die Statistiken",
+   ""
+  ],
+  [
+   "die Grafik",
+   "noun",
+   "Die Grafik auf Seite drei ist sehr klar.",
+   "die Grafiken",
+   ""
+  ],
+  [
+   "die Tabelle",
+   "noun",
+   "Tragen Sie die Zahlen bitte in die Tabelle ein.",
+   "die Tabellen",
+   ""
+  ],
+  [
+   "die Hälfte",
+   "noun",
+   "Die Hälfte des Kuchens ist schon weg.",
+   "die Hälften",
+   "+ Genitiv"
+  ],
+  [
+   "das Drittel",
+   "noun",
+   "Ein Drittel der Plätze ist noch frei.",
+   "die Drittel",
+   "+ Genitiv"
+  ],
+  [
+   "der Durchschnitt",
+   "noun",
+   "Der Durchschnitt liegt bei zwei Stunden.",
+   "die Durchschnitte",
+   "im Durchschnitt"
+  ],
+  [
+   "durchschnittlich",
+   "adjective",
+   "Wir haben durchschnittlich dreißig Gäste am Tag.",
+   "",
+   ""
+  ],
+  [
+   "die Mehrheit",
+   "noun",
+   "Die Mehrheit war für den Vorschlag.",
+   "die Mehrheiten",
+   "+ Genitiv"
+  ],
+  [
+   "die Minderheit",
+   "noun",
+   "In meinem Team sind Männer eine Minderheit.",
+   "die Minderheiten",
+   ""
+  ],
+  [
+   "die Anzahl",
+   "noun",
+   "Die Anzahl der Plätze ist begrenzt.",
+   "",
+   "+ Genitiv"
+  ],
+  [
+   "zählen",
+   "verb",
+   "Zählen Sie bitte das Geld!",
+   "",
+   "hat gezählt"
+  ],
+  [
+   "zahlreich",
+   "adjective",
+   "Zahlreiche Kunden haben sich beschwert.",
+   "",
+   ""
+  ],
+  [
+   "gesamt",
+   "adjective",
+   "Das gesamte Haus hat keinen Strom.",
+   "",
+   "fast immer vor dem Nomen"
+  ],
+  [
+   "steigen",
+   "verb",
+   "Im Sommer steigen die Preise.",
+   "",
+   "+ um / auf + Akkusativ; stieg, ist gestiegen"
+  ],
+  [
+   "sinken",
+   "verb",
+   "Nachts sinkt die Temperatur unter null.",
+   "",
+   "+ um / auf + Akkusativ; sank, ist gesunken"
+  ]
+ ],
+ "also": {
+  "24": [
+   "Laut Wetterbericht soll es morgen kalt werden"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "50 Prozent",
+     "die Hälfte"
+    ],
+    [
+     "33 Prozent",
+     "ein Drittel"
+    ],
+    [
+     "25 Prozent",
+     "ein Viertel"
+    ],
+    [
+     "20 Prozent",
+     "jeder Fünfte"
+    ],
+    [
+     "80 Prozent",
+     "die große Mehrheit"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Priya sagt, dass ich keine Zeit habe.",
+    "Priya sagt, dass sie keine Zeit hat.",
+    "Priya sagt, dass sie hat keine Zeit."
+   ],
+   "Priya sagt, dass sie keine Zeit hat."
+  ],
+  [
+   "hear",
+   "Kommst du am Samstag mit ins Museum?",
+   [
+    "Sie fragt, wann ich mitkomme.",
+    "Sie sagt, dass ich am Samstag mitkomme.",
+    "Sie fragt, ob ich am Samstag mitkomme."
+   ],
+   "Sie fragt, ob ich am Samstag mitkomme."
+  ],
+  [
+   "gap",
+   "Eine Hörerin möchte wissen, ___ die Sendung beginnt. – Um acht Uhr.",
+   "wann"
+  ],
+  [
+   "gap",
+   "Oleh: „Mein Chef ist krank.“ → Oleh sagt, dass ___ Chef krank ist.",
+   "sein"
+  ],
+  [
+   "rewrite",
+   "Leila: „Ich habe meinen Schlüssel verloren.“ → Leila sagt, dass …",
+   "Leila sagt, dass sie ihren Schlüssel verloren hat."
+  ],
+  [
+   "rewrite",
+   "Jonas: „Wann ist das Konzert zu Ende?“ → Jonas will wissen, …",
+   "Jonas will wissen, wann das Konzert zu Ende ist."
+  ],
+  [
+   "choice",
+   [
+    "Der Chef sagt, ich soll den Bericht zu schreiben.",
+    "Der Chef sagt, ich soll den Bericht schreiben.",
+    "Der Chef sagt, dass schreiben Sie den Bericht."
+   ],
+   "Der Chef sagt, ich soll den Bericht schreiben."
+  ],
+  [
+   "gap",
+   "Der Arzt sagt, Oma ___ jeden Tag spazieren gehen. (sollen)",
+   "soll"
+  ],
+  [
+   "order",
+   "Sie bittet mich, etwas lauter zu sprechen"
+  ],
+  [
+   "gap",
+   "Laut ___ Bericht wird der Park bald größer. (der)",
+   "dem"
+  ],
+  [
+   "gap",
+   "Nach Angaben ___ Polizei gab es zwei Zeugen. (die)",
+   "der"
+  ],
+  [
+   "hear",
+   "Am Montag hat Amina mir geschrieben, dass sie am nächsten Tag Nachtschicht hat.",
+   [
+    "am Dienstag",
+    "am Montag",
+    "am Mittwoch"
+   ],
+   "am Dienstag"
+  ],
+  [
+   "choice",
+   [
+    "Die Zeitung ist sicher, dass die Spieler zu müde waren.",
+    "Die Zeitung findet den Trainer schlecht.",
+    "Das ist die Meinung des Trainers, die Zeitung gibt sie nur weiter."
+   ],
+   "Das ist die Meinung des Trainers, die Zeitung gibt sie nur weiter."
+  ],
+  [
+   "hear",
+   "Die Polizei sucht noch immer nach dem Dieb. Der Mann soll ein rotes Auto fahren.",
+   [
+    "Der Dieb muss ein rotes Auto kaufen.",
+    "Jemand hat das erzählt, aber es ist nicht sicher.",
+    "Die Polizei hat das Auto gefunden."
+   ],
+   "Jemand hat das erzählt, aber es ist nicht sicher."
+  ],
+  [
+   "gap",
+   "Heute stand eine kurze ___ über den Unfall in der Zeitung. (melden)",
+   "Meldung"
+  ],
+  [
+   "gap",
+   "Der Eintritt ist von zehn auf zwölf Euro ___ . (steigen)",
+   "gestiegen"
+  ],
+  [
+   "gap",
+   "Früher waren es 800 Mitglieder, jetzt sind es 750. Die Zahl ist ___ 50 gesunken.",
+   "um"
+  ],
+  [
+   "hear",
+   "Der Sender freut sich: Die Zahl der Hörer ist um zwanzigtausend auf hundertzwanzigtausend gestiegen.",
+   [
+    "140.000",
+    "100.000",
+    "20.000"
+   ],
+   "100.000"
+  ],
+  [
+   "choice",
+   [
+    "Die Mehrheit der Mieter ist gegen den Lärm.",
+    "Die Mehrheit die Mieter sind gegen den Lärm.",
+    "Die Mehrheit den Mietern ist gegen den Lärm."
+   ],
+   "Die Mehrheit der Mieter ist gegen den Lärm."
+  ],
+  [
+   "gap",
+   "Von zwölf Kollegen fahren vier mit dem Rad. Das ist jeder ___ . (drei)",
+   "Dritte"
+  ],
+  [
+   "order",
+   "Ein Drittel der Wohnungen hat keinen Balkon"
+  ],
+  [
+   "listen",
+   "Im Durchschnitt warten die Patienten zwanzig Minuten.",
+   "Im ___ warten die Patienten zwanzig Minuten.",
+   "Durchschnitt"
+  ],
+  [
+   "rewrite",
+   "Im Wetterbericht steht: „Morgen wird es kalt.“ → Laut Wetterbericht …",
+   "Laut Wetterbericht wird es morgen kalt."
+  ],
+  [
+   "choice",
+   [
+    "Der Film war viel zu lang.",
+    "Der Film dauert drei Stunden.",
+    "Den Film muss man gesehen haben."
+   ],
+   "Der Film dauert drei Stunden."
+  ],
+  [
+   "hear",
+   "Willkommen bei „Thema am Abend“! Frau Klein, lesen Sie noch Zeitung? – Ja, jeden Morgen, und zwar auf Papier. Nur so kann ich mich konzentrieren. – Und Sie, Herr Roth? – Ich lese auch viel, aber alles auf dem Handy. Papier brauche ich nicht mehr.",
+   [
+    "Beide lesen Nachrichten, aber nicht auf die gleiche Art.",
+    "Nur Frau Klein interessiert sich für Nachrichten.",
+    "Herr Roth liest gar nichts mehr."
+   ],
+   "Beide lesen Nachrichten, aber nicht auf die gleiche Art."
+  ],
+  [
+   "gap",
+   "Die Studie wurde im Mai ___ . (veröffentlichen)",
+   "veröffentlicht"
+  ],
+  [
+   "gap",
+   "Man prüft eine Nachricht, ___ man eine zweite Quelle sucht.",
+   "indem"
+  ],
+  [
+   "gap",
+   "Gibt es etwas ___ von Marek? (neu)",
+   "Neues"
+  ],
+  [
+   "gap",
+   "Die Fragen ___ Moderators waren sehr direkt. (der)",
+   "des"
+  ],
+  [
+   "speak",
+   "Meine Kollegin fragt, ob du sie morgen anrufen kannst."
+  ],
+  [
+   "speak",
+   "Die Hälfte der Teilnehmer hört jeden Tag Radio."
+  ]
+ ]
+}

@@ -1,0 +1,1277 @@
+{
+ "id": "b1-35",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Machen wir das doch zusammen: Planen und reagieren",
+ "dialogue": {
+  "titleDe": "Ein Fest für Monika",
+  "lines": [
+   [
+    "Jonas",
+    "Du, Monika geht doch Ende des Monats in Rente. Wollen wir für sie ein kleines Fest machen?"
+   ],
+   [
+    "Amina",
+    "Ja, unbedingt! Wann denn?"
+   ],
+   [
+    "Jonas",
+    "Wie wäre es am letzten Freitag, gleich nach der Frühschicht?"
+   ],
+   [
+    "Amina",
+    "Da haben leider viele frei. Was hältst du von Donnerstag?"
+   ],
+   [
+    "Jonas",
+    "Einverstanden. Gehen wir in die Kneipe an der Ecke?"
+   ],
+   [
+    "Amina",
+    "Dort ist es mir zu laut, und es gibt kaum etwas ohne Fleisch. Lass uns doch einfach hier feiern!"
+   ],
+   [
+    "Jonas",
+    "Stimmt, das ist sowieso billiger. Dann bringt jeder etwas für das Buffet mit."
+   ],
+   [
+    "Amina",
+    "Und das Geschenk? Hast du schon einen Einfall?"
+   ],
+   [
+    "Jonas",
+    "Sie wandert ja so gern. Vielleicht irgendetwas für die Berge?"
+   ],
+   [
+    "Amina",
+    "Super. Ich schreibe allen eine Nachricht, und du sammelst das Geld. Abgemacht?"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "am Donnerstag auf der Station",
+     "am Freitag auf der Station",
+     "am Donnerstag in der Kneipe"
+    ],
+    "answer": "am Donnerstag auf der Station"
+   },
+   {
+    "options": [
+     "Es ist zu weit weg.",
+     "Es ist zu teuer für alle.",
+     "Sie mag den Ort aus zwei Gründen nicht."
+    ],
+    "answer": "Sie mag den Ort aus zwei Gründen nicht."
+   },
+   {
+    "options": [
+     "Das Geschenk ist schon gekauft.",
+     "Die Aufgaben sind verteilt.",
+     "Monika hilft beim Einkaufen."
+    ],
+    "answer": "Die Aufgaben sind verteilt."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Also, wir sollen zusammen ein Picknick planen. Womit fangen wir an?"
+     ],
+     [
+      "",
+      "Wie wäre es, wenn wir uns am Samstag treffen?"
+     ],
+     [
+      "",
+      "Samstag passt mir nicht so gut, da arbeite ich."
+     ],
+     [
+      "",
+      "Wir könnten auch am Sonntag gehen. Was meinst du dazu?"
+     ],
+     [
+      "",
+      "Einverstanden. Dann machen wir es so: …"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Sprechen wir zuerst über den Ort!",
+    "Darüber müssen wir auch noch reden.",
+    "Haben wir jetzt an alles gedacht?"
+   ],
+   "checks": [
+    {
+     "show": "Ihre Partnerin hat gerade gesagt: „Ich finde Sonntag am besten.“",
+     "options": [
+      "Ja.",
+      "Ja, gern. Und wo wollen wir uns treffen?",
+      "Ja, Sonntag, Sonntag ist gut, da habe ich Zeit, ich habe sonntags immer Zeit."
+     ],
+     "answer": "Ja, gern. Und wo wollen wir uns treffen?"
+    },
+    {
+     "say": "Gut, dann fasse ich noch mal zusammen: Du reservierst den Tisch, und ich hole das Geschenk ab. Um sieben treffen wir uns vor dem Lokal.",
+     "options": [
+      "Er macht einen ersten Vorschlag.",
+      "Er lehnt einen Vorschlag ab.",
+      "Er beendet die Planung."
+     ],
+     "answer": "Er beendet die Planung."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Lass uns …",
+      "Lass uns etwas Einfaches kochen!"
+     ],
+     [
+      "Wollen wir …?",
+      "Wollen wir zusammen einkaufen?"
+     ],
+     [
+      "Wir könnten …",
+      "Wir könnten Stühle von zu Hause mitbringen."
+     ],
+     [
+      "Wie wäre es mit …?",
+      "Wie wäre es mit einem Spiel für alle?"
+     ],
+     [
+      "Wie wäre es, wenn …?",
+      "Wie wäre es, wenn jeder ein Lied mitbringt?"
+     ],
+     [
+      "Ich schlage vor, dass …",
+      "Ich schlage vor, dass wir erst um elf anfangen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Mir ist gerade etwas eingefallen: Im Kurs gibt es doch jemanden mit einer Gitarre!",
+    "Lasst uns gemeinsam überlegen!",
+    "Was haltet ihr von einem Ausflug an den See?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Lass uns ein Taxi zu nehmen!",
+      "Lass uns ein Taxi nehmen!",
+      "Lass wir ein Taxi nehmen!"
+     ],
+     "answer": "Lass uns ein Taxi nehmen!"
+    },
+    {
+     "show": "Wie wäre es, wenn wir Oma am Sonntag ___ ?",
+     "options": [
+      "besuchen",
+      "zu besuchen",
+      "wir besuchen"
+     ],
+     "answer": "besuchen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Super Einfall, das machen wir!",
+      ""
+     ],
+     [
+      "Einverstanden.",
+      ""
+     ],
+     [
+      "Na gut, meinetwegen.",
+      ""
+     ],
+     [
+      "Das ist mir leider zu weit.",
+      ""
+     ],
+     [
+      "Eigentlich gern, aber am Montag kann ich nicht.",
+      ""
+     ],
+     [
+      "Dann treffen wir uns doch in der Mitte!",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Wir konnten uns nicht auf ein Restaurant einigen.",
+    "Ich habe einen Kompromiss: Du kochst, und ich wasche ab.",
+    "Wir haben doch abgemacht, dass keiner allein bezahlt."
+   ],
+   "checks": [
+    {
+     "say": "Schon wieder Pizza? Na ja, meinetwegen.",
+     "options": [
+      "Sie freut sich sehr.",
+      "Sie sagt nein.",
+      "Sie macht mit, aber ohne große Freude."
+     ],
+     "answer": "Sie macht mit, aber ohne große Freude."
+    },
+    {
+     "show": "Nach langer Diskussion haben sie sich ___ den Preis geeinigt.",
+     "options": [
+      "auf",
+      "an",
+      "für"
+     ],
+     "answer": "auf"
+    },
+    {
+     "options": [
+      "Nein, das geht nicht.",
+      "Fünf Uhr ist mir zu früh. Könnten wir uns um sechs treffen?",
+      "Fünf Uhr ist eine dumme Idee."
+     ],
+     "answer": "Fünf Uhr ist mir zu früh. Könnten wir uns um sechs treffen?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Vielen Dank für deinen interessanten Vortrag."
+     ],
+     [
+      "",
+      "Mir hat gut gefallen, dass du frei gesprochen hast."
+     ],
+     [
+      "",
+      "Die Geschichte mit dem Zelt fand ich sehr lustig."
+     ],
+     [
+      "",
+      "Mich würde interessieren, wie teuer die Reise war."
+     ],
+     [
+      "",
+      "Könntest du noch etwas mehr über das Essen erzählen?"
+     ],
+     [
+      "",
+      "Das habe ich auch schon erlebt."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich fand gut, dass Sie auch über die Nachteile gesprochen haben.",
+    "Eine Frage habe ich noch: Würdest du noch einmal dorthin fahren?",
+    "Mich würde interessieren, ob man dort Englisch versteht."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Mich würde interessieren, dass du allein gereist bist.",
+      "Mir würde interessieren, ob du allein gereist bist.",
+      "Mich würde interessieren, ob du allein gereist bist."
+     ],
+     "answer": "Mich würde interessieren, ob du allein gereist bist."
+    },
+    {
+     "show": "In dem Vortrag ging es um Reisen mit dem Fahrrad.",
+     "options": [
+      "Du bist in zehn Tagen bis nach Wien gefahren. Toll!",
+      "Das Thema war interessant, danke.",
+      "Deine Haare sehen heute schön aus."
+     ],
+     "answer": "Du bist in zehn Tagen bis nach Wien gefahren. Toll!"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Du sprichst immer viel zu schnell!",
+      "Mir ist aufgefallen, dass du manchmal sehr schnell sprichst."
+     ],
+     [
+      "Das war langweilig.",
+      "Mit einem Beispiel wäre der zweite Teil noch interessanter."
+     ],
+     [
+      "Du musst lauter sprechen!",
+      "Vielleicht könntest du ein bisschen lauter sprechen."
+     ],
+     [
+      "Deine Folien sind schlecht.",
+      "Auf der dritten Folie konnte ich die Schrift kaum lesen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Deine Stimme ist sehr angenehm, ich habe dir gern zugehört.",
+    "Danke für die ehrliche Rückmeldung!",
+    "Sie hat mich auf einen wichtigen Fehler hingewiesen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Du sprichst undeutlich.",
+      "Man versteht dich nie.",
+      "Den letzten Teil habe ich leider nicht gut verstanden."
+     ],
+     "answer": "Den letzten Teil habe ich leider nicht gut verstanden."
+    },
+    {
+     "say": "Also, der Anfang war wirklich spannend. Am Ende bist du ein bisschen leise geworden. Vielleicht stellst du dich beim nächsten Mal weiter nach vorn?",
+     "options": [
+      "Sie lobt nur.",
+      "Sie lobt und gibt einen Tipp.",
+      "Sie kritisiert alles."
+     ],
+     "answer": "Sie lobt und gibt einen Tipp."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Sieh hier!",
+      "Sieh mal hier!",
+      ""
+     ],
+     [
+      "Nimm noch ein Stück!",
+      "Nimm doch noch ein Stück!",
+      ""
+     ],
+     [
+      "Was machst du da?",
+      "Was machst du denn da?",
+      ""
+     ],
+     [
+      "Das ist teuer!",
+      "Das ist ja teuer!",
+      ""
+     ],
+     [
+      "Er kann nicht kommen, er arbeitet.",
+      "Er kann nicht kommen, er arbeitet ja.",
+      ""
+     ],
+     [
+      "Heute ist Feiertag.",
+      "Heute ist doch Feiertag!",
+      ""
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Hilfst du mir mal kurz?",
+    "Fragen wir doch die Nachbarn!",
+    "Warum hast du denn nichts gesagt?",
+    "Dein Deutsch ist ja super!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wo warst du denn gestern?",
+      "Denn wo warst du gestern?",
+      "Du warst gestern denn hier."
+     ],
+     "answer": "Wo warst du denn gestern?"
+    },
+    {
+     "show": "Magst du keinen Kaffee? – ___, sehr gern sogar!",
+     "options": [
+      "Ja",
+      "Doch",
+      "Denn"
+     ],
+     "answer": "Doch"
+    },
+    {
+     "say": "Mensch, du hast ja eine neue Frisur!",
+     "options": [
+      "Er ist überrascht.",
+      "Er stellt eine Frage.",
+      "Er ist enttäuscht."
+     ],
+     "answer": "Er ist überrascht."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Der Zug ist weg. Dann warten wir eben.",
+      ""
+     ],
+     [
+      "Sie hat wohl keine Lust.",
+      ""
+     ],
+     [
+      "Du schaffst das schon!",
+      ""
+     ],
+     [
+      "Was soll ich bloß anziehen?",
+      ""
+     ],
+     [
+      "Eigentlich wollte ich heute früh ins Bett.",
+      ""
+     ],
+     [
+      "Wie alt bist du eigentlich?",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "So ist das Leben eben.",
+    "Ohne Brille kann ich kaum etwas sehen.",
+    "Wieso hast du mich nicht geweckt?",
+    "Übrigens, das Buffet war toll!"
+   ],
+   "checks": [
+    {
+     "say": "Das Licht ist aus. Sie sind wohl nicht zu Hause.",
+     "options": [
+      "Er weiß es ganz genau.",
+      "Er freut sich darüber.",
+      "Er vermutet es nur."
+     ],
+     "answer": "Er vermutet es nur."
+    },
+    {
+     "show": "„Es regnet. Dann feiern wir halt drinnen.“",
+     "options": [
+      "Das ist nicht schlimm, wir ändern den Plan.",
+      "Das ist schlimm, wir feiern nicht.",
+      "Halt! Wir dürfen nicht hineingehen."
+     ],
+     "answer": "Das ist nicht schlimm, wir ändern den Plan."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "wo",
+      "irgendwo",
+      "Hier muss irgendwo ein Eingang sein."
+     ],
+     [
+      "wann",
+      "irgendwann",
+      "Irgendwann möchte ich ans Meer ziehen."
+     ],
+     [
+      "jemand",
+      "irgendjemand",
+      "Hat irgendjemand einen Kuli für mich?"
+     ],
+     [
+      "etwas",
+      "irgendetwas",
+      "Möchtest du irgendetwas trinken?"
+     ],
+     [
+      "ein, eine",
+      "irgendein, irgendeine",
+      "Kennst du irgendeinen guten Arzt?"
+     ],
+     [
+      "Plural",
+      "irgendwelche",
+      "Gab es irgendwelche Probleme?"
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Wir finden schon irgendeine Lösung.",
+    "Irgendwie schaffen wir das.",
+    "Er hat irgendetwas gesagt, aber ich habe es nicht verstanden."
+   ],
+   "checks": [
+    {
+     "show": "Ich brauche ___ Tasche, egal welche.",
+     "options": [
+      "irgendein",
+      "irgendeine",
+      "irgendwelche"
+     ],
+     "answer": "irgendeine"
+    },
+    {
+     "options": [
+      "Irgendjemand hat angerufen, aber der Name stand nicht im Display.",
+      "Irgendwo hat angerufen, aber der Name stand nicht im Display.",
+      "Irgendwann hat angerufen, aber der Name stand nicht im Display."
+     ],
+     "answer": "Irgendjemand hat angerufen, aber der Name stand nicht im Display."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Moment, ich glaube, das ist ein Missverständnis."
+     ],
+     [
+      "",
+      "Meinst du diesen oder nächsten Freitag?"
+     ],
+     [
+      "",
+      "So habe ich das nicht gemeint."
+     ],
+     [
+      "",
+      "Ich wollte nur sagen, dass wir noch Zeit haben."
+     ],
+     [
+      "",
+      "Das war nicht meine Absicht. Entschuldige bitte!"
+     ],
+     [
+      "",
+      "Danke, gleichfalls!"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich habe wohl etwas falsch verstanden.",
+    "Darf ich kurz unterbrechen? Um welches Datum geht es?",
+    "Zum Glück war es nur ein Missverständnis."
+   ],
+   "checks": [
+    {
+     "say": "Du hast gestern gesagt, dass mein Essen scharf ist. – Ja, aber ich mag es doch scharf! Das war ein Lob!",
+     "options": [
+      "Das Essen hat ihr nicht geschmeckt.",
+      "Es gab ein Missverständnis.",
+      "Sie will nie wieder dort essen."
+     ],
+     "answer": "Es gab ein Missverständnis."
+    },
+    {
+     "show": "Eine Kollegin ist traurig über Ihren Satz. Sie wollten nur einen Spaß machen.",
+     "options": [
+      "Du verstehst wirklich keinen Spaß!",
+      "Das ist ja nicht mein Problem.",
+      "Das war nicht meine Absicht. Es tut mir leid."
+     ],
+     "answer": "Das war nicht meine Absicht. Es tut mir leid."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "chat",
+   "titleDe": "Besuch im Krankenhaus planen",
+   "de": "A: Also, wir wollen Karim im Krankenhaus besuchen. Wann hast du denn Zeit?\nB: Wie wäre es morgen nach dem Kurs?\nA: Morgen kann ich leider nicht, da muss ich arbeiten. Geht es bei dir auch am Samstag?\nB: Samstag passt. Lass uns aber erst am Nachmittag gehen, vormittags ist ja oft der Arzt da.\nA: Einverstanden, um drei. Und wie kommen wir hin?\nB: Ich könnte meinen Bruder fragen, ob er uns das Auto leiht.\nA: Hm, dort gibt es kaum Parkplätze. Nehmen wir doch die Straßenbahn, die hält direkt vor der Klinik.\nB: Stimmt, das ist einfacher. Was bringen wir ihm mit? Blumen?\nA: Ich weiß nicht. Für Blumen braucht man dort eine Vase. Was hältst du von einem Buch?\nB: Er liest nicht so gern. Aber er spielt gern Karten!\nA: Super Einfall! Dann können wir gleich zusammen spielen. Wollen wir noch jemanden mitnehmen?\nB: Vielleicht Olga. Aber mehr als drei Leute sind zu viel, er braucht auch Ruhe.\nA: Da hast du recht. Ich rufe sie heute Abend an. Kaufst du die Karten?\nB: Mache ich. Also, wir treffen uns am Samstag um halb drei an der Haltestelle. Abgemacht!",
+   "checks": [
+    {
+     "options": [
+      "Der Bruder braucht sein Auto selbst.",
+      "Man findet dort schlecht einen Parkplatz.",
+      "Die Straßenbahn kostet weniger."
+     ],
+     "answer": "Man findet dort schlecht einen Parkplatz."
+    },
+    {
+     "options": [
+      "ein Kartenspiel",
+      "ein Buch",
+      "Blumen und eine Vase"
+     ],
+     "answer": "ein Kartenspiel"
+    },
+    {
+     "options": [
+      "Olga ruft im Krankenhaus an.",
+      "A kauft das Geschenk.",
+      "A spricht mit Olga."
+     ],
+     "answer": "A spricht mit Olga."
+    },
+    {
+     "options": [
+      "Beide sind immer einer Meinung.",
+      "Beide machen Vorschläge und nennen Gründe.",
+      "Eine Person plant, die andere hört zu."
+     ],
+     "answer": "Beide machen Vorschläge und nennen Gründe."
+    }
+   ]
+  },
+  {
+   "kind": "chat",
+   "titleDe": "Gruppe „Picknick am Samstag“",
+   "de": "Priya: Hallo zusammen, am Samstag um zwölf im Park! Wer bringt was mit? Von mir gibt es Reis mit Gemüse, ganz ohne Fleisch.\nDiego: Ich mache einen großen Salat. Isst irgendjemand keine Zwiebeln?\nOlga: Zwiebeln sind kein Problem, aber ich darf keine Nüsse essen. Schreibt bitte auf einen Zettel, was drin ist! Ich bringe Tee mit.\nMateus: Brot und Kuchen aus der Bäckerei, wie immer. Im Kuchen sind allerdings Nüsse, ich nehme einen zweiten ohne mit.\nAmina: Ich komme erst um eins, ich habe Frühschicht. Decken habe ich genug. Soll ich noch Becher kaufen?\nPriya: Nicht nötig, jeder bringt einfach seine eigene Tasse mit. Dann haben wir auch kaum Müll.\nDiego: Und wenn es regnet?\nPriya: Dann feiern wir halt bei mir. Es wird eben ein bisschen eng!",
+   "checks": [
+    {
+     "options": [
+      "einen Kuchen ohne Nüsse",
+      "zwei gleiche Kuchen",
+      "nur Brot"
+     ],
+     "answer": "einen Kuchen ohne Nüsse"
+    },
+    {
+     "options": [
+      "Sie feiern an einem anderen Tag.",
+      "Sie feiern im Park unter Bäumen.",
+      "Sie treffen sich in Priyas Wohnung."
+     ],
+     "answer": "Sie treffen sich in Priyas Wohnung."
+    },
+    {
+     "options": [
+      "Weil Becher zu teuer sind.",
+      "Weil sie wenig Abfall haben wollen.",
+      "Weil Amina zu spät kommt."
+     ],
+     "answer": "Weil sie wenig Abfall haben wollen."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Lass uns ins Kino zu gehen!",
+   "Lass uns ins Kino gehen!"
+  ],
+  [
+   "Wie wäre es, wenn wir treffen uns am Montag?",
+   "Wie wäre es, wenn wir uns am Montag treffen?"
+  ],
+  [
+   "Denn wie heißt du?",
+   "Wie heißt du denn?"
+  ],
+  [
+   "Mich würde interessieren, dass du oft reist.",
+   "Mich würde interessieren, ob du oft reist."
+  ],
+  [
+   "Wir haben uns für Montag geeinigt.",
+   "Wir haben uns auf Montag geeinigt."
+  ],
+  [
+   "Hast du irgendein Idee?",
+   "Hast du irgendeine Idee?"
+  ],
+  [
+   "Hast du keine Zeit? – Ja, ich habe Zeit.",
+   "Hast du keine Zeit? – Doch, ich habe Zeit."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo zusammen,\nwie {0} es, wenn wir uns am Samstag schon um elf im Park treffen? Dann bekommen wir noch einen Platz im Schatten. Diego und ich haben uns {1} die große Wiese am Fluss geeinigt. Dort kann man auch Ball spielen. Mir ist noch etwas {2}: Wir brauchen Musik! Hat {3} von euch einen Lautsprecher?\nBitte achtet {4}, dass auf jedem Essen ein Zettel liegt. Und wenn das Wetter schlecht ist, feiern wir {5} bei mir.\nMich würde noch interessieren, {6} jemand ein Auto hat, denn die Getränke sind schwer.\nBis Samstag!\nPriya",
+  "gaps": [
+   [
+    [
+     "hätte",
+     "wäre",
+     "würde"
+    ],
+    "wäre"
+   ],
+   [
+    [
+     "auf",
+     "an",
+     "für"
+    ],
+    "auf"
+   ],
+   [
+    [
+     "eingefallen",
+     "unterbrochen",
+     "abgemacht"
+    ],
+    "eingefallen"
+   ],
+   [
+    [
+     "irgendwo",
+     "irgendetwas",
+     "irgendjemand"
+    ],
+    "irgendjemand"
+   ],
+   [
+    [
+     "daran",
+     "darauf",
+     "darüber"
+    ],
+    "darauf"
+   ],
+   [
+    [
+     "denn",
+     "halt",
+     "etwa"
+    ],
+    "halt"
+   ],
+   [
+    [
+     "dass",
+     "ob",
+     "wer"
+    ],
+    "ob"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 110,
+  "max": 180,
+  "starts": [
+   [
+    "„Wollen wir am Sonntag um sieben Uhr morgens losfahren?“ Sie finden das zu früh: …",
+    "Sieben Uhr ist mir leider zu früh. Wie wäre es um neun?"
+   ],
+   [
+    "Schlagen Sie einen Ort vor: Lass uns doch …",
+    "Lass uns doch in den Park gehen!"
+   ],
+   [
+    "Fragen Sie Ihre Partnerin nach ihrer Meinung.",
+    "Was hältst du von meiner Idee?"
+   ],
+   [
+    "Ein Freund hat einen Vortrag über seine Heimat gehalten. Reagieren Sie: Mir hat gut gefallen, dass …",
+    "Mir hat gut gefallen, dass du Fotos gezeigt hast. Mich würde interessieren, wie das Wetter dort ist."
+   ],
+   [
+    "Fassen Sie den Plan zusammen: Also, …",
+    "Also, wir treffen uns um neun am Bahnhof, und du kaufst die Fahrkarten."
+   ]
+  ],
+  "model": "A: Unser Kurs ist ja bald zu Ende. Wollen wir ein kleines Fest organisieren?\nB: Gern! Wie wäre es am letzten Kurstag, gleich nach dem Unterricht?\nA: Da müssen einige schnell zur Arbeit. Was hältst du von Samstagabend?\nB: Samstag ist gut. Und wo? Meine Wohnung ist leider zu klein.\nA: Fragen wir doch in der Schule, ob wir den großen Raum bekommen.\nB: Gute Idee! Zum Essen könnte jeder etwas aus seiner Heimat mitbringen.\nA: Ja, aber einige essen kein Fleisch. Wir sollten Zettel auf das Buffet legen.\nB: Einverstanden. Was schenken wir denn Frau Berger? Vielleicht Blumen?\nA: Blumen sind schön, aber sie halten nicht lange. Lass uns lieber ein Buch mit Fotos machen, und jeder schreibt etwas hinein.\nB: Super Einfall! Ich sammle die Fotos.\nA: Dann spreche ich mit der Schule und schreibe die Einladung. Also: Samstag, um sieben Uhr, jeder bringt Essen mit.\nB: Abgemacht!"
+ },
+ "words": [
+  [
+   "gemeinsam",
+   "adverb",
+   "Wir kochen gemeinsam.",
+   "",
+   "auch Adjektiv: unsere gemeinsame Küche"
+  ],
+  [
+   "das Picknick",
+   "noun",
+   "Zum Picknick bringe ich Obst mit.",
+   "die Picknicks",
+   ""
+  ],
+  [
+   "das Buffet",
+   "noun",
+   "Das Buffet ist eröffnet!",
+   "die Buffets",
+   ""
+  ],
+  [
+   "die Kneipe",
+   "noun",
+   "Nach dem Training gehen sie in die Kneipe.",
+   "die Kneipen",
+   ""
+  ],
+  [
+   "die Bar",
+   "noun",
+   "In der Bar spielt heute jemand Klavier.",
+   "die Bars",
+   ""
+  ],
+  [
+   "der Wirt",
+   "noun",
+   "Der Wirt kennt alle seine Gäste.",
+   "die Wirte",
+   "Frau: die Wirtin"
+  ],
+  [
+   "die Aktivität",
+   "noun",
+   "Der Verein bietet viele Aktivitäten an.",
+   "die Aktivitäten",
+   ""
+  ],
+  [
+   "die Aktion",
+   "noun",
+   "Die Aktion „Sauberer Park“ beginnt um zehn.",
+   "die Aktionen",
+   ""
+  ],
+  [
+   "der Einfall",
+   "noun",
+   "Das war ein guter Einfall von dir.",
+   "die Einfälle",
+   ""
+  ],
+  [
+   "einfallen",
+   "verb",
+   "Der Name fällt mir nicht ein.",
+   "",
+   "+ Dativ; fällt ein, fiel ein, ist eingefallen"
+  ],
+  [
+   "abmachen",
+   "verb",
+   "Wir machen noch einen Termin ab.",
+   "",
+   "hat abgemacht"
+  ],
+  [
+   "sich einigen",
+   "verb",
+   "Die Kollegen einigen sich fast immer.",
+   "",
+   "+ auf + Akkusativ; hat sich geeinigt"
+  ],
+  [
+   "der Kompromiss",
+   "noun",
+   "Ein Kompromiss ist besser als ein Streit.",
+   "die Kompromisse",
+   ""
+  ],
+  [
+   "meinetwegen",
+   "adverb",
+   "Meinetwegen können wir jetzt gehen.",
+   "",
+   ""
+  ],
+  [
+   "sowieso",
+   "adverb",
+   "Ich muss sowieso noch einkaufen.",
+   "",
+   ""
+  ],
+  [
+   "übrigens",
+   "adverb",
+   "Übrigens, morgen fällt der Kurs aus.",
+   "",
+   ""
+  ],
+  [
+   "halt",
+   "adverb",
+   "Dann essen wir halt später.",
+   "",
+   "gesprochen"
+  ],
+  [
+   "eben",
+   "adverb",
+   "Kinder sind eben laut.",
+   "",
+   "auch: gerade jetzt"
+  ],
+  [
+   "bloß",
+   "adverb",
+   "Ich wollte dir bloß helfen.",
+   "",
+   ""
+  ],
+  [
+   "wohl",
+   "adverb",
+   "Der Bus kommt wohl nicht mehr.",
+   "",
+   ""
+  ],
+  [
+   "gar",
+   "adverb",
+   "Ich habe gar kein Geld dabei.",
+   "",
+   "gar nicht, gar kein, gar nichts"
+  ],
+  [
+   "kaum",
+   "adverb",
+   "Man hört dich kaum.",
+   "",
+   ""
+  ],
+  [
+   "etwa",
+   "adverb",
+   "Die Fahrt dauert etwa eine Stunde.",
+   "",
+   ""
+  ],
+  [
+   "wieso",
+   "adverb",
+   "Wieso bist du noch wach?",
+   "",
+   "= warum"
+  ],
+  [
+   "gucken",
+   "verb",
+   "Guck mal, da ist ein Hase!",
+   "",
+   "gesprochen; hat geguckt"
+  ],
+  [
+   "schauen",
+   "verb",
+   "Er schaut aus dem Fenster.",
+   "",
+   "hat geschaut"
+  ],
+  [
+   "führen",
+   "verb",
+   "Wir haben ein gutes Gespräch geführt.",
+   "",
+   "ein Gespräch führen; auch: ein Geschäft führen; hat geführt"
+  ],
+  [
+   "die Stimme",
+   "noun",
+   "Am Telefon habe ich deine Stimme gleich erkannt.",
+   "die Stimmen",
+   ""
+  ],
+  [
+   "die Stimmung",
+   "noun",
+   "Auf dem Fest war die Stimmung sehr gut.",
+   "die Stimmungen",
+   ""
+  ],
+  [
+   "die Reaktion",
+   "noun",
+   "Mit dieser Reaktion habe ich nicht gerechnet.",
+   "die Reaktionen",
+   "auf + Akkusativ"
+  ],
+  [
+   "die Rückmeldung",
+   "noun",
+   "Bitte geben Sie uns bis Freitag eine Rückmeldung.",
+   "die Rückmeldungen",
+   ""
+  ],
+  [
+   "der Hinweis",
+   "noun",
+   "An der Tür hängt ein Hinweis für die Besucher.",
+   "die Hinweise",
+   ""
+  ],
+  [
+   "hinweisen",
+   "verb",
+   "Wir weisen auf die neuen Öffnungszeiten hin.",
+   "",
+   "+ auf + Akkusativ; wies hin, hat hingewiesen"
+  ],
+  [
+   "unterbrechen",
+   "verb",
+   "Unterbrich mich bitte nicht!",
+   "",
+   "+ Akkusativ; unterbricht, unterbrach, hat unterbrochen"
+  ],
+  [
+   "die Absicht",
+   "noun",
+   "Sie hat das ohne böse Absicht gesagt.",
+   "die Absichten",
+   ""
+  ],
+  [
+   "das Missverständnis",
+   "noun",
+   "Das Missverständnis war schnell geklärt.",
+   "die Missverständnisse",
+   ""
+  ],
+  [
+   "ebenfalls",
+   "adverb",
+   "Schönen Abend! – Danke, ebenfalls!",
+   "",
+   "auch: gleichfalls"
+  ]
+ ],
+ "also": {
+  "16": [
+   "irgendwer",
+   "irgend jemand"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "vorschlagen",
+     "Lass uns doch am Sonntag fahren!"
+    ],
+    [
+     "ablehnen",
+     "Da kann ich leider nicht."
+    ],
+    [
+     "nach der Meinung fragen",
+     "Was hältst du davon?"
+    ],
+    [
+     "einen Kompromiss anbieten",
+     "Gut, Samstag, aber dafür erst um elf."
+    ],
+    [
+     "den Plan zusammenfassen",
+     "Also, du kaufst ein, und ich koche."
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Lass uns morgen anrufen den Wirt!",
+    "Lass uns morgen den Wirt anzurufen!",
+    "Lass uns morgen den Wirt anrufen!"
+   ],
+   "Lass uns morgen den Wirt anrufen!"
+  ],
+  [
+   "gap",
+   "Wie wäre es ___ einem Buffet?",
+   "mit"
+  ],
+  [
+   "gap",
+   "Wie wäre es, ___ jeder zwei Euro bezahlt?",
+   "wenn"
+  ],
+  [
+   "hear",
+   "Noch ein Museum? Na gut, meinetwegen. Aber danach will ich etwas essen!",
+   [
+    "Er will auf keinen Fall mitgehen.",
+    "Er geht mit, freut sich aber nicht besonders.",
+    "Er freut sich sehr auf das Museum."
+   ],
+   "Er geht mit, freut sich aber nicht besonders."
+  ],
+  [
+   "order",
+   "Ich schlage vor, dass wir uns am Bahnhof treffen"
+  ],
+  [
+   "gap",
+   "Nach zwei Stunden haben sie sich endlich ___ einen Termin geeinigt.",
+   "auf"
+  ],
+  [
+   "gap",
+   "Du kannst jetzt nicht mehr nein sagen, wir haben das doch gestern so ___ ! (abmachen)",
+   "abgemacht"
+  ],
+  [
+   "choice",
+   [
+    "Denn was suchst du?",
+    "Was suchst du denn?",
+    "Was denn suchst du?"
+   ],
+   "Was suchst du denn?"
+  ],
+  [
+   "choice",
+   [
+    "Könnten Sie mir mal kurz helfen?",
+    "Sie helfen mir jetzt!",
+    "Los, helfen!"
+   ],
+   "Könnten Sie mir mal kurz helfen?"
+  ],
+  [
+   "hear",
+   "Ach, ihr seid ja schon da! Ich bin noch gar nicht fertig.",
+   [
+    "Die Frau ist überrascht.",
+    "Die Frau wartet schon lange.",
+    "Die Frau will nicht feiern."
+   ],
+   "Die Frau ist überrascht."
+  ],
+  [
+   "gap",
+   "Hast du keinen Hunger? – ___ , sogar großen!",
+   "Doch"
+  ],
+  [
+   "rewrite",
+   "Setzen Sie sich! → Mit doch:",
+   "Setzen Sie sich doch!"
+  ],
+  [
+   "rewrite",
+   "Woher kommst du? → Mit denn:",
+   "Woher kommst du denn?"
+  ],
+  [
+   "choice",
+   [
+    "Lass uns irgendwo etwas trinken!",
+    "Lass uns irgendjemand etwas trinken!",
+    "Lass uns irgendein etwas trinken!"
+   ],
+   "Lass uns irgendwo etwas trinken!"
+  ],
+  [
+   "gap",
+   "Das Licht ist noch an. Hat ___ vergessen, es auszumachen? (irgend-)",
+   "irgendjemand"
+  ],
+  [
+   "gap",
+   "Nimm einfach ___ Stuhl, sie sind alle gleich. (irgendein)",
+   "irgendeinen"
+  ],
+  [
+   "choice",
+   [
+    "Danke. Und was machen wir jetzt?",
+    "Danke! Das Beispiel mit deiner Oma fand ich toll. Kocht sie heute noch?",
+    "Danke. Mein Vortrag war aber länger."
+   ],
+   "Danke! Das Beispiel mit deiner Oma fand ich toll. Kocht sie heute noch?"
+  ],
+  [
+   "gap",
+   "Mich würde interessieren, ___ du schon einmal dort warst.",
+   "ob"
+  ],
+  [
+   "gap",
+   "Mir hat gut ___, dass du so frei gesprochen hast.",
+   "gefallen"
+  ],
+  [
+   "hear",
+   "Deine Fotos waren wunderschön. Beim nächsten Mal könntest du vielleicht weniger Text auf die Folien schreiben. Ich konnte nicht lesen und gleichzeitig zuhören.",
+   [
+    "mehr Fotos zeigen",
+    "lauter sprechen",
+    "kürzere Texte schreiben"
+   ],
+   "kürzere Texte schreiben"
+  ],
+  [
+   "choice",
+   [
+    "So habe ich das nicht gemeint. Ich wollte dir nur helfen.",
+    "Dann hör eben besser zu!",
+    "Das habe ich nie gesagt, du lügst!"
+   ],
+   "So habe ich das nicht gemeint. Ich wollte dir nur helfen."
+  ],
+  [
+   "gap",
+   "Entschuldige, dass ich dich kurz ___ . (die Unterbrechung)",
+   "unterbreche"
+  ],
+  [
+   "order",
+   "Es war nicht meine Absicht, dich zu verletzen"
+  ],
+  [
+   "listen",
+   "Mir ist gerade etwas eingefallen.",
+   "Mir ist gerade etwas ___ .",
+   "eingefallen"
+  ],
+  [
+   "hear",
+   "Wo bleibst du denn? Wir hatten doch halb drei gesagt! – Oh, entschuldige. Ich dachte, das heißt drei Uhr dreißig.",
+   [
+    "um 15.30 Uhr",
+    "um 14.30 Uhr",
+    "um 15.00 Uhr"
+   ],
+   "um 14.30 Uhr"
+  ],
+  [
+   "gap",
+   "Das ist die Kneipe, in ___ wir uns kennengelernt haben.",
+   "der"
+  ],
+  [
+   "gap",
+   "Auf dem Fest gab es gutes Essen und Musik bei ___ Stimmung. (fröhlich)",
+   "fröhlicher"
+  ],
+  [
+   "gap",
+   "Das Buffet muss bis sechs Uhr ___ werden. (vorbereiten)",
+   "vorbereitet"
+  ],
+  [
+   "rewrite",
+   "Ich habe wenig Zeit. Trotzdem helfe ich dir. → Obwohl …",
+   "Obwohl ich wenig Zeit habe, helfe ich dir."
+  ],
+  [
+   "speak",
+   "Was hältst du davon, wenn wir uns erst um vier treffen?"
+  ],
+  [
+   "speak",
+   "Setz dich doch, ich komme gleich!"
+  ]
+ ]
+}

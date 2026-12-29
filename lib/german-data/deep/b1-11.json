@@ -1,0 +1,1327 @@
+{
+ "id": "b1-11",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Fünf Folien: Präsentieren und von Reisen erzählen",
+ "dialogue": {
+  "titleDe": "Lieber nicht vorlesen!",
+  "lines": [
+   [
+    "Priya",
+    "Na, Mateus, ist deine Präsentation für morgen fertig?"
+   ],
+   [
+    "Mateus",
+    "Fast. Fünf Folien habe ich schon. Aber ich habe Angst, dass ich mitten im Satz alles vergesse."
+   ],
+   [
+    "Priya",
+    "Hast du denn den ganzen Text aufgeschrieben?"
+   ],
+   [
+    "Mateus",
+    "Ja, zwei Seiten. Die lese ich dann einfach vor."
+   ],
+   [
+    "Priya",
+    "Lieber nicht! Dann siehst du niemanden an. Schreib nur ein paar Stichwörter auf kleine Karten."
+   ],
+   [
+    "Mateus",
+    "Und wenn mir ein Wort fehlt?"
+   ],
+   [
+    "Priya",
+    "Dann machst du eine kurze Pause oder sagst es mit anderen Wörtern. Worüber sprichst du denn?"
+   ],
+   [
+    "Mateus",
+    "Über Reisen mit der Bahn. In Brasilien gibt es nämlich nur wenige Züge für lange Strecken."
+   ],
+   [
+    "Priya",
+    "Das klingt spannend! Erzähl das gleich am Anfang, dann hören dir alle zu."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Er hat noch kein Thema.",
+     "Er hat Angst, den Text zu vergessen.",
+     "Er hat zu wenige Folien."
+    ],
+    "answer": "Er hat Angst, den Text zu vergessen."
+   },
+   {
+    "options": [
+     "Weil sein Text zu kurz ist.",
+     "Weil er zu viele Fehler gemacht hat.",
+     "Weil er dann nur auf das Papier sieht."
+    ],
+    "answer": "Weil er dann nur auf das Papier sieht."
+   },
+   {
+    "options": [
+     "mit etwas, was für die anderen neu ist",
+     "mit einer Entschuldigung",
+     "mit einer Frage an die Lehrerin"
+    ],
+    "answer": "mit etwas, was für die anderen neu ist"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Folie 1",
+      "",
+      "Ich möchte heute über … sprechen."
+     ],
+     [
+      "Folie 2",
+      "",
+      "Ich selbst habe erlebt, dass …"
+     ],
+     [
+      "Folie 3",
+      "",
+      "In meinem Heimatland ist es so: …"
+     ],
+     [
+      "Folie 4",
+      "",
+      "Ein großer Vorteil ist, dass …"
+     ],
+     [
+      "Folie 5",
+      "",
+      "Damit bin ich am Ende meiner Präsentation."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Mein Vortrag dauert ungefähr vier Minuten.",
+    "Auf der ersten Folie sehen Sie das Thema.",
+    "Haben Sie noch Fragen?"
+   ],
+   "checks": [
+    {
+     "show": "„Bei uns in Indien fahren viele Familien im Mai in den Urlaub.“",
+     "options": [
+      "Folie 2",
+      "Folie 3",
+      "Folie 4"
+     ],
+     "answer": "Folie 3"
+    },
+    {
+     "say": "Als ich zwanzig war, bin ich einmal ganz allein durch Portugal gereist.",
+     "options": [
+      "Folie 1",
+      "Folie 4",
+      "Folie 2"
+     ],
+     "answer": "Folie 2"
+    },
+    {
+     "options": [
+      "Alle fünf Folien kommen vor, auch kurz.",
+      "Eine Folie ist perfekt, zwei fehlen.",
+      "Der Text wird vom Blatt vorgelesen."
+     ],
+     "answer": "Alle fünf Folien kommen vor, auch kurz."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Ich möchte heute über das Thema „Urlaub zu Hause“ sprechen."
+     ],
+     [
+      "",
+      "Meine Präsentation besteht aus fünf Teilen."
+     ],
+     [
+      "",
+      "Zuerst erzähle ich von einem eigenen Erlebnis."
+     ],
+     [
+      "",
+      "Damit komme ich zum nächsten Punkt."
+     ],
+     [
+      "",
+      "Nun möchte ich Ihnen zeigen, wie das in meiner Heimat ist."
+     ],
+     [
+      "",
+      "So viel zu den Nachteilen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Danach spreche ich über die Situation in Marokko.",
+    "Zum Schluss sage ich Ihnen meine Meinung.",
+    "Kommen wir nun zu den Vorteilen!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Danach ich spreche über meine Heimat.",
+      "Danach spreche ich über meine Heimat.",
+      "Danach spreche ich über meiner Heimat."
+     ],
+     "answer": "Danach spreche ich über meine Heimat."
+    },
+    {
+     "show": "Damit komme ich ___ dritten Folie.",
+     "options": [
+      "zur",
+      "zum",
+      "zu die"
+     ],
+     "answer": "zur"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Folie 2",
+      "Im letzten Jahr bin ich zum ersten Mal mit einem Schiff gefahren."
+     ],
+     [
+      "Folie 2",
+      "Das war für mich ein besonderes Erlebnis, weil ich nicht schwimmen kann."
+     ],
+     [
+      "Folie 2",
+      "Ich selbst habe noch nie gezeltet, aber mein Bruder macht das jedes Jahr."
+     ],
+     [
+      "Folie 3",
+      "Bei uns in Kolumbien besucht man im Urlaub meistens die Familie."
+     ],
+     [
+      "Folie 3",
+      "Im Gegensatz zu Deutschland reisen nur wenige Leute allein."
+     ],
+     [
+      "Folie 3",
+      "Mir ist aufgefallen, dass viele Deutsche sehr früh buchen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Bei uns in der Türkei fahren viele im Sommer ans Meer.",
+    "Auf dieser Reise habe ich etwas Lustiges erlebt.",
+    "Ist dir aufgefallen, wie leise es im Zug ist?"
+   ],
+   "checks": [
+    {
+     "show": "Mir ___, dass hier fast jeder eine Wasserflasche dabeihat.",
+     "options": [
+      "habe ich aufgefallen",
+      "hat aufgefallen",
+      "ist aufgefallen"
+     ],
+     "answer": "ist aufgefallen"
+    },
+    {
+     "show": "Das Thema ist „Reisen mit dem Schiff“. Sie haben noch nie eine Schiffsreise gemacht.",
+     "options": [
+      "Ich sage: „Dazu kann ich leider nichts sagen.“",
+      "Ich erzähle, was meine Schwester erlebt hat.",
+      "Ich spreche lieber über mein Lieblingsessen."
+     ],
+     "answer": "Ich erzähle, was meine Schwester erlebt hat."
+    },
+    {
+     "options": [
+      "Bei uns reisen die meisten Familien im August.",
+      "Bei uns alle Familien reisen im August.",
+      "Bei uns die Familien reist im August."
+     ],
+     "answer": "Bei uns reisen die meisten Familien im August."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Folie 4",
+      "Dafür spricht, dass man viel Geld spart."
+     ],
+     [
+      "Folie 4",
+      "Dagegen spricht, dass man bei Regen im Zelt sitzt."
+     ],
+     [
+      "Folie 4",
+      "Für mich ist deshalb klar: Ich nehme lieber eine Pension."
+     ],
+     [
+      "Folie 5",
+      "Ich fasse kurz zusammen: Zelten ist günstig, aber nichts für jeden."
+     ],
+     [
+      "Folie 5",
+      "Damit bin ich am Ende meiner Präsentation."
+     ],
+     [
+      "Folie 5",
+      "Vielen Dank für Ihre Aufmerksamkeit!"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Dafür spricht auch, dass man neue Leute kennenlernt.",
+    "Am Ende fasst sie die drei wichtigsten Punkte zusammen.",
+    "Jetzt beantworte ich gern Ihre Fragen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Dafür spricht, dass man früh ankommt.",
+      "Dagegen spricht, dass man früh ankommt.",
+      "Danach spricht, dass man früh ankommt."
+     ],
+     "answer": "Dafür spricht, dass man früh ankommt."
+    },
+    {
+     "say": "So, das waren meine fünf Folien. Vielen Dank fürs Zuhören. Was möchten Sie gern noch wissen?",
+     "options": [
+      "Er beginnt die Präsentation.",
+      "Er nennt die Nachteile.",
+      "Er bittet um Fragen."
+     ],
+     "answer": "Er bittet um Fragen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Zug – Wien – 9 Stunden",
+      "Ich bin mit dem Zug nach Wien gefahren. Die Fahrt hat neun Stunden gedauert."
+     ],
+     [
+      "Hotel: laut, kein Schlaf",
+      "Das Hotel lag an einer großen Straße, und ich konnte die ganze Nacht nicht schlafen."
+     ],
+     [
+      "+ billig, + Natur",
+      "Ein Vorteil ist, dass es wenig kostet. Außerdem ist man in der Natur."
+     ],
+     [
+      "– Wetter",
+      "Ein Nachteil ist natürlich das Wetter."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Entschuldigung, ich habe den Faden verloren.",
+    "Mir fällt das Wort gerade nicht ein.",
+    "Ich sage es mit anderen Worten."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich bin im letzten Sommer mit meiner Familie nach Italien gefahren.",
+      "Sommer – Italien – Familie – Panne",
+      "Sommer, und dann war da auch noch die Sache mit dem Auto"
+     ],
+     "answer": "Sommer – Italien – Familie – Panne"
+    },
+    {
+     "say": "Und abends haben wir dann … Moment … mir fehlt das Wort … also das Ding, in dem man draußen schläft …",
+     "options": [
+      "eine Pension",
+      "ein Schiff",
+      "ein Zelt"
+     ],
+     "answer": "ein Zelt"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Könnten Sie die Frage bitte wiederholen?"
+     ],
+     [
+      "",
+      "Meinen Sie, ob das auch im Winter geht?"
+     ],
+     [
+      "",
+      "Darüber muss ich kurz nachdenken."
+     ],
+     [
+      "",
+      "Das weiß ich leider nicht genau."
+     ],
+     [
+      "",
+      "Dazu möchte ich noch etwas sagen."
+     ],
+     [
+      "",
+      "Auf meinem Blatt steht, dass viele Leute allein reisen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Interessante Frage! Bei uns ist das ähnlich.",
+    "Habe ich Ihre Frage damit beantwortet?",
+    "Die Person auf meinem Blatt meint, dass Reisen zu teuer geworden ist."
+   ],
+   "checks": [
+    {
+     "show": "Was würden Sie jemandem raten, der zum ersten Mal zeltet?",
+     "options": [
+      "Ja, sehr gern.",
+      "Das ist eine gute Frage. Ich würde zuerst nur eine Nacht planen.",
+      "Zelten ist billig, habe ich doch schon gesagt."
+     ],
+     "answer": "Das ist eine gute Frage. Ich würde zuerst nur eine Nacht planen."
+    },
+    {
+     "say": "Sie haben gesagt, dass Sie lieber mit dem Bus reisen. Gilt das auch, wenn Sie Ihre Kinder dabeihaben?",
+     "options": [
+      "Ja, auch mit Kindern, denn der Bus hält unterwegs.",
+      "Ja, ich habe zwei Kinder.",
+      "Nein, mein Bus hatte Verspätung."
+     ],
+     "answer": "Ja, auch mit Kindern, denn der Bus hält unterwegs."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Letzten Sommer bin ich mit zwei Freunden an die Ostsee gefahren."
+     ],
+     [
+      "",
+      "Nachdem wir angekommen waren, sind wir sofort ans Wasser gelaufen."
+     ],
+     [
+      "",
+      "Als wir zurückkamen, stand unser Zelt im Wasser."
+     ],
+     [
+      "",
+      "Obwohl alles nass war, haben wir viel gelacht."
+     ],
+     [
+      "",
+      "Am Ende haben wir in einer kleinen Pension geschlafen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Das Dorf liegt in einem Tal, durch das ein kleiner Fluss fließt.",
+    "Um acht Uhr verließen wir das Hotel und gingen zum Hafen.",
+    "Von unserem Zimmer hatten wir eine tolle Aussicht auf die Berge."
+   ],
+   "checks": [
+    {
+     "show": "___ wir gelandet waren, suchten wir unsere Koffer.",
+     "options": [
+      "Bevor",
+      "Danach",
+      "Nachdem"
+     ],
+     "answer": "Nachdem"
+    },
+    {
+     "options": [
+      "Als wir im Hotel ankamen, war die Küche schon geschlossen.",
+      "Wenn wir im Hotel ankamen, war die Küche schon geschlossen.",
+      "Als wir kamen im Hotel an, war die Küche schon geschlossen."
+     ],
+     "answer": "Als wir im Hotel ankamen, war die Küche schon geschlossen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Marokko",
+      "nach Marokko",
+      "in Marokko",
+      "aus Marokko"
+     ],
+     [
+      "die Ukraine",
+      "in die Ukraine",
+      "in der Ukraine",
+      "aus der Ukraine"
+     ],
+     [
+      "der Iran",
+      "in den Iran",
+      "im Iran",
+      "aus dem Iran"
+     ],
+     [
+      "die USA (Plural)",
+      "in die USA",
+      "in den USA",
+      "aus den USA"
+     ],
+     [
+      "das Meer",
+      "ans Meer",
+      "am Meer",
+      "vom Meer"
+     ],
+     [
+      "die Berge (Plural)",
+      "in die Berge",
+      "in den Bergen",
+      "aus den Bergen"
+     ],
+     [
+      "eine Insel",
+      "auf eine Insel",
+      "auf einer Insel",
+      "von einer Insel"
+     ]
+    ],
+    "say": [
+     "nach Marokko, in Marokko, aus Marokko",
+     "in die Ukraine, in der Ukraine, aus der Ukraine",
+     "in den Iran, im Iran, aus dem Iran",
+     "in die USA, in den USA, aus den USA",
+     "ans Meer, am Meer, vom Meer",
+     "in die Berge, in den Bergen, aus den Bergen",
+     "auf eine Insel, auf einer Insel, von einer Insel"
+    ]
+   },
+   "examples": [
+    "Mein Kollege ist gerade aus der Schweiz zurückgekommen.",
+    "Im Sommer fliegen wir in den Libanon.",
+    "Seine Eltern leben in den Niederlanden."
+   ],
+   "checks": [
+    {
+     "show": "Letztes Jahr waren wir drei Wochen ___ Türkei.",
+     "options": [
+      "in der",
+      "in die",
+      "nach der"
+     ],
+     "answer": "in der"
+    },
+    {
+     "say": "Mein Bruder kommt nächste Woche aus den USA zurück.",
+     "options": [
+      "Er fliegt in die USA.",
+      "Er ist noch in den USA.",
+      "Er hat die USA schon verlassen."
+     ],
+     "answer": "Er ist noch in den USA."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Mein Flug fällt aus. Welche Möglichkeiten habe ich jetzt?"
+     ],
+     [
+      "",
+      "Wann geht der nächste Flug, in dem noch Plätze frei sind?"
+     ],
+     [
+      "",
+      "Wer bezahlt das Hotel, wenn ich bis morgen warten muss?"
+     ],
+     [
+      "",
+      "Mit meinem Zimmer stimmt etwas nicht."
+     ],
+     [
+      "",
+      "Ich hatte ein ruhiges Zimmer gebucht, aber es liegt direkt über der Bar."
+     ],
+     [
+      "",
+      "Könnte ich bitte ein anderes Zimmer bekommen?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Wir haben unseren Anschluss verpasst, weil die Landung zu spät war.",
+    "Könnten Sie mir das bitte schriftlich geben?",
+    "Danke, dass Sie sich so schnell darum kümmern."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Das ist das schlechteste Hotel der Welt!",
+      "Hier fehlt ja alles!",
+      "In meinem Zimmer fehlen Handtücher. Könnten Sie mir bitte zwei bringen?"
+     ],
+     "answer": "In meinem Zimmer fehlen Handtücher. Könnten Sie mir bitte zwei bringen?"
+    },
+    {
+     "say": "Ihr Flug heute Abend fällt leider aus. Ich kann Ihnen einen Platz für morgen früh um sieben anbieten, oder Sie bekommen Ihr Geld zurück.",
+     "options": [
+      "Der Passagier kann wählen.",
+      "Der Passagier muss morgen fliegen.",
+      "Der Passagier bekommt nichts."
+     ],
+     "answer": "Der Passagier kann wählen."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Mit der Bahn oder mit dem Flugzeug?",
+   "de": "Guten Abend! Ich möchte heute über das Thema „Mit der Bahn oder mit dem Flugzeug reisen?“ sprechen. Zuerst erzähle ich Ihnen von einem eigenen Erlebnis. Danach beschreibe ich die Situation in Brasilien. Dann nenne ich Vorteile und Nachteile, und zum Schluss fasse ich alles kurz zusammen.\n\nIm Herbst bin ich mit dem Zug von Köln nach Wien gefahren. Die Fahrt hat neun Stunden gedauert. Zuerst dachte ich: Wie langweilig! Aber im Speisewagen habe ich einen alten Herrn kennengelernt, der mir viel über seine Stadt erzählt hat. Am Ende tat es mir fast leid, dass wir schon da waren.\n\nDamit komme ich zum nächsten Punkt. In meinem Heimatland ist das ganz anders. Brasilien ist riesig, aber Züge für Reisende gibt es nur auf wenigen Strecken. Die meisten Menschen nehmen deshalb den Bus. Meine Mutter sitzt zwanzig Stunden im Bus, wenn sie ihre Schwester besucht. Wer mehr Geld hat, fliegt.\n\nNun zu den Vorteilen und Nachteilen. Ein Vorteil der Bahn ist, dass man mitten in der Stadt ankommt. Außerdem kann man lesen, schlafen oder einfach die Aussicht genießen. Andererseits haben viele Züge Verspätung, und manche Fahrkarten kosten mehr als ein Flug. Meiner Meinung nach ist die Bahn innerhalb von Deutschland trotzdem besser. Nur bei sehr langen Strecken würde ich fliegen.\n\nIch fasse zusammen: Das Flugzeug ist schneller, aber mit der Bahn beginnt der Urlaub schon am Bahnhof. Damit bin ich am Ende meiner Präsentation. Vielen Dank für Ihre Aufmerksamkeit! Haben Sie noch Fragen?",
+   "checks": [
+    {
+     "options": [
+      "Er zeigt damit, dass Zugfahren interessant sein kann.",
+      "Er zeigt damit, dass der Zug zu langsam ist.",
+      "Er zeigt damit, dass Wien eine schöne Stadt ist."
+     ],
+     "answer": "Er zeigt damit, dass Zugfahren interessant sein kann."
+    },
+    {
+     "options": [
+      "Die Leute haben Angst vor Zügen.",
+      "Es gibt nicht genug Verbindungen.",
+      "Der Bus ist schneller."
+     ],
+     "answer": "Es gibt nicht genug Verbindungen."
+    },
+    {
+     "options": [
+      "Er fährt immer mit der Bahn.",
+      "Er fliegt lieber, weil es billiger ist.",
+      "In Deutschland nimmt er den Zug, für weite Reisen das Flugzeug."
+     ],
+     "answer": "In Deutschland nimmt er den Zug, für weite Reisen das Flugzeug."
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Mein Reiseblog: Drei Tage ohne Handy",
+   "de": "Hallo ihr Lieben!\nEndlich bin ich wieder zu Hause und kann euch von meinem kleinen Abenteuer erzählen. Eigentlich wollte ich mit meiner Freundin Ida auf die Insel Rügen. Zwei Tage vorher wurde sie krank, und ich wollte schon alles absagen. Aber Ida meinte: „Fahr doch allein!“ Das war der beste Rat des Jahres.\nWeil die Saison schon vorbei war, bekam ich in einer kleinen Pension ein Zimmer mit Blick aufs Meer, und zwar zum halben Preis. Am ersten Tag regnete es ohne Pause. Ich saß mit der Besitzerin in der Küche, trank Tee und hörte alte Geschichten über Fischer. Am zweiten Tag wanderte ich an der Küste entlang. Als ich ein Foto machen wollte, fiel mein Handy ins Wasser! Zuerst habe ich mich furchtbar geärgert. Dann fiel mir auf, wie ruhig es plötzlich war. Ich fragte die Leute wieder nach dem Weg, und so lernte ich eine Familie aus Dänemark kennen. Im Sommer besuche ich sie.\nDas nächste Mal kommt Ida mit. Und das Handy lasse ich freiwillig zu Hause!\nEure Svenja",
+   "checks": [
+    {
+     "show": "Svenja wollte von Anfang an allein reisen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "show": "Das Zimmer war günstig, weil im Herbst weniger Leute kommen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    },
+    {
+     "show": "Am ersten Tag machte sie eine lange Wanderung.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "show": "Ohne Handy hat sie leichter Leute kennengelernt.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    },
+    {
+     "show": "Bei der nächsten Reise soll das Handy nicht mitkommen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "In mein Heimatland es gibt viele Strände.",
+   "In meinem Heimatland gibt es viele Strände."
+  ],
+  [
+   "Damit komme ich zu das nächste Punkt.",
+   "Damit komme ich zum nächsten Punkt."
+  ],
+  [
+   "Wir sind nach die USA geflogen.",
+   "Wir sind in die USA geflogen."
+  ],
+  [
+   "Letztes Jahr war ich in die Türkei.",
+   "Letztes Jahr war ich in der Türkei."
+  ],
+  [
+   "Als ich angekommen, es war schon dunkel.",
+   "Als ich ankam, war es schon dunkel."
+  ],
+  [
+   "Danke für Ihr Aufmerksamkeit.",
+   "Vielen Dank für Ihre Aufmerksamkeit."
+  ],
+  [
+   "Mir hat aufgefallen, dass alles sauber ist.",
+   "Mir ist aufgefallen, dass alles sauber ist."
+  ]
+ ],
+ "cloze": {
+  "text": "Guten Tag! Ich möchte heute {0} das Thema „Urlaub auf dem Bauernhof“ sprechen. Meine Präsentation {1} aus fünf Teilen. Am Anfang erzähle ich von einem eigenen Erlebnis, danach spreche ich über meine Heimat, und {2} beantworte ich gern Ihre Fragen.\nVor zwei Jahren waren wir eine Woche {3} einem Bauernhof in den Bergen. {4} wir ankamen, standen drei Kühe vor unserer Tür. Meine Kinder fanden das toll! Sie haben jeden Morgen beim Füttern geholfen und kein einziges Mal nach dem Handy gefragt.\nDamit komme ich {5} nächsten Punkt. In {6} Türkei haben viele Familien Verwandte auf dem Land. Deshalb braucht man dort keinen fremden Bauernhof: Man fährt einfach zu den Großeltern.",
+  "gaps": [
+   [
+    [
+     "über",
+     "von",
+     "um"
+    ],
+    "über"
+   ],
+   [
+    [
+     "gibt",
+     "besteht",
+     "macht"
+    ],
+    "besteht"
+   ],
+   [
+    [
+     "seitdem",
+     "zuerst",
+     "zum Schluss"
+    ],
+    "zum Schluss"
+   ],
+   [
+    [
+     "auf",
+     "an",
+     "bei"
+    ],
+    "auf"
+   ],
+   [
+    [
+     "Wenn",
+     "Als",
+     "Ob"
+    ],
+    "Als"
+   ],
+   [
+    [
+     "zu",
+     "am",
+     "zum"
+    ],
+    "zum"
+   ],
+   [
+    [
+     "die",
+     "der",
+     "den"
+    ],
+    "der"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 180,
+  "max": 260,
+  "starts": [
+   [
+    "Folie 1: Stellen Sie Ihr Thema vor.",
+    "Ich möchte heute über das Thema „Zelt oder Hotel“ sprechen. Meine Präsentation hat fünf Teile."
+   ],
+   [
+    "Folie 2: Erzählen Sie von einem eigenen Erlebnis.",
+    "Ich selbst habe erst einmal gezeltet. Es hat die ganze Nacht geregnet."
+   ],
+   [
+    "Folie 3: Wie ist es in Ihrem Heimatland?",
+    "Bei uns in Indien schlafen viele Leute im Urlaub bei Verwandten."
+   ],
+   [
+    "Folie 4: Nennen Sie Vorteile, Nachteile und Ihre Meinung.",
+    "Dafür spricht, dass Zelten günstig ist. Dagegen spricht das Wetter."
+   ],
+   [
+    "Folie 5: Beenden Sie die Präsentation.",
+    "Damit bin ich am Ende. Vielen Dank für Ihre Aufmerksamkeit! Haben Sie Fragen?"
+   ]
+  ],
+  "model": "Guten Tag! Ich möchte heute über das Thema „Urlaub im Zelt oder im Hotel?“ sprechen. Zuerst erzähle ich von einem eigenen Erlebnis, danach von meiner Heimat. Dann nenne ich Vorteile und Nachteile.\n\nLetzten Sommer war ich mit meiner Familie zelten, zum ersten Mal in Deutschland. Nachdem wir das Zelt aufgebaut hatten, fing es an zu regnen. Obwohl wir nass waren, haben wir im Zelt gekocht und Karten gespielt. Meine Tochter sagt heute: Das war unser schönster Urlaub!\n\nDamit komme ich zum nächsten Punkt. In der Ukraine, wo ich herkomme, zelten viele Leute in den Bergen oder am Fluss. Ältere Menschen und Familien mit kleinen Kindern nehmen aber lieber ein Zimmer in einer Pension.\n\nNun zu den Vorteilen und Nachteilen. Dafür spricht, dass Zelten wenig kostet. Außerdem ist man den ganzen Tag draußen, und die Kinder finden schnell Freunde. Dagegen spricht das Wetter. Im Hotel ist natürlich alles bequem, und niemand muss abwaschen. Meiner Meinung nach ist das Zelt trotzdem besser, denn man erlebt mehr zusammen. Nur im Winter würde ich ein Hotel buchen.\n\nIch fasse kurz zusammen: Das Hotel ist bequem, aber im Zelt erlebt man Geschichten, die man später erzählen kann. Damit bin ich am Ende meiner Präsentation. Vielen Dank für Ihre Aufmerksamkeit! Haben Sie noch Fragen?"
+ },
+ "words": [
+  [
+   "die Präsentation",
+   "noun",
+   "Morgen halte ich meine erste Präsentation.",
+   "die Präsentationen",
+   "eine Präsentation halten"
+  ],
+  [
+   "präsentieren",
+   "verb",
+   "Sie präsentiert den Kollegen ihre Idee.",
+   "",
+   "+ Akkusativ; hat präsentiert"
+  ],
+  [
+   "der Vortrag",
+   "noun",
+   "Der Vortrag über gesunde Ernährung war gut besucht.",
+   "die Vorträge",
+   "einen Vortrag halten"
+  ],
+  [
+   "das Referat",
+   "noun",
+   "In der Berufsschule muss Diego ein Referat halten.",
+   "die Referate",
+   "in Schule und Studium"
+  ],
+  [
+   "die Folie",
+   "noun",
+   "Auf dieser Folie steht zu viel Text.",
+   "die Folien",
+   ""
+  ],
+  [
+   "das Stichwort",
+   "noun",
+   "Notieren Sie nur Stichwörter!",
+   "die Stichwörter / Stichworte",
+   ""
+  ],
+  [
+   "die Einleitung",
+   "noun",
+   "Die Einleitung sollte kurz sein.",
+   "die Einleitungen",
+   ""
+  ],
+  [
+   "die Gliederung",
+   "noun",
+   "Eine klare Gliederung hilft den Zuhörern.",
+   "die Gliederungen",
+   ""
+  ],
+  [
+   "die Struktur",
+   "noun",
+   "Dein Text braucht mehr Struktur.",
+   "die Strukturen",
+   ""
+  ],
+  [
+   "erstellen",
+   "verb",
+   "Ich erstelle eine Liste mit allen Terminen.",
+   "",
+   "+ Akkusativ; hat erstellt"
+  ],
+  [
+   "darstellen",
+   "verb",
+   "Das Bild stellt einen alten Hafen dar.",
+   "",
+   "stellt dar, hat dargestellt"
+  ],
+  [
+   "die Darstellung",
+   "noun",
+   "Diese Darstellung ist leicht zu verstehen.",
+   "die Darstellungen",
+   ""
+  ],
+  [
+   "die Abbildung",
+   "noun",
+   "Auf der Abbildung sieht man eine Karte der Insel.",
+   "die Abbildungen",
+   ""
+  ],
+  [
+   "zusammenfassen",
+   "verb",
+   "Kannst du den Artikel in drei Sätzen zusammenfassen?",
+   "",
+   "fasst zusammen, hat zusammengefasst"
+  ],
+  [
+   "der Zusammenhang",
+   "noun",
+   "Ich sehe da keinen Zusammenhang.",
+   "die Zusammenhänge",
+   ""
+  ],
+  [
+   "das Hilfsmittel",
+   "noun",
+   "Ein Wörterbuch ist als Hilfsmittel nicht erlaubt.",
+   "die Hilfsmittel",
+   ""
+  ],
+  [
+   "die Aufmerksamkeit",
+   "noun",
+   "Darf ich kurz um Ihre Aufmerksamkeit bitten?",
+   "",
+   ""
+  ],
+  [
+   "der Zweck",
+   "noun",
+   "Was ist der Zweck Ihrer Reise?",
+   "die Zwecke",
+   ""
+  ],
+  [
+   "allgemein",
+   "adjective",
+   "Haben Sie allgemeine Fragen zum Kurs?",
+   "",
+   "im Allgemeinen = meistens"
+  ],
+  [
+   "interkulturell",
+   "adjective",
+   "Unser Team ist sehr interkulturell.",
+   "",
+   ""
+  ],
+  [
+   "auffallen",
+   "verb",
+   "Ihm fällt jeder kleine Fehler auf.",
+   "",
+   "+ Dativ; fällt auf, fiel auf, ist aufgefallen"
+  ],
+  [
+   "klingen",
+   "verb",
+   "Deine Stimme klingt müde.",
+   "",
+   "klang, hat geklungen"
+  ],
+  [
+   "beschränken",
+   "verb",
+   "Beschränken Sie sich bitte auf drei Punkte.",
+   "",
+   "(sich) beschränken + auf + Akkusativ; hat beschränkt"
+  ],
+  [
+   "das Reiseziel",
+   "noun",
+   "Welches Reiseziel würdest du empfehlen?",
+   "die Reiseziele",
+   ""
+  ],
+  [
+   "der Tourismus",
+   "noun",
+   "Viele Orte an der Küste leben vom Tourismus.",
+   "",
+   ""
+  ],
+  [
+   "die Saison",
+   "noun",
+   "In der Saison sind alle Zimmer teurer.",
+   "die Saisons",
+   ""
+  ],
+  [
+   "erleben",
+   "verb",
+   "Auf dem Schiff haben wir einen Sturm erlebt.",
+   "",
+   "+ Akkusativ; hat erlebt"
+  ],
+  [
+   "das Erlebnis",
+   "noun",
+   "Der Flug über die Berge war ein Erlebnis.",
+   "die Erlebnisse",
+   ""
+  ],
+  [
+   "die Aussicht",
+   "noun",
+   "Vom Turm hat man eine herrliche Aussicht.",
+   "die Aussichten",
+   "auf + Akkusativ"
+  ],
+  [
+   "das Souvenir",
+   "noun",
+   "Ich bringe dir ein kleines Souvenir mit.",
+   "die Souvenirs",
+   ""
+  ],
+  [
+   "die Rundfahrt",
+   "noun",
+   "Die Rundfahrt durch den Hafen dauert eine Stunde.",
+   "die Rundfahrten",
+   ""
+  ],
+  [
+   "die Pension",
+   "noun",
+   "In der Pension gab es ein gutes Frühstück.",
+   "die Pensionen",
+   "auch: Rente eines Beamten"
+  ],
+  [
+   "die Gaststätte",
+   "noun",
+   "In dieser Gaststätte kocht noch der Chef selbst.",
+   "die Gaststätten",
+   ""
+  ],
+  [
+   "zelten",
+   "verb",
+   "Hier darf man nicht zelten.",
+   "",
+   "hat gezeltet"
+  ],
+  [
+   "der Passagier",
+   "noun",
+   "Alle Passagiere müssen jetzt ihren Pass zeigen.",
+   "die Passagiere",
+   "Frau: die Passagierin"
+  ],
+  [
+   "die Kabine",
+   "noun",
+   "Unsere Kabine auf dem Schiff war sehr klein.",
+   "die Kabinen",
+   ""
+  ],
+  [
+   "landen",
+   "verb",
+   "Wir landen in zwanzig Minuten.",
+   "",
+   "ist gelandet"
+  ],
+  [
+   "die Landung",
+   "noun",
+   "Bei der Landung bitte sitzen bleiben!",
+   "die Landungen",
+   ""
+  ],
+  [
+   "die Eisenbahn",
+   "noun",
+   "Mein Opa hat bei der Eisenbahn gearbeitet.",
+   "die Eisenbahnen",
+   "im Alltag: die Bahn"
+  ],
+  [
+   "der Speisewagen",
+   "noun",
+   "Der Speisewagen ist in der Mitte des Zuges.",
+   "die Speisewagen",
+   ""
+  ],
+  [
+   "die Station",
+   "noun",
+   "Noch zwei Stationen, dann sind wir da.",
+   "die Stationen",
+   ""
+  ],
+  [
+   "verlassen",
+   "verb",
+   "Bitte verlassen Sie das Zimmer bis elf Uhr.",
+   "",
+   "+ Akkusativ; verlässt, verließ, hat verlassen"
+  ]
+ ],
+ "also": {
+  "24": [
+   "Einerseits ist der Zug bequem, andererseits teuer"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "Thema und Struktur",
+     "Ich möchte heute über … sprechen."
+    ],
+    [
+     "eigenes Erlebnis",
+     "Vor zwei Jahren war ich selbst dort."
+    ],
+    [
+     "Heimatland",
+     "Bei uns in Marokko ist das anders."
+    ],
+    [
+     "Vorteile und Nachteile",
+     "Dafür spricht, dass …, dagegen spricht, dass …"
+    ],
+    [
+     "Schluss",
+     "Vielen Dank fürs Zuhören!"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Nun spreche ich über die Situation in Indien.",
+    "Nun ich spreche über die Situation in Indien.",
+    "Nun spreche ich über der Situation in Indien."
+   ],
+   "Nun spreche ich über die Situation in Indien."
+  ],
+  [
+   "hear",
+   "So viel zu meiner Heimat. Nun möchte ich Ihnen sagen, was dafür und was dagegen spricht.",
+   [
+    "Es folgt ein eigenes Erlebnis.",
+    "Es folgen die Vorteile und Nachteile.",
+    "Es folgen die Fragen."
+   ],
+   "Es folgen die Vorteile und Nachteile."
+  ],
+  [
+   "gap",
+   "Mein Vortrag besteht ___ drei Teilen.",
+   "aus"
+  ],
+  [
+   "gap",
+   "Ich zeige Ihnen jetzt die Abbildung auf ___ letzten Folie. (die)",
+   "der"
+  ],
+  [
+   "choice",
+   [
+    "Zum Schluss ich möchte mich bedanken.",
+    "Zum Schluss möchte ich mich bedanken.",
+    "Zum Schluss möchte mich ich bedanken."
+   ],
+   "Zum Schluss möchte ich mich bedanken."
+  ],
+  [
+   "choice",
+   [
+    "Im Juli fliegen wir in den USA.",
+    "Im Juli fliegen wir nach die USA.",
+    "Im Juli fliegen wir in die USA."
+   ],
+   "Im Juli fliegen wir in die USA."
+  ],
+  [
+   "gap",
+   "Leilas Eltern leben noch dort. Im Herbst fliegt sie wieder in ___ Iran. (der)",
+   "den"
+  ],
+  [
+   "gap",
+   "Der Vortrag war in ___ Niederlanden. (die)",
+   "den"
+  ],
+  [
+   "gap",
+   "Am Sonntag fahren wir an ___ Bodensee. (der)",
+   "den"
+  ],
+  [
+   "hear",
+   "Ich bin gestern Abend aus Portugal zurückgekommen. Morgen geht es schon weiter nach Wien.",
+   [
+    "Sie war in Portugal.",
+    "Sie fliegt morgen nach Portugal.",
+    "Sie war in Wien."
+   ],
+   "Sie war in Portugal."
+  ],
+  [
+   "gap",
+   "Das Flugzeug ist mit einer Stunde Verspätung ___ . (die Landung)",
+   "gelandet"
+  ],
+  [
+   "gap",
+   "So eine schöne Reise habe ich noch nie ___ . (erleben)",
+   "erlebt"
+  ],
+  [
+   "order",
+   "Nachdem wir gefrühstückt hatten, verließen wir das Hotel"
+  ],
+  [
+   "rewrite",
+   "Ich kam am Bahnhof an. Der Zug war schon weg. → Als …",
+   "Als ich am Bahnhof ankam, war der Zug schon weg."
+  ],
+  [
+   "rewrite",
+   "Wir wohnten in einem Hotel. Es lag direkt am Strand. → Wir wohnten in einem Hotel, …",
+   "Wir wohnten in einem Hotel, das direkt am Strand lag."
+  ],
+  [
+   "choice",
+   [
+    "Ihr Hotel ist eine Katastrophe, und Sie auch.",
+    "Entschuldigung, die Heizung in meinem Zimmer funktioniert nicht. Könnten Sie bitte jemanden schicken?",
+    "Es ist kalt. Na ja, egal."
+   ],
+   "Entschuldigung, die Heizung in meinem Zimmer funktioniert nicht. Könnten Sie bitte jemanden schicken?"
+  ],
+  [
+   "hear",
+   "Sehr geehrte Passagiere, der Flug nach Athen um 18 Uhr 20 fällt heute leider aus. Bitte kommen Sie zum Schalter vierzehn. Dort suchen wir für Sie einen anderen Flug.",
+   [
+    "Sie müssen bis 18.20 Uhr warten.",
+    "Sie sollen nach Hause gehen.",
+    "Sie sollen zu einem Schalter gehen."
+   ],
+   "Sie sollen zu einem Schalter gehen."
+  ],
+  [
+   "listen",
+   "Vielen Dank für Ihre Aufmerksamkeit.",
+   "Vielen Dank für Ihre ___ .",
+   "Aufmerksamkeit"
+  ],
+  [
+   "choice",
+   [
+    "Könnten Sie die Frage bitte noch einmal stellen?",
+    "Ihre Frage ist nicht gut.",
+    "Ja, genau, das stimmt."
+   ],
+   "Könnten Sie die Frage bitte noch einmal stellen?"
+  ],
+  [
+   "gap",
+   "Mir ist ___, dass hier alle leise telefonieren. (auffallen)",
+   "aufgefallen"
+  ],
+  [
+   "gap",
+   "Ein Wochenende am Meer? Das ___ wunderbar! (klingen)",
+   "klingt"
+  ],
+  [
+   "order",
+   "Ein großer Nachteil ist, dass der Flughafen weit draußen liegt"
+  ],
+  [
+   "rewrite",
+   "Zug: + bequem, – teuer. → Einerseits ist der Zug …, andererseits …",
+   "Einerseits ist der Zug bequem, andererseits ist er teuer."
+  ],
+  [
+   "hear",
+   "Wir haben in einem … äh … mir fehlt das Wort. Also, das war so ein kleines Zimmer auf dem Schiff, mit zwei Betten und einem runden Fenster.",
+   [
+    "in einer Kabine",
+    "in einer Pension",
+    "in einem Speisewagen"
+   ],
+   "in einer Kabine"
+  ],
+  [
+   "gap",
+   "Kannst du den Text bitte kurz ___ ? Drei Sätze genügen. (die Zusammenfassung)",
+   "zusammenfassen"
+  ],
+  [
+   "choice",
+   [
+    "Wenn der Zug pünktlich gewesen wäre, hätten wir das Schiff nicht verpasst.",
+    "Wenn der Zug pünktlich wäre gewesen, wir hätten das Schiff nicht verpasst.",
+    "Wenn der Zug pünktlich war, hätten wir das Schiff nicht verpassen."
+   ],
+   "Wenn der Zug pünktlich gewesen wäre, hätten wir das Schiff nicht verpasst."
+  ],
+  [
+   "gap",
+   "Während ___ Rundfahrt hat es leider nur geregnet. (die)",
+   "der"
+  ],
+  [
+   "gap",
+   "Der Zug, mit ___ wir gefahren sind, hatte keinen Speisewagen.",
+   "dem"
+  ],
+  [
+   "gap",
+   "Wir haben das Auto zu Hause ___ und sind mit der Bahn gefahren. (lassen)",
+   "gelassen"
+  ],
+  [
+   "speak",
+   "Ich möchte heute über meine erste Reise nach Deutschland sprechen."
+  ],
+  [
+   "speak",
+   "Damit bin ich am Ende. Vielen Dank für Ihre Aufmerksamkeit!"
+  ]
+ ]
+}

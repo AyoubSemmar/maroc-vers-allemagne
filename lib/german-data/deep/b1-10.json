@@ -1,0 +1,1263 @@
+{
+ "id": "b1-10",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Meiner Meinung nach: Diskutieren und Forumsbeitrag",
+ "dialogue": {
+  "titleDe": "Autos raus aus der Stadt?",
+  "lines": [
+   [
+    "Frau Berger",
+    "Soll die Innenstadt autofrei werden? Wer möchte anfangen?"
+   ],
+   [
+    "Priya",
+    "Meiner Meinung nach ist das eine gute Idee. Die Luft wird besser, und es ist nicht so laut."
+   ],
+   [
+    "Oleh",
+    "Das stimmt zwar, aber wie kommen dann die Waren in die Geschäfte? Ich bin Fahrer, ich weiß, wovon ich rede."
+   ],
+   [
+    "Mateus",
+    "Da stimme ich Oleh zu. Unsere Bäckerei bekommt ihr Mehl auch mit dem Lkw."
+   ],
+   [
+    "Priya",
+    "Gut, aber man könnte Lieferungen bis zehn Uhr erlauben. Wie seht ihr das?"
+   ],
+   [
+    "Oleh",
+    "Damit bin ich einverstanden. Einerseits brauchen uns die Geschäfte, andererseits stören die vielen Autos am Nachmittag wirklich."
+   ],
+   [
+    "Leila",
+    "Darf ich dazu auch etwas sagen? Für meine Nachbarin ist schon der Weg zum Bus zu weit. Sie braucht ihr Auto."
+   ],
+   [
+    "Priya",
+    "Daran habe ich nicht gedacht. Dann brauchen wir zumindest mehr Haltestellen."
+   ],
+   [
+    "Frau Berger",
+    "Sehr schön. Sie haben sich widersprochen und sind trotzdem freundlich geblieben!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Er ist gegen jede Änderung.",
+     "Er denkt an die Lieferungen.",
+     "Er findet die Luft in der Stadt gut."
+    ],
+    "answer": "Er denkt an die Lieferungen."
+   },
+   {
+    "options": [
+     "Lkws dürfen nur am Morgen in die Stadt.",
+     "Lkws dürfen nie in die Stadt.",
+     "Lkws dürfen den ganzen Tag in die Stadt."
+    ],
+    "answer": "Lkws dürfen nur am Morgen in die Stadt."
+   },
+   {
+    "options": [
+     "Sie will selbst mehr Auto fahren.",
+     "Sie findet das Thema nicht wichtig.",
+     "Sie zeigt ein Problem, das noch niemand genannt hat."
+    ],
+    "answer": "Sie zeigt ein Problem, das noch niemand genannt hat."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Meiner Meinung nach …",
+      "Meiner Meinung nach kaufen wir zu viel."
+     ],
+     [
+      "Ich bin der Meinung, dass …",
+      "Ich bin der Meinung, dass Busse billiger sein sollten."
+     ],
+     [
+      "Ich finde es gut, dass …",
+      "Ich finde es gut, dass hier so viele Bäume stehen."
+     ],
+     [
+      "Ich finde es besser, wenn …",
+      "Ich finde es besser, wenn man Geräte repariert."
+     ],
+     [
+      "Ich bin überzeugt, dass …",
+      "Ich bin überzeugt, dass jeder etwas tun kann."
+     ],
+     [
+      "Ich halte das für …",
+      "Ich halte das für eine gute Lösung."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Meiner Meinung nach sollte Obst nicht in Plastik verpackt werden.",
+    "Neue Straßen sind meiner Meinung nach nicht die Lösung.",
+    "Er ist der Meinung, dass man auch ohne Auto gut leben kann.",
+    "Ich finde es schade, dass so viel Essen im Müll landet."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Meiner Meinung nach, dass der Bus zu teuer ist.",
+      "Meiner Meinung nach ist der Bus zu teuer.",
+      "Meiner Meinung nach der Bus ist zu teuer."
+     ],
+     "answer": "Meiner Meinung nach ist der Bus zu teuer."
+    },
+    {
+     "show": "Der Bus fährt seit Mai auch nachts. Ich finde es gut, ___ er jetzt so oft kommt.",
+     "options": [
+      "das",
+      "ob",
+      "dass"
+     ],
+     "answer": "dass"
+    },
+    {
+     "say": "Autos ganz verbieten? Nein, das halte ich nicht für die beste Lösung.",
+     "options": [
+      "Er ist gegen ein Verbot.",
+      "Er ist für ein Verbot.",
+      "Er hat dazu keine Meinung."
+     ],
+     "answer": "Er ist gegen ein Verbot."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "weil",
+      "Ich kaufe Hosen aus zweiter Hand, weil man für neue Kleidung viel Wasser braucht."
+     ],
+     [
+      "nämlich",
+      "Wir nehmen den Zug. Er ist nämlich besser für das Klima."
+     ],
+     [
+      "Ein Grund dafür ist, dass …",
+      "Ein Grund dafür ist, dass Fliegen oft zu billig ist."
+     ],
+     [
+      "vor allem",
+      "Autos stören mich, vor allem am Abend."
+     ],
+     [
+      "zum Beispiel",
+      "Beim Heizen zum Beispiel kann man viel sparen."
+     ],
+     [
+      "Bei uns …",
+      "Bei uns im Haus trennen alle den Abfall."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich fahre gern Bus. Dort kann ich nämlich lesen.",
+    "Man sollte weniger wegwerfen, vor allem weniger Essen.",
+    "Bei uns in der Firma gibt es zum Beispiel nur noch Tassen und keine Plastikbecher mehr."
+   ],
+   "checks": [
+    {
+     "show": "Wir sollten weniger Plastik benutzen. …",
+     "options": [
+      "Nämlich Plastik bleibt sehr lange in der Natur.",
+      "Weil Plastik bleibt sehr lange in der Natur.",
+      "Plastik bleibt nämlich sehr lange in der Natur."
+     ],
+     "answer": "Plastik bleibt nämlich sehr lange in der Natur."
+    },
+    {
+     "show": "„Ich finde den Bus besser als das Auto.“",
+     "options": [
+      "Gestern habe ich auf der Fahrt ein halbes Buch gelesen.",
+      "Der Bus ist einfach besser.",
+      "Das ist mein Standpunkt."
+     ],
+     "answer": "Gestern habe ich auf der Fahrt ein halbes Buch gelesen."
+    },
+    {
+     "show": "Mit einem Kissen vor der alten Tür wird es ___ ein bisschen wärmer.",
+     "options": [
+      "überhaupt nicht",
+      "zumindest",
+      "vor allem"
+     ],
+     "answer": "zumindest"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Das sehe ich genauso."
+     ],
+     [
+      "",
+      "Da stimme ich dir zu."
+     ],
+     [
+      "",
+      "Da haben Sie recht."
+     ],
+     [
+      "",
+      "Das stimmt zwar, aber es kostet viel Zeit."
+     ],
+     [
+      "",
+      "Da hast du zum Teil recht."
+     ],
+     [
+      "",
+      "Das sehe ich anders."
+     ],
+     [
+      "",
+      "Da bin ich anderer Meinung."
+     ],
+     [
+      "",
+      "Das überzeugt mich nicht, denn viele Leute wohnen auf dem Land."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Deinem Vorschlag stimme ich gern zu.",
+    "In diesem Punkt muss ich Ihnen leider widersprechen.",
+    "Du hast zwar recht, aber nicht jeder kann sich das leisten."
+   ],
+   "checks": [
+    {
+     "show": "Ich stimme ___ zu, Oleh.",
+     "options": [
+      "dich",
+      "dir",
+      "mit dir"
+     ],
+     "answer": "dir"
+    },
+    {
+     "say": "Ja, das ist richtig, Bioobst schmeckt oft besser. Nur kann das leider nicht jeder bezahlen.",
+     "options": [
+      "Er stimmt ganz zu.",
+      "Er stimmt überhaupt nicht zu.",
+      "Er stimmt nur zum Teil zu."
+     ],
+     "answer": "Er stimmt nur zum Teil zu."
+    },
+    {
+     "options": [
+      "Das sehe ich anders, weil viele Leute abends arbeiten.",
+      "Das ist Quatsch!",
+      "Du hast ja keine Ahnung!"
+     ],
+     "answer": "Das sehe ich anders, weil viele Leute abends arbeiten."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "einerseits …, andererseits …",
+      "Einerseits ist das Rad gesund, andererseits werde ich bei Regen nass."
+     ],
+     [
+      "… einerseits …, andererseits …",
+      "Das Auto ist einerseits praktisch, andererseits teuer."
+     ],
+     [
+      "Ein Vorteil ist, dass …",
+      "Ein Vorteil ist, dass man keinen Parkplatz braucht."
+     ],
+     [
+      "Ein Nachteil ist, dass …",
+      "Ein Nachteil ist, dass der letzte Bus um elf fährt."
+     ],
+     [
+      "im Gegensatz zu + Dativ",
+      "Im Gegensatz zum Auto braucht das Rad kein Benzin."
+     ],
+     [
+      "Für mich ist wichtiger, dass …",
+      "Für mich ist wichtiger, dass ich pünktlich bin."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Einerseits möchte ich helfen, andererseits habe ich wenig Zeit.",
+    "Im Gegensatz zu meiner Schwester esse ich kein Fleisch.",
+    "Ein Teppich aus zweiter Hand ist relativ günstig und eine gute Alternative."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Einerseits das ist gesund, andererseits das dauert lange.",
+      "Einerseits ist das gesund, andererseits dauert das lange.",
+      "Einerseits ist das gesund, andererseits das lange dauert."
+     ],
+     "answer": "Einerseits ist das gesund, andererseits dauert das lange."
+    },
+    {
+     "show": "Im Gegensatz ___ Flugzeug kommt der Zug mitten in der Stadt an.",
+     "options": [
+      "zum",
+      "vom",
+      "am"
+     ],
+     "answer": "zum"
+    },
+    {
+     "show": "Ich bin nicht sicher. Aber ich glaube, ich bin ___ dafür.",
+     "options": [
+      "einerseits",
+      "umgekehrt",
+      "eher"
+     ],
+     "answer": "eher"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Wie spart man Strom?",
+      "Man spart Strom, indem man das Licht ausmacht."
+     ],
+     [
+      "Wie schützt man das Klima?",
+      "Man schützt das Klima, indem man weniger Auto fährt."
+     ],
+     [
+      "Wie hilft eine Stadt?",
+      "Eine Stadt hilft, indem sie Radwege baut."
+     ],
+     [
+      "Wie macht man weniger Abfall?",
+      "Indem wir Dinge reparieren, machen wir weniger Abfall."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Sie überzeugt die anderen, indem sie gute Beispiele nennt.",
+    "Man lüftet richtig, indem man das Fenster kurz ganz öffnet.",
+    "Indem er zu Fuß geht, spart er das Geld für den Bus."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Man spart Geld, indem man kocht selbst.",
+      "Man spart Geld, indem selbst zu kochen.",
+      "Man spart Geld, indem man selbst kocht."
+     ],
+     "answer": "Man spart Geld, indem man selbst kocht."
+    },
+    {
+     "show": "Ich nehme eine Tasche mit, ___ keine Tüte zu kaufen.",
+     "options": [
+      "indem",
+      "um",
+      "damit"
+     ],
+     "answer": "um"
+    },
+    {
+     "say": "Unser Chef schützt die Umwelt. Er kommt nämlich jeden Tag mit dem Rad, auch im Winter.",
+     "options": [
+      "Er schützt sie, indem er Rad fährt.",
+      "Er schützt sie, indem er im Winter nicht heizt.",
+      "Er schützt sie, indem er zu Hause arbeitet."
+     ],
+     "answer": "Er schützt sie, indem er Rad fährt."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Endlich passiert etwas!",
+      ""
+     ],
+     [
+      "Leider macht unsere Stadt das nicht.",
+      ""
+     ],
+     [
+      "Das ist zwar unbequem, aber richtig.",
+      ""
+     ],
+     [
+      "Ich finde das übertrieben.",
+      ""
+     ],
+     [
+      "Eine nette Idee, aber das bringt nichts.",
+      ""
+     ],
+     [
+      "Warum muss man immer alles verbieten?",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Eine höhere Steuer auf Flüge? Warum nicht!",
+    "Ich verstehe den Wunsch, aber muss das wirklich sein?",
+    "Auf diese Regel habe ich schon lange gewartet."
+   ],
+   "checks": [
+    {
+     "show": "Sollte es in Büros nur noch vegetarisches Essen geben?\n„Schade, dass unser Chef diese Idee nicht hatte!“",
+     "options": [
+      "ja",
+      "nein"
+     ],
+     "answer": "ja"
+    },
+    {
+     "show": "Sollte man im Wald keine Hunde mehr erlauben?\n„Ich habe zwar selbst keinen Hund und ärgere mich manchmal über den Schmutz, aber das geht mir zu weit.“",
+     "options": [
+      "ja",
+      "nein"
+     ],
+     "answer": "nein"
+    },
+    {
+     "say": "Kein Feuerwerk mehr an Silvester? Meine Kinder wären traurig. Aber meine Hunde und ich, wir würden uns freuen!",
+     "options": [
+      "Er ist eher dagegen.",
+      "Er ist eher dafür.",
+      "Er hat dazu keine Meinung."
+     ],
+     "answer": "Er ist eher dafür."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Darf ich dazu etwas sagen?"
+     ],
+     [
+      "",
+      "Einen Moment bitte, ich bin gleich fertig."
+     ],
+     [
+      "",
+      "Wie sehen Sie das, Herr Vogt?"
+     ],
+     [
+      "",
+      "Meinst du damit, dass Autos verboten werden sollen?"
+     ],
+     [
+      "",
+      "Das ist ein anderes Thema. Zurück zu unserer Frage!"
+     ],
+     [
+      "",
+      "Wir sind also alle für mehr Busse."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Lass mich bitte kurz ausreden!",
+    "Habe ich dich richtig verstanden? Du bist gegen den Plan?",
+    "Gutes Argument! Du hast mich überzeugt."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Du verstehst mich nie!",
+      "Einen Moment bitte, ich bin gleich fertig.",
+      "Zurück zu unserer Frage!"
+     ],
+     "answer": "Einen Moment bitte, ich bin gleich fertig."
+    },
+    {
+     "say": "Ich finde, jeder sollte seinen Müll trennen. – Ja, sicher. Aber bei uns stehen im Hof nur zwei Tonnen. – Das ist wirklich schlecht. Dann müsst ihr mit dem Vermieter reden!",
+     "options": [
+      "Der Müll muss jeden Tag abgeholt werden.",
+      "Der Vermieter hat recht.",
+      "Müll trennen ist richtig."
+     ],
+     "answer": "Müll trennen ist richtig."
+    },
+    {
+     "options": [
+      "Ihre Zahlen überzeugen mich nicht.",
+      "Sie haben doch gar keine Ahnung davon.",
+      "Sie reden immer so viel."
+     ],
+     "answer": "Ihre Zahlen überzeugen mich nicht."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Dieses Thema finde ich wichtig, weil …"
+     ],
+     [
+      "",
+      "Ich bin der Meinung, dass …"
+     ],
+     [
+      "",
+      "Ein Grund dafür ist, dass …"
+     ],
+     [
+      "",
+      "In meinem Land zum Beispiel …"
+     ],
+     [
+      "",
+      "Deshalb sollten wir …"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Über diese Frage habe ich schon oft nachgedacht.",
+    "Natürlich gibt es auch Nachteile, aber die Vorteile sind größer.",
+    "Ich wünsche mir, dass mehr Leute mitmachen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Sehr geehrte Damen und Herren, hiermit antworte ich auf Ihr Schreiben.",
+      "Liebe Grüße an alle und bis bald!",
+      "Dieses Thema beschäftigt mich, weil ich selbst kein Auto habe."
+     ],
+     "answer": "Dieses Thema beschäftigt mich, weil ich selbst kein Auto habe."
+    },
+    {
+     "show": "„Ich bin gegen Plastiktüten. Sie sind schlecht für die Umwelt. Deshalb sollte man eine Tasche mitnehmen.“",
+     "options": [
+      "die Meinung",
+      "ein Beispiel aus dem Leben",
+      "der Schluss"
+     ],
+     "answer": "ein Beispiel aus dem Leben"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "chat",
+   "titleDe": "Obst und Gemüse nur noch ohne Plastik?",
+   "de": "Sandra, 41: Ich arbeite selbst in einem Supermarkt und sehe jeden Tag, wie viel wir wegwerfen. Eine Gurke ohne Folie ist nach drei Tagen weich, und dann landet sie im Abfall. Natürlich mag ich auch kein Plastik. Aber ist es denn besser für die Umwelt, wenn wir stattdessen Lebensmittel verschwenden?\n\nMilan, 27: Neulich habe ich vier Äpfel gekauft und zu Hause mehr Müll als Obst ausgepackt. In meiner Heimat gehen die Leute mit der eigenen Tasche auf den Markt, und niemand vermisst etwas. Leider traut sich hier kaum ein Geschäft, damit anzufangen. Also muss die Politik handeln.\n\nGerda, 72: Mein Mann ist gestorben, und ich brauche keine zwei Kilo Karotten in einer Tüte. Wenn alles offen liegt, kann ich endlich nehmen, was ich wirklich esse. Ich muss mir dann zwar eine Dose oder ein Netz mitbringen, aber das hat meine Mutter früher auch so gemacht.\n\nRoberto, 35: Schon wieder ein neues Verbot! Ich finde, jeder kann selbst entscheiden. An der Theke und auf dem Markt gibt es doch längst Obst ohne Plastik. Wer das möchte, soll dort einkaufen. Ich habe zwei kleine Kinder und bin froh, wenn es schnell geht.",
+   "checks": [
+    {
+     "show": "Sandra",
+     "options": [
+      "ja",
+      "nein"
+     ],
+     "answer": "nein"
+    },
+    {
+     "show": "Milan",
+     "options": [
+      "ja",
+      "nein"
+     ],
+     "answer": "ja"
+    },
+    {
+     "show": "Gerda",
+     "options": [
+      "ja",
+      "nein"
+     ],
+     "answer": "ja"
+    },
+    {
+     "show": "Roberto",
+     "options": [
+      "ja",
+      "nein"
+     ],
+     "answer": "nein"
+    },
+    {
+     "options": [
+      "Sie will nicht alles in ihrer Tasche tragen.",
+      "Sie glaubt, dass ohne Folie mehr Essen weggeworfen wird.",
+      "Sie hat Angst um ihre Arbeitsstelle."
+     ],
+     "answer": "Sie glaubt, dass ohne Folie mehr Essen weggeworfen wird."
+    }
+   ]
+  },
+  {
+   "kind": "chat",
+   "titleDe": "Kaufen wir zu viel?",
+   "de": "Über diese Frage habe ich gestern lange nachgedacht, weil in meinem Schrank so viele Sachen liegen. Ich bin der Meinung, dass wir wirklich zu viel kaufen. Ein Grund dafür sind die vielen Sonderangebote. Man nimmt etwas mit, obwohl man es gar nicht braucht. Letzten Monat wollte ich zum Beispiel eine Leiter kaufen. Dann hat mir ein Nachbar seine geliehen, und ich habe sie genau zehn Minuten benutzt! Einerseits ist Kaufen bequem, andererseits kostet es Geld und macht Abfall. Deshalb sollten wir uns öfter etwas leihen.",
+   "checks": [
+    {
+     "options": [
+      "Leitern sind viel zu teuer.",
+      "Der Nachbar kauft zu viel.",
+      "Viele Dinge braucht man nur selten."
+     ],
+     "answer": "Viele Dinge braucht man nur selten."
+    },
+    {
+     "options": [
+      "Man nennt beide Seiten und schlägt dann etwas vor.",
+      "Man sagt noch einmal genau dasselbe.",
+      "Man stellt den Lesern eine Frage."
+     ],
+     "answer": "Man nennt beide Seiten und schlägt dann etwas vor."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Meiner Meinung nach, dass wir zu viel kaufen.",
+   "Meiner Meinung nach kaufen wir zu viel."
+  ],
+  [
+   "Nach meiner Meinung nach ist das falsch.",
+   "Meiner Meinung nach ist das falsch."
+  ],
+  [
+   "Ich bin die Meinung, dass das hilft.",
+   "Ich bin der Meinung, dass das hilft."
+  ],
+  [
+   "Ich stimme dich zu.",
+   "Ich stimme dir zu."
+  ],
+  [
+   "Einerseits das ist billig, andererseits das ist schlecht.",
+   "Einerseits ist das billig, andererseits ist das schlecht."
+  ],
+  [
+   "Man spart Strom, indem man macht das Licht aus.",
+   "Man spart Strom, indem man das Licht ausmacht."
+  ],
+  [
+   "Im Gegensatz zu das Auto ist das Rad leise.",
+   "Im Gegensatz zum Auto ist das Rad leise."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo zusammen,\n{0} Meinung nach kann jeder zu Hause Energie sparen, auch ohne viel Geld. Wir zum Beispiel lüften jetzt richtig, {1} wir die Fenster kurz ganz öffnen und dabei die Heizung ausmachen. Im Wohnzimmer haben wir nur noch zwanzig Grad. {2} ist das am Abend etwas kühl, andererseits trage ich jetzt einfach einen warmen Pullover. Mein Mann hat zuerst gelacht. Aber die letzte Rechnung hat ihn {3}: Wir mussten viel weniger bezahlen!\nNatürlich gibt es auch Kritik {4} solchen Tipps. Manche sagen, dass die Industrie viel mehr Energie verbraucht. Da {5} ich ihnen zu. Trotzdem finde ich es gut, {6} auch kleine Dinge helfen. Was meint ihr?\nBeate",
+  "gaps": [
+   [
+    [
+     "Meine",
+     "Meiner",
+     "Meinen"
+    ],
+    "Meiner"
+   ],
+   [
+    [
+     "indem",
+     "obwohl",
+     "bevor"
+    ],
+    "indem"
+   ],
+   [
+    [
+     "Entweder",
+     "Sowohl",
+     "Einerseits"
+    ],
+    "Einerseits"
+   ],
+   [
+    [
+     "zugestimmt",
+     "überzeugt",
+     "widersprochen"
+    ],
+    "überzeugt"
+   ],
+   [
+    [
+     "an",
+     "von",
+     "auf"
+    ],
+    "an"
+   ],
+   [
+    [
+     "spreche",
+     "sage",
+     "stimme"
+    ],
+    "stimme"
+   ],
+   [
+    [
+     "das",
+     "dass",
+     "ob"
+    ],
+    "dass"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 70,
+  "max": 100,
+  "starts": [
+   [
+    "Meiner Meinung nach sollte man …",
+    "Meiner Meinung nach sollte man alte Handys reparieren."
+   ],
+   [
+    "Ich finde es gut, dass …",
+    "Ich finde es gut, dass man Flaschen zurückgeben kann."
+   ],
+   [
+    "Einerseits …, andererseits …",
+    "Einerseits ist ein Auto bequem, andererseits suche ich jeden Abend einen Parkplatz."
+   ],
+   [
+    "Man kann zu Hause Wasser sparen, indem man …",
+    "Man kann zu Hause Wasser sparen, indem man kürzer duscht."
+   ],
+   [
+    "Jemand sagt: „Fliegen sollte verboten werden.“ Sie sind anderer Meinung: …",
+    "Das sehe ich anders. Meine Familie wohnt weit weg, und ohne Flugzeug könnte ich sie nie besuchen."
+   ]
+  ],
+  "model": "Dieses Thema finde ich interessant, denn ich fahre selbst selten Auto. Meiner Meinung nach ist ein Sonntag ohne Autos eine sehr gute Idee. Ein Grund dafür ist, dass die Luft besser wird und die Kinder auf der Straße spielen können. In Bogotá, wo ich geboren bin, sind jeden Sonntag viele große Straßen für Autos geschlossen. Dann fahren dort Tausende Menschen Rad. Einerseits müssen manche ihre Fahrten anders planen, andererseits ist es nur ein Tag im Monat. Das sollten wir zumindest einmal testen!"
+ },
+ "words": [
+  [
+   "die Umwelt",
+   "noun",
+   "Wir müssen die Umwelt besser schützen.",
+   "",
+   ""
+  ],
+  [
+   "verschmutzen",
+   "verb",
+   "Alte Autos verschmutzen die Luft.",
+   "",
+   "+ Akkusativ; hat verschmutzt"
+  ],
+  [
+   "das Klima",
+   "noun",
+   "Das Klima am Meer ist mild.",
+   "",
+   ""
+  ],
+  [
+   "die Erwärmung",
+   "noun",
+   "Die Erwärmung der Erde macht vielen Menschen Sorgen.",
+   "",
+   ""
+  ],
+  [
+   "die Erde",
+   "noun",
+   "Auf der Erde leben acht Milliarden Menschen.",
+   "",
+   ""
+  ],
+  [
+   "der Abfall",
+   "noun",
+   "Bitte werfen Sie den Abfall nicht auf die Straße!",
+   "die Abfälle",
+   ""
+  ],
+  [
+   "die Abgase",
+   "noun",
+   "An der Kreuzung riecht es nach Abgasen.",
+   "die Abgase",
+   "fast immer Plural"
+  ],
+  [
+   "das Pfand",
+   "noun",
+   "Auf dieser Flasche sind 25 Cent Pfand.",
+   "",
+   ""
+  ],
+  [
+   "der Konsum",
+   "noun",
+   "Der Konsum von Fleisch geht zurück.",
+   "",
+   ""
+  ],
+  [
+   "der Standpunkt",
+   "noun",
+   "Ich verstehe deinen Standpunkt.",
+   "die Standpunkte",
+   ""
+  ],
+  [
+   "das Argument",
+   "noun",
+   "Das ist ein gutes Argument.",
+   "die Argumente",
+   "für / gegen + Akkusativ"
+  ],
+  [
+   "die Begründung",
+   "noun",
+   "Schreiben Sie bitte auch eine kurze Begründung.",
+   "die Begründungen",
+   ""
+  ],
+  [
+   "die Diskussion",
+   "noun",
+   "Nach dem Film gab es eine lange Diskussion.",
+   "die Diskussionen",
+   "über + Akkusativ"
+  ],
+  [
+   "das Forum",
+   "noun",
+   "Im Forum habe ich einen guten Tipp gefunden.",
+   "die Foren",
+   ""
+  ],
+  [
+   "der Kommentar",
+   "noun",
+   "Unter dem Artikel stehen schon hundert Kommentare.",
+   "die Kommentare",
+   ""
+  ],
+  [
+   "(sich) überzeugen",
+   "verb",
+   "Dein Plan hat mich überzeugt.",
+   "",
+   "+ Akkusativ, + von + Dativ; hat überzeugt"
+  ],
+  [
+   "die Überzeugung",
+   "noun",
+   "Das ist meine feste Überzeugung.",
+   "die Überzeugungen",
+   ""
+  ],
+  [
+   "zustimmen",
+   "verb",
+   "Die Chefin hat dem Plan zugestimmt.",
+   "",
+   "+ Dativ; stimmt zu, hat zugestimmt"
+  ],
+  [
+   "die Zustimmung",
+   "noun",
+   "Sie brauchen die Zustimmung des Vermieters.",
+   "die Zustimmungen",
+   ""
+  ],
+  [
+   "widersprechen",
+   "verb",
+   "Warum widersprichst du mir immer?",
+   "",
+   "+ Dativ; widerspricht, widersprach, hat widersprochen"
+  ],
+  [
+   "die Kritik",
+   "noun",
+   "Deine Kritik hat mir geholfen.",
+   "die Kritiken (selten)",
+   "an + Dativ"
+  ],
+  [
+   "kritisieren",
+   "verb",
+   "Der Trainer kritisiert mich zu oft.",
+   "",
+   "+ Akkusativ; hat kritisiert"
+  ],
+  [
+   "akzeptieren",
+   "verb",
+   "Sie hat meine Entschuldigung akzeptiert.",
+   "",
+   "+ Akkusativ; hat akzeptiert"
+  ],
+  [
+   "einerseits",
+   "adverb",
+   "Einerseits ist die Wohnung schön, andererseits liegt sie weit draußen.",
+   "",
+   "fast immer mit andererseits"
+  ],
+  [
+   "andererseits",
+   "adverb",
+   "Ich habe wenig Zeit. Andererseits möchte ich dich gern sehen.",
+   "",
+   ""
+  ],
+  [
+   "der Gegensatz",
+   "noun",
+   "Die Brüder sind ein großer Gegensatz.",
+   "die Gegensätze",
+   "im Gegensatz zu + Dativ"
+  ],
+  [
+   "die Alternative",
+   "noun",
+   "Gibt es eine Alternative zu dieser Operation?",
+   "die Alternativen",
+   "zu + Dativ"
+  ],
+  [
+   "der Einfluss",
+   "noun",
+   "Das Wetter hat Einfluss auf meine Laune.",
+   "die Einflüsse",
+   "auf + Akkusativ"
+  ],
+  [
+   "beeinflussen",
+   "verb",
+   "Lass dich nicht von anderen beeinflussen!",
+   "",
+   "+ Akkusativ; hat beeinflusst"
+  ],
+  [
+   "die Forschung",
+   "noun",
+   "Sie arbeitet in der medizinischen Forschung.",
+   "die Forschungen",
+   ""
+  ],
+  [
+   "handeln",
+   "verb",
+   "Bei einem Unfall muss man schnell handeln.",
+   "",
+   "hat gehandelt"
+  ],
+  [
+   "die Wahrheit",
+   "noun",
+   "Sag mir bitte die Wahrheit!",
+   "die Wahrheiten",
+   ""
+  ],
+  [
+   "vor allem",
+   "phrase",
+   "Ich mag Obst, vor allem Äpfel.",
+   "",
+   ""
+  ],
+  [
+   "zumindest",
+   "adverb",
+   "Ruf zumindest kurz an!",
+   "",
+   ""
+  ],
+  [
+   "überhaupt",
+   "adverb",
+   "Das war überhaupt nicht teuer.",
+   "",
+   "überhaupt nicht / kein"
+  ],
+  [
+   "umgekehrt",
+   "adverb",
+   "Nicht ich habe ihn angerufen, sondern umgekehrt.",
+   "",
+   ""
+  ],
+  [
+   "eher",
+   "adverb",
+   "Er ist eher ruhig.",
+   "",
+   ""
+  ],
+  [
+   "relativ",
+   "adverb",
+   "Die Prüfung war relativ leicht.",
+   "",
+   ""
+  ],
+  [
+   "indem",
+   "expression",
+   "Man lernt Wörter, indem man sie oft benutzt.",
+   "",
+   "Nebensatz: Verb am Ende"
+  ]
+ ],
+ "also": {
+  "27": [
+   "umso"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "zustimmen",
+     "Das sehe ich genauso."
+    ],
+    [
+     "widersprechen",
+     "Nein, so stimmt das nicht."
+    ],
+    [
+     "nachfragen",
+     "Wie meinst du das genau?"
+    ],
+    [
+     "ein Beispiel geben",
+     "Bei uns im Büro war das so: …"
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Meiner Meinung nach wir brauchen mehr Radwege.",
+    "Meiner Meinung nach, dass wir mehr Radwege brauchen.",
+    "Meiner Meinung nach brauchen wir mehr Radwege."
+   ],
+   "Meiner Meinung nach brauchen wir mehr Radwege."
+  ],
+  [
+   "hear",
+   "Ein Verbot? Da bin ich anderer Meinung. So etwas hilft doch niemandem.",
+   [
+    "Er ist dagegen.",
+    "Er ist dafür.",
+    "Er weiß es noch nicht."
+   ],
+   "Er ist dagegen."
+  ],
+  [
+   "gap",
+   "Ich bin ___ Meinung, dass wir jetzt handeln müssen. (die)",
+   "der"
+  ],
+  [
+   "gap",
+   "In diesem Punkt stimme ich ___ zu, Frau Berger. (Sie)",
+   "Ihnen"
+  ],
+  [
+   "gap",
+   "Bist du für oder ___ ein höheres Pfand?",
+   "gegen"
+  ],
+  [
+   "choice",
+   [
+    "Ich finde es traurig, das so viele Bäume krank sind.",
+    "Ich finde es traurig, dass so viele Bäume krank sind.",
+    "Ich finde es traurig, dass so viele Bäume sind krank."
+   ],
+   "Ich finde es traurig, dass so viele Bäume krank sind."
+  ],
+  [
+   "gap",
+   "Das Rad kostet wenig, und man bleibt gesund. Das sind zwei gute ___ . (das Argument)",
+   "Argumente"
+  ],
+  [
+   "gap",
+   "Früher hat die Fabrik den Fluss ___ . (verschmutzen)",
+   "verschmutzt"
+  ],
+  [
+   "hear",
+   "Mit dem Zug fahren ist toll, das finde ich auch. Aber für vier Personen ist mir das einfach zu teuer.",
+   [
+    "Sie stimmt ganz zu.",
+    "Sie stimmt zum Teil zu.",
+    "Sie widerspricht in jedem Punkt."
+   ],
+   "Sie stimmt zum Teil zu."
+  ],
+  [
+   "choice",
+   [
+    "Einerseits ist die Wohnung günstig, andererseits liegt sie weit weg.",
+    "Einerseits die Wohnung ist günstig, andererseits sie liegt weit weg.",
+    "Einerseits ist die Wohnung günstig, andererseits sie weit weg liegt."
+   ],
+   "Einerseits ist die Wohnung günstig, andererseits liegt sie weit weg."
+  ],
+  [
+   "gap",
+   "Einerseits ist Fliegen schnell, ___ schadet es dem Klima.",
+   "andererseits"
+  ],
+  [
+   "gap",
+   "Im Gegensatz ___ meinem Bruder kaufe ich selten neue Kleidung.",
+   "zu"
+  ],
+  [
+   "order",
+   "Ein Vorteil ist, dass man im Zug schlafen kann"
+  ],
+  [
+   "rewrite",
+   "Wie spart man Wasser? Man duscht kürzer. → Man spart Wasser, indem …",
+   "Man spart Wasser, indem man kürzer duscht."
+  ],
+  [
+   "choice",
+   [
+    "Sie lernt Wörter, indem sie schreibt Karten.",
+    "Sie lernt Wörter, indem Karten zu schreiben.",
+    "Sie lernt Wörter, indem sie Karten schreibt."
+   ],
+   "Sie lernt Wörter, indem sie Karten schreibt."
+  ],
+  [
+   "order",
+   "Man hilft der Umwelt, indem man Geräte lange benutzt"
+  ],
+  [
+   "listen",
+   "Das stimmt zwar, aber es ändert nur wenig.",
+   "Das stimmt ___, aber es ändert nur wenig.",
+   "zwar"
+  ],
+  [
+   "gap",
+   "Der Preis hat einen großen ___ auf den Konsum. (beeinflussen)",
+   "Einfluss"
+  ],
+  [
+   "gap",
+   "Ich habe dir nicht ___ , weil du recht hattest. (widersprechen)",
+   "widersprochen"
+  ],
+  [
+   "choice",
+   [
+    "Das kann nur jemand sagen, der nie arbeitet.",
+    "Ich sehe das anders: Viele haben nachts keinen Bus.",
+    "Hör doch auf mit diesem Quatsch!"
+   ],
+   "Ich sehe das anders: Viele haben nachts keinen Bus."
+  ],
+  [
+   "hear",
+   "Unsere Stadt will am Marktplatz alle Parkplätze wegnehmen und dort Bäume pflanzen. Also, das wurde aber auch Zeit!",
+   [
+    "Sie findet den Plan übertrieben.",
+    "Sie findet den Plan zu teuer.",
+    "Sie findet den Plan gut."
+   ],
+   "Sie findet den Plan gut."
+  ],
+  [
+   "rewrite",
+   "Der Zug ist teuer, aber bequem. → Der Zug ist zwar …",
+   "Der Zug ist zwar teuer, aber bequem."
+  ],
+  [
+   "rewrite",
+   "Wir werfen zu viel Essen weg. → Meiner Meinung nach …",
+   "Meiner Meinung nach werfen wir zu viel Essen weg."
+  ],
+  [
+   "gap",
+   "Wir haben gestern lange über das Klima ___ . (die Diskussion)",
+   "diskutiert"
+  ],
+  [
+   "hear",
+   "Ich möchte, dass alle Busse kostenlos sind. – Schön wäre das. Aber wer bezahlt dann die Fahrer? – Die Stadt natürlich. – Die Stadt, das sind wir alle. Nein, billiger ja, kostenlos nein.",
+   [
+    "kostenlose Busse",
+    "billigere Busse",
+    "weniger Busse"
+   ],
+   "billigere Busse"
+  ],
+  [
+   "gap",
+   "Je mehr wir reparieren, ___ weniger müssen wir kaufen.",
+   "desto"
+  ],
+  [
+   "choice",
+   [
+    "Der Abfall muss getrennt werden.",
+    "Der Abfall muss werden getrennt.",
+    "Der Abfall muss getrennt."
+   ],
+   "Der Abfall muss getrennt werden."
+  ],
+  [
+   "gap",
+   "Wegen ___ schlechten Luft fahre ich nicht gern durch die Innenstadt. (die)",
+   "der"
+  ],
+  [
+   "rewrite",
+   "Es regnete stark. Trotzdem fuhr sie mit dem Rad. → Obwohl …",
+   "Obwohl es stark regnete, fuhr sie mit dem Rad."
+  ],
+  [
+   "speak",
+   "Das stimmt zwar, aber ich sehe das ein bisschen anders."
+  ],
+  [
+   "speak",
+   "Meiner Meinung nach sollten wir weniger wegwerfen."
+  ]
+ ]
+}
