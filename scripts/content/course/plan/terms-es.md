@@ -127,3 +127,4 @@ Neutral Latin American Spanish. Give the German term in brackets the first time 
 | Modul, Modellsatz, Antwortbogen, Aufsicht; Folie, Vortrag (exam) | módulo, examen modelo, hoja de respuestas, vigilante; diapositiva, presentación | |
 | Sprachbausteine; Lücke, Wortbank; Überschrift, Anzeige, Abschnitt (exam) | Sprachbausteine (German kept); hueco, banco de palabras; titular, anuncio, párrafo | |
 | Integrationskurs, Orientierungskurs; Wegweiser, Ausweis; Sehr geehrte … | curso de integración, curso de orientación; directorio (letrero), identificación | |
+| Dolmetscher; Regal; „Wenn Sie unsicher sind“; indirekte Ja/Nein-Frage (ob) | intérprete; estante; si tienes dudas; pregunta indirecta de sí o no | traductor; repisa; si no estás seguro; pregunta abierta |
