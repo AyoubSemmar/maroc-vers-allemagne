@@ -2,8 +2,7 @@
 //   node --env-file=.env.local scripts/content/course/plan/api-b1.mjs terms uk,hi
 //   … one    translate uk b1-30          direct call (test)
 //   … submit translate uk,hi 4,5         batch (half price); parts as in B1-PARTS.md, or lesson ids
-//   … submit check uk,hi 4,5
-//   … submit homework uk,hi all          then: submit homeworkcheck uk,hi all
+//   … submit homework uk,hi all
 //   … collect                            fetches every finished batch and writes the files
 //   … cost
 import fs from 'node:fs'
@@ -127,6 +126,8 @@ function apply(mode, loc, id, msg) {
 }
 
 const [cmd, a, b, c] = process.argv.slice(2)
+// owner, 2026-12-29: the API only translates; planning, original lessons and checks run in the normal session
+if (cmd === 'terms' || (['one', 'submit'].includes(cmd) && !['translate', 'homework'].includes(a))) { console.log('not allowed: the API is only for translation'); process.exit(1) }
 const reserved = () => ledger.batches.filter((x) => !x.done).reduce((s, x) => s + x.guess, 0)
 const room = (need) => { if (ledger.spent + reserved() + need > LIMIT) { console.log(`STOP: limit. spent ${ledger.spent.toFixed(2)}, reserved ${reserved().toFixed(2)}, this ${need.toFixed(2)}`); process.exit(1) } }
 
