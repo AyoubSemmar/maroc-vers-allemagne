@@ -40,6 +40,13 @@ Give the German term in brackets the first time a lesson uses it. After that one
 | ankreuzen | يضع علامة × | علامة صليب |
 | boss (Chef) | المدير، المديرة | الرئيس |
 | language school | مدرسة اللغات | معهد اللغات، مدرسة اللغة |
+| end of the sentence | آخر الجملة (النهاية is only the ending of a word) | إلى النهاية، في النهاية |
+| closing of a message | الخاتمة | النهاية |
+| mein, dein, Ihr in a gloss | لي، لك، لك (بصيغة الاحترام) | ملكي، ملكك، الخاص بحضرتك |
+| make a question | يكوّن سؤالاً، كوّن سؤالاً | يصنع سؤالاً، اصنع سؤالاً |
+| points in the exam | نقاط | درجات |
+| listening exam, "by listening" | امتحان الاستماع، بالاستماع | السمع |
+| infinitive in a gloss | يرى، يدفع (present, third person) | رأى، دفع |
 
 ## Meaning traps
 
@@ -48,6 +55,15 @@ Give the German term in brackets the first time a lesson uses it. After that one
 - "leave out" = تحذف, not تترك.
 - noch = ما زال; noch ein = آخر، إضافي.
 - "say it aloud" = بصوت عالٍ.
+- schon = بالفعل. leider = للأسف.
+- zu wenig / zu wenige = لا يكفي، أقل من اللازم. Never «قليل جداً» (= very little). "not formal enough" = غير رسمية أكثر من اللازم.
+- "only" with a not-phrase: say مخصص فقط لـ …; «لا … فقط» is read as "not only".
+- "only makes the vowel long" = كل ما يفعله هو أنه يطيل …
+- der Wein = النبيذ. die Tasche = الحقيبة. das Gleis = السكة, der Bahnsteig = الرصيف. fällt aus = أُلغي.
+- Ich habe Zeit / bin frei = عندي وقت, not فارغ. Seien Sie leise = كن هادئاً, not اسكت.
+- Guten Tag = مرحباً, not مساء الخير.
+- die Klasse (school) = الصف.
+- After لأن a noun or pronoun must follow, so do not claim that Arabic keeps the word order. Compare only the place of the verb.
 
 ## Writing
 
@@ -61,4 +77,6 @@ Give the German term in brackets the first time a lesson uses it. After that one
 - Verbs on word cards: present tense, third person: يكتب. Nouns without ال.
 - Goals begin with أن ("بعد هذا الدرس ستستطيع" stands above them).
 - Small numbers of things in running text are written as words with the right gender: ثلاث كلمات، خمسة فراغات. Times, prices and data keep digits.
-- Address: masculine singular.
+- Address: masculine singular. Never حضرتك for Sie: use أنت and add (بصيغة الاحترام) when the difference matters.
+- An addressed name always takes يا: مرحباً يا Amina! صباح الخير يا سيدة Berger!
+- When masculine and feminine "you" are compared, write the vowel: «أنتَ» و«أنتِ».
