@@ -81,3 +81,10 @@ Urdu vocabulary, not Hindi in Arabic letters. Give the German term in brackets t
 | relative clause (Relativsatz), Krimi | موصولہ جملہ (Relativsatz)، کرائم کہانی / فلم | |
 | Praxis, Rezept, Krankmeldung, Überweisung | کلینک، (ڈاکٹر کا) نسخہ، بیماری کا سرٹیفکیٹ، ریفرل (ماہر ڈاکٹر کے نام پرچی) | |
 | Kita, Elternabend, Sprechstunde, Schulpflicht | Kita (ڈے کیئر)، والدین کی میٹنگ، استاد سے ملاقات کے اوقات، لازمی تعلیم | |
+| fixed preposition, Verein, Probetraining, Mitgliedsbeitrag, Ehrenamt | مقررہ حرفِ جار، کلب (Verein)، آزمائشی ٹریننگ، رکنیت کی فیس، رضاکارانہ کام | |
+| Friseur | ہیئر ڈریسر | only حجام (a men's barber) |
+| gestern in tasks and titles | گزرے ہوئے کل | only کل (also “tomorrow”) |
+| absagen (Termin) | منسوخ کرنا | منع کرنا (= verbieten) |
+| Backofen; Apotheke; Keller | اوون؛ دوا خانہ؛ تہ خانہ | تندور؛ میڈیکل اسٹور؛ تہہ خانہ |
+| wahrscheinlich | غالباً | شاید (= vielleicht) |
+| second meaning on a word card | دوسرا مطلب: … | “… بھی” |
