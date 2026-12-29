@@ -77,3 +77,6 @@ Give the German term in brackets the first time a lesson uses it: l'accusatif (A
 - B1 (b1-01): Konjunktiv II = le subjonctif II (Konjunktiv II at first use); real / not real condition = condition réelle / pas réelle.
 - B1 (b1-02): Passiv = le passif (Passiv); Aktiv = l'actif; Vorgang / Zustand = l'action / le résultat; werden as helper = l'auxiliaire werden.
 - B1 (b1-27): compound noun = le mot composé (first part / last part = première / dernière partie).
+- B1 (b1-07): Konjunktiv I = le subjonctif I (Konjunktiv I); weitergeben, was andere sagen = rapporter les paroles; Grafik = le graphique, Tabelle = le tableau, Gerücht = la rumeur, Umfrage = le sondage.
+- B1 (b1-36): Bund = le Bund / l'État fédéral, Land = le Land, Gemeinde = la commune, Stadtrat = le conseil municipal, Grundgesetz = la Loi fondamentale, Einbürgerung = la naturalisation, Niederlassungserlaubnis = le titre de séjour permanent, Staatsbürgerschaft = la nationalité.
+- B1 (b1-37..39): Modul = le module, Modellsatz = l'examen modèle, Sprachbausteine = les éléments de langue (Sprachbausteine), Antwortbogen = la feuille de réponses, Folie = la diapositive, Integrationskurs = le cours d'intégration, Orientierungskurs = le cours d'orientation.
