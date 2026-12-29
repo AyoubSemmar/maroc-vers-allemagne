@@ -58,3 +58,14 @@ Added with A2: der Fall (case) = kasus; Wechselpräpositionen = kata depan dua k
 Also used in A2: indirekte Frage = pertanyaan tidak langsung (indirect question); Hauptverb = kata kerja utama; Bedingung = syarat; Aufforderung = permintaan / perintah; Anrede, Gruß = salam pembuka, salam penutup; Krankmeldung = surat keterangan sakit; Meldebescheinigung = surat keterangan pendaftaran alamat; Aufenthaltstitel = izin tinggal.
 
 Added with a2-19: Genitiv = genitif; Fundbüro = kantor barang temuan; Fundsachen = barang temuan; Besitzer = pemilik; meiner / meins (without the noun) = punya saya; WG = rumah bersama; Flohmarkt = pasar barang bekas; Anzeige = iklan.
+Added with a2-17: Ziel = tujuan, Grund = alasan; um … zu = untuk; damit = supaya; Link = tautan; Datei = berkas; herunterladen / hochladen = mengunduh / mengunggah; Akku = baterai; Amt = kantor pemerintah.
+Added with a2-18: Relativsatz = anak kalimat relatif (yang); Krimi = cerita / film kriminal; Serie = serial; Schauspieler = aktor; Gerät = alat.
+
+Fixed after the check of A2 (first 15 lessons):
+- Umlaut = umlaut: tanpa umlaut, umlautnya hilang. "dua titik" only once as an explanation; never titik alone (= full stop).
+- der Azubi = peserta pendidikan kejuruan, die Ausbildung = pendidikan kejuruan. Wrong: peserta magang (magang = Praktikum).
+- Kaltmiete = sewa pokok, Warmmiete = sewa total, Einbauküche = kitchen set. Wrong: sewa dingin, sewa hangat, dapur tanam.
+- the beginning of a sentence (Ich glaube, Können Sie mir sagen) = kalimat pembuka. Wrong: awalan (= prefix).
+- "short person / short thing" (ihm, es) = kata pendek untuk orang / benda. Wrong: orang pendek.
+- sentence frame = kerangka; expected (trotzdem) = diduga, not diharapkan; tut mir leid = maaf / saya turut prihatin.
+- Example sentences and word cards also follow the German: Sie = Anda, du = kamu with aku, ihr = kalian.
