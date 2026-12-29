@@ -1,0 +1,1306 @@
+{
+ "id": "b1-36",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Politik, Gesellschaft, Einbürgerung",
+ "dialogue": {
+  "titleDe": "Eine Frage in der Pause",
+  "lines": [
+   [
+    "Diego",
+    "Was liest du da, Nadja? Ein Kochbuch?"
+   ],
+   [
+    "Nadja",
+    "Nein, Fragen für den Test „Leben in Deutschland“. Ich möchte mich einbürgern lassen."
+   ],
+   [
+    "Diego",
+    "Wirklich? Wie lange muss man dafür hier leben?"
+   ],
+   [
+    "Nadja",
+    "Normalerweise fünf Jahre. Ich bin schon seit sechs Jahren hier, und die Sprachprüfung habe ich auch."
+   ],
+   [
+    "Diego",
+    "Musst du dann deinen alten Pass abgeben?"
+   ],
+   [
+    "Nadja",
+    "Nach deutschem Recht nicht mehr. Aber ich muss noch klären, ob mein Land das auch erlaubt."
+   ],
+   [
+    "Diego",
+    "Und warum machst du das? Du hast doch eine Niederlassungserlaubnis."
+   ],
+   [
+    "Nadja",
+    "Weil ich wählen möchte. Ich zahle hier Steuern, also will ich auch mitentscheiden."
+   ],
+   [
+    "Diego",
+    "Das verstehe ich. Los, frag mich mal etwas!"
+   ],
+   [
+    "Nadja",
+    "Gut. Von wem wird der Bundeskanzler gewählt: vom Volk oder vom Bundestag?"
+   ],
+   [
+    "Diego",
+    "Vom Volk natürlich!"
+   ],
+   [
+    "Nadja",
+    "Leider nein. Komm, wir üben beim Abwaschen weiter."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Sie möchte wählen dürfen.",
+     "Ihre Niederlassungserlaubnis ist bald ungültig.",
+     "Sie möchte weniger Steuern zahlen."
+    ],
+    "answer": "Sie möchte wählen dürfen."
+   },
+   {
+    "options": [
+     "ob sie schon lange genug hier lebt",
+     "ob sie eine Sprachprüfung machen muss",
+     "ob ihr Land zwei Pässe erlaubt"
+    ],
+    "answer": "ob ihr Land zwei Pässe erlaubt"
+   },
+   {
+    "options": [
+     "Der Bundestag wählt den Kanzler.",
+     "Das Volk wählt den Kanzler direkt.",
+     "Der alte Kanzler wählt den neuen."
+    ],
+    "answer": "Der Bundestag wählt den Kanzler."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "der Bund",
+      "Außenpolitik, Pässe, Autobahnen"
+     ],
+     [
+      "das Bundesland",
+      "Schulen, Hochschulen, Polizei"
+     ],
+     [
+      "die Gemeinde",
+      "Kitas, Müllabfuhr, Spielplätze, Straßen im Ort"
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Deutschland besteht aus 16 Bundesländern.",
+    "Jedes Bundesland hat seine eigene Regierung.",
+    "Die neue Kita wird von der Gemeinde geplant.",
+    "Unsere Bürgermeisterin wurde direkt von den Bürgern gewählt."
+   ],
+   "checks": [
+    {
+     "show": "Auf dem Spielplatz in Ihrer Straße ist eine Bank kaputt.",
+     "options": [
+      "der Gemeinde",
+      "dem Bundestag",
+      "dem Bundesland"
+     ],
+     "answer": "der Gemeinde"
+    },
+    {
+     "say": "Nach dem Umzug von Köln nach München hatte meine Tochter plötzlich andere Ferien und andere Schulbücher.",
+     "options": [
+      "Jede Familie entscheidet selbst.",
+      "Schule ist Sache des Bundes.",
+      "Schule ist Sache der Länder."
+     ],
+     "answer": "Schule ist Sache der Länder."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "die Bürger",
+      "wählen den Bundestag."
+     ],
+     [
+      "der Bundestag",
+      "wählt den Bundeskanzler und beschließt Gesetze."
+     ],
+     [
+      "der Bundeskanzler",
+      "leitet die Regierung."
+     ],
+     [
+      "die Bundesversammlung",
+      "wählt den Bundespräsidenten."
+     ],
+     [
+      "die Richter",
+      "sprechen Urteile, nur nach dem Gesetz."
+     ]
+    ],
+    "say": [
+     "Die Bürger wählen den Bundestag.",
+     "Der Bundestag wählt den Bundeskanzler und beschließt Gesetze.",
+     "Der Bundeskanzler leitet die Regierung.",
+     "Die Bundesversammlung wählt den Bundespräsidenten.",
+     "Die Richter sprechen Urteile, nur nach dem Gesetz."
+    ]
+   },
+   "examples": [
+    "Der Bundeskanzler wird nicht direkt vom Volk gewählt.",
+    "Die Mitglieder des Bundestages kommen aus verschiedenen Parteien.",
+    "Der Minister, von dem alle reden, will eine Reform."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Der Bundestag wird vom Bundespräsidenten gewählt.",
+      "Die Regierung wird vom Bundeskanzler geleitet.",
+      "Die Richter werden vom Bundeskanzler kontrolliert."
+     ],
+     "answer": "Die Regierung wird vom Bundeskanzler geleitet."
+    },
+    {
+     "show": "Das ist die Politikerin, ___ ich bei der letzten Wahl meine Stimme gegeben habe.",
+     "options": [
+      "die",
+      "der",
+      "deren"
+     ],
+     "answer": "der"
+    },
+    {
+     "say": "Die Regierung hat heute über eine Reform des Mietgesetzes gesprochen.",
+     "options": [
+      "Ein Gesetz soll geändert werden.",
+      "Bald wird ein neues Parlament gewählt.",
+      "Ein Gericht hat ein Urteil gesprochen."
+     ],
+     "answer": "Ein Gesetz soll geändert werden."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "die Menschenwürde",
+      "Der Staat muss jeden Menschen achten und schützen."
+     ],
+     [
+      "die Gleichberechtigung",
+      "Männer und Frauen haben die gleichen Rechte."
+     ],
+     [
+      "die Meinungsfreiheit",
+      "Jeder darf sagen und schreiben, was er denkt."
+     ],
+     [
+      "die Religionsfreiheit",
+      "Man darf an einen Gott glauben oder an keinen."
+     ],
+     [
+      "die Schulpflicht",
+      "Alle Kinder müssen eine Schule besuchen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Niemand darf wegen seiner Religion schlechter behandelt werden.",
+    "Im Internet gelten dieselben Gesetze wie auf der Straße.",
+    "Jeder Mensch hat das Recht auf ein gerechtes Urteil."
+   ],
+   "checks": [
+    {
+     "show": "„Dieses neue Gesetz ist ein großer Fehler.“",
+     "options": [
+      "Ja, das ist seine Meinung.",
+      "Nein, das ist verboten.",
+      "Ja, aber nur, wenn er Deutscher ist."
+     ],
+     "answer": "Ja, das ist seine Meinung."
+    },
+    {
+     "show": "Ein Chef sagt: „Frauen stelle ich bei uns im Büro nicht ein.“",
+     "options": [
+      "Das darf er, es ist seine Firma.",
+      "Das darf er sagen, aber nicht schreiben.",
+      "Das ist verboten, Frauen sind gleichberechtigt."
+     ],
+     "answer": "Das ist verboten, Frauen sind gleichberechtigt."
+    },
+    {
+     "show": "Kinder ___ in Deutschland zur Schule gehen.",
+     "options": [
+      "müssen",
+      "dürfen",
+      "wollen"
+     ],
+     "answer": "müssen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Bundestagswahl",
+      "Deutsche ab 18 Jahren"
+     ],
+     [
+      "Wahl im Ort",
+      "Deutsche und Bürger aus anderen EU-Ländern"
+     ],
+     [
+      "Wahl zum Integrationsrat",
+      "vor allem Menschen mit ausländischem Pass"
+     ],
+     [
+      "Elternbeirat",
+      "alle Eltern"
+     ],
+     [
+      "Vereine und Gewerkschaften",
+      "alle, die mitmachen möchten"
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Heute wird im Rathaus über den neuen Radweg abgestimmt.",
+    "Seit ich im Elternbeirat bin, verstehe ich die Schule viel besser.",
+    "Hunderte Menschen protestierten friedlich gegen die Schließung der Klinik."
+   ],
+   "checks": [
+    {
+     "show": "Leila kommt aus dem Iran und hat keinen deutschen Pass.",
+     "options": [
+      "bei der Bundestagswahl",
+      "bei der Wahl zum Stadtrat",
+      "bei der Wahl zum Integrationsrat"
+     ],
+     "answer": "bei der Wahl zum Integrationsrat"
+    },
+    {
+     "show": "Der Verein hat gestern ___ den neuen Namen abgestimmt.",
+     "options": [
+      "an",
+      "über",
+      "von"
+     ],
+     "answer": "über"
+    },
+    {
+     "say": "Am Sonntag ist Bundestagswahl, aber ich habe keine Lust.",
+     "options": [
+      "Er muss trotzdem hingehen.",
+      "Er bekommt dann eine Strafe.",
+      "Er darf auch zu Hause bleiben."
+     ],
+     "answer": "Er darf auch zu Hause bleiben."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Wie meinen Sie das?"
+     ],
+     [
+      "",
+      "So möchte ich nicht angesprochen werden."
+     ],
+     [
+      "",
+      "Sie haben das gehört. Darf ich Ihren Namen aufschreiben?"
+     ],
+     [
+      "",
+      "Ich bin wegen meiner Herkunft abgelehnt worden und brauche einen Rat."
+     ],
+     [
+      "",
+      "Brauchen Sie Hilfe? Ich bleibe bei Ihnen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Sie hat aufgeschrieben, wer dabei war und was gesagt wurde.",
+    "Der Mann wurde beleidigt, und niemand hat ihm geholfen.",
+    "Er hat gegen die Firma geklagt und den Prozess gewonnen.",
+    "Eine Sozialarbeiterin hat uns bei dem Brief geholfen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Wie meinen Sie das genau?",
+      "Sie haben mich nicht richtig verstanden.",
+      "Von solchen Leuten wie Ihnen kenne ich das."
+     ],
+     "answer": "Wie meinen Sie das genau?"
+    },
+    {
+     "say": "Die Firma hat mich wegen meines ausländischen Namens abgelehnt. Das war vor einem halben Jahr, und bisher habe ich nichts gemacht.",
+     "options": [
+      "Es gibt keinen Zeugen.",
+      "Es kann für einen Anspruch zu spät sein.",
+      "Eine Beratung kostet dann viel mehr."
+     ],
+     "answer": "Es kann für einen Anspruch zu spät sein."
+    },
+    {
+     "show": "In diesem Büro kann man sich kostenlos ___ .",
+     "options": [
+      "beraten",
+      "beraten lassen",
+      "beraten werden lassen"
+     ],
+     "answer": "beraten lassen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Zeit",
+      "Man lebt normalerweise seit fünf Jahren legal in Deutschland."
+     ],
+     [
+      "Geld",
+      "Man kann in der Regel selbst für sich und die Familie sorgen."
+     ],
+     [
+      "Sprache",
+      "Man hat eine Deutschprüfung auf dem Niveau B1 bestanden."
+     ],
+     [
+      "Wissen",
+      "Man hat den Test „Leben in Deutschland“ geschafft."
+     ],
+     [
+      "Strafen",
+      "Man ist nicht wegen einer Straftat verurteilt worden."
+     ],
+     [
+      "Grundgesetz",
+      "Man bekennt sich zum Grundgesetz."
+     ],
+     [
+      "Papiere",
+      "Man kann beweisen, wer man ist."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Wer eingebürgert werden will, muss einen Antrag stellen.",
+    "Sie ist seit März Deutsche und hat auch noch ihren alten Pass.",
+    "Er lässt sich einbürgern, weil er wählen möchte."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Er lebt erst seit vier Jahren hier.",
+      "Seine Sprachprüfung hat nur das Niveau B1.",
+      "Er will seinen alten Pass behalten."
+     ],
+     "answer": "Er lebt erst seit vier Jahren hier."
+    },
+    {
+     "options": [
+      "Ich möchte mich einbürgern.",
+      "Ich möchte mich eingebürgert werden.",
+      "Ich möchte mich einbürgern lassen."
+     ],
+     "answer": "Ich möchte mich einbürgern lassen."
+    },
+    {
+     "say": "Endlich ist meine Niederlassungserlaubnis da! Ich bin so froh, dass ich nicht jedes zweite Jahr zum Amt muss.",
+     "options": [
+      "Sie hat jetzt zwei Pässe.",
+      "Sie muss ihre Erlaubnis nicht mehr verlängern.",
+      "Sie darf jetzt den Bundestag wählen."
+     ],
+     "answer": "Sie muss ihre Erlaubnis nicht mehr verlängern."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Fragen",
+      "33"
+     ],
+     [
+      "Antworten pro Frage",
+      "4, eine ist richtig"
+     ],
+     [
+      "Zeit",
+      "60 Minuten"
+     ],
+     [
+      "bestanden für die Einbürgerung",
+      "ab 17 richtigen Antworten"
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Welche Antwort passt nicht in eine Demokratie?",
+    "Für die Einbürgerung braucht man 17 richtige Antworten.",
+    "Drei Fragen handeln von dem Bundesland, in dem man wohnt."
+   ],
+   "checks": [
+    {
+     "say": "Rosa hatte 18 Antworten richtig und 15 falsch.",
+     "options": [
+      "Sie hat bestanden.",
+      "Sie muss den Test wiederholen.",
+      "Ihr fehlt noch ein Punkt."
+     ],
+     "answer": "Sie hat bestanden."
+    },
+    {
+     "show": "Was gehört nicht zu einer Demokratie?",
+     "options": [
+      "Alle dürfen ihre Meinung sagen.",
+      "Nur eine Partei ist erlaubt.",
+      "Das Volk wählt ein Parlament."
+     ],
+     "answer": "Nur eine Partei ist erlaubt."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Mitreden, auch ohne deutschen Pass",
+   "de": "In unserer Stadt leben Menschen aus mehr als hundert Ländern. Viele von ihnen zahlen hier Steuern, und ihre Kinder gehen hier zur Schule. Bei der Wahl des Stadtrats dürfen sie aber nicht mitmachen, wenn sie keinen Pass eines EU-Landes haben. Damit trotzdem alle gehört werden, gibt es den Integrationsrat. Seine Mitglieder werden alle fünf Jahre gewählt. Sie beraten die Politiker, wenn es zum Beispiel um Sprachkurse, Wohnungen oder Feste im Stadtteil geht. Entscheiden kann der Integrationsrat allerdings nicht: Das letzte Wort hat der Stadtrat.\nBald wird neu gewählt. Dafür suchen wir Frauen und Männer, die sich für ihre Nachbarschaft einsetzen wollen. Politische Erfahrung ist nicht nötig, und auch perfektes Deutsch wird nicht erwartet. Wichtig ist, dass Sie zuhören können und ungefähr zwei Abende im Monat Zeit haben.\nMöchten Sie mehr wissen? Dann kommen Sie am 12. Mai um 18 Uhr ins Rathaus, Raum 104. Dort erzählt Frau Moreno, die seit vier Jahren dabei ist, von ihrer Arbeit. Eine Anmeldung brauchen Sie nicht, und Kinder dürfen mitgebracht werden.",
+   "checks": [
+    {
+     "options": [
+      "Die Stadt sucht Leute, die mitarbeiten.",
+      "Die Stadt lädt zu einem Sprachkurs ein.",
+      "Die Stadt gibt Ausländern ein neues Wahlrecht."
+     ],
+     "answer": "Die Stadt sucht Leute, die mitarbeiten."
+    },
+    {
+     "options": [
+      "Er entscheidet über neue Wohnungen.",
+      "Er berät nur Menschen, die Probleme haben.",
+      "Er sagt seine Meinung, aber andere entscheiden."
+     ],
+     "answer": "Er sagt seine Meinung, aber andere entscheiden."
+    },
+    {
+     "options": [
+      "Man muss schon politisch aktiv gewesen sein.",
+      "Man darf beim Sprechen Fehler machen.",
+      "Man muss sich für den 12. Mai anmelden."
+     ],
+     "answer": "Man darf beim Sprechen Fehler machen."
+    }
+   ]
+  },
+  {
+   "kind": "chat",
+   "titleDe": "Sitzungen des Stadtrats live im Internet?",
+   "de": "Birgit, 58: Ich arbeite abends und würde gern wissen, warum unser Schwimmbad geschlossen wird. In der Zeitung standen dazu nur drei Sätze. Wenn ich mir die Sitzung am Wochenende ansehen könnte, müsste ich andere nicht danach fragen.\n\nTarek, 31: Die meisten Stadträte machen das neben ihrem Beruf. Vor einer Kamera spricht man anders, und jeder kleine Fehler bleibt für immer im Netz. Die Sitzungen sind doch öffentlich. Wer sich dafür interessiert, kann einfach hingehen.\n\nOlga, 45: Früher habe ich gedacht: Wozu denn das? Dann saß ich selbst ein halbes Jahr im Rollstuhl und konnte zu keiner Versammlung gehen. Was alle betrifft, sollte man auch vom Sofa aus ansehen können.\n\nStefan, 39: Kameras, Technik, Personal: Das kostet jedes Jahr eine große Summe, und am Ende sehen vielleicht zwanzig Leute zu. Mit diesem Geld könnte die Bibliothek auch samstags öffnen.",
+   "checks": [
+    {
+     "show": "Birgit",
+     "options": [
+      "ja",
+      "nein"
+     ],
+     "answer": "ja"
+    },
+    {
+     "show": "Tarek",
+     "options": [
+      "ja",
+      "nein"
+     ],
+     "answer": "nein"
+    },
+    {
+     "show": "Olga",
+     "options": [
+      "ja",
+      "nein"
+     ],
+     "answer": "ja"
+    },
+    {
+     "show": "Stefan",
+     "options": [
+      "ja",
+      "nein"
+     ],
+     "answer": "nein"
+    }
+   ]
+  },
+  {
+   "kind": "form",
+   "titleDe": "Leben in Deutschland: sechs Übungsfragen",
+   "de": "Zu jeder Frage gibt es vier Antworten. Genau eine ist richtig. Lesen Sie jede Frage bis zum Ende und achten Sie auf kleine Wörter wie „nicht“, „kein“ und „nur“. Im echten Test haben Sie für 33 Fragen eine Stunde Zeit, also knapp zwei Minuten pro Frage.",
+   "checks": [
+    {
+     "show": "Eine Zeitung schreibt einen kritischen Artikel über einen Minister.",
+     "options": [
+      "Der Minister muss den Artikel vorher lesen.",
+      "Die Zeitung braucht dafür eine Erlaubnis.",
+      "Das ist erlaubt, denn die Presse ist frei.",
+      "Nur ausländische Zeitungen dürfen das."
+     ],
+     "answer": "Das ist erlaubt, denn die Presse ist frei."
+    },
+    {
+     "show": "Wer beschließt Gesetze, die in ganz Deutschland gelten?",
+     "options": [
+      "die Gerichte",
+      "der Bundestag",
+      "die Bürgermeister",
+      "die Polizei"
+     ],
+     "answer": "der Bundestag"
+    },
+    {
+     "show": "Zwei Erwachsene möchten heiraten, aber ihre Eltern sind dagegen.",
+     "options": [
+      "Die beiden entscheiden selbst.",
+      "Der Vater der Frau entscheidet.",
+      "Ein Richter entscheidet.",
+      "Die Familien stimmen ab."
+     ],
+     "answer": "Die beiden entscheiden selbst."
+    },
+    {
+     "show": "Seit wann gibt es das Grundgesetz?",
+     "options": [
+      "seit 1871",
+      "seit 1919",
+      "seit 1990",
+      "seit 1949"
+     ],
+     "answer": "seit 1949"
+    },
+    {
+     "show": "Wahlen in Deutschland sind geheim. Was bedeutet das?",
+     "options": [
+      "Niemand erfährt, wann gewählt wird.",
+      "Niemand darf sehen, was ich wähle.",
+      "Das Ergebnis wird nicht veröffentlicht.",
+      "Man darf nicht über Politik sprechen."
+     ],
+     "answer": "Niemand darf sehen, was ich wähle."
+    },
+    {
+     "show": "Eltern möchten ihr siebenjähriges Kind nicht zur Schule schicken, sondern zu Hause unterrichten.",
+     "options": [
+      "Das dürfen die Eltern allein entscheiden.",
+      "Das geht, wenn das Kind schon lesen kann.",
+      "Das geht, wenn es den Nachbarn nicht stört.",
+      "Das ist normalerweise nicht erlaubt."
+     ],
+     "answer": "Das ist normalerweise nicht erlaubt."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich darf nicht wählen, weil ich bin kein Deutscher.",
+   "Ich darf nicht wählen, weil ich kein Deutscher bin."
+  ],
+  [
+   "Meine Schwester ist seit März Deutsch.",
+   "Meine Schwester ist seit März Deutsche."
+  ],
+  [
+   "Wir haben an den Vorschlag abgestimmt.",
+   "Wir haben über den Vorschlag abgestimmt."
+  ],
+  [
+   "Er hat sich letztes Jahr eingebürgert.",
+   "Er hat sich letztes Jahr einbürgern lassen."
+  ],
+  [
+   "Ich interessiere mich für die deutsche Politiker.",
+   "Ich interessiere mich für die deutsche Politik."
+  ],
+  [
+   "Alle Menschen sollen mit Respekt behandelt.",
+   "Alle Menschen sollen mit Respekt behandelt werden."
+  ],
+  [
+   "Ich habe das Recht zu eine Beratung.",
+   "Ich habe das Recht auf eine Beratung."
+  ]
+ ],
+ "cloze": {
+  "text": "Liebe Ines,\nstell dir vor: Seit gestern bin ich Deutsche! Ich {0} zusammen mit zwanzig anderen Menschen im Rathaus eingebürgert. Der Bürgermeister hat eine kurze Rede gehalten. Danach mussten wir laut einen Satz vorlesen, in {1} es um das Grundgesetz geht. Ich war so nervös!\nFast ein Jahr lang habe ich {2} gewartet, dass endlich der Brief vom Amt kommt. {3} der langen Wartezeit bin ich jetzt einfach nur froh. Meinen alten Pass durfte ich {4} . Bei der nächsten Bundestagswahl kann ich endlich mitmachen. Ich weiß allerdings noch nicht, {5} Partei ich meine Stimme gebe.\nAm Samstag feiere ich mit den Kollegen, {6} mir beim Lernen geholfen haben. Kommst du auch?\nLiebe Grüße\nDana",
+  "gaps": [
+   [
+    [
+     "habe",
+     "wurde",
+     "hat"
+    ],
+    "wurde"
+   ],
+   [
+    [
+     "der",
+     "den",
+     "dem"
+    ],
+    "dem"
+   ],
+   [
+    [
+     "darauf",
+     "dafür",
+     "daran"
+    ],
+    "darauf"
+   ],
+   [
+    [
+     "Obwohl",
+     "Trotzdem",
+     "Trotz"
+    ],
+    "Trotz"
+   ],
+   [
+    [
+     "zu behalten",
+     "behalten",
+     "behalte"
+    ],
+    "behalten"
+   ],
+   [
+    [
+     "welche",
+     "welcher",
+     "welchen"
+    ],
+    "welcher"
+   ],
+   [
+    [
+     "denen",
+     "den",
+     "die"
+    ],
+    "die"
+   ]
+  ]
+ },
+ "produce": {
+  "starts": [
+   [
+    "Eine Kollegin fragt: „Darfst du hier eigentlich wählen?“",
+    "Den Bundestag darf ich nicht wählen, weil ich keinen deutschen Pass habe. Aber im Elternbeirat unserer Schule kann ich mitmachen."
+   ],
+   [
+    "Ein Freund fragt: „Was brauche ich für die Einbürgerung?“ Nennen Sie drei Dinge.",
+    "Normalerweise musst du seit fünf Jahren hier leben. Du brauchst eine Sprachprüfung auf dem Niveau B1, und du musst den Test „Leben in Deutschland“ bestehen."
+   ],
+   [
+    "In der Bahn wird eine Frau beleidigt. Was sagen Sie zu ihr?",
+    "Geht es Ihnen gut? Ich habe alles gehört. Wenn Sie möchten, bleibe ich bei Ihnen und sage als Zeuge, was passiert ist."
+   ],
+   [
+    "In unserer Gemeinde sollte …",
+    "In unserer Gemeinde sollte öffentlich darüber abgestimmt werden, was mit dem alten Bahnhof passiert."
+   ]
+  ],
+  "min": 70,
+  "max": 100,
+  "model": "Ich finde, dieses Thema ist wichtig, denn in unserem Haus wohnen Familien aus sieben Ländern. Meiner Meinung nach hilft es am meisten, wenn man etwas zusammen macht. Im letzten Sommer haben wir zum Beispiel den Hof aufgeräumt und Blumen gepflanzt. Seitdem grüßen sich alle, und viele Vorurteile sind verschwunden. Natürlich muss man auch die Sprache lernen, sonst gibt es schnell Missverständnisse. Andererseits brauchen neue Nachbarn Zeit und Geduld. Die Gemeinde sollte deshalb Räume anbieten, in denen sich Menschen ohne viel Geld treffen können."
+ },
+ "words": [
+  [
+   "der Staat",
+   "noun",
+   "Der Staat bezahlt die Schulen mit unseren Steuern.",
+   "die Staaten",
+   ""
+  ],
+  [
+   "der Bürger",
+   "noun",
+   "Die Bürger wurden zu einer Versammlung eingeladen.",
+   "die Bürger",
+   ""
+  ],
+  [
+   "die Bevölkerung",
+   "noun",
+   "Die Bevölkerung der Stadt wächst jedes Jahr.",
+   "",
+   ""
+  ],
+  [
+   "die Regierung",
+   "noun",
+   "Die Regierung hat den Plan geändert.",
+   "die Regierungen",
+   ""
+  ],
+  [
+   "der Bundeskanzler",
+   "noun",
+   "Der Bundeskanzler ist heute in Paris.",
+   "die Bundeskanzler",
+   ""
+  ],
+  [
+   "der Bundespräsident",
+   "noun",
+   "Der Bundespräsident hält an Weihnachten eine Rede.",
+   "die Bundespräsidenten",
+   "den/dem Bundespräsidenten"
+  ],
+  [
+   "der Bundestag",
+   "noun",
+   "Der Bundestag sitzt in Berlin.",
+   "",
+   ""
+  ],
+  [
+   "das Parlament",
+   "noun",
+   "Das Parlament hat bis in die Nacht diskutiert.",
+   "die Parlamente",
+   ""
+  ],
+  [
+   "der Minister",
+   "noun",
+   "Die Ministerin hat auf alle Fragen geantwortet.",
+   "die Minister",
+   ""
+  ],
+  [
+   "die Partei",
+   "noun",
+   "Mein Nachbar ist Mitglied einer Partei.",
+   "die Parteien",
+   ""
+  ],
+  [
+   "die Wahl",
+   "noun",
+   "Vor der Wahl hängen überall Plakate.",
+   "die Wahlen",
+   ""
+  ],
+  [
+   "abstimmen",
+   "verb",
+   "Lasst uns abstimmen: Pizza oder Suppe?",
+   "",
+   "über + Akkusativ; hat abgestimmt"
+  ],
+  [
+   "die Politik",
+   "noun",
+   "Beim Essen reden wir nie über Politik.",
+   "",
+   ""
+  ],
+  [
+   "der Politiker",
+   "noun",
+   "Der Politiker hat lange mit den Pflegekräften gesprochen.",
+   "die Politiker",
+   ""
+  ],
+  [
+   "das Gesetz",
+   "noun",
+   "Das neue Gesetz gilt ab Januar.",
+   "die Gesetze",
+   ""
+  ],
+  [
+   "das Recht",
+   "noun",
+   "Sie haben das Recht auf eine Pause.",
+   "die Rechte",
+   "auf + Akkusativ"
+  ],
+  [
+   "gerecht",
+   "adjective",
+   "Ich finde es nicht gerecht, dass er weniger verdient.",
+   "",
+   ""
+  ],
+  [
+   "der Richter",
+   "noun",
+   "Der Richter hat beide Seiten gehört.",
+   "die Richter",
+   ""
+  ],
+  [
+   "das Urteil",
+   "noun",
+   "Das Urteil kommt erst nächste Woche.",
+   "die Urteile",
+   ""
+  ],
+  [
+   "die Demokratie",
+   "noun",
+   "In einer Demokratie sind freie Wahlen normal.",
+   "die Demokratien",
+   ""
+  ],
+  [
+   "die Gemeinde",
+   "noun",
+   "Die Gemeinde hat nur 900 Einwohner.",
+   "die Gemeinden",
+   ""
+  ],
+  [
+   "der Bürgermeister",
+   "noun",
+   "Die Bürgermeisterin eröffnete das Fest.",
+   "die Bürgermeister",
+   ""
+  ],
+  [
+   "die Gesellschaft",
+   "noun",
+   "Unsere Gesellschaft wird immer älter.",
+   "die Gesellschaften",
+   ""
+  ],
+  [
+   "öffentlich",
+   "adjective",
+   "Öffentliche Toiletten gibt es am Markt.",
+   "",
+   ""
+  ],
+  [
+   "die Integration",
+   "noun",
+   "Ein Sportverein kann bei der Integration helfen.",
+   "",
+   ""
+  ],
+  [
+   "gleichberechtigt",
+   "adjective",
+   "In unserem Team sind alle gleichberechtigt.",
+   "",
+   ""
+  ],
+  [
+   "tolerant",
+   "adjective",
+   "Meine Großeltern waren sehr tolerant.",
+   "",
+   ""
+  ],
+  [
+   "der Respekt",
+   "noun",
+   "Ich habe großen Respekt vor deiner Arbeit.",
+   "",
+   "vor + Dativ"
+  ],
+  [
+   "die Religion",
+   "noun",
+   "Auf dem Formular muss man die Religion nicht angeben.",
+   "die Religionen",
+   ""
+  ],
+  [
+   "protestieren",
+   "verb",
+   "Die Mieter protestieren gegen die hohen Preise.",
+   "",
+   "gegen + Akkusativ; hat protestiert"
+  ],
+  [
+   "die Reform",
+   "noun",
+   "Über die Reform wurde lange gestritten.",
+   "die Reformen",
+   ""
+  ],
+  [
+   "sozial",
+   "adjective",
+   "Sie hat einen sozialen Beruf gewählt.",
+   "",
+   ""
+  ],
+  [
+   "der Migrant",
+   "noun",
+   "Viele Migranten sprechen mehrere Sprachen.",
+   "die Migranten",
+   "den/dem Migranten"
+  ],
+  [
+   "der Prozess",
+   "noun",
+   "Der Prozess hat zwei Jahre gedauert.",
+   "die Prozesse",
+   ""
+  ],
+  [
+   "das Asyl",
+   "noun",
+   "Die Familie hat Asyl beantragt.",
+   "",
+   ""
+  ],
+  [
+   "klagen",
+   "verb",
+   "Der Fahrer will gegen seine Entlassung klagen.",
+   "",
+   "gegen + Akkusativ; hat geklagt"
+  ],
+  [
+   "illegal",
+   "adjective",
+   "Es ist illegal, Müll in den Wald zu werfen.",
+   "",
+   ""
+  ],
+  [
+   "der Gott",
+   "noun",
+   "Die alten Griechen glaubten an viele Götter.",
+   "die Götter",
+   ""
+  ],
+  [
+   "die Einbürgerung",
+   "noun",
+   "Für die Einbürgerung sammelt er alle Unterlagen.",
+   "die Einbürgerungen",
+   ""
+  ],
+  [
+   "die Staatsbürgerschaft",
+   "noun",
+   "Ihre Kinder haben zwei Staatsbürgerschaften.",
+   "die Staatsbürgerschaften",
+   ""
+  ],
+  [
+   "das Grundgesetz",
+   "noun",
+   "Im Kurs haben wir den ersten Artikel des Grundgesetzes gelesen.",
+   "",
+   ""
+  ],
+  [
+   "die Meinungsfreiheit",
+   "noun",
+   "Für die Meinungsfreiheit haben viele Menschen gekämpft.",
+   "",
+   ""
+  ],
+  [
+   "die Niederlassungserlaubnis",
+   "noun",
+   "Seine Niederlassungserlaubnis hat kein Enddatum.",
+   "die Niederlassungserlaubnisse",
+   ""
+  ]
+ ],
+ "also": {
+  "4": [
+   "von dem"
+  ],
+  "23": [
+   "gegenüber"
+  ],
+  "12": [
+   "Die Zeugin wird vom Richter morgen gehört",
+   "Die Zeugin wird morgen von dem Richter gehört"
+  ],
+  "26": [
+   "Obwohl sie hier seit zwölf Jahren lebt, darf sie nicht wählen"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "Der Bundestag",
+     "macht Gesetze."
+    ],
+    [
+     "Eine Richterin",
+     "spricht ein Urteil."
+    ],
+    [
+     "Ein Bürgermeister",
+     "leitet eine Gemeinde."
+    ],
+    [
+     "Eine Partei",
+     "möchte bei der Wahl gewinnen."
+    ],
+    [
+     "Ein Elternbeirat",
+     "arbeitet mit der Schule zusammen."
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Das Gesetz wird im Mai beschließen.",
+    "Das Gesetz wird im Mai beschlossen.",
+    "Das Gesetz werden im Mai beschlossen."
+   ],
+   "Das Gesetz wird im Mai beschlossen."
+  ],
+  [
+   "hear",
+   "Neben dem Rathaus wird gerade eine Kita gebaut, und die Gemeinde bezahlt alles.",
+   [
+    "Die Eltern müssen den Bau bezahlen.",
+    "Das Rathaus wird bald geschlossen.",
+    "Es gibt bald mehr Plätze für Kinder."
+   ],
+   "Es gibt bald mehr Plätze für Kinder."
+  ],
+  [
+   "gap",
+   "Die Gesetze werden ___ Parlament gemacht, nicht von der Polizei.",
+   "vom"
+  ],
+  [
+   "gap",
+   "Die Aufgaben ___ Parlaments stehen im Grundgesetz. (das)",
+   "des"
+  ],
+  [
+   "gap",
+   "Alle Bürger, ___ Name auf der Liste steht, dürfen heute wählen.",
+   "deren"
+  ],
+  [
+   "gap",
+   "Nach drei Wochen hat das Gericht sein ___ gesprochen. (urteilen)",
+   "Urteil"
+  ],
+  [
+   "listen",
+   "Die Bevölkerung wünscht sich mehr Sicherheit.",
+   "Die ___ wünscht sich mehr Sicherheit.",
+   "Bevölkerung"
+  ],
+  [
+   "choice",
+   [
+    "Mein Bruder ist seit einem Monat Deutsch.",
+    "Mein Bruder ist seit einem Monat Deutscher.",
+    "Mein Bruder ist seit einem Monat ein Deutsche."
+   ],
+   "Mein Bruder ist seit einem Monat Deutscher."
+  ],
+  [
+   "gap",
+   "Weil sie mitentscheiden möchte, will sie sich einbürgern ___ .",
+   "lassen"
+  ],
+  [
+   "order",
+   "Im Verein wird über jede Änderung abgestimmt"
+  ],
+  [
+   "rewrite",
+   "Der Richter hört die Zeugin morgen. → Die Zeugin …",
+   "Die Zeugin wird morgen vom Richter gehört."
+  ],
+  [
+   "hear",
+   "Den Bundestag darf ich hier nicht wählen. Aber seit September bin ich im Elternbeirat und kann sagen, was mich in der Schule stört.",
+   [
+    "Er arbeitet als Lehrer an der Schule.",
+    "Er bestimmt in der Schule ein wenig mit.",
+    "Er findet, dass Eltern nichts tun können."
+   ],
+   "Er bestimmt in der Schule ein wenig mit."
+  ],
+  [
+   "choice",
+   [
+    "Diese Politikerin ist eine dumme Kuh.",
+    "Leute wie du gehören ins Gefängnis.",
+    "Ich halte diesen Vorschlag für völlig falsch."
+   ],
+   "Ich halte diesen Vorschlag für völlig falsch."
+  ],
+  [
+   "gap",
+   "Niemand darf wegen ___ Hautfarbe schlechter behandelt werden. (seine)",
+   "seiner"
+  ],
+  [
+   "gap",
+   "Weil er betrunken gefahren ist, wurde er zu einer Geldstrafe ___ . (verurteilen)",
+   "verurteilt"
+  ],
+  [
+   "rewrite",
+   "Man muss das alte Gesetz ändern. → Das alte Gesetz …",
+   "Das alte Gesetz muss geändert werden."
+  ],
+  [
+   "match",
+   [
+    [
+     "die Meinungsfreiheit",
+     "Ich kritisiere die Regierung in einem Forum."
+    ],
+    [
+     "die Religionsfreiheit",
+     "Ich feiere die Feste meiner Kirche oder Moschee."
+    ],
+    [
+     "die Gleichberechtigung",
+     "Eine Frau wird Chefin von zwanzig Männern."
+    ],
+    [
+     "die Pressefreiheit",
+     "Eine Journalistin schreibt über Fehler einer Ministerin."
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "für immer in Deutschland bleiben.",
+    "den neuen Bundestag wählen.",
+    "nur zwei weitere Jahre arbeiten."
+   ],
+   "für immer in Deutschland bleiben."
+  ],
+  [
+   "hear",
+   "Guten Tag, Frau Petrova, hier ist die Einbürgerungsbehörde. Sie hatten nach dem Test gefragt. Den brauchen Sie nicht, weil Sie hier in Deutschland Ihren Schulabschluss gemacht haben. Bringen Sie zum Gespräch bitte nur das Zeugnis und einen Nachweis über Ihr Einkommen mit.",
+   [
+    "Sie muss sich für den Test anmelden.",
+    "Sie muss zeigen, wie viel sie verdient.",
+    "Sie muss den Schulabschluss nachholen."
+   ],
+   "Sie muss zeigen, wie viel sie verdient."
+  ],
+  [
+   "listen",
+   "Mit der Einbürgerung bekommt man neue Rechte.",
+   "Mit der ___ bekommt man neue Rechte.",
+   "Einbürgerung"
+  ],
+  [
+   "order",
+   "Jeder darf glauben, was er will"
+  ],
+  [
+   "gap",
+   "Ich habe großen Respekt ___ Menschen, die in einer fremden Sprache studieren.",
+   "vor"
+  ],
+  [
+   "choice",
+   [
+    "Obwohl er hier geboren ist, er hat keinen deutschen Pass.",
+    "Obwohl er ist hier geboren, hat er keinen deutschen Pass.",
+    "Obwohl er hier geboren ist, hat er keinen deutschen Pass."
+   ],
+   "Obwohl er hier geboren ist, hat er keinen deutschen Pass."
+  ],
+  [
+   "rewrite",
+   "Das ist der Bürgermeister. Ich habe mich bei ihm beschwert. → Das ist der Bürgermeister, …",
+   "Das ist der Bürgermeister, bei dem ich mich beschwert habe."
+  ],
+  [
+   "rewrite",
+   "Sie lebt seit zwölf Jahren hier. Trotzdem darf sie nicht wählen. → Obwohl sie …",
+   "Obwohl sie seit zwölf Jahren hier lebt, darf sie nicht wählen."
+  ],
+  [
+   "gap",
+   "Wenn ich das früher ___ hätte, wäre ich auch zur Versammlung gekommen. (wissen)",
+   "gewusst"
+  ],
+  [
+   "hear",
+   "Frau Adler, soll die Gemeinde die Bibliothek schließen? – Natürlich müssen wir sparen. Aber wo sollen denn die Kinder lernen, die zu Hause keinen ruhigen Platz haben? Da muss uns etwas Besseres einfallen.",
+   [
+    "Sie ist gegen die Schließung.",
+    "Sie ist für die Schließung.",
+    "Sie möchte dazu nichts sagen."
+   ],
+   "Sie ist gegen die Schließung."
+  ],
+  [
+   "order",
+   "Wer unsicher ist, sollte sich beraten lassen"
+  ],
+  [
+   "choice",
+   [
+    "Sie hat weder den Test noch die Sprachprüfung bestanden.",
+    "Sie hat weder den Test oder die Sprachprüfung bestanden.",
+    "Sie hat weder den Test noch die Sprachprüfung nicht bestanden."
+   ],
+   "Sie hat weder den Test noch die Sprachprüfung bestanden."
+  ],
+  [
+   "speak",
+   "Ich lebe seit fünf Jahren hier und möchte mich einbürgern lassen."
+  ],
+  [
+   "speak",
+   "Über dieses Thema sollte öffentlich diskutiert werden."
+  ]
+ ]
+}

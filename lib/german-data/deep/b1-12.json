@@ -1,0 +1,1210 @@
+{
+ "id": "b1-12",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Alles noch einmal: Wiederholung B1",
+ "dialogue": {
+  "titleDe": "Der letzte Abend im Kurs",
+  "lines": [
+   [
+    "Frau Berger",
+    "Machen wir einen kleinen Rückblick: Was können Sie heute besser als am ersten Abend?"
+   ],
+   [
+    "Mateus",
+    "Ich traue mich zu sprechen. Am Anfang war ich völlig nervös."
+   ],
+   [
+    "Leila",
+    "Ich habe letzte Woche einen Brief an eine Behörde geschrieben, ohne jemanden zu fragen."
+   ],
+   [
+    "Oleh",
+    "Und ich bringe „der“, „die“ und „das“ immer noch durcheinander."
+   ],
+   [
+    "Frau Berger",
+    "Jetzt übertreiben Sie, Herr Koval! In Ihrer letzten E-Mail waren insgesamt nur drei Fehler."
+   ],
+   [
+    "Oleh",
+    "Wirklich? Dann hätte ich sie meiner Chefin doch schicken sollen!"
+   ],
+   [
+    "Priya",
+    "Was machen wir eigentlich, wenn der Kurs vorbei ist?"
+   ],
+   [
+    "Leila",
+    "Wir könnten uns jede Woche treffen und einfach weiterreden."
+   ],
+   [
+    "Mateus",
+    "Am besten bei uns in der Bäckerei. Dort gibt es wenigstens Kuchen!"
+   ],
+   [
+    "Frau Berger",
+    "Eine gute Idee. Und vergessen Sie nicht, mich einzuladen."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Sie schreibt jetzt formelle Briefe allein.",
+     "Sie arbeitet jetzt bei einer Behörde.",
+     "Sie braucht noch Hilfe bei Briefen."
+    ],
+    "answer": "Sie schreibt jetzt formelle Briefe allein."
+   },
+   {
+    "options": [
+     "Oleh macht zu viele Fehler.",
+     "Oleh schreibt besser, als er denkt.",
+     "Oleh soll seiner Chefin nicht schreiben."
+    ],
+    "answer": "Oleh schreibt besser, als er denkt."
+   },
+   {
+    "options": [
+     "Der Kurs wird um ein paar Wochen verlängert.",
+     "Frau Berger unterrichtet jetzt in der Bäckerei.",
+     "Die Gruppe möchte sich weiter treffen."
+    ],
+    "answer": "Die Gruppe möchte sich weiter treffen."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Präsens",
+      "Ich arbeite heute in einer Apotheke."
+     ],
+     [
+      "Perfekt",
+      "Im März habe ich die Prüfung bestanden."
+     ],
+     [
+      "Präteritum",
+      "Damals kannte ich in Köln niemanden."
+     ],
+     [
+      "Plusquamperfekt",
+      "Vorher hatte ich in einem Lager gearbeitet."
+     ],
+     [
+      "Zukunft",
+      "Ab Juli werde ich eine Gruppe leiten."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Als ich klein war, konnte ich nicht schwimmen.",
+    "Er rief an, weil er den Bus verpasst hatte.",
+    "Seitdem ich umgezogen bin, brauche ich kein Auto mehr."
+   ],
+   "checks": [
+    {
+     "show": "Gestern ___ ich beim Fernsehen ___ .",
+     "options": [
+      "bin … eingeschlafen",
+      "habe … eingeschlafen",
+      "war … einschlafen"
+     ],
+     "answer": "bin … eingeschlafen"
+    },
+    {
+     "say": "Als die Polizei kam, war der Mann schon weggelaufen.",
+     "options": [
+      "Erst kam die Polizei, dann lief der Mann weg.",
+      "Erst lief der Mann weg, dann kam die Polizei.",
+      "Der Mann wartete auf die Polizei."
+     ],
+     "answer": "Erst lief der Mann weg, dann kam die Polizei."
+    },
+    {
+     "show": "Nachdem sie die Geschichte ___ , mussten alle lachen.",
+     "options": [
+      "erzählte",
+      "erzählt hatte",
+      "erzählt hat"
+     ],
+     "answer": "erzählt hatte"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Verb am Ende",
+      "…, falls du noch Fragen hast."
+     ],
+     [
+      "Verb direkt danach",
+      "Sonst komme ich zu spät."
+     ],
+     [
+      "keine Änderung",
+      "…, sondern wir bleiben hier."
+     ],
+     [
+      "zwei Teile",
+      "Entweder wir kochen, oder wir bestellen etwas."
+     ],
+     [
+      "mit Nomen",
+      "trotz des hohen Preises"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Schreib es auf, sonst vergisst du es wieder.",
+    "Man lernt eine Sprache, indem man sie benutzt.",
+    "Er hat nicht nur gekocht, sondern auch abgewaschen."
+   ],
+   "checks": [
+    {
+     "show": "Ich spreche extra langsam, ___ mich alle verstehen können.",
+     "options": [
+      "damit",
+      "um",
+      "indem"
+     ],
+     "answer": "damit"
+    },
+    {
+     "options": [
+      "Trotzdem er nett ist, mag ich ihn nicht.",
+      "Obwohl er ist nett, mag ich ihn nicht.",
+      "Er ist zwar nett, aber ich mag ihn nicht."
+     ],
+     "answer": "Er ist zwar nett, aber ich mag ihn nicht."
+    },
+    {
+     "show": "___ des Sturms sind heute alle Züge ausgefallen.",
+     "options": [
+      "Deshalb",
+      "Wegen",
+      "Weil"
+     ],
+     "answer": "Wegen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "durch, für, gegen, ohne, um",
+      "Akkusativ",
+      "für meinen neuen Chef"
+     ],
+     [
+      "aus, bei, mit, nach, seit, von, zu",
+      "Dativ",
+      "bei einem guten Freund"
+     ],
+     [
+      "wegen, trotz, während, statt",
+      "Genitiv",
+      "wegen des schlechten Wetters"
+     ],
+     [
+      "in, an, auf, unter, über, vor, hinter, neben, zwischen",
+      "wohin? Akkusativ",
+      "auf den alten Stuhl"
+     ],
+     [
+      "in, an, auf, unter, über, vor, hinter, neben, zwischen",
+      "wo? Dativ",
+      "auf dem alten Stuhl"
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Seit dem letzten Winter wohnt eine junge Familie über uns.",
+    "Statt eines großen Festes gab es nur Kaffee und Kuchen.",
+    "Er hat sich gegen den besseren Vertrag entschieden."
+   ],
+   "checks": [
+    {
+     "show": "Wir vertrauen ___ .",
+     "options": [
+      "unserem alten Hausarzt",
+      "unseren alten Hausarzt",
+      "unser alter Hausarzt"
+     ],
+     "answer": "unserem alten Hausarzt"
+    },
+    {
+     "options": [
+      "Er steht jetzt hinter die Tür.",
+      "Er steht jetzt hinter der Tür.",
+      "Er steht jetzt hinter den Tür."
+     ],
+     "answer": "Er steht jetzt hinter der Tür."
+    },
+    {
+     "show": "Ich feiere lieber mit ___ als mit hundert Gästen.",
+     "options": [
+      "wenigen netten Leute",
+      "wenige nette Leuten",
+      "wenigen netten Leuten"
+     ],
+     "answer": "wenigen netten Leuten"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ohne zu",
+      "Wir lassen die Küche streichen."
+     ],
+     [
+      "zu",
+      "Vergiss nicht, das Licht auszumachen."
+     ],
+     [
+      "dass",
+      "Sie möchte, dass wir leiser sind."
+     ],
+     [
+      "um … zu",
+      "Er spart, um den Führerschein zu machen."
+     ],
+     [
+      "damit",
+      "Er spart, damit seine Kinder studieren können."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Du brauchst dich nicht zu entschuldigen.",
+    "Sie hat den Vertrag unterschrieben, ohne ihn zu lesen.",
+    "Ich habe mir gestern den Bart schneiden lassen."
+   ],
+   "checks": [
+    {
+     "say": "Morgen brauchen Sie nicht so früh zu kommen.",
+     "options": [
+      "Das ist verboten.",
+      "Das ist nicht nötig.",
+      "Das ist unmöglich."
+     ],
+     "answer": "Das ist nicht nötig."
+    },
+    {
+     "options": [
+      "Ich will, meine Tochter Klavier zu lernen.",
+      "Ich will, dass meine Tochter Klavier lernt.",
+      "Ich will meine Tochter Klavier lernen."
+     ],
+     "answer": "Ich will, dass meine Tochter Klavier lernt."
+    },
+    {
+     "show": "Er ist aus dem Restaurant gegangen, ohne ___ .",
+     "options": [
+      "zu bezahlen",
+      "bezahlen",
+      "bezahlt"
+     ],
+     "answer": "zu bezahlen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Man repariert die Straße.",
+      "Die Straße wird repariert."
+     ],
+     [
+      "Jemand hat das Fenster geöffnet.",
+      "Das Fenster ist geöffnet worden."
+     ],
+     [
+      "Ich bin krank und kann nicht mitkommen.",
+      "Wenn ich gesund wäre, könnte ich mitkommen."
+     ],
+     [
+      "Er hat nicht gefragt. Das war ein Fehler.",
+      "Er hätte fragen sollen."
+     ],
+     [
+      "Rufen Sie mich zurück.",
+      "Könnten Sie mich bitte zurückrufen?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Mir wurde am Telefon nicht geholfen.",
+    "Ohne deine Hilfe hätte ich das nie geschafft.",
+    "Dürfte ich kurz stören?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Hier wird nur Deutsch gesprochen.",
+      "Hier wird nur Deutsch sprechen.",
+      "Hier ist nur Deutsch gesprochen."
+     ],
+     "answer": "Hier wird nur Deutsch gesprochen."
+    },
+    {
+     "say": "Wenn wir nur eine halbe Stunde früher losgefahren wären, hätten wir die Fähre noch bekommen.",
+     "options": [
+      "Sie sind losgefahren und angekommen.",
+      "Sie sind zu spät losgefahren.",
+      "Sie fahren morgen früh los."
+     ],
+     "answer": "Sie sind zu spät losgefahren."
+    },
+    {
+     "options": [
+      "Geben Sie mir sofort einen Termin.",
+      "Ich will einen früheren Termin.",
+      "Wäre ein früherer Termin möglich?"
+     ],
+     "answer": "Wäre ein früherer Termin möglich?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "sich kümmern um",
+      "Wer kümmert sich um die Getränke?"
+     ],
+     [
+      "teilnehmen an",
+      "Am Ausflug nehmen zwölf Leute teil."
+     ],
+     [
+      "sich gewöhnen an",
+      "An das Wetter habe ich mich gewöhnt."
+     ],
+     [
+      "sich beschweren über",
+      "Er beschwert sich über das Essen."
+     ],
+     [
+      "abhängen von",
+      "Alles hängt von deiner Antwort ab."
+     ],
+     [
+      "zufrieden sein mit",
+      "Bist du mit der neuen Stelle zufrieden?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Worüber habt ihr so lange gesprochen?",
+    "Das ist etwas, worüber ich noch nachdenken muss.",
+    "Die Firma, bei der ich mich beworben habe, hat angerufen."
+   ],
+   "checks": [
+    {
+     "show": "Es gibt Menschen, ___ ich jeden Tag denke.",
+     "options": [
+      "an die",
+      "von der",
+      "mit denen"
+     ],
+     "answer": "an die"
+    },
+    {
+     "options": [
+      "Auf wen freust du dich?",
+      "Worauf freust du dich?",
+      "Wofür freust du dich?"
+     ],
+     "answer": "Worauf freust du dich?"
+    },
+    {
+     "say": "Auf Jan kann ich mich immer verlassen. Er denkt sogar an Dinge, die ich vergessen habe.",
+     "options": [
+      "Sie kennt ihren Kollegen nicht.",
+      "Sie kann ihrem Kollegen vertrauen.",
+      "Sie muss ihrem Kollegen alles erklären."
+     ],
+     "answer": "Sie kann ihrem Kollegen vertrauen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Ich rufe wegen der Heizung an."
+     ],
+     [
+      "",
+      "Sie funktioniert seit Montag nicht mehr."
+     ],
+     [
+      "",
+      "Ich bitte Sie, einen Techniker zu schicken."
+     ],
+     [
+      "",
+      "Bitte rufen Sie mich bis morgen Mittag zurück."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich schreibe Ihnen wegen der letzten Rechnung.",
+    "Bitte geben Sie mir bis Freitag Bescheid.",
+    "Mir ist aufgefallen, dass ich jeden Samstag arbeite."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Hallo du, die Dusche geht nicht!",
+      "Es geht um die Dusche, sie ist seit gestern kaputt.",
+      "Sie reparieren ja nie etwas!"
+     ],
+     "answer": "Es geht um die Dusche, sie ist seit gestern kaputt."
+    },
+    {
+     "say": "Guten Tag, Herr Lang, Ihr Antrag ist angekommen, es fehlt aber noch Ihr Mietvertrag. Eine Kopie reicht.",
+     "options": [
+      "Er soll sofort bezahlen.",
+      "Er soll einen neuen Antrag stellen.",
+      "Er soll noch ein Papier schicken."
+     ],
+     "answer": "Er soll noch ein Papier schicken."
+    },
+    {
+     "options": [
+      "Liebe Grüße",
+      "Mit freundlichen Grüßen",
+      "Bis dann"
+     ],
+     "answer": "Mit freundlichen Grüßen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Ich finde das Thema wichtig, denn …"
+     ],
+     [
+      "",
+      "Das sehe ich ein bisschen anders."
+     ],
+     [
+      "",
+      "Bei uns in der Familie ist es zum Beispiel so: …"
+     ],
+     [
+      "",
+      "Was hältst du davon, wenn wir …?"
+     ],
+     [
+      "",
+      "Gut, dann fassen wir noch einmal zusammen: …"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Einerseits ist es teuer, andererseits hält es lange.",
+    "Zum Schluss möchte ich noch eine Frage stellen.",
+    "Dann machen wir es so: Du kochst, und ich kaufe ein."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Meiner Meinung nach Homeoffice ist praktisch.",
+      "Meiner Meinung nach ist Homeoffice praktisch.",
+      "Meiner Meinung nach, dass Homeoffice praktisch ist."
+     ],
+     "answer": "Meiner Meinung nach ist Homeoffice praktisch."
+    },
+    {
+     "say": "Ein Picknick? Schön, aber es soll am Sonntag regnen. Wie wäre es, wenn wir ins Museum gehen?",
+     "options": [
+      "Er findet den Vorschlag gut.",
+      "Er schlägt etwas anderes vor.",
+      "Er hat keine Zeit und keine Idee."
+     ],
+     "answer": "Er schlägt etwas anderes vor."
+    },
+    {
+     "options": [
+      "Morgen ich gehe ins Kino.",
+      "Damit komme ich zum nächsten Punkt.",
+      "Das war früher alles viel besser."
+     ],
+     "answer": "Damit komme ich zum nächsten Punkt."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich kann eine längere Geschichte erzählen.",
+      ""
+     ],
+     [
+      "Ich kann meine Meinung sagen und begründen.",
+      ""
+     ],
+     [
+      "Ich kann einen Brief vom Amt verstehen und beantworten.",
+      ""
+     ],
+     [
+      "Ich kann am Telefon ein Problem erklären.",
+      ""
+     ],
+     [
+      "Ich kann mit jemandem etwas planen.",
+      ""
+     ],
+     [
+      "Ich kann kurz über ein Thema sprechen.",
+      ""
+     ],
+     [
+      "Ich kann die Nachrichten in den wichtigsten Punkten verstehen.",
+      ""
+     ],
+     [
+      "Ich kann fragen, wenn ich etwas nicht verstehe.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Im Rückblick war der Anfang am schwersten.",
+    "Ich mache jeweils am Sonntag einen Plan für die Woche.",
+    "Meine typischen Fehler stehen auf einem Zettel neben dem Computer."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Als der Regen aufgehört hatte, gingen wir mit dem Kleinen Hund raus.",
+      "Als der Regen aufgehört hatte, gingen wir mit dem kleinen Hund raus.",
+      "Als der Regen aufgehört hatte, wir gingen mit dem kleinen Hund raus."
+     ],
+     "answer": "Als der Regen aufgehört hatte, gingen wir mit dem kleinen Hund raus."
+    },
+    {
+     "options": [
+      "Der Mann, mit dem ich gesprochen habe, ließ sich von mir den Weg erklären.",
+      "Der Mann, mit den ich gesprochen habe, ließ sich von mir den Weg erklären.",
+      "Der Mann, mit dem ich gesprochen habe, ließ sich von mir den Weg zu erklären."
+     ],
+     "answer": "Der Mann, mit dem ich gesprochen habe, ließ sich von mir den Weg erklären."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Deutsch zwischen Waschmaschinen",
+   "de": "Dienstags um sieben ist der kleine Waschsalon in der Südstadt voller als sonst. Zwischen den Maschinen stehen Tische, auf denen Hefte, Wörterbücher und Teller mit Keksen liegen. Hier treffen sich Leute, die ihr Deutsch verbessern wollen, ohne einen Kurs zu bezahlen.\nDie Idee hatte die Besitzerin Ulla Brandt vor drei Jahren. „Mir war aufgefallen, dass viele Kunden eine ganze Stunde lang nur auf ihr Handy schauten“, erzählt sie. „Dabei hätten sie doch miteinander reden können!“ Also hängte sie ein Plakat ins Fenster. Zum ersten Treffen kamen zwei Personen, heute sind es insgesamt etwa dreißig.\nEine Lehrerin gibt es nicht. Jeder Abend hat ein Thema, und in jeder Gruppe sitzt jemand, der schon länger in Deutschland lebt. Samir, 26, kommt seit einem Jahr. „Im Kurs habe ich die Grammatik gelernt“, sagt er, „aber hier habe ich gelernt, keine Angst vor Fehlern zu haben.“ Inzwischen hilft er selbst anderen beim Schreiben von Briefen.\nNicht alles läuft perfekt. Wegen der lauten Maschinen versteht man manchmal sein eigenes Wort nicht, und im Winter ist es sehr eng. Trotzdem will Ulla Brandt nicht umziehen: „Wenn der Abend in einem schönen großen Saal stattfinden würde, kämen viele gar nicht. Wäsche hat aber jeder.“",
+   "checks": [
+    {
+     "options": [
+      "Ihre Kunden saßen still nebeneinander.",
+      "Sie wollte mit den Treffen Geld verdienen.",
+      "Eine Lehrerin hatte sie darum gebeten."
+     ],
+     "answer": "Ihre Kunden saßen still nebeneinander."
+    },
+    {
+     "options": [
+      "Er versteht jetzt endlich die Grammatik.",
+      "Er traut sich jetzt zu sprechen.",
+      "Er bekommt Hilfe bei seinen Briefen."
+     ],
+     "answer": "Er traut sich jetzt zu sprechen."
+    },
+    {
+     "options": [
+      "Ein Saal wäre ihr viel zu teuer.",
+      "Im Waschsalon ist es schön ruhig.",
+      "In den Waschsalon kommen die Leute sowieso."
+     ],
+     "answer": "In den Waschsalon kommen die Leute sowieso."
+    },
+    {
+     "options": [
+      "Eine Lehrerin gibt in einem Waschsalon einen Kurs, der im Winter leider ausfällt.",
+      "In einem Waschsalon üben Menschen Deutsch, weil die Besitzerin sie zum Reden bringen wollte.",
+      "Ein Waschsalon sucht einen größeren Saal, weil zu viele Leute Deutsch lernen wollen."
+     ],
+     "answer": "In einem Waschsalon üben Menschen Deutsch, weil die Besitzerin sie zum Reden bringen wollte."
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Ein Brief vom Bürgeramt",
+   "de": "Sehr geehrter Herr Sanchez,\nam 4. Mai haben Sie sich bei uns angemeldet. Dabei wurde festgestellt, dass die Bestätigung Ihres Vermieters fehlt. Ohne dieses Dokument kann Ihre Anmeldung nicht abgeschlossen werden.\nBitte reichen Sie die Bestätigung bis zum 18. Mai nach. Sie können sie uns schicken oder persönlich abgeben, ein Termin ist dafür nicht nötig. Falls Ihr Vermieter das Papier nicht ausstellen will, geben Sie uns bitte sofort Bescheid. Wir setzen uns dann mit ihm in Verbindung.\nMit freundlichen Grüßen\nBürgeramt",
+   "checks": [
+    {
+     "options": [
+      "Er muss noch einmal zur Anmeldung kommen.",
+      "Er muss ein Papier von seinem Vermieter besorgen.",
+      "Er muss sich eine andere Wohnung suchen."
+     ],
+     "answer": "Er muss ein Papier von seinem Vermieter besorgen."
+    },
+    {
+     "options": [
+      "Er soll dem Amt das gleich mitteilen.",
+      "Er soll bis zum 18. Mai warten.",
+      "Er soll die Bestätigung selbst schreiben."
+     ],
+     "answer": "Er soll dem Amt das gleich mitteilen."
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Acht Fehler",
+   "de": "(1) Liebe Tanja, gestern ich habe deine Einladung bekommen.\n(2) Ich freue mich schon sehr über dein Fest nächste Woche!\n(3) Leider komme ich erst um acht, weil ich muss länger arbeiten.\n(4) Meine Chefin hat mich gebeten, einen kranken Kollege zu vertreten.\n(5) Darf ich meine Freundin mitbringen, mit die ich zusammenwohne?\n(6) Sie spielt Gitarre und kennt viele spanischen Lieder.\n(7) Wenn du noch Hilfe brauchst, ich bringe gern einen Salat mit.\n(8) Hätte ich früher von dem Fest gewusst, würde ich Urlaub genommen.\nBis Samstag!\nPaulo",
+   "checks": [
+    {
+     "show": "(1)",
+     "options": [
+      "gestern habe ich deine Einladung bekommen",
+      "gestern ich deine Einladung bekommen habe",
+      "gestern deine Einladung ich habe bekommen"
+     ],
+     "answer": "gestern habe ich deine Einladung bekommen"
+    },
+    {
+     "show": "(2)",
+     "options": [
+      "Ich freue mich schon sehr an dein Fest",
+      "Ich freue mich schon sehr für dein Fest",
+      "Ich freue mich schon sehr auf dein Fest"
+     ],
+     "answer": "Ich freue mich schon sehr auf dein Fest"
+    },
+    {
+     "show": "(3)",
+     "options": [
+      "weil ich länger arbeiten muss",
+      "weil muss ich länger arbeiten",
+      "weil ich länger muss arbeiten"
+     ],
+     "answer": "weil ich länger arbeiten muss"
+    },
+    {
+     "show": "(4)",
+     "options": [
+      "einem kranken Kollegen zu vertreten",
+      "einen kranken Kollegen zu vertreten",
+      "einen kranker Kollege zu vertreten"
+     ],
+     "answer": "einen kranken Kollegen zu vertreten"
+    },
+    {
+     "show": "(5)",
+     "options": [
+      "mit deren ich zusammenwohne",
+      "mit den ich zusammenwohne",
+      "mit der ich zusammenwohne"
+     ],
+     "answer": "mit der ich zusammenwohne"
+    },
+    {
+     "show": "(6)",
+     "options": [
+      "viele spanische Lieder",
+      "vielen spanische Lieder",
+      "viele spanischer Lieder"
+     ],
+     "answer": "viele spanische Lieder"
+    },
+    {
+     "show": "(7)",
+     "options": [
+      "gern ich bringe einen Salat mit",
+      "bringe ich gern einen Salat mit",
+      "ich gern einen Salat mitbringe"
+     ],
+     "answer": "bringe ich gern einen Salat mit"
+    },
+    {
+     "show": "(8)",
+     "options": [
+      "hatte ich Urlaub genommen",
+      "wäre ich Urlaub genommen",
+      "hätte ich Urlaub genommen"
+     ],
+     "answer": "hätte ich Urlaub genommen"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich bin seit einem Jahr hier und habe noch nicht mich daran gewöhnt.",
+   "Ich bin seit einem Jahr hier und habe mich noch nicht daran gewöhnt."
+  ],
+  [
+   "Ich rufe Sie an, für einen Termin zu machen.",
+   "Ich rufe Sie an, um einen Termin zu machen."
+  ],
+  [
+   "Ich weiß nicht, wann fängt der Kurs an.",
+   "Ich weiß nicht, wann der Kurs anfängt."
+  ],
+  [
+   "Das Paket ist gestern geliefert geworden.",
+   "Das Paket ist gestern geliefert worden."
+  ],
+  [
+   "Wegen dem schlechtem Wetter fällt der Ausflug aus.",
+   "Wegen des schlechten Wetters fällt der Ausflug aus."
+  ],
+  [
+   "Entweder du kommst mit, sonst bleibst du hier.",
+   "Entweder du kommst mit, oder du bleibst hier."
+  ],
+  [
+   "Ich interessiere mich über Technik.",
+   "Ich interessiere mich für Technik."
+  ]
+ ],
+ "cloze": {
+  "text": "Liebe Frau Berger,\n{0} der B1-Kurs jetzt zu Ende ist, möchte ich mich noch einmal bei Ihnen bedanken. An dem Abend, {1} ich zum ersten Mal in Ihre Klasse kam, war ich sehr nervös. Ich hatte große Angst {2} , vor allen Leuten zu sprechen. Sie haben mir gezeigt, dass man {3} Fehler nichts lernen kann.\nBesonders gern erinnere ich mich {4} das Fest, bei {5} wir zusammen gekocht haben. Der Reis war völlig verbrannt!\nWie Sie wissen, arbeite ich inzwischen in einem Büro. Dort {6} viel telefoniert, und ich verstehe fast alles. Wenn ich mehr Zeit {7} , würde ich sofort einen B2-Kurs beginnen. Vielleicht kann ich weniger Stunden arbeiten. Das hängt {8} meiner Chefin ab.\nWir alle würden uns sehr freuen, Sie bald {9} .\nHerzliche Grüße\nPriya Nair",
+  "gaps": [
+   [
+    [
+     "Denn",
+     "Da",
+     "Deshalb"
+    ],
+    "Da"
+   ],
+   [
+    [
+     "wenn",
+     "wann",
+     "als"
+    ],
+    "als"
+   ],
+   [
+    [
+     "darüber",
+     "davor",
+     "daran"
+    ],
+    "davor"
+   ],
+   [
+    [
+     "ohne",
+     "mit",
+     "gegen"
+    ],
+    "ohne"
+   ],
+   [
+    [
+     "an",
+     "auf",
+     "über"
+    ],
+    "an"
+   ],
+   [
+    [
+     "das",
+     "den",
+     "dem"
+    ],
+    "dem"
+   ],
+   [
+    [
+     "werden",
+     "wird",
+     "ist"
+    ],
+    "wird"
+   ],
+   [
+    [
+     "hätte",
+     "hatte",
+     "habe"
+    ],
+    "hätte"
+   ],
+   [
+    [
+     "mit",
+     "von",
+     "bei"
+    ],
+    "von"
+   ],
+   [
+    [
+     "wiedersehen",
+     "zu wiedersehen",
+     "wiederzusehen"
+    ],
+    "wiederzusehen"
+   ]
+  ]
+ },
+ "produce": {
+  "starts": [
+   [
+    "Machen Sie aus dem Gespräch einen Bericht. Oleh: „Hast du morgen Zeit?“ Marek: „Nein, ich muss zum Arzt.“",
+    "Oleh hat Marek gefragt, ob er morgen Zeit hat. Marek hat geantwortet, dass er zum Arzt muss."
+   ],
+   [
+    "Fassen Sie den Text über den Waschsalon in drei Sätzen zusammen.",
+    "In einem Waschsalon treffen sich jede Woche Leute, um zusammen Deutsch zu üben. Die Besitzerin hatte die Idee, weil ihre Kunden beim Warten nicht miteinander sprachen. Obwohl es dort laut und eng ist, möchte sie nicht umziehen."
+   ],
+   [
+    "Sprechen Sie zwei Minuten über „Lernen als Erwachsener“. Notizen: eigene Erfahrung – Heimat – Vorteile – Nachteile – Meinung",
+    "Ich möchte heute über das Lernen als Erwachsener sprechen. Zuerst erzähle ich von mir: Ich habe mit 34 angefangen, Deutsch zu lernen. Am Anfang war ich abends oft zu müde. Bei uns in der Heimat gehen nur wenige Erwachsene noch einmal zur Schule, aber das ändert sich gerade. Ein Vorteil ist, dass man genau weiß, wofür man lernt. Ein Nachteil ist, dass man wenig Zeit hat, weil Arbeit und Familie warten. Meiner Meinung nach lohnt es sich trotzdem. Man wird mutiger und lernt neue Leute kennen. Vielen Dank! Haben Sie Fragen?"
+   ],
+   [
+    "Planen Sie mit einer Partnerin ein Abschiedsfest für den Kurs. Machen Sie einen Vorschlag und fragen Sie zurück.",
+    "Wollen wir am letzten Freitag feiern? Wir könnten im Kursraum bleiben, dann kostet es nichts. Jeder bringt etwas zu essen mit. Was hältst du davon?"
+   ]
+  ],
+  "min": 85,
+  "max": 120,
+  "model": "Sehr geehrter Herr Keller,\nich schreibe Ihnen, weil in unserem Badezimmer seit Montag Wasser von der Decke tropft. Inzwischen ist die Wand neben dem Fenster völlig nass, und die Lampe funktioniert nicht mehr. Der Schaden kommt vermutlich aus der Wohnung über uns, aber dort ist zurzeit niemand zu Hause.\nIch bitte Sie, so schnell wie möglich einen Techniker zu schicken. Ich habe Angst, dass es sonst Schimmel gibt. Von morgen bis Donnerstag bin ich ab 16 Uhr zu Hause. Wenn der Techniker früher kommen muss, kann ihm eine Nachbarin die Tür öffnen. Bitte rufen Sie mich unter 0221 000000 an.\nMit freundlichen Grüßen\nOleh Koval"
+ },
+ "words": [
+  [
+   "insgesamt",
+   "adverb",
+   "Wir waren insgesamt vierzehn Leute.",
+   "",
+   ""
+  ],
+  [
+   "völlig",
+   "adverb",
+   "Nach der Nachtschicht war sie völlig fertig.",
+   "",
+   ""
+  ],
+  [
+   "durcheinander",
+   "adverb",
+   "Auf meinem Schreibtisch liegt alles durcheinander.",
+   "",
+   "etwas durcheinanderbringen"
+  ],
+  [
+   "die Stufe",
+   "noun",
+   "Vorsicht, die letzte Stufe ist höher!",
+   "die Stufen",
+   ""
+  ],
+  [
+   "jeweils",
+   "adverb",
+   "Die Kurse dauern jeweils drei Monate.",
+   "",
+   ""
+  ],
+  [
+   "absolut",
+   "adverb",
+   "Das ist absolut richtig.",
+   "",
+   ""
+  ],
+  [
+   "die Art",
+   "noun",
+   "Diese Art von Musik gefällt mir nicht.",
+   "die Arten",
+   ""
+  ],
+  [
+   "nirgendwo",
+   "adverb",
+   "Ich kann meine Brille nirgendwo finden.",
+   "",
+   ""
+  ],
+  [
+   "übertreiben",
+   "verb",
+   "Du übertreibst, so schlimm war es nicht!",
+   "",
+   "übertrieb, hat übertrieben"
+  ],
+  [
+   "der Rückblick",
+   "noun",
+   "Am Ende des Jahres machen wir einen kurzen Rückblick.",
+   "die Rückblicke",
+   ""
+  ]
+ ],
+ "also": {
+  "13": [
+   "Wenn ich Zeit hätte, dann würde ich dir helfen",
+   "Wenn ich Zeit hätte, könnte ich dir helfen"
+  ],
+  "23": [
+   "Vergleich",
+   "Unterschied"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "Sobald der Chef da ist,",
+     "fangen wir an."
+    ],
+    [
+     "Der Weg ist weit,",
+     "trotzdem gehe ich zu Fuß."
+    ],
+    [
+     "Es ist wichtig,",
+     "genug Wasser zu trinken."
+    ],
+    [
+     "Weißt du,",
+     "ob der Laden noch offen ist?"
+    ],
+    [
+     "Je länger ich warte,",
+     "desto nervöser werde ich."
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Als wir ankamen, hatte das Konzert schon begonnen.",
+    "Als wir ankamen, hatte das Konzert schon beginnen.",
+    "Als wir ankamen, das Konzert hatte schon begonnen."
+   ],
+   "Als wir ankamen, hatte das Konzert schon begonnen."
+  ],
+  [
+   "hear",
+   "Eigentlich wollte ich gestern zum Sport gehen. Aber dann rief meine Tochter an, und wir haben zwei Stunden telefoniert.",
+   [
+    "Sie hat nach dem Sport telefoniert.",
+    "Sie war gestern nicht beim Sport.",
+    "Ihre Tochter war beim Sport."
+   ],
+   "Sie war gestern nicht beim Sport."
+  ],
+  [
+   "gap",
+   "Die Kollegin, ___ ich beim Umzug geholfen habe, hat mir Blumen geschenkt.",
+   "der"
+  ],
+  [
+   "gap",
+   "Während ___ Prüfung darf man nicht telefonieren. (die)",
+   "der"
+  ],
+  [
+   "gap",
+   "Der Patient in Zimmer 4 schläft jetzt. Ich habe vorhin mit ___ Patienten gesprochen. (dieser)",
+   "diesem"
+  ],
+  [
+   "gap",
+   "Wir suchen eine Wohnung mit ___ Balkon. (groß)",
+   "großem"
+  ],
+  [
+   "gap",
+   "In dem kleinen Laden gibt es immer etwas ___ . (besonders)",
+   "Besonderes"
+  ],
+  [
+   "choice",
+   [
+    "Ich habe mein Rad reparieren gelassen.",
+    "Ich habe mein Rad zu reparieren lassen.",
+    "Ich habe mein Rad reparieren lassen."
+   ],
+   "Ich habe mein Rad reparieren lassen."
+  ],
+  [
+   "listen",
+   "Er hätte mich wenigstens anrufen können.",
+   "Er ___ mich wenigstens anrufen können.",
+   "hätte"
+  ],
+  [
+   "rewrite",
+   "Er ist weggegangen. Er hat nicht abgeschlossen. (ohne … zu) → Er ist weggegangen, …",
+   "Er ist weggegangen, ohne abzuschließen."
+  ],
+  [
+   "rewrite",
+   "Man darf hier nicht parken. → Hier darf …",
+   "Hier darf nicht geparkt werden."
+  ],
+  [
+   "rewrite",
+   "Ich habe keine Zeit, deshalb helfe ich dir nicht. → Wenn ich Zeit …",
+   "Wenn ich Zeit hätte, würde ich dir helfen."
+  ],
+  [
+   "order",
+   "Der Kollege, auf den ich warte, kommt später"
+  ],
+  [
+   "order",
+   "Trotz des Regens sind wir spazieren gegangen"
+  ],
+  [
+   "hear",
+   "Guten Tag, hier Keller. Sie hatten mir wegen der Dusche geschrieben. Der Techniker kann am Donnerstag zwischen acht und zehn kommen. Falls niemand zu Hause ist, geben Sie den Schlüssel bitte einem Nachbarn.",
+   [
+    "Der Vermieter bringt den Schlüssel vorbei.",
+    "Der Techniker kommt am Donnerstagabend.",
+    "Am Donnerstag muss jemand die Tür öffnen können."
+   ],
+   "Am Donnerstag muss jemand die Tür öffnen können."
+  ],
+  [
+   "choice",
+   [
+    "Ich verlasse mich auf, dass du pünktlich bist.",
+    "Ich verlasse mich darauf, dass du pünktlich bist.",
+    "Ich verlasse mich darauf, du pünktlich bist."
+   ],
+   "Ich verlasse mich darauf, dass du pünktlich bist."
+  ],
+  [
+   "rewrite",
+   "Marek sagt: „Ich komme morgen später.“ → Marek sagt, dass …",
+   "Marek sagt, dass er morgen später kommt."
+  ],
+  [
+   "rewrite",
+   "Lena fragt: „Wann fängt der Film an?“ → Lena fragt, …",
+   "Lena fragt, wann der Film anfängt."
+  ],
+  [
+   "listen",
+   "Die Unterlagen, um die Sie gebeten haben, schicke ich Ihnen heute.",
+   "Die Unterlagen, um die Sie ___ haben, schicke ich Ihnen heute.",
+   "gebeten"
+  ],
+  [
+   "choice",
+   [
+    "Könnten Sie mir sagen, welche Unterlagen fehlen noch?",
+    "Könnten Sie mir sagen, dass welche Unterlagen noch fehlen?",
+    "Könnten Sie mir sagen, welche Unterlagen noch fehlen?"
+   ],
+   "Könnten Sie mir sagen, welche Unterlagen noch fehlen?"
+  ],
+  [
+   "gap",
+   "Ich weiß noch nicht, ___ ich am Samstag arbeiten muss. Vielleicht ja, vielleicht nein.",
+   "ob"
+  ],
+  [
+   "gap",
+   "Im ___ zu meiner Schwester fahre ich gern Rad. Sie nimmt immer das Auto.",
+   "Gegensatz"
+  ],
+  [
+   "hear",
+   "Ein Kurs am Computer? Ach, ich weiß nicht. Klar, man spart den Weg. Aber ich lerne eben besser, wenn andere Leute im Raum sitzen.",
+   [
+    "Er lernt lieber zusammen mit anderen.",
+    "Er lernt am liebsten allein zu Hause.",
+    "Er findet den Weg zum Kurs zu weit."
+   ],
+   "Er lernt lieber zusammen mit anderen."
+  ],
+  [
+   "choice",
+   [
+    "Nein, da habe ich keine Zeit.",
+    "Samstag geht nicht. Wie wäre es mit Sonntag?",
+    "Grillen finde ich langweilig."
+   ],
+   "Samstag geht nicht. Wie wäre es mit Sonntag?"
+  ],
+  [
+   "gap",
+   "Die Brücke ist vor hundert Jahren gebaut ___ .",
+   "worden"
+  ],
+  [
+   "order",
+   "Statt zu helfen, hat er nur zugesehen"
+  ],
+  [
+   "choice",
+   [
+    "Das ist das Büro unseres neuen Kollege.",
+    "Das ist das Büro unserem neuen Kollegen.",
+    "Das ist das Büro unseres neuen Kollegen."
+   ],
+   "Das ist das Büro unseres neuen Kollegen."
+  ],
+  [
+   "hear",
+   "Liebe Teilnehmer, wegen eines Wasserschadens findet der Unterricht heute nicht in Raum 12, sondern im ersten Stock statt. Der Test, der für heute geplant war, wird auf nächsten Montag verschoben.",
+   [
+    "Heute fällt der ganze Unterricht aus.",
+    "Heute wird kein Test geschrieben.",
+    "Der Test findet im ersten Stock statt."
+   ],
+   "Heute wird kein Test geschrieben."
+  ],
+  [
+   "gap",
+   "Ich habe mich noch nicht ___ gewöhnt, so früh aufzustehen.",
+   "daran"
+  ],
+  [
+   "speak",
+   "Wenn ich mehr Zeit gehabt hätte, hätte ich alles geschafft."
+  ],
+  [
+   "speak",
+   "Insgesamt bin ich mit meinem Deutsch zufrieden."
+  ]
+ ]
+}

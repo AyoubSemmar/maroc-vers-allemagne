@@ -1,0 +1,1130 @@
+{
+ "id": "b1-13",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Was wird kommen? Pläne, Versprechen, Vermutungen",
+ "dialogue": {
+  "titleDe": "Wo bleibt Marek?",
+  "lines": [
+   [
+    "Frau Sommer",
+    "Guten Morgen, Herr Koval! Wissen Sie, wo Herr Nowak ist?"
+   ],
+   [
+    "Oleh",
+    "Nein. Er wird wohl im Stau stehen."
+   ],
+   [
+    "Frau Sommer",
+    "Vermutlich. Dann fangen wir schon an. Wir werden bald drei elektrische Lkws bekommen."
+   ],
+   [
+    "Oleh",
+    "Wirklich? Reicht denn die Batterie bis Aachen und zurück?"
+   ],
+   [
+    "Frau Sommer",
+    "Ja, das haben wir geprüft. Nur der Zeitpunkt steht noch nicht fest. Voraussichtlich kommen sie im März."
+   ],
+   [
+    "Oleh",
+    "Und wer zeigt uns die neue Technik?"
+   ],
+   [
+    "Frau Sommer",
+    "Es wird eine Schulung geben. Ich verspreche Ihnen, dass niemand damit allein bleiben wird."
+   ],
+   [
+    "Oleh",
+    "Gut. Irgendwann werden die Lkws wahrscheinlich ganz ohne uns fahren."
+   ],
+   [
+    "Frau Sommer",
+    "Das glaube ich nicht. Zunächst suche ich sogar noch einen Fahrer!"
+   ],
+   [
+    "Marek",
+    "Entschuldigung! Ich habe eine Stunde im Stau gestanden."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Nein, er vermutet es nur.",
+     "Ja, Marek hat ihn angerufen.",
+     "Ja, er hat ihn gesehen."
+    ],
+    "answer": "Nein, er vermutet es nur."
+   },
+   {
+    "options": [
+     "ob die Batterie reicht",
+     "ob es neue Lkws gibt",
+     "wann genau die Lkws kommen"
+    ],
+    "answer": "wann genau die Lkws kommen"
+   },
+   {
+    "options": [
+     "Sie braucht bald weniger Fahrer.",
+     "Sie möchte jemanden einstellen.",
+     "Sie will die Schulung selbst machen."
+    ],
+    "answer": "Sie möchte jemanden einstellen."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Versprechen",
+      "Ich werde dir helfen."
+     ],
+     [
+      "Vorhersage",
+      "Am Wochenende wird es schneien."
+     ],
+     [
+      "Vermutung über jetzt",
+      "Er wird wohl im Stau stehen."
+     ],
+     [
+      "fester Termin: Präsens",
+      "Am Montag fliege ich nach Wien."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "In Zukunft werden viele Menschen von zu Hause aus arbeiten.",
+    "Ich werde deinen Geburtstag nie wieder vergessen!",
+    "Das Konzert beginnt am Samstag um acht.",
+    "Die neue Linie wird im Mai starten."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Ich habe um drei einen Termin.",
+      "Ich will um drei einen Termin haben.",
+      "Ich werde um drei einen Termin zu haben."
+     ],
+     "answer": "Ich habe um drei einen Termin."
+    },
+    {
+     "say": "Mach dir keine Sorgen. Ich werde niemandem davon erzählen.",
+     "options": [
+      "Sie vermutet etwas.",
+      "Sie verspricht etwas.",
+      "Sie befiehlt etwas."
+     ],
+     "answer": "Sie verspricht etwas."
+    },
+    {
+     "show": "Du ___ sehen, der Kurs macht Spaß!",
+     "options": [
+      "werde",
+      "würdest",
+      "wirst"
+     ],
+     "answer": "wirst"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich weiß es.",
+      "Sie arbeitet noch."
+     ],
+     [
+      "Ich vermute es.",
+      "Sie wird wohl noch arbeiten."
+     ],
+     [
+      "Ich vermute es.",
+      "Sie arbeitet wahrscheinlich noch."
+     ],
+     [
+      "Ich weiß es nicht.",
+      "Vielleicht arbeitet sie noch."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Das Licht ist an. Sie werden wohl zu Hause sein.",
+    "Du wirst wohl recht haben.",
+    "Der Chef ist nicht im Büro, er wird gerade essen.",
+    "Wo ist mein Schlüssel? – Der wird in deiner Jacke stecken."
+   ],
+   "checks": [
+    {
+     "show": "Sie wird wohl krank sein.",
+     "options": [
+      "Ich glaube, dass sie krank ist.",
+      "Ich weiß, dass sie krank ist.",
+      "Ich fürchte, dass sie krank wird."
+     ],
+     "answer": "Ich glaube, dass sie krank ist."
+    },
+    {
+     "say": "Tim geht nicht ans Telefon. Er wird gerade duschen.",
+     "options": [
+      "Er steht wohl unter der Dusche.",
+      "Er wird morgen duschen.",
+      "Er möchte gern duschen."
+     ],
+     "answer": "Er steht wohl unter der Dusche."
+    },
+    {
+     "options": [
+      "Morgen wird er wohl hier sein.",
+      "Er wird wohl gerade einkaufen.",
+      "Nächste Woche wird sie anrufen."
+     ],
+     "answer": "Er wird wohl gerade einkaufen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "vielleicht, eventuell",
+      "Eventuell regnet es."
+     ],
+     [
+      "wohl, vermutlich, wahrscheinlich",
+      "Wahrscheinlich regnet es."
+     ],
+     [
+      "sicher, bestimmt",
+      "Es regnet bestimmt."
+     ],
+     [
+      "auf jeden Fall",
+      "Es regnet auf jeden Fall."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Wir ziehen eventuell nach Hamburg, aber es steht noch nicht fest.",
+    "Die Straße bleibt voraussichtlich bis Mai gesperrt.",
+    "Vermutlich wird die Software am Montag erneuert.",
+    "Ich komme auf jeden Fall, du kannst dich darauf verlassen."
+   ],
+   "checks": [
+    {
+     "show": "Er kommt eventuell zum Fest.",
+     "options": [
+      "Er kommt am Ende sicher.",
+      "Er kommt vielleicht.",
+      "Er kommt mit dem nächsten Zug."
+     ],
+     "answer": "Er kommt vielleicht."
+    },
+    {
+     "options": [
+      "Wahrscheinlich ich muss am Samstag arbeiten.",
+      "Wahrscheinlich am Samstag muss ich arbeiten.",
+      "Wahrscheinlich muss ich am Samstag arbeiten."
+     ],
+     "answer": "Wahrscheinlich muss ich am Samstag arbeiten."
+    },
+    {
+     "say": "Beim Umzug? Klar bin ich da! Darauf kannst du dich verlassen.",
+     "options": [
+      "Sie hilft vielleicht.",
+      "Sie hilft auf jeden Fall.",
+      "Sie hilft auf keinen Fall."
+     ],
+     "answer": "Sie hilft auf jeden Fall."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich lerne viel.",
+      "Ich werde viel lernen."
+     ],
+     [
+      "Ich muss viel lernen.",
+      "Ich werde viel lernen müssen."
+     ],
+     [
+      "Er wird anrufen.",
+      "Ich glaube, dass er anrufen wird."
+     ],
+     [
+      "Wann wird er anrufen?",
+      "Wer weiß, wann er anrufen wird?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ohne Führerschein wirst du die Stelle nicht bekommen können.",
+    "Man wird bald überall mit dem Smartphone bezahlen können.",
+    "Sie verspricht, dass sie sich um alles kümmern wird.",
+    "Niemand weiß, wie sich die Wirtschaft entwickeln wird."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Du wirst mehr üben zu müssen.",
+      "Du wirst müssen mehr üben.",
+      "Du wirst mehr üben müssen."
+     ],
+     "answer": "Du wirst mehr üben müssen."
+    },
+    {
+     "show": "Ich hoffe, dass die Heizung morgen wieder funktionieren ___ .",
+     "options": [
+      "werden",
+      "wird",
+      "würde"
+     ],
+     "answer": "wird"
+    },
+    {
+     "options": [
+      "In zwei Jahren wird mein Sohn schwimmen können.",
+      "In zwei Jahren wird mein Sohn schwimmen kann.",
+      "In zwei Jahren kann mein Sohn schwimmen werden."
+     ],
+     "answer": "In zwei Jahren wird mein Sohn schwimmen können."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "vorhaben",
+      "Ich habe vor, einen Kochkurs zu machen."
+     ],
+     [
+      "planen",
+      "Wir planen, im Juli zu heiraten."
+     ],
+     [
+      "die Absicht haben",
+      "Er hat die Absicht, sich zu beschweren."
+     ],
+     [
+      "wollen",
+      "Sie will Lehrerin werden."
+     ],
+     [
+      "fest geplant: Präsens",
+      "Ab Mai arbeite ich in Teilzeit."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Zunächst lerne ich weiter, danach suche ich eine Stelle.",
+    "Sie hat vor, sich nächstes Jahr selbstständig zu machen.",
+    "Vorläufig wohnen wir noch bei meinen Eltern.",
+    "Was habt ihr am Wochenende vor?"
+   ],
+   "checks": [
+    {
+     "options": [
+      "Morgen will es sonnig.",
+      "Morgen wird es sonnig.",
+      "Morgen will es sonnig sein."
+     ],
+     "answer": "Morgen wird es sonnig."
+    },
+    {
+     "show": "Nach der Ausbildung habe ich vor, ___ .",
+     "options": [
+      "ein Restaurant eröffnen",
+      "ein Restaurant zu eröffnen",
+      "dass ein Restaurant eröffnen"
+     ],
+     "answer": "ein Restaurant zu eröffnen"
+    },
+    {
+     "say": "Die Rechnung muss spätestens am Freitag bezahlt sein.",
+     "options": [
+      "Nach Freitag ist es zu spät.",
+      "Vor Freitag geht es nicht.",
+      "Er weiß noch nicht, wann er zahlt."
+     ],
+     "answer": "Nach Freitag ist es zu spät."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Bis heute Abend habe ich das erledigt.",
+      ""
+     ],
+     [
+      "Bis Montag ist der Brief angekommen.",
+      ""
+     ],
+     [
+      "Bis Juni haben sie die Schule renoviert.",
+      ""
+     ],
+     [
+      "Bis Juni werden sie die Schule renoviert haben.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Bis zum Sommer habe ich genug Geld gespart.",
+    "Gleich haben wir es geschafft!",
+    "Sobald der Techniker alles repariert hat, funktioniert das Internet wieder."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Bis morgen ich habe alles geputzt.",
+      "Bis morgen habe ich alles geputzt.",
+      "Bis morgen hatte ich alles geputzt."
+     ],
+     "answer": "Bis morgen habe ich alles geputzt."
+    },
+    {
+     "show": "„Bis zum 1. Mai werden wir das Haus gebaut haben.“",
+     "options": [
+      "Am 1. Mai ist das Haus fertig.",
+      "Am 1. Mai beginnt der Bau.",
+      "Das Haus wurde letztes Jahr gebaut."
+     ],
+     "answer": "Am 1. Mai ist das Haus fertig."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Veränderung",
+      "Mein Sohn wird morgen zehn."
+     ],
+     [
+      "Zukunft oder Vermutung",
+      "Mein Sohn wird wohl müde sein."
+     ],
+     [
+      "Passiv",
+      "Mein Sohn wird heute untersucht."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Unser Bus wird von einem Computer gesteuert.",
+    "Im Januar wurde es sehr kalt, jetzt ist es wieder mild.",
+    "Diese Krise wird irgendwann vorbei sein.",
+    "Meine Zukunftspläne sind noch nicht ganz klar."
+   ],
+   "checks": [
+    {
+     "show": "Das Haus nebenan wird verkauft.",
+     "options": [
+      "Etwas verändert sich.",
+      "Jemand vermutet etwas.",
+      "Jemand macht etwas mit dem Haus."
+     ],
+     "answer": "Jemand macht etwas mit dem Haus."
+    },
+    {
+     "say": "Die Fortsetzung des Films wurde schon letztes Jahr gezeigt.",
+     "options": [
+      "Es ist schon passiert.",
+      "Es passiert gerade.",
+      "Es wäre möglich, ist aber nicht so."
+     ],
+     "answer": "Es ist schon passiert."
+    },
+    {
+     "options": [
+      "In Zukunft wird es wärmer werden.",
+      "In Zukunft wird es wärmer geworden.",
+      "In Zukunft wird es wärmer worden."
+     ],
+     "answer": "In Zukunft wird es wärmer werden."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Wie kommen wir morgen ans Ziel?",
+   "de": "Wie werden wir in zwanzig Jahren zur Arbeit fahren? Darüber diskutierten am Donnerstag in der Stadthalle drei Fachleute mit rund zweihundert Bürgern.\nDie Verkehrsplanerin Judith Kern glaubt nicht, dass das Auto verschwinden wird. Auf dem Land, sagte sie, wird man noch lange eines brauchen. In den Städten wird es vermutlich weniger Autos geben, weil immer mehr Menschen sich eines teilen. Schon die heutigen Zahlen zeigen diesen Trend.\nDer Ingenieur Paul Roth arbeitet an Bussen, die ohne Fahrer unterwegs sind. Die Technik ist seiner Meinung nach nicht mehr das größte Problem. Offen sind andere Fragen: Wer bezahlt, wenn ein Unfall passiert? Und werden die Fahrgäste einem Computer vertrauen? Einen genauen Zeitpunkt für den Start wollte er nicht nennen.\nDen meisten Applaus bekam eine Zuhörerin aus der letzten Reihe. „Ich bin 71“, sagte sie, „und mir ist egal, ob vorne ein Mensch oder ein Roboter sitzt. Wichtig ist, dass nach acht Uhr abends überhaupt noch ein Bus kommt!“\nDie Stadt will nun zunächst prüfen, auf welchen Strecken abends Busse fehlen. Spätestens im Herbst sollen die Ergebnisse veröffentlicht werden.",
+   "checks": [
+    {
+     "options": [
+      "In zwanzig Jahren fährt niemand mehr Auto.",
+      "In den Städten kaufen immer mehr Leute Autos.",
+      "Außerhalb der Städte bleibt das Auto wichtig."
+     ],
+     "answer": "Außerhalb der Städte bleibt das Auto wichtig."
+    },
+    {
+     "options": [
+      "Sind die Busse technisch möglich?",
+      "Wer trägt die Kosten nach einem Unfall?",
+      "Findet man genug Fahrer?"
+     ],
+     "answer": "Wer trägt die Kosten nach einem Unfall?"
+    },
+    {
+     "options": [
+      "Sie möchte abends mit dem Bus fahren können.",
+      "Sie hat Angst vor Bussen ohne Fahrer.",
+      "Sie wünscht sich einen freundlichen Fahrer."
+     ],
+     "answer": "Sie möchte abends mit dem Bus fahren können."
+    },
+    {
+     "options": [
+      "Sie kauft bis zum Herbst neue Busse.",
+      "Sie sieht nach, wo etwas fehlt.",
+      "Sie fragt noch einmal die Bürger."
+     ],
+     "answer": "Sie sieht nach, wo etwas fehlt."
+    }
+   ]
+  },
+  {
+   "kind": "chat",
+   "titleDe": "Versprochen ist versprochen",
+   "de": "Diego: Tim, das Bad sieht noch genauso aus wie am Sonntag. Du hattest versprochen, es spätestens gestern zu putzen.\nTim: Du hast recht, tut mir leid! Ich musste länger arbeiten und bin um elf ins Bett gefallen.\nDiego: Das kommt vor. Aber diesmal brauche ich einen festen Zeitpunkt. Heute Abend kommen nämlich meine Gäste.\nTim: Ich bin um vier zu Hause und fange sofort an. Um halb sechs wirst du vom Boden essen können!\nDiego: Das muss nicht sein. Ein sauberes Bad reicht mir.\nTim: Versprochen. Die Küche mache ich auch gleich.",
+   "checks": [
+    {
+     "options": [
+      "Tim hat sein Versprechen nicht gehalten.",
+      "Diego hat vergessen, das Bad zu putzen.",
+      "Tim hat das Bad schlecht geputzt."
+     ],
+     "answer": "Tim hat sein Versprechen nicht gehalten."
+    },
+    {
+     "options": [
+      "Er möchte, dass Tim auch kocht.",
+      "Er möchte genau wissen, wann Tim putzt.",
+      "Er möchte, dass alles perfekt ist."
+     ],
+     "answer": "Er möchte genau wissen, wann Tim putzt."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich glaube, die Preise wollen weiter steigen.",
+   "Ich glaube, die Preise werden weiter steigen."
+  ],
+  [
+   "Ich werde dich morgen zu besuchen.",
+   "Ich werde dich morgen besuchen."
+  ],
+  [
+   "Ich werde müssen früher aufstehen.",
+   "Ich werde früher aufstehen müssen."
+  ],
+  [
+   "Ich weiß nicht, ob er wird kommen.",
+   "Ich weiß nicht, ob er kommen wird."
+  ],
+  [
+   "Wir haben vor, umziehen.",
+   "Wir haben vor, umzuziehen."
+  ],
+  [
+   "Bis morgen ich habe es repariert.",
+   "Bis morgen habe ich es repariert."
+  ],
+  [
+   "Im Zukunft möchte ich als Koch arbeiten.",
+   "In Zukunft möchte ich als Koch arbeiten."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo Elena,\ndu hast nach meinen Plänen gefragt. Vorläufig {0} ich weiter in der Bäckerei, das steht fest. Im Juni mache ich die B1-Prüfung. Ich hoffe sehr, dass ich sie bestehen {1} . Danach habe ich {2} , eine Ausbildung zu beginnen. Meine Chefin hat mir schon einen Platz angeboten! Den Vertrag muss ich {3} am 1. August unterschreiben, sonst bekommt ihn jemand anders. Am Anfang wird mein Lohn natürlich etwas niedriger {4} , aber das ist nicht schlimm. Bis Freitag habe ich alle Papiere {5} .\nUnd du? Ich habe lange nichts von dir gehört. Du {6} wohl wieder viel zu tun haben.\nLiebe Grüße\nMateus",
+  "gaps": [
+   [
+    [
+     "gearbeitet",
+     "arbeite",
+     "arbeiten"
+    ],
+    "arbeite"
+   ],
+   [
+    [
+     "wird",
+     "werde",
+     "werden"
+    ],
+    "werde"
+   ],
+   [
+    [
+     "vor",
+     "auf",
+     "an"
+    ],
+    "vor"
+   ],
+   [
+    [
+     "mindestens",
+     "zuletzt",
+     "spätestens"
+    ],
+    "spätestens"
+   ],
+   [
+    [
+     "ist",
+     "zu sein",
+     "sein"
+    ],
+    "sein"
+   ],
+   [
+    [
+     "sammeln",
+     "gesammelt",
+     "sammle"
+    ],
+    "gesammelt"
+   ],
+   [
+    [
+     "wurdest",
+     "willst",
+     "wirst"
+    ],
+    "wirst"
+   ]
+  ]
+ },
+ "produce": {
+  "starts": [
+   [
+    "Wo sehen Sie sich in fünf Jahren?",
+    "In fünf Jahren werde ich hoffentlich als Elektriker arbeiten. Zunächst muss ich aber besser Deutsch lernen."
+   ],
+   [
+    "Eine Freundin geht seit Stunden nicht ans Telefon. Was vermuten Sie?",
+    "Sie wird wohl bei der Arbeit sein. Oder sie hat ihr Handy zu Hause vergessen."
+   ],
+   [
+    "Sie haben Ihrer Nachbarin versprochen, ein Paket abzuholen, und es vergessen.",
+    "Es tut mir leid, ich habe das Paket ganz vergessen. Ich verspreche Ihnen, dass ich es morgen früh hole."
+   ],
+   [
+    "Was haben Sie nach dem Kurs vor?",
+    "Ich habe vor, mich bei drei Firmen zu bewerben. Eventuell mache ich vorher noch ein Praktikum."
+   ],
+   [
+    "Wird es am Wochenende regnen?",
+    "Am Samstag bleibt es wahrscheinlich trocken, aber am Sonntag wird es auf jeden Fall regnen."
+   ]
+  ],
+  "min": 70,
+  "max": 100,
+  "model": "Niemand weiß genau, wie unser Leben in zwanzig Jahren aussehen wird. Ich vermute, dass wir vieles nur noch digital erledigen werden. Roboter werden uns wahrscheinlich schwere Arbeiten abnehmen. In dem Krankenhaus, in dem ich arbeite, fährt schon heute einer die Wäsche durch den Keller. Aber ein freundliches Wort wird keine Maschine ersetzen können. Deshalb wird es meinen Beruf auf jeden Fall noch geben. Einerseits freue ich mich auf die neue Technik, andererseits habe ich Angst, dass wir weniger miteinander sprechen werden."
+ },
+ "words": [
+  [
+   "die Zukunft",
+   "noun",
+   "Über die Zukunft macht er sich wenig Sorgen.",
+   "",
+   ""
+  ],
+  [
+   "zukünftig",
+   "adjective",
+   "Meine zukünftige Chefin ist sehr freundlich.",
+   "",
+   ""
+  ],
+  [
+   "voraussichtlich",
+   "adverb",
+   "Die Reparatur dauert voraussichtlich drei Tage.",
+   "",
+   ""
+  ],
+  [
+   "vermutlich",
+   "adverb",
+   "Vermutlich hat sie deine Nachricht nicht gelesen.",
+   "",
+   ""
+  ],
+  [
+   "eventuell",
+   "adverb",
+   "Ich komme eventuell zehn Minuten später.",
+   "",
+   ""
+  ],
+  [
+   "die Wettervorhersage",
+   "noun",
+   "Laut Wettervorhersage wird es am Sonntag windig.",
+   "die Wettervorhersagen",
+   ""
+  ],
+  [
+   "der Trend",
+   "noun",
+   "Der Trend geht zu kleineren Wohnungen.",
+   "die Trends",
+   ""
+  ],
+  [
+   "die Änderung",
+   "noun",
+   "Bitte melden Sie uns jede Änderung Ihrer Adresse.",
+   "die Änderungen",
+   ""
+  ],
+  [
+   "die Mobilität",
+   "noun",
+   "Ein Rad mit Motor bedeutet für sie mehr Mobilität.",
+   "",
+   ""
+  ],
+  [
+   "digital",
+   "adjective",
+   "Den Antrag kann man auch digital stellen.",
+   "",
+   ""
+  ],
+  [
+   "die Wirtschaft",
+   "noun",
+   "Die Wirtschaft ist in diesem Jahr kaum gewachsen.",
+   "",
+   ""
+  ],
+  [
+   "die Krise",
+   "noun",
+   "Nach der Krise fanden viele wieder Arbeit.",
+   "die Krisen",
+   ""
+  ],
+  [
+   "weltweit",
+   "adjective",
+   "Die Firma hat weltweit 5.000 Mitarbeiter.",
+   "",
+   ""
+  ],
+  [
+   "realisieren",
+   "verb",
+   "Endlich können wir unseren Traum realisieren.",
+   "",
+   "+ Akkusativ; hat realisiert"
+  ],
+  [
+   "fortsetzen",
+   "verb",
+   "Nach der Pause setzen wir das Gespräch fort.",
+   "",
+   "+ Akkusativ; hat fortgesetzt"
+  ],
+  [
+   "die Fortsetzung",
+   "noun",
+   "Die Fortsetzung der Serie kommt im Herbst.",
+   "die Fortsetzungen",
+   ""
+  ],
+  [
+   "zunächst",
+   "adverb",
+   "Zunächst war sie sehr still, dann erzählte sie viel.",
+   "",
+   ""
+  ],
+  [
+   "spätestens",
+   "adverb",
+   "Wir müssen spätestens um sieben losfahren.",
+   "",
+   ""
+  ],
+  [
+   "vorläufig",
+   "adjective",
+   "Das ist nur ein vorläufiger Plan.",
+   "",
+   ""
+  ],
+  [
+   "der Zeitpunkt",
+   "noun",
+   "Für ein Gespräch ist das kein guter Zeitpunkt.",
+   "die Zeitpunkte",
+   ""
+  ],
+  [
+   "jederzeit",
+   "adverb",
+   "Sie können mich jederzeit anrufen.",
+   "",
+   ""
+  ],
+  [
+   "irgendwann",
+   "adverb",
+   "Irgendwann möchte ich die Berge sehen.",
+   "",
+   ""
+  ],
+  [
+   "heutig-",
+   "adjective",
+   "In der heutigen Zeitung steht nichts darüber.",
+   "",
+   "der heutige, die heutige, das heutige"
+  ],
+  [
+   "nun",
+   "adverb",
+   "Der Umzug ist vorbei, nun können wir uns ausruhen.",
+   "",
+   ""
+  ],
+  [
+   "diesmal",
+   "adverb",
+   "Diesmal nehme ich einen Schirm mit.",
+   "",
+   ""
+  ],
+  [
+   "feststehen",
+   "verb",
+   "Der Termin steht fest: Montag um neun.",
+   "",
+   "stand fest, hat festgestanden"
+  ],
+  [
+   "der Faktor",
+   "noun",
+   "Der Preis ist ein wichtiger Faktor.",
+   "die Faktoren",
+   ""
+  ],
+  [
+   "vorkommen",
+   "verb",
+   "Solche Fehler kommen selten vor.",
+   "",
+   "kam vor, ist vorgekommen"
+  ],
+  [
+   "der Bedarf",
+   "noun",
+   "Der Bedarf an Pflegekräften ist groß.",
+   "",
+   "an + Dativ"
+  ],
+  [
+   "reichen",
+   "verb",
+   "Das Brot reicht nicht für alle.",
+   "",
+   "hat gereicht"
+  ],
+  [
+   "der Stern",
+   "noun",
+   "Heute Nacht sieht man viele Sterne.",
+   "die Sterne",
+   ""
+  ],
+  [
+   "starten",
+   "verb",
+   "Das Flugzeug ist pünktlich gestartet.",
+   "",
+   "ist gestartet; + Akkusativ: hat gestartet"
+  ],
+  [
+   "bestimmt",
+   "adverb",
+   "Du hast bestimmt Hunger nach der langen Fahrt.",
+   "",
+   ""
+  ],
+  [
+   "die künstliche Intelligenz",
+   "noun",
+   "Die künstliche Intelligenz hilft beim Übersetzen.",
+   "",
+   "die KI"
+  ],
+  [
+   "der Roboter",
+   "noun",
+   "Der Roboter putzt jede Nacht den Boden.",
+   "die Roboter",
+   ""
+  ]
+ ],
+ "also": {
+  "27": [
+   "Wenn ich die Stelle bekomme, dann ziehe ich um",
+   "Wenn ich die Stelle bekomme, werde ich umziehen"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "Es klopft.",
+     "Das wird der Nachbar sein."
+    ],
+    [
+     "Keine Angst!",
+     "Ich werde auf dich aufpassen."
+    ],
+    [
+     "Das Wetter im Norden:",
+     "Am Abend wird es schneien."
+    ],
+    [
+     "Das steht schon fest:",
+     "Am 3. Mai habe ich Prüfung."
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Bald werdest du alles verstehen.",
+    "Bald wirst du alles zu verstehen.",
+    "Bald wirst du alles verstehen."
+   ],
+   "Bald wirst du alles verstehen."
+  ],
+  [
+   "gap",
+   "Ihr ___ staunen, wenn ihr das Haus seht!",
+   "werdet"
+  ],
+  [
+   "gap",
+   "Im Garten ist es still. Die Kinder ___ wohl schon schlafen.",
+   "werden"
+  ],
+  [
+   "hear",
+   "Ruf sie jetzt nicht an. Sie wird noch im Unterricht sitzen.",
+   [
+    "Er weiß, dass sie morgen Unterricht hat.",
+    "Er möchte, dass sie Unterricht nimmt.",
+    "Er glaubt, dass sie gerade Unterricht hat."
+   ],
+   "Er glaubt, dass sie gerade Unterricht hat."
+  ],
+  [
+   "choice",
+   [
+    "Ich bin auf jeden Fall dabei.",
+    "Ich bin wahrscheinlich dabei.",
+    "Ich bin eventuell dabei."
+   ],
+   "Ich bin auf jeden Fall dabei."
+  ],
+  [
+   "hear",
+   "Ob ich umziehe? Das hängt von der neuen Stelle ab. Eventuell im Herbst.",
+   [
+    "Er zieht im Herbst auf jeden Fall um.",
+    "Der Umzug steht noch nicht fest.",
+    "Er will auf keinen Fall umziehen."
+   ],
+   "Der Umzug steht noch nicht fest."
+  ],
+  [
+   "order",
+   "Morgen werde ich länger arbeiten müssen"
+  ],
+  [
+   "gap",
+   "Mit dem neuen Zug wird man in vier Stunden in Berlin sein ___ .",
+   "können"
+  ],
+  [
+   "choice",
+   [
+    "Ich denke, dass es heute noch regnen wird.",
+    "Ich denke, dass es heute noch wird regnen.",
+    "Ich denke, dass wird es heute noch regnen."
+   ],
+   "Ich denke, dass es heute noch regnen wird."
+  ],
+  [
+   "rewrite",
+   "Der Zug hat wahrscheinlich Verspätung. (wohl) → Der Zug wird …",
+   "Der Zug wird wohl Verspätung haben."
+  ],
+  [
+   "rewrite",
+   "Wir planen, im Sommer zu heiraten. (vorhaben) → Wir haben …",
+   "Wir haben vor, im Sommer zu heiraten."
+  ],
+  [
+   "choice",
+   [
+    "In zehn Jahren will es mehr Roboter geben.",
+    "In zehn Jahren wird es mehr Roboter geben.",
+    "In zehn Jahren wird es mehr Roboter zu geben."
+   ],
+   "In zehn Jahren wird es mehr Roboter geben."
+  ],
+  [
+   "gap",
+   "Bis morgen früh habe ich den Text ___ . (übersetzen)",
+   "übersetzt"
+  ],
+  [
+   "listen",
+   "Die Preise werden voraussichtlich weiter steigen.",
+   "Die Preise werden ___ weiter steigen.",
+   "voraussichtlich"
+  ],
+  [
+   "listen",
+   "Mit vierzig wurde sie Chefin der Firma.",
+   "Mit vierzig ___ sie Chefin der Firma.",
+   "wurde"
+  ],
+  [
+   "choice",
+   [
+    "Das Zimmer wird geputzt.",
+    "Das Zimmer wird warm.",
+    "Das Zimmer wird frei sein."
+   ],
+   "Das Zimmer wird frei sein."
+  ],
+  [
+   "gap",
+   "Geben Sie das Formular ___ am Freitag ab, am Montag nehmen wir es nicht mehr an. (spät)",
+   "spätestens"
+  ],
+  [
+   "gap",
+   "Es gibt eine ___ im Fahrplan: Der Bus fährt jetzt alle zehn Minuten. (ändern)",
+   "Änderung"
+  ],
+  [
+   "hear",
+   "Morgen bleibt es im Süden zunächst trocken. Am Nachmittag kommen Wolken, und spätestens am Abend wird es stark regnen. Im Norden wird es mild, bei zwölf Grad.",
+   [
+    "Im Süden sollte man am Vormittag wandern.",
+    "Im Süden regnet es den ganzen Tag.",
+    "Im Norden wird es sehr kalt."
+   ],
+   "Im Süden sollte man am Vormittag wandern."
+  ],
+  [
+   "hear",
+   "Und nun der Verkehr: Auf der A3 in Richtung Frankfurt gab es einen Unfall. Die Autobahn bleibt voraussichtlich bis 18 Uhr gesperrt. Fahren Sie bitte über die A45.",
+   [
+    "Auf der A45 gab es einen Unfall.",
+    "Am Nachmittag sollte man eine andere Strecke nehmen.",
+    "Ab 18 Uhr ist die A3 geschlossen."
+   ],
+   "Am Nachmittag sollte man eine andere Strecke nehmen."
+  ],
+  [
+   "order",
+   "Ich verspreche dir, dass ich pünktlich sein werde"
+  ],
+  [
+   "rewrite",
+   "Ich hole dich vom Flughafen ab. (Versprechen) → Ich werde …",
+   "Ich werde dich vom Flughafen abholen."
+  ],
+  [
+   "choice",
+   [
+    "Am Montag fange ich mit dem Buch an.",
+    "Ich habe das Buch am Montag gekauft.",
+    "Am Montag bin ich mit dem Buch fertig."
+   ],
+   "Am Montag bin ich mit dem Buch fertig."
+  ],
+  [
+   "gap",
+   "Ich hatte nicht die ___ , dich zu verletzen. Es tut mir leid.",
+   "Absicht"
+  ],
+  [
+   "gap",
+   "Zurzeit ___ neben der Schule ein Radweg gebaut.",
+   "wird"
+  ],
+  [
+   "rewrite",
+   "Vielleicht bekomme ich die Stelle. Dann ziehe ich um. → Wenn ich die Stelle …",
+   "Wenn ich die Stelle bekomme, ziehe ich um."
+  ],
+  [
+   "choice",
+   [
+    "Trotz die Wirtschaft in der Krise ist, stellt die Firma Leute ein.",
+    "Obwohl die Wirtschaft in der Krise ist, stellt die Firma Leute ein.",
+    "Obwohl die Wirtschaft ist in der Krise, stellt die Firma Leute ein."
+   ],
+   "Obwohl die Wirtschaft in der Krise ist, stellt die Firma Leute ein."
+  ],
+  [
+   "order",
+   "Irgendwann wird ein Roboter das Essen kochen"
+  ],
+  [
+   "hear",
+   "Letzte Woche hat mein Vermieter gesagt: Spätestens am Freitag kommt jemand wegen der Heizung. Heute ist Montag, und ich sitze immer noch im Mantel am Tisch.",
+   [
+    "Die Heizung funktioniert seit Freitag wieder.",
+    "Der Vermieter hatte keine Zeit für ein Gespräch.",
+    "Der Vermieter hat sein Versprechen nicht gehalten."
+   ],
+   "Der Vermieter hat sein Versprechen nicht gehalten."
+  ],
+  [
+   "speak",
+   "Er wird wohl noch im Büro sein."
+  ],
+  [
+   "speak",
+   "Ich verspreche dir, dass ich daran denken werde."
+  ]
+ ]
+}
