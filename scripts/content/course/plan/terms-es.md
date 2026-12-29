@@ -125,3 +125,5 @@ Neutral Latin American Spanish. Give the German term in brackets the first time 
 | Partner in der Prüfung; Altersheim; Stau | la persona que hace el examen contigo; residencia de ancianos; embotellamiento | pareja; asilo; atorado |
 | German words or sentences (also wrong ones) inside Spanish text | „…“ | “…” (only for Spanish) |
 | Modul, Modellsatz, Antwortbogen, Aufsicht; Folie, Vortrag (exam) | módulo, examen modelo, hoja de respuestas, vigilante; diapositiva, presentación | |
+| Sprachbausteine; Lücke, Wortbank; Überschrift, Anzeige, Abschnitt (exam) | Sprachbausteine (German kept); hueco, banco de palabras; titular, anuncio, párrafo | |
+| Integrationskurs, Orientierungskurs; Wegweiser, Ausweis; Sehr geehrte … | curso de integración, curso de orientación; directorio (letrero), identificación | |
