@@ -80,3 +80,12 @@ Fixed after the check of A2 (last 15 lessons):
 - Prüfungspartner = pasangan ujian Anda. Wrong: pasangan Anda (= husband or wife).
 - No Indonesian endings on German words: "zu belum ada", not "zu-nya kurang".
 - German quotes always in „…“, also when they start with "…".
+
+Added with B1 (b1-20): B1 Dialekt = dialek; B1 Hochdeutsch = Hochdeutsch (bahasa Jerman baku); B1 Aussprache = pelafalan; B1 Betonung = tekanan suara, stressed = ditekan; B1 Muttersprache / Zweitsprache / Fremdsprache = bahasa ibu / kedua / asing; B1 Wortfamilie = keluarga kata; B1 Lücke = bagian kosong; B1 duzen / siezen = memakai du / Sie; B1 Herkunft = asal; B1 Prüfer = penguji.
+Added with b1-21: B1 Präteritum (name it once as bentuk lampau satu kata, then "Präteritum"); B1 kata kerja beraturan / tidak beraturan / campuran (regular / irregular / mixed verbs); B1 Märchen = dongeng; B1 Burg = puri; B1 Figur (novel) = tokoh.
+Added with b1-18: B1 Zeitsatz = anak kalimat waktu; B1 clause word (weil, als ...) = kata penghubung; B1 Adverb = kata keterangan; B1 gap text = teks bercelah, Lücke = celah / bagian kosong; B1 Waschsalon = tempat cuci umum; B1 obwohl = walaupun; B1 sobald / solange = begitu / selama; B1 während = selagi.
+Added with b1-08: B1 Plusquamperfekt (keep the German word; "lampau sebelum lampau"); B1 Dieb / Einbrecher / Einbruch / Täter / Zeuge = pencuri / pembobol rumah / pembobolan / pelaku / saksi; B1 Zustand = keadaan.
+Added with b1-05: B1 Grund / Folge / Gegensatz = alasan / akibat / pertentangan; B1 nämlich = soalnya (not yaitu); B1 zwar … aber = memang …, tetapi; B1 Braten = daging panggang; B1 Kloß = bola kentang rebus.
+Added with b1-22: B1 sowohl … als auch = baik … maupun; B1 entweder … oder = entah … atau; B1 weder … noch = tidak … dan juga tidak; B1 je … desto = makin … makin; B1 zweiteilige Konnektoren = kata berpasangan; B1 sodass = sehingga; B1 Melodie (Satz) = nada; B1 fair (sport) = sportif.
+Added with b1-19: B1 Infinitiv mit zu = infinitif dengan zu; B1 Verneinung word (nicht, kein, nie) = kata penyangkal; B1 versuchen / vorhaben = berusaha / berniat; B1 Bescheid geben = memberi kabar; B1 Pflegeausbildung = pendidikan sebagai perawat.
+Added with b1-23: B1 lassen = minta dikerjakan / mengizinkan / meninggalkan; B1 ohne … zu / statt … zu = tanpa … / alih-alih …; B1 Werkstatt = bengkel; B1 Kostenvoranschlag = perkiraan biaya (tertulis); B1 Änderungsschneiderei = tukang permak.
