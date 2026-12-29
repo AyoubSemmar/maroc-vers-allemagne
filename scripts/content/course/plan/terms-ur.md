@@ -120,6 +120,14 @@ Urdu vocabulary, not Hindi in Arabic letters. Give the German term in brackets t
 | da-word (da-Wort) | da والا لفظ | | B1 |
 | one of several (einer der …) | کئی میں سے ایک | | B1 |
 | adjective used as a noun | اسم کے طور پر استعمال ہونے والی صفت | | B1 |
+| true or false (exam task) | صحیح یا غلط | درست یا غلط | B1 |
+| point(s) to write about (Leitpunkte) | نکتہ، نکتے | نکات | B1 |
+| key words, cue words | اہم الفاظ | اشاراتی الفاظ | B1 |
+| practice exam; model exam (Modelltest, Modellsatz) | مشقی امتحان؛ نمونے کا امتحان | | B1 |
+| instructions with Sie | سنیں، پڑھیں، لکھیں، دیں، کریں | سنیے، پڑھیے، لکھیے، دیجیے (A1 and A2 homework still has them) | B1 |
+| a friend of the learner (Freundin) | آپ کی دوست (also right for men) | آپ کی سہیلی | B1 |
+| voice message; old people's home | صوتی پیغام؛ اولڈ ایج ہوم | وائس میسج | B1 |
+| arrows and quotes | always "→" (the page turns it); “…” around Urdu, „…“ only around German; ہوگا in one word | "←" | B1 |
 
 
 ## B1, fixed for all later lessons
