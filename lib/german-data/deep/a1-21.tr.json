@@ -1,12 +1,12 @@
 {
  "title": "Evet, hayır ve doch — Ja, nein, doch",
- "intro": "wie, wo ve woher ile soru sormayı zaten biliyorsunuz. Şimdi evet veya hayır diye cevap verilen soruları öğreniyorsunuz. Küçük **doch** kelimesini de öğreniyorsunuz. Bu kelime birçok öğrenciyi şaşırtır. Sonunda konuşma sınavının 2. bölümündeki soru kartlarına çalışıyorsunuz: kartta bir kelime yazar ve siz ondan bir soru yaparsınız.",
+ "intro": "wie, wo ve woher ile soru sormayı zaten biliyorsunuz. Şimdi evet veya hayır diye cevap verilen soruları öğreniyorsunuz. Küçük **doch** kelimesini de öğreniyorsunuz. Bu kelime birçok öğrenciyi şaşırtır. Sonunda konuşma sınavının 2. bölümündeki soru kartlarına çalışıyorsunuz: kartta bir kelime yazar ve siz o kelimeyle bir soru kurarsınız.",
  "goals": [
   "cevabı **ja** veya **nein** olan bir soru sormak",
   "**doch** kelimesini doğru yerde kullanmak",
   "kısa ve nazik cevap vermek: **Ja, klar. Vielleicht. Ich weiß nicht.**",
   "ne zaman, neden ve nereye diye sormak: **wann, warum, wohin**",
-  "sınav kartındaki tek bir kelimeden soru yapmak"
+  "sınav kartındaki tek bir kelimeyle soru kurmak"
  ],
  "dialogue": {
   "scene": "Diego, Priya'yı arıyor. Diego ile Jonas'ın bugün için bir planı var. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve içindeki soruları bulun.",
@@ -20,7 +20,7 @@
    "Evdeyiz.",
    "Peki Amina? O da geliyor mu?",
    "Bilmiyorum. Sanırım evet.",
-   "Tamam, hemen geliyorum. Görüşürüz!"
+   "Tamam, hemen geliyorum. Birazdan görüşürüz!"
   ],
   "checks": [
    [
@@ -66,7 +66,7 @@
      "Tek fiil yeter: trinkst."
     ],
     [
-     "Bu cümleden bir soru yapın.",
+     "Bu cümleyi soruya çevirin.",
      "Fiil 1. konuma geçer.",
      "Burada fiil sonda. Başta olmalı.",
      "Fiil ekini korur: Oleh lern**t**."
@@ -85,7 +85,7 @@
     [
      "Evet, tabii.",
      "Evet, elbette.",
-     "Hayır, maalesef değil.",
+     "Hayır, maalesef.",
      "Belki.",
      "Sanırım evet.",
      "Sanmıyorum.",
@@ -126,7 +126,7 @@
     "Yorgun değil misin? – Yorgunum, hem de çok!",
     "Jonas bugün çalışmıyor mu? – Hayır, evde.",
     "Hiç ders çalışmıyor musun? – Çalışıyorum, her gün!",
-    "Bu Frau Berger değil. – Hayır, o!"
+    "Bu Frau Berger değil. – Hayır, Frau Berger!"
    ],
    "checks": [
     [
@@ -139,7 +139,7 @@
      "Bugün geliyorsunuz. Ne cevap verirsiniz?",
      "Soruda nicht yok: **ja**.",
      "doch için nicht veya nie içeren bir soru gerekir.",
-     "Bu, gelmiyorsunuz demektir."
+     "Bu, gelmediğiniz anlamına gelir."
     ]
    ]
   },
@@ -155,8 +155,8 @@
     [
      "(Ben de!)",
      "(Ben de!)",
-     "(Ben de öyle: hayır.)",
-     "(Ben de öyle: hayır.)"
+     "(Ben de çalışmıyorum.)",
+     "(Ben de içmem.)"
     ]
    ],
    "examples": [
@@ -182,9 +182,9 @@
   },
   {
    "title": "Wann? Warum? Wohin?",
-   "text": "Üç yeni soru kelimesi var. Kalıp bildiğiniz gibidir: Soru kelimesi, fiil, kişi.\n\n• **Wann** kommst du? zamanı sorar: Morgen. / Jetzt.\n• **Warum** lernst du Deutsch? nedeni sorar. Basit bir cümleyle cevap verin: Ich arbeite in Köln.\n• **Wohin** reist du? yönü sorar. Şehirlerde ve çoğu ülkede cevapta **nach** bulunur: Nach Berlin.\n\nŞimdi yer için üç kelimeniz var. Karşılaştırın:\n\n1. **Wo** wohnst du? – **In** Berlin. (oradasınız)\n2. **Woher** kommst du? – **Aus** Berlin. (oradan buraya)\n3. **Wohin** reist du? – **Nach** Berlin. (buradan oraya)\n\nW sorusunun cevabı hiçbir zaman ja veya nein olmaz. Bu soru bir bilgi ister.",
+   "text": "Üç yeni soru kelimesi var. Sıra bildiğiniz gibidir: soru kelimesi, fiil, kişi.\n\n• **Wann** kommst du? zamanı sorar: Morgen. / Jetzt.\n• **Warum** lernst du Deutsch? nedeni sorar. Basit bir cümleyle cevap verin: Ich arbeite in Köln.\n• **Wohin** reist du? yönü sorar. Şehirlerde ve çoğu ülkede cevapta **nach** bulunur: Nach Berlin.\n\nŞimdi yer için üç kelimeniz var. Karşılaştırın:\n\n1. **Wo** wohnst du? – **In** Berlin. (oradasınız)\n2. **Woher** kommst du? – **Aus** Berlin. (oradan buraya)\n3. **Wohin** reist du? – **Nach** Berlin. (buradan oraya)\n\nW sorusunun (soru kelimesiyle başlayan sorunun) cevabı hiçbir zaman ja veya nein olmaz. Bu soru bir bilgi ister.",
    "head": [
-    "Soru kelimesi",
+    "soru kelimesi",
     "soru",
     "cevap"
    ],
@@ -273,7 +273,7 @@
     "cevap"
    ],
    "examples": [
-    "Affedersiniz, İngilizce konuşuyor musunuz?",
+    "Affedersiniz, İngilizce biliyor musunuz?",
     "Bugün bir cevap alacak mıyım?",
     "Bu mümkün mü?"
    ],
@@ -294,7 +294,7 @@
   },
   {
    "title": "Sınav kartları: bir kelime, bir soru",
-   "text": "Konuşma sınavının 2. bölümünde bir kart çekersiniz. Kartta bir **konu** ve bir **kelime** yazar, örneğin: konu „Essen und Trinken“ (yeme ve içme), kelime „Kaffee“. Başka bir kişiye bu kelimeyle ya da bu kelime hakkında bir soru sorarsınız. O kişi cevap verir. Sonra biri size sorar.\n\nKelimeden soruya üç adım:\n\n1. Kelimeye hangi **fiil** uyar? Kaffee → trinken\n2. ja veya nein mi istiyorum? → fiil başa. Daha fazla bilgi mi istiyorum? → Soru kelimesi başa.\n3. **Sie** kelimesini ve **-en** ekini ekleyin.\n\nHer kart için birçok doğru soru vardır. Kısa ve doğru bir soru yeter. Aklınıza başka fiil gelmezse **haben** birçok isimle işinizi görür: Haben Sie …?\n\nTablodaki iki ifade yenidir: **zum Frühstück** “kahvaltıda” demektir, **die Kinder** ise “çocuklar” demektir.",
+   "text": "Konuşma sınavının 2. bölümünde bir kart çekersiniz. Kartta bir **konu** ve bir **kelime** yazar, örneğin: konu „Essen und Trinken“ (yeme ve içme), kelime „Kaffee“. Başka bir kişiye bu kelimeyle ya da bu kelime hakkında bir soru sorarsınız. O kişi cevap verir. Sonra biri size sorar.\n\nKelimeden soruya üç adım:\n\n1. Kelimeye hangi **fiil** uyar? Kaffee → trinken\n2. ja veya nein mi istiyorum? → fiil başa. Daha fazla bilgi mi istiyorum? → soru kelimesi başa.\n3. **Sie** kelimesini ve **-en** ekini ekleyin.\n\nHer kart için birçok doğru soru vardır. Kısa ve doğru bir soru yeter. Aklınıza başka fiil gelmezse **haben** birçok isimle işinizi görür: Haben Sie …?\n\nTablodaki iki ifade yenidir: **zum Frühstück** “kahvaltıda” demektir, **die Kinder** ise “çocuklar” demektir.",
    "head": [
     "kart",
     "soru"
@@ -362,11 +362,11 @@
    "Ev ödevlerini hep yapıyor musunuz? – Hayır, sadece bazen.",
    "Kitap kaç para? – On iki euro."
   ],
-  "task": "Karim Almanca kursunuza yeni geldi. Onu daha yakından tanımak istiyorsunuz. Ona sorular içeren bir mesaj yazın (20-45 kelime).",
+  "task": "Karim Almanca kursunuza yeni geldi. Onu daha yakından tanımak istiyorsunuz. Ona sorular içeren bir mesaj yazın (20 ila 45 kelime).",
   "points": [
    "kim olduğunuz",
    "fiilin başta olduğu en az iki soru",
-   "Soru kelimesiyle en az bir soru",
+   "soru kelimesiyle başlayan en az bir soru",
    "bugün gelip gelmediğini sorun"
   ],
   "check": [
@@ -395,7 +395,7 @@
    "Arjun Hintçe de konuşuyor."
   ],
   [
-   "... de değil, ben de öyle (olumsuz)",
+   "de … değil; ben de (olumsuz cümleden sonra)",
    "Ben de gelmiyorum."
   ],
   [
@@ -489,11 +489,11 @@
    "Fiil Elif (sie) için ek alır: wohn**t**, ve 1. konumda durur."
   ],
   [
-   "Fiili başa koyarak soru yapın.",
+   "Fiili başa koyarak soru kurun.",
    "Fiil 1. konuma geçer ve ekini korur."
   ],
   [
-   "Fiili başa koyarak kibar bir soru yapın.",
+   "Fiili başa koyarak kibar bir soru kurun.",
    "Fiil 1. konuma geçer, sonra Sie."
   ],
   [
@@ -530,7 +530,7 @@
   ],
   [
    "Nedeni soran soru kelimesini yazın.",
-   "Neden otobüs: warum."
+   "Cevap nedeni söylüyor (otobüs geliyor): warum."
   ],
   [
    "Soruyu dinleyin. Hangi cevap uygun?",
@@ -557,7 +557,7 @@
    "Soru kelimesi, fiil, kişi, zaman, nicht."
   ],
   [
-   "Bir sınav kartı görüyorsunuz. Sie ile yalnızca üç kelimelik kısa bir soru yapın.",
+   "Bir sınav kartı görüyorsunuz. Sie ile yalnızca üç kelimelik kısa bir soru kurun.",
    "Fiil 1. konumda, sonra Sie, sonra karttaki kelime."
   ],
   [
@@ -585,7 +585,7 @@
    "leider “maalesef” demektir. “Hayır” cevabını kibarlaştırır."
   ],
   [
-   "Kibarca söyleyin: Siz de çay içiyor musunuz?",
+   "Almanca ve kibarca söyleyin: Siz de çay içiyor musunuz?",
    ""
   ],
   [
@@ -609,7 +609,7 @@
    "Wie alt 1. konumda, sonra fiil, sonra kişi."
   ],
   [
-   "Biri soruyor: „Kommst du nicht?“ Deyin ki: Yok, geliyorum, birazdan geliyorum.",
+   "Biri soruyor: „Kommst du nicht?“ Almanca söyleyin: Yok, birazdan geliyorum.",
    ""
   ]
  ]
