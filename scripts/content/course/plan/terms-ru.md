@@ -75,3 +75,4 @@ Give the German term in brackets the first time a lesson uses it. After that onl
 | zweiteilige Konnektoren: sowohl … als auch, je … desto (B1) | слова из двух частей, пара; первая / вторая часть пары | «парные коррелятивы» |
 | lassen + Infinitiv (B1) | отдать сделать (кто-то делает это для меня); разрешать; оставлять | «каузатив» |
 | Komparativ (B1 lessons) | сравнительная степень | «компаратив» |
+| Konjunktiv II (B1) | конъюнктив II (Konjunktiv II): нереальное «бы» | «сослагательное» alone |
