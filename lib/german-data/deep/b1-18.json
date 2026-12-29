@@ -1,0 +1,1262 @@
+{
+ "id": "b1-18",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Als, während, bis, seitdem: Zeitsätze",
+ "dialogue": {
+  "titleDe": "Wie habt ihr euch kennengelernt?",
+  "lines": [
+   [
+    "Amina",
+    "Sag mal, Carla, wie hast du eigentlich deinen Mann kennengelernt?"
+   ],
+   [
+    "Carla",
+    "Im Waschsalon! Als ich nach Köln kam, hatte ich keine Waschmaschine."
+   ],
+   [
+    "Amina",
+    "Und Mehmet auch nicht?"
+   ],
+   [
+    "Carla",
+    "Genau. Jeden Montag saßen wir dort und warteten, bis die Wäsche fertig war."
+   ],
+   [
+    "Amina",
+    "Und dann hast du dich verliebt?"
+   ],
+   [
+    "Carla",
+    "Nicht sofort. Bevor er mich zum ersten Kaffee einlud, vergingen drei Monate!"
+   ],
+   [
+    "Amina",
+    "Und wer macht die Wäsche heute?"
+   ],
+   [
+    "Carla",
+    "Er. Seitdem wir verheiratet sind, haben wir eine eigene Maschine. Während ich koche, macht er die Wäsche."
+   ],
+   [
+    "Amina",
+    "Das gefällt mir. Streitet ihr nie?"
+   ],
+   [
+    "Carla",
+    "Doch, ständig! Aber sobald das Essen auf dem Tisch steht, ist alles wieder gut."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Sie arbeiteten dort zusammen.",
+     "Beide hatten zu Hause keine Waschmaschine.",
+     "Carla suchte dort eine Wohnung."
+    ],
+    "answer": "Beide hatten zu Hause keine Waschmaschine."
+   },
+   {
+    "options": [
+     "Sie haben geheiratet.",
+     "Sie haben zusammen gekocht.",
+     "Sie haben nur auf ihre Wäsche gewartet."
+    ],
+    "answer": "Sie haben nur auf ihre Wäsche gewartet."
+   },
+   {
+    "options": [
+     "Er wäscht.",
+     "Er deckt den Tisch.",
+     "Er geht in den Waschsalon."
+    ],
+    "answer": "Er wäscht."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "als",
+      "Als ich sie zum ersten Mal sah, war sie 18."
+     ],
+     [
+      "",
+      "wenn",
+      "Immer wenn er anrief, war ich glücklich."
+     ],
+     [
+      "",
+      "wenn",
+      "Wenn du kommst, koche ich etwas."
+     ],
+     [
+      "",
+      "wann",
+      "Ich weiß nicht, wann sie heiraten."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Als ich in der Schule war, war ich in meine Lehrerin verliebt.",
+    "Jedes Mal, wenn wir uns treffen, reden wir über die Jugend.",
+    "In meiner Jugend gab es noch keine Handys."
+   ],
+   "checks": [
+    {
+     "show": "___ mein Sohn geboren wurde, lebten wir noch in Bonn.",
+     "options": [
+      "Wenn",
+      "Wann",
+      "Als"
+     ],
+     "answer": "Als"
+    },
+    {
+     "show": "Jedes Mal, ___ sie sich stritten, ging er spazieren.",
+     "options": [
+      "wenn",
+      "als",
+      "ob"
+     ],
+     "answer": "wenn"
+    },
+    {
+     "options": [
+      "Als ich nach Köln kam, ich kannte niemanden.",
+      "Als ich nach Köln kam, kannte ich niemanden.",
+      "Als ich kam nach Köln, kannte ich niemanden."
+     ],
+     "answer": "Als ich nach Köln kam, kannte ich niemanden."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Ich ziehe Schuhe an.",
+      "Ich gehe raus.",
+      "Bevor ich rausgehe, ziehe ich Schuhe an."
+     ],
+     [
+      "Wir essen.",
+      "Wir waschen ab.",
+      "Nachdem wir gegessen haben, waschen wir ab."
+     ],
+     [
+      "Er steht auf.",
+      "Er macht Kaffee.",
+      "Nachdem er aufgestanden ist, macht er Kaffee."
+     ],
+     [
+      "Sie fragt ihre Familie.",
+      "Sie heiratet.",
+      "Bevor sie heiratet, fragt sie ihre Familie."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Lies den Vertrag genau, bevor du unterschreibst!",
+    "Nachdem ich den Wecker ausgemacht habe, schlafe ich oft wieder ein.",
+    "Bevor wir zusammenziehen, sollten wir über Geld reden."
+   ],
+   "checks": [
+    {
+     "say": "Bevor ich dich abhole, muss ich noch zur Bank.",
+     "options": [
+      "Zuerst zur Bank, dann zu dir.",
+      "Zuerst zu dir, dann zur Bank.",
+      "Beides passiert gleichzeitig."
+     ],
+     "answer": "Zuerst zur Bank, dann zu dir."
+    },
+    {
+     "show": "___ er abgewaschen hat, ist die Küche wieder sauber.",
+     "options": [
+      "Bevor",
+      "Nach",
+      "Nachdem"
+     ],
+     "answer": "Nachdem"
+    },
+    {
+     "options": [
+      "Bevor dass du gehst, mach bitte das Licht aus.",
+      "Bevor du gehst, mach bitte das Licht aus.",
+      "Bevor gehst du, mach bitte das Licht aus."
+     ],
+     "answer": "Bevor du gehst, mach bitte das Licht aus."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Während ich dusche, macht sie das Frühstück."
+     ],
+     [
+      "",
+      "Während sie schlief, kam ein Paket an."
+     ],
+     [
+      "",
+      "Während ich gern früh aufstehe, schläft mein Mann lieber lange."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Während die Kinder spielten, haben wir uns unterhalten.",
+    "Man soll nicht telefonieren, während man Auto fährt.",
+    "Ich kann nicht gleichzeitig zuhören und schreiben."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Während ich wartete, las ich ein Buch.",
+      "Während wir essen, läuft das Radio.",
+      "Während er Hunde liebt, hat sie Angst vor ihnen."
+     ],
+     "answer": "Während er Hunde liebt, hat sie Angst vor ihnen."
+    },
+    {
+     "options": [
+      "Während der Arzt telefonierte, warteten wir draußen.",
+      "Während der Arzt telefonierte, wir warteten draußen.",
+      "Während telefonierte der Arzt, warteten wir draußen."
+     ],
+     "answer": "Während der Arzt telefonierte, warteten wir draußen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "bis",
+      "",
+      "Bleib im Bett, bis das Fieber weg ist."
+     ],
+     [
+      "seit, seitdem",
+      "",
+      "Seitdem sie getrennt leben, streiten sie sich weniger."
+     ],
+     [
+      "seit, seitdem",
+      "",
+      "Seit ich mit dem Rauchen aufgehört habe, geht es mir besser."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Seitdem er Vater ist, hat sich sein Leben sehr verändert.",
+    "Es dauerte lange, bis sie ihm glaubte.",
+    "Seit wir verheiratet sind, wohnen wir in Mainz."
+   ],
+   "checks": [
+    {
+     "show": "Du kannst hier sitzen, ___ dein Bus kommt.",
+     "options": [
+      "seitdem",
+      "bis",
+      "nachdem"
+     ],
+     "answer": "bis"
+    },
+    {
+     "options": [
+      "Seitdem Oleh hat einen Hund, geht er jeden Tag spazieren.",
+      "Seitdem Oleh hatte einen Hund, geht er jeden Tag spazieren.",
+      "Seitdem Oleh einen Hund hat, geht er jeden Tag spazieren."
+     ],
+     "answer": "Seitdem Oleh einen Hund hat, geht er jeden Tag spazieren."
+    },
+    {
+     "say": "Seitdem Nina die neue Stelle hat, sehe ich sie nur noch selten.",
+     "options": [
+      "Nina hat jetzt weniger Zeit für Freunde.",
+      "Nina sucht noch eine Stelle.",
+      "Nina und ich treffen uns jetzt öfter."
+     ],
+     "answer": "Nina hat jetzt weniger Zeit für Freunde."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "sobald",
+      "● →",
+      "Sobald der Regen aufhört, gehen wir los."
+     ],
+     [
+      "solange",
+      "●────●",
+      "Solange es regnet, bleiben wir hier."
+     ],
+     [
+      "bis",
+      "────●",
+      "Wir bleiben hier, bis der Regen aufhört."
+     ],
+     [
+      "seitdem",
+      "●────",
+      "Seitdem es regnet, sitzen wir hier."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Sobald sie sich sahen, war es Liebe.",
+    "Solange die Kinder klein sind, arbeite ich nur vormittags.",
+    "Sag mir Bescheid, sobald du den Termin hast."
+   ],
+   "checks": [
+    {
+     "show": "___ die Heizung kaputt ist, schlafen wir bei Freunden.",
+     "options": [
+      "Bevor",
+      "Solange",
+      "Bis"
+     ],
+     "answer": "Solange"
+    },
+    {
+     "show": "Bitte rufen Sie mich zurück, ___ Sie diese Nachricht gehört haben.",
+     "options": [
+      "solange",
+      "seitdem",
+      "sobald"
+     ],
+     "answer": "sobald"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "bevor ich esse",
+      "vor dem Essen",
+      "vorher"
+     ],
+     [
+      "nachdem ich gearbeitet habe",
+      "nach der Arbeit",
+      "danach, nachher"
+     ],
+     [
+      "während ich koche",
+      "beim Kochen",
+      "gleichzeitig"
+     ],
+     [
+      "seitdem wir umgezogen sind",
+      "seit dem Umzug",
+      "seitdem"
+     ],
+     [
+      "bis es Abend ist",
+      "bis zum Abend",
+      "bis dahin"
+     ]
+    ],
+    "say": [
+     "bevor ich esse, vor dem Essen, vorher",
+     "nachdem ich gearbeitet habe, nach der Arbeit, danach, nachher",
+     "während ich koche, beim Kochen, gleichzeitig",
+     "seitdem wir umgezogen sind, seit dem Umzug, seitdem",
+     "bis es Abend ist, bis zum Abend, bis dahin"
+    ]
+   },
+   "examples": [
+    "Seit der Trennung wohnt er bei seinem Bruder.",
+    "Beim Abwaschen hören wir immer Musik.",
+    "Nach der Hochzeit waren sie eine Woche am Meer."
+   ],
+   "checks": [
+    {
+     "show": "___ der Scheidung ist sie nach Hamburg gezogen.",
+     "options": [
+      "Nachdem",
+      "Nach",
+      "Danach"
+     ],
+     "answer": "Nach"
+    },
+    {
+     "show": "Ich habe heute einen Termin beim Zahnarzt. ___ esse ich nichts.",
+     "options": [
+      "Bevor",
+      "Vor",
+      "Vorher"
+     ],
+     "answer": "Vorher"
+    },
+    {
+     "show": "bevor der Film beginnt",
+     "options": [
+      "vor dem Film",
+      "nach dem Film",
+      "seit dem Film"
+     ],
+     "answer": "vor dem Film"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Es regnet.",
+      "Sie joggen.",
+      "Obwohl es regnet, joggen sie."
+     ],
+     [
+      "Er hat wenig Geld.",
+      "Er lädt alle ein.",
+      "Obwohl er wenig Geld hat, lädt er alle ein."
+     ],
+     [
+      "Sie sind geschieden.",
+      "Sie feiern zusammen.",
+      "Obwohl sie geschieden sind, feiern sie zusammen."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Sie sind noch immer verliebt, obwohl sie schon alt sind.",
+    "Obwohl ich den Wecker gestellt habe, bin ich zu spät gekommen.",
+    "Obwohl sie sich beeilt hat, war der Zug weg."
+   ],
+   "checks": [
+    {
+     "show": "Ich mag meinen Bruder sehr, ___ wir uns oft streiten.",
+     "options": [
+      "weil",
+      "bis",
+      "obwohl"
+     ],
+     "answer": "obwohl"
+    },
+    {
+     "options": [
+      "Obwohl er ist krank, arbeitet er.",
+      "Obwohl er krank ist, arbeitet er.",
+      "Obwohl er krank ist, er arbeitet."
+     ],
+     "answer": "Obwohl er krank ist, arbeitet er."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ständig, dauernd",
+      "Er liest ständig Nachrichten auf dem Handy."
+     ],
+     [
+      "häufig, regelmäßig",
+      "Wir besuchen meine Eltern regelmäßig."
+     ],
+     [
+      "normalerweise, meist(ens)",
+      "Normalerweise kocht mein Mann."
+     ],
+     [
+      "selten",
+      "Wir streiten uns selten."
+     ],
+     [
+      "bisher",
+      "Bisher hatten wir keine Probleme."
+     ],
+     [
+      "bereits",
+      "Sie sind bereits zehn Jahre verheiratet."
+     ],
+     [
+      "inzwischen, mittlerweile",
+      "Inzwischen wohnen sie wieder zusammen."
+     ],
+     [
+      "rechtzeitig",
+      "Komm bitte rechtzeitig, der Zug wartet nicht!"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Der Bus fährt werktags stündlich.",
+    "Die Miete zahlen wir monatlich.",
+    "Mittlerweile haben sie sich an die neue Stadt gewöhnt."
+   ],
+   "checks": [
+    {
+     "options": [
+      "am Samstag um 10 Uhr",
+      "am Sonntag um 10 Uhr",
+      "am Montag um 20 Uhr"
+     ],
+     "answer": "am Samstag um 10 Uhr"
+    },
+    {
+     "show": "Am Anfang war sie sehr traurig, aber ___ geht es ihr wieder gut.",
+     "options": [
+      "bisher",
+      "inzwischen",
+      "selten"
+     ],
+     "answer": "inzwischen"
+    },
+    {
+     "say": "Wir sind alte Freunde, aber leider sehen wir uns nur einmal im Jahr.",
+     "options": [
+      "monatlich",
+      "wöchentlich",
+      "jährlich"
+     ],
+     "answer": "jährlich"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Halbe-halbe",
+   "de": "Bevor unsere Tochter geboren wurde, hatten Paul und ich viel Zeit zu zweit. Seitdem sie da ist, sieht unser Tagesablauf ganz anders aus. Ich stelle den Wecker auf halb sechs. Während ich dusche, macht Paul das Frühstück. Sobald ich die Kleine in die Kita gebracht habe, fahre ich zur Arbeit. Paul arbeitet zu Hause, bis er sie um drei wieder abholt. Am Abend kocht einer von uns, und der andere wäscht ab.\nDas war nicht immer so. Im ersten Jahr haben wir uns ständig gestritten, weil Paul nur half, wenn ich ihn darum bat. Schließlich haben wir einen Plan geschrieben. Er hängt in der Küche, und jeder sieht, was er tun muss. Obwohl Paul manchmal noch die Wäsche vergisst, bin ich zufrieden. Und samstags, bevor wir einkaufen gehen, trinken wir eine Stunde lang Kaffee. Nur wir zwei! Diese Gewohnheit möchte ich nie wieder ändern.",
+   "checks": [
+    {
+     "show": "Paul bringt das Kind in die Kita und holt es dort auch ab.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "options": [
+      "Paul wartete, bis sie etwas sagte.",
+      "Paul verdiente zu wenig.",
+      "Paul wollte keinen Plan."
+     ],
+     "answer": "Paul wartete, bis sie etwas sagte."
+    },
+    {
+     "options": [
+      "Sie kann lange schlafen.",
+      "Paul geht allein einkaufen.",
+      "Sie hat Zeit allein mit ihrem Mann."
+     ],
+     "answer": "Sie hat Zeit allein mit ihrem Mann."
+    }
+   ]
+  },
+  {
+   "kind": "mail",
+   "titleDe": "Neuigkeiten",
+   "de": "Liebe Samira,\nentschuldige, dass ich so lange nicht geschrieben habe. Bei uns hat sich viel verändert: Rainer und ich haben uns getrennt. Es gab keinen großen Streit. Wir haben einfach gemerkt, dass wir schon seit Jahren nur noch über den Einkauf und die Schule geredet haben. Seit März leben wir getrennt. Bis die Scheidung durch ist, dauert es noch.\nDie Kinder sind normalerweise bei mir und jedes zweite Wochenende bei ihrem Vater. Wenn es ein Problem gibt, telefonieren wir. Das klappt gut, denn unsere Freundschaft ist geblieben. Am Anfang konnte ich nachts nicht gut schlafen, aber mittlerweile geht es mir viel besser. Ich singe wieder in meiner alten Gruppe und treffe regelmäßig Freundinnen.\nHast du im Sommer Zeit? Sobald die Ferien anfangen, sind die Kinder zwei Wochen bei ihrem Vater. Dann könntest du mich besuchen!\nDeine Katrin",
+   "checks": [
+    {
+     "options": [
+      "Es gab eine andere Frau.",
+      "Sie hatten sich nicht mehr viel zu sagen.",
+      "Rainer wollte in eine andere Stadt."
+     ],
+     "answer": "Sie hatten sich nicht mehr viel zu sagen."
+    },
+    {
+     "show": "Katrin und Rainer sind noch verheiratet.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    },
+    {
+     "options": [
+      "bevor die Ferien beginnen",
+      "an einem Wochenende im März",
+      "solange die Kinder nicht da sind"
+     ],
+     "answer": "solange die Kinder nicht da sind"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Bevor dem Essen wasche ich mir die Hände.",
+   "Vor dem Essen wasche ich mir die Hände."
+  ],
+  [
+   "Wenn ich ein Kind war, lebte ich in Fes.",
+   "Als ich ein Kind war, lebte ich in Fes."
+  ],
+  [
+   "Nachdem ich esse, wasche ich ab.",
+   "Nachdem ich gegessen habe, wasche ich ab."
+  ],
+  [
+   "Seitdem ich hier gewohnt habe, geht es mir gut.",
+   "Seitdem ich hier wohne, geht es mir gut."
+  ],
+  [
+   "Während ich koche, er macht die Wäsche.",
+   "Während ich koche, macht er die Wäsche."
+  ],
+  [
+   "Warte, bis dass ich bin fertig.",
+   "Warte, bis ich fertig bin."
+  ],
+  [
+   "Obwohl ist er müde, geht er aus.",
+   "Obwohl er müde ist, geht er aus."
+  ]
+ ],
+ "cloze": {
+  "text": "Meine Großeltern sind seit 52 Jahren ein Ehepaar. {0} mein Opa meine Oma zum ersten Mal sah, stand sie auf einem Stuhl und putzte ein Fenster. Er wartete unten auf der Straße, {1} sie fertig war. Dann fragte er sie nach ihrem Namen. {2} sie heirateten, trafen sie sich zwei Jahre lang jeden Sonntag im Park. Heute ist mein Opa 80, und vieles dauert länger. {3} meine Oma kocht, deckt er den Tisch. {4} dem Essen waschen sie zusammen ab. {5} sie sich ständig streiten, sind sie glücklich. „{6} wir streiten, reden wir noch miteinander“, sagt meine Oma.",
+  "gaps": [
+   [
+    [
+     "Wenn",
+     "Als",
+     "Wann"
+    ],
+    "Als"
+   ],
+   [
+    [
+     "bis",
+     "seitdem",
+     "nach"
+    ],
+    "bis"
+   ],
+   [
+    [
+     "Vor",
+     "Vorher",
+     "Bevor"
+    ],
+    "Bevor"
+   ],
+   [
+    [
+     "Gleichzeitig",
+     "Während",
+     "Beim"
+    ],
+    "Während"
+   ],
+   [
+    [
+     "Nach",
+     "Nachdem",
+     "Danach"
+    ],
+    "Nach"
+   ],
+   [
+    [
+     "Obwohl",
+     "Trotzdem",
+     "Weil"
+    ],
+    "Obwohl"
+   ],
+   [
+    [
+     "Bis",
+     "Danach",
+     "Solange"
+    ],
+    "Solange"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 65,
+  "max": 100,
+  "starts": [
+   [
+    "Bevor ich zur Arbeit gehe, …",
+    "Bevor ich zur Arbeit gehe, bringe ich meinen Sohn in die Kita."
+   ],
+   [
+    "Nachdem ich gegessen habe, …",
+    "Nachdem ich gegessen habe, brauche ich einen Kaffee."
+   ],
+   [
+    "Seitdem ich in Deutschland lebe, …",
+    "Seitdem ich in Deutschland lebe, fahre ich viel Rad."
+   ],
+   [
+    "Während ich Deutsch lerne, …",
+    "Während ich Deutsch lerne, spielt mein Mann mit den Kindern."
+   ],
+   [
+    "Obwohl ich wenig Zeit habe, …",
+    "Obwohl ich wenig Zeit habe, rufe ich meine Mutter jeden Abend an."
+   ]
+  ],
+  "model": "Meine beste Freundin heißt Nour. Als ich nach Essen kam, kannte ich niemanden. Im Deutschkurs saß sie neben mir und lachte über meine Witze. Es dauerte aber zwei Monate, bis wir uns zum ersten Mal zum Kochen trafen. Seitdem sind wir fast jedes Wochenende zusammen. Während wir kochen, reden wir über alles. Inzwischen arbeitet Nour in Bonn, und wir sehen uns seltener. Obwohl sie wenig Zeit hat, telefonieren wir jeden Abend, bevor wir schlafen gehen."
+ },
+ "words": [
+  [
+   "bevor",
+   "expression",
+   "Ruf mich an, bevor du abfährst.",
+   "",
+   "Verb am Ende; vor + Nomen"
+  ],
+  [
+   "nachdem",
+   "expression",
+   "Nachdem ich geduscht habe, frühstücke ich.",
+   "",
+   "Verb am Ende; nach + Nomen"
+  ],
+  [
+   "seitdem",
+   "expression",
+   "Seitdem sie Yoga macht, schläft sie gut.",
+   "",
+   "Verb am Ende; auch Adverb"
+  ],
+  [
+   "sobald",
+   "expression",
+   "Ich komme, sobald ich kann.",
+   "",
+   "Verb am Ende"
+  ],
+  [
+   "solange",
+   "expression",
+   "Solange du hier bist, habe ich keine Angst.",
+   "",
+   "Verb am Ende"
+  ],
+  [
+   "obwohl",
+   "expression",
+   "Er lacht, obwohl er traurig ist.",
+   "",
+   "Verb am Ende"
+  ],
+  [
+   "bisher",
+   "adverb",
+   "Bisher hat alles gut geklappt."
+  ],
+  [
+   "bereits",
+   "adverb",
+   "Ich habe die Rechnung bereits bezahlt."
+  ],
+  [
+   "inzwischen",
+   "adverb",
+   "Inzwischen kenne ich alle Nachbarn."
+  ],
+  [
+   "mittlerweile",
+   "adverb",
+   "Mittlerweile spricht er sehr gut Deutsch."
+  ],
+  [
+   "gleichzeitig",
+   "adverb",
+   "Beide haben gleichzeitig gesprochen."
+  ],
+  [
+   "nachher",
+   "adverb",
+   "Ich räume nachher auf, versprochen!"
+  ],
+  [
+   "hinterher",
+   "adverb",
+   "Wir waren im Kino und hinterher noch in einer Bar."
+  ],
+  [
+   "rechtzeitig",
+   "adverb",
+   "Der Arzt kam rechtzeitig.",
+   "",
+   "auch Adjektiv"
+  ],
+  [
+   "häufig",
+   "adverb",
+   "Im Winter bin ich häufig erkältet.",
+   "",
+   "auch Adjektiv"
+  ],
+  [
+   "selten",
+   "adverb",
+   "Sie kommt selten zu spät.",
+   "",
+   "auch Adjektiv"
+  ],
+  [
+   "ständig",
+   "adverb",
+   "Mein Chef ruft mich ständig an.",
+   "",
+   "auch Adjektiv"
+  ],
+  [
+   "dauernd",
+   "adverb",
+   "Das Baby weint dauernd."
+  ],
+  [
+   "jedes Mal",
+   "phrase",
+   "Er vergisst es jedes Mal."
+  ],
+  [
+   "die Dauer",
+   "noun",
+   "Für die Dauer von zwei Monaten wohnt er bei uns."
+  ],
+  [
+   "der Beginn",
+   "noun",
+   "Bitte kommen Sie zehn Minuten vor Beginn."
+  ],
+  [
+   "der Tagesablauf",
+   "noun",
+   "Mein Tagesablauf ist jeden Tag gleich.",
+   "die Tagesabläufe"
+  ],
+  [
+   "der Wecker",
+   "noun",
+   "Ich habe den Wecker nicht gehört.",
+   "die Wecker"
+  ],
+  [
+   "abwaschen",
+   "verb",
+   "Ich koche, und du wäschst ab.",
+   "",
+   "wäscht ab, wusch ab, hat abgewaschen"
+  ],
+  [
+   "die Gewohnheit",
+   "noun",
+   "Das Handy im Bett ist eine schlechte Gewohnheit.",
+   "die Gewohnheiten"
+  ],
+  [
+   "sich verändern",
+   "verb",
+   "Du hast dich gar nicht verändert!",
+   "",
+   "hat sich verändert"
+  ],
+  [
+   "die Jugend",
+   "noun",
+   "In seiner Jugend spielte er Gitarre."
+  ],
+  [
+   "die Freundschaft",
+   "noun",
+   "Unsere Freundschaft begann in der Schule.",
+   "die Freundschaften"
+  ],
+  [
+   "die Liebe",
+   "noun",
+   "Aus Freundschaft wurde Liebe."
+  ],
+  [
+   "der Kuss",
+   "noun",
+   "Er gab ihr einen Kuss.",
+   "die Küsse"
+  ],
+  [
+   "verliebt",
+   "adjective",
+   "Die beiden sind sehr verliebt.",
+   "",
+   "in + Akkusativ"
+  ],
+  [
+   "sich verloben",
+   "verb",
+   "Letzte Woche haben sie sich verlobt.",
+   "",
+   "mit + Dativ; hat sich verlobt"
+  ],
+  [
+   "die Ehe",
+   "noun",
+   "Aus der ersten Ehe hat er zwei Kinder.",
+   "die Ehen",
+   "Mann und Frau: das Ehepaar"
+  ],
+  [
+   "die Beziehung",
+   "noun",
+   "Unsere Beziehung ist nicht perfekt, aber gut.",
+   "die Beziehungen"
+  ],
+  [
+   "sich trennen",
+   "verb",
+   "Nach fünf Jahren trennten sie sich.",
+   "",
+   "von + Dativ; hat sich getrennt"
+  ],
+  [
+   "die Trennung",
+   "noun",
+   "Die Trennung war für beide schwer.",
+   "die Trennungen"
+  ],
+  [
+   "sich scheiden lassen",
+   "phrase",
+   "Meine Nachbarn lassen sich scheiden.",
+   "",
+   "lässt sich scheiden, hat sich scheiden lassen"
+  ],
+  [
+   "die Scheidung",
+   "noun",
+   "Nach der Scheidung blieben sie Freunde.",
+   "die Scheidungen"
+  ],
+  [
+   "erziehen",
+   "verb",
+   "Sie erzieht ihre Kinder allein.",
+   "",
+   "erzog, hat erzogen"
+  ],
+  [
+   "die Erziehung",
+   "noun",
+   "Bei der Erziehung sind wir oft anderer Meinung."
+  ],
+  [
+   "regelmäßig",
+   "adjective",
+   "Nehmen Sie die Tabletten bitte regelmäßig."
+  ],
+  [
+   "normalerweise",
+   "adverb",
+   "Normalerweise bin ich um acht im Büro."
+  ]
+ ],
+ "also": {
+  "11": [
+   "Bevor ich schlafen gehe, lese ich ein bisschen",
+   "Bevor ich einschlafe, lese ich ein bisschen"
+  ],
+  "12": [
+   "Nach dem Arbeiten gehe ich schwimmen"
+  ],
+  "26": [
+   "Bislang"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "Ich warte so lange,",
+     "bis der Bus kommt."
+    ],
+    [
+     "Wasch dir die Hände,",
+     "bevor du isst."
+    ],
+    [
+     "Ich war erst fünf,",
+     "als ich Rad fahren lernte."
+    ],
+    [
+     "Er schläft viel besser,",
+     "seitdem er Sport macht."
+    ],
+    [
+     "Ich schicke dir die Adresse,",
+     "sobald ich sie habe."
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Als ich meine Frau kennenlernte, war ich 24.",
+    "Wenn ich meine Frau kennenlernte, war ich 24.",
+    "Wann ich meine Frau kennenlernte, war ich 24."
+   ],
+   "Als ich meine Frau kennenlernte, war ich 24."
+  ],
+  [
+   "hear",
+   "Ich gehe joggen, bevor ich frühstücke.",
+   [
+    "Zuerst frühstücken, dann joggen.",
+    "Zuerst joggen, dann frühstücken.",
+    "Joggen und frühstücken gleichzeitig."
+   ],
+   "Zuerst joggen, dann frühstücken."
+  ],
+  [
+   "hear",
+   "Ich komme zu dir, nachdem ich die Kinder abgeholt habe.",
+   [
+    "Der Besuch kommt zuerst.",
+    "Beides passiert gleichzeitig.",
+    "Die Kinder kommen zuerst."
+   ],
+   "Die Kinder kommen zuerst."
+  ],
+  [
+   "gap",
+   "Immer ___ er uns besuchte, brachte er Kuchen mit. (als / wenn)",
+   "wenn"
+  ],
+  [
+   "gap",
+   "___ du ins Bett gehst, mach bitte den Fernseher aus. (Bevor / Nachdem)",
+   "Bevor"
+  ],
+  [
+   "gap",
+   "Nachdem ich die Wäsche ___, lege ich mich aufs Sofa. (waschen, Perfekt)",
+   "gewaschen habe"
+  ],
+  [
+   "choice",
+   [
+    "Während ich aufräume, du kannst schon kochen.",
+    "Während räume ich auf, kannst du schon kochen.",
+    "Während ich aufräume, kannst du schon kochen."
+   ],
+   "Während ich aufräume, kannst du schon kochen."
+  ],
+  [
+   "gap",
+   "Bitte bleiben Sie im Auto, ___ die Polizei kommt. (bis / seitdem)",
+   "bis"
+  ],
+  [
+   "choice",
+   [
+    "Seitdem sie in Bonn wohnt, sie hat viele Freunde.",
+    "Seitdem sie in Bonn wohnt, hat sie viele Freunde.",
+    "Seitdem wohnt sie in Bonn, hat sie viele Freunde."
+   ],
+   "Seitdem sie in Bonn wohnt, hat sie viele Freunde."
+  ],
+  [
+   "rewrite",
+   "Vor dem Schlafen lese ich ein bisschen. → Bevor ich …",
+   "Bevor ich schlafe, lese ich ein bisschen."
+  ],
+  [
+   "rewrite",
+   "Nachdem ich gearbeitet habe, gehe ich schwimmen. → Nach …",
+   "Nach der Arbeit gehe ich schwimmen."
+  ],
+  [
+   "rewrite",
+   "Während ich putze, höre ich Radio. → Beim …",
+   "Beim Putzen höre ich Radio."
+  ],
+  [
+   "gap",
+   "___ dem Umzug habe ich einen kurzen Weg zur Arbeit. (Seit / Nachdem)",
+   "Seit"
+  ],
+  [
+   "choice",
+   [
+    "Obwohl es kalt ist, trägt er keine Jacke.",
+    "Obwohl es ist kalt, trägt er keine Jacke.",
+    "Obwohl es kalt ist, er trägt keine Jacke."
+   ],
+   "Obwohl es kalt ist, trägt er keine Jacke."
+  ],
+  [
+   "match",
+   [
+    [
+     "sich verlieben",
+     "Man denkt plötzlich immer an eine Person."
+    ],
+    [
+     "sich verloben",
+     "Man verspricht: Wir heiraten."
+    ],
+    [
+     "heiraten",
+     "Man wird ein Ehepaar."
+    ],
+    [
+     "sich trennen",
+     "Man wohnt nicht mehr zusammen."
+    ],
+    [
+     "sich scheiden lassen",
+     "Eine Ehe ist auch auf dem Papier zu Ende."
+    ]
+   ]
+  ],
+  [
+   "match",
+   [
+    [
+     "die Beziehung",
+     "Zwei Menschen sind ein Paar."
+    ],
+    [
+     "die Freundschaft",
+     "Zwei Menschen mögen sich und helfen sich."
+    ],
+    [
+     "die Erziehung",
+     "Eltern zeigen Kindern, was richtig ist."
+    ],
+    [
+     "die Gewohnheit",
+     "Man macht etwas immer wieder."
+    ],
+    [
+     "die Jugend",
+     "Man ist kein Kind mehr, aber noch nicht erwachsen."
+    ]
+   ]
+  ],
+  [
+   "listen",
+   "Sobald ich Feierabend habe, komme ich zu euch.",
+   "___ ich Feierabend habe, komme ich zu euch.",
+   "Sobald"
+  ],
+  [
+   "gap",
+   "___ du so viel Fieber hast, darfst du nicht arbeiten. (Bis / Solange)",
+   "Solange"
+  ],
+  [
+   "hear",
+   "Weißt du schon, dass Nina umgezogen ist? Sie und Marco haben sich im Herbst getrennt. Zuerst war sie dauernd traurig. Aber inzwischen geht sie wieder tanzen, und in ihrem Haus hat sie schon neue Freunde gefunden.",
+   [
+    "Nina geht es wieder besser.",
+    "Nina sucht noch eine Wohnung.",
+    "Nina und Marco wohnen wieder zusammen."
+   ],
+   "Nina geht es wieder besser."
+  ],
+  [
+   "gap",
+   "Die Zeitschrift kommt ___ . (jede Woche)",
+   "wöchentlich"
+  ],
+  [
+   "hear",
+   "Die Linie 5 fährt werktags alle zehn Minuten und sonntags nur stündlich.",
+   [
+    "alle zehn Minuten",
+    "zweimal am Tag",
+    "einmal in der Stunde"
+   ],
+   "einmal in der Stunde"
+  ],
+  [
+   "order",
+   "Ich bleibe zu Hause, solange mein Sohn krank ist"
+  ],
+  [
+   "order",
+   "Nachdem sie geheiratet haben, ziehen sie nach Mainz"
+  ],
+  [
+   "rewrite",
+   "Sie ist krank. Sie arbeitet. → Obwohl …",
+   "Obwohl sie krank ist, arbeitet sie."
+  ],
+  [
+   "gap",
+   "Bis jetzt war alles in Ordnung. = ___ war alles in Ordnung.",
+   "Bisher"
+  ],
+  [
+   "choice",
+   [
+    "Danach dem Kurs trinken wir noch einen Tee.",
+    "Nachdem dem Kurs trinken wir noch einen Tee.",
+    "Nach dem Kurs trinken wir noch einen Tee."
+   ],
+   "Nach dem Kurs trinken wir noch einen Tee."
+  ],
+  [
+   "gap",
+   "Als sie sich zum ersten Mal ___ , regnete es. (treffen, Präteritum)",
+   "trafen"
+  ],
+  [
+   "rewrite",
+   "Ich bin nach Köln gekommen. Ich war 20. → Als ich nach …",
+   "Als ich nach Köln kam, war ich 20."
+  ],
+  [
+   "gap",
+   "Während das Baby ___ , haben wir leise gesprochen. (schlafen, Präteritum)",
+   "schlief"
+  ],
+  [
+   "choice",
+   [
+    "Warten Sie bitte, bis ich habe das Wort nachgeschlagen.",
+    "Warten Sie bitte, bis ich das Wort nachgeschlagen habe.",
+    "Warten Sie bitte, bis ich das Wort nachschlagen habe."
+   ],
+   "Warten Sie bitte, bis ich das Wort nachgeschlagen habe."
+  ],
+  [
+   "listen",
+   "Letzte Woche hat er mir das Du angeboten. Seitdem duzen wir uns.",
+   "Letzte Woche hat er mir das Du angeboten. ___ duzen wir uns.",
+   "Seitdem"
+  ],
+  [
+   "speak",
+   "Bevor wir geheiratet haben, haben wir zwei Jahre zusammengewohnt."
+  ],
+  [
+   "speak",
+   "Seitdem ich hier wohne, sehe ich meine Familie nur selten."
+  ]
+ ]
+}

@@ -1,0 +1,1579 @@
+{
+ "id": "b1-21",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Es war einmal: Präteritum aller Verben",
+ "dialogue": {
+  "titleDe": "Ein König kocht Suppe",
+  "lines": [
+   [
+    "Ben",
+    "Onkel Jonas, liest du mir ein Märchen vor?"
+   ],
+   [
+    "Jonas",
+    "Gern! Also: Es war einmal ein König. Er lebte ganz allein in einer großen Burg."
+   ],
+   [
+    "Ben",
+    "Hatte er keine Kinder?"
+   ],
+   [
+    "Jonas",
+    "Nein. Er hatte viel Gold, aber keinen einzigen Freund. Einmal hörte er in der Nacht etwas Seltsames."
+   ],
+   [
+    "Ben",
+    "Hat er sich versteckt?"
+   ],
+   [
+    "Jonas",
+    "Nein, er nahm eine Kerze und ging leise in den Garten. Dort fand er ein kleines Mädchen. Es hatte großen Hunger."
+   ],
+   [
+    "Ben",
+    "Und was hat er dann gemacht?"
+   ],
+   [
+    "Jonas",
+    "Er brachte das Kind in die Küche und kochte ihm eine Suppe."
+   ],
+   [
+    "Ben",
+    "Aber ein König kann doch nicht kochen!"
+   ],
+   [
+    "Jonas",
+    "Dieser König schon. Und ab diesem Tag stand die Tür von der Burg immer offen."
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Freunde",
+     "Geld",
+     "eine Küche"
+    ],
+    "answer": "Freunde"
+   },
+   {
+    "options": [
+     "Er hatte Hunger.",
+     "Er konnte nicht schlafen.",
+     "Er hörte dort etwas."
+    ],
+    "answer": "Er hörte dort etwas."
+   },
+   {
+    "options": [
+     "Der König zog in eine kleine Wohnung.",
+     "Andere Menschen durften in die Burg.",
+     "Der König verlor sein Gold."
+    ],
+    "answer": "Andere Menschen durften in die Burg."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "sein",
+      "ich war, er war",
+      "er ist gewesen"
+     ],
+     [
+      "haben",
+      "ich hatte, er hatte",
+      "er hat gehabt"
+     ],
+     [
+      "können",
+      "ich konnte, er konnte",
+      "–"
+     ],
+     [
+      "es gibt",
+      "es gab",
+      "es hat gegeben"
+     ],
+     [
+      "kommen",
+      "ich kam, er kam",
+      "er ist gekommen"
+     ],
+     [
+      "sagen",
+      "ich sagte, er sagte",
+      "er hat gesagt"
+     ]
+    ],
+    "say": [
+     "sein, ich war, er war",
+     "haben, ich hatte, er hatte",
+     "können, ich konnte, er konnte",
+     "es gibt, es gab",
+     "kommen, ich kam, er kam",
+     "sagen, ich sagte, er sagte"
+    ]
+   },
+   "examples": [
+    "Es war einmal ein Mädchen, das keine Angst hatte.",
+    "In der Vergangenheit gab es hier eine Burg.",
+    "Anfangs konnte ich niemanden verstehen."
+   ],
+   "checks": [
+    {
+     "show": "Sie kam allein nach Hause.",
+     "options": [
+      "Sie kommt allein nach Hause.",
+      "Sie hat allein nach Hause gekommen.",
+      "Sie ist allein nach Hause gekommen."
+     ],
+     "answer": "Sie ist allein nach Hause gekommen."
+    },
+    {
+     "show": "Warum ___ du gestern nicht im Kurs?",
+     "options": [
+      "war",
+      "warst",
+      "wart"
+     ],
+     "answer": "warst"
+    },
+    {
+     "say": "Es gab nur ein Telefon im ganzen Dorf.",
+     "options": [
+      "früher",
+      "heute",
+      "nächstes Jahr"
+     ],
+     "answer": "früher"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ich, er, sie, es",
+      "lebte",
+      "arbeitete"
+     ],
+     [
+      "du",
+      "lebtest",
+      "arbeitetest"
+     ],
+     [
+      "wir, sie, Sie",
+      "lebten",
+      "arbeiteten"
+     ],
+     [
+      "ihr",
+      "lebtet",
+      "arbeitetet"
+     ]
+    ],
+    "say": [
+     "er lebte, er arbeitete",
+     "du lebtest, du arbeitetest",
+     "wir lebten, wir arbeiteten",
+     "ihr lebtet, ihr arbeitetet"
+    ]
+   },
+   "examples": [
+    "Im Urlaub entdeckten wir eine kleine Insel.",
+    "Sie öffnete den Brief und lachte.",
+    "Die beiden Helden kämpften gegen den König."
+   ],
+   "checks": [
+    {
+     "show": "In dieser Nacht ___ es stark.",
+     "options": [
+      "regnte",
+      "regnetete",
+      "regnete"
+     ],
+     "answer": "regnete"
+    },
+    {
+     "options": [
+      "Er antwortete nicht.",
+      "Er antwortet nicht.",
+      "Er wartet nicht."
+     ],
+     "answer": "Er antwortete nicht."
+    },
+    {
+     "show": "Meine Großeltern ___ in einem Haus am Wald.",
+     "options": [
+      "wohnte",
+      "wohnten",
+      "wohneten"
+     ],
+     "answer": "wohnten"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ich, er, sie, es",
+      "kam",
+      "ging",
+      "schrieb"
+     ],
+     [
+      "du",
+      "kamst",
+      "gingst",
+      "schriebst"
+     ],
+     [
+      "wir, sie, Sie",
+      "kamen",
+      "gingen",
+      "schrieben"
+     ],
+     [
+      "ihr",
+      "kamt",
+      "gingt",
+      "schriebt"
+     ]
+    ],
+    "say": [
+     "er kam, er ging, er schrieb",
+     "du kamst, du gingst, du schriebst",
+     "wir kamen, wir gingen, wir schrieben",
+     "ihr kamt, ihr gingt, ihr schriebt"
+    ]
+   },
+   "examples": [
+    "Der Prinz kam zu spät.",
+    "Die Gäste gingen erst um Mitternacht.",
+    "Sie schrieb Gedichte über das Meer."
+   ],
+   "checks": [
+    {
+     "show": "Plötzlich ___ ein Mann ins Zimmer.",
+     "options": [
+      "kamte",
+      "kam",
+      "kame"
+     ],
+     "answer": "kam"
+    },
+    {
+     "show": "Die Kinder ___ Bilder an die Oma.",
+     "options": [
+      "schrieben",
+      "schrieb",
+      "schriebten"
+     ],
+     "answer": "schrieben"
+    },
+    {
+     "options": [
+      "er lach",
+      "er liech",
+      "er lachte"
+     ],
+     "answer": "er lachte"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "bleiben",
+      "er blieb",
+      "er ist geblieben"
+     ],
+     [
+      "schreiben",
+      "er schrieb",
+      "er hat geschrieben"
+     ],
+     [
+      "steigen",
+      "er stieg",
+      "er ist gestiegen"
+     ],
+     [
+      "finden",
+      "er fand",
+      "er hat gefunden"
+     ],
+     [
+      "trinken",
+      "er trank",
+      "er hat getrunken"
+     ],
+     [
+      "singen",
+      "er sang",
+      "er hat gesungen"
+     ],
+     [
+      "beginnen",
+      "er begann",
+      "er hat begonnen"
+     ],
+     [
+      "geben",
+      "er gab",
+      "er hat gegeben"
+     ],
+     [
+      "lesen",
+      "er las",
+      "er hat gelesen"
+     ],
+     [
+      "sehen",
+      "er sah",
+      "er hat gesehen"
+     ],
+     [
+      "essen",
+      "er aß",
+      "er hat gegessen"
+     ],
+     [
+      "nehmen",
+      "er nahm",
+      "er hat genommen"
+     ],
+     [
+      "sprechen",
+      "er sprach",
+      "er hat gesprochen"
+     ],
+     [
+      "helfen",
+      "er half",
+      "er hat geholfen"
+     ],
+     [
+      "treffen",
+      "er traf",
+      "er hat getroffen"
+     ],
+     [
+      "sterben",
+      "er starb",
+      "er ist gestorben"
+     ],
+     [
+      "sitzen",
+      "er saß",
+      "er hat gesessen"
+     ],
+     [
+      "liegen",
+      "er lag",
+      "er hat gelegen"
+     ]
+    ],
+    "say": [
+     "bleiben, er blieb, er ist geblieben",
+     "schreiben, er schrieb, er hat geschrieben",
+     "steigen, er stieg, er ist gestiegen",
+     "finden, er fand, er hat gefunden",
+     "trinken, er trank, er hat getrunken",
+     "singen, er sang, er hat gesungen",
+     "beginnen, er begann, er hat begonnen",
+     "geben, er gab, er hat gegeben",
+     "lesen, er las, er hat gelesen",
+     "sehen, er sah, er hat gesehen",
+     "essen, er aß, er hat gegessen",
+     "nehmen, er nahm, er hat genommen",
+     "sprechen, er sprach, er hat gesprochen",
+     "helfen, er half, er hat geholfen",
+     "treffen, er traf, er hat getroffen",
+     "sterben, er starb, er ist gestorben",
+     "sitzen, er saß, er hat gesessen",
+     "liegen, er lag, er hat gelegen"
+    ]
+   },
+   "examples": [
+    "Er fand das Gold unter einem alten Baum.",
+    "Wir saßen im Garten und tranken Tee.",
+    "Der Schriftsteller starb im Jahr 1910."
+   ],
+   "checks": [
+    {
+     "options": [
+      "tragen",
+      "treffen",
+      "treten"
+     ],
+     "answer": "treffen"
+    },
+    {
+     "show": "Um acht Uhr ___ das Konzert.",
+     "options": [
+      "begann",
+      "begannte",
+      "beginnte"
+     ],
+     "answer": "begann"
+    },
+    {
+     "say": "Er bat die Nachbarin um Hilfe.",
+     "options": [
+      "bieten",
+      "bleiben",
+      "bitten"
+     ],
+     "answer": "bitten"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "fahren",
+      "er fuhr",
+      "er ist gefahren"
+     ],
+     [
+      "tragen",
+      "er trug",
+      "er hat getragen"
+     ],
+     [
+      "wachsen",
+      "er wuchs",
+      "er ist gewachsen"
+     ],
+     [
+      "verlieren",
+      "er verlor",
+      "er hat verloren"
+     ],
+     [
+      "fliegen",
+      "er flog",
+      "er ist geflogen"
+     ],
+     [
+      "ziehen",
+      "er zog",
+      "er hat gezogen"
+     ],
+     [
+      "schließen",
+      "er schloss",
+      "er hat geschlossen"
+     ],
+     [
+      "schlafen",
+      "er schlief",
+      "er hat geschlafen"
+     ],
+     [
+      "laufen",
+      "er lief",
+      "er ist gelaufen"
+     ],
+     [
+      "fallen",
+      "er fiel",
+      "er ist gefallen"
+     ],
+     [
+      "halten",
+      "er hielt",
+      "er hat gehalten"
+     ],
+     [
+      "lassen",
+      "er ließ",
+      "er hat gelassen"
+     ],
+     [
+      "rufen",
+      "er rief",
+      "er hat gerufen"
+     ],
+     [
+      "heißen",
+      "er hieß",
+      "er hat geheißen"
+     ],
+     [
+      "gehen",
+      "er ging",
+      "er ist gegangen"
+     ],
+     [
+      "stehen",
+      "er stand",
+      "er hat gestanden"
+     ],
+     [
+      "werden",
+      "er wurde",
+      "er ist geworden"
+     ]
+    ],
+    "say": [
+     "fahren, er fuhr, er ist gefahren",
+     "tragen, er trug, er hat getragen",
+     "wachsen, er wuchs, er ist gewachsen",
+     "verlieren, er verlor, er hat verloren",
+     "fliegen, er flog, er ist geflogen",
+     "ziehen, er zog, er hat gezogen",
+     "schließen, er schloss, er hat geschlossen",
+     "schlafen, er schlief, er hat geschlafen",
+     "laufen, er lief, er ist gelaufen",
+     "fallen, er fiel, er ist gefallen",
+     "halten, er hielt, er hat gehalten",
+     "lassen, er ließ, er hat gelassen",
+     "rufen, er rief, er hat gerufen",
+     "heißen, er hieß, er hat geheißen",
+     "gehen, er ging, er ist gegangen",
+     "stehen, er stand, er hat gestanden",
+     "werden, er wurde, er ist geworden"
+    ]
+   },
+   "examples": [
+    "Viele Menschen flohen im Krieg aus der Stadt.",
+    "Die Familie zog in ein anderes Land.",
+    "Er hieß Emil und wurde mit 30 berühmt."
+   ],
+   "checks": [
+    {
+     "say": "Die alte Frau schloss die Augen.",
+     "options": [
+      "schlafen",
+      "schließen",
+      "schlagen"
+     ],
+     "answer": "schließen"
+    },
+    {
+     "options": [
+      "fand",
+      "half",
+      "las"
+     ],
+     "answer": "las"
+    },
+    {
+     "show": "Das alte Haus ___ viele Jahre leer.",
+     "options": [
+      "stand",
+      "stehte",
+      "standete"
+     ],
+     "answer": "stand"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "bringen",
+      "er brachte",
+      "er hat gebracht"
+     ],
+     [
+      "denken",
+      "er dachte",
+      "er hat gedacht"
+     ],
+     [
+      "wissen",
+      "er wusste",
+      "er hat gewusst"
+     ],
+     [
+      "kennen",
+      "er kannte",
+      "er hat gekannt"
+     ],
+     [
+      "nennen",
+      "er nannte",
+      "er hat genannt"
+     ],
+     [
+      "brennen",
+      "es brannte",
+      "es hat gebrannt"
+     ],
+     [
+      "rennen",
+      "er rannte",
+      "er ist gerannt"
+     ]
+    ],
+    "say": [
+     "bringen, brachte, gebracht",
+     "denken, dachte, gedacht",
+     "wissen, wusste, gewusst",
+     "kennen, kannte, gekannt",
+     "nennen, nannte, genannt",
+     "brennen, brannte, gebrannt",
+     "rennen, rannte, gerannt"
+    ]
+   },
+   "examples": [
+    "Niemand wusste, wer der Mann war.",
+    "Die Leute nannten ihn nur „den Schatten“.",
+    "Der Hund rannte über die Straße."
+   ],
+   "checks": [
+    {
+     "show": "Das ganze Dorf ___ sein Geheimnis.",
+     "options": [
+      "konnte",
+      "könnte",
+      "kannte"
+     ],
+     "answer": "kannte"
+    },
+    {
+     "show": "In der Burg ___ in dieser Nacht kein Licht.",
+     "options": [
+      "brannte",
+      "brennte",
+      "brann"
+     ],
+     "answer": "brannte"
+    },
+    {
+     "show": "Der Kellner ___ uns zwei Gläser Wasser.",
+     "options": [
+      "bringte",
+      "brachte",
+      "brachtete"
+     ],
+     "answer": "brachte"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "anrufen",
+      "Er rief mich um sechs an.",
+      "Als er mich anrief, schlief ich noch."
+     ],
+     [
+      "aufstehen",
+      "Sie stand leise auf.",
+      "Als sie aufstand, war es dunkel."
+     ],
+     [
+      "ankommen",
+      "Der Zug kam um neun an.",
+      "Als der Zug ankam, regnete es."
+     ],
+     [
+      "einladen",
+      "Sie lud alle Nachbarn ein.",
+      "Als sie uns einlud, freuten wir uns."
+     ]
+    ],
+    "say": [
+     "Er rief mich um sechs an. Als er mich anrief, schlief ich noch.",
+     "Sie stand leise auf. Als sie aufstand, war es dunkel.",
+     "Der Zug kam um neun an. Als der Zug ankam, regnete es.",
+     "Sie lud alle Nachbarn ein. Als sie uns einlud, freuten wir uns."
+    ]
+   },
+   "examples": [
+    "Er zog seine Jacke aus und setzte sich.",
+    "Als der Krieg anfing, war sie erst fünf.",
+    "Sie wuchs in einem Dorf auf."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Der Film anfing um acht Uhr.",
+      "Der Film fangte um acht Uhr an.",
+      "Der Film fing um acht Uhr an."
+     ],
+     "answer": "Der Film fing um acht Uhr an."
+    },
+    {
+     "show": "Als Iryna am Morgen ___ , war alles weiß.",
+     "options": [
+      "wachte auf",
+      "aufwachte",
+      "aufwachten"
+     ],
+     "answer": "aufwachte"
+    },
+    {
+     "show": "Wir ___ unsere Freunde zum Essen ___ .",
+     "options": [
+      "luden … ein",
+      "ladeten … ein",
+      "einluden … –"
+     ],
+     "answer": "luden … ein"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Gestern habe ich Oleh im Park getroffen."
+     ],
+     [
+      "",
+      "Ich war müde und musste früh ins Bett."
+     ],
+     [
+      "",
+      "Ein Mann rief um Hilfe, und die Nachbarn liefen zur Straße."
+     ],
+     [
+      "",
+      "Sie besuchte die Schule in Rabat und zog 2015 nach Leipzig."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Wo hast du das Buch gefunden?",
+    "Die Polizei fand das Kind nach zwei Stunden.",
+    "Die Autorin schrieb ihr erstes Werk mit 19."
+   ],
+   "checks": [
+    {
+     "show": "Das Feuer brannte bis zum Morgen, dann kam endlich der Regen.",
+     "options": [
+      "in der Zeitung",
+      "auf dem Einkaufszettel",
+      "in einer Hausordnung"
+     ],
+     "answer": "in der Zeitung"
+    },
+    {
+     "show": "Der Junge hat drei Stunden geschlafen.",
+     "options": [
+      "Der Junge schlafte drei Stunden.",
+      "Der Junge schlief drei Stunden.",
+      "Der Junge war drei Stunden geschlafen."
+     ],
+     "answer": "Der Junge schlief drei Stunden."
+    },
+    {
+     "options": [
+      "Ich war gestern krank.",
+      "Ich bin gestern krank gewesen.",
+      "Ich habe gestern krank gewesen."
+     ],
+     "answer": "Ich habe gestern krank gewesen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "zuerst",
+      "Zuerst suchte sie im Keller."
+     ],
+     [
+      "dann, danach",
+      "Danach ging sie in den Garten."
+     ],
+     [
+      "plötzlich",
+      "Plötzlich hörte sie eine Katze."
+     ],
+     [
+      "schließlich",
+      "Schließlich fand sie das Tier auf dem Dach."
+     ],
+     [
+      "anfangs … später",
+      "Anfangs hatte ich Angst, später machte es mir Spaß."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ursprünglich war das Museum eine Kirche.",
+    "Schließlich war das Abenteuer zu Ende.",
+    "Anfangs kannte ich hier keinen Menschen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Zuerst sie trank einen Tee.",
+      "Zuerst trank sie einen Tee.",
+      "Sie zuerst trank einen Tee."
+     ],
+     "answer": "Zuerst trank sie einen Tee."
+    },
+    {
+     "show": "Alles war ruhig. ___ rief jemand laut um Hilfe.",
+     "options": [
+      "Anfangs",
+      "Ursprünglich",
+      "Plötzlich"
+     ],
+     "answer": "Plötzlich"
+    },
+    {
+     "show": "Wir warteten eine Stunde, dann noch eine. ___ kam der Arzt.",
+     "options": [
+      "Schließlich",
+      "Zuerst",
+      "Anfangs"
+     ],
+     "answer": "Schließlich"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Der Topf mit den Löchern",
+   "de": "Vor mehr als hundert Jahren schmeckte Kaffee oft bitter, und in der Tasse schwamm Kaffeepulver. Melitta Bentz aus Dresden wollte das ändern. 1908 nahm sie einen alten Topf und machte kleine Löcher in den Boden. Dann holte sie ein Blatt Papier aus dem Schulheft von ihrem Sohn und legte es in den Topf. Der heiße Kaffee lief langsam durch das Papier, aber das Pulver blieb oben. So erfand sie den Kaffeefilter aus Papier.\nNoch im gleichen Jahr meldete Melitta Bentz ihre Erfindung beim Patentamt an. Zusammen mit ihrem Mann eröffnete sie eine kleine Firma. Anfangs arbeiteten die beiden zu Hause in der Wohnung. Doch bald wollten immer mehr Leute die Filter kaufen, und aus der kleinen Firma wurde eine große. Melitta Bentz starb 1950. Ihre Idee kennt heute fast jeder.",
+   "checks": [
+    {
+     "options": [
+      "Kaffee war zu teuer.",
+      "Im Kaffee war Pulver.",
+      "Der Topf war kaputt."
+     ],
+     "answer": "Im Kaffee war Pulver."
+    },
+    {
+     "show": "Das Papier für ihren ersten Filter kaufte sie in einem Geschäft.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "options": [
+      "Sie begann klein und wuchs schnell.",
+      "Sie blieb immer in der Wohnung.",
+      "Sie musste bald schließen."
+     ],
+     "answer": "Sie begann klein und wuchs schnell."
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Der Prinz und der Schatten",
+   "de": "Es war einmal ein Prinz, der in einer alten Burg am Meer lebte. Er wuchs ohne Geschwister auf und langweilte sich oft. In einer Nacht sah er im Garten einen merkwürdigen Schatten. Er hatte Angst, aber er nahm eine Kerze und ging heimlich nach draußen. Dort saß eine alte Frau und weinte. „Ich habe meinen Ring verloren“, sagte sie. „Ohne ihn finde ich den Weg nach Hause nicht.“\nDer Prinz suchte die ganze Nacht. Schließlich fand er den Ring unter einem Baum. Die Frau dankte ihm und gab ihm ein kleines Buch. Dann verschwand sie. In dem Buch standen wunderschöne Geschichten. Der Prinz las sie allen Kindern im Dorf vor, und jeden Abend kamen mehr. So war er nie wieder allein. Und wenn er nicht gestorben ist, dann liest er noch heute.",
+   "checks": [
+    {
+     "options": [
+      "ein Nachbar",
+      "ein Tier",
+      "eine Frau"
+     ],
+     "answer": "eine Frau"
+    },
+    {
+     "options": [
+      "Sie suchte etwas.",
+      "Sie hatte Hunger.",
+      "Sie war verletzt."
+     ],
+     "answer": "Sie suchte etwas."
+    },
+    {
+     "options": [
+      "Er bekam viel Gold.",
+      "Er hatte jetzt Menschen, die ihm zuhörten.",
+      "Er zog aus der Burg aus."
+     ],
+     "answer": "Er hatte jetzt Menschen, die ihm zuhörten."
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Aus einem Blog: Opas Zuhause",
+   "de": "Mein Großvater kam 1970 aus der Türkei nach Köln. Ursprünglich wollte er nur zwei Jahre bleiben und Geld für ein Haus sparen. Er arbeitete in einer Autofirma und wohnte mit drei Kollegen in einem Zimmer. Jeden Sonntag schrieb er meiner Großmutter einen langen Brief.\n1973 zog sie mit den beiden Kindern zu ihm. Meine Mutter war damals sieben und verstand kein Wort. Aber schon nach einem Jahr half sie ihrem Vater auf dem Amt. Ihre beste Freundin in der Schule hieß Ana. Anas Familie floh in dieser Zeit aus Chile nach Deutschland.\nDas Haus in der Türkei kauften meine Großeltern nie. 1985 eröffneten sie ein kleines Geschäft, und heute gehört es mir. Einmal fragte ich meinen Opa: „Wo ist eigentlich dein Zuhause?“ Er dachte lange nach. Dann sagte er: „Wo ihr seid.“",
+   "checks": [
+    {
+     "show": "Der Großvater wollte am Anfang für immer in Köln bleiben.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "show": "Deryas Mutter lernte schnell Deutsch.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    },
+    {
+     "options": [
+      "Er möchte zurück in die Türkei.",
+      "Er mag sein Geschäft am liebsten.",
+      "Sein Zuhause ist da, wo seine Familie ist."
+     ],
+     "answer": "Sein Zuhause ist da, wo seine Familie ist."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Er gingte nach Hause.",
+   "Er ging nach Hause."
+  ],
+  [
+   "Gestern er kam spät.",
+   "Gestern kam er spät."
+  ],
+  [
+   "Wir findeten eine Wohnung.",
+   "Wir fanden eine Wohnung."
+  ],
+  [
+   "Als ich ankam, es regnete.",
+   "Als ich ankam, regnete es."
+  ],
+  [
+   "Sie anrief mich am Abend.",
+   "Sie rief mich am Abend an."
+  ],
+  [
+   "Er hat 1990 geboren.",
+   "Er wurde 1990 geboren."
+  ],
+  [
+   "Ich konnte ihn schon lange.",
+   "Ich kannte ihn schon lange."
+  ]
+ ],
+ "cloze": {
+  "text": "Ein Brief nach 50 Jahren\nAls Elke Albers am Montag ihren Briefkasten {0}, lag dort ein alter Brief. Er war von ihrem Freund Karl. Im Jahr 1974 {1} er zwei Monate in Spanien. Fast jeden Tag {2} er ihr. Aber ein Brief {3} nie an. Elke las ihn sofort und {4} dabei ein bisschen. Dann {5} sie ins Wohnzimmer. Dort {6} Karl auf dem Sofa, denn die beiden sind seit 1976 verheiratet.",
+  "gaps": [
+   [
+    [
+     "öffnete",
+     "öffnet",
+     "öffnte"
+    ],
+    "öffnete"
+   ],
+   [
+    [
+     "verbringte",
+     "verbrachte",
+     "verbringt"
+    ],
+    "verbrachte"
+   ],
+   [
+    [
+     "schriebte",
+     "schreibt",
+     "schrieb"
+    ],
+    "schrieb"
+   ],
+   [
+    [
+     "kam",
+     "kamte",
+     "komm"
+    ],
+    "kam"
+   ],
+   [
+    [
+     "weinet",
+     "weinte",
+     "geweint"
+    ],
+    "weinte"
+   ],
+   [
+    [
+     "lauf",
+     "laufte",
+     "lief"
+    ],
+    "lief"
+   ],
+   [
+    [
+     "saß",
+     "setzte",
+     "sitzte"
+    ],
+    "saß"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 65,
+  "max": 100,
+  "starts": [
+   [
+    "Es war einmal …",
+    "Es war einmal eine Köchin, die keine Suppe mochte."
+   ],
+   [
+    "Anfangs …",
+    "Anfangs verstand ich im Supermarkt kein Wort."
+   ],
+   [
+    "Als ich zehn war, …",
+    "Als ich zehn war, zogen wir in eine andere Stadt."
+   ],
+   [
+    "Plötzlich …",
+    "Plötzlich ging das Licht aus, und alle lachten."
+   ],
+   [
+    "Schließlich …",
+    "Schließlich fand mein Vater den Schlüssel in seiner Tasche."
+   ]
+  ],
+  "model": "Meine Tante Rosa kam 1998 aus Portugal nach Bremen. Anfangs kannte sie dort niemanden. Sie arbeitete in einem Hotel und sprach nur wenig Deutsch. Abends saß sie allein in ihrem Zimmer und schrieb Briefe. Als sie an einem Sonntag im Park sang, hörte ihr eine Frau zu. „Wir singen jeden Dienstag zusammen in der Schule“, sagte sie. „Kommen Sie doch mit!“ Anfangs hatte Rosa ein bisschen Angst. Aber dann ging sie hin und fand dort viele Freunde und schließlich auch ihren Mann. Heute singen die beiden noch immer zusammen."
+ },
+ "words": [
+  [
+   "das Märchen",
+   "noun",
+   "Meine Oma erzählte uns jeden Abend ein Märchen.",
+   "die Märchen"
+  ],
+  [
+   "der König",
+   "noun",
+   "Der König hatte drei Töchter.",
+   "die Könige",
+   "Frau: die Königin"
+  ],
+  [
+   "der Prinz",
+   "noun",
+   "Der Prinz verliebte sich in eine Köchin.",
+   "die Prinzen",
+   "den/dem Prinzen; Frau: die Prinzessin"
+  ],
+  [
+   "der Held",
+   "noun",
+   "Für seine kleine Tochter war er ein Held.",
+   "die Helden",
+   "den/dem Helden; Frau: die Heldin"
+  ],
+  [
+   "die Burg",
+   "noun",
+   "Die Burg liegt hoch über dem Fluss.",
+   "die Burgen"
+  ],
+  [
+   "das Abenteuer",
+   "noun",
+   "Die erste Reise allein war ein Abenteuer.",
+   "die Abenteuer"
+  ],
+  [
+   "das Geheimnis",
+   "noun",
+   "Das ist unser Geheimnis. Sag es niemandem!",
+   "die Geheimnisse"
+  ],
+  [
+   "geheim",
+   "adjective",
+   "Die PIN ist geheim."
+  ],
+  [
+   "heimlich",
+   "adjective",
+   "Er rauchte heimlich auf dem Balkon."
+  ],
+  [
+   "das Wunder",
+   "noun",
+   "Niemand wurde verletzt. Das war ein Wunder!",
+   "die Wunder"
+  ],
+  [
+   "entdecken",
+   "verb",
+   "Im Keller entdeckte sie einen alten Koffer.",
+   "",
+   "entdeckte, hat entdeckt"
+  ],
+  [
+   "erfinden",
+   "verb",
+   "Wer erfand das Fahrrad?",
+   "",
+   "erfand, hat erfunden"
+  ],
+  [
+   "die Erfindung",
+   "noun",
+   "Das Rad war eine wichtige Erfindung.",
+   "die Erfindungen"
+  ],
+  [
+   "die Vergangenheit",
+   "noun",
+   "Über seine Vergangenheit sprach er nie."
+  ],
+  [
+   "historisch",
+   "adjective",
+   "Wir besichtigten das historische Rathaus."
+  ],
+  [
+   "das Jahrhundert",
+   "noun",
+   "Die Kirche ist aus dem 13. Jahrhundert.",
+   "die Jahrhunderte",
+   "10 Jahre: das Jahrzehnt; 1000 Jahre: das Jahrtausend"
+  ],
+  [
+   "der Krieg",
+   "noun",
+   "Im Krieg verloren viele Menschen ihr Zuhause.",
+   "die Kriege"
+  ],
+  [
+   "der Friede",
+   "noun",
+   "Alle wünschten sich Frieden.",
+   "",
+   "auch: der Frieden; den/dem Frieden"
+  ],
+  [
+   "kämpfen",
+   "verb",
+   "Sie kämpfte für ihre Kinder.",
+   "",
+   "kämpfte, hat gekämpft"
+  ],
+  [
+   "der Kampf",
+   "noun",
+   "Der Kampf dauerte nur drei Minuten.",
+   "die Kämpfe"
+  ],
+  [
+   "fliehen",
+   "verb",
+   "Die Familie floh über die Berge.",
+   "",
+   "floh, ist geflohen"
+  ],
+  [
+   "die Flucht",
+   "noun",
+   "Auf der Flucht half ihnen ein Bauer."
+  ],
+  [
+   "das Gold",
+   "noun",
+   "Der Ring ist aus Gold."
+  ],
+  [
+   "der Schriftsteller",
+   "noun",
+   "Der Schriftsteller las aus seinem neuen Roman vor.",
+   "die Schriftsteller",
+   "Frau: die Schriftstellerin"
+  ],
+  [
+   "das Gedicht",
+   "noun",
+   "Dieses Gedicht lernten wir in der Schule.",
+   "die Gedichte"
+  ],
+  [
+   "die Erzählung",
+   "noun",
+   "Die Erzählung hat nur zwanzig Seiten.",
+   "die Erzählungen"
+  ],
+  [
+   "die Literatur",
+   "noun",
+   "Sie studierte Literatur in Leipzig."
+  ],
+  [
+   "der Leser",
+   "noun",
+   "Viele Leser schrieben der Autorin.",
+   "die Leser",
+   "Frau: die Leserin"
+  ],
+  [
+   "geboren werden",
+   "phrase",
+   "Mein Sohn wurde 2020 geboren.",
+   "",
+   "wurde geboren; auch: ist geboren"
+  ],
+  [
+   "die Geburt",
+   "noun",
+   "Nach der Geburt blieb sie zwei Tage im Krankenhaus.",
+   "die Geburten"
+  ],
+  [
+   "aufwachsen",
+   "verb",
+   "Ich bin in einer großen Familie aufgewachsen.",
+   "",
+   "wuchs auf, ist aufgewachsen"
+  ],
+  [
+   "erwachsen",
+   "adjective",
+   "Ihre Kinder sind schon erwachsen."
+  ],
+  [
+   "der Tod",
+   "noun",
+   "Nach dem Tod von meinem Opa zog Oma zu uns."
+  ],
+  [
+   "seltsam",
+   "adjective",
+   "Das ist seltsam: Die Tür ist offen."
+  ],
+  [
+   "merkwürdig",
+   "adjective",
+   "Er stellte mir eine merkwürdige Frage."
+  ],
+  [
+   "der Schatten",
+   "noun",
+   "Wir saßen im Schatten unter einem Baum.",
+   "die Schatten"
+  ],
+  [
+   "das Werk",
+   "noun",
+   "Das Museum zeigt viele Werke von Paul Klee.",
+   "die Werke"
+  ],
+  [
+   "anfangs",
+   "adverb",
+   "Anfangs war die Arbeit schwer."
+  ],
+  [
+   "schließlich",
+   "adverb",
+   "Wir suchten lange. Schließlich fanden wir den Weg."
+  ],
+  [
+   "wunderschön",
+   "adjective",
+   "Es war ein wunderschöner Tag."
+  ],
+  [
+   "ursprünglich",
+   "adverb",
+   "Ursprünglich wollte sie Ärztin werden.",
+   "",
+   "auch Adjektiv: der ursprüngliche Plan"
+  ],
+  [
+   "die Figur",
+   "noun",
+   "Die wichtigste Figur im Roman ist ein Kind.",
+   "die Figuren"
+  ],
+  [
+   "die Fantasie",
+   "noun",
+   "Kinder haben viel Fantasie.",
+   "die Fantasien",
+   "auch: die Phantasie"
+  ]
+ ],
+ "also": {},
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "zog",
+     "ziehen"
+    ],
+    [
+     "hielt",
+     "halten"
+    ],
+    [
+     "aß",
+     "essen"
+    ],
+    [
+     "trug",
+     "tragen"
+    ],
+    [
+     "verstand",
+     "verstehen"
+    ]
+   ]
+  ],
+  [
+   "hear",
+   "Sie arbeitete in einem Krankenhaus.",
+   [
+    "Das macht sie heute.",
+    "Das war früher.",
+    "Das ist ihr Plan."
+   ],
+   "Das war früher."
+  ],
+  [
+   "choice",
+   [
+    "Er nehmte den Bus um sieben.",
+    "Er nahm den Bus um sieben.",
+    "Er nahmte den Bus um sieben."
+   ],
+   "Er nahm den Bus um sieben."
+  ],
+  [
+   "gap",
+   "Den ganzen Dezember ___ es. (schneien)",
+   "schneite"
+  ],
+  [
+   "gap",
+   "Leise ___ sie die Tür. (öffnen)",
+   "öffnete"
+  ],
+  [
+   "gap",
+   "Meine Tante ___ viele Jahre als Köchin. (arbeiten)",
+   "arbeitete"
+  ],
+  [
+   "gap",
+   "In dieser Nacht ___ der König nicht. (schlafen)",
+   "schlief"
+  ],
+  [
+   "gap",
+   "Die Kinder ___ barfuß durch den Garten. (laufen)",
+   "liefen"
+  ],
+  [
+   "hear",
+   "Er kam nicht mit.",
+   [
+    "Er kann nicht mit.",
+    "Er kennt mich nicht.",
+    "Er kam nicht mit."
+   ],
+   "Er kam nicht mit."
+  ],
+  [
+   "match",
+   [
+    [
+     "der Schriftsteller",
+     "Er schreibt Romane."
+    ],
+    [
+     "der Leser",
+     "Er hat ein Buch in der Hand."
+    ],
+    [
+     "der König",
+     "Er wohnt in einer Burg."
+    ],
+    [
+     "der Held",
+     "Er hat keine Angst und hilft allen."
+    ]
+   ]
+  ],
+  [
+   "choice",
+   [
+    "Früher konnte ich alle Leute in unserer Straße.",
+    "Früher kannte ich alle Leute in unserer Straße.",
+    "Früher könnte ich alle Leute in unserer Straße."
+   ],
+   "Früher kannte ich alle Leute in unserer Straße."
+  ],
+  [
+   "listen",
+   "Sie nannten das Kind Emil.",
+   "Sie ___ das Kind Emil.",
+   "nannten"
+  ],
+  [
+   "gap",
+   "Seine Erfindung ___ in der ganzen Welt bekannt. (werden)",
+   "wurde"
+  ],
+  [
+   "choice",
+   [
+    "Goethe sterbte 1832 in Weimar.",
+    "Goethe starbte 1832 in Weimar.",
+    "Goethe starb 1832 in Weimar."
+   ],
+   "Goethe starb 1832 in Weimar."
+  ],
+  [
+   "gap",
+   "Er ___ 1749 in Frankfurt geboren. (werden)",
+   "wurde"
+  ],
+  [
+   "rewrite",
+   "Sie hat das Paket zur Post gebracht. → Sie …",
+   "Sie brachte das Paket zur Post."
+  ],
+  [
+   "rewrite",
+   "Er hat uns gestern angerufen. → Er …",
+   "Er rief uns gestern an."
+  ],
+  [
+   "rewrite",
+   "Wir sind bis Mitternacht geblieben. → Wir …",
+   "Wir blieben bis Mitternacht."
+  ],
+  [
+   "gap",
+   "Als der Zug endlich ___ , war niemand mehr da. (ankommen)",
+   "ankam"
+  ],
+  [
+   "order",
+   "Schließlich entdeckte er eine kleine Tür"
+  ],
+  [
+   "order",
+   "Als sie mich sah, rannte sie weg"
+  ],
+  [
+   "hear",
+   "Mein Vater hatte früher einen alten Bus. Damit fuhren wir jeden Sommer ans Meer. Einmal blieb der Bus mitten auf der Autobahn stehen. Wir mussten drei Stunden warten. Trotzdem war es mein schönster Urlaub.",
+   [
+    "Der Bus ging unterwegs kaputt.",
+    "Der Vater fand den Weg nicht.",
+    "Das Wetter war schlecht."
+   ],
+   "Der Bus ging unterwegs kaputt."
+  ],
+  [
+   "choice",
+   [
+    "Plötzlich das Licht ging aus.",
+    "Plötzlich ausging das Licht.",
+    "Plötzlich ging das Licht aus."
+   ],
+   "Plötzlich ging das Licht aus."
+  ],
+  [
+   "listen",
+   "Das Geheimnis kannte nur der Prinz.",
+   "Das ___ kannte nur der Prinz.",
+   "Geheimnis"
+  ],
+  [
+   "rewrite",
+   "Er ist nach Hause gekommen. Es hat geregnet. → Als er …",
+   "Als er nach Hause kam, regnete es."
+  ],
+  [
+   "gap",
+   "Im 19. ___ gab es noch keine Autos in dieser Stadt. (hundert Jahre)",
+   "Jahrhundert"
+  ],
+  [
+   "match",
+   [
+    [
+     "die Flucht",
+     "fliehen"
+    ],
+    [
+     "die Geburt",
+     "geboren werden"
+    ],
+    [
+     "der Tod",
+     "sterben"
+    ],
+    [
+     "der Kampf",
+     "kämpfen"
+    ],
+    [
+     "die Erzählung",
+     "erzählen"
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Der Krieg ist zu Ende. Endlich gibt es ___ . (Gegenteil von: Krieg)",
+   "Frieden"
+  ],
+  [
+   "gap",
+   "Am nächsten Morgen fand sie einen ___ Brief. (merkwürdig)",
+   "merkwürdigen"
+  ],
+  [
+   "choice",
+   [
+    "Es war sehr kalt. Trotzdem wir gingen wandern.",
+    "Es war sehr kalt. Trotzdem gingen wir wandern.",
+    "Es war sehr kalt. Trotzdem wir wandern gingen."
+   ],
+   "Es war sehr kalt. Trotzdem gingen wir wandern."
+  ],
+  [
+   "rewrite",
+   "Woher stammte der Mann? → Niemand wusste, …",
+   "Niemand wusste, woher der Mann stammte."
+  ],
+  [
+   "speak",
+   "Es war einmal ein König, der in einer alten Burg lebte."
+  ],
+  [
+   "speak",
+   "Anfangs verstand ich kein Wort, aber nach einem Jahr sprach ich schon gut Deutsch."
+  ]
+ ]
+}

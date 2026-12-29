@@ -1,0 +1,1213 @@
+{
+ "id": "b1-08",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Nachdem ich gegessen hatte: Plusquamperfekt",
+ "dialogue": {
+  "titleDe": "Ein Fahrrad zu viel",
+  "lines": [
+   [
+    "Priya",
+    "Guten Morgen, Herr Schmitt! Warum ist denn die Polizei hier?"
+   ],
+   [
+    "Herr Schmitt",
+    "Bei Familie Vogt war gestern Abend ein Einbrecher!"
+   ],
+   [
+    "Priya",
+    "Oh nein! Waren sie zu Hause?"
+   ],
+   [
+    "Herr Schmitt",
+    "Nein, zum Glück nicht. Sie waren ins Theater gegangen. Als sie zurückkamen, stand die Wohnungstür offen."
+   ],
+   [
+    "Priya",
+    "Und was hat der Mann gestohlen?"
+   ],
+   [
+    "Herr Schmitt",
+    "Nur einen alten Laptop. Ihren Schmuck hatte Frau Vogt vorher zur Bank gebracht."
+   ],
+   [
+    "Priya",
+    "Haben Sie etwas gehört?"
+   ],
+   [
+    "Herr Schmitt",
+    "Ja. Ich war gerade eingeschlafen, da rannte jemand die Treppe hinunter. Als ich die Tür öffnete, war er schon verschwunden."
+   ],
+   [
+    "Priya",
+    "Gibt es denn eine Spur?"
+   ],
+   [
+    "Herr Schmitt",
+    "Eine sehr gute sogar. Er hatte es so eilig, dass er sein Fahrrad vergessen hat. Es steht noch vor der Haustür!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "im Theater",
+     "im Bett",
+     "bei der Bank"
+    ],
+    "answer": "im Theater"
+   },
+   {
+    "options": [
+     "Frau Vogt trug es im Theater.",
+     "Er hatte keine Zeit.",
+     "Es war nicht mehr in der Wohnung."
+    ],
+    "answer": "Es war nicht mehr in der Wohnung."
+   },
+   {
+    "options": [
+     "Er sah den Mann auf der Treppe.",
+     "Er sah niemanden mehr.",
+     "Er sah Familie Vogt."
+    ],
+    "answer": "Er sah niemanden mehr."
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "Er hatte das Fenster geöffnet.",
+      "Als wir kamen, war es kalt in der Wohnung."
+     ],
+     [
+      "Der Zug war schon abgefahren.",
+      "Um acht Uhr kam ich am Bahnhof an."
+     ],
+     [
+      "Ich hatte schlecht geschlafen.",
+      "Am Morgen war ich müde."
+     ]
+    ],
+    "say": [
+     "Als wir kamen, war es kalt in der Wohnung. Er hatte das Fenster geöffnet.",
+     "Um acht Uhr kam ich am Bahnhof an. Der Zug war schon abgefahren.",
+     "Am Morgen war ich müde. Ich hatte schlecht geschlafen."
+    ]
+   },
+   "examples": [
+    "Ich konnte nicht bezahlen, denn ich hatte meine Brieftasche vergessen.",
+    "Als der Krankenwagen kam, war der Mann schon aufgestanden.",
+    "Sie war glücklich, weil sie die Prüfung bestanden hatte."
+   ],
+   "checks": [
+    {
+     "show": "Als ich ankam, hatte der Kurs schon begonnen.",
+     "options": [
+      "Ich kam an.",
+      "Der Kurs begann.",
+      "Beides war gleichzeitig."
+     ],
+     "answer": "Der Kurs begann."
+    },
+    {
+     "say": "Als wir am Bahnhof ankamen, war der Bus schon weggefahren.",
+     "options": [
+      "Wir haben den Bus verpasst.",
+      "Wir sind schnell eingestiegen.",
+      "Wir haben auf den Bus gewartet."
+     ],
+     "answer": "Wir haben den Bus verpasst."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "ich",
+      "hatte gegessen",
+      "war gegangen"
+     ],
+     [
+      "du",
+      "hattest gegessen",
+      "warst gegangen"
+     ],
+     [
+      "er, sie, es",
+      "hatte gegessen",
+      "war gegangen"
+     ],
+     [
+      "wir",
+      "hatten gegessen",
+      "waren gegangen"
+     ],
+     [
+      "ihr",
+      "hattet gegessen",
+      "wart gegangen"
+     ],
+     [
+      "sie, Sie",
+      "hatten gegessen",
+      "waren gegangen"
+     ]
+    ],
+    "say": [
+     "ich hatte gegessen, ich war gegangen",
+     "du hattest gegessen, du warst gegangen",
+     "er hatte gegessen, er war gegangen",
+     "wir hatten gegessen, wir waren gegangen",
+     "ihr hattet gegessen, ihr wart gegangen",
+     "Sie hatten gegessen, Sie waren gegangen"
+    ]
+   },
+   "examples": [
+    "Der Einbrecher war durch den Keller gekommen.",
+    "Hatte jemand die Tür offen gelassen?",
+    "Die Nachbarn hatten nichts bemerkt."
+   ],
+   "checks": [
+    {
+     "show": "Die Täter ___ durch das Fenster geklettert.",
+     "options": [
+      "waren",
+      "hatten",
+      "wurden"
+     ],
+     "answer": "waren"
+    },
+    {
+     "show": "Sie weinte, weil sie ihr Handy ___ .",
+     "options": [
+      "hatte verloren",
+      "verlieren hatte",
+      "verloren hatte"
+     ],
+     "answer": "verloren hatte"
+    },
+    {
+     "options": [
+      "Ich hatte die Tür nicht abgeschlossen.",
+      "Ich hatte nicht abgeschlossen die Tür.",
+      "Ich war die Tür nicht abgeschlossen."
+     ],
+     "answer": "Ich hatte die Tür nicht abgeschlossen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "→ → →",
+      "Sie kam nach Hause, kochte und rief ihre Mutter an."
+     ],
+     [
+      "→ ←",
+      "Sie war müde. Sie hatte den ganzen Tag gearbeitet."
+     ],
+     [
+      "→ ←",
+      "Er suchte sein Auto. Jemand hatte es gestohlen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Der Alarm ging an, und der Dieb rannte weg.",
+    "Die Straße war nass. Es hatte geregnet.",
+    "Ich fand den Brief nicht. Mein Mann hatte ihn weggeworfen."
+   ],
+   "checks": [
+    {
+     "show": "Die Wohnung war dunkel und kalt.",
+     "options": [
+      "Wir machten das Licht an.",
+      "Dann kochten wir einen Tee.",
+      "Wir hatten die Heizung ausgemacht."
+     ],
+     "answer": "Wir hatten die Heizung ausgemacht."
+    },
+    {
+     "options": [
+      "Ich war aufgestanden, duschte und war zum Bus gegangen.",
+      "Ich stand auf, duschte und ging zum Bus.",
+      "Ich stand auf, hatte geduscht und war zum Bus gegangen."
+     ],
+     "answer": "Ich stand auf, duschte und ging zum Bus."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Nachdem ich gegessen habe,",
+      "trinke ich einen Kaffee."
+     ],
+     [
+      "",
+      "Nachdem ich gegessen hatte,",
+      "trank ich einen Kaffee."
+     ],
+     [
+      "",
+      "Nachdem er gegangen ist,",
+      "schließe ich die Tür ab."
+     ],
+     [
+      "",
+      "Nachdem er gegangen war,",
+      "schloss ich die Tür ab."
+     ]
+    ],
+    "say": [
+     "Nachdem ich gegessen habe, trinke ich einen Kaffee.",
+     "Nachdem ich gegessen hatte, trank ich einen Kaffee.",
+     "Nachdem er gegangen ist, schließe ich die Tür ab.",
+     "Nachdem er gegangen war, schloss ich die Tür ab."
+    ]
+   },
+   "examples": [
+    "Nachdem sie die Tasche gefunden hatte, rief sie uns sofort an.",
+    "Nachdem die Polizei gekommen war, wurde es ruhig.",
+    "Er wurde krank, nachdem er im Regen gewartet hatte."
+   ],
+   "checks": [
+    {
+     "show": "Nachdem wir alles aufgeräumt hatten, ___ .",
+     "options": [
+      "wir gingen schlafen",
+      "gehen wir schlafen",
+      "gingen wir schlafen"
+     ],
+     "answer": "gingen wir schlafen"
+    },
+    {
+     "show": "Nachdem ___ , ruft er immer seine Frau an.",
+     "options": [
+      "er angekommen war",
+      "er angekommen ist",
+      "er ankommt"
+     ],
+     "answer": "er angekommen ist"
+    },
+    {
+     "options": [
+      "Nachdem ich gearbeitet hatte, ging ich ins Kino.",
+      "Nachdem ich arbeitete, war ich ins Kino gegangen.",
+      "Nachdem ich hatte gearbeitet, ging ich ins Kino."
+     ],
+     "answer": "Nachdem ich gearbeitet hatte, ging ich ins Kino."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Als wir klingelten, öffnete er die Tür.",
+      ""
+     ],
+     [
+      "Als wir klingelten, war er schon ausgegangen.",
+      ""
+     ],
+     [
+      "Bevor er ging, machte er das Licht aus.",
+      ""
+     ],
+     [
+      "Sie blieb dort, bis die Kinder schliefen.",
+      ""
+     ]
+    ],
+    "say": 0
+   },
+   "examples": [
+    "Als der Alarm anging, versteckte er sich im Bad.",
+    "Als der Film zu Ende war, hatten alle geweint.",
+    "Bevor sie die Tür öffnete, sah sie aus dem Fenster."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Als die Gäste kamen, aßen die Kinder den Kuchen.",
+      "Als die Gäste kamen, hatten die Kinder den Kuchen schon gegessen.",
+      "Als die Gäste kamen, brachten die Kinder den Kuchen."
+     ],
+     "answer": "Als die Gäste kamen, hatten die Kinder den Kuchen schon gegessen."
+    },
+    {
+     "say": "Als der Polizist die Straße erreichte, war der Dieb schon um die Ecke gelaufen.",
+     "options": [
+      "der Dieb",
+      "der Polizist",
+      "beide gleich"
+     ],
+     "answer": "der Dieb"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "vorher",
+      "Ich kannte die Straße. Ich war vorher schon dort gewesen."
+     ],
+     [
+      "kurz davor",
+      "Ich ging ans Fenster. Kurz davor hatte ich laute Musik gehört."
+     ],
+     [
+      "längst",
+      "Als wir aufwachten, war er längst gegangen."
+     ],
+     [
+      "noch nie",
+      "So etwas war mir noch nie passiert."
+     ],
+     [
+      "vorhin",
+      "Vorhin hat ein Mann nach dir gefragt."
+     ],
+     [
+      "neulich",
+      "Neulich habe ich zufällig deinen Chef getroffen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Kürzlich hat jemand bei uns im Haus eingebrochen.",
+    "Das war kein Zufall. Er hatte uns lange beobachtet.",
+    "Hatten Sie den Täter jemals vorher gesehen?"
+   ],
+   "checks": [
+    {
+     "show": "Es ist zwölf Uhr. ___ , so gegen zehn, hat deine Schwester angerufen.",
+     "options": [
+      "Neulich",
+      "Längst",
+      "Vorhin"
+     ],
+     "answer": "Vorhin"
+    },
+    {
+     "show": "Letztes Jahr bin ich nach Rom geflogen. Ich hatte große Angst, denn ___ .",
+     "options": [
+      "ich war noch nie geflogen",
+      "ich bin nie wieder geflogen",
+      "ich fliege längst"
+     ],
+     "answer": "ich war noch nie geflogen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "hatte",
+      "",
+      "Ich hatte einen Schlüssel."
+     ],
+     [
+      "hätte",
+      "",
+      "Ich hätte gern einen Schlüssel."
+     ],
+     [
+      "war",
+      "",
+      "Das war schön."
+     ],
+     [
+      "wäre",
+      "",
+      "Das wäre schön."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Hätten Sie einen Moment Zeit?",
+    "Hatten Sie das Licht ausgemacht?",
+    "Der Zeuge hatte zwei Stunden warten müssen."
+   ],
+   "checks": [
+    {
+     "say": "Ich hätte gern mehr Zeit für meine Kinder.",
+     "options": [
+      "Früher hatte er viel Zeit.",
+      "Er wünscht sich mehr Zeit.",
+      "Er hat genug Zeit."
+     ],
+     "answer": "Er wünscht sich mehr Zeit."
+    },
+    {
+     "options": [
+      "Sein Auto war sehr alt.",
+      "Seine Frau war Polizistin.",
+      "Seine Frau war schon eingeschlafen."
+     ],
+     "answer": "Seine Frau war schon eingeschlafen."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Was ist passiert?",
+      "Jemand hat bei uns eingebrochen."
+     ],
+     [
+      "Wann haben Sie es bemerkt?",
+      "Gerade eben, als ich nach Hause kam."
+     ],
+     [
+      "Was fehlt?",
+      "Eine Kamera und eine Uhr aus Gold."
+     ],
+     [
+      "Haben Sie jemanden gesehen?",
+      "Ja, einen Mann. Er war groß und trug eine schwarze Mütze."
+     ],
+     [
+      "Hatten Sie die Tür abgeschlossen?",
+      "Ja, aber ein Fenster war offen."
+     ]
+    ],
+    "say": [
+     "Was ist passiert? Jemand hat bei uns eingebrochen.",
+     "Wann haben Sie es bemerkt? Gerade eben, als ich nach Hause kam.",
+     "Was fehlt? Eine Kamera und eine Uhr aus Gold.",
+     "Haben Sie jemanden gesehen? Ja, einen Mann. Er war groß und trug eine schwarze Mütze.",
+     "Hatten Sie die Tür abgeschlossen? Ja, aber ein Fenster war offen."
+    ]
+   },
+   "examples": [
+    "Ich möchte einen Diebstahl anzeigen.",
+    "Haben Sie einen Verdacht?",
+    "Ich habe alles gesehen. Ich kann als Zeugin helfen."
+   ],
+   "checks": [
+    {
+     "options": [
+      "Jemand hat mich die Tasche gestohlen.",
+      "Jemand hat mir die Tasche gestohlen.",
+      "Jemand ist mir die Tasche gestohlen."
+     ],
+     "answer": "Jemand hat mir die Tasche gestohlen."
+    },
+    {
+     "options": [
+      "Er war um sechs Uhr da.",
+      "Er hat eine Kamera gestohlen.",
+      "Er war klein und trug eine Brille."
+     ],
+     "answer": "Er war klein und trug eine Brille."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Einbrecher schläft auf dem Sofa ein",
+   "de": "Bonn. In der Nacht zum Sonntag hat die Polizei einen Einbrecher festgenommen, der tief schlief. Das Ehepaar, das in der Wohnung lebt, war am Freitag zu Verwandten gefahren. Als die beiden früher als geplant zurückkamen, war das Küchenfenster kaputt. Im Wohnzimmer lag ein fremder Mann und schlief. Vorher hatte er den Kühlschrank geöffnet, eine halbe Torte gegessen und eine Flasche Wein getrunken. Neben ihm stand eine Tasche. In der Tasche fand die Polizei später Schmuck, zwei Uhren und einen Laptop.\nDie beiden schrien nicht, sondern gingen leise wieder nach draußen und riefen die Polizei. Erst als ihn zwei Polizisten weckten, bemerkte der Mann (38), was passiert war. „Ich hatte drei Nächte nicht geschlafen“, erklärte er. Das Ehepaar bekam alles zurück. Nur die Torte war weg.",
+   "checks": [
+    {
+     "options": [
+      "Die Polizei stand vor ihm, als er aufwachte.",
+      "Die Wohnung war leer.",
+      "Das Ehepaar schrie laut."
+     ],
+     "answer": "Die Polizei stand vor ihm, als er aufwachte."
+    },
+    {
+     "options": [
+      "Er hatte die Polizei gerufen.",
+      "Er hatte gegessen und getrunken.",
+      "Er war aus der Wohnung geflohen."
+     ],
+     "answer": "Er hatte gegessen und getrunken."
+    },
+    {
+     "show": "Das Ehepaar wollte eigentlich länger bei den Verwandten bleiben.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig"
+    }
+   ]
+  },
+  {
+   "kind": "form",
+   "titleDe": "Anzeige: Diebstahl",
+   "de": "Name: Diego Rojas\nTag und Uhrzeit: Donnerstag, 11. März, gegen 18 Uhr\nOrt: Straßenbahn, Linie 7\n\nWas ist passiert?\nIch war am Rathaus eingestiegen und hatte meinen Rucksack neben mich gestellt. An der nächsten Haltestelle setzte sich ein junger Mann zu mir und fragte mich nach dem Weg. Nachdem er ausgestiegen war, bemerkte ich, dass mein Rucksack offen war. Die Brieftasche war weg.\n\nWas fehlt?\neine braune Brieftasche aus Leder, etwa 60 Euro, mein Ausweis und eine Monatskarte\n\nHaben Sie einen Verdacht?\nJa, aber ich kann es nicht beweisen. Der Mann war etwa 25, groß und schlank. Er hatte kurze Haare und trug eine rote Jacke.\n\nGibt es Zeugen?\nEine Frau hinter mir hat den Mann beobachtet. Ihre Telefonnummer: 0221 000000",
+   "checks": [
+    {
+     "options": [
+      "als er einstieg",
+      "als der Mann nach dem Weg fragte",
+      "als der Mann nicht mehr da war"
+     ],
+     "answer": "als der Mann nicht mehr da war"
+    },
+    {
+     "options": [
+      "Jemand hat die Brieftasche genommen.",
+      "Der junge Mann ist der Dieb.",
+      "Diego hat die Brieftasche im Restaurant vergessen."
+     ],
+     "answer": "Jemand hat die Brieftasche genommen."
+    },
+    {
+     "options": [
+      "Die Frau hat ihren Ausweis verloren.",
+      "Die Frau hat etwas gesehen.",
+      "Die Frau hat die Brieftasche gefunden."
+     ],
+     "answer": "Die Frau hat etwas gesehen."
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Nachdem ich ankam, hatte ich gegessen.",
+   "Nachdem ich angekommen war, aß ich."
+  ],
+  [
+   "Der Dieb hatte weggelaufen.",
+   "Der Dieb war weggelaufen."
+  ],
+  [
+   "Als wir kamen, der Film hatte begonnen.",
+   "Als wir kamen, hatte der Film begonnen."
+  ],
+  [
+   "Nachdem er hatte gegessen, ging er.",
+   "Nachdem er gegessen hatte, ging er."
+  ],
+  [
+   "Man hat mich das Handy gestohlen.",
+   "Man hat mir das Handy gestohlen."
+  ],
+  [
+   "Ich hätte gestern keine Zeit.",
+   "Ich hatte gestern keine Zeit."
+  ]
+ ],
+ "cloze": {
+  "text": "Liebe Amina,\nletzte Woche bin ich sehr erschrocken! Ich {0} nach der Arbeit noch einkaufen gegangen und kam erst um acht nach Hause. Die Wohnungstür war offen! Dabei schließe ich morgens immer ab. {1} ich leise die Treppe hinuntergelaufen war, rief ich die Polizei. {2} die beiden Polizisten in die Wohnung gingen, hörten sie Musik. In der Küche stand Jonas und kochte Suppe! Ich {3} ihm vor einem Jahr einen Schlüssel gegeben, aber daran dachte ich {4} nicht mehr. Die Polizisten haben sehr gelacht. Sobald sie gegangen {5}, haben wir die Suppe gegessen.\nLiebe Grüße\nLena",
+  "gaps": [
+   [
+    [
+     "war",
+     "hatte",
+     "wäre"
+    ],
+    "war"
+   ],
+   [
+    [
+     "Bevor",
+     "Nachdem",
+     "Danach"
+    ],
+    "Nachdem"
+   ],
+   [
+    [
+     "Als",
+     "Wenn",
+     "Bis"
+    ],
+    "Als"
+   ],
+   [
+    [
+     "war",
+     "hätte",
+     "hatte"
+    ],
+    "hatte"
+   ],
+   [
+    [
+     "längst",
+     "neulich",
+     "jemals"
+    ],
+    "längst"
+   ],
+   [
+    [
+     "hatten",
+     "sind",
+     "waren"
+    ],
+    "waren"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 65,
+  "max": 100,
+  "starts": [
+   [
+    "Ich war müde, denn …",
+    "Ich war müde, denn ich hatte die ganze Nacht nicht geschlafen."
+   ],
+   [
+    "Als ich zum Bahnhof kam, …",
+    "Als ich zum Bahnhof kam, war der Zug schon abgefahren."
+   ],
+   [
+    "Ich konnte die Tür nicht öffnen, weil …",
+    "Ich konnte die Tür nicht öffnen, weil ich den Schlüssel im Büro vergessen hatte."
+   ],
+   [
+    "Nachdem ich die Prüfung bestanden hatte, …",
+    "Nachdem ich die Prüfung bestanden hatte, rief ich meine Eltern an."
+   ],
+   [
+    "Bis zu diesem Tag hatte ich noch nie …",
+    "Bis zu diesem Tag hatte ich noch nie Schnee gesehen."
+   ]
+  ],
+  "model": "Liebe Sara,\nstell dir vor, was mir am Montag passiert ist! Ich war nach dem Kurs noch in ein Café gegangen und hatte meine Tasche an den Stuhl gehängt. Nachdem ich bezahlt hatte, wollte ich meine Freundin anrufen. Da bemerkte ich, dass mein Handy weg war! Es ist klein, grün und fast neu. Ich ging sofort zur Polizei. Dort wartete schon eine Frau. Sie hatte das Handy auf der Straße gefunden! Hattest du auch schon einmal so viel Glück?\nLiebe Grüße\nPaula"
+ },
+ "words": [
+  [
+   "der Dieb",
+   "noun",
+   "Der Dieb kam in der Nacht.",
+   "die Diebe",
+   "Frau: die Diebin"
+  ],
+  [
+   "der Diebstahl",
+   "noun",
+   "Der Diebstahl passierte im Zug.",
+   "die Diebstähle"
+  ],
+  [
+   "stehlen",
+   "verb",
+   "Wer hat mein Fahrrad gestohlen?",
+   "",
+   "stiehlt, stahl, hat gestohlen"
+  ],
+  [
+   "einbrechen",
+   "verb",
+   "Letzte Nacht hat jemand im Büro eingebrochen.",
+   "",
+   "bricht ein, brach ein, hat (bei uns) eingebrochen, ist (in das Haus) eingebrochen"
+  ],
+  [
+   "der Einbrecher",
+   "noun",
+   "Der Einbrecher suchte nach Geld.",
+   "die Einbrecher",
+   "Frau: die Einbrecherin"
+  ],
+  [
+   "der Einbruch",
+   "noun",
+   "Nach dem Einbruch hatten wir Angst.",
+   "die Einbrüche"
+  ],
+  [
+   "der Täter",
+   "noun",
+   "Die Polizei sucht den Täter noch.",
+   "die Täter",
+   "Frau: die Täterin"
+  ],
+  [
+   "die Tat",
+   "noun",
+   "Nach der Tat rannte er weg.",
+   "die Taten"
+  ],
+  [
+   "der Zeuge",
+   "noun",
+   "Ein Zeuge hat alles gesehen.",
+   "die Zeugen",
+   "den/dem Zeugen; Frau: die Zeugin"
+  ],
+  [
+   "der Verdacht",
+   "noun",
+   "Ich habe einen Verdacht, aber ich bin nicht sicher."
+  ],
+  [
+   "verdächtig",
+   "adjective",
+   "Vor dem Haus steht ein verdächtiges Auto."
+  ],
+  [
+   "beobachten",
+   "verb",
+   "Sie beobachtet die Vögel auf dem Balkon.",
+   "",
+   "beobachtete, hat beobachtet"
+  ],
+  [
+   "bemerken",
+   "verb",
+   "Hast du den Fehler bemerkt?",
+   "",
+   "bemerkte, hat bemerkt"
+  ],
+  [
+   "verhaften",
+   "verb",
+   "Die Polizei verhaftete zwei Männer.",
+   "",
+   "verhaftete, hat verhaftet"
+  ],
+  [
+   "festnehmen",
+   "verb",
+   "Man hat ihn am Flughafen festgenommen.",
+   "",
+   "nimmt fest, nahm fest, hat festgenommen"
+  ],
+  [
+   "fangen",
+   "verb",
+   "Unsere Katze hat eine Maus gefangen.",
+   "",
+   "fängt, fing, hat gefangen"
+  ],
+  [
+   "das Gefängnis",
+   "noun",
+   "Er war drei Jahre im Gefängnis.",
+   "die Gefängnisse"
+  ],
+  [
+   "der Verbrecher",
+   "noun",
+   "Im Film ist der Verbrecher ein netter alter Mann.",
+   "die Verbrecher",
+   "Frau: die Verbrecherin; englisches Wort: der Killer"
+  ],
+  [
+   "das Opfer",
+   "noun",
+   "Zwei Ärzte halfen den Opfern.",
+   "die Opfer"
+  ],
+  [
+   "die Gewalt",
+   "noun",
+   "Gewalt ist keine Lösung."
+  ],
+  [
+   "betrügen",
+   "verb",
+   "Der Verkäufer hat uns betrogen.",
+   "",
+   "betrog, hat betrogen"
+  ],
+  [
+   "der Beweis",
+   "noun",
+   "Ohne Beweise kann die Polizei nichts machen.",
+   "die Beweise"
+  ],
+  [
+   "beweisen",
+   "verb",
+   "Können Sie das beweisen?",
+   "",
+   "bewies, hat bewiesen"
+  ],
+  [
+   "die Spur",
+   "noun",
+   "Im Schnee waren Spuren von einem Hund.",
+   "die Spuren"
+  ],
+  [
+   "der Schreck",
+   "noun",
+   "So ein Schreck! Ich dachte, das Kind ist weg."
+  ],
+  [
+   "erschrecken",
+   "verb",
+   "Ich bin sehr erschrocken, als das Licht ausging.",
+   "",
+   "erschrickt, erschrak, ist erschrocken"
+  ],
+  [
+   "schreien",
+   "verb",
+   "Das Baby schreit, weil es Hunger hat.",
+   "",
+   "schrie, hat geschrien"
+  ],
+  [
+   "rennen",
+   "verb",
+   "Wir rannten zum Bus.",
+   "",
+   "rannte, ist gerannt"
+  ],
+  [
+   "sich verstecken",
+   "verb",
+   "Die Katze versteckt sich unter dem Bett.",
+   "",
+   "auch: etwas verstecken; hat sich versteckt"
+  ],
+  [
+   "der Alarm",
+   "noun",
+   "Der Alarm ist sehr laut.",
+   "die Alarme"
+  ],
+  [
+   "die Brieftasche",
+   "noun",
+   "In meiner Brieftasche ist nur noch ein Euro.",
+   "die Brieftaschen",
+   "ähnlich: die Geldbörse, das Portemonnaie"
+  ],
+  [
+   "der Zufall",
+   "noun",
+   "So ein Zufall! Du bist auch hier?",
+   "die Zufälle"
+  ],
+  [
+   "zufällig",
+   "adjective",
+   "Haben Sie zufällig einen Stift?"
+  ],
+  [
+   "vorhin",
+   "adverb",
+   "Vorhin war er noch hier."
+  ],
+  [
+   "neulich",
+   "adverb",
+   "Neulich waren wir im Zoo."
+  ],
+  [
+   "kürzlich",
+   "adverb",
+   "Sie hat kürzlich ein Café eröffnet."
+  ],
+  [
+   "die Kriminalpolizei",
+   "noun",
+   "Die Kriminalpolizei sucht nach Spuren.",
+   "",
+   "kurz: die Kripo"
+  ],
+  [
+   "werfen",
+   "verb",
+   "Er warf den Ball über das Haus.",
+   "",
+   "wirft, warf, hat geworfen"
+  ],
+  [
+   "jemals",
+   "adverb",
+   "Bist du jemals in Afrika gewesen?"
+  ],
+  [
+   "längst",
+   "adverb",
+   "Das weiß ich längst!"
+  ],
+  [
+   "anzeigen",
+   "verb",
+   "Sie hat den Mann angezeigt.",
+   "",
+   "zeigt an, hat angezeigt"
+  ]
+ ],
+ "also": {
+  "14": [
+   "Als ich kam, war der Bus abgefahren"
+  ]
+ },
+ "practice": [
+  [
+   "choice",
+   [
+    "Zuerst kam die Polizei, dann der Krankenwagen.",
+    "Zuerst kam der Krankenwagen, dann die Polizei.",
+    "Beide kamen gleichzeitig."
+   ],
+   "Zuerst kam der Krankenwagen, dann die Polizei."
+  ],
+  [
+   "hear",
+   "Als ich endlich an der Kasse stand, hatte der Mann vor mir gerade das letzte Ticket gekauft.",
+   [
+    "Es gab keine Tickets mehr.",
+    "Der Mann gab mir sein Ticket.",
+    "Ich kaufte zwei Tickets."
+   ],
+   "Es gab keine Tickets mehr."
+  ],
+  [
+   "match",
+   [
+    [
+     "der Dieb",
+     "Er nimmt Dinge, die ihm nicht gehören."
+    ],
+    [
+     "die Zeugin",
+     "Sie hat die Tat gesehen."
+    ],
+    [
+     "das Opfer",
+     "Dieser Person ist etwas Schlimmes passiert."
+    ],
+    [
+     "der Polizist",
+     "Er sucht und verhaftet den Täter."
+    ]
+   ]
+  ],
+  [
+   "gap",
+   "Wir ___ alle Fenster geschlossen, bevor wir abfuhren. (hatten / waren)",
+   "hatten"
+  ],
+  [
+   "gap",
+   "Als ich anrief, ___ sie schon nach Berlin geflogen. (hatte / war)",
+   "war"
+  ],
+  [
+   "gap",
+   "Der Zeuge hatte den Mann vom Balkon aus ___ . (beobachten)",
+   "beobachtet"
+  ],
+  [
+   "gap",
+   "Vor dieser Reise war ich noch nie so weit weg ___ . (sein)",
+   "gewesen"
+  ],
+  [
+   "choice",
+   [
+    "Hatten Sie abgeschlossen die Fahrräder?",
+    "Waren Sie die Fahrräder abgeschlossen?",
+    "Hatten Sie die Fahrräder abgeschlossen?"
+   ],
+   "Hatten Sie die Fahrräder abgeschlossen?"
+  ],
+  [
+   "choice",
+   [
+    "Nachdem er hatte gegessen, ging er ins Bett.",
+    "Nachdem er gegessen hatte, ging er ins Bett.",
+    "Nachdem er gegessen hatte, er ging ins Bett."
+   ],
+   "Nachdem er gegessen hatte, ging er ins Bett."
+  ],
+  [
+   "gap",
+   "Nachdem sie die Polizei ___ , wartete sie auf der Straße. (anrufen)",
+   "angerufen hatte"
+  ],
+  [
+   "gap",
+   "Nachdem der letzte Gast ___ , räumten wir auf. (gehen)",
+   "gegangen war"
+  ],
+  [
+   "gap",
+   "Nachdem ich die Nachrichten gelesen ___ , lösche ich sie immer. (haben)",
+   "habe"
+  ],
+  [
+   "rewrite",
+   "Zuerst kaufte sie ein. Dann kochte sie. → Nachdem sie …",
+   "Nachdem sie eingekauft hatte, kochte sie."
+  ],
+  [
+   "rewrite",
+   "Zuerst fuhr der Bus ab. Dann kam ich. → Als ich kam, …",
+   "Als ich kam, war der Bus schon abgefahren."
+  ],
+  [
+   "listen",
+   "Die Polizei hat am Fenster Spuren gefunden.",
+   "Die Polizei hat am Fenster ___ gefunden.",
+   "Spuren"
+  ],
+  [
+   "match",
+   [
+    [
+     "vorhin",
+     "vor ein paar Minuten oder Stunden"
+    ],
+    [
+     "neulich",
+     "vor ein paar Tagen oder Wochen"
+    ],
+    [
+     "längst",
+     "schon seit langer Zeit"
+    ],
+    [
+     "zufällig",
+     "ohne Plan"
+    ]
+   ]
+  ],
+  [
+   "match",
+   [
+    [
+     "betrügen",
+     "nicht die Wahrheit sagen und so Geld bekommen"
+    ],
+    [
+     "verhaften",
+     "jemanden ins Gefängnis bringen"
+    ],
+    [
+     "erschrecken",
+     "plötzlich Angst bekommen"
+    ],
+    [
+     "rennen",
+     "sehr schnell laufen"
+    ],
+    [
+     "sich verstecken",
+     "weggehen, damit niemand einen findet"
+    ]
+   ]
+  ],
+  [
+   "hear",
+   "Das wäre schön.",
+   [
+    "Das war schön.",
+    "Das wäre schön.",
+    "Das wird schön."
+   ],
+   "Das wäre schön."
+  ],
+  [
+   "hear",
+   "Die Polizei bittet um Ihre Hilfe. Gestern Abend gegen neun hat ein junger Mann in der Gartenstraße einer Frau die Handtasche gestohlen und ist dann in den Park gerannt. Er trug eine graue Mütze. Waren Sie zu dieser Zeit dort? Dann rufen Sie uns bitte an.",
+   [
+    "Die Polizei hat den Täter verhaftet.",
+    "Die Polizei hat eine Handtasche gefunden.",
+    "Die Polizei sucht Zeugen."
+   ],
+   "Die Polizei sucht Zeugen."
+  ],
+  [
+   "order",
+   "Vorher hatte er noch nie etwas gestohlen"
+  ],
+  [
+   "choice",
+   [
+    "Jemand hat meiner Kollegin das Auto gestohlen.",
+    "Jemand hat meine Kollegin das Auto gestohlen.",
+    "Jemand ist meiner Kollegin das Auto gestohlen."
+   ],
+   "Jemand hat meiner Kollegin das Auto gestohlen."
+  ],
+  [
+   "gap",
+   "Ich bin aufgewacht, weil draußen jemand laut ___ hat. (schreien)",
+   "geschrien"
+  ],
+  [
+   "rewrite",
+   "Er suchte seine Brille. Er hatte sie im Auto vergessen. → Er suchte seine Brille, weil …",
+   "Er suchte seine Brille, weil er sie im Auto vergessen hatte."
+  ],
+  [
+   "choice",
+   [
+    "Sie öffnete das Paket und lachte laut.",
+    "Sie hatte das Paket geöffnet und hatte laut gelacht.",
+    "Sie öffnete das Paket und hatte laut gelacht."
+   ],
+   "Sie öffnete das Paket und lachte laut."
+  ],
+  [
+   "order",
+   "Als wir ankamen, hatte das Konzert schon begonnen"
+  ],
+  [
+   "listen",
+   "Nach zwei Stunden konnten sie den Täter festnehmen.",
+   "Nach zwei Stunden konnten sie den Täter ___ .",
+   "festnehmen"
+  ],
+  [
+   "gap",
+   "Der Hund ___ den Ball und brachte ihn zurück. (fangen, Präteritum)",
+   "fing"
+  ],
+  [
+   "gap",
+   "___ wir im Urlaub waren, hat unsere Nachbarin auf die Wohnung aufgepasst. (Während / Nachdem)",
+   "Während"
+  ],
+  [
+   "rewrite",
+   "Der Zug hatte Verspätung. Wir kamen pünktlich an. → Obwohl …",
+   "Obwohl der Zug Verspätung hatte, kamen wir pünktlich an."
+  ],
+  [
+   "gap",
+   "Bevor sie schlafen ging, ___ sie alle Türen ab. (abschließen, Präteritum)",
+   "schloss"
+  ],
+  [
+   "choice",
+   [
+    "Seitdem bei uns ein Dieb war, schließe ich immer ab.",
+    "Bis bei uns ein Dieb war, schließe ich immer ab.",
+    "Seitdem bei uns war ein Dieb, schließe ich immer ab."
+   ],
+   "Seitdem bei uns ein Dieb war, schließe ich immer ab."
+  ],
+  [
+   "speak",
+   "Als wir nach Hause kamen, hatte jemand das Fenster geöffnet."
+  ],
+  [
+   "speak",
+   "Nachdem ich die Polizei angerufen hatte, wartete ich vor dem Haus."
+  ]
+ ]
+}

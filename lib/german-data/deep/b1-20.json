@@ -1,0 +1,1346 @@
+{
+ "id": "b1-20",
+ "level": "B1",
+ "draft": true,
+ "titleDe": "Neustart: Willkommen in B1",
+ "dialogue": {
+  "titleDe": "Der erste Abend im neuen Kurs",
+  "lines": [
+   [
+    "Frau Berger",
+    "Guten Abend und herzlich willkommen im B1-Kurs! Sind alle Teilnehmer anwesend?"
+   ],
+   [
+    "Priya",
+    "Nein, Diego kommt später, weil er noch arbeiten muss."
+   ],
+   [
+    "Frau Berger",
+    "Gut. Ich schlage vor: Sie duzen sich, und wir siezen uns. Ist das für alle in Ordnung?"
+   ],
+   [
+    "Mateus",
+    "Ja, gern. Also, ich bin Mateus. Ich komme aus Brasilien und arbeite seit zwei Jahren in einer Bäckerei."
+   ],
+   [
+    "Priya",
+    "Hallo Mateus! Du sprichst ja schon fließend."
+   ],
+   [
+    "Mateus",
+    "Danke! Aber ich habe oft Schwierigkeiten, wenn meine Kollegen Dialekt sprechen."
+   ],
+   [
+    "Frau Berger",
+    "Dann fragen Sie sofort: „Was meinen Sie damit?“ Das üben wir heute auch."
+   ],
+   [
+    "Mateus",
+    "Und wie lernt man so viele neue Wörter?"
+   ],
+   [
+    "Frau Berger",
+    "Mit Karten, mit eigenen Sätzen und mit Wortfamilien. Öffnen Sie bitte das erste Kapitel, und lesen Sie die Überschrift!"
+   ]
+  ],
+  "checks": [
+   {
+    "options": [
+     "Er hat den Bus verpasst.",
+     "Er ist krank.",
+     "Er muss noch arbeiten."
+    ],
+    "answer": "Er muss noch arbeiten."
+   },
+   {
+    "options": [
+     "Sie sagen du.",
+     "Sie sagen Sie.",
+     "Sie sprechen Dialekt."
+    ],
+    "answer": "Sie sagen du."
+   },
+   {
+    "options": [
+     "wenn er lange Texte liest",
+     "wenn die Kollegen Dialekt sprechen",
+     "wenn er allein arbeitet"
+    ],
+    "answer": "wenn die Kollegen Dialekt sprechen"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "fahren, kommen, umziehen",
+      "Er ist nach Bonn gefahren."
+     ],
+     [
+      "",
+      "aufwachen, einschlafen, werden",
+      "Das Baby ist gerade aufgewacht."
+     ],
+     [
+      "",
+      "bleiben, sein, passieren",
+      "Am Sonntag sind wir zu Hause geblieben."
+     ],
+     [
+      "",
+      "lernen, kaufen, sich freuen",
+      "Ich habe zwei Stunden gelernt."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Mateus ist vor zwei Jahren nach Köln gekommen.",
+    "Ich habe mich über deine Nachricht gefreut.",
+    "Seine Aussprache ist viel besser geworden."
+   ],
+   "checks": [
+    {
+     "show": "Wir ___ im März in eine größere Wohnung umgezogen.",
+     "options": [
+      "haben",
+      "sind",
+      "werden"
+     ],
+     "answer": "sind"
+    },
+    {
+     "options": [
+      "Gestern ist Oleh eine Kollegin nach Hause gebracht.",
+      "Gestern hat Oleh eine Kollegin nach Hause bringen.",
+      "Gestern hat Oleh eine Kollegin nach Hause gebracht."
+     ],
+     "answer": "Gestern hat Oleh eine Kollegin nach Hause gebracht."
+    },
+    {
+     "show": "Warum weinst du? Was ___ passiert?",
+     "options": [
+      "ist",
+      "hat",
+      "wird"
+     ],
+     "answer": "ist"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "aus, bei, mit, nach, seit, von, zu",
+      "Ich wohne bei meiner Tante."
+     ],
+     [
+      "",
+      "helfen, danken, antworten, gefallen",
+      "Dein Talent für Sprachen gefällt mir."
+     ],
+     [
+      "",
+      "geben, zeigen, schicken, erklären",
+      "Sie erklärt mir den Satz."
+     ],
+     [
+      "",
+      "fragen, anrufen, besuchen, verstehen",
+      "Er versteht mich nicht."
+     ]
+    ],
+    "say": 2
+   },
+   "examples": [
+    "Ich danke Ihnen für Ihre Hilfe.",
+    "Zeigst du mir bitte dein Lexikon?",
+    "Unsere Lehrerin fragt uns oft nach unserer Meinung."
+   ],
+   "checks": [
+    {
+     "show": "Entschuldigung, gehört dieser Kuli ___ ?",
+     "options": [
+      "Ihnen",
+      "Sie",
+      "Ihr"
+     ],
+     "answer": "Ihnen"
+    },
+    {
+     "show": "Kannst du ___ heute Abend anrufen?",
+     "options": [
+      "mir",
+      "mein",
+      "mich"
+     ],
+     "answer": "mich"
+    },
+    {
+     "show": "Ich fahre mit ___ Bruder zur Arbeit.",
+     "options": [
+      "meinen",
+      "meinem",
+      "mein"
+     ],
+     "answer": "meinem"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Heute",
+      "muss",
+      "ich länger",
+      "arbeiten."
+     ],
+     [
+      "Gestern",
+      "hat",
+      "Priya eine Nachbarin",
+      "getroffen."
+     ],
+     [
+      "Um sieben Uhr",
+      "fängt",
+      "der Kurs",
+      "an."
+     ],
+     [
+      "Weil er krank ist,",
+      "bleibt",
+      "Diego",
+      "zu Hause."
+     ],
+     [
+      "Deshalb",
+      "ist",
+      "sein Platz heute",
+      "leer."
+     ]
+    ],
+    "say": [
+     "Heute muss ich länger arbeiten.",
+     "Gestern hat Priya eine Nachbarin getroffen.",
+     "Um sieben Uhr fängt der Kurs an.",
+     "Weil er krank ist, bleibt Diego zu Hause.",
+     "Deshalb ist sein Platz heute leer."
+    ]
+   },
+   "examples": [
+    "Ich glaube, dass wir schon viel können.",
+    "Wenn der Lehrer zu schnell spricht, frage ich nach.",
+    "Der Intensivkurs ist teuer, deshalb mache ich den Abendkurs."
+   ],
+   "checks": [
+    {
+     "show": "Ich weiß nicht, ___ .",
+     "options": [
+      "ob findet der Kurs morgen statt",
+      "ob der Kurs findet morgen statt",
+      "ob der Kurs morgen stattfindet"
+     ],
+     "answer": "ob der Kurs morgen stattfindet"
+    },
+    {
+     "show": "Es regnet. ___",
+     "options": [
+      "Trotzdem sie geht joggen.",
+      "Trotzdem geht sie joggen.",
+      "Trotzdem sie joggen geht."
+     ],
+     "answer": "Trotzdem geht sie joggen."
+    },
+    {
+     "show": "Wenn du Zeit hast, ___ .",
+     "options": [
+      "können wir zusammen lernen",
+      "wir können zusammen lernen",
+      "wir zusammen lernen können"
+     ],
+     "answer": "können wir zusammen lernen"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "der Kurs",
+      "der neue Kurs, ein neuer Kurs",
+      "den neuen Kurs, einen neuen Kurs",
+      "dem neuen Kurs, einem neuen Kurs"
+     ],
+     [
+      "das Buch",
+      "das neue Buch, ein neues Buch",
+      "das neue Buch, ein neues Buch",
+      "dem neuen Buch, einem neuen Buch"
+     ],
+     [
+      "die Übung",
+      "die neue Übung, eine neue Übung",
+      "die neue Übung, eine neue Übung",
+      "der neuen Übung, einer neuen Übung"
+     ],
+     [
+      "die Wörter",
+      "die neuen Wörter, meine neuen Wörter",
+      "die neuen Wörter, meine neuen Wörter",
+      "den neuen Wörtern, meinen neuen Wörtern"
+     ]
+    ],
+    "say": [
+     "Der neue Kurs ist gut. Ich suche einen neuen Kurs. mit einem neuen Kurs",
+     "Das neue Buch ist gut. Ich suche ein neues Buch. mit einem neuen Buch",
+     "Die neue Übung ist gut. Ich suche eine neue Übung. mit einer neuen Übung",
+     "Die neuen Wörter sind gut. Ich suche meine neuen Wörter. mit meinen neuen Wörtern"
+    ]
+   },
+   "examples": [
+    "Das ist ein schwieriges Kapitel.",
+    "Er hat eine sehr gute Aussprache.",
+    "In der letzten Zeile fehlt ein Wort."
+   ],
+   "checks": [
+    {
+     "show": "Das ist wirklich ein ___ Wörterbuch.",
+     "options": [
+      "gute",
+      "gutes",
+      "guter"
+     ],
+     "answer": "gutes"
+    },
+    {
+     "show": "Ich übe oft mit meiner ___ Nachbarin.",
+     "options": [
+      "netten",
+      "nette",
+      "netter"
+     ],
+     "answer": "netten"
+    },
+    {
+     "options": [
+      "Wir suchen einen ruhiger Raum.",
+      "Wir suchen ein ruhigen Raum.",
+      "Wir suchen einen ruhigen Raum."
+     ],
+     "answer": "Wir suchen einen ruhigen Raum."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "warten auf",
+      "Worauf wartest du? – Auf den Bus.",
+      "Auf wen wartest du? – Auf meine Schwester."
+     ],
+     [
+      "denken an",
+      "Woran denkst du? – An die Prüfung.",
+      "An wen denkst du? – An meine Kinder."
+     ],
+     [
+      "sprechen über",
+      "Worüber sprecht ihr? – Über das Wetter.",
+      "Über wen sprecht ihr? – Über unsere Chefin."
+     ],
+     [
+      "sprechen mit",
+      "–",
+      "Mit wem sprichst du? – Mit dem Kursleiter."
+     ]
+    ],
+    "say": [
+     "Worauf wartest du? Auf den Bus. Auf wen wartest du? Auf meine Schwester.",
+     "Woran denkst du? An die Prüfung. An wen denkst du? An meine Kinder.",
+     "Worüber sprecht ihr? Über das Wetter. Über wen sprecht ihr? Über unsere Chefin.",
+     "Mit wem sprichst du? Mit dem Kursleiter."
+    ]
+   },
+   "examples": [
+    "Wofür interessieren Sie sich?",
+    "Die Prüfung ist im Juni. Ich denke jeden Tag daran.",
+    "Worüber ärgerst du dich so?"
+   ],
+   "checks": [
+    {
+     "show": "___ freut ihr euch? – Auf das Wochenende.",
+     "options": [
+      "Wofür",
+      "Worauf",
+      "Auf wen"
+     ],
+     "answer": "Worauf"
+    },
+    {
+     "show": "Ist Frau Berger schon da? – Nein, wir warten noch ___ .",
+     "options": [
+      "darauf",
+      "auf ihr",
+      "auf sie"
+     ],
+     "answer": "auf sie"
+    },
+    {
+     "say": "Woran denkst du gerade?",
+     "options": [
+      "An meinen Urlaub.",
+      "An meinem Urlaub.",
+      "Auf meinen Urlaub."
+     ],
+     "answer": "An meinen Urlaub."
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "sprechen",
+      "die Sprache, die Aussprache, der Sprachkurs"
+     ],
+     [
+      "fremd",
+      "die Fremdsprache, das Fremdwort"
+     ],
+     [
+      "die Mutter",
+      "die Muttersprache, der Muttertag"
+     ],
+     [
+      "schreiben",
+      "aufschreiben, abschreiben, unterschreiben"
+     ],
+     [
+      "teilnehmen",
+      "der Teilnehmer, die Teilnehmerin"
+     ],
+     [
+      "schwer",
+      "schwierig, die Schwierigkeit"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Für viele Kinder ist Deutsch die Zweitsprache.",
+    "Englisch ist meine erste Fremdsprache.",
+    "Schreib das Wort auf und lern es mit einem Satz!"
+   ],
+   "checks": [
+    {
+     "options": [
+      "ein Wort aus einer anderen Sprache",
+      "ein Wort für einen neuen Nachbarn",
+      "ein Wort mit vielen Fehlern"
+     ],
+     "answer": "ein Wort aus einer anderen Sprache"
+    },
+    {
+     "show": "___ Muttersprache",
+     "options": [
+      "der",
+      "das",
+      "die"
+     ],
+     "answer": "die"
+    },
+    {
+     "options": [
+      "die Aussprache",
+      "der Spaziergang",
+      "das Gespräch"
+     ],
+     "answer": "der Spaziergang"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "FREMDsprache, KURSleiter, ZEICHENsprache"
+     ],
+     [
+      "",
+      "AUFschreiben, NACHschlagen, EINfügen"
+     ],
+     [
+      "",
+      "beGRÜßen, erGÄNzen, verSTÄNDlich"
+     ],
+     [
+      "",
+      "SituaTION, diskuTIEren, kontrolLIEren"
+     ]
+    ],
+    "say": [
+     "Fremdsprache, Kursleiter, Zeichensprache",
+     "aufschreiben, nachschlagen, einfügen",
+     "begrüßen, ergänzen, verständlich",
+     "Situation, diskutieren, kontrollieren"
+    ]
+   },
+   "examples": [
+    "Unterstreichen Sie bitte die Überschrift!",
+    "Können Sie das bitte aufschreiben?",
+    "Wir diskutieren miteinander über die Situation."
+   ],
+   "checks": [
+    {
+     "say": "die Schwierigkeit",
+     "options": [
+      "SCHWIErigkeit",
+      "schwieRIGkeit",
+      "schwierigKEIT"
+     ],
+     "answer": "SCHWIErigkeit"
+    },
+    {
+     "options": [
+      "INformation",
+      "inforMAtion",
+      "informaTION"
+     ],
+     "answer": "informaTION"
+    },
+    {
+     "options": [
+      "UNterschreiben",
+      "unterSCHREIben",
+      "unterschreiBEN"
+     ],
+     "answer": "unterSCHREIben"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "Name, Herkunft",
+      "Ich heiße Mateus und stamme aus Brasilien."
+     ],
+     [
+      "Sprachen",
+      "Meine Muttersprache ist Portugiesisch. Außerdem spreche ich fließend Spanisch."
+     ],
+     [
+      "Familie",
+      "Ich bin ledig, aber ich habe drei Geschwister."
+     ],
+     [
+      "Arbeit",
+      "Ich arbeite in einer Bäckerei. Mein Tag beginnt um drei Uhr nachts."
+     ],
+     [
+      "Warum Deutschland?",
+      "Ich bin hier, weil meine Cousine schon lange in Köln lebt."
+     ],
+     [
+      "Freizeit",
+      "Ich spiele gern Fußball und koche für Freunde."
+     ],
+     [
+      "Pläne",
+      "Nach dem Kurs möchte ich eine Ausbildung machen."
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Ich habe Talent für Musik, aber leider wenig Zeit.",
+    "Köln ist jetzt mein Zuhause.",
+    "Meine Fähigkeiten kann ich hier gut brauchen."
+   ],
+   "checks": [
+    {
+     "say": "Und warum haben Sie diesen Beruf gewählt?",
+     "options": [
+      "Weil ich gern mit Menschen arbeite. Schon als Kind habe ich meiner Oma viel geholfen.",
+      "Ja, das ist mein Beruf, und ich habe ihn gewählt.",
+      "Ich arbeite dort seit zwei Jahren."
+     ],
+     "answer": "Weil ich gern mit Menschen arbeite. Schon als Kind habe ich meiner Oma viel geholfen."
+    },
+    {
+     "options": [
+      "Ich stamme von der Türkei.",
+      "Ich stamme aus der Türkei.",
+      "Ich stamme in der Türkei."
+     ],
+     "answer": "Ich stamme aus der Türkei."
+    },
+    {
+     "options": [
+      "Guten Tag! Bist du neu hier?",
+      "Guten Tag! Seid ihr neu hier?",
+      "Guten Tag! Sind Sie neu hier?"
+     ],
+     "answer": "Guten Tag! Sind Sie neu hier?"
+    }
+   ]
+  },
+  {
+   "table": {
+    "rows": [
+     [
+      "",
+      "Wie sagt man das auf Deutsch?"
+     ],
+     [
+      "",
+      "Ich meine das Ding für die Suppe. Es ist rund und liegt in der Küche."
+     ],
+     [
+      "",
+      "Das ist eine Person, die im Zug die Tickets kontrolliert."
+     ],
+     [
+      "",
+      "Könnten Sie die Frage bitte wiederholen?"
+     ],
+     [
+      "",
+      "Was meinen Sie mit „anwesend“?"
+     ],
+     [
+      "",
+      "Habe ich Sie richtig verstanden, dass der Kurs um sechs beginnt?"
+     ]
+    ],
+    "say": 1
+   },
+   "examples": [
+    "Entschuldigung, das habe ich nicht verstanden.",
+    "Können Sie das mit anderen Worten sagen?",
+    "Einen Moment bitte, ich suche das richtige Wort."
+   ],
+   "checks": [
+    {
+     "show": "✂️",
+     "options": [
+      "Ich meine das Ding für die Tür. Man schließt damit ab.",
+      "Ich meine das Ding für Papier. Man schneidet damit.",
+      "Ich meine das Ding für den Regen. Man bleibt damit trocken."
+     ],
+     "answer": "Ich meine das Ding für Papier. Man schneidet damit."
+    },
+    {
+     "options": [
+      "Habe ich Sie richtig verstanden, dass soll ich morgen kommen?",
+      "Habe ich Sie richtig verstehen, dass ich morgen kommen soll?",
+      "Habe ich Sie richtig verstanden, dass ich morgen kommen soll?"
+     ],
+     "answer": "Habe ich Sie richtig verstanden, dass ich morgen kommen soll?"
+    },
+    {
+     "say": "Tut mir leid, das ging mir zu schnell. Könnten Sie das bitte wiederholen?",
+     "options": [
+      "Sie möchte es noch einmal hören.",
+      "Sie möchte eine Pause machen.",
+      "Sie möchte schneller sprechen."
+     ],
+     "answer": "Sie möchte es noch einmal hören."
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "kind": "note",
+   "titleDe": "Brötchen, Semmel oder Schrippe?",
+   "de": "In einer Bäckerei in München hört man oft: „Eine Semmel, bitte!“ In Berlin heißt das gleiche Brötchen „Schrippe“, und in Stuttgart sagen viele Leute „Weckle“. So ist es mit vielen Wörtern, denn fast überall in Deutschland gibt es einen eigenen Dialekt. In Köln heißt er „Kölsch“, genau wie das Bier. Manche Dialekte sind dem Hochdeutschen ähnlich. Andere sind auch für Deutsche schwer verständlich.\nMüssen Sie jetzt auch noch Dialekt lernen? Nein. In den Nachrichten, auf dem Amt und im Deutschkurs hören Sie Hochdeutsch, und fast alle Leute können beides sprechen. Wenn Sie etwas nicht verstehen, sagen Sie einfach: „Könnten Sie das bitte auf Hochdeutsch sagen?“ Das ist nicht unhöflich. Aber lernen Sie ruhig ein paar Wörter aus Ihrer Stadt. Die Nachbarn freuen sich sicher darüber!",
+   "checks": [
+    {
+     "show": "Ein Mann aus Hamburg versteht jeden Dialekt in Deutschland.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch"
+    },
+    {
+     "options": [
+      "freundlich nach Hochdeutsch fragen",
+      "schnell den Dialekt lernen",
+      "lieber nichts sagen"
+     ],
+     "answer": "freundlich nach Hochdeutsch fragen"
+    },
+    {
+     "options": [
+      "Man braucht sie auf dem Amt.",
+      "Sie kommen in den Nachrichten vor.",
+      "Den Leuten in der Nähe gefällt das."
+     ],
+     "answer": "Den Leuten in der Nähe gefällt das."
+    }
+   ]
+  },
+  {
+   "kind": "note",
+   "titleDe": "Kapitel 1: Aufgaben",
+   "de": "1 Lesen Sie den Dialog. Unterstreichen Sie in jeder Zeile das Verb.\n2 Lesen Sie die drei Texte. Wählen Sie für jeden Text die richtige Überschrift aus. Eine Überschrift passt nicht.\n3 Ergänzen Sie die Sätze. Fügen Sie ein: ähnlich, fließend, mündlich.\n4 Sprechen Sie zu zweit über Ihre Herkunft. Schreiben Sie nichts auf.\n5 Schlagen Sie fünf Wörter aus dem Text nach. Schreiben Sie die Bedeutung in Ihr Heft.",
+   "checks": [
+    {
+     "options": [
+      "drei",
+      "vier",
+      "fünf"
+     ],
+     "answer": "vier"
+    },
+    {
+     "options": [
+      "für Aufgabe 1",
+      "für Aufgabe 3",
+      "für Aufgabe 5"
+     ],
+     "answer": "für Aufgabe 5"
+    },
+    {
+     "options": [
+      "Aufgabe 4",
+      "Aufgabe 2",
+      "Aufgabe 1"
+     ],
+     "answer": "Aufgabe 4"
+    }
+   ]
+  },
+  {
+   "kind": "chat",
+   "titleDe": "Du oder Sie?",
+   "de": "Mateus: Hallo Priya, eine Frage! Meine Chefin hat heute gesagt: „Wollen wir uns duzen?“ Ich habe nur gelächelt, weil ich die Frage nicht verstanden habe.\nPriya: Das bedeutet, dass ihr ab jetzt „du“ und den Vornamen sagt.\nMateus: Aber sie ist meine Chefin!\nPriya: Wenn sie es selbst vorschlägt, ist das in Ordnung. Sag morgen einfach: „Gern, ich bin Mateus.“\nMateus: Und der alte Herr, der jeden Morgen sein Brot bei uns kauft?\nPriya: Den siezt du natürlich weiter.",
+   "checks": [
+    {
+     "options": [
+      "Er wollte die Chefin weiter siezen.",
+      "Er kannte das Wort „duzen“ nicht.",
+      "Er war sehr müde."
+     ],
+     "answer": "Er kannte das Wort „duzen“ nicht."
+    },
+    {
+     "options": [
+      "zu der Chefin",
+      "zu Priya",
+      "zu dem Kunden"
+     ],
+     "answer": "zu dem Kunden"
+    }
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Ich habe letztes Jahr nach Köln gekommen.",
+   "Ich bin letztes Jahr nach Köln gekommen."
+  ],
+  [
+   "Ich bin in Deutschland seit zwei Jahre.",
+   "Ich bin seit zwei Jahren in Deutschland."
+  ],
+  [
+   "Kannst du mich bitte helfen?",
+   "Kannst du mir bitte helfen?"
+  ],
+  [
+   "Deshalb ich lerne Deutsch.",
+   "Deshalb lerne ich Deutsch."
+  ],
+  [
+   "Ich weiß nicht, was bedeutet das.",
+   "Ich weiß nicht, was das bedeutet."
+  ],
+  [
+   "Ich stamme von Marokko.",
+   "Ich stamme aus Marokko."
+  ],
+  [
+   "Morgen beginnt der Kurs. Ich freue mich auf es.",
+   "Morgen beginnt der Kurs. Ich freue mich darauf."
+  ]
+ ],
+ "cloze": {
+  "text": "Hallo Elena,\ngestern war mein erster Abend im B1-Kurs! Ich {0} schon um halb sieben dort angekommen, {1} ich einen guten Platz haben wollte. Wir sind zwölf Leute aus neun Ländern. Zuerst mussten wir uns vorstellen. Dann hat die Kursleiterin {2} viele Fragen gestellt. Leider habe ich nicht alles verstanden. {3} hat es großen Spaß gemacht! Neben mir hat eine {4} Frau aus Indien gesessen. Sie heißt Priya. Nächste Woche sprechen wir über Dialekte. Ich freue mich schon sehr {5}. Hast du am Sonntag Zeit? Dann erzähle ich {6} mehr!\nViele Grüße\nMateus",
+  "gaps": [
+   [
+    [
+     "habe",
+     "bin",
+     "werde"
+    ],
+    "bin"
+   ],
+   [
+    [
+     "weil",
+     "denn",
+     "deshalb"
+    ],
+    "weil"
+   ],
+   [
+    [
+     "wir",
+     "unser",
+     "uns"
+    ],
+    "uns"
+   ],
+   [
+    [
+     "Trotzdem",
+     "Deshalb",
+     "Weil"
+    ],
+    "Trotzdem"
+   ],
+   [
+    [
+     "netten",
+     "nettes",
+     "nette"
+    ],
+    "nette"
+   ],
+   [
+    [
+     "daran",
+     "darauf",
+     "auf es"
+    ],
+    "darauf"
+   ],
+   [
+    [
+     "dir",
+     "dich",
+     "du"
+    ],
+    "dir"
+   ]
+  ]
+ },
+ "produce": {
+  "min": 70,
+  "max": 110,
+  "starts": [
+   [
+    "Woher kommen Sie?",
+    "Ich stamme aus Tunesien, aus einer kleinen Stadt am Meer. Seit drei Jahren wohne ich in Essen."
+   ],
+   [
+    "Welche Sprachen sprechen Sie?",
+    "Meine Muttersprache ist Arabisch. Außerdem spreche ich fließend Französisch und ein bisschen Englisch."
+   ],
+   [
+    "Warum sind Sie nach Deutschland gekommen?",
+    "Ich bin gekommen, weil mein Mann hier arbeitet. Jetzt möchte ich auch hier arbeiten."
+   ],
+   [
+    "Was machen Sie in Ihrer Freizeit?",
+    "Ich gehe gern schwimmen. Am Wochenende treffe ich oft Freunde aus dem Kurs."
+   ],
+   [
+    "Was sind Ihre Pläne?",
+    "Zuerst möchte ich die Prüfung bestehen. Danach suche ich eine Stelle in einem Labor."
+   ]
+  ],
+  "model": "Guten Tag! Mein Name ist Mateus, und ich stamme aus Brasilien. Seit zwei Jahren wohne ich in Köln, weil meine Cousine hier lebt. Meine Muttersprache ist Portugiesisch. Außerdem spreche ich Spanisch und Deutsch. Ich bin nicht verheiratet, aber ich habe eine große Familie. Zurzeit arbeite ich in einer Bäckerei. Mein Tag beginnt schon um drei Uhr nachts, deshalb bin ich am Abend oft müde. In meiner Freizeit spiele ich Fußball. Nach dem Kurs möchte ich eine Ausbildung machen."
+ },
+ "words": [
+  [
+   "die Fremdsprache",
+   "noun",
+   "In der Schule hatte ich zwei Fremdsprachen.",
+   "die Fremdsprachen"
+  ],
+  [
+   "die Zweitsprache",
+   "noun",
+   "Deutsch ist meine Zweitsprache, denn ich brauche es jeden Tag.",
+   "die Zweitsprachen"
+  ],
+  [
+   "die Aussprache",
+   "noun",
+   "An meiner Aussprache muss ich noch arbeiten.",
+   "die Aussprachen"
+  ],
+  [
+   "fließend",
+   "adjective",
+   "Leila spricht fließend Englisch."
+  ],
+  [
+   "der Dialekt",
+   "noun",
+   "Mein Opa spricht nur Dialekt.",
+   "die Dialekte"
+  ],
+  [
+   "die Übung",
+   "noun",
+   "Die dritte Übung war schwierig.",
+   "die Übungen"
+  ],
+  [
+   "der Dialog",
+   "noun",
+   "Wir lesen den Dialog zu zweit.",
+   "die Dialoge"
+  ],
+  [
+   "das Kapitel",
+   "noun",
+   "Das Buch hat zwölf Kapitel.",
+   "die Kapitel"
+  ],
+  [
+   "die Zeile",
+   "noun",
+   "Das Wort steht in der zweiten Zeile.",
+   "die Zeilen"
+  ],
+  [
+   "die Überschrift",
+   "noun",
+   "Lesen Sie zuerst nur die Überschrift.",
+   "die Überschriften"
+  ],
+  [
+   "das Lexikon",
+   "noun",
+   "Das alte Lexikon gehört meinem Vater.",
+   "die Lexika"
+  ],
+  [
+   "nachschlagen",
+   "verb",
+   "Ich habe das Wort nachgeschlagen.",
+   "",
+   "schlägt nach, hat nachgeschlagen"
+  ],
+  [
+   "abschreiben",
+   "verb",
+   "Schreiben Sie den Text bitte nicht ab!",
+   "",
+   "schreibt ab, hat abgeschrieben"
+  ],
+  [
+   "aufschreiben",
+   "verb",
+   "Hast du die Telefonnummer aufgeschrieben?",
+   "",
+   "schreibt auf, hat aufgeschrieben"
+  ],
+  [
+   "ergänzen",
+   "verb",
+   "Ergänzen Sie das Wort, das fehlt.",
+   "",
+   "hat ergänzt"
+  ],
+  [
+   "unterstreichen",
+   "verb",
+   "Ich unterstreiche alle neuen Wörter.",
+   "",
+   "hat unterstrichen"
+  ],
+  [
+   "einfügen",
+   "verb",
+   "Hier können Sie ein Foto einfügen.",
+   "",
+   "fügt ein, hat eingefügt"
+  ],
+  [
+   "auswählen",
+   "verb",
+   "Wählen Sie ein Thema aus!",
+   "",
+   "wählt aus, hat ausgewählt"
+  ],
+  [
+   "der Kursleiter",
+   "noun",
+   "Der Kursleiter hat heute keine Zeit.",
+   "die Kursleiter",
+   "Frau: die Kursleiterin"
+  ],
+  [
+   "der Teilnehmer",
+   "noun",
+   "Der Kurs hat fünfzehn Teilnehmer.",
+   "die Teilnehmer",
+   "Frau: die Teilnehmerin"
+  ],
+  [
+   "anwesend",
+   "adjective",
+   "Gestern waren alle anwesend."
+  ],
+  [
+   "abwesend",
+   "adjective",
+   "Drei Personen sind heute abwesend."
+  ],
+  [
+   "der Intensivkurs",
+   "noun",
+   "Im Intensivkurs lernen wir jeden Vormittag.",
+   "die Intensivkurse"
+  ],
+  [
+   "die Fähigkeit",
+   "noun",
+   "In diesem Beruf braucht man viele Fähigkeiten.",
+   "die Fähigkeiten"
+  ],
+  [
+   "die Schwierigkeit",
+   "noun",
+   "Er hatte am Anfang große Schwierigkeiten.",
+   "die Schwierigkeiten"
+  ],
+  [
+   "verständlich",
+   "adjective",
+   "Der Brief ist kurz und verständlich."
+  ],
+  [
+   "die Bedeutung",
+   "noun",
+   "Dieses Wort hat zwei Bedeutungen.",
+   "die Bedeutungen"
+  ],
+  [
+   "mündlich",
+   "adjective",
+   "Die mündliche Prüfung ist am Samstag."
+  ],
+  [
+   "die Herkunft",
+   "noun",
+   "Auf dem Formular fehlt noch Ihre Herkunft."
+  ],
+  [
+   "stammen",
+   "verb",
+   "Meine Großeltern stammen aus Polen.",
+   "",
+   "aus + Dativ; hat gestammt"
+  ],
+  [
+   "das Zuhause",
+   "noun",
+   "Die Kinder brauchen ein ruhiges Zuhause."
+  ],
+  [
+   "begrüßen",
+   "verb",
+   "Der Chef begrüßt die neuen Kollegen.",
+   "",
+   "+ Akkusativ; hat begrüßt"
+  ],
+  [
+   "duzen",
+   "verb",
+   "In unserer Firma duzen wir uns alle.",
+   "",
+   "+ Akkusativ; hat geduzt"
+  ],
+  [
+   "sich siezen",
+   "verb",
+   "Meine Nachbarin und ich siezen uns.",
+   "",
+   "auch: jemanden siezen; hat sich gesiezt"
+  ],
+  [
+   "ähnlich",
+   "adjective",
+   "Ich habe eine ähnliche Jacke.",
+   "",
+   "+ Dativ: Er ist mir ähnlich."
+  ],
+  [
+   "miteinander",
+   "adverb",
+   "Wir sprechen Deutsch miteinander."
+  ],
+  [
+   "das Talent",
+   "noun",
+   "Sofia hat Talent für Musik.",
+   "die Talente"
+  ],
+  [
+   "das Zeichen",
+   "noun",
+   "Was bedeutet dieses Zeichen?",
+   "die Zeichen"
+  ]
+ ],
+ "also": {
+  "18": [
+   "Er ist müde, er macht die Übung trotzdem fertig",
+   "Er ist müde, er macht trotzdem die Übung fertig"
+  ],
+  "20": [
+   "Wenn ich etwas nicht verstehe, dann frage ich"
+  ]
+ },
+ "practice": [
+  [
+   "match",
+   [
+    [
+     "etwas unterstreichen",
+     "eine Linie unter ein Wort machen"
+    ],
+    [
+     "etwas nachschlagen",
+     "im Lexikon nach einem Wort suchen"
+    ],
+    [
+     "etwas ergänzen",
+     "ein Wort schreiben, das noch fehlt"
+    ],
+    [
+     "etwas abschreiben",
+     "einen Text genau so noch einmal schreiben"
+    ]
+   ]
+  ],
+  [
+   "hear",
+   "So, jetzt lesen Sie bitte den Dialog zu zweit. Danach tauschen Sie die Rollen.",
+   [
+    "Zwei Personen lesen zusammen.",
+    "Jeder liest allein und leise.",
+    "Die Kursleiterin liest vor."
+   ],
+   "Zwei Personen lesen zusammen."
+  ],
+  [
+   "choice",
+   [
+    "Wir haben am Sonntag im Bett geblieben.",
+    "Wir sind am Sonntag im Bett geblieben.",
+    "Wir sind am Sonntag im Bett gebleibt."
+   ],
+   "Wir sind am Sonntag im Bett geblieben."
+  ],
+  [
+   "gap",
+   "Der Kurs ___ gestern um sieben angefangen. (haben oder sein, Perfekt)",
+   "hat"
+  ],
+  [
+   "gap",
+   "Unsere Lehrerin ist letzte Woche krank ___ . (werden)",
+   "geworden"
+  ],
+  [
+   "hear",
+   "der Führerschein",
+   [
+    "FÜHrerschein",
+    "führerSCHEIN",
+    "führERschein"
+   ],
+   "FÜHrerschein"
+  ],
+  [
+   "choice",
+   [
+    "Liest du mich den Dialog bitte vor?",
+    "Liest du ich den Dialog bitte vor?",
+    "Liest du mir den Dialog bitte vor?"
+   ],
+   "Liest du mir den Dialog bitte vor?"
+  ],
+  [
+   "gap",
+   "Warum antwortest du ___ nicht? (ich)",
+   "mir"
+  ],
+  [
+   "gap",
+   "Ich habe mit einer ___ Teilnehmerin gesprochen. (neu)",
+   "neuen"
+  ],
+  [
+   "gap",
+   "Arabisch ist eine ___ Sprache. (schön)",
+   "schöne"
+  ],
+  [
+   "choice",
+   [
+    "Über wen habt ihr gesprochen?",
+    "Worüber habt ihr gesprochen?",
+    "Worauf habt ihr gesprochen?"
+   ],
+   "Worüber habt ihr gesprochen?"
+  ],
+  [
+   "gap",
+   "Am Samstag ist unser Straßenfest. Freust du dich auch schon ___ ? (da- + auf)",
+   "darauf"
+  ],
+  [
+   "order",
+   "Wissen Sie, wann der Intensivkurs beginnt"
+  ],
+  [
+   "listen",
+   "Die Überschrift steht ganz oben.",
+   "Die ___ steht ganz oben.",
+   "Überschrift"
+  ],
+  [
+   "order",
+   "Weil der Zug ausfällt, nehme ich den Bus"
+  ],
+  [
+   "match",
+   [
+    [
+     "anwesend",
+     "Man ist da."
+    ],
+    [
+     "abwesend",
+     "Man fehlt."
+    ],
+    [
+     "mündlich",
+     "Man spricht."
+    ],
+    [
+     "schriftlich",
+     "Man schreibt."
+    ],
+    [
+     "fließend",
+     "Man spricht ohne Pausen."
+    ]
+   ]
+  ],
+  [
+   "hear",
+   "Der Kurs ist montags und mittwochs, immer von Viertel vor sechs bis acht.",
+   [
+    "von 18.15 bis 20.00 Uhr",
+    "von 17.45 bis 20.00 Uhr",
+    "von 17.15 bis 20.00 Uhr"
+   ],
+   "von 17.45 bis 20.00 Uhr"
+  ],
+  [
+   "rewrite",
+   "Er ist müde. Er macht die Übung fertig. (trotzdem) → Er ist müde, …",
+   "Er ist müde, trotzdem macht er die Übung fertig."
+  ],
+  [
+   "rewrite",
+   "Was bedeutet das Zeichen? → Können Sie mir sagen, …",
+   "Können Sie mir sagen, was das Zeichen bedeutet?"
+  ],
+  [
+   "rewrite",
+   "Ich verstehe etwas nicht. Dann frage ich. → Wenn …",
+   "Wenn ich etwas nicht verstehe, frage ich."
+  ],
+  [
+   "hear",
+   "Sie haben gesagt, dass Sie gern kochen. Was kochen Sie denn am liebsten?",
+   [
+    "Am liebsten am Wochenende.",
+    "Ja, sehr gern, vielen Dank.",
+    "Meistens Suppen, denn die mögen auch meine Kinder."
+   ],
+   "Meistens Suppen, denn die mögen auch meine Kinder."
+  ],
+  [
+   "choice",
+   [
+    "Was bedeutet das Wort „Herkunft“ ist?",
+    "Was bedeutet das Wort „Herkunft“?",
+    "Was das Wort „Herkunft“ bedeutet?"
+   ],
+   "Was bedeutet das Wort „Herkunft“?"
+  ],
+  [
+   "order",
+   "Habe ich Sie richtig verstanden, dass der Kurs ausfällt"
+  ],
+  [
+   "gap",
+   "Meine Kollegin ___ aus Spanien, aber sie lebt schon lange in Köln. (stammen)",
+   "stammt"
+  ],
+  [
+   "choice",
+   [
+    "Ich habe eine Schwester. Sie studiert in Lyon, und wir telefonieren jeden Sonntag.",
+    "Ja, ich habe eine Familie, danke.",
+    "In meiner Freizeit gehe ich gern schwimmen."
+   ],
+   "Ich habe eine Schwester. Sie studiert in Lyon, und wir telefonieren jeden Sonntag."
+  ],
+  [
+   "listen",
+   "Ihre Aussprache ist sehr gut geworden.",
+   "Ihre ___ ist sehr gut geworden.",
+   "Aussprache"
+  ],
+  [
+   "choice",
+   [
+    "Ich habe das Wort nicht gekannt, deshalb ich habe es nachgeschlagen.",
+    "Ich habe das Wort nicht gekannt, deshalb habe ich es nachgeschlagen.",
+    "Ich habe das Wort nicht gekannt, deshalb habe ich es nachgeschlagt."
+   ],
+   "Ich habe das Wort nicht gekannt, deshalb habe ich es nachgeschlagen."
+  ],
+  [
+   "gap",
+   "Viele Teilnehmer haben am Anfang ähnliche ___ . (schwierig → Nomen im Plural)",
+   "Schwierigkeiten"
+  ],
+  [
+   "rewrite",
+   "Im Kurs sagen wir „du“. (sich duzen) → Im Kurs …",
+   "Im Kurs duzen wir uns."
+  ],
+  [
+   "speak",
+   "Habe ich Sie richtig verstanden, dass wir morgen später anfangen?"
+  ],
+  [
+   "speak",
+   "Meine Muttersprache ist Türkisch, und ich lerne seit zwei Jahren Deutsch."
+  ]
+ ]
+}
