@@ -31,6 +31,28 @@ Give the German term in brackets the first time a lesson uses it. After that use
 | ankreuzen | علامت زدن، ضربدر زدن | |
 | gap, points, answer sheet | جای خالی، امتیاز، پاسخ‌برگ | |
 | language school; Azubi; Vermieter | آموزشگاه زبان; کارآموز; صاحب‌خانه | |
+| Perfekt (A2) | first time: ماضی نقلی (Perfekt), then Perfekt | |
+| Partizip II (A2) | first time: صفت مفعولی (Partizip II), then Partizip II | اسم مفعول |
+| Präteritum (A2) | first time: گذشتهٔ ساده (Präteritum), then گذشتهٔ ساده | |
+| helping verb haben / sein (A2) | فعل کمکی | |
+| case (der Fall) (A2) | حالت | |
+| preposition; two-way preposition (A2) | حرف اضافه; حرف اضافهٔ دوطرفه (Wechselpräposition) | |
+| main clause, subordinate clause (A2) | جملهٔ اصلی، جملهٔ پیرو (Nebensatz) | جملهٔ فرعی |
+| owner words mein, dein, sein (A2) | ضمیر ملکی; the owner = صاحب | |
+| capital / small letter (A2) | حرف بزرگ، حرف کوچک | |
+| Ausbildung; Abschluss; anerkennen (A2) | کارآموزی، دورهٔ کارآموزی; مدرک; به رسمیت شناختن | |
+| Bewerbung, sich bewerben; Lebenslauf; Vorstellungsgespräch (A2) | درخواست کار، برای کار درخواست دادن; رزومه; مصاحبهٔ شغلی | |
+| reflexive verb; mich, dich, sich (A2) | فعل بازتابی (reflexives Verb); ضمیر بازتابی | انعکاسی |
+| indirect question (ob, wo … inside a sentence) (A2) | سؤال غیرمستقیم; سؤال داخل جمله | |
+| Anmeldung (address); Aufenthaltstitel; Amt (A2) | ثبت آدرس; مجوز اقامت; اداره | |
+| Werkstatt; Reinigung; Friseur; Metzger (A2) | تعمیرگاه; خشک‌شویی; آرایشگاه، آرایشگر; قصابی | |
+| zu Hause; Innenstadt, Zentrum; Einkaufszentrum (A2) | خانه; مرکز شهر; مرکز خرید | |
+| Schicht, Früh-/Spät-/Nachtschicht; tauschen; Überstunden; Dienstplan (A2) | شیفت، شیفت صبح / عصر / شب; شیفت را عوض کردن; اضافه‌کاری; برنامهٔ کاری | |
+| sich krankmelden; Krankmeldung (A2) | اعلام بیماری کردن; گواهی بیماری (از پزشک) | |
+| brutto, netto; Lohnabrechnung; Steuer; Urlaub at work (A2) | ناخالص، خالص; فیش حقوقی; مالیات; مرخصی | |
+| wenn; als (time); wann (A2) | اگر، وقتی (هر بار); وقتی (یک بار در گذشته); کی؟ | |
+| Regal; Sessel; Kissen; Schublade (A2) | قفسه; مبل تک‌نفره; بالش، کوسن; کشو | |
+| action (Wohin?) / already there (Wo?) (A2) | جای تازه / از قبل آنجاست | |
 
 ## Writing
 

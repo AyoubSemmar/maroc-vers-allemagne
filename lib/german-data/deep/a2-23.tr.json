@@ -1,0 +1,702 @@
+{
+ "title": "Resmî dairede: … nerede olduğunu söyleyebilir misiniz? — Auf dem Amt: Können Sie mir sagen, wo …?",
+ "intro": "Almanya'da resmî dairelere gitmeniz gerekir: adresiniz, oturma izniniz, ehliyetiniz için. Orada çok soru sorarsınız. Soruyu ikinci bir cümlenin içine koyunca kulağa daha kibar gelir: „Können Sie mir sagen, wo Zimmer 12 ist?“ Bu derste bu soruları nasıl kuracağınızı, anlamadığınızda nasıl soracağınızı ve randevuya neler getireceğinizi öğreniyorsunuz.",
+ "goals": [
+  "kibarca sormak: **Können Sie mir sagen, wo …?**",
+  "cevap evet ya da hayır ise **ob** ile sormak",
+  "birinden bir şeyi tekrarlamasını ya da yazmasını rica etmek",
+  "adres kaydı yaptırmak ve formları anlamak",
+  "bir daireden gelen, son tarihi olan bir mektubu anlamak"
+ ],
+ "dialogue": {
+  "scene": "Diego taşındı. Belediyede ve adresini kaydettirmek istiyor. Gişede Frau Schulz ile konuşuyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve kibar soruları arayın.",
+  "lines": [
+   "Günaydın. Adres kaydımı nerede yaptırabileceğimi söyleyebilir misiniz?",
+   "Burada, bende. Randevunuz var mı?",
+   "Evet, saat onda. Numaram A 27.",
+   "İyi. Eve ne zaman taşındınız?",
+   "Bir Haziran'da. Bütün belgelerim tamam mı, bilmiyorum.",
+   "Pasaportunuz ve ev sahibinin onay belgesi gerekiyor (Wohnungsgeberbestätigung).",
+   "Affedersiniz, bu kelime ne demek?",
+   "Bu bir form. Ev sahibinizin onu imzalaması gerekiyor.",
+   "Ha, anladım, o bende var. Adres kayıt belgesini ne zaman alacağımı biliyor musunuz?",
+   "Hemen. Lütfen her şey doğru mu, kontrol edin.",
+   "Evet, hepsi doğru. Çok teşekkür ederim!"
+  ],
+  "checks": [
+   [
+    "Diego belediyede ne yapmak istiyor?",
+    "„… wo ich mich anmelden kann?“ Yeni bir adresi var.",
+    "Oturacak bir yeri zaten var. 1 Haziran'da taşındı.",
+    "Pasaportunu yanında getiriyor. Yeni bir pasaport istemiyor."
+   ],
+   [
+    "Diego eve ne zaman taşındı?",
+    "„Wann sind Sie eingezogen?“ – „Am ersten Juni.“",
+    "On, randevusunun saatidir: um zehn Uhr.",
+    "27 onun sıra numarası: A 27."
+   ],
+   [
+    "Adı uzun olan formu kim imzalamak zorunda?",
+    "„Ihr Vermieter muss es unterschreiben.“",
+    "Frau Schulz'a yalnızca kâğıt gerekiyor. O imzalamıyor.",
+    "Form, daireyi kiraya veren kişiden gelir."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Cümlenin içinde bir soru",
+   "text": "**Wo ist Zimmer 12?** Bu doğrudan bir sorudur. Doğrudur, ama kısadır. Resmî dairede ya da sokakta önüne kibar bir başlangıç koyabilirsiniz:\n\n**Können Sie mir sagen,** wo Zimmer 12 **ist?**\n\nBu, dolaylı bir sorudur (indirekte Frage). Fiile ne olduğuna bakın. Doğrudan soruda wo'dan hemen sonra durur. Dolaylı soruda ise weil ve dass'tan bildiğiniz gibi **en sona** gider.\n\nÜç adım:\n\n1. Başlangıcı söyleyin ve virgül koyun: Können Sie mir sagen,\n2. Soru kelimesini, sonra kişiyi ya da nesneyi söyleyin: … **wo** Zimmer 12 …\n3. Fiili sona koyun: … **ist?**\n\nBazen soru kelimesinin kendisi kişidir ya da nesnedir. O zaman 2. adımda tek bir bölüm vardır: Wissen Sie, **wer** mir hilft? Wissen Sie, **welcher Bus** zum Rathaus fährt?\n\nBu, her soru kelimesiyle olur: wo, wann, was, wer, wie, warum, wie viel, wie lange, welch-.",
+   "note": "Türkçede soru cümlenin ortasına girer: “12 numaralı odanın **nerede olduğunu** söyleyebilir misiniz?” Almancada ise önce Können Sie mir sagen gelir, soru virgülden sonra başlar ve fiiliyle biter.",
+   "head": [
+    "doğrudan",
+    "dolaylı, daha kibar"
+   ],
+   "examples": [
+    "Saatin kaç olduğunu söyleyebilir misiniz?",
+    "Tuvaletlerin nerede olduğunu biliyor musunuz?",
+    "Belediyeye hangi otobüsün gittiğini söyleyebilir misiniz?"
+   ],
+   "checks": [
+    [
+     "Hangi soru doğru?",
+     "wo, sonra der Aufzug, sonda da ist.",
+     "Bu, doğrudan sorunun sırasıdır. Wissen Sie'den sonra fiil sona gider.",
+     "Soru kelimesi virgülden hemen sonra gelir."
+    ],
+    [
+     "Hangi bölüm uygun?",
+     "wie, sonra Sie, sonda da heißen.",
+     "Dolaylı soruda fiil en sondadır.",
+     "Kişi eksik: Sie."
+    ]
+   ]
+  },
+  {
+   "title": "ob: cevap evet ya da hayır ise",
+   "text": "Bazı sorularda soru kelimesi yoktur: **Haben Sie heute offen?** Cevap ja ya da nein olur. Böyle bir soruyu bir cümlenin içine koymak isterseniz, virgülden sonraki yer için bir kelime eksik kalır. Almanca bunun için **ob** kullanır:\n\nIch möchte wissen, **ob** Sie heute offen **haben**.\n\nFiil yine en sona gider.\n\nYani tek bir karar vermeniz yeter:\n\n• Doğrudan soruda soru kelimesi var → bu soru kelimesini kullanın.\n• Doğrudan soru fiille başlıyor → **ob** kullanın.\n\nİkisini hiçbir zaman bir araya koymayın. „Wissen Sie, ob wann …“ mümkün değildir.\n\nob için bir test: sona **oder nicht** (ya da değil) ekleyebiliyor musunuz? Ich möchte wissen, ob Sie heute offen haben **oder nicht**. Oluyorsa ob doğrudur.",
+   "note": "Türkçede ob'un görevini “-ip -mediği” yapar: “Açık **olup olmadığını** bilmek istiyorum.” Aklınızda “-ip -mediği” varsa Almancada ob gerekir.",
+   "head": [
+    "doğrudan: önce fiil",
+    "ob ile dolaylı"
+   ],
+   "examples": [
+    "Burada boş yer olup olmadığını biliyor musunuz?",
+    "Pasaportumun hâlâ geçerli olup olmadığını bilmiyorum.",
+    "Fransızca da konuşup konuşmadığınızı sormak istiyorum."
+   ],
+   "checks": [
+    [
+     "Doğrudan soru şöyle: „Ist das Büro am Freitag geschlossen?“ Dolaylı soru nasıl olur?",
+     "Soru kelimesi yok, bu yüzden ob gerekir, ist de sonda durur.",
+     "dass, bildiğiniz bir şey içindir. Burada öğrenmek istiyorsunuz.",
+     "ob'dan sonra fiil sona gider."
+    ],
+    [
+     "Dinleyin. Adam ne bilmek istiyor?",
+     "„… ob ich mit Karte bezahlen kann.“ Bu bir evet/hayır sorusudur.",
+     "Cümlesinde wo yok. ob diyor.",
+     "Fiyatı sormuyor."
+    ]
+   ]
+  },
+  {
+   "title": "İyi başlangıçlar ve sondaki işaret",
+   "text": "Yalnızca birkaç başlangıca ihtiyacınız var. İki üç tanesini ezberleyin ve her yerde kullanın: resmî dairede, istasyonda, telefonda.\n\n**Sondaki işaret** soru kelimesine değil, başlangıca bağlıdır:\n\n• Başlangıç bir soru → **soru işareti**: **Können Sie** mir sagen, wo das ist**?**\n• Başlangıç normal bir cümle → **nokta**: **Ich weiß nicht**, wo das ist**.**\n\n**Tonlama** da aynı düşünceye uyar. Ich weiß nicht … ile sesiniz sonda iner. Können Sie … ile başlayan kibar soruda sonda biraz yükselebilir. Başlangıcı hızlı ve hafif söyleyin. Sonra önemli kelimeyi vurgulayın: wo **Zimmer 12** ist.\n\n**Haben Sie eine Ahnung, …?** şu demektir: bu konuda bir bilginiz var mı? Samimi ve rahattır. **Keine Ahnung!** ise “hiçbir fikrim yok” demektir. Arkadaşlarınıza söyleyebilirsiniz. Resmî dairede kaba gelir.",
+   "head": [
+    "başlangıç",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    [
+     "… söyleyebilir misiniz? (kibar, her zaman iyi)",
+     "… biliyor musunuz?",
+     "… bir fikriniz var mı? (samimi)",
+     "… bilmek istiyorum",
+     "… sormak istiyorum",
+     "… bilmiyorum"
+    ]
+   ],
+   "examples": [
+    "Daha ne kadar beklememiz gerektiği hakkında bir fikriniz var mı?",
+    "Bugün kimin burada olduğunu maalesef bilmiyorum.",
+    "Kursun ne zaman başladığını sormak istiyorum."
+   ],
+   "checks": [
+    [
+     "Hangi cümlenin sonundaki işaret doğru?",
+     "Ich weiß nicht normal bir cümledir, bu yüzden nokta konur.",
+     "Başlangıç bir soru değil. wo kelimesi bunu değiştirmez.",
+     "Wissen Sie …? bir sorudur, bu yüzden soru işareti gerekir."
+    ],
+    [
+     "Cevabı bilmiyorsunuz. Resmî dairede bir adam size bir şey soruyor. Hangisi kibar?",
+     "leider cevabı kibar yapar.",
+     "Arkadaşlar arasında olur, ama burada kaba gelir.",
+     "Bu, kızgın gibi duyulur."
+    ]
+   ]
+  },
+  {
+   "title": "Sonda iki parçalı fiiller",
+   "text": "Resmî dairedeki birçok soruda iki fiil parçası vardır: Wo **muss** ich **unterschreiben**? Wann **fängt** der Kurs **an**? Dolaylı soruda weil'den sonrakinin aynısını yaparsınız:\n\n• **Kip fiili:** önce mastar gelir, kip fiili en sondadır. … wo ich unterschreiben **muss**.\n• **İki parçalı fiil:** parçalar tek kelime olarak birleşir. … wann der Kurs **anfängt**.\n• **haben ya da sein ile geçmiş zaman:** haben ya da sein en sondadır. … ob er angerufen **hat**.\n\nGeri kalan her şey ortada durur: önce kişi, sonra zaman, nesne ve yer.\n\nKönnen Sie mir sagen, wo **ich** **den Antrag** abgeben **muss**?\n\nBöyle bir cümle o anda size uzun geliyorsa doğrudan sorun: **Entschuldigung, wo muss ich unterschreiben?** Entschuldigung ve bitte ile doğrudan bir soru da kibardır.",
+   "head": [
+    "doğrudan",
+    "Ich möchte wissen, …"
+   ],
+   "examples": [
+    "Ne getirmem gerektiğini söyleyebilir misiniz?",
+    "Neden gelmediğini bilmiyorum.",
+    "Bir sonraki trenin ne zaman kalktığını biliyor musunuz?"
+   ],
+   "checks": [
+    [
+     "Hangi bölüm uygun?",
+     "Önce kommen, sonra en sonda kann.",
+     "kann kişiye göre değişir, bu yüzden en son kelimedir.",
+     "Bu, doğrudan sorunun sırasıdır."
+    ],
+    [
+     "Hangi biçim uygun? (ankommen)",
+     "İki parça sonda tek kelimedir: ankommt.",
+     "Bu, ana cümle içindir: Der Brief kommt an.",
+     "der Brief = er, bu yüzden fiil -t ister."
+    ]
+   ]
+  },
+  {
+   "title": "ob, wenn, dass: üç kelime, üç görev",
+   "text": "Bu üç kelime fiili aynı şekilde sona gönderir, bu yüzden öğrenenler onları sık sık karıştırır. Anlamlarına bakın.\n\n**ob** = açık bir soru. Cevap evet mi, hayır mı, bilmiyorum.\nIch weiß nicht, **ob** er kommt.\n\n**dass** = bir olgu ya da görüş. Soru değildir.\nIch weiß, **dass** er kommt.\n\n**wenn** = bu durumda ya da bu zamanda. Önce bir şey olur, sonra öteki.\nIch rufe Sie an, **wenn** er kommt.\n\nKarar verirken başlangıç size yardım eder. **Ich weiß nicht** ya da **Ich möchte wissen**'den sonra genellikle ob ya da bir soru kelimesi gerekir. **Ich weiß**'tan sonra çoğu zaman dass gerekir.\n\n**wenn** ile **wann**'ı da karıştırmayın. **wann** zamanı sorar: Wissen Sie, **wann** er kommt? wenn bir soru kelimesi değildir.",
+   "note": "Türkçedeki ekler size yol gösterir: “gelip gelmediğini” → **ob**, “geldiğini” → **dass**, “gelirse” ya da “gelince” → **wenn**, “ne zaman geldiğini” → **wann**.",
+   "head": [
+    "kelime",
+    "örnek",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "Gelecek mi? Evet mi, hayır mı?",
+     "Geliyor. Bu kesin.",
+     "Önce o gelir, sonra ben ararım.",
+     "Saat kaçta?"
+    ]
+   ],
+   "examples": [
+    "Bunun yetip yetmediğini bilmek istiyorum.",
+    "Umarım bu yeter.",
+    "Bu yetmezse beni arayın."
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "Kişi cevabı bilmiyor: evet mi, hayır mı? Demek ki ob.",
+     "wenn bir soru açamaz. “Bu durumda” demektir.",
+     "dass bir olgu içindir. Burada cevap açık."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "Bu durumda: bir sorunuz olur, o zaman ararsınız.",
+     "Burada açık bir soru yok.",
+     "wann bir zaman sorar. Burada hangi durumda olduğunu söylüyorsunuz."
+    ]
+   ]
+  },
+  {
+   "title": "Anlamadım: nasıl tekrar sorulur?",
+   "text": "Resmî dairede insanlar çoğu zaman hızlı konuşur ve uzun kelimeler kullanır. Tekrar sormak normal ve kibardır. Anlamadan evet demekten çok daha iyidir.\n\nÜç aracınız var:\n\n1. **Bir daha, lütfen:** Können Sie das bitte **wiederholen**? Können Sie bitte langsam sprechen?\n2. **Yazdırmak:** Können Sie mir das bitte **aufschreiben**? İsimler, tarihler ve sayılar için iyidir.\n3. **Bir kelimeyi sormak:** Was bedeutet dieses Wort? Was bedeutet „Frist“?\n\nSonunda ne anladığınızı kendi sözlerinizle söyleyin:\n\n**Habe ich das richtig verstanden? Ich brauche zwei Fotos.**\n\nO zaman karşınızdaki evet diyebilir ya da sizi düzeltebilir. Gitmeden önce not alın: oda, tarih, kişinin adı. Bu kişi size yardım edemiyorsa kimin edebileceğini sorun: **Wissen Sie, wer zuständig ist?**",
+   "head": [
+    "siz şöyle dersiniz",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Tekrar eder misiniz, lütfen?",
+     "Yavaş konuşabilir misiniz, lütfen?",
+     "Bunu bana yazabilir misiniz, lütfen?",
+     "Bu kelime ne demek?",
+     "Bunu doğru anladım mı?",
+     "Bu işe kimin baktığını biliyor musunuz?"
+    ]
+   ],
+   "examples": [
+    "Affedersiniz, bunu bir daha söyleyebilir misiniz, lütfen?",
+    "Adresi bana yazabilir misiniz, lütfen?",
+    "Son kelimeyi anlamadım."
+   ],
+   "checks": [
+    [
+     "Kadın bir tarihi ve bir oda numarasını çok hızlı söylüyor. Bunu kâğıtta görmek istiyorsunuz. Ne dersiniz?",
+     "aufschreiben = bir şeyi kâğıda yazmak.",
+     "unterschreiben, imzalamak demektir.",
+     "ausfüllen bir formla yaptığınız şeydir: doldurmak."
+    ],
+    [
+     "„Gebühr“ kelimesini bilmiyorsunuz. Ne sorarsınız?",
+     "bedeuten ile anlamı sorarsınız.",
+     "bedeuten, wie ile değil, was ile kullanılır.",
+     "Bir kelime bir şey söyleyemez. Burada bedeuten gerekir."
+    ]
+   ]
+  },
+  {
+   "title": "Adres kaydı ve formlardaki kelimeler",
+   "text": "Almanya'da bir daireye taşınınca şehrinizdeki dairede adres kaydı yaptırmak zorundasınız. Taşındıktan sonra **iki hafta** süreniz var. Bunun kelimesi **sich anmelden**'dir. Zamanında randevu bulamazsanız ilk boş randevuyu alın ve onayını saklayın.\n\n**Yanınızda getirin:**\n\n• pasaportunuz ya da kimlik kartınız\n• **Wohnungsgeberbestätigung**. Bu, ev sahibinden alınan bir formdur. Orada oturduğunuzu söyler. Kira sözleşmesi yetmez.\n• şehriniz kullanıyorsa kayıt formu\n\nGenellikle yeni adresinizi gösteren bir kâğıdı hemen alırsınız. Tam adı **Meldebestätigung**'dur, ama birçok kişi Meldebescheinigung der. Onu iyi saklayın. İleride bir banka ya da daire sizden **Meldebescheinigung** isterse, onu aynı daireden alabilirsiniz. Çoğu zaman bir ücreti vardır.\n\nDairelerin çoğu randevuyla çalışır. Randevuyu internetten ya da telefonla alırsınız. Bekleme odasında numaranızı bir ekranda görürsünüz.\n\nTablodaki kelimeler neredeyse her formda vardır.",
+   "head": [
+    "formda",
+    "örnek"
+   ],
+   "tableCells": [
+    [
+     "(medeni durum)",
+     "(uyruk)",
+     "(doğum yeri)",
+     "(eve taşındığınız tarih)",
+     "(size uyanı işaretleyin)",
+     "(yer, tarih, imza)"
+    ],
+    null
+   ],
+   "examples": [
+    "Adres kaydı yaptırmak istiyorum, çünkü taşındım.",
+    "Pasaportumun fotokopisi de gerekiyor mu?",
+    "Burada şöyle yazıyor: Lütfen size uyanı işaretleyin."
+   ],
+   "checks": [
+    [
+     "1 Mart'ta taşınıyorsunuz. En geç ne zamana kadar kayıt yaptırmalısınız?",
+     "Taşındıktan sonra iki hafta süreniz var.",
+     "Bu bir ay eder. Yalnızca iki haftanız var.",
+     "Bu çok geç."
+    ],
+    [
+     "Priya evli. „Familienstand“ alanında neyi işaretler?",
+     "Familienstand: ledig, verheiratet, geschieden …",
+     "Bu, Geschlecht alanına aittir.",
+     "Bu, Staatsangehörigkeit alanına aittir."
+    ]
+   ]
+  },
+  {
+   "title": "Oturma izni: zamanında başvurun",
+   "text": "AB dışındaki bir ülkeden geliyorsanız genellikle bir **Aufenthaltstitel**'iniz vardır. Bu, Almanya'da yaşama iznidir. Bununla ilgilenen daire çoğunlukla **Ausländerbehörde** adını taşır. Şehrinizde adı farklı olabilir.\n\nEn önemli kural: **izninizin süresi bitmeden başvurun.** Kartınızdaki tarihe bakın. Birçok şehirde randevu için uzun süre beklenir, bu yüzden daireye birkaç ay önceden yazın.\n\n**Dört adım:**\n\n1. Randevu isteyin (**einen Termin vereinbaren**).\n2. Belgelerinizi toplayın. Hangi **Unterlagen** gerektiğini daire size söyler. Nasıl bir fotoğraf gerektiğini sorun.\n3. Belgeleri ve fotokopileri getirin. Bir de ücret vardır: **die Gebühr**.\n4. **Frist** olan bir mektup alırsanız bu günden önce cevap verin.\n\nŞöyle dersiniz: **Mein Aufenthaltstitel ist nur noch bis zum 30. September gültig. Ich möchte ihn verlängern.**\n\nKurallar değişebilir ve her durum farklıdır. Sizin için neyin geçerli olduğunu her zaman daireye sorun.",
+   "head": [
+    "ne yaparsınız",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    [
+     "randevu almak",
+     "belgeleri getirmek",
+     "başvuru yapmak",
+     "ücreti ödemek",
+     "oturma iznini uzatmak"
+    ]
+   ],
+   "examples": [
+    "Oturma iznimi uzatmak istiyorum.",
+    "Benden hangi belgeleri istiyorsunuz?",
+    "Süre 14 Haziran'da bitiyor."
+   ],
+   "checks": [
+    [
+     "İzniniz 30 Eylül'e kadar geçerli. Hangisi iyi bir plan?",
+     "İzin bitmeden başvurmak zorundasınız, randevu almak da uzun sürebilir.",
+     "O zaman izin artık geçerli değildir. Bu çok geç.",
+     "Her daire size mektup yazmaz. Zamanında kendiniz sormalısınız."
+    ],
+    [
+     "Bir mektupta şöyle yazıyor: „Bitte schicken Sie uns die Kopien bis zum 14. Juni.“ Hangisi doğru?",
+     "bis zum 14. Juni: 14 Haziran'a kadar her gün olur.",
+     "bis, bu günden daha geç olmasın demektir. Daha erken olabilir.",
+     "Süre bittikten sonra çok geçtir."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Bu levha bir belediyenin girişinde duruyor. Bu kişiler nereye gitmek zorunda? Sınavların okuma bölümünde böyle sorular vardır.",
+   "checks": [
+    [
+     "Iryna yeni bir daireye taşındı. Adres kaydı yaptırmak istiyor.",
+     "Anmeldung birinci katta, 101 ila 110 numaralı odalarda.",
+     "Burası oturma izni dairesi.",
+     "Bu kat aile, evlilik ve anaokulu işleri içindir."
+    ],
+    [
+     "Oleh'in Ukrayna'dan bir ehliyeti var ve onunla ilgili bir sorusu var.",
+     "Führerschein üçüncü katta.",
+     "Orada Anmeldung, kimlik kartı ve pasaport var.",
+     "Zemin katta yalnızca danışma, kasa ve fotoğraf var."
+    ],
+    [
+     "Amina her gün saat 13'e kadar çalışıyor. Ne zaman gelebilir?",
+     "Dairenin öğleden sonra açık olduğu tek gün perşembe.",
+     "Pazartesi saat 12'de kapanıyor.",
+     "Cuma saat 12'de kapanıyor."
+    ]
+   ]
+  },
+  {
+   "task": "Priya daireden bir mektup alıyor. Böyle bir mektupta önce iki şeye bakın: ne yapmam gerekiyor ve ne zamana kadar? Sonra soruları cevaplayın.",
+   "checks": [
+    [
+     "Priya ne yapmak zorunda?",
+     "„Leider fehlen noch zwei Unterlagen“: pasaportun ve kira sözleşmesinin fotokopisi.",
+     "Başvurusu zaten dairede.",
+     "Mektup bunu istemiyor."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "„Sie können sie auch in Zimmer 204 abgeben.“",
+     "Zimmer 204'ü arayın: onları orada verebilir."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Telefon saatleri pazartesi ve perşembe, saat 8 ile 12 arası.",
+     "Son bölümdeki günlere bakın: pazartesi ve perşembe."
+    ]
+   ]
+  },
+  {
+   "task": "telc A2 sınavındaki gibi bir form: Diego hakkındaki metni okuyun ve üç boşluk için doğru bilgiyi bulun.",
+   "checks": [
+    [
+     "Diego 1. boşluğa ne yazar?",
+     "Staatsangehörigkeit uyruğu sorar.",
+     "Bu onun dili, uyruğu değil.",
+     "Bu bir şehir. Geburtsort alanında olabilirdi."
+    ],
+    [
+     "Diego 2. boşluğa ne yazar?",
+     "Evli değil: ledig.",
+     "Bu, Geschlecht alanına aittir.",
+     "Bu onun yaşı."
+    ],
+    [
+     "Diego 3. boşluğa ne yazar?",
+     "1 Haziran'da taşındı.",
+     "Bu bugünün tarihi. İmzanın yanında durur.",
+     "Bu onun ev numarası."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Dolaylı soruda fiil sona gider.",
+  "Bu, cevabı evet ya da hayır olan açık bir soru: ob.",
+  "dass bir olgu içindir. fragen'den sonra ob ya da bir soru kelimesi gerekir.",
+  "Kip fiili en son kelimedir.",
+  "Fiilin iki parçası sonda birleşir.",
+  "Ich weiß nicht normal bir cümledir, bu yüzden nokta ile biter.",
+  "der Termin, brauchen de belirtme hâli (Akkusativ) ister: einen."
+ ],
+ "cloze": {
+  "task": "Arjun daireye yazıyor, çünkü oturma izninin süresi yakında bitiyor. Her boşluk için doğru kelimeyi seçin.",
+  "why": [
+   "İzin daha uzun süre geçerli olsun istiyor: verlängern.",
+   "einen, belirtme hâlinde bir der kelimesini gösterir: der Termin.",
+   "welche bir ismin önünde durur: welche Unterlagen.",
+   "ich muss. Dolaylı soruda sonda durur.",
+   "Fotoğraf gerekiyor mu, evet mi, hayır mı? Bilmiyor: ob.",
+   "jemanden erreichen = birine telefonla ulaşmak. antworten, mir isterdi."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun. Doğrudan soruyu okuyun ve verilen başlangıçla daha kibar yapın. Son iki kartta, bu durumda ne sorduğunuzu söyleyin. Sonra örnek cevaba bakın.",
+  "startsText": [
+   "Çıkışın nerede olduğunu söyleyebilir misiniz?",
+   "Görüşme saatlerinin ne zaman olduğunu biliyor musunuz?",
+   "Yarın açık olup olmadığınızı bilmek istiyorum.",
+   "Hangi belgelerin gerektiğini söyleyebilir misiniz?",
+   "Affedersiniz, tekrar eder misiniz, lütfen?"
+  ],
+  "task": "Şimdi yazın. Size bir Meldebescheinigung gerekiyor. Daireye kısa bir mesaj yazın (25 ila 40 kelime). Sehr geehrte Damen und Herren ile başlayın.",
+  "points": [
+   "Size ne gerekiyor?",
+   "Hangi belgeleri getirmeniz gerektiğini sorun.",
+   "Dairenin cuma günü açık olup olmadığını sorun."
+  ],
+  "check": [
+   "Üç maddenin her biri için bir şey yazdım.",
+   "Bir soruyu soru kelimesiyle, bir soruyu ob ile yazdım.",
+   "İkisinde de fiil sonda.",
+   "Sie, Ihnen, Ihr büyük harfle.",
+   "Bir selamlama, bir kapanış ve adımla soyadım var."
+  ]
+ },
+ "words": [
+  [
+   "resmî daire",
+   "Daire çarşamba günü kapalı."
+  ],
+  [
+   "resmî makam, daire",
+   "Bu daire bu işe bakmıyor."
+  ],
+  [
+   "belediye binası",
+   "Belediye binası kilisenin yanında."
+  ],
+  [
+   "yabancılar dairesi",
+   "Priya yabancılar dairesinden bir mektup aldı."
+  ],
+  [
+   "görüşme saati; doktorda: muayene saati",
+   "Bugün görüşme saati yok."
+  ],
+  [
+   "yetkili, bir işe bakan",
+   "Pasaport işlerine 105 numaralı oda bakıyor."
+  ],
+  [
+   "-ip -mediği (açık soru)",
+   "Ona vakti olup olmadığını soruyorum."
+  ],
+  [
+   "fikir, bilgi; keine Ahnung = hiçbir fikrim yok",
+   "Anahtarımın nerede olduğu hakkında hiçbir fikrim yok."
+  ],
+  [
+   "yardımcı olmak, yol göstermek",
+   "Bana yardımcı olabilir misiniz, lütfen?"
+  ],
+  [
+   "başvuru, dilekçe (resmî daireye)",
+   "Başvuru dört sayfa."
+  ],
+  [
+   "başvurmak, başvuru yapmak (bir belge için)",
+   "Pasaport için nereye başvurabilirim?"
+  ],
+  [
+   "belgeler, evrak",
+   "Bütün belgeleri getirdiniz mi?"
+  ],
+  [
+   "fotokopi, kopya",
+   "Mektubun iki fotokopisine ihtiyacım var."
+  ],
+  [
+   "kimlik kartı",
+   "Lütfen kimlik kartınızı gösterin."
+  ],
+  [
+   "ehliyet, sürücü belgesi",
+   "Ehliyetim Ukrayna'dan."
+  ],
+  [
+   "oturma izni",
+   "Oturma izni iki yıl geçerli."
+  ],
+  [
+   "adres kayıt belgesi",
+   "Banka adres kayıt belgesi istiyor."
+  ],
+  [
+   "ev sahibinin onay belgesi (o dairede oturduğunuzu gösterir)",
+   "Herr Keller onay belgesini imzaladı."
+  ],
+  [
+   "uzatmak (süreyi)",
+   "Pasaportumu uzatmam gerekiyor."
+  ],
+  [
+   "süre, son tarih",
+   "Süre çok kısa."
+  ],
+  [
+   "ücret, harç",
+   "Ücreti kartla ödeyebilirsiniz."
+  ],
+  [
+   "resmî karar (mektup)",
+   "Karar postayla geliyor."
+  ],
+  [
+   "yazılı",
+   "Bunu yazılı istiyorum, lütfen."
+  ],
+  [
+   "onaylamak",
+   "Lütfen randevuyu onaylayın."
+  ],
+  [
+   "cevaplamak (bir soruyu, bir mektubu)",
+   "Bütün soruları cevapladım."
+  ],
+  [
+   "kontrol etmek, incelemek",
+   "Belgelerinizi inceliyoruz."
+  ],
+  [
+   "not etmek",
+   "Oda numarasını not ettim."
+  ],
+  [
+   "not",
+   "Masanın üstünde senin için bir not var."
+  ],
+  [
+   "küçük kâğıt, not kâğıdı",
+   "Lütfen bunu bir kâğıda yazın."
+  ],
+  [
+   "acil, acilen",
+   "Acilen bir randevuya ihtiyacım var."
+  ],
+  [
+   "yeterli, yeterince",
+   "Hâlâ yeterince vaktimiz var mı?"
+  ],
+  [
+   "en az",
+   "Bu en az bir saat sürer."
+  ],
+  [
+   "açık",
+   "Kapı açık, gelin lütfen."
+  ],
+  [
+   "ulaşmak",
+   "Daireye ulaşamıyorum."
+  ],
+  [
+   "çevirmek, tercüme etmek",
+   "Bu cümleyi bana çevirebilir misin?"
+  ],
+  [
+   "çeviri, tercüme",
+   "Çeviri maalesef doğru değil."
+  ]
+ ],
+ "practice": [
+  [
+   "Kadın ne bilmek istiyor? Dinleyin ve seçin.",
+   "wann bir zamanı sorar."
+  ],
+  [
+   "Hangi soru doğru?",
+   "wo die Kasse ist: fiil en sonda."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Cevap açık, evet ya da hayır: ob, fiil de sonda."
+  ],
+  [
+   "Her cümlenin iki yarısını eşleştirin.",
+   "wie viel, kosten ile kullanılır; wer başka bir kişi istemez; wie alt, sein ile kullanılır; wann bir zamanı sorar."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "das Rathaus = es: öffnet, sonda."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "ich muss. En son kelimedir."
+  ],
+  [
+   "Eksik kelimeyi yazın.",
+   "Belki evet, belki hayır: ob."
+  ],
+  [
+   "Eksik soru kelimesini yazın.",
+   "Soru fiyatla ilgili: was. wie viel de doğrudur."
+  ],
+  [
+   "Eksik soru kelimesini yazın.",
+   "Zimmer 8 bir yerdir: wo."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "abfahren sonda birleşir: abfährt."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "ankommen sonda birleşir: ankommt."
+  ],
+  [
+   "Doğrudan soru hangisi? Dinleyin ve seçin.",
+   "ob bir evet/hayır sorusunu gösterir. Yani doğrudan soru fiille başlar."
+  ],
+  [
+   "Soruyu daha kibar yapın.",
+   "wo, sonra der Automat, sonda da ist."
+  ],
+  [
+   "Soruyu daha kibar yapın.",
+   "Soru kelimesi yok, bu yüzden ob gerekir."
+  ],
+  [
+   "Soruyu daha kibar yapın.",
+   "anfangen: fängt … an → anfängt."
+  ],
+  [
+   "Kelimeleri sıraya koyun. ich ile başlayın: Kursun ne kadar sürdüğünü bilmiyorum.",
+   "wie lange birlikte kalır, dauert en sondadır."
+  ],
+  [
+   "Kelimeleri sıraya koyun. Bu bir soru: Herr Keller'in arayıp aramadığını biliyor musunuz?",
+   "ob, sonra Herr Keller, angerufen, en sonda da hat."
+  ],
+  [
+   "İnsanlar hangi durumda aramalı? Hangi cümle doğru?",
+   "wenn = bu durumda."
+  ],
+  [
+   "Gişedeki adam çok hızlı konuşuyor. Ne dersiniz?",
+   "wiederholen = tekrar söylemek. langsam ona nasıl söyleyeceğini bildirir."
+  ],
+  [
+   "Kelimeyi açıklamasıyla eşleştirin.",
+   "Bu kelimeleri mektuplarda ve gişede görürsünüz."
+  ],
+  [
+   "Vize daha uzun süre geçerli olsun istiyorsunuz. Fiili yazın.",
+   "verlängern = uzatmak. muss'tan sonra mastar gerekir."
+  ],
+  [
+   "Hangi oda? Dinleyin ve seçin.",
+   "Zimmer hundertvierzehn = 114. 47 ise sıra numarasıdır."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "die Unterlagen = belgeler."
+  ],
+  [
+   "Kip fiilini geçmiş zamanda yazın.",
+   "er konnte: geçmiş zaman, noktasız ve sonda."
+  ],
+  [
+   "ich kelimesini doğru biçimde yazın.",
+   "weiterhelfen yönelme hâli (Dativ) ister: mir."
+  ],
+  [
+   "Hangi soru doğru?",
+   "Wo? → formlar orada duruyor: liegen, çoğul olduğu için -en ile."
+  ],
+  [
+   "Kelimeleri sıraya koyun. weil ile başlayın: Taşındığım için bir randevuya ihtiyacım var.",
+   "weil'li bölüm 1. konumdur. Sonra hemen brauche gelir."
+  ],
+  [
+   "İkinci cümleyi yazın.",
+   "Bir evet/hayır sorusu: ob. hat en sonda."
+  ],
+  [
+   "Almanca söyleyin: Sekiz numaralı odanın nerede olduğunu söyleyebilir misiniz?",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Her şeyi anlayıp anlamadığımı bilmiyorum.",
+   ""
+  ]
+ ]
+}

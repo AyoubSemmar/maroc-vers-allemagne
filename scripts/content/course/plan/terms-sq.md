@@ -59,3 +59,6 @@ Give the German term in brackets the first time a lesson uses it. After that the
 
 ## New in A2 (append only, one line per term)
 - Kita = çerdhe; Filiale = filial; Verein = klub (sport), shoqatë (volunteers); Elternabend = mbledhja e prindërve; Spülmaschine = pjatalarëse; Vormittag = paradite (homework A2)
+- main clause (Hauptsatz) = fjalia kryesore; subordinate clause (Nebensatz) = fjali e varur
+- Perfekt = e kryera (Perfekt); past tense in general = koha e shkuar; auxiliary = folja ndihmëse
+- participle (Partizip) = pjesorja; regular / irregular verb = folje e rregullt / e parregullt; housework = punët e shtëpisë

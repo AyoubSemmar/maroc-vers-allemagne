@@ -55,3 +55,41 @@ Give the German term in brackets the first time a lesson uses it. After that use
 8. "Geschlecht männlich, weiblich ya da divers demektir" → "Geschlecht satırına männlich, weiblich ya da divers yazılır".
 9. noch = hâlâ, henüz (değil), bir … daha; schon = zaten, artık, … bile. "Arada evet" (= sometimes yes) for "between lessons yes" → "Ders arasında evet".
 10. helfen, antworten, danken take "-e" as in Turkish, but gratulieren too (Turkish: seni tebrik ederim), and anrufen takes the accusative in both.
+
+## New terms from A2 on (append one line each, look here first)
+
+- Perfekt: Perfekt (haben / sein ile kurulan geçmiş zaman), then only „Perfekt“ without quotes; Präteritum: basit geçmiş zaman (Präteritum); Präsens: şimdiki zaman (Präsens); helper verb: yardımcı fiil (haben / sein); participle: ortaç (Partizip II)
+- reflexive verb / pronoun: dönüşlü fiil / dönüşlü zamir (sich)
+- main clause: ana cümle (Hauptsatz); subordinate clause: yan cümle (Nebensatz); conjunction: bağlaç
+- comparative: karşılaştırma biçimi (Komparativ); superlative: üstünlük biçimi (Superlativ)
+- passive: edilgen biçim (Passiv); preposition: edat (Präposition), in simple texts "küçük kelime"
+- mein, dein, sein …: iyelik kelimesi; owner = sahip; case (der Fall): hâl
+- "Which form fits?" Hangi biçim uygun?; "Which sentence is right?" Hangi cümle doğru?; "Right or wrong?" Doğru mu, yanlış mı?; "Listen and write the missing word." Dinleyin ve eksik kelimeyi yazın.
+- Speaking part 1 of the exam: konuşma sınavının 1. bölümü; card: kart
+- genitive: tamlayan hâli (Genitiv); word that stands alone without its noun (meiner, einer, welche): isimsiz kullanılan kelime
+- relative clause: ilgi cümlesi (Relativsatz); relative word der / die / das in it: ilgi zamiri (Relativpronomen)
+- aim / reason: amaç / neden; um … zu: "-mek için"; damit: "-sin diye"; infinitive with zu: zu + mastar
+- verb with a fixed preposition: edatlı fiil (Verb mit Präposition), "auf + belirtme hâli"; worauf / darauf: wo- / da- kelimeleri
+- adjective ending: sıfatın eki; reported or polite forms könnte, würde, hätte, sollte: kibar biçim (Konjunktiv II)
+- Kita: Kita (gündüz bakımevi: kreş ve anaokulu), then Kita; Elternabend: veli toplantısı; Fundbüro: kayıp eşya bürosu; WG: ev arkadaşlarıyla paylaşılan ev (WG), Mitbewohner: ev arkadaşı
+- school: ders (das Fach; not "konu"), not (die Note), karne (das Zeugnis), okul müdürü (der Direktor), ilkokul (Grundschule), okul gezisi (Klassenfahrt), lise bitirme sınavı (Abitur)
+- the verb that changes with the person: kişiye göre değişen fiil; word order: sıralama; note to weil / denn: weil = "-diği için" (verb at the end), denn = "çünkü" (normal order)
+- direct / indirect question: doğrudan / dolaylı soru (indirekte Frage); ob = "-ip -mediği", dass = "-diği", wenn = "-se / -ince"
+- Amt, Behörde: resmî daire, then daire; Rathaus: belediye (binası); Aufenthaltstitel: oturma izni; Ausländerbehörde: yabancılar dairesi; Anmeldung (address): adres kaydı; Vermieter: ev sahibi; Frist: süre, son tarih; Gebühr: ücret, harç
+- Ausbildung: meslek eğitimi; Bewerbung: başvuru; Lebenslauf: öz geçmiş; Abschluss: diploma; Krankenschwester / Krankenpfleger: hemşire (never hasta bakıcı)
+- sich (the little word mich, dich, sich): küçük kelime; note: Turkish has the ending -n / -in (yıkanmak, giyinmek), for "each other" -ş (buluşmak, görüşmek)
+- Shop, bank, post: Quittung: fiş; zurückgeben: iade etmek; umtauschen: değiştirmek; Filiale: şube; Girokonto: vadesiz hesap; Geld abheben: para çekmek; Geldautomat: bankamatik; Überweisung: havale; Einschreiben: taahhütlü mektup; Vertrag kündigen: sözleşmeyi iptal etmek, Kündigung: iptal (job: işten ayrılma / çıkarma); sich beschweren: şikâyet etmek
+- mein älterer / großer Bruder = ağabeyim, meine ältere Schwester = ablam; without an adjective: erkek kardeş, kız kardeş
+- "without an article" = artikelsiz; "loses an e" = bir e kaybeder; "two dots" (ä, ö, ü) = iki nokta; bei uns = bizim ülkede / bizde
+- work: die Schicht: vardiya; Dienstplan: vardiya planı; Überstunden: fazla mesai; Feierabend: paydos, iş çıkışı; Krankmeldung: hastalık raporu, then rapor; sich krankmelden: hasta olduğunu bildirmek; Lohnabrechnung: maaş bordrosu; Betrieb: işletme; brutto / netto: brüt / net; nursery / Kita: see Kita
+- als (one time in the past) = "-diğinde, -ken", wenn = "-se / her -diğinde", then "als cümlesi", "wenn cümlesi"
+- letters: die Anrede: hitap; der Gruß / closing: kapanış; Sehr geehrte: Sayın; der Betreff: konu satırı; die Anlage: ek (in a mail: ekte); trotzdem: yine de, buna rağmen; deshalb: bu yüzden; sonst: yoksa; außerdem: ayrıca; point of a task: madde
+- verb with the dative: yönelme hâli isteyen fiil; traps for Turkish speakers: fragen + belirtme hâli (Turkish: sana sormak), gratulieren + yönelme hâli (Turkish: seni tebrik etmek); gefallen = hoşuna gitmek, beğenmek (same structure as Turkish "hoşuma gidiyor")
+- Ich hätte gern … = "… rica ediyorum / alabilir miyim", ich würde gern … = "-mek istiyorum / isterdim"; könnte, würde, hätte: kibar biçim; Vorspeise / Hauptgericht / Nachspeise: başlangıç / ana yemek / tatlı; Trinkgeld: bahşiş; getrennt zahlen: ayrı ayrı ödemek; scharf: acı
+- two-way prepositions: iki hâlli edatlar (Wechselpräpositionen). TRAP: Turkish "masaya" is the yönelme hâli, but German Wohin? takes the Akkusativ (belirtme hâli): auf den Tisch. Say so in a note when Wohin? comes up; never write "yönelme" for the direction itself, use "yeni yer". stellen / legen / setzen / stecken = dik koymak / yatık koymak / oturtmak / sokmak
+- time: seit zwei Jahren = iki yıldır, vor zwei Jahren = iki yıl önce, in zwei Wochen = iki hafta sonra (not "içinde"), ab = -den itibaren, bis = -e kadar, halb sechs = beş buçuk; Vorschlag: öneri; stattfinden: yapılmak; Lust haben: canı istemek; verabredet sein: sözleşmiş olmak; montags = pazartesileri; time word = zaman kelimesi; exam partner = eş, sınav eşi
+- Verein: dernek, kulüp (spor kulübü); Probetraining: deneme antrenmanı; Mitgliedsbeitrag: üyelik aidatı; Ehrenamt: gönüllü çalışma; school: Betreuung: okul sonrası bakım, Eingewöhnung: alışma dönemi, Erzieherin: Kita öğretmeni, Sprechstunde: görüşme saati, Abschnitt: kesilip geri verilen bölüm, Schuljahr: öğretim yılı
+- media: herunterladen: indirmek, hochladen: (internete) yüklemek, anklicken: tıklamak, Webseite: web sitesi, WLAN: kablosuz internet, Krimi: polisiye, Serie / Teil: dizi / bölüm; gebraucht: ikinci el
+- flat: Kaltmiete = yan giderler hariç kira; Nebenkosten = yan giderler; Warmmiete = yan giderler dahil kira; Kaution = depozito; Mietvertrag = kira sözleşmesi; Mieter = kiracı; kündigen (flat) = sözleşmeyi feshetmek; Hausmeister = apartman görevlisi; Hausordnung = apartman kuralları; Hausverwaltung = bina yönetimi; Handwerker = usta; Besichtigung = evi gezme; Einbauküche = ankastre mutfak; Zweizimmerwohnung = Turkish "1+1"
+- travel: Gleis / Bahnsteig: peron; umsteigen: aktarma yapmak; Anschluss: aktarma (treni, otobüsü); Verspätung: gecikme; ausfallen: iptal olmak; Störung: arıza; Baustelle: inşaat, yol çalışması; Umleitung: geçici yol, güzergâh değişikliği; Stau: trafik sıkışıklığı, kuyruk; hin und zurück: gidiş dönüş; Regionalzug: bölge treni; announcement: anons; future form: gelecek zaman (Futur, werden + Infinitiv); hin / her: buradan oraya / oradan buraya
+- exam partner: partneriniz, as in A1 ("Sınavdaki partneriniz"); eşiniz alone is read as husband / wife

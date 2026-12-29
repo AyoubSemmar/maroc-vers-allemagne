@@ -56,3 +56,5 @@ Give the German term in brackets the first time a lesson uses it: dativo (Dativ)
 9. "um mês sozinho", "Escute a soletração", "a idade do guarda-roupa": word for word. Right: um mês sem dia, Escute alguém soletrando, Quantos anos tem …?
 10. noch ein = mais um; noch = ainda; schon = já; seit = desde / há (with the present).
 | comparative, superlative | comparativo (Komparativ), superlativo (Superlativ) | |
+| Umlaut (ä, ö, ü): the two dots | trema; first time in a lesson: o trema (os dois pontinhos sobre a vogal); "ganha trema", "sem trema" | os dois pontos (= the colon) |
+| German sentence quoted in a reason (A2) | „Am Montag habe ich …“ with German quotation marks | “Am Montag …” |

@@ -69,3 +69,8 @@ Neutral Latin American Spanish. Give the German term in brackets the first time 
 | Jacke, Dusche, Briefmarke | chaqueta, ducha, estampilla | chamarra, regadera, timbre |
 | Miete, Gespräch, Schnupfen, Lust haben | alquiler, charla / conversación, catarro, tener ganas | renta, plática, escurrimiento, se te antoja |
 - Umlaut = la diéresis (first time in a lesson: la diéresis, los dos puntos sobre la vocal); never only "dos puntos" (= Doppelpunkt)
+| Aufzug, Fahrstuhl | ascensor | elevador |
+| hoffen; warten | esperar (tener la esperanza de algo); esperar (a alguien) | |
+| durfte, durfte nicht (past) | me dejaron / me dejaban, no me permitían | pudo, no podía (= konnte) |
+| denn; weil | pues; porque | the two swapped |
+| Kita; Kindergarten | guardería; jardín de niños | |

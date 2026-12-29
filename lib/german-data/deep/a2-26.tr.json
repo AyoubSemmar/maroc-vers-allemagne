@@ -1,0 +1,597 @@
+{
+ "title": "Yolun yarısı: bunları artık biliyorsunuz — Halbzeit: Das kannst du schon",
+ "intro": "A2'nin yarısını geride bıraktınız. Bu derste yeni dil bilgisi yok. İlk yarının tamamı altı istasyonda toplanıyor. Her istasyonda bir tablo ve üç test sorusu bulursunuz. Bir cevap yanlışsa hangi derse dönmeniz gerektiğini de görürsünüz. Sondaki alıştırmalar konuları karıştırır, çünkü gerçek konuşmalar da böyledir.",
+ "goals": [
+  "ne olduğunu doğru geçmiş zaman biçimiyle anlatmak",
+  "yönelme hâlini ve **in**, **an**, **auf**'tan sonra doğru hâli kullanmak",
+  "**weil**, **ob**, **als**, **deshalb** ve ötekilerden sonra fiili doğru yere koymak",
+  "daireniz, resmî bir daire ya da işiniz için telefon etmek ya da mesaj yazmak",
+  "ikinci yarıdan önce neyi tekrar etmeniz gerektiğini görmek"
+ ],
+ "dialogue": {
+  "scene": "Priya, Herr Keller'in dairelerinden birinde oturuyor. Ev soğuk, bu yüzden onu arıyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun. Son derslerden kaç konu bulabiliyorsunuz?",
+  "lines": [
+   "Keller, iyi günler!",
+   "İyi günler, Herr Keller, ben üçüncü kattan Priya Nair. Kaloriferimiz yine bozuldu.",
+   "Ah, çok üzüldüm! Ne zamandan beri çalışmıyor?",
+   "Dünden beri. Eve geldiğimde ev soğumuştu bile.",
+   "Kaloriferi bir kez kapatıp yeniden açtınız mı?",
+   "Evet, üç kez, ama maalesef işe yaramadı.",
+   "O zaman size bir teknisyen göndereyim. Yarın saat dokuz size uyar mı?",
+   "O saatte kurstayım. Öğleden sonra da gelip gelemeyeceğini biliyor musunuz?",
+   "Ona sorarım. Vakti varsa saat üçte gelir. Sizi hemen geri ararım.",
+   "İyi, saat üçte mutlaka evdeyim. Çok teşekkür ederim!"
+  ],
+  "checks": [
+   [
+    "Sorun ne?",
+    "Kalorifer bozuk: „Unsere Heizung ist schon wieder kaputt.“",
+    "Sudan değil, kaloriferden söz ediyor.",
+    "Kimse gürültüden söz etmiyor."
+   ],
+   [
+    "Priya şimdiye kadar ne denedi?",
+    "Bunu üç kez yaptı, ama işe yaramadı.",
+    "Teknisyeni Herr Keller göndermek istiyor.",
+    "Kalorifer hâlâ çalışmıyor."
+   ],
+   [
+    "Saat dokuz neden uymuyor?",
+    "„Da bin ich im Kurs.“",
+    "Herr Keller'in ona önce sorması gerekiyor.",
+    "Herr Keller böyle bir şey söylemiyor. Uygun olmayan Priya."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "1. istasyon: ne oldu?",
+   "text": "Geçmişten söz etmek için iki parça gerekir: 2. konumda **haben ya da sein**, sonda da **ortaç** (Partizip II).\n\n**haben mi, sein mı?** sein, A'dan B'ye gitmek için (fahren, gehen, kommen) ve bir değişim için (aufstehen, einschlafen) kullanılır. sein, bleiben ve passieren fiillerini de öğrenin: onlar da sein alır. Öteki fiillerin neredeyse hepsi haben alır.\n\n**Ortaç:** tablodaki türe bakın. be-, ver-, er-'den sonra ve -ieren ile biten fiillerde ge- yoktur.\n\nsein, haben ve kip fiilleri için normalde kısa geçmiş zaman kullanılır: **war, hatte, konnte, musste, durfte, wollte**. Bunlarda iki nokta yoktur: könnte değil, konnte.\n\nAşağıdaki üç soruda hata mı yaptınız? Şu derslere dönün:\n\n• ortaç: „Was hast du gemacht?“\n• haben ya da sein: „Wohin bist du gefahren?“\n• war, hatte: „Früher war alles anders“\n• konnte, musste: „Ich wollte Arzt werden“",
+   "head": [
+    "fiil",
+    "geçmiş zaman",
+    "tür"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "düzenli: ge…t ya da ge…et",
+     "düzensiz: ezberleyin",
+     "iki parçalı: ge ortada",
+     "ge- yok",
+     "sein ile",
+     "kısa geçmiş zaman biçimi"
+    ]
+   ],
+   "examples": [
+    "Dün geç uyuduk.",
+    "Üç kez aradım, ama kimse yoktu.",
+    "Yemek yapmak istiyorduk, ama patatesimiz yoktu."
+   ],
+   "checks": [
+    [
+     "haben mi, sein mı? Hangi biçim uygun?",
+     "aufwachen bir değişimdir: uyuyordum, sonra uyandım. Bu yüzden sein alır.",
+     "haben, A'dan B'ye hareket ya da değişim olmayan fiiller içindir.",
+     "aufwachen sein alır, hat da ich'e uymaz."
+    ],
+    [
+     "Hangi biçim doğru?",
+     "be- ile başlayan fiillerde ge- yoktur: bezahlt.",
+     "be-'den sonra ge- gelmez.",
+     "hat'tan sonra mastar değil, ortaç gerekir."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "Dün: konnte, iki nokta olmadan.",
+     "könnte kibar biçimdir: Könnten Sie …?",
+     "kann şimdiki zamandır, ama bu dündü."
+    ]
+   ]
+  },
+  {
+   "title": "2. istasyon: wem? Yönelme hâli",
+   "text": "A2'nin ilk yarısında yönelme hâlinin (Dativ) üç görevi vardır.\n\n1. **Şu edatlardan (Präposition) sonra:** aus, bei, mit, nach, seit, von, zu, gegenüber, außer. Örneğin mit **dem** Bus, bei **der** Post, mit mein**en** Kinder**n**.\n2. **Şu fiillerden sonra:** helfen, danken, gefallen, gehören, schmecken, passen, fehlen. gefallen, schmecken ve fehlen'de özne kişi değildir, beğendiğiniz ya da eksik olan şeydir: Die Schuhe gefallen **mir**.\n3. **Kişi için**, bir şey verirken, gönderirken, gösterirken ya da açıklarken: Ich schicke **meiner Mutter** ein Foto.\n\nKişiler şöyledir: ich – **mir**, du – **dir**, er ve es – **ihm**, sie (tek kadın) – **ihr**, wir – **uns**, ihr – **euch**, sie (birçok kişi) – **ihnen**, Sie – **Ihnen**.\n\n**İki nesne:** normalde önce kişi gelir: Ich gebe **ihr** das Buch. Nesne yalnızca es, ihn ya da sie gibi küçük bir kelime mi? O zaman önce o gelir: Ich gebe **es ihr**.\n\nBurada hata mı var? Edatlar için „Mit wem? Von wem?“, fiiller için „Das gefällt mir!“ dersine dönün.",
+   "head": [
+    "ne zaman",
+    "örnek"
+   ],
+   "tableCells": [
+    [
+     "",
+     "",
+     "",
+     "nesne = es, ihn, sie: önce o gelir"
+    ],
+    null
+   ],
+   "examples": [
+    "Oleh komşusuna taşınırken yardım ediyor.",
+    "Buradaki anahtar sizin mi?",
+    "Misafirlerimize şehri gösterdik."
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "mit + yönelme hâli çoğul: meinen, isim de -n alır: Kindern.",
+     "meine yalın hâl ya da belirtme hâlidir. mit'ten sonra yönelme hâli gerekir.",
+     "meiner tek bir kadın ya da bir die kelimesi içindir: mit meiner Tochter."
+    ],
+    [
+     "Arkadaşınız yeni bir elbise giymiş. Hangi cümle doğru?",
+     "stehen bu anlamda (yakışmak) yönelme hâli ister: dir.",
+     "dich belirtme hâlidir (Akkusativ).",
+     "du özne biçimidir, ama burada özne das Kleid."
+    ],
+    [
+     "„Hast du Amina das Foto geschickt?“ Hangi cevap doğru?",
+     "Nesne küçük bir kelime (es), bu yüzden kişiden önce durur: es ihr.",
+     "es, ihr'den önce durmalıdır.",
+     "Amina bir şey alıyor, bu yüzden yönelme hâli gerekir: ihr."
+    ]
+   ]
+  },
+  {
+   "title": "3. istasyon: wo mu, wohin mi?",
+   "text": "**an, auf, hinter, in, neben, über, unter, vor, zwischen**: bu dokuz edat iki hâl alabilir.\n\n• **Wohin?** Bir şey ya da biri yeni bir yere gidiyor → **belirtme hâli**: Ich stelle den Topf auf **den** Herd.\n• **Wo?** Zaten orada ya da yalnızca o yerin içinde hareket ediyor → **yönelme hâli**: Der Topf steht auf **dem** Herd.\n\nFiil çiftleri vardır. Her çiftin ilk fiili ne yaptığınızı söyler. Perfekt'te düzenlidir: gestell**t**, geleg**t**, gesetz**t**, gehäng**t**. İkincisi bir şeyin nerede olduğunu söyler: gest**anden**, gel**egen**, ges**essen**, geh**angen**.\n\nKısa biçimler: in das = **ins**, in dem = **im**, an das = **ans**, an dem = **am**.\n\nYalnızca hareket var mı diye sormayın. Yer yeni mi diye sorun. Ich jogge im Park: koşuyorum, ama parkta kalıyorum.\n\nBurada hata mı var? „Wo steht es? Wohin stellst du es?“ dersine dönün.",
+   "note": "Türkçe burada iki ayrı ek kullanır: “masa**ya** koymak” ve “masa**da** durmak”. Dikkat: “-e / -a” (nereye?) Almancada belirtme hâlidir: auf **den** Tisch. “-de / -da” (nerede?) ise yönelme hâlidir: auf **dem** Tisch.",
+   "head": [
+    "fiiller",
+    "wohin? belirtme hâli",
+    "wo? yönelme hâli"
+   ],
+   "examples": [
+    "Gözlüğümü nereye koydun?",
+    "Havlu kapının arkasında asılı.",
+    "Bisikleti lütfen garajın önüne koy!"
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "Wo? → yönelme hâli: der Schrank → in dem = im Schrank.",
+     "der, die kelimelerinin yönelme hâlidir. Oysa bu der Schrank.",
+     "den belirtme hâlidir, ama fincan zaten orada."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "Wohin? Sofia yeni bir yere gidiyor: das Bett → in das = ins.",
+     "im, wo sorusuna cevap verir.",
+     "Kelime das Bett'tir ve belirtme hâli gerekir."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "Biri lambayla bir şey yapıyor: stellen → gestellt.",
+     "liegen → gelegen bir şeyin nerede yattığını söyler.",
+     "stehen → gestanden bir şeyin nerede durduğunu söyler. Ama burada biri onu oraya koyuyor."
+    ]
+   ]
+  },
+  {
+   "title": "4. istasyon: fiil nereye gider?",
+   "text": "Fiilin yerini baştaki küçük kelime belirler. Üç grup vardır.\n\n**Fiil sonda:** weil (neden), dass (ich glaube, ich hoffe, es ist gut'tan sonra), ob (cümlenin içinde bir evet/hayır sorusu), wenn (koşul, her seferinde), als (geçmişte bir kez) ve dolaylı soruda soru kelimeleri: Ich weiß nicht, **wo** er **ist**.\n\n**Fiil kelimeden hemen sonra:** deshalb (sonuç), trotzdem (beklediğiniz gibi değil), sonst (yoksa), außerdem, dann, danach.\n\n**Değişiklik yok:** und, aber, oder, denn, sondern.\n\nweil, wenn ya da als'lı bölüm **başta** gelirse, ana cümlenin fiili virgülden hemen sonra gelir: Weil ich krank war, **bin ich** zu Hause geblieben.\n\nBurada hata mı var? „Ich glaube, dass …“, „Auf dem Amt“, „Wenn ich krank bin, rufe ich an“ ya da „Sehr geehrte Frau Berger“ dersine dönün.",
+   "head": [
+    "kelimeler",
+    "örnek",
+    "fiilin yeri"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "sonda",
+     "kelimeden hemen sonra",
+     "2. konum, kelime sayılmaz"
+    ]
+   ],
+   "examples": [
+    "Umarım yine iyisindir.",
+    "Evlendiğimizde ikimiz de 26 yaşındaydık.",
+    "Otobüs gitmişti bile, bu yüzden yürüdük."
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "Cümlenin içinde bir evet/hayır sorusu: Hat er morgen Zeit? → ob.",
+     "wenn bir koşuldur. Burada evet ya da hayır öğrenmek istiyorsunuz.",
+     "Ich weiß nicht, ob ister, çünkü henüz bir cevabınız yok."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "Ateşi olan normalde evde kalır, ama o işe gitti.",
+     "Ateş, işe gitmenin nedeni değildir.",
+     "weil'den sonra ist fiili sonda dururdu."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "Bir firmada işe bir kez başlanır: als.",
+     "Geçmişte wenn, tekrar tekrar demektir.",
+     "wann bir zamanı sorar."
+    ]
+   ]
+  },
+  {
+   "title": "5. istasyon: mich, dich, sich",
+   "text": "Bazı fiillerin aynı kişi için küçük bir kelimesi vardır: ich **mich**, du **dich**, er/sie **sich**, wir **uns**, ihr **euch**, sie/Sie **sich**.\n\nZor olan, kelimenin yeridir. Tablo size gereken altı cümleyi gösterir. Arkasındaki kural şudur: bu küçük kelime olabildiğince önde durur, ama 2. konumdaki fiilden önce gelmez. **ich, du ya da er gibi kısa bir özne de ondan önce gelir**.\n\nPerfekt'te bu fiiller **haben** alır: Ich **habe** mich beeilt.\n\nAnlamı değişen fiillere dikkat edin:\n\n• Ich ziehe **um**: başka bir daireye taşınıyorum. (ist umgezogen)\n• Ich ziehe **mich um**: üstümü değiştiriyorum. (hat sich umgezogen)\n\nBazı fiiller ise Almancada mich almaz, örneğin aufstehen, einschlafen ve aufwachen.\n\nBurada hata mı var? „Ich freue mich“ dersine dönün.",
+   "head": [
+    "cümle",
+    "yeri"
+   ],
+   "tableCells": [
+    null,
+    [
+     "fiilden hemen sonra",
+     "ich fiilden sonra geliyorsa, ich'ten sonra",
+     "soruda du'dan sonra",
+     "kip fiilinden sonra",
+     "ricada fiilden sonra",
+     "kişiden sonra"
+    ]
+   ],
+   "examples": [
+    "Hafta sonu nihayet dinleniyor.",
+    "Güzel sohbet ettiniz mi?",
+    "Buyurun, oturun Herr Yilmaz!"
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "treffen 2. konumda, sonra wir, sonra uns.",
+     "wir, uns'tan önce gelir.",
+     "Fiil 2. konumda, morgen'den hemen sonra durmalıdır."
+    ],
+    [
+     "Hangi bölüm uygun?",
+     "du … dich.",
+     "dir yönelme hâlidir. beeilen, dich ister.",
+     "sich; er, sie ve Sie içindir, ama cümlede du var."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "weil, habe'yi sona gönderir, mich de ich'ten sonra durur.",
+     "weil'den sonra habe fiili en son kelime olmalıdır.",
+     "mich, dich, sich'li fiiller haben alır."
+    ]
+   ]
+  },
+  {
+   "title": "6. istasyon: ev, resmî daire, iş",
+   "text": "Dil bilgisi, ancak onunla bir günün işlerini halledebiliyorsanız işe yarar. İşte gerçek durumlar için altı cümle. Onları bakmadan söyleyebiliyor musunuz? Sağ tarafı kapatın ve deneyin.\n\nHer telefon ya da mesaj için aynı dört adım gerekir:\n\n1. **Kimsiniz?** Adınız ve daireniz ya da müşteri numaranız.\n2. **Sorun ne?** Bir cümle: Die Heizung funktioniert nicht.\n3. **Ne istiyorsunuz?** Können Sie …? ile bir soru.\n4. **Ne zaman?** Bir saat önerin ve sonunda saati tekrarlayın.\n\nDuyurularda sık sık bir ortaçla birlikte **wird** ya da **werden** okursunuz: Der Aufzug **wird** am Montag **repariert**. Bunu yalnızca anlamanız yeter: biri bunu yapıyor, kim olduğu önemli değil.\n\nBurada hata mı var? „Eine Wohnung finden“, „Auf dem Amt“ ya da „Wenn ich krank bin, rufe ich an“ dersine dönün.",
+   "head": [
+    "durum",
+    "cümle"
+   ],
+   "tableCells": [
+    [
+     "ev: imzalamadan önce",
+     "ev: bir şey bozuk",
+     "resmî daire: randevu",
+     "resmî daire: anlamadınız",
+     "iş: hastasınız",
+     "iş: başka bir vardiya gerekiyor"
+    ],
+    null
+   ],
+   "examples": [
+    "Zemin katta solda oturuyorum.",
+    "Bodrum gelecek hafta yenileniyor.",
+    "Affedersiniz, isim neydi?"
+   ],
+   "checks": [
+    [
+     "Dinleyin. Kadın ne istiyor?",
+     "die Besichtigung = bir daireyi görmek için yapılan ziyaret.",
+     "kündigen bir sözleşmeyi bitirir, ama orada henüz bir dairesi yok.",
+     "Anahtardan söz etmiyor."
+    ],
+    [
+     "Bu duyuru ne demek?",
+     "werden … geputzt: biri bunu yapıyor, burada bir firma.",
+     "Sizin bir şey yapmak zorunda olduğunuz yazmıyor.",
+     "Burada bir şey yasak değil."
+    ],
+    [
+     "Resmî dairedesiniz ve formdaki bir kelimeyi anlamıyorsunuz. Ne sorarsınız?",
+     "Anlamını öğrenmek istiyorsunuz: was … bedeutet.",
+     "Burada bir saat soruyorsunuz.",
+     "Burada kâğıttaki bir yeri soruyorsunuz."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Bir daire arıyorsunuz ve bu ilanı buluyorsunuz. Okuyun ve soruları cevaplayın.",
+   "checks": [
+    [
+     "Her ay toplam ne kadar ödersiniz?",
+     "Kaltmiete 720 + Nebenkosten 190 = 910 euro, yani Warmmiete.",
+     "Bu yalnızca yan giderler olmadan kiradır.",
+     "Bu depozitodur. Onu yalnızca bir kez, başta ödersiniz."
+    ],
+    [
+     "Bu daire kime uymaz?",
+     "„Keine Haustiere“: evcil hayvan yok.",
+     "İlanda arabadan söz edilmiyor.",
+     "İlan verenler yalnızca kimin taşınacağını bilmek istiyor."
+    ],
+    [
+     "Daireyi görmeden önce ne yapmak zorundasınız?",
+     "„nur mit Termin“",
+     "Daireyi görmeden ve sözleşmeyi imzalamadan depozito ödemeyin.",
+     "Sözleşmeyi daireyi gördükten sonra imzalarsınız."
+    ]
+   ]
+  },
+  {
+   "task": "Bu duyuru Priya'nın oturduğu binada asılı. Aşağıdaki cümleleri okuyun ve karar verin.",
+   "checks": [
+    [
+     "Doğru mu, yanlış mı?",
+     "wird … renoviert: bunu kiracılar değil, ustalar yapıyor.",
+     "„Die Handwerker arbeiten täglich“ cümlesine bakın: işi onlar yapıyor."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "„Bitte stellen Sie … nichts auf die Treppe, auch keine Schuhe.“",
+     "Duyuruda şöyle yazıyor: auch keine Schuhe."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "„Er kann Ihnen auch sagen, wann die Handwerker in Ihrem Stock sind.“",
+     "Bunu her kat için biliyor. Onunla ilgili cümleyi bir daha okuyun."
+    ]
+   ]
+  },
+  {
+   "task": "Tatilden önceki son derste Frau Berger bir bilmece getiriyor. Çözebilir misiniz?",
+   "checks": [
+    [
+     "Kişinin bugünkü mesleği ne?",
+     "Bütün gün oturuyor, hep yolda ve insanlara mobilya götürüyor.",
+     "Gençken aşçılık yapıyordu.",
+     "Mobilya getiriyor. Onları tamir etmiyor ya da yapmıyor."
+    ],
+    [
+     "Komşular neden bazen kızıyor?",
+     "„… weil mein Wagen vor ihrer Garage steht.“",
+     "Metinde gürültüden söz edilmiyor.",
+     "O gelince insanlar seviniyor."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "A'dan B'ye: sein.",
+  "helfen yönelme hâli ister: meiner Freundin.",
+  "Wohin? Kitap yeni bir yere gidiyor: belirtme hâli.",
+  "Virgülden sonra önce ana cümlenin fiili, sonra ich gelir.",
+  "Evet ya da hayır ile cevap verebilirsiniz, yani ob.",
+  "uns, haben'den sonra durur, ortaç en sondadır.",
+  "gestern 1. konumdadır, bu yüzden hemen sonra fiil gelir."
+ ],
+ "cloze": {
+  "task": "Diego işteki ilk gününü yazıyor. Her boşluk başka bir istasyondan. Doğru kelimeyi seçin.",
+  "why": [
+   "aufstehen sein alır: ich bin aufgestanden.",
+   "wollte fiili sonda duruyor, yani weil.",
+   "Geçmişte bir kez: als.",
+   "zeigen: kişi yönelme hâlinde durur.",
+   "Dündü ve bu onun işiydi: musste.",
+   "Wohin? der Boden → auf den Boden.",
+   "sich ärgern: er … sich."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun: bu soruları kendinizle ilgili cevaplayın. Her seferinde iki üç cümle söyleyin. Sonra örnek cevaba bakın.",
+  "startsText": [
+   "Cumartesi evimi temizledim. Pazar günü göle gittik.",
+   "Almanca öğreniyorum, çünkü meslek eğitimi yapmak istiyorum.",
+   "Stresli olunca yürüyüşe çıkıyorum. Ondan sonra yine iyi oluyorum.",
+   "Çocukken müzisyen olmak istiyordum, ama iyi şarkı söyleyemiyordum.",
+   "Kanepe pencerenin yanında duruyor, televizyon da duvarda asılı."
+  ],
+  "task": "Şimdi ev sahibiniz Herr Keller'e 35 ila 45 kelimelik bir mesaj. Dairenizde bir şey çalışmıyor.",
+  "points": [
+   "Sorun ne ve ne zamandan beri var?",
+   "Şimdiye kadar ne yaptınız?",
+   "Herr Keller ne yapmalı?",
+   "Ne zaman evdesiniz?"
+  ],
+  "check": [
+   "Dört maddenin her biri için bir şey yazdım.",
+   "Hitap ve kapanış resmî, Sie kullandım.",
+   "haben ya da sein: her geçmiş zaman biçimini kontrol ettim.",
+   "wenn ve weil'den sonra fiil sonda.",
+   "in, an, auf, mit ve seit'ten sonra hâli kontrol ettim."
+  ]
+ },
+ "words": [
+  [
+   "kez, defa",
+   "Bu artık üçüncü kez!"
+  ],
+  [
+   "yine, yeniden",
+   "Yine iyiyim."
+  ],
+  [
+   "kendim, kendin … (yardım almadan)",
+   "Pastayı kendim yaptım."
+  ],
+  [
+   "geri aramak",
+   "Sizi daha sonra geri arayabilir miyim?"
+  ],
+  [
+   "bilgi yarışması, test",
+   "Testimizde on soru var."
+  ],
+  [
+   "bilmece, bulmaca",
+   "Bilmecenin cevabını biliyorum."
+  ],
+  [
+   "tahmin etmek",
+   "Tahmin et bakalım, kim buradaydı!"
+  ],
+  [
+   "devre arası; bir maçın yarısı",
+   "Devre arasında herkes büfeye gidiyor."
+  ],
+  [
+   "tekrar",
+   "Bugün tekrar yapıyoruz."
+  ],
+  [
+   "ilerleme",
+   "Frau Berger bende bir ilerleme görüyor."
+  ]
+ ],
+ "practice": [
+  [
+   "Bütün yan giderlerle kira ne kadar? Dinleyin ve seçin.",
+   "warm = yan giderlerle birlikte: achthundertzwanzig."
+  ],
+  [
+   "Adam sonunda ne yaptı? Dinleyin ve seçin.",
+   "niemand war da, deshalb da sonucu getirir: e-posta."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "kommen sein alır, weil'den sonra da habe en son kelimedir."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "schenken haben alır, kişi de yönelme hâlinde durur: ihrem Sohn."
+  ],
+  [
+   "Eşinize bir not yazıyorsunuz. Hangi cümle doğru?",
+   "dir: yönelme hâlinde kişi. wohin? → auf den Tisch."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Virgülden sonra ruhe fiili, sonra ich, sonra mich gelir."
+  ],
+  [
+   "İki bölümü eşleştirin.",
+   "deshalb hemen fiil ister, aber hiçbir şeyi değiştirmez, ob ve als fiili sona gönderir."
+  ],
+  [
+   "İki bölümü eşleştirin.",
+   "Wohin? → in den, ins. Wo? → im."
+  ],
+  [
+   "Artikeli doğru biçimde yazın.",
+   "nach + yönelme hâli: die Arbeit → der Arbeit."
+  ],
+  [
+   "Fiili Perfekt'te yazın.",
+   "helfen → geholfen. Kişi, yani unserer Nachbarin, yönelme hâlindedir."
+  ],
+  [
+   "Fiili Perfekt'te yazın.",
+   "gehen → ist gegangen."
+  ],
+  [
+   "Fiili geçmiş zamanda yazın.",
+   "Geçmiş zamanda: ich musste, iki nokta olmadan."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "bei + yönelme hâli: seine → seiner."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "gefallen + yönelme hâli: uns."
+  ],
+  [
+   "sich kelimesini doğru biçimde yazın.",
+   "du … dich. du'dan hemen sonra durur."
+  ],
+  [
+   "ob mu, dass mı, wenn mi? Doğru kelimeyi yazın.",
+   "Cümlenin içinde bir evet/hayır sorusu: ob."
+  ],
+  [
+   "Fiili Perfekt'te yazın.",
+   "Wo? Zaten oradaydı: gehangen. gehängt ise biri onu astığında kullanılır."
+  ],
+  [
+   "Mesajı dinleyin. Çarşamba günü ne oluyor?",
+   "wird kontrolliert: biri onu kontrol ediyor. kontrollieren ve prüfen burada aynı anlama gelir."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "schon wieder = yine, hem de buna sevinmiyorsunuz."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "selbst = başkasından yardım almadan, kendiniz."
+  ],
+  [
+   "Bu cümlede iki hata var. Doğrusunu yazın.",
+   "fahren burada sein alır, der Bus da → mit dem Bus."
+  ],
+  [
+   "Sıralamada iki hata var. Cümlenin doğrusunu yazın.",
+   "war, weil'li bölümün sonuna gider, habe de virgülden hemen sonra gelir."
+  ],
+  [
+   "Bu cümlede iki hata var. Doğrusunu yazın.",
+   "danken + yönelme hâli: dir. weil'den sonra hast fiili en sondadır."
+  ],
+  [
+   "Bu cümlede iki hata var. Doğrusunu yazın.",
+   "Fiil gestern'den hemen sonra gelir, streiten de düzensizdir: gestritten."
+  ],
+  [
+   "Nesne için de kişi için de küçük kelimeler kullanın.",
+   "das Buch → es, meinem Bruder → ihm. Önce nesne gelir: es ihm."
+  ],
+  [
+   "İki cümleyi trotzdem ile bağlayın.",
+   "trotzdem 1. konumda, bu yüzden hemen sonra sind gelir."
+  ],
+  [
+   "Dolaylı bir soruyla (indirekte Frage) daha kibar sorun.",
+   "wann kalır, kommt sona gider."
+  ],
+  [
+   "Cümleyi dün için yazın.",
+   "muss → musste, mich de ich'ten sonra durur."
+  ],
+  [
+   "Patronunuzu arıyorsunuz. Hangi cümle doğru?",
+   "sich krankmelden: ich … mich. weil'den sonra habe en sondadır."
+  ],
+  [
+   "Belediyedesiniz. Hangi soru doğru?",
+   "sagen + yönelme hâli: mir. Dolaylı soruda muss fiili en sondadır."
+  ],
+  [
+   "Bir bilmece. Dinleyin ve tahmin edin.",
+   "İçi soğuk, süt, tereyağı ve peynir var: buzdolabı."
+  ],
+  [
+   "Kelimeleri sıraya koyun. ich ile başlayın: Umarım hediyeyi beğenirsin.",
+   "dass, sonda da gefällt. dir, hediyeyi beğenen kişidir."
+  ],
+  [
+   "Kelimeleri sıraya koyun. wenn ile başlayın: Acele edersem zamanında varırım.",
+   "beeile ilk bölümde en sonda, komme de virgülden hemen sonra."
+  ],
+  [
+   "Kelimeleri sıraya koyun. wir ile başlayın: Halıyı oturma odasına serdik.",
+   "haben 2. konumda, gelegt sonda. Wohin? → ins Wohnzimmer."
+  ],
+  [
+   "Almanca söyleyin: Köln'e geldiğimde henüz Almanca bilmiyordum.",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Daireyi beğenmene seviniyorum.",
+   ""
+  ]
+ ]
+}

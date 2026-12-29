@@ -1,0 +1,707 @@
+{
+ "title": "Hasta olursam ararım: iş hayatı — Wenn ich krank bin, rufe ich an: Arbeitsalltag",
+ "intro": "İş hayatında sık sık “olursa” ve “olunca” dersiniz: hasta olursanız, bir makine bozulursa, vardiya bitince. Bu derste bu cümleler için **wenn** kelimesini, geçmişte bir kez olan şeyler için de **als** kelimesini öğreniyorsunuz. Ayrıca iş yerinde gereken dili öğreniyorsunuz: vardiyalar, değişmek, fazla mesai, izin, hasta olunca patronu aramak ve maaş bordrosundaki kelimeler.",
+ "goals": [
+  "**wenn** ile belli bir durumda ne yaptığınızı söylemek",
+  "**als** ile geçmişte bir kez olan bir şeyi anlatmak",
+  "**wann**, **wenn** ve **wen** kelimelerini birbirinden ayırmak",
+  "vardiya değişmek, izin istemek ve hasta olduğunuzu bildirmek",
+  "güvenlik kurallarını ve bir maaş bordrosunu anlamak"
+ ],
+ "dialogue": {
+  "scene": "Oleh şoför. Saat sabah altı, kendini hasta hissediyor. Patronu Frau Sommer'i arıyor. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun.",
+  "lines": [
+   "Sommer, günaydın!",
+   "Günaydın, Frau Sommer, ben Oleh Koval. Maalesef hasta olduğumu bildirmem gerekiyor.",
+   "Ah, geçmiş olsun. Ne kadar süre evde kalacaksınız?",
+   "Bunu henüz bilmiyorum. Bugün kalktığımda ateşim vardı. Dokuzda doktora gidiyorum.",
+   "İyi. Doktordan çıkınca beni lütfen bir daha arayın.",
+   "Ararım. Hastalık raporu gerekiyor mu?",
+   "Yalnızca bugün ve yarın hastaysanız, hayır. Dördüncü günden itibaren gerekiyor.",
+   "Tamam. Peki bugün öğleden sonraki vardiyam?",
+   "Vardiya planını değiştiririm. Belki Marek sizinle değişebilir.",
+   "Teşekkürler! O zaman iyileşirsem cumartesi onun yerine çalışırım.",
+   "Ona sonra bakarız. Geçmiş olsun, Herr Koval!"
+  ],
+  "checks": [
+   [
+    "Oleh patronunu ne zaman bir daha arayacak?",
+    "„Wenn Sie beim Arzt waren, rufen Sie mich bitte noch einmal an.“",
+    "Dördüncü günden itibaren patronuna rapor gerekiyor.",
+    "Cumartesi belki Marek'in yerine çalışacak."
+   ],
+   [
+    "Oleh bugün ve yarın hasta. Patronuna hastalık raporu gerekiyor mu?",
+    "Rapor ancak dördüncü günden itibaren gerekiyor.",
+    "İki gün için gerekmiyor.",
+    "Şöyle diyor: ab dem vierten Tag."
+   ],
+   [
+    "Oleh'in vardiyasını belki kim alacak?",
+    "„Vielleicht kann Marek mit Ihnen tauschen.“",
+    "O planı değiştiriyor, ama araba kullanmıyor.",
+    "Frau Sommer'in bir fikri var: Marek."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "wenn: bu durumda ya da her seferinde",
+   "text": "**wenn** bir durumu, o zaman olan başka bir şeye bağlar. İki kullanımı vardır ve ikisi aynı görünür:\n\n• **koşul:** belki olur, belki olmaz. Ich rufe den Chef an, **wenn** ich krank bin.\n• **her seferinde:** tekrar tekrar olur. Er ist müde, **wenn** er Nachtschicht hat (gece vardiyası). Bu kullanımda **immer** ekleyebilirsiniz: Er ist immer müde, wenn …\n\nİkinci bölümün nasıl kurulduğunu biliyorsunuz, çünkü weil ile aynıdır: virgül, **wenn**, kişi, geri kalanı ve **en sonda fiil**.\n\nİki parçalı bir fiil orada tek kelimedir: wenn der Kurs **anfängt**. Kip fiili varsa o en sona gelir: wenn ich lange arbeiten **muss**.",
+   "note": "Türkçede bunun için iki ek vardır: “hasta **olursam**” (koşul) ve “hasta **olunca**” (zaman). Almanca ikisi için de **wenn** kullanır.",
+   "head": [
+    "ana cümle",
+    "virgül + wenn",
+    "kişi ve geri kalanı",
+    "sonda fiil"
+   ],
+   "examples": [
+    "Güneş açınca bisikletle gidiyorum.",
+    "Makineyi açarken dikkat et!",
+    "Yardıma ihtiyacın olursa lütfen bana haber ver.",
+    "Gece vardiyası olunca hep yorgun oluyor."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "wenn, sonra ich Fieber, habe de en son kelimedir.",
+     "wenn'den sonra fiil 2. konuma değil, sona gider.",
+     "wenn'den sonra kişi gelir, fiil en sondadır."
+    ],
+    [
+     "Hangi bölüm uygun?",
+     "Sonda iki fiil: önce einkaufen, sonra kip fiili muss.",
+     "muss en son kelime olmalıdır.",
+     "ich zaten var, muss da en son kelime olmalıdır."
+    ]
+   ]
+  },
+  {
+   "title": "Önce wenn cümlesi",
+   "text": "Cümleyi ters çevirebilirsiniz. Çoğu zaman durum başta gelir, çünkü insanların önce onu bilmesi gerekir.\n\nO zaman wenn cümlesinin tamamı uzun cümlenin 1. konumudur. Bu yüzden **ana cümlenin fiili virgülden hemen sonra gelir**:\n\nWenn ich krank **bin**, **rufe** ich den Chef an.\n\nİki fiil yan yana durur, aralarında yalnızca virgül ya da **dann** vardır. **dann** olabilir, ama gerekli değildir. Sıralamada hiçbir şeyi değiştirmez: Wenn ich krank bin, dann **rufe** ich den Chef an.\n\nBir ricayla da olur. Ricanın fiili de virgülden hemen sonra gelir: Wenn Sie einen Unfall sehen, **rufen Sie** 112 an! Böyle cümleleri iş yerinde çok sık duyar ve okursunuz.",
+   "head": [
+    "wenn cümlesi",
+    "dann (olabilir)",
+    "ana cümlenin fiili",
+    "geri kalanı"
+   ],
+   "examples": [
+    "Yağmur yağarsa trenle gideriz.",
+    "Birçok iş arkadaşı hasta olunca fazla mesai yapıyoruz.",
+    "Vaktin varsa lütfen bana kısaca yardım et.",
+    "Yangın çıkarsa asansöre binmeyin!"
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "Virgülden sonra fiil helfe, sonra ich gelir.",
+     "Burada ich fiilden önce duruyor. Fiil virgülden hemen sonra gelmelidir.",
+     "ich, helfe'den hemen sonra durmalıdır."
+    ],
+    [
+     "Bir Kita'da (gündüz bakımevi) çalışıyorsunuz. Hangi bölüm uygun?",
+     "Virgülden sonra bir rica: rufen Sie …, an ise sona gider.",
+     "Fiil virgülden hemen sonra gelmelidir.",
+     "anrufen iki parçalıdır: rufen … an."
+    ]
+   ]
+  },
+  {
+   "title": "als: geçmişte bir kez",
+   "text": "Bir hikâye anlatırken çoğu zaman o sırada ne olduğunu söylersiniz. **Geçmişte bir kez** olan şey için Almanca wenn değil, **als** kullanır.\n\nBir kez, kısa bir an olabilir: **Als** ich in Köln angekommen bin, hat es geregnet. Hayatınızın uzun bir dönemi de olabilir: **Als** ich ein Kind war, … Yalnızca bir kez çocuk oldunuz.\n\nSıralama wenn ile aynıdır. als cümlesinin fiili sona gider. Bu bölüm başta gelirse, ana cümlenin fiili virgülden hemen sonra gelir.\n\nwar, hatte, konnte ya da Perfekt kullanabilirsiniz. Perfekt'te haben ya da sein en son kelimedir: Als ich hier angefangen **habe**, …\n\nBu als yalnızca geriye bakar. Bugün ya da yarın için wenn gerekir.",
+   "note": "Türkçede bu als, “-diğinde” ya da “-ken” ekidir: “geldiğimde”, “çocukken”. Ama dikkat: aynı ekler tekrarlanan şeyler için de kullanılır. Almancada sorun: yalnızca bir kez miydi? O zaman als.",
+   "head": [
+    "geçmişte bir kez",
+    "nasıldı ya da ne oldu"
+   ],
+   "tableCells": [
+    [
+     "(Burada işe başladığımda)",
+     "(18 yaşındayken)",
+     "(Patron geldiğinde)",
+     "(Kızım küçükken)"
+    ],
+    [
+     "(az Almanca biliyordum.)",
+     "(müzisyen olmak istiyordum.)",
+     "(biz çoktan bitirmiştik.)",
+     "(yalnızca öğleden önce çalıştım.)"
+    ]
+   ],
+   "examples": [
+    "Firmaya vardığımızda kimse yoktu.",
+    "Sözleşmeyi imzaladığımda çok heyecanlıydım.",
+    "Almanya'ya geldiğinde kaç yaşındaydın?"
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "Hayatınızda yalnızca bir kez 25 yaşında olursunuz, bu da geçmişte.",
+     "Geçmişte wenn, her seferinde demektir. Yalnızca bir kez 25 yaşında olursunuz.",
+     "wann zamanı soran bir soru kelimesidir."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "habe ilk bölümün en son kelimesidir, war da virgülden hemen sonra gelir.",
+     "habe, als cümlesinin sonuna gitmelidir.",
+     "Virgülden sonra önce war fiili gelmelidir."
+    ]
+   ]
+  },
+  {
+   "title": "als mı, wenn mi? Sorun: kaç kez?",
+   "text": "Şimdi iki kelimeyi yan yana koyun. Kendinize iki soru sorun:\n\n1. **Geçmişte mi?** Hayır → **wenn**.\n2. **Evet ise: kaç kez?** Bir kez → **als**. Tekrar tekrar → **wenn**.\n\nTekrarlanan geçmiş için çoğu zaman **immer wenn** denir. O zaman yalnızca bir kez olmadığı bellidir.\n\nYani kelime anlamı değiştirir. **Als** ich in Berlin war, … tek bir ziyareti anlatır. **Wenn** ich in Berlin war, … bütün ziyaretlerimi anlatır.\n\nals kelimesinin başka görevleri de vardır. Birini biliyorsunuz: Ich arbeite **als** Koch. Orada ein olmadan bir mesleğin önünde durur ve zamanla ilgisi yoktur. Yakında, bir şeyleri karşılaştırırken bir görevini daha göreceksiniz.",
+   "head": [
+    "zaman",
+    "kelime",
+    "örnek"
+   ],
+   "tableCells": [
+    [
+     "geçmiş, bir kez",
+     "geçmiş, tekrar tekrar",
+     "bugün, her zaman",
+     "gelecek"
+    ],
+    null,
+    null
+   ],
+   "examples": [
+    "Eskiden stresli olduğum zamanlar kötü uyurdum.",
+    "Garson olarak çalıştığım dönemde çok Almanca öğrendim.",
+    "Yaz gelince denize gideceğiz."
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "immer kelimesi gösteriyor: tekrar tekrar, yani wenn, geçmişte de.",
+     "als yalnızca bir kez olan şey içindir. immer, birçok kez olduğunu gösterir.",
+     "wann bir soru kelimesidir."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "Ehliyet bir kez alınır.",
+     "wenn her seferinde demek olurdu, ama bu bir kez oldu.",
+     "immer wenn, tekrar tekrar olan şeyler içindir."
+    ],
+    [
+     "Bu cümle size ne söylüyor?",
+     "wenn + geçmiş zaman = orada olduğu her seferde.",
+     "Tek bir ziyaret için als duyardınız.",
+     "Oradaydı ve erkek kardeşini ziyaret etti."
+    ]
+   ]
+  },
+  {
+   "title": "Dinleyin: wann, wenn, wen",
+   "text": "Bu üç kelime birbirine benzer, sesleri de yakındır, ama görevleri farklıdır.\n\n**wann** zamanı sorar. Ağzınız iyice açıktır: **a**. Hem soruda hem dolaylı soruda kullanılır: Ich weiß nicht, **wann** die Schicht beginnt.\n\n**wenn** bir soru kelimesi değildir. Kısa bir **e** vardır ve cümlenin iki bölümünü birbirine bağlar.\n\n**wen** belirtme hâlindeki (Akkusativ) bir kişiyi sorar: **Wen** soll ich anrufen? – Den Chef. **e** uzundur, biraz Tee'deki e gibi.\n\nTipik bir hata, wann yerine wenn yazmaktır. Hızlı bir test: um acht ya da am Montag gibi bir zamanla cevap verebiliyor musunuz? O zaman kelime **wann**'dır.",
+   "head": [
+    "kelime",
+    "görevi",
+    "örnek"
+   ],
+   "tableCells": [
+    null,
+    [
+     "zamanı sorar",
+     "iki bölümü bağlar",
+     "bir kişiyi sorar"
+    ],
+    null
+   ],
+   "examples": [
+    "İşten ne zaman çıkıyorsun?",
+    "Bir sorunun olunca kime sorarsın?",
+    "Projenin ne zaman başladığını biliyor musun?"
+   ],
+   "checks": [
+    [
+     "Dinleyin. Hangi cümleyi duyuyorsunuz?",
+     "Uzun bir e duyuyorsunuz: wen. Bir kişiyi sorar.",
+     "wann'da a vardır.",
+     "wenn'de kısa bir e vardır, fiil de sonda dururdu."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "Bir zamanla cevap verebilirsiniz: um neun. Yani wann.",
+     "wenn bir soru kelimesi değildir. Burada zamanı soruyorsunuz.",
+     "als, geçmişte bir kez olan bir şeyi anlatır."
+    ]
+   ]
+  },
+  {
+   "title": "Vardiya, fazla mesai ve izin",
+   "text": "Hastanelerde, dükkânlarda, restoranlarda ve fabrikalarda birçok kişi vardiyalı çalışır. **die Frühschicht** sabah erken, **die Spätschicht** öğleden sonra, **die Nachtschicht** akşam başlar. Hastanede çoğu zaman **Frühdienst, Spätdienst, Nachtdienst** duyarsınız.\n\n**der Dienstplan** kimin ne zaman çalıştığını gösterir. Bir gün size uymuyorsa bir iş arkadaşınıza sorun: **tauschen**, siz onun vardiyasını alırsınız, o da sizinkini alır demektir. Patrona da söyleyin, çünkü planı onun değiştirmesi gerekir.\n\n**die Überstunden**, sözleşmenizde yazandan fazla çalıştığınız saatlerdir. Onları not edin. Çoğu zaman karşılığında para ya da boş zaman alırsınız.\n\n**İzin:** erken sorun ve uçak bileti almadan önce onay bekleyin. Haftada beş gün çalışıyorsanız, yasaya göre tam bir yılda en az 20 gün ücretli izniniz vardır. Birçok sözleşme daha fazlasını verir.",
+   "head": [
+    "ne yapmak istiyorsunuz?",
+    "cümle"
+   ],
+   "tableCells": [
+    [
+     "hangi vardiyada olduğunuzu söylemek",
+     "hangi gün izinli olduğunuzu söylemek",
+     "vardiya değişmek",
+     "fazla mesaiden söz etmek",
+     "yıllık izin istemek"
+    ],
+    null
+   ],
+   "examples": [
+    "Pazartesi günü iş arkadaşımla vardiya değişiyorum.",
+    "Sizde izinleri kim planlıyor?",
+    "Cuma günü saat ikide işten çıkıyoruz."
+   ],
+   "checks": [
+    [
+     "Cumartesi vardiyanız var, ama kız kardeşiniz evleniyor. İş arkadaşınıza ne sorarsınız?",
+     "tauschen: o sizin vardiyanızı alır, siz de onunkini.",
+     "Feierabend iş gününün bitişidir.",
+     "O zaman daha da çok çalışırdınız."
+    ],
+    [
+     "Dinleyin. Kadın işten ne zaman çıkıyor?",
+     "Feierabend işin bitişidir: zweiundzwanzig Uhr.",
+     "Saat 14'te başlıyor.",
+     "zwanzig değil, zweiundzwanzig duyuyorsunuz."
+    ]
+   ]
+  },
+  {
+   "title": "Hasta olduğunuzu bildirmek",
+   "text": "Almanya'da bunu firmanıza **hemen**, işiniz başlamadan önce bildirmek zorundasınız. Çoğu kişi telefon eder. Bazı firmalar mesajı da kabul eder. Bunu patronunuzdan ya da sözleşmenizden öğrenirsiniz.\n\nNe dersiniz? Adınızı, hasta olduğunuzu ve biliyorsanız **ne kadar süreceğini**. Hangi hastalığınız olduğunu söylemek zorunda değilsiniz.\n\n**Hastalık raporu** (die Krankmeldung): yasaya göre üç günden uzun süre hastaysanız, yani **dördüncü günden itibaren** gerekir. Dördüncü gün iş günü değilse, bir sonraki iş günü geçerlidir. Bir firma raporu daha erken isteyebilir, bu yüzden sözleşmenize bakın. Hükümet, raporun ilk günden istendiği daha sıkı bir kural planlıyor (2026 sonunda henüz yasa değil). Bu yüzden şimdi neyin geçerli olduğunu firmanıza sorun.\n\nYasal sağlık sigortanız varsa işe kâğıt götürmezsiniz. Muayenehane raporu elektronik olarak sigortaya gönderir, firma da onu oradan alır. Firmanızı yine de kendiniz aramak zorundasınız.\n\nFiil **sich krankmelden**'dir: Ich melde **mich** krank. Ich habe **mich** krankgemeldet.",
+   "head": [
+    "adım",
+    "ne yaparsınız",
+    "cümle"
+   ],
+   "tableCells": [
+    null,
+    [
+     "adınızı söylersiniz",
+     "hasta olduğunuzu söylersiniz",
+     "ne kadar süreceğini söylersiniz",
+     "raporu sorarsınız",
+     "ne zaman yeniden arayacağınızı söylersiniz"
+    ],
+    null
+   ],
+   "examples": [
+    "Hastayım, bugün maalesef çalışamıyorum.",
+    "Doktor cumaya kadar yatakta kalmamı söylüyor.",
+    "Hasta olduğunuzu bildirdiniz mi?"
+   ],
+   "checks": [
+    [
+     "Ateşle uyanıyorsunuz. Firmayı ne zaman ararsınız?",
+     "Firma bunu işiniz başlamadan önce bilmelidir.",
+     "Bu çok geç. Ekibin bunu vardiyadan önce bilmesi gerekir.",
+     "Dördüncü gün rapor içindir. Aramayı hemen yaparsınız."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "sich krankmelden: ich … mich.",
+     "mich kelimesi eksik.",
+     "mir yönelme hâlidir (Dativ). sich krankmelden, mich ister."
+    ]
+   ]
+  },
+  {
+   "title": "İş sözleşmesi ve maaş bordrosu",
+   "text": "**Der Arbeitsvertrag** ne zaman başladığınızı, kaç saat çalıştığınızı, ne kadar aldığınızı ve kaç gün izniniz olduğunu söyler. İmzalamadan önce evde okuyun ve anlamadığınız bir şey varsa sorun.\n\n**der Lohn** ve **das Gehalt**, ikisi de işinizin karşılığı olan para demektir. Saat başına ödeme alıyorsanız çoğu zaman Lohn, her ay aynı miktarı alıyorsanız Gehalt denir.\n\nHer ay bir maaş bordrosu alırsınız. İki kelime önemlidir:\n\n• **brutto** kazandığınız paranın tamamıdır.\n• **netto** hesabınıza gelen paradır.\n\nArada firma **die Steuer**'i ve sigortalardan size düşen payı keser: sağlık, bakım, emeklilik ve işsizlik. Miktarlar her kişide farklıdır. Bu yüzden biri size bir maaş söylerse sorun: Ist das brutto oder netto?",
+   "head": [
+    "kelime",
+    "örnek",
+    "nedir?"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "kazandığınız paranın tamamı",
+     "devlete gider",
+     "sağlık, bakım, emeklilik, işsizlik",
+     "hesabınıza gelir"
+    ]
+   ],
+   "examples": [
+    "Saat başına ne kadar kazanıyorum?",
+    "İş sözleşmesinde haftada 38 saat yazıyor.",
+    "Maaş ayın son iş günü geliyor."
+   ],
+   "checks": [
+    [
+     "Bunu bir ilanda okuyorsunuz. Ne demek?",
+     "2.600 euro brüttür. Bundan daha vergi ve sigortalar kesilir.",
+     "Bu netto olurdu.",
+     "Brütten nete doğru sayı küçülür."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "pro Stunde = her saat için.",
+     "für burada artikel ister. Kısa biçimi pro Stunde'dir.",
+     "von, bir saatin ücretiyle kullanılmaz."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Oleh patronundan bu e-postayı alıyor. Okuyun ve soruları cevaplayın.",
+   "checks": [
+    [
+     "Oleh ve Marek vardiya değişmek istiyor. Ne yapmak zorundalar?",
+     "„… brauche ich von Ihnen und von dem Kollegen eine Nachricht.“",
+     "Frau Sommer mesaj istiyor, hem de ikisinden.",
+     "Plan orada asılı, ama onu Frau Sommer değiştiriyor."
+    ],
+    [
+     "6 Mayıs'ta farklı olan ne?",
+     "O gün resmî tatil: „An diesem Tag liefern wir nicht.“",
+     "Bu, 8 Mayıs'taki vardiya.",
+     "E-postada 6 Mayıs için fazla mesaiden söz edilmiyor."
+    ],
+    [
+     "8 Mayıs'ta çalışırsanız ne alırsınız?",
+     "„Für diese Schicht bekommen Sie einen Tag frei.“",
+     "E-posta para değil, bir gün izin sunuyor.",
+     "Kafeteryada yalnızca plan asılı."
+    ]
+   ]
+  },
+  {
+   "task": "Bu levha Oleh'in firmasında asılı. Aşağıdaki cümleleri okuyun ve karar verin.",
+   "checks": [
+    [
+     "Doğru mu, yanlış mı?",
+     "2. kural: „Machen Sie die Maschine aus, wenn Sie sie putzen.“",
+     "2. kurala bakın: önce kapatın, sonra temizleyin."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "3. kural: teknisyeni ararsınız. Tamir etmek yasak.",
+     "3. kuralda „Reparieren ist verboten!“ yazıyor."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "4. kural: yemek ve içmek yalnızca kafeteryada.",
+     "4. kuraldaki nur kelimesine bakın: yalnızca kafeteryada."
+    ]
+   ]
+  },
+  {
+   "task": "Bu, Marek'in maaş bordrosu (die Lohnabrechnung). Sayılara bakın.",
+   "checks": [
+    [
+     "Marek 31 Mart'ta ne kadar para alıyor?",
+     "netto hesaba gelen paradır.",
+     "Bu, fazla mesaisiz ücret, vergiden önce.",
+     "Bu brüt. Bundan daha vergi ve sigortalar kesilir."
+    ],
+    [
+     "Bir saat fazla mesai için brüt ne kadar alıyor?",
+     "5 saat için 80 euro: 80 : 5 = 16.",
+     "80 euro beş saatin hepsi içindir.",
+     "5, saatlerin sayısıdır."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "wenn cümlesi 1. konumdur, bu yüzden ana cümlenin fiili virgülden hemen sonra gelir.",
+  "wenn'den sonra fiil sona gider.",
+  "Geçmişte bir kez: als.",
+  "Geçmişte tekrar tekrar: wenn.",
+  "Bir zamanı soruyorsunuz, bu yüzden soru kelimesi wann gerekir.",
+  "als + meslek, ein almaz: als Fahrer, als Köchin.",
+  "Fiil sich krankmelden'dir, bu yüzden mich olmalıdır."
+ ],
+ "cloze": {
+  "task": "Oleh patronuna telefonla ulaşamıyor, bu yüzden ona yazıyor. Her boşluk için doğru kelimeyi seçin.",
+  "why": [
+   "sich krankmelden: ich … mich.",
+   "Dün akşam, geçmişte bir kez: als.",
+   "Ateşi olduğu her seferde geçerli: wenn. als yalnızca geçmiş içindir.",
+   "wenn cümlesinden sonra ana cümlenin fiili virgülden hemen sonra gelir.",
+   "können + mastar. Vardiyayı bir kişiyle değişirsiniz (tauschen), ama planı değiştirirsiniz (ändern).",
+   "Marek, Oleh'in yerine çalışabilir, yani vardiyayı alır."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun: bu cümleleri kendinizle ilgili tamamlayın. Sonra örnek cevaba bakın.",
+  "startsText": [
+   "Hasta olunca yatakta kalırım ve çok çay içerim.",
+   "Almanya'ya geldiğimde Almanca bilmiyordum.",
+   "Çocukken ne zaman hasta olsam büyükannem çay yapardı.",
+   "İşten çıkınca alışverişe gidiyorum ve yemek yapıyorum.",
+   "9 Ağustos'tan 20 Ağustos'a kadar izin almak istiyorum. Olur mu?"
+  ],
+  "task": "Şimdi patronunuza bir mesaj (25 ila 40 kelime). Cumartesi vardiyanız var, ama o gün çalışamıyorsunuz.",
+  "points": [
+   "Hangi vardiyanız var ve neden çalışamıyorsunuz?",
+   "Öneriniz ne? Sizinle kim değişebilir?",
+   "Bu kişi için ne yaparsınız? wenn kullanın."
+  ],
+  "check": [
+   "Üç maddenin her biri için bir şey yazdım.",
+   "Sie, bir selamlama, bir kapanış ve adım var.",
+   "wenn ve weil'den sonra fiil sonda.",
+   "wenn cümlesi başta ise ana cümlenin fiili virgülden hemen sonra geliyor."
+  ]
+ },
+ "words": [
+  [
+   "-se; -ince, her -diğinde",
+   "Vaktin olunca beni ara."
+  ],
+  [
+   "-diğinde, -ken (geçmişte bir kez)",
+   "Ben küçükken bir köpeğimiz vardı."
+  ],
+  [
+   "işletme, iş yeri",
+   "İşletmemizde 60 kişi çalışıyor."
+  ],
+  [
+   "çalışan, eleman",
+   "Firma üç eleman arıyor."
+  ],
+  [
+   "maaşlı çalışan",
+   "Bürodaki çalışanlar saat 17'ye kadar çalışıyor."
+  ],
+  [
+   "ekip, takım",
+   "Ekibimiz küçük ama iyi."
+  ],
+  [
+   "iş günü (çalıştığınız saatler)",
+   "İş günüm sekiz saat."
+  ],
+  [
+   "iş günü (pazar ve resmî tatil dışındaki gün)",
+   "Mektup üç iş günü sonra geliyor."
+  ],
+  [
+   "vardiya",
+   "Vardiyam altıda başlıyor."
+  ],
+  [
+   "vardiya planı",
+   "Vardiya planında adım yazıyor."
+  ],
+  [
+   "fazla mesai (bir saat)",
+   "Geçen hafta çok fazla mesaim vardı."
+  ],
+  [
+   "paydos, iş çıkışı",
+   "Saat 17'de işten çıkıyorum."
+  ],
+  [
+   "değişmek (bir şeyi biriyle)",
+   "Jonas vardiyayı Amina ile değişiyor."
+  ],
+  [
+   "değiştirmek",
+   "Patron planı çok sık değiştiriyor."
+  ],
+  [
+   "hasta olduğunu bildirmek (iş yerine)",
+   "Amina bugün hasta olduğunu bildirdi."
+  ],
+  [
+   "iş sözleşmesi",
+   "İş sözleşmesini dün imzaladım."
+  ],
+  [
+   "ücret",
+   "Ücretimizi ne zaman alıyoruz?"
+  ],
+  [
+   "maaş",
+   "Maaş çok yüksek değil."
+  ],
+  [
+   "brüt",
+   "Brüt 3.000 euro kazanıyor."
+  ],
+  [
+   "net",
+   "Bu net ne kadar ediyor?"
+  ],
+  [
+   "vergi",
+   "Vergi ne kadar?"
+  ],
+  [
+   "başına, -de (haftada, saatte)",
+   "Haftada 30 saat çalışıyorum."
+  ],
+  [
+   "proje",
+   "Proje üç ay sürüyor."
+  ],
+  [
+   "ürün",
+   "Ürün 20 euro."
+  ],
+  [
+   "üretmek",
+   "İşletme mobilya üretiyor."
+  ],
+  [
+   "teslim etmek, getirmek",
+   "Dolabı pazartesi teslim ediyoruz."
+  ],
+  [
+   "düzenlemek, organize etmek",
+   "İş yerindeki kutlamayı kim düzenliyor?"
+  ],
+  [
+   "planlamak",
+   "Gelecek haftanın işini planlıyoruz."
+  ],
+  [
+   "dikkat etmek",
+   "Dikkat et, araba geliyor!"
+  ],
+  [
+   "tehlikeli",
+   "Bu makine tehlikeli."
+  ],
+  [
+   "devam etmek",
+   "Moladan sonra devam ediyoruz."
+  ],
+  [
+   "kafeterya",
+   "On ikide kafeteryada yemek yiyoruz."
+  ]
+ ],
+ "practice": [
+  [
+   "Dinleyin. İlk kelime hangisi?",
+   "Uzun bir e: wen. Bir kişiyi sorar."
+  ],
+  [
+   "Kişi kaç kez Hamburg'daydı? Dinleyin ve seçin.",
+   "Immer wenn + geçmiş zaman: tekrar tekrar."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "wenn'den sonra fiil sona gider: hast."
+  ],
+  [
+   "Bir iş arkadaşınızla konuşuyorsunuz. Hangi cümle doğru?",
+   "bist ilk bölümde en sondadır, rica da virgülden hemen sonra mach ile başlar."
+  ],
+  [
+   "İki bölümü eşleştirin.",
+   "ich, du ve Sie'ye, bir de zamana bakın: als geçmiş zaman ister."
+  ],
+  [
+   "Kelime hangi soruya cevap verir?",
+   "der Dienstplan kimin ne zaman çalıştığını gösterir, der Lohn paradır, die Cafeteria yemek içindir, der Feierabend iş gününün bitişidir."
+  ],
+  [
+   "als mı, wenn mi, wann mı? Doğru kelimeyi yazın.",
+   "Geçmişte bir kez: als."
+  ],
+  [
+   "als mı, wenn mi, wann mı? Doğru kelimeyi yazın.",
+   "Geçmişte, ama tekrar tekrar (immer): wenn."
+  ],
+  [
+   "als mı, wenn mi, wann mı? Doğru kelimeyi yazın.",
+   "Cevap bir zamandır, yani soru kelimesi wann."
+  ],
+  [
+   "als mı, wenn mi, wann mı? Doğru kelimeyi yazın.",
+   "nächste Woche gelecektedir: wenn."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "wenn cümlesinin sonunda iki parça tek kelimedir: ankommst."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "Ana cümlenin fiili virgülden hemen sonra gelir: man muss."
+  ],
+  [
+   "Tek cümle kurun. wenn ile başlayın.",
+   "habe ilk bölümün sonuna gider, helfe virgülden hemen sonra gelir."
+  ],
+  [
+   "Tek cümle kurun. als ile başlayın. da artık gerekmez.",
+   "war ilk bölümün sonuna gider, bin virgülden hemen sonra gelir."
+  ],
+  [
+   "Cümleyi ters çevirin. ruf ile başlayın.",
+   "Şimdi rica başta. hast, wenn cümlesinin sonunda kalır."
+  ],
+  [
+   "Kelimeleri sıraya koyun. wenn ile başlayın: Patron gelince başlarız.",
+   "kommt ilk bölümde en sonda, sonra fangen wir … an."
+  ],
+  [
+   "Kelimeleri sıraya koyun. als ile başlayın: Vardığımda kimse yoktu.",
+   "bin ilk bölümde en sonda, war da virgülden hemen sonra."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "tauschen: sen benim vardiyamı alırsın, ben de seninkini."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "möchte'den sonra fiil sonda tek kelimedir: krankmelden."
+  ],
+  [
+   "Oleh'in vardiyası salı günü ne zaman başlıyor? Telefonundaki mesajı dinleyin.",
+   "halb sechs altıya yarım saat kala demektir: 5:30. nicht um sieben eski saati gösterir."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "als + meslek, ein ya da eine olmadan."
+  ],
+  [
+   "Maaş bordrosundaki hangi kelime eksik?",
+   "brutto paranın tamamıdır, netto elinize geçendir."
+  ],
+  [
+   "Bir iş arkadaşınız bir kamyonun arkasından yürüyor, kamyon da hareket etmeye başlıyor. Ne diye bağırırsınız?",
+   "aufpassen: bak, tehlikeli."
+  ],
+  [
+   "Telefonda Almanca söyleyin: Günaydın, hastayım ve bugün gelemiyorum.",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Sabah vardiyam olunca saat dörtte kalkıyorum.",
+   ""
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "kommen Perfekt'te sein alır: wir sind gekommen. als'tan sonra sonda durur."
+  ],
+  [
+   "mein kelimesini doğru biçimde yazın.",
+   "mit + yönelme hâli: die Kollegin → meiner Kollegin."
+  ],
+  [
+   "sich kelimesini doğru biçimde yazın.",
+   "wir … uns."
+  ],
+  [
+   "Dolaylı bir soruyla daha kibar sorun.",
+   "wann kalır, beginnt sona gider."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "glauben'den sonra dass gelir, fiil de sona gider."
+  ],
+  [
+   "Kelimeleri sıraya koyun. ich ile başlayın: Çalışamadım, çünkü ateşim vardı.",
+   "konnte … arbeiten, sonra weil, sonda da hatte."
+  ]
+ ]
+}
