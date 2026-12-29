@@ -1,0 +1,717 @@
+{
+ "title": "Ev bulmak — Eine Wohnung finden",
+ "intro": "Ev aramak zaman ister ve aynı ilana birçok kişi yazar. Kısaltmaları okuyabiliyor, Kaltmiete ile Warmmiete'nin ne demek olduğunu biliyor ve kısa, eksiksiz bir mesaj yazabiliyorsanız işiniz kolaylaşır. Bu derste bütün yolu izleyeceksiniz: ilan, telefon görüşmesi, evi gezme, sözleşme, sonra da tamir işleri ve apartman kuralları. Ayrıca „Die Heizung wird repariert“ gibi duyuruları anlamayı öğreneceksiniz.",
+ "goals": [
+  "2 ZKB, KM, NK, EBK gibi kısaltmaları olan ev ilanlarını okumak",
+  "kirayı, depozitoyu ve evi ne zaman gezebileceğinizi sormak",
+  "ev sahibine dört maddeli kısa bir mesaj yazmak",
+  "bir arızayı bildirmek: **Die Heizung funktioniert nicht**",
+  "binadaki duyuruları ve apartman kurallarını anlamak"
+ ],
+ "dialogue": {
+  "scene": "Luca bir ilan okudu ve ev sahibi Herr Keller'i arıyor. Önce dinleyin ve soruları cevaplayın. Sonra görüşmeyi okuyun ve bütün sayıları yazın.",
+  "lines": [
+   "Keller, iyi günler.",
+   "İyi günler, Herr Keller. Ben Luca Marino. İlanınızı okudum. Ev hâlâ boş mu?",
+   "Evet. Kaç kişi için arıyorsunuz?",
+   "Yalnızca kendim için. Bir restoranda meslek öğrencisiyim.",
+   "Tamam. Ev küçük, 38 metrekare, ama modern.",
+   "Bu bana uygun. Kira ne kadar?",
+   "Yan giderler hariç kira 430 euro, yan giderler 110 euro.",
+   "Yani hepsi birlikte 540 euro. Peki depozito?",
+   "İki aylık kira, yan giderler hariç. Yani 860 euro.",
+   "Tamam. Evi ne zaman gezebilirim?",
+   "Perşembe günü saat beş buçuk size uyar mı?",
+   "Evet, çok iyi. Çok teşekkürler, perşembe günü görüşürüz!"
+  ],
+  "checks": [
+   [
+    "Luca her ay ne kadar ödüyor?",
+    "430 + 110: „Also 540 Euro warm.“",
+    "Bu yalnızca Kaltmiete. Üstüne Nebenkosten ekleniyor.",
+    "Bu depozito. Onu bir kez ödüyor."
+   ],
+   [
+    "Evde kim oturacak?",
+    "„Nur für mich.“",
+    "Yalnızca kendisi için aradığını söylüyor.",
+    "Herr Keller ev sahibi."
+   ],
+   [
+    "Luca evi ne zaman gezebilir?",
+    "halb sechs = 17.30 Uhr.",
+    "halb sechs, saat altıdan yarım saat öncedir.",
+    "halb sechs, saat altıdan yarım saat öncedir, beşten değil."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "2 ZKB, EG, EBK: ilanların dili",
+   "text": "Ev ilanları kısadır ve kısaltmalarla doludur. Tablo en sık göreceklerinizi gösterir.\n\n**2 ZKB** iki oda **artı** mutfak ve banyo demektir. Almanya'da yalnızca oturma ve yatak odaları sayılır: bir „Zweizimmerwohnung“ bir oturma odası ve bir yatak odasından oluşur.\n\n**Einbauküche**, mutfağın dolapları ve cihazlarıyla hazır olduğu anlamına gelir. EBK yoksa mutfak boş olabilir, o zaman ocağı ve dolapları kendiniz getirmeniz gerekir.\n\nKatlar: **Erdgeschoss** sokak düzeyindedir. **1. OG** ya da **erster Stock** bir kat yukarıdadır. der Stock için başka bir kelime **das Stockwerk**'tir.\n\n**ab sofort**, hemen taşınabileceğiniz anlamına gelir. **ab 1.7.** ise 1 Temmuz'dan itibaren demektir. **bis 31. Mai gültig** de okuyabilirsiniz: teklif o güne kadar geçerlidir.",
+   "head": [
+    "ilanda",
+    "kelime",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "iki oda, mutfak, banyo",
+     "zemin kat",
+     "üçüncü kat",
+     "metrekare olarak büyüklük",
+     "yan giderler hariç / dahil kira",
+     "yan giderler",
+     "ankastre mutfak",
+     "depozito",
+     "hemen taşınabilirsiniz"
+    ]
+   ],
+   "examples": [
+    "Evin iki odası, bir mutfağı ve bir banyosu var.",
+    "Ev üçüncü katta ve bir balkonu var.",
+    "Evimiz zemin katta.",
+    "Teklif 31 Mayıs'a kadar geçerli."
+   ],
+   "checks": [
+    [
+     "İlanda ne yazıyor?",
+     "2. OG ikinci kattır.",
+     "1 ZKB: bir oda, mutfak, banyo. 2 sayısı kata aittir.",
+     "ab 1.9.: 1 Eylül'den itibaren."
+    ],
+    [
+     "İlanda ne yazıyor?",
+     "EBK = Einbauküche: mutfak hazır, dolapları var.",
+     "Mutfak sayılmaz. Üç oda var.",
+     "EG zemin kattır."
+    ]
+   ],
+   "note": "Türkiye'de oturma odası ayrı sayılır: 1+1. Almanya'da aynı eve 2 Zimmer denir. Katlar ise Türkçedeki gibi sayılır: Erdgeschoss zemin kat, 1. OG birinci kattır."
+  },
+  {
+   "title": "Kaltmiete, Warmmiete, depozito",
+   "text": "**Kaltmiete** yalnızca evin parasıdır. **Nebenkosten** yan giderlerdir, örneğin su, çöp ve merdiven temizliği, birçok binada ısınma da buna girer. İkisi birlikte **Warmmiete**'dir. Her ay ödediğiniz para budur.\n\nEvet demeden önce nelerin dahil olduğunu sorun. **Strom** (elektrik) ve interneti genellikle kendiniz ödersiniz. Bazı evlerde **Gas** da ayrıdır.\n\n**Kaution** (depozito), siz orada otururken ev sahibinde kalan paradır. Yasaya göre en çok **üç** Kaltmiete olabilir ve onu üç eşit parçada ödeyebilirsiniz: ilkini kira başlarken, öteki ikisini sonraki iki kirayla birlikte. Evden çıkarken her şey yolundaysa parayı geri alırsınız.\n\nBütün tutarlar için tek bir soru yeter: **Wie hoch ist …?** Nebenkosten ile **Wie hoch sind …?** olur.",
+   "head": [
+    "kelime",
+    "örnek",
+    "ne zaman?"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "her ay",
+     "her ay",
+     "her ay: 600 + 150",
+     "bir kez: burada iki Kaltmiete"
+    ]
+   ],
+   "examples": [
+    "Yan giderler ne kadar?",
+    "Yan giderler dahil kira ayda 750 euro.",
+    "Elektrik ve internet, yan giderler dahil kiraya girmiyor.",
+    "Isınma yan giderlerin içinde mi?"
+   ],
+   "checks": [
+    [
+     "KM 500 €, NK 120 €. Her ay ne kadar ödersiniz?",
+     "500 + 120: Warmmiete.",
+     "Bu yalnızca Kaltmiete.",
+     "Nebenkosten eklenir. Çıkarılmaz."
+    ],
+    [
+     "Kaltmiete 400 euro. Yasa hangi depozitoya izin verir?",
+     "En çok üç Kaltmiete: 3 × 400.",
+     "Bu, üç Kaltmiete'den fazla.",
+     "Bu dört Kaltmiete eder. Çok fazla."
+    ]
+   ]
+  },
+  {
+   "title": "İlk mesaj: dört madde",
+   "text": "Ev sahipleri çok mesaj alır. İyi bir mesaj kısa, kibar ve eksiksizdir. Dört madde önemlidir:\n\n1. Siz **kimsiniz**?\n2. Orada **kaç kişi** oturacak?\n3. Ne **iş** yapıyorsunuz?\n4. Evi **ne zaman** gezebilirsiniz?\n\nYalnızca ana cümleler (Hauptsätze) kullanın, her cümlede tek bir düşünce olsun. **Sehr geehrte Frau …** ya da **Sehr geehrter Herr …** ile başlayın, **Mit freundlichen Grüßen** ile bitirin. Sie, Ihnen ve Ihre'yi büyük harfle yazın.\n\nTelefonda önce adınızı söyleyin. Sonra sorun: Ist die Wohnung noch frei?\n\nİlk mesajda pasaportunuzun kopyasını ya da banka bilgilerinizi göndermeyin. Gelir belgesi gibi belgeler ev sahibine ancak daha sonra, evi gerçekten istediğinizde gerekir.",
+   "head": [
+    "madde",
+    "cümle"
+   ],
+   "examples": [
+    "İyi günler, ilanınızı okudum.",
+    "Üç kişiyiz ve evcil hayvanımız yok.",
+    "İki yıldır Köln'de bir firmada çalışıyorum.",
+    "Beni saat 17'den sonra arayabilirsiniz."
+   ],
+   "checks": [
+    [
+     "Bu mesajda dört maddeden biri eksik. Hangisi?",
+     "Evi ne zaman gezebileceğini sormuyor.",
+     "„Wir sind drei Personen.“",
+     "„Mein Mann arbeitet als Fahrer.“"
+    ],
+    [
+     "Bir ev sahibini arıyorsunuz. Önce ne dersiniz?",
+     "Önce adınız, sonra en önemli soru.",
+     "du demek ve emir vermek burada kibar değil.",
+     "Bu soru çok daha sonra, sözleşmeden sonra gelir."
+    ]
+   ]
+  },
+  {
+   "title": "Evi gezerken: ev ve çevre hakkında sorular",
+   "text": "**Besichtigung** sırasında evi gezer, her şeye bakar ve sorular sorarsınız. Çok soru sormak normaldir. Pencereleri açın, suyu açın, bodruma bakın.\n\nTablo size tipik soruları ve cevapları gösterir.\n\nÇevre için şu kelimelere ihtiyacınız var:\n\n• **in der Nähe**: uzak değil, yakında. Bir isimle: in der Nähe **von der** Schule, in der Nähe **vom** Park (von + yönelme hâli).\n• **nebenan**: yan dairede ya da yan evde.\n• **außerhalb**: şehrin içinde değil, dışında. außerhalb **von** Köln.\n\nKatlarla im kullanırsınız: **im** Erdgeschoss, **im** ersten Stock, **im** dritten Stock.\n\nSiz taşınmadan önce boyayı ve tamiri kimin yapacağını da sorun. Ev sahibi bir şeye söz verirse bu sözleşmede yazmalıdır.",
+   "head": [
+    "soru",
+    "cevap"
+   ],
+   "tableCells": [
+    [
+     "(Eve bir bodrum da dahil mi?)",
+     "(Burası sakin mi?)",
+     "(Evi kim yeniliyor?)",
+     "(Ne zaman taşınabilirim?)"
+    ],
+    [
+     "(Evet, bir de garajda bir yer.)",
+     "(Evet, yalnızca sabahları biraz gürültülü.)",
+     "(Onu taşınmadan önce biz yapıyoruz.)",
+     "(1 Mart'tan itibaren.)"
+    ]
+   ],
+   "examples": [
+    "Yakında bir süpermarket var mı?",
+    "Yan dairede iki çocuklu bir aile oturuyor.",
+    "Ev hesaplı, ama şehrin dışında.",
+    "Banyoyu ne zaman yenilediniz?"
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "in der Nähe von + yönelme hâli: von dem = vom.",
+     "in der Nähe, zu ile değil, von ile kullanılır.",
+     "von eksik."
+    ],
+    [
+     "Bu cümle ne demek?",
+     "nebenan = yan dairede ya da yan evde.",
+     "nebenan çok yakındır.",
+     "O zaman bir kat aşağıda otururdu."
+    ]
+   ]
+  },
+  {
+   "title": "Sözleşme, depozito, anahtarlar",
+   "text": "Güvenli sıra tabloda yazıyor: önce okuyun, sonra imzalayın, sonra ödeyin, sonra anahtarları alın.\n\n**Evi görmeden ve sözleşmeyi imzalamadan asla depozito ödemeyin.** Bazı ilanlar sahtedir. Kira çok düşüktür, “ev sahibi” yurt dışındadır ve siz ödeyince anahtarı göndereceğine söz verir. Para göndermeyin ve artık cevap yazmayın.\n\n**Mietvertrag**, **Mieter** (kiracı, yani siz) ile **Vermieter** (ev sahibi) arasındaki sözleşmedir. Onu eve götürün ve rahatça okuyun. Anlamazsanız birinden yardım isteyin.\n\nAnahtarları alırken evi birlikte gezin. Her hasarı yazın ve fotoğraf çekin. O zaman sonradan kimse bunu sizin yaptığınızı söyleyemez.\n\nEvden çıkmak için **kündigen** gerekir: imzalı bir mektupla, e-posta yetmez. Kiracı için süre normalde üç aydır. Mektup, bir ayın en geç üçüncü iş gününde ev sahibinin elinde olmalıdır, o zaman o ay da sayılır.",
+   "head": [
+    "adım",
+    "ne?",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "kira sözleşmesini dikkatle okumak",
+     "sözleşmeyi imzalamak",
+     "depozitoyu havale etmek",
+     "anahtarları almak",
+     "bütün hasarların fotoğrafını çekmek"
+    ]
+   ],
+   "examples": [
+    "Sözleşmeyi evde rahatça okumak istiyorum.",
+    "Anahtarlar için bir randevu kararlaştırabilir miyiz?",
+    "Bütün hasarların fotoğrafını çektik.",
+    "O (erkek), evinin sözleşmesini martta feshetti."
+   ],
+   "checks": [
+    [
+     "Evi görmediniz. Bu mesajı alıyorsunuz. Ne yaparsınız?",
+     "Evi gezmediniz, sözleşme yok: para da yok.",
+     "Paranız büyük olasılıkla giderdi. Önce evi görün ve sözleşmeyi imzalayın.",
+     "Tanımadığınız birine belge göndermeyin."
+    ],
+    [
+     "Hangi fiil uygun?",
+     "kündigen sözleşmeyi bitirir.",
+     "einziehen yeni ev içindir. eine Wohnung'u nesne olarak alamaz.",
+     "Yalnızca makineler ya da nesneler için funktionieren denir."
+    ]
+   ]
+  },
+  {
+   "title": "Bir şey bozuldu: arızayı bildirmek",
+   "text": "Kışın kalorifer soğuk mu? Hemen **Hausmeister**'e (apartman görevlisi) ya da ev sahibine haber verin. Telefon etmek hızlıdır, ama fotoğraf ve tarihle bir mesaj da yazın.\n\nÜç şey söyleyin ve yardım isteyin:\n\n1. Sorun **ne**? Die Heizung funktioniert nicht.\n2. **Nerede?** Im Schlafzimmer, dritter Stock.\n3. **Ne zamandan beri?** Seit gestern Abend.\n4. Können Sie bitte einen Handwerker schicken?\n\n**funktioniert nicht**, **geht nicht** ve **ist kaputt** hemen hemen aynı anlama gelir. Su, elektrik ve gaz için **Es kommt kein Wasser**, **Es gibt keinen Strom** denir.\n\nGaz kokusu mu var? Bu acil bir durumdur. Pencereleri açın, ateş yakmayın, hiçbir elektrik düğmesine ya da zile dokunmayın. Binadan çıkın ve ancak dışarıdan telefon edin: 112 ya da gaz şirketinin acil numarası.",
+   "head": [
+    "sorun",
+    "rica"
+   ],
+   "tableCells": [
+    [
+     "(Kalorifer bozuk.)",
+     "(Sıcak su akmıyor.)",
+     "(Bodrumda elektrik yok.)",
+     "(Pencere kapanmıyor.)"
+    ],
+    [
+     "(Lütfen bugün gelebilir misiniz?)",
+     "(Lütfen bir teknisyen gönderin.)",
+     "(Bunu kontrol edebilir misiniz, lütfen?)",
+     "(Usta ne zaman gelebilir?)"
+    ]
+   ],
+   "examples": [
+    "Pazartesiden beri banyodaki kalorifer çalışmıyor.",
+    "Bir teknisyen gönderebilir misiniz, lütfen?",
+    "Apartman görevlisi lambayı tamir etti bile.",
+    "Size ne zaman uyar? Ben saat 16'dan sonra evdeyim."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "Fiil 2. konumda, nicht ise sonda.",
+     "kein bir isim ister. Fiili olumsuz yapmak için nicht kullanılır.",
+     "Fiil 2. konumda durmalıdır."
+    ],
+    [
+     "Apartman görevlisi soruyor: „Seit wann?“ Ne cevap verirsiniz?",
+     "Sorun pazartesi günü başladı ve hâlâ sürüyor.",
+     "bis ne zamana kadar olduğunu söyler.",
+     "Bu gelecekte."
+    ]
+   ]
+  },
+  {
+   "title": "Die Heizung wird repariert: duyuruları okumak",
+   "text": "Apartman girişinde şöyle duyurular görürsünüz: **Die Heizung wird am Montag repariert.**\n\nBu cümle işi **kimin** yaptığını söylemez. Bu, burada önemli değildir. Önemli olan **ne yapıldığı** ve **ne zaman** yapıldığıdır. Pazartesi günü biri gelecek ve kaloriferi tamir edecek.\n\nBu biçimi (Passiv, edilgen) iki parçasından tanırsınız:\n\n• 2. konumda **wird** (tek nesne) ya da **werden** (birden çok nesne)\n• sonda **repariert, geputzt, kontrolliert** gibi bir biçim. Onu haben ile kurulan geçmiş zamandan biliyorsunuz.\n\nKarşılaştırın: Der Techniker **repariert** die Heizung. Şimdi işi kimin yaptığını biliyorsunuz.\n\nBunu werden + meslek ile karıştırmayın: Luca **wird** Koch. Orada ikinci fiil yoktur.\n\nŞimdilik bu biçimi yalnızca **anlamanız** yeter. Yazarken öteki türlü söyleyin: Ein Techniker repariert die Heizung.",
+   "head": [
+    "duyuru",
+    "ne oluyor"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Pazartesi günü biri kaloriferi tamir ediyor.",
+     "Her hafta biri merdivenleri temizliyor.",
+     "Biri pencereleri temizliyor.",
+     "Biri bodrumdaki lambayı tamir ediyor."
+    ]
+   ],
+   "examples": [
+    "Salı günü binadaki su kontrol ediliyor.",
+    "Çöpler cuma günü alınıyor.",
+    "Yazın bütün balkonlar yenileniyor.",
+    "Burada çöpler ayrılır."
+   ],
+   "checks": [
+    [
+     "Duyuru ne demek?",
+     "Asansör kontrol ediliyor. Duyuru bunu kimin yaptığını söylemiyor.",
+     "Asansör bir şey yapmıyor. Asansörle bir şey yapılıyor.",
+     "Duyuru bunu sizden istemiyor."
+    ],
+    [
+     "Duyuru ne demek?",
+     "Gelecek hafta biri onu yenileyecek.",
+     "wird … renoviert: iş bitmemiş. Gelecek hafta yapılacak.",
+     "Duyuru bunu kimin yaptığını söylemiyor ve kiracılardan bir şey istemiyor."
+    ]
+   ],
+   "note": "Türkçede bunun için fiile bir ek gelir: tamir ediyor → tamir **ediliyor**, temizliyor → temizle**niyor**. Almancada iki kelime gerekir: wird … repariert."
+  },
+  {
+   "title": "Apartman kuralları: sessizlik saatleri ve çöp",
+   "text": "**Hausordnung** (apartman kuralları) çoğu zaman giriş kapısının yanında asılıdır. Şu kelimeler size yardım eder:\n\n• **ist erlaubt**: buna izin var\n• **ist verboten**: bu yasak\n• sonda, kişi olmadan bir fiil: Fahrräder in den Keller **stellen**. Bu, herkesten rica edilir.\n\n**Sessizlik saatleri** genellikle 22'den 6'ya, bazı binalarda 7'ye kadardır. Pazar günleri ve resmî tatillerde bütün gün sessiz olunmalıdır. Bu sürede yüksek sesle müzik dinlenmez ve matkap kullanılmaz. Bir komşu çok mu gürültü yapıyor? Önce onunla dostça konuşun.\n\n**Çöp** ayrılır. Çoğu şehirde kâğıt, yemek ve bitki artıkları (Bio), ambalaj ve geri kalan çöp için ayrı çöp konteynerleri vardır. Renkler her yerde aynı değildir, bu yüzden komşularınıza sorun. Cam şişeler ve kavanozlar çoğunlukla sokaktaki büyük konteynerlere atılır.",
+   "head": [
+    "kural",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    [
+     "22 ile 6 arasında gürültü yok",
+     "balkonda mangal yok",
+     "kedi ve köpek besleyebilirsiniz",
+     "lütfen bisikletinizi bodruma koyun",
+     "kâğıdı, yemek artıklarını ve ötekileri ayrı çöplere atın"
+    ]
+   ],
+   "examples": [
+    "Lütfen kâğıdı, yemek artıklarını ve camı ayırın.",
+    "Saat 22'den sonra komşuları rahatsız etmek yasak.",
+    "Evde evcil hayvana izin var mı?",
+    "Çöp konteynerleri binanın arkasında duruyor."
+   ],
+   "checks": [
+    [
+     "Bu kural ne demek?",
+     "ist verboten = man darf nicht.",
+     "nicht müssen yalnızca gerekli olmadığı anlamına gelir.",
+     "Tam tersi demektir."
+    ],
+    [
+     "Sessizlik saatleri 22'den 6'ya kadar. Hangisi sorun olur?",
+     "Saat 22'yi geçmiş ve ses yüksek.",
+     "Kitap okumak kimseyi rahatsız etmez.",
+     "Bu öğleden önce, sessizlik saatlerinin dışında."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Bu, Goethe sınavında okumanın 4. bölümüne benziyor: insanlar bir şey arıyor, siz ilanı seçiyorsunuz. Bir kişi için hiçbir ilan uygun değil.",
+   "checks": [
+    [
+     "Bir çocuğu ve bir arabası olan bir aile ev arıyor. Hangi ilan uygun?",
+     "Üç oda, bir garaj ve hemen yanda bir anaokulu.",
+     "Garaj yok, ayrıca yalnızca iki odası var.",
+     "Yalnızca iki odası var, araba için de bir yer yok."
+    ],
+    [
+     "Herr Lang 80 yaşında. Bir köpeği var ve merdiven çıkamıyor. İki odaya ihtiyacı var. Hangi ilan uygun?",
+     "Zemin kat, iki oda, „Hunde erlaubt“.",
+     "Asansörsüz üçüncü kat: çok fazla merdiven.",
+     "Yalnızca bir odası var, evcil hayvan da yasak."
+    ],
+    [
+     "Luca ayda toplam 500 euro ödeyebiliyor. Mutfak için mobilyası yok. Hangi ilan uygun?",
+     "WM 480 € toplam fiyattır, EBK ise hazır mutfaktır.",
+     "520 + 130 = 650 euro. Bu çok fazla.",
+     "640 + 140 = 780 euro. Bu çok fazla."
+    ],
+    [
+     "İki arkadaşın şehir merkezinde üç odaya ihtiyacı var. Hangi ilan uygun?",
+     "Hiçbir evde ikisi birden yok: üç oda ve merkez.",
+     "Merkezde, ama yalnızca iki odası var.",
+     "Üç odası var, ama şehrin dışında."
+    ]
+   ]
+  },
+  {
+   "task": "Bu duyuru asansörün yanında asılı. Bina yönetiminin duyuruları DTZ sınavında çıkar. Okuyun ve soruları cevaplayın. (die Hausverwaltung = binayı yöneten büro)",
+   "checks": [
+    [
+     "Kiracılar pazartesi günü ne yapmalı?",
+     "Teknisyen 8 ile 12 arasında her daireye geliyor.",
+     "Kaloriferi teknisyen kontrol ediyor. Kiracılar yalnızca kapıyı açıyor.",
+     "Bu çarşamba günü için, asansör tamir edilirken."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "„Der Aufzug wird repariert. Bitte benutzen Sie die Treppe.“",
+     "O gün asansör tamir ediliyor."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Garaj yenileniyor, bu yüzden arabalar sokakta durmalı.",
+     "Cuma gününe bakın: „Bitte parken Sie an diesem Tag auf der Straße.“"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "suchen doğrudan belirtme hâli ister, für olmadan.",
+  "İnsanlar ziyaret edilir (besuchen). Ev gezilir (besichtigen).",
+  "in + dem = im. Artikel atılamaz.",
+  "Fiil 2. konumda kalır.",
+  "Wo? Yönelme hâli: in der Nähe.",
+  "der Termin denir, vereinbaren da belirtme hâli ister: einen.",
+  "Yeni bir yere gidiyorsunuz: Wohin? + belirtme hâli."
+ ],
+ "cloze": {
+  "task": "Amina bir ev sahibine (kadın) yazıyor. Her boşluk için doğru kelimeyi seçin.",
+  "why": [
+   "İnternette bir Anzeige (ilan) okunur.",
+   "noch frei = henüz kimse tutmamış.",
+   "zwei → çoğul: die Personen.",
+   "Nerede çalışıyor? In einem Krankenhaus.",
+   "Bir tutar Wie hoch …? ile sorulur.",
+   "Ev gezilir: besichtigen. vereinbaren, Termin ile kullanılır."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun. Bir ev sahibi telefonda size bu soruları soruyor. Kendiniz için cevaplayın. Sonra örnek cevaba bakın.",
+  "startsText": [
+   "İki kişi için, kocam ve ben.",
+   "Bir süpermarkette satış elemanı olarak çalışıyorum.",
+   "Hayır, evcil hayvanımız yok.",
+   "En iyisi haziranda.",
+   "Cumartesi günü saat ondan sonra."
+  ],
+  "task": "Bir ev ilanı okudunuz. Ev sahibi Frau Lang'a yazın (30 ila 40 kelime). Goethe sınavında yazmanın 2. bölümünde de böyle resmî bir mesaj yazarsınız.",
+  "points": [
+   "Kimsiniz?",
+   "Kaç kişisiniz?",
+   "Ne iş yapıyorsunuz?",
+   "Evi ne zaman gezebilirsiniz?"
+  ],
+  "check": [
+   "Dört maddenin hepsi hakkında bir şey yazdım.",
+   "Yalnızca ana cümleler kullandım, fiil 2. konumda.",
+   "Sie, Ihnen ya da Ihre'yi büyük harfle yazdım.",
+   "Sehr geehrte Frau Lang ile başlıyor, Mit freundlichen Grüßen ve adımla bitiyor."
+  ]
+ },
+ "words": [
+  [
+   "(yeni eve) taşınmak",
+   "Mayısta taşınıyoruz."
+  ],
+  [
+   "taşınma",
+   "Taşınırken bize arkadaşlar yardım ediyor."
+  ],
+  [
+   "yenilemek, tadilat yapmak",
+   "Şu anda banyoyu yeniliyoruz."
+  ],
+  [
+   "zemin kat",
+   "Muayenehane zemin katta."
+  ],
+  [
+   "bodrum",
+   "Bodrumda bir çamaşır makinesi var."
+  ],
+  [
+   "garaj (park etmek için)",
+   "Araba garajda."
+  ],
+  [
+   "sözleşme",
+   "Sözleşme bir yıl geçerli."
+  ],
+  [
+   "(sözleşmeyi) feshetmek; işten ya da evden ayrılacağını bildirmek",
+   "O (kadın), evinin sözleşmesini feshetti."
+  ],
+  [
+   "kararlaştırmak",
+   "Bir randevu kararlaştırmak istiyorum."
+  ],
+  [
+   "usta, tamirci (kadın: die Handwerkerin)",
+   "Usta saat sekizde geliyor."
+  ],
+  [
+   "teknisyen (kadın: die Technikerin)",
+   "Teknisyen asansörü tamir ediyor."
+  ],
+  [
+   "kontrol etmek",
+   "Lütfen faturayı kontrol edin!"
+  ],
+  [
+   "rahatsız etmek",
+   "Şu anda seni rahatsız ediyor muyum?"
+  ],
+  [
+   "sessizlik, huzur; dinlenme",
+   "Biraz huzura ihtiyacım var."
+  ],
+  [
+   "yakınlık; in der Nähe = yakında",
+   "Buraya yakın bir eczane var mı?"
+  ],
+  [
+   "yanda, bitişikte",
+   "Yanda bir anaokulu var."
+  ],
+  [
+   "dışında (bir şehrin)",
+   "Onlar Bonn'un dışında oturuyor."
+  ],
+  [
+   "dar, sıkışık",
+   "Banyo çok dar."
+  ],
+  [
+   "modern",
+   "Mutfak modern."
+  ],
+  [
+   "hesaplı, uygun fiyatlı",
+   "Restoran iyi ve hesaplı."
+  ],
+  [
+   "yan giderler hariç kira",
+   "Yan giderler hariç kira 450 euro."
+  ],
+  [
+   "yan giderler dahil kira",
+   "Yan giderler dahil kira ne kadar?"
+  ],
+  [
+   "depozito",
+   "Depozitoyu daha sonra geri alırsınız."
+  ],
+  [
+   "kira sözleşmesi",
+   "Kira sözleşmesini imzaladık."
+  ],
+  [
+   "kiracı (kadın: die Mieterin)",
+   "Birinci kattaki kiracı çok iyi biri."
+  ],
+  [
+   "evi gezme, gezip görme",
+   "Evi gezme cumartesi günü saat on birde."
+  ],
+  [
+   "apartman görevlisi (kadın: die Hausmeisterin)",
+   "Apartman görevlisinde bodrumun anahtarı var."
+  ],
+  [
+   "apartman kuralları",
+   "Apartman kuralları girişin yanında asılı."
+  ],
+  [
+   "elektrik",
+   "Elektrik pahalı."
+  ],
+  [
+   "gaz",
+   "Yemeği gazla pişiriyoruz."
+  ],
+  [
+   "ayırmak",
+   "Kâğıdı ve camı ayırıyoruz."
+  ],
+  [
+   "çöp konteyneri",
+   "Çöp konteyneri doldu bile."
+  ],
+  [
+   "hasar, zarar",
+   "Hasarın fotoğrafını çektim."
+  ],
+  [
+   "çalışmak (makine, plan)",
+   "Ocak yeniden çalışıyor."
+  ]
+ ],
+ "practice": [
+  [
+   "Kısaltmayı ve kelimeyi eşleştirin.",
+   "EBK mutfak, EG kattır. Öteki üçü parayla ilgilidir."
+  ],
+  [
+   "Kaltmiete ne kadar? Dinleyin ve seçin.",
+   "fünfhundertsechzig = 560. 140 euro ise Nebenkosten'dir."
+  ],
+  [
+   "Ev ne kadar büyük? Dinleyin ve seçin.",
+   "fünfundsechzig: önce 5, sonra 60."
+  ],
+  [
+   "Bir ilanda „ab 1.7.“ yazıyor. Bu ne demek?",
+   "ab = o günden itibaren: 1 Temmuz'dan itibaren."
+  ],
+  [
+   "Su, çöp, temizlik: kelimeyi yazın.",
+   "Kaltmiete + Nebenkosten = Warmmiete."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "der Handwerker evdeki şeyleri tamir eder."
+  ],
+  [
+   "Kelimeleri sıraya koyun. wir ile başlayın: Üç odalı bir ev arıyoruz.",
+   "suchen + belirtme hâli. mit'ten sonra: Zimmern, -n ile."
+  ],
+  [
+   "Sorunun kelimelerini sıraya koyun: Yarın bir randevu kararlaştırabilir miyiz?",
+   "können fiili başta gelir, vereinbaren sonda durur."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Wo? in der Nähe, sonra von + dem = vom."
+  ],
+  [
+   "Kısa biçimi yazın.",
+   "in + dem = im."
+  ],
+  [
+   "Bir sorunu bildiriyorsunuz. Hangi cümle doğru?",
+   "Fiil 2. konumda, nicht ise sonda."
+  ],
+  [
+   "Siz orada otururken ev sahibinde kalan para: kelimeyi yazın.",
+   "die Kaution: en çok üç Kaltmiete."
+  ],
+  [
+   "Bir duyuruda „Am Montag werden die Fenster geputzt.“ yazıyor. Bu ne demek?",
+   "Ne yapıldığını söylüyor. Kimin yaptığını söylemiyor."
+  ],
+  [
+   "Bir duyuruda „Der Keller wird im Juni renoviert.“ yazıyor. Bu ne demek?",
+   "wird … renoviert: bunu haziranda biri yapıyor."
+  ],
+  [
+   "Bir kuralda „Grillen ist nur im Garten erlaubt.“ yazıyor. Bu ne demek?",
+   "nur im Garten: başka her yerde yasak."
+  ],
+  [
+   "Bunu apartman kuralı gibi söyleyin.",
+   "man darf nicht = ist verboten."
+  ],
+  [
+   "funktionieren ile söyleyin.",
+   "er funktioniert, nicht de sonda."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "einziehen iki parçalıdır: ein sonda durur."
+  ],
+  [
+   "Fiili yazın: rahatsız etmek.",
+   "jemanden stören = birini rahatsız etmek."
+  ],
+  [
+   "Ev ne zaman gezilecek? Mesajı dinleyin ve seçin.",
+   "Çarşamba değil. 17 Uhr 30 = halb sechs."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "man, er ile aynı biçimi alır: man trennt."
+  ],
+  [
+   "Kelimeleri sıraya koyun. im Keller ile başlayın: Dünden beri bodrumda ışık yok.",
+   "Yer 1. konumda, sonra gibt es gelir."
+  ],
+  [
+   "Evle ve kirayla ilgili bütün kuralların yazdığı kâğıt: kelimeyi yazın.",
+   "der Mietvertrag: imzalamadan önce okuyun."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Yeni yer: stellen + belirtme hâli."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "gefallen + yönelme hâli: uns."
+  ],
+  [
+   "Bu kimin anahtarı? Eksik kelimeyi yazın.",
+   "von + yönelme hâli, bir şeyin kime ait olduğunu söyler."
+  ],
+  [
+   "Fotoğraf için kısa kelimeyi kullanın.",
+   "Nesne (es) kişiden önce gelir."
+  ],
+  [
+   "Doğru biçimi yazın.",
+   "umziehen A'dan B'ye gider: sind."
+  ],
+  [
+   "Almanca söyleyin: İyi günler, ev hâlâ boş mu?",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Dünden beri sıcak su akmıyor.",
+   ""
+  ]
+ ]
+}

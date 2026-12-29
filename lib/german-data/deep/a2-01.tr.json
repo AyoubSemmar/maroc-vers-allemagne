@@ -1,0 +1,639 @@
+{
+ "title": "Ne yaptın? haben ile Perfekt — Was hast du gemacht? Perfekt mit haben",
+ "intro": "“Ev sahibini aradın mı?” “Bulaşıkları kim yıkadı?” “Hafta sonu ne yaptın?” Bütün bunlar için geçmiş zamana ihtiyacınız var. A1'de „Ich habe gegessen“ gibi birkaç hazır kalıp öğrendiniz. Şimdi bunların nasıl kurulduğunu öğreneceksiniz ve hemen her fiille kendiniz kurabileceksiniz. Bu biçimin adı **Perfekt**'tir. Almanlar geçmişten söz ederken ya da mesaj yazarken onu sürekli kullanır.",
+ "goals": [
+  "dün ya da hafta sonu ne yaptığınızı söylemek",
+  "ikinci fiil biçimini kurmak: **gemacht, gefunden, eingekauft, bezahlt**",
+  "iki parçayı doğru yere koymak, soruda ve **nicht** ile de",
+  "ev işlerinden söz etmek ve kimin ne yaptığını söylemek",
+  "yaptığınız bir şey hakkında kısa bir mesaj yazmak"
+ ],
+ "dialogue": {
+  "scene": "Pazar akşamı. Iryna hafta sonunu bir arkadaşının yanında geçirdi. Oleh, kızları Sofia ile evde kaldı. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve her cümledeki ikinci fiili bulun. Nerede duruyor?",
+  "lines": [
+   "Merhaba, ben geldim!",
+   "Merhaba! Eğlendiniz mi?",
+   "Evet, çok! Müzik dinledik ve çok güldük. Peki siz ne yaptınız?",
+   "Çok çalıştık. Sofia odasını topladı, ben de banyoyu temizledim.",
+   "Harika! Çamaşırları da yıkadın mı?",
+   "Tabii. Yalnızca gömlekleri henüz ütülemedim.",
+   "Sorun değil. Peki bulaşıkları kim yıkadı?",
+   "Ben, elde. Bulaşık makinesi dünden beri bozuk.",
+   "Ah, hayır! Firmayı aradın mı?",
+   "Evet, ama hafta sonu orada kimse çalışmıyor. Bir de Sofia kek yaptı!",
+   "Tek başına mı?",
+   "Neredeyse. Ona biraz yardım ettim."
+  ],
+  "checks": [
+   [
+    "Banyoyu kim temizledi?",
+    "Oleh şöyle diyor: „ich habe das Bad geputzt“.",
+    "Sofia odasını topladı ve kek yaptı.",
+    "Iryna hafta sonu evde değildi."
+   ],
+   [
+    "Daha ne yapılması gerekiyor?",
+    "„Nur die Hemden habe ich noch nicht gebügelt.“",
+    "Çamaşırları yıkadı: „Natürlich.“",
+    "Bulaşıkları elde yıkadı."
+   ],
+   [
+    "Oleh bulaşıkları neden elde yıkadı?",
+    "„Die Spülmaschine ist seit gestern kaputt.“",
+    "Bunu sevdiğini söylemiyor.",
+    "die Waschmaschine çamaşır içindir. Oleh, die Spülmaschine'den söz ediyor."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "İki parça: haben ve ikinci bir biçim",
+   "text": "**Perfekt** her zaman iki parçadan oluşur.\n\n**1. parça haben'dir.** 2. konumda durur ve kişiye göre değişir: ich **habe**, du **hast**, er **hat**, wir **haben**, ihr **habt**, sie **haben**.\n\n**2. parça ortaçtır** (das Partizip). Fiilin özel bir biçimidir: geputzt, gemacht, gesehen. Kişiye göre hiç değişmez ve ana cümlede **sonda** durur. Geri kalan her şey iki parçanın arasındadır: Ich **habe** am Samstag mit Sofia die Küche **geputzt**.\n\nBu çerçeveyi kip fiillerinden biliyorsunuz: bir parça 2. konumda, bir parça sonda.\n\nweil ile kurulan cümlede sıra farklıdır: …, weil ich gearbeitet **habe**. Bu, ileriki bir dersin konusudur.\n\nBazı fiiller haben yerine sein alır, örneğin gehen ve fahren. Bir sonraki dersin konusu onlardır. Buradaki bütün fiiller **haben** ile kullanılır.",
+   "note": "Türkçede geçmiş zaman tek bir ektir: temizledim. Almancada iki kelime gerekir: ich habe … geputzt. habe'yi unutmayın. Türkçedeki “temizledim / temizlemişim” farkı da yoktur: ikisi için de Perfekt kullanılır.",
+   "head": [
+    "1",
+    "2: haben",
+    "geri kalan her şey",
+    "son: ortaç"
+   ],
+   "examples": [
+    "Hafta sonu çok güldük.",
+    "Annem dün çorba yaptı.",
+    "Pazartesi günü çalıştınız mı? (arkadaşlara)"
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "habe 2. konumda, geputzt sonda, geri kalanı ortada.",
+     "geputzt sonda durmalıdır.",
+     "habe 2. konumda durmalıdır."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "meine Kollegen = sie (çoğul): haben.",
+     "hat tek bir kişi içindir.",
+     "habt, ihr'e aittir."
+    ]
+   ]
+  },
+  {
+   "title": "Düzenli fiiller: ge- … -t",
+   "text": "Çoğu fiil düzenlidir. Fiil kökünü alın (-en'siz fiil), önüne **ge-**, sonuna **-t** koyun:\n\nmachen → mach → **ge**mach**t**\nspülen → spül → **ge**spül**t**\n\nBazen tek başına -t duyulmaz, bu yüzden Almanca araya bir e koyar: **-et**. Bu şu durumlarda olur:\n\n• **t** ve **d**'den sonra: arbeiten → gearbeit**et**, baden → gebad**et**\n• önünde başka bir ünsüz varsa **n** ve **m**'den sonra: öffnen → geöffn**et**, regnen → geregn**et**.\n\nAma **l, r, h** harflerinden sonra n ya da m gelirse sade -t yeter: lernen → gelern**t**, wohnen → gewohn**t**.\n\n-eln ve -ern ile biten fiillerden yalnızca -n'yi atarsınız: bügeln → gebügel**t**.\n\nYeni bir fiille karşılaşırsanız ve ortacını hiç bilmiyorsanız en iyi tahmin ge- … -t'dir.",
+   "head": [
+    "fiil",
+    "ortaç",
+    "örnek"
+   ],
+   "examples": [
+    "Oleh iki yıl Bonn'da oturdu.",
+    "Bir saat bekledim.",
+    "Sofia bir resim yaptı.",
+    "Saat altıda kızım beni uyandırdı."
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "antwort- t ile biter, bu yüzden -et: geantwortet.",
+     "t'den sonra -et gerekir.",
+     "antworten düzenlidir: -en ile değil, -t ile biter."
+    ],
+    [
+     "filmen = film çekmek. Hangi biçim uygun?",
+     "film- l + m ile biter. l'den sonra sade -t yeter: gefilmt.",
+     "-et, n ya da m'den sonra yalnızca önünde başka bir ünsüz varsa gelir, ama l, r ya da h'den sonra gelmez.",
+     "filmen düzenlidir: sonda -t."
+    ]
+   ]
+  },
+  {
+   "title": "Düzensiz fiiller 1: ünlü değişir",
+   "text": "Çok kullanılan bazı fiiller düzensizdir. Ortacın başında **ge-**, sonunda **-en** vardır ve çoğu zaman ünlü değişir: finden → gef**u**nden.\n\nYeni ünlüyü söyleyen bir kural yoktur. Ama bu fiiller gruplara ayrılır ve bir gruptakiler benzer ses verir. Bu, belleğinize yardım eder. Onları kulaktan, satır satır öğrenin: satırı çalın, üç kez söyleyin, sonra tabloyu kapatın.\n\nİkisinde bir ünsüz de değişir: nehmen → geno**mm**en, schließen → geschlo**ss**en.\n\n**verlieren** ge- almaz. Nedenini 7. adımda göreceksiniz.",
+   "head": [
+    "ünlü",
+    "fiiller",
+    "örnek"
+   ],
+   "examples": [
+    "Bugün iki litre su içtim.",
+    "Herr Keller ile konuştunuz mu?",
+    "Otobüse bindik.",
+    "Amina bana bisikletini ödünç verdi."
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "i → u: gefunden, getrunken ve gesungen gibi.",
+     "finden düzensizdir: sonda -en gelir ve ünlü değişir.",
+     "Ek doğru, ama ünlü u olur."
+    ],
+    [
+     "Dinleyin. Bu hangi fiil?",
+     "schließen → geschlossen, ie → o.",
+     "schlafen fiilinin ortacı geschlafen'dir.",
+     "schreiben fiilinin ortacı geschrieben'dir."
+    ]
+   ]
+  },
+  {
+   "title": "Düzensiz fiiller 2: ünlü aynı kalır",
+   "text": "Bu grupta yalnızca başı ve sonu değiştirirsiniz: önde **ge-**, arkada **-en**. Ünlü mastardakiyle aynıdır:\n\nschlafen → **ge**schlaf**en**, lesen → **ge**les**en**.\n\nDikkat edin: bu fiillerin çoğunda du ve er ile ünlü başkadır (er schl**ä**ft, er l**ie**st, er **i**sst). Ortaç mastara geri döner: geschl**a**fen, gel**e**sen, geg**e**ssen.\n\n**essen** fazladan bir g alır: ge**g**essen.\n\nYani iki tuzak vardır: -en gereken yerde -t (yanlış: gewascht) ve er biçiminin ünlüsü (yanlış: geschläfen).",
+   "head": [
+    "ünlü",
+    "fiiller",
+    "örnek"
+   ],
+   "examples": [
+    "Dün gece yalnızca dört saat uyudum.",
+    "E-postamı okudunuz mu?",
+    "Babam ekmek pişirdi."
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "ge- ve -en, ünlü de aynı kalır: gewaschen.",
+     "waschen düzensizdir: sonda -en.",
+     "ä yalnızca du ve er içindir: er wäscht."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "essen → gegessen, ikinci bir g ile.",
+     "essen düzensizdir ve fazladan bir g alır.",
+     "i yalnızca du ve er içindir: er isst."
+    ]
+   ]
+  },
+  {
+   "title": "İki küçük grup: gebracht ve gestanden",
+   "text": "**1. grup** iki türü karıştırır. Ünlü değişir, ama ek **-t** olur: bringen → gebr**a**ch**t**, denken → ged**a**ch**t**, wissen → gew**u**ss**t**, kennen → gek**a**nn**t**. nennen de kennen gibidir: gen**a**nn**t**.\n\n**2. grupta** ünlüden fazlası değişir, ama ek her zamanki gibi -en'dir: stehen → gest**and**en, sitzen → ge**sess**en. Bunlar her gün kullandığınız kısa fiillerdir, onları oldukları gibi öğrenin. bitten → gebeten de buraya girer. liegen → gelegen'de yalnızca ünlü değişir. (Güney Almanya'da, Avusturya'da ve İsviçre'de sitzen, stehen ve liegen'i sein ile duyarsınız. Bir sonraki derste bununla ilgili daha çok şey var.)\n\nhaben'in kendisi ve sein için geçmişte daha iyi bir yol biliyorsunuz: ich **hatte**, ich **war**. **gehabt** biçimi de vardır ve kullanılır: Wir haben Glück gehabt.",
+   "head": [
+    "fiil",
+    "ortaç",
+    "örnek"
+   ],
+   "examples": [
+    "Ah, bunu bilmiyordum!",
+    "Komşumuz (kadın) bize bir kek getirdi.",
+    "Doğum gününü unutmadım, aklımdaydı."
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "wissen → gewusst: yeni ünlü ve -t.",
+     "Ek -t, ünlü ise u'dur.",
+     "Ünlü değişir: u."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "bringen → gebracht.",
+     "bringen düzenli değildir: ünlü a olur.",
+     "singen – gesungen'e benziyor, ama bringen farklıdır: gebracht."
+    ]
+   ]
+  },
+  {
+   "title": "eingekauft: ge ortada",
+   "text": "İki parçalı fiillerde (einkaufen, aufräumen, anrufen) **ge ortaya** gelir. Hepsi tek kelimedir:\n\nein + **ge** + kauft = **eingekauft**\nan + **ge** + rufen = **angerufen**\n\nÖnce fiilin ortacını küçük kelime olmadan kurun, sonra küçük kelimeyi önüne koyun: kaufen → gekauft → **ein**gekauft. bringen → gebracht → **mit**gebracht.\n\nKulağınız size yardım eder. Bu fiillerde vurgu ilk parçadadır: **EIN**kaufen, **AUF**räumen, **AB**schließen. Baştaki parça vurguluysa ve an, auf, aus, ein, mit, ab, weg, zu gibi küçük bir kelimeyse ge ortaya girer.\n\n**weg-** “uzağa, ortadan” demektir ve onu ev işlerindeki birçok fiille kullanabilirsiniz: etwas **weg**bringen, **weg**nehmen, **weg**werfen. Günlük Almancada **weg**machen bir lekeyi ya da kiri çıkarmak demektir: Hast du das weggemacht?",
+   "head": [
+    "fiil",
+    "ortaç",
+    "örnek"
+   ],
+   "examples": [
+    "Sofia ışığı söndürdü.",
+    "Film saat sekizde başladı.",
+    "Ekmeği paketledim bile."
+   ],
+   "checks": [
+    [
+     "Dinleyin. Vurgu nerede?",
+     "Küçük kelime vurguludur: EINgekauft. Bu yüzden ge ortadadır.",
+     "ge hiçbir zaman vurgulu değildir.",
+     "gekauft'ta vurgu kauft'tadır, ama burada ein daha güçlüdür."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "weg + genommen = weggenommen.",
+     "Yalnızca bir ge vardır ve o da ortadadır.",
+     "Ortadaki ge eksik."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "ab + geholt = abgeholt.",
+     "ge önde değil, ortada durur.",
+     "holen düzenlidir: geholt, -t ile."
+    ]
+   ]
+  },
+  {
+   "title": "bezahlt, verkauft, repariert: ge yok",
+   "text": "İki grup fiilde **hiç ge yoktur**.\n\n**1. be-, ge-, emp-, ent-, er-, ver-, zer- ile başlayan fiiller.** Bu başlangıçlar vurgusuzdur ve fiilden hiç ayrılmaz. Vurgu onlardan sonra gelir: be**ZAH**len, ver**KAU**fen. Ortacın sonu her zamanki gibidir: fiil düzenliyse -t, düzensizse -en. Yani verstehen → verstanden, çünkü stehen → gestanden.\n\nDikkat edin: **geben** ve **gehen** fiillerindeki ge böyle bir başlangıç değildir. Köke aittir, bu yüzden ortaç kendi ge-'sini alır: **ge**geben.\n\nBazı ortaçlar mastara benzer: **bekommen, vergessen**. Bunun geçmiş olduğunu haben gösterir: Ich **habe** einen Brief bekommen.\n\n**2. -ieren ile biten fiiller:** telefonieren → telefoniert, reparieren → repariert. **verlieren** yalnızca onlara benzer. Düzensizdir ve 1. gruba girer: verloren.\n\n**unterschreiben** ve **übernachten** de ge almaz, çünkü ilk parça vurgusuzdur: unter**SCHRIE**ben, über**NACH**tet.\n\nKulakla karşılaştırın: **EIN**gekauft – ver**KAUFT**.",
+   "head": [
+    "tür",
+    "fiiller",
+    "örnek"
+   ],
+   "examples": [
+    "Sonunda bir cevap aldım.",
+    "İki saat telefonda konuştuk.",
+    "Her şeyi denedin mi?"
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "be- vurgusuzdur ve yerinde kalır: besucht, ge olmadan.",
+     "be- ile başlayan fiiller ge almaz.",
+     "be- fiilden hiç ayrılmaz, bu yüzden araya bir şey girmez."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "-ieren ile biten fiiller: ge yok, sonda -t.",
+     "-ieren ile biten fiiller ge almaz.",
+     "Bu mastar. Ortaç -t ile biter."
+    ]
+   ]
+  },
+  {
+   "title": "Sorular, gestern ve nicht",
+   "text": "Şimdi haben ile kurulan çerçeveyi her tür cümlede görelim.\n\n**Sorular:** haben başa ya da hemen soru kelimesinden sonra gelir. Ortaç sonda kalır: **Hast** du gut **geschlafen**?\n\n**Önce zaman:** ardından haben, sonra kişi gelir: Vorgestern **habe ich** gebügelt.\n\nBütün cümleye hayır diyorsanız **nicht** ortacın önünde durur: Ich habe das **nicht** gewusst. Sie hat mich **nicht** angerufen.\n\nNasıl, nerede ya da nereye olduğunu söyleyen bir kelime varsa nicht genellikle o kelimenin önünde durur: Ich habe **nicht gut** geschlafen. Er hat **nicht in Köln** gearbeitet.\n\nArtikelsiz ya da ein ile kullanılan isimlerde her zamanki gibi **kein** kullanırsınız: Ich habe **kein Brot** gekauft.\n\n**noch nicht** = henüz değil, ama belki daha sonra. **schon** = bir şey artık oldu mu diye sorar: Hast du **schon** gegessen? – Nein, **noch nicht**.",
+   "head": [
+    "tür",
+    "örnek"
+   ],
+   "tableCells": [
+    [
+     "(evet/hayır sorusu)",
+     "(soru kelimesiyle soru)",
+     "(önce zaman)",
+     "(bütün cümle)",
+     "(“nasıl” kelimesinden önce)",
+     "(hiç yok)",
+     "(henüz değil)"
+    ],
+    null
+   ],
+   "examples": [
+    "Beni neden uyandırmadın?",
+    "Jonas önceki gün et yemedi, dün de yemedi.",
+    "Çöpü attınız mı? (arkadaşlara)"
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "vorgestern, sonra habe, sonra ich, sonda da geputzt.",
+     "vorgestern'den hemen sonra fiil gelmelidir.",
+     "geputzt sonda durmalıdır."
+    ],
+    [
+     "Bir cümleyi anlamadınız. Ne dersiniz?",
+     "nicht ortacın önünde, ortaç sonda.",
+     "nicht ortacın önünde durur.",
+     "habe 2. konumda durmalıdır."
+    ]
+   ],
+   "note": "Türkçede hayır demek için fiile “-me” eki gelir: uyumadım. Almancada nicht ayrı bir kelimedir ve ortaca hiç eklenmez: ich habe nicht geschlafen."
+  }
+ ],
+ "reading": [
+  {
+   "task": "Tim ile Diego aynı evi paylaşıyor. Tim mutfağa bir not bıraktı. Okuyun ve soruları cevaplayın.",
+   "checks": [
+    [
+     "Doğru mu, yanlış mı?",
+     "„Das Geschirr in der Spülmaschine ist sauber.“ Yani yıkanacak bir şey yok.",
+     "Makinedeki bulaşıklar temiz: „ist sauber“."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "„Deine Wäsche habe ich auch gewaschen.“ Yalnızca ütülemedi.",
+     "Ütülemedi, ama yıkadı."
+    ],
+    [
+     "Ev sahibi cuma günü neden geliyor?",
+     "„Er kommt am Freitag um neun und repariert die Heizung.“",
+     "Tim anahtarını kaybetti, ama bunun ev sahibiyle ilgisi yok.",
+     "Notta neden geldiği yazıyor: kalorifer için."
+    ]
+   ]
+  },
+  {
+   "task": "Priya, Amina'ya hafta sonunu anlatıyor. E-postayı okuyun ve soruları cevaplayın. Sonra bütün ortaçları arayın: hangilerinde ge ortada?",
+   "checks": [
+    [
+     "Keki kim getirdi?",
+     "„Eine Nachbarin hat Kuchen mitgebracht.“",
+     "Beş iş arkadaşı davet ettiler, ama keki başka biri getirdi.",
+     "Priya yemek yaptı, ama keki başka biri getirdi."
+    ],
+    [
+     "Komşu (erkek) pazar günü ne yaptı?",
+     "„Am Sonntag hat er schon um sieben Uhr laut Musik gemacht.“",
+     "Bunu Priya, Arjun ve misafirleri yaptı.",
+     "Kötü uyudu ve saat yedide ayaktaydı."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Ortaç sonda durur.",
+  "ge ortaya gelir: ein-ge-kauft.",
+  "t ve d'den sonra -et gerekir.",
+  "waschen düzensizdir: gewaschen.",
+  "be- ile başlayan fiiller ge almaz.",
+  "finden düzensizdir: gefunden.",
+  "gestern 1. konumdadır, bu yüzden hemen ardından habe gelir."
+ ],
+ "cloze": {
+  "task": "Jonas babasına yazıyor. Her boşluk için doğru kelimeyi seçin.",
+  "why": [
+   "aufräumen iki parçalıdır: ge ortaya gelir.",
+   "bringen → gebracht, öyleyse wegbringen → weggebracht.",
+   "backen → gebacken, -en ile.",
+   "er- ile başlayan fiiller ge almaz.",
+   "Kişi du: hast.",
+   "ver- ile başlayan fiiller ge almaz: vergessen mastarla aynıdır.",
+   "lachen düzenlidir: gelacht."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun. Goethe sınavında konuşmanın 2. bölümünde, üzerinde sorular olan bir kartın yardımıyla hayatınızı anlatırsınız. Buradaki soru şu: „Was haben Sie am Wochenende gemacht?“ Cümleleri sizin için doğru olacak şekilde tamamlayın. Sonra örnek cevaba bakın.",
+  "startsText": [
+   "Cumartesi günü saat dokuza kadar uyudum.",
+   "Evde mutfağı topladım.",
+   "Ailemle iki saat telefonda konuştum.",
+   "Pazar günü bir film izledik.",
+   "Maalesef spor yapmadım."
+  ],
+  "task": "Şimdi kısa bir mesaj yazın (20 ila 30 kelime). Bir arkadaşınızla aynı evi paylaşıyorsunuz. İki günlüğüne bir yere gidiyorsunuz. Goethe A2'de yazma sınavının 1. bölümü bu uzunlukta, üç maddeli bir mesaj ister.",
+  "points": [
+   "Evde ne yaptınız?",
+   "Neyi henüz yapmadınız?",
+   "Arkadaşınızdan bir şey rica edin."
+  ],
+  "check": [
+   "Üç maddenin hepsi hakkında bir şey yazdım.",
+   "haben 2. konumda, ortaç sonda.",
+   "ge doğru yerde: geputzt, aufgeräumt, bezahlt.",
+   "Bir selamlama var ve sonda adım yazıyor."
+  ]
+ },
+ "words": [
+  [
+   "ev işleri; hane",
+   "Sizin evde ev işlerini kim yapıyor?"
+  ],
+  [
+   "çamaşır",
+   "Çamaşırlar hâlâ makinede."
+  ],
+  [
+   "bulaşık, tabak çanak",
+   "Tabak çanak dolapta duruyor."
+  ],
+  [
+   "çöp",
+   "Çöpü atar mısın, lütfen?"
+  ],
+  [
+   "çamaşır makinesi",
+   "Çamaşır makinesi bodrumda."
+  ],
+  [
+   "bulaşık makinesi",
+   "Bulaşık makinesini çalıştır, lütfen!"
+  ],
+  [
+   "elektrikli süpürge",
+   "Elektrikli süpürgemiz çok gürültülü."
+  ],
+  [
+   "bulaşık yıkamak, durulamak",
+   "Yemekten sonra bulaşıkları yıkıyorum."
+  ],
+  [
+   "elektrikli süpürgeyle temizlemek",
+   "Oleh oturma odasını süpürdü."
+  ],
+  [
+   "ütülemek",
+   "Tişörtlerini ütülüyor musun?"
+  ],
+  [
+   "temiz",
+   "Mutfak şimdi temiz."
+  ],
+  [
+   "kirli",
+   "Ayakkabıların kirli."
+  ],
+  [
+   "(fırında) pişirmek",
+   "Büyükannem her gün ekmek pişirirdi."
+  ],
+  [
+   "inşa etmek, yapmak",
+   "Kuzenim (erkek) bir ev yapıyor."
+  ],
+  [
+   "resim yapmak, çizmek",
+   "Sofia hayvan resimleri yapmayı sever."
+  ],
+  [
+   "şarkı söylemek",
+   "Priya banyoda şarkı söylemeyi sever."
+  ],
+  [
+   "(bavul) hazırlamak",
+   "Bavulunu hazırladın mı?"
+  ],
+  [
+   "(bavula, çantaya) koymak; paketlemek",
+   "Lütfen bir kazak da koy!"
+  ],
+  [
+   "(bavulu) boşaltmak; (paketi) açmak",
+   "Hediyeyi açtık."
+  ],
+  [
+   "kilitlemek",
+   "Lütfen kapıyı her zaman kilitleyin!"
+  ],
+  [
+   "(çöpe) atmak",
+   "Lütfen gazeteyi atma!"
+  ],
+  [
+   "bitirmek, sona erdirmek",
+   "Patron görüşmeyi bitirdi."
+  ],
+  [
+   "uyandırmak",
+   "Lütfen beni yedide uyandır!"
+  ],
+  [
+   "kaybetmek",
+   "Oleh kartını kaybetti."
+  ],
+  [
+   "denemek",
+   "Üç kez denedim."
+  ],
+  [
+   "düşünmek",
+   "Sık sık ailesini düşünüyor."
+  ],
+  [
+   "çalışkan",
+   "Meslek öğrencileri çok çalışkan."
+  ],
+  [
+   "tembel",
+   "Pazar günleri tembellik etmeyi severim."
+  ],
+  [
+   "önceki gün, evvelsi gün",
+   "Önceki gün izinliydim."
+  ],
+  [
+   "ondan önce, öncesinde",
+   "Saat sekizde geliyorum. Ondan önce alışveriş yapacağım."
+  ],
+  [
+   "neredeyse, hemen hemen",
+   "Saat neredeyse on iki."
+  ],
+  [
+   "eğlence, zevk",
+   "Kurstan zevk alıyorum."
+  ]
+ ],
+ "practice": [
+  [
+   "Jonas pazar günü ne yaptı? Dinleyin ve seçin.",
+   "Cumartesi günü temizlik yaptı. Pazar günü: seine Eltern besucht."
+  ],
+  [
+   "Fiili ortacıyla eşleştirin.",
+   "Yalnızca kaufen düzenlidir. Ötekilerde ünlü değişir, bringen'in sonunda ise -t vardır."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "t'den sonra -et gerekir ve ortaç sonda durur."
+  ],
+  [
+   "Ortacı yazın.",
+   "spülen düzenlidir: ge- … -t."
+  ],
+  [
+   "Ortacı yazın.",
+   "öffn- f + n ile biter: -et."
+  ],
+  [
+   "Ortacı yazın.",
+   "h'den sonra sade -t yeter: gewohnt."
+  ],
+  [
+   "Ortacı yazın.",
+   "i → u: gefunden."
+  ],
+  [
+   "Ortacı yazın.",
+   "e → o: getroffen."
+  ],
+  [
+   "Ortacı yazın.",
+   "e → o: geholfen."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "lesen → gelesen: mastarın ünlüsü ve -en."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "nehmen → genommen, mm ile."
+  ],
+  [
+   "Hangi soru doğru?",
+   "auf + geräumt = aufgeräumt."
+  ],
+  [
+   "Ortacı yazın.",
+   "ein + gekauft = eingekauft."
+  ],
+  [
+   "Ortacı yazın.",
+   "ein + gepackt = eingepackt."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "an + gerufen = angerufen. Vurgu an'dadır."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "be- ile başlayan fiiller ge almaz."
+  ],
+  [
+   "Ortacı yazın.",
+   "ver- ile başlayan fiiller ge almaz: verkauft."
+  ],
+  [
+   "Ortacı yazın.",
+   "-ieren ile biten fiiller ge almaz: repariert."
+  ],
+  [
+   "Hangileri birbirine uyar? Eşleştirin.",
+   "singen, schreiben, backen, bauen, malen: yalnızca bauen ve malen düzenlidir."
+  ],
+  [
+   "Şimdi hangisi doğru? Dinleyin ve seçin.",
+   "„mit der Hand gespült“: kişi her şeyi yıkamış."
+  ],
+  [
+   "Hangisi doğru? Dinleyin ve seçin.",
+   "auspacken = eşyaları bavuldan çıkarmak. Demek ki varmışlar. einpacken bunun tersidir."
+  ],
+  [
+   "Kelimeleri sıraya koyun. Bu bir soru.",
+   "Evet/hayır sorusu: haben başta, ortaç sonda."
+  ],
+  [
+   "Kelimeleri sıraya koyun. vorgestern ile başlayın.",
+   "Zaman 1. konumda, sonra habe, sonra ich."
+  ],
+  [
+   "Cümleyi dün için yazın. Perfekt kullanın.",
+   "habe 2. konumda, gekocht sonda."
+  ],
+  [
+   "Cümleyi geçen cumartesi için yazın. Perfekt kullanın.",
+   "aufräumen → aufgeräumt, sonda tek kelime."
+  ],
+  [
+   "Cümleyi önceki gün için yazın. Perfekt kullanın.",
+   "be- ge almaz. bekommen aynı görünür, ama hat geçmişi gösterir."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "nicht ortacın önünde durur."
+  ],
+  [
+   "mein kelimesinin doğru biçimini yazın.",
+   "mit + yönelme hâli: die Nachbarin → meiner."
+  ],
+  [
+   "Sayıyı kelimeyle yazın.",
+   "am + -en: am dritten Mai."
+  ],
+  [
+   "Arkadaşınız bir dükkânda çalışıyor ve orada mutlu. Bunun ne zaman başladığını öğrenmek istiyorsunuz. Ne sorarsınız?",
+   "Hâlâ orada çalışıyor, bu yüzden seit + şimdiki zaman kullanılır."
+  ],
+  [
+   "Almanca söyleyin: Cumartesi günü evi temizledim.",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Çöpü attın mı?",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,630 @@
+{
+ "title": "Kiminle? Kimden? Edatlardan sonra yönelme hâli — Mit wem? Von wem?",
+ "intro": "“Kuaförden geliyorum.” “İşe bisikletle gidiyorum.” “Bir yıldır burada oturuyorum.” Bu cümlelerin her birinde Almancada **von**, **mit** ya da **seit** gibi küçük bir kelime, ondan sonra da yönelme hâli (Dativ) gerekir. Bu derste böyle dokuz kelimeyi, arkalarından gelen ekleri ve zum Arzt, nach Berlin ile in die Türkei arasındaki farkı öğreneceksiniz.",
+ "goals": [
+  "kiminle, kimden ve kimin yanında olduğunu söylemek: **mit wem, von wem, bei wem**",
+  "**aus, bei, mit, nach, seit, von, zu, gegenüber, außer** kelimelerinden sonra doğru ekleri kullanmak",
+  "nereden geldiğinizi, nerede olduğunuzu ve nereye gittiğinizi söylemek",
+  "bir şeyin ne zamandan beri sürdüğünü söylemek: **seit einem Jahr**",
+  "bir alışveriş merkezinin bilgi panosunu anlamak"
+ ],
+ "dialogue": {
+  "scene": "Amina, süpermarketin önünde Oleh ile karşılaşıyor. Oleh bugün bisikletle gelmiş. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve **von**, **mit**, **seit** ve **zu**'dan sonraki kelimelere bakın.",
+  "lines": [
+   "Merhaba Oleh! İşten mi geliyorsun?",
+   "Hayır, tamirhaneden. Arabam bir haftadır orada.",
+   "Ah! Ne oldu?",
+   "Motor bozuldu. Şimdi her gün işe bisikletle gidiyorum.",
+   "Yağmurda da mı?",
+   "Evet, maalesef. Ya sen? Nereye gidiyorsun?",
+   "Önce kuaföre, sonra da bir arkadaşımla pazara.",
+   "Kuaförün nerede? Benim de bir randevuya ihtiyacım var.",
+   "Merkezde, kilisenin tam karşısında.",
+   "Teşekkürler! O zaman yarın işten sonra ona giderim."
+  ],
+  "checks": [
+   [
+    "Oleh nereden geliyor?",
+    "„Nein, von der Werkstatt.“ Arabası orada.",
+    "Bunu Amina soruyor, ama Oleh hayır diyor.",
+    "Kuaföre giden Oleh değil, Amina."
+   ],
+   [
+    "Oleh şu sıralar işe nasıl gidiyor?",
+    "„Jetzt fahre ich täglich mit dem Rad zur Arbeit.“",
+    "Arabası tamirhanede, çünkü motoru bozuk.",
+    "Kimse otobüsten söz etmiyor."
+   ],
+   [
+    "Amina'nın kuaförü nerede?",
+    "„Im Zentrum, direkt gegenüber der Kirche.“",
+    "Pazara daha sonra gidiyor. Kuaförün pazarın yanında olduğunu söylemiyor.",
+    "Tamirhane yalnızca Oleh'in arabasının olduğu yer."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Mit wem? Yönelme hâlinin biçimleri",
+   "text": "**Wem?** (kime) sorusu **yönelme hâlindeki** (Dativ) bir kişiyi sorar. mit ile **Mit wem?** (kiminle) olur, cevap da yönelme hâlindedir: **Mit dem Freund.**\n\nBurada isim aynı kalır. Önündeki kelime değişir:\n\n• der ve das, **dem** olur\n• die, **der** olur\n\n**ein, mein, kein** ve **dieser, jeder** aynı ekleri alır: der ve das kelimelerinde **-em**, die kelimelerinde **-er**: mit ein**em** Freund, mit mein**er** Kollegin, in jed**em** Haus.\n\n**der**'e dikkat edin. mit'ten sonra bir die kelimesine aittir: die Kollegin, ama mit **der** Kollegin.\n\nmit, bei, von ve zu'dan sonra soru kelimesi her zaman wem'dir: **Bei wem** wohnst du? **Von wem** ist der Brief?",
+   "head": [
+    "Wer?",
+    "mit + dem / der",
+    "mit + ein, mein, dieser"
+   ],
+   "examples": [
+    "Kiminle oturuyorsun? – Kız kardeşimle.",
+    "Almancayı kimden öğrendin? – Frau Berger'den.",
+    "Bu cep telefonundan memnun musun?",
+    "Trenle Bonn'a gidiyoruz."
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "die Freundin: mit'ten sonra -er gerekir, mit einer Freundin.",
+     "eine, yönelme hâlinde olmayan biçimdir. mit'ten sonra değişmelidir.",
+     "-em, der ve das kelimelerine aittir."
+    ],
+    [
+     "Kişinin kim olduğunu öğrenmek istiyorsunuz. Hangi soru doğru?",
+     "mit yönelme hâli ister, bu yüzden soru kelimesi wem'dir.",
+     "wer, bir şeyi yapan kişiyi sorar. mit'ten sonra wem gerekir.",
+     "wen belirtme hâlidir. mit yönelme hâli ister."
+    ],
+    [
+     "Dinleyin. O (erkek), Berlin'de kiminleydi?",
+     "der Chefin duyuyorsunuz: tek bir kadın.",
+     "O zaman sonunda m olan dem duyardınız.",
+     "O zaman den ve sonda bir -s duyardınız."
+    ]
+   ]
+  },
+  {
+   "title": "Mit den Kindern: birden çok kişi",
+   "text": "Çoğulda bütün isimler için tek bir biçim vardır: **den**. Şimdi isim de değişir: sonuna **-n** gelir.\n\ndie Kinder → mit **den** Kinder**n**\n\nİki grup bu ek -n'yi almaz:\n\n• Çoğul zaten **-n** ile bitiyorsa: die Frauen → mit den Frauen.\n• Çoğul **-s** ile bitiyorsa: die Autos → mit den Autos.\n\nArtikel olmasa da isim -n alır: mit Freunde**n**, seit zwei Monate**n**. mein, dein ve benzerleri **-en** ile biter: mit mein**en** Freunden.\n\nTanımanız gereken bir -n daha var. Çoğu kişi anlatan bazı der kelimeleri onu tekilde de alır: mit dem Kolleg**en**, mit dem Nachbar**n**, mit Herr**n** Keller.",
+   "head": [
+    "çoğul",
+    "mit'ten sonra"
+   ],
+   "examples": [
+    "Pazar günü çocuklarla parka gidiyoruz.",
+    "Bugün arkadaşlarımla buluşuyorum.",
+    "Otellerde her yerde internet var.",
+    "Oleh, Herr Keller ile telefonda konuştu."
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "die Tiere → mit den Tieren, -n ile.",
+     "Bu çoğul, ama mit'ten sonraki -n eksik.",
+     "das Tier'in çoğulu Tiers değil, Tiere'dir."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "Çoğul -s ile bitiyor, bu yüzden ek -n yok.",
+     "mit'ten sonra artikel yönelme hâlinde olmalıdır: den.",
+     "dem tek bir nesne içindir: mit dem Auto. Burada birden çok araba var."
+    ]
+   ]
+  },
+  {
+   "title": "Dokuz kelime, tek hâl",
+   "text": "**mit** yalnız değildir. Sık kullanılan dokuz kelime yönelme hâli ister, birinin hareket edip etmemesi hiç önemli değildir: **aus, bei, mit, nach, seit, von, zu, gegenüber, außer**.\n\nBu tür kelimeler ismin önünde durur ve **edat** (Präposition) adını alır. İlk yedisini tek bir satır gibi tekrar tekrar söyleyin: aus, bei, mit, nach, seit, von, zu. O zaman arkasından gelen biçim kendiliğinden gelir.\n\nBaşka bir grubu zaten biliyorsunuz: **für, ohne, gegen, um, durch**. Bunlar belirtme hâli (Akkusativ) ister: für **meinen** Vater, ama von **meinem** Vater.\n\nÜçüncü bir grup, örneğin **in, an, auf**, iki hâli de alabilir. Onun yakında ayrı bir dersi var. O zamana kadar bildiğiniz kalıpları kullanın: im Büro, ins Kino.",
+   "head": [
+    "kelime",
+    "örnek",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "-den, içinden; (bir ülkeden, şehirden)",
+     "birinin yanında, (bir firmada), yakınında",
+     "ile, birlikte; (otobüsle, trenle)",
+     "-den sonra; (bir şehre, bir ülkeye) -e",
+     "-den beri, -dir",
+     "-den; -in",
+     "-e (bir kişiye, bir yere)",
+     "karşısında",
+     "dışında, hariç"
+    ]
+   ],
+   "examples": [
+    "Hediye erkek kardeşimden.",
+    "Aradan sonra bir metin okuyacağız.",
+    "O (kadın), kütüphaneden daha yeni çıkıyor.",
+    "Bugün patron dışında herkes burada."
+   ],
+   "checks": [
+    [
+     "**meine** kelimesine bakın. Hangi kelime uygun?",
+     "meine burada belirtme hâlidir, für de belirtme hâli ister.",
+     "von yönelme hâli ister: von meiner Nachbarin.",
+     "mit yönelme hâli ister: mit meiner Nachbarin."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "der Bruder → bei meinem Bruder.",
+     "meinen belirtme hâlidir. bei yönelme hâli ister.",
+     "Ek eksik: meinem."
+    ]
+   ],
+   "note": "Türkçede bu anlam sondaki eklerle ya da isimden sonraki bir kelimeyle verilir: evden, trenle, bir aydan beri. Almancada küçük kelime ismin önüne gelir: aus dem Haus, mit dem Zug, seit einem Monat."
+  },
+  {
+   "title": "beim, vom, zum, zur",
+   "text": "Dört çift kaynaşıp tek kısa kelime olur:\n\n• bei + dem = **beim**\n• von + dem = **vom**\n• zu + dem = **zum**\n• zu + der = **zur**\n\nKonuşurken de yazarken de normal olan kısa biçimlerdir. Uzun biçimi, biri belli bir kişiyi ya da nesneyi özellikle gösterdiğinde duyarsınız: Zu **dem** Friseur gehe ich nicht mehr.\n\nÖteki bütün çiftler iki kelime olarak kalır: **von der** Arbeit, **bei der** Post, **mit dem** Bus, **zu den** Kindern.\n\nein ya da mein ile de kısa biçim yoktur: **zu einem** Arzt, **bei meinem** Chef. zum'un içinde zaten bir dem vardır, bu yüzden „zum meinem“ doğru olamaz.",
+   "head": [
+    "uzun",
+    "kısa",
+    "örnek"
+   ],
+   "examples": [
+    "Bugün daha kasap dükkânına gitmem gerekiyor.",
+    "Karım şu anda doktorda.",
+    "Otobüs istasyondan kiliseye gidiyor.",
+    "Cuma günü bir arkadaşıma (kadın) gidiyorum."
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "der Zahnarzt → zu dem = zum.",
+     "zur, die kelimeleri içindir: zu + der.",
+     "Artikel eksik: zu dem = zum."
+    ],
+    [
+     "Hangi kelimeler uygun?",
+     "die Bibliothek → von der, iki kelime.",
+     "vom, der ve das kelimeleri içindir. Ama die Bibliothek denir.",
+     "den çoğuldur. Burada tek bir kütüphane var."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "einem ile kısa biçim yoktur.",
+     "zum'un içinde zaten dem vardır. Üstüne einem ekleyemezsiniz.",
+     "Yönelme hâlinin eki eksik: einem."
+    ]
+   ]
+  },
+  {
+   "title": "aus mu, von mu? bei mi, mit mi?",
+   "text": "**aus** da **von** da Woher? sorusuna cevap verir.\n\n**aus** içeriden dışarıya demektir: aus der Tasche, aus dem Zimmer. Şehirler ve ülkeler için, memleketiniz için ve bir yolculuğun başladığı yer için de kullanılır: aus Marokko, aus der Türkei, aus Berlin.\n\n**von** bir kişiden ya da bulunduğunuz bir yerden veya etkinlikten demektir: vom Zahnarzt, von der Arbeit. Göndereni de söyler: eine Nachricht von meiner Chefin.\n\nBinalarda ikisi de olabilir. Ich komme **aus dem** Supermarkt: kapıdan şimdi çıkıyorum. Ich komme **vom** Supermarkt: oradaydım.\n\n**bei** kimin yanında ya da hangi firmada olduğunu söyler: Ich bin bei meiner Tante. Ich arbeite bei der Post. Bir şehrin yakınında anlamına da gelebilir.\n\n**mit** kiminle birlikte ya da neyle olduğunu söyler: mit meiner Tante, mit dem Rad.",
+   "head": [
+    "kelime",
+    "örnekler",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "içinden; bir şehirden ya da ülkeden",
+     "bir kişiden, bulunduğunuz bir yerden, bir gönderenden",
+     "bir kişinin yanında, bir firmada, bir şehrin yakınında",
+     "biriyle birlikte, bir araçla (tren, otobüs), bir aletle"
+    ]
+   ],
+   "examples": [
+    "Anahtarı çantadan çıkarıyor.",
+    "Bu mesaj ev sahibimden.",
+    "Kız kardeşim bir sigorta şirketinde çalışıyor.",
+    "Diego işe scooter ile gidiyor."
+   ],
+   "checks": [
+    [
+     "Hangi kelimeler uygun?",
+     "Bir kişiden: von + dem = vom.",
+     "Doktor bir kişidir. Bir kişinin içinden çıkamazsınız.",
+     "beim nereden geldiğinizi değil, nerede olduğunuzu söyler."
+    ],
+    [
+     "Hangi kelimeler uygun?",
+     "Gönderen bankadır: von.",
+     "aus bir şeyin içi içindir. Gönderen için von gerekir.",
+     "bei birinin nerede olduğunu söyler, kimin gönderdiğini değil."
+    ]
+   ],
+   "note": "Türkçede “çantadan” ile “doktordan” aynı eki alır. Almancada seçmeniz gerekir: aus der Tasche (içinden), vom Arzt (kişiden)."
+  },
+  {
+   "title": "Woher? Wo? Wohin?",
+   "text": "**Wohin?** sorusuna cevap verirken üç kelime arasından seçersiniz.\n\n**zu** kişiler için ve bir iş yapmak istediğiniz yerler için: zum Arzt, zur Arbeit, zum Supermarkt.\n\n**nach** şehirler ve artikelsiz ülkeler için: nach Berlin, nach Indien. **nach Hause** kalıbında da vardır.\n\n**in** artikelli ülkeler için ve içeri girdiğinizde: in **die** Türkei, in **die** Schweiz, in **die** USA, ins Kino. Burada belirtme hâli gelir, çünkü in üçüncü gruptandır.\n\nEv için kullanılan kalıplar özeldir. **zu Hause** bulunduğunuz yerdir (evde): Ich bin zu Hause. **nach Hause** gittiğiniz yerdir (eve): Ich gehe nach Hause.\n\nTabloyu soldan sağa okuyun. Her satır, üç cevabı olan tek bir yerdir.",
+   "head": [
+    "Woher? (nereden?)",
+    "Wo? (nerede?)",
+    "Wohin? (nereye?)"
+   ],
+   "examples": [
+    "Saat sekize kadar işteydim.",
+    "Gelecek yıl İsviçre'ye gidiyoruz.",
+    "Yarın evde misin?",
+    "Hamburg'a ne zaman gidiyorsun?"
+   ],
+   "checks": [
+    [
+     "Hangi kelimeler uygun?",
+     "Artikelli bir ülke: in + belirtme hâli.",
+     "nach artikelsiz ülkeler içindir.",
+     "Bir ülkeye yolculuk için zu kullanılmaz."
+    ],
+    [
+     "Hangi kelimeler uygun?",
+     "Oraya gidiyor: nach Hause.",
+     "zu Hause nereye gittiğinizi değil, nerede olduğunuzu söyler.",
+     "Bu şu anlama gelirdi: herhangi bir binaya kadar."
+    ]
+   ]
+  },
+  {
+   "title": "seit einem Jahr: hâlâ sürüyor",
+   "text": "**seit** geçmişte başlayan ve şimdi de süren bir şeye bakar. Arkasından bir süre ya da bir başlangıç noktası gelebilir: seit einem Jahr, seit drei Wochen, seit Montag, seit 2024.\n\nHâlâ sürdüğü için fiil hemen her zaman **şimdiki zamandadır** (Präsens): Ich **wohne** seit einem Jahr hier.\n\nİş bitti mi? O zaman **vor** ve bir geçmiş zaman biçimi kullanın: **Vor** einem Jahr **bin** ich nach Köln **gekommen**.\n\nSoru **Seit wann?** ya da **Wie lange?** olur.\n\n**nach** bir zaman kelimesiyle, bir şeyden sonra demektir: nach der Arbeit, nach dem Kurs. Bütün bu zaman kelimeleri yönelme hâli ister, bu yüzden çoğuldaki -n'yi unutmayın: seit zwei Monate**n**, vor drei Tage**n**.",
+   "note": "“Bir yıldır” ile “bir yıl önce” arasındaki fark Almancada da vardır: seit einem Jahr (sürüyor), vor einem Jahr (bitti). Yalnızca kelime başa gelir.",
+   "head": [
+    "zaman",
+    "örnek"
+   ],
+   "examples": [
+    "Ne zamandan beri Köln'de oturuyorsun?",
+    "Altı aydır Almanca öğreniyorum.",
+    "Kurstan sonra sık sık kahve içeriz.",
+    "O (erkek), iki hafta önce döndü."
+   ],
+   "checks": [
+    [
+     "O (Iryna) hâlâ orada çalışıyor. Hangi cümle doğru?",
+     "Hâlâ sürüyor: şimdiki zaman. Jahren'in -n'si de var.",
+     "Hâlâ orada çalışıyor, bu yüzden Almanca şimdiki zamanı kullanır.",
+     "Çoğulun yönelme hâli -n ister: Jahren."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "Satın alma işi bitti: vor + geçmiş zaman biçimi.",
+     "seit için hâlâ süren bir şey gerekir.",
+     "bei süre için değil, kişiler ve yerler içindir."
+    ]
+   ]
+  },
+  {
+   "title": "gegenüber ve außer: şehir planında ve tabelalarda",
+   "text": "**gegenüber** iki şeyin karşı karşıya olduğunu söyler, örneğin bir sokağın iki yanında. Aynı anlamla iki türlü söyleyebilirsiniz: **gegenüber dem** Park ya da **gegenüber vom** Park (von + dem).\n\nmir ya da dir gibi kelimelerle gegenüber arkada durur: Im Kurs sitzt **mir** Oleh **gegenüber**. Bunu yalnızca tanımanız yeter.\n\n**außer** bir gruptan bir kişiyi ya da bir nesneyi çıkarır: Alle sind da **außer** meinem Bruder. Kardeşim orada değil. Tabelalarda sık sık şunu okursunuz: täglich **außer** Montag. Dükkân pazartesi günü kapalıdır.\n\nBüyük alışveriş merkezlerinde, katların yazdığı bir bilgi panosu vardır. Sınavda böyle panolar çıkar. Her şeyi okumayın. Neye ihtiyacınız olduğuna karar verin, örneğin ayakkabı, ve onu içeren kelimeyi arayın.",
+   "examples": [
+    "Kütüphane, postanenin tam karşısında.",
+    "Evimin karşısında bir benzin istasyonu var.",
+    "Bugün patronum (kadın) dışında kimse çalışmıyor.",
+    "Kafe pazartesi hariç her gün açık."
+   ],
+   "checks": [
+    [
+     "Dinleyin. Bugün kursta kim yok?",
+     "außer Priya: orada olmayan kişi odur.",
+     "Ötekilerin hepsi orada.",
+     "Bir kişi eksik."
+    ],
+    [
+     "Hangi kelimeler uygun?",
+     "die Reinigung → gegenüber der Reinigung.",
+     "Bu yönelme hâli değil.",
+     "die Reinigung denir, bu yüzden dem yanlıştır."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Bu, Goethe sınavında okumanın 2. bölümüne benziyor: bir bilgi panosu. Nereye gidersiniz? Sınavda cevaplardan biri çoğu zaman „anderer Stock“ olur (başka kat). Burada „anderer Ort“ yazıyor (başka yer).",
+   "checks": [
+    [
+     "Oğlunuz beş yaşında ve yeni ayakkabıya ihtiyacı var. Nereye gidersiniz?",
+     "„Kleidung und Schuhe für Kinder“: üçüncü kat.",
+     "Orada yetişkinler için giysiler var.",
+     "Üçüncü kata bakın: çocuk eşyaları orada."
+    ],
+    [
+     "Bisikletinizin bir lastiği bozuk. Nereye gidersiniz?",
+     "Araba ve bisiklet tamirhanesi binanın arkasında: „Hinter dem Haus“.",
+     "Orada kitaplar, telefonlar ve mobilyalar var.",
+     "Orada kuaför ve diş doktoru var."
+    ],
+    [
+     "Günlerden pazar, saat dokuz buçuk. Ne satın alabilirsiniz?",
+     "Pazar günü yalnızca fırın açık: 8'den 11'e kadar.",
+     "Çiçekçi pazar günü kapalı: „täglich außer Sonntag“.",
+     "Birinci kat pazar günü kapalı."
+    ]
+   ]
+  },
+  {
+   "task": "Priya, Amina'ya yeni sokağını anlatıyor. Mesajı okuyun ve cevaplayın. Sonra mit, bei, seit, von ve zu'dan sonraki bütün kelimeleri arayın.",
+   "checks": [
+    [
+     "Arjun işe nasıl gidiyor?",
+     "„Arjun fährt täglich mit dem Rad zur Arbeit.“",
+     "Arabaya yalnızca hafta sonu ihtiyaç duyuyorlar.",
+     "Süpermarkete yürüyen Priya. Arjun bisikletle gidiyor."
+    ],
+    [
+     "Priya ile komşusu nerede çay içti?",
+     "„Danach haben wir bei ihr Tee getrunken.“ ihr burada komşudur.",
+     "Önce pazardaydılar.",
+     "bei ihr, komşunun evinde demektir."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "„Außer ihr kenne ich im Haus noch niemanden“: orada yalnızca bir kişiyi tanıyor.",
+     "Außer ihr … niemanden: yalnızca bu komşuyu tanıyor."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "der Bus denir, der de mit'ten sonra dem olur.",
+  "Çoğulun yönelme hâli: den, isimde de -n.",
+  "mit'ten sonra soru kelimesi wem'dir.",
+  "seit yönelme hâli ister: einem Jahr. Zaman genellikle yerden önce gelir.",
+  "Artikel atılamaz: zu dem = zum.",
+  "Bir kişiden: aus değil, von.",
+  "zu Hause bulunduğunuz yer, nach Hause gittiğiniz yerdir."
+ ],
+ "cloze": {
+  "task": "Diego, Priya'ya yazıyor. Her boşluk için doğru kelimeleri seçin.",
+  "why": [
+   "die Arbeit → von der. Nereden geldiğini söylüyor: Woher?",
+   "Scooter hâlâ orada: seit.",
+   "Ulaşım aracı: mit dem Bus.",
+   "Çoğulun yönelme hâli: meinen Freunden.",
+   "Bir kişinin evinde: bei Jonas.",
+   "die Kirche → gegenüber der Kirche."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun. İlk ikisi, konuşma sınavının 1. bölümündeki gibi kartlardır: başka bir kişiye Sie ile bir soru sorun. Sonra sizinle ilgili cümleleri tamamlayın. Ardından örnek cevaba bakın.",
+  "startsText": [
+   "İşe nasıl gidiyorsunuz?",
+   "Kiminle birlikte oturuyorsunuz?",
+   "Üç yıldır Almanya'da yaşıyorum.",
+   "İşten sonra sık sık süpermarkete giderim.",
+   "Evimin karşısında bir park var."
+  ],
+  "task": "Şimdi bir arkadaşınıza kısa bir mesaj yazın (25 ila 40 kelime). Cumartesi günü şehirde buluşmak istiyorsunuz.",
+  "points": [
+   "Ondan önce neredesiniz ve ne zamana kadar?",
+   "Şehre neyle gideceksiniz?",
+   "Tam olarak nerede ve saat kaçta buluşacaksınız?"
+  ],
+  "check": [
+   "Üç maddenin hepsi hakkında bir şey yazdım.",
+   "mit, bei, zu ve gegenüber'den sonra yönelme hâlini kullandım.",
+   "„zu dem“ değil, beim, vom, zum ya da zur kullandım.",
+   "Bir selamlama var ve sonda adım yazıyor."
+  ]
+ },
+ "words": [
+  [
+   "dışında, hariç",
+   "Burada senden başka kimseyi tanımıyorum."
+  ],
+  [
+   "karşısında",
+   "Postane, istasyonun karşısında."
+  ],
+  [
+   "kilise",
+   "Kilise 200 yaşında."
+  ],
+  [
+   "pazar",
+   "Meyveyi pazardan alırım."
+  ],
+  [
+   "park",
+   "Pazar günü parka gidiyoruz."
+  ],
+  [
+   "merkez",
+   "Otel merkezde."
+  ],
+  [
+   "süpermarket",
+   "Süpermarket saat 22'de kapanıyor."
+  ],
+  [
+   "alışveriş merkezi",
+   "Alışveriş merkezinde çok dükkân var."
+  ],
+  [
+   "fırıncı; fırın (kadın: die Bäckerin)",
+   "Fırın pazar günü de açık."
+  ],
+  [
+   "kuaför, berber (kadın: die Friseurin)",
+   "Saat üçte kuaförde randevum var."
+  ],
+  [
+   "kütüphane",
+   "Kütüphanede rahat çalışabiliyorum."
+  ],
+  [
+   "tamirhane, atölye",
+   "Arabam tamirhanede."
+  ],
+  [
+   "kuru temizleyici; temizlik",
+   "Kuru temizleyiciye iki gömlek götürdüm."
+  ],
+  [
+   "bisiklet (Fahrrad'ın kısası); tekerlek",
+   "Bisikletim evin önünde duruyor."
+  ],
+  [
+   "lastik (tekerlek için)",
+   "Bisikletim için iki lastiğe ihtiyacım var."
+  ],
+  [
+   "araba",
+   "Araba on yaşına geldi bile."
+  ],
+  [
+   "scooter, küçük motosiklet",
+   "Scooter 900 euro tuttu."
+  ],
+  [
+   "her yerde",
+   "Burada her yerde kafe var."
+  ],
+  [
+   "doğrudan, tam",
+   "Durak, evin tam önünde."
+  ],
+  [
+   "her gün",
+   "Dükkân her gün saat 20'ye kadar açık."
+  ],
+  [
+   "motor",
+   "Motor çok gürültülü."
+  ],
+  [
+   "diş doktoru (kadın: die Zahnärztin)",
+   "Diş doktorunun bugün vakti yok."
+  ],
+  [
+   "kasap (bazı bölgelerde: Fleischer)",
+   "Kasap salata da satıyor."
+  ],
+  [
+   "şehir merkezi",
+   "Şehir merkezinde park yeri bulmak zor."
+  ],
+  [
+   "benzin istasyonu",
+   "Benzin istasyonu gece gündüz açık."
+  ],
+  [
+   "posta kutusu",
+   "Posta kutusu kapının yanında."
+  ]
+ ],
+ "practice": [
+  [
+   "Hangi kelimeleri duyuyorsunuz?",
+   "den, sonunda n ile, ve Kollegen: birden çok kişi."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "der Zug → mit dem Zug."
+  ],
+  [
+   "Soruyu ve cevabı eşleştirin.",
+   "von nereden, zu ise nereye olduğunu söyler. Öteki üç cevap, sorudaki kelimeyle başlar."
+  ],
+  [
+   "Kelimeyi yönelme hâlinde yazın.",
+   "der Freund → mit einem Freund."
+  ],
+  [
+   "Artikeli yönelme hâlinde yazın.",
+   "die Nachbarin → mit der Nachbarin."
+  ],
+  [
+   "Artikeli yönelme hâlinde yazın.",
+   "der Film → nach dem Film."
+  ],
+  [
+   "Kelimeyi yönelme hâlinde yazın.",
+   "die Großeltern çoğuldur: bei unseren Großeltern."
+  ],
+  [
+   "İsmi yönelme hâlinde yazın.",
+   "Çoğulun yönelme hâli: die Schüler → mit den Schülern."
+  ],
+  [
+   "İsmi doğru biçimde yazın.",
+   "drei → çoğul: die Monate, seit'tan sonra -n ile."
+  ],
+  [
+   "Saçınızı yeni kestirdiniz. Hangi cümle doğru?",
+   "Bir kişiden: von + dem = vom."
+  ],
+  [
+   "Kısa biçimi yazın.",
+   "zu + dem = zum."
+  ],
+  [
+   "Kısa biçimi yazın.",
+   "zu + der = zur."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "die Schweiz artikelli bir ülkedir: in die Schweiz."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "die Nachbarin → mit der Nachbarin."
+  ],
+  [
+   "Kişi (kadın) salı günü nerede? Dinleyin ve seçin. (Sınavda dinlemenin 2. bölümündeki gibi.)",
+   "am Dienstag: zum Friseur. Yani salı günü beim Friseur."
+  ],
+  [
+   "Dükkânlar ne zaman kapalı? Dinleyin ve seçin.",
+   "außer am Sonntag: her gün, ama pazar günü değil."
+  ],
+  [
+   "Kelimeleri sıraya koyun. seit ile başlayın: O (erkek), bir aydır Köln'de bir firmada çalışıyor.",
+   "Önce zaman, sonra fiil, sonra kişi."
+  ],
+  [
+   "Kelimeleri sıraya koyun. nach ile başlayın: Yemekten sonra kasap dükkânına gidiyoruz.",
+   "nach dem Essen 1. konumdadır, bu yüzden hemen ardından gehen gelir."
+  ],
+  [
+   "Sorunun kelimelerini sıraya koyun: Tatile kiminle gittin?",
+   "mit wem, sonra bist, sonda da gefahren."
+  ],
+  [
+   "Cümleyi seit ile yazın.",
+   "Hâlâ sürüyor: şimdiki zaman ve seit + yönelme hâli."
+  ],
+  [
+   "Kişiyi duymadınız. Bir arkadaşınıza soru sorun.",
+   "mit'ten sonra bir kişi: mit wem."
+  ],
+  [
+   "Yolu tarif ediyorsunuz. Hangi cümle doğru?",
+   "die Bank → gegenüber der Bank."
+  ],
+  [
+   "Arabalar nerede tamir edilir? Kelimeyi yazın.",
+   "die Werkstatt tamir yapılan yerdir."
+  ],
+  [
+   "aus mu, bei mi, von mu? Kelimeyi yazın.",
+   "Bir şeyi veren kişi: von."
+  ],
+  [
+   "Doğru biçimi yazın.",
+   "fahren A'dan B'ye gider: ich bin gefahren."
+  ],
+  [
+   "Fiili geçmiş zamanda yazın.",
+   "es gibt → früher: es gab."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Wen ya da was? Den Schlüssel, belirtme hâli. vergessen haben alır."
+  ],
+  [
+   "Cümleyi dün için yazın.",
+   "habe 2. konumda, gekauft sonda."
+  ],
+  [
+   "Almanca söyleyin: Bir yıldır parkın karşısında oturuyorum.",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Bugün pazara kiminle gidiyorsun?",
+   ""
+  ]
+ ]
+}

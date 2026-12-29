@@ -1,0 +1,613 @@
+{
+ "title": "Nerede duruyor? Nereye koyuyorsun? İki hâlli edatlar — Wo steht es? Wohin stellst du es?",
+ "intro": "Bir rafın yerini değiştiriyorsunuz, sofrayı kuruyorsunuz ya da cep telefonunuzu arıyorsunuz. Her seferinde bir şeyin nerede **olduğunu** ya da onu nereye **koyduğunuzu** söylersiniz. Almanca burada açık bir ayrım yapar: auf **dem** Tisch ya da auf **den** Tisch. Bu derste iki hâl alabilen dokuz küçük kelimeyi ve onlarla kullanılan stellen ve stehen gibi fiilleri öğreneceksiniz.",
+ "goals": [
+  "bir şeyin nerede olduğunu söylemek: **Die Tasse steht auf dem Tisch**",
+  "bir şeyi nereye koyduğunuzu söylemek: **Ich stelle die Tasse auf den Tisch**",
+  "**stellen, legen, hängen** ile **stehen, liegen, hängen** arasında seçim yapmak",
+  "bir şeyin nerede olduğunu sormak ve cevabı anlamak",
+  "bir odayı ya da fotoğrafı anlatmak"
+ ],
+ "dialogue": {
+  "scene": "Priya ile Arjun oturma odalarını düzenliyor. Sonra Arjun cep telefonunu bulamıyor. Önce dinleyin ve soruları cevaplayın. Sonra karşılaştırın: nerede **auf dem**, nerede **auf den** yazıyor?",
+  "lines": [
+   "Sonunda raf hazır! Onu nereye koyuyoruz?",
+   "Duvara, pencere ile kapının arasına.",
+   "Tamam. Peki televizyon? Hâlâ yerde duruyor.",
+   "Onu rafın yanına koyarız.",
+   "Posteri kanepenin üstüne asıyoruz, tamam mı?",
+   "Evet, memnuniyetle. Cep telefonumu gördün mü? Masanın üstündeydi.",
+   "Onu çekmeceye koydum.",
+   "Çekmecede yalnızca kalemler var.",
+   "O zaman belki yastığın altındadır.",
+   "Hayır … Ah, işte! Koltuğun içine sıkışmış."
+  ],
+  "checks": [
+   [
+    "Rafı nereye koyuyorlar?",
+    "„An die Wand, zwischen das Fenster und die Tür.“",
+    "Oraya poster asılıyor.",
+    "Priya oraya cep telefonunu koydu."
+   ],
+   [
+    "Televizyon başta nerede?",
+    "„Er steht noch auf dem Boden.“",
+    "Oraya daha sonra konacak.",
+    "Masanın üstünde olan cep telefonuydu."
+   ],
+   [
+    "Arjun cep telefonunu nerede buluyor?",
+    "„Ah, hier! Es steckt im Sessel.“",
+    "Orada yalnızca kalemler var.",
+    "Priya öyle düşünüyor, ama Arjun hayır diyor."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "İki soru: Wohin? ve Wo?",
+   "text": "A1'de bir şeyin nerede olduğunu söylediniz: Die Tasse ist auf **dem** Tisch. Soru **Wo?** (nerede), hâl ise **yönelme hâlidir** (Dativ).\n\nŞimdi ikinci soru: **Wohin?** (nereye). Fincanı alıp masaya koyuyorsunuz. Önce başka bir yerdeydi. Şimdi yeni bir yeri var. Burada **belirtme hâli** (Akkusativ) gelir: Ich stelle die Tasse auf **den** Tisch.\n\nYani kendinize şunu sorun: bir şey ya da biri **yeni bir yere** mi geliyor?\n\n• Evet: Wohin? → belirtme hâli\n• Hayır, zaten orada: Wo? → yönelme hâli\n\nDokuz küçük kelime böyle çalışır. Tablo onları zaten yerinde duran nesnelerle gösterir, yani yönelme hâlini görürsünüz. Aşağıdaki ilk iki örnekte aynı kedi var, bir kez Wohin?, bir kez de Wo? ile.",
+   "head": [
+    "kelime",
+    "Wo?",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "içinde",
+     "kenarında, -de (duvarda, kapıda)",
+     "üstünde",
+     "altında",
+     "üzerinde, yukarısında (değmeden)",
+     "önünde",
+     "arkasında",
+     "yanında",
+     "arasında"
+    ]
+   ],
+   "examples": [
+    "Kedi kanepenin altına koşuyor (oraya gidiyor).",
+    "Kedi kanepenin altında uyuyor.",
+    "Saati kapının üstüne asıyorum.",
+    "Evin önünde bir araba duruyor."
+   ],
+   "checks": [
+    [
+     "Bu cümle hangi soruya cevap veriyor?",
+     "Cep telefonu yeni bir yere konuyor, den de belirtme hâlini gösteriyor.",
+     "Wo? için auf dem Tisch gerekirdi.",
+     "Woher bir şeyin nereden geldiğini sorar."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "Wo? Yönelme hâli: die Zeitung → unter der Zeitung.",
+     "Cep telefonu zaten orada, bu yüzden yönelme hâli gerekir.",
+     "die Zeitung denir, bu yüzden dem yanlıştır."
+    ]
+   ],
+   "note": "Dikkat: Türkçede “masaya” yönelme hâlidir. Almancada ise nereye? (Wohin?) sorusunda belirtme hâli gelir: auf **den** Tisch. Nerede? (Wo?) sorusunda yönelme hâli gelir: auf **dem** Tisch."
+  },
+  {
+   "title": "den mi, dem mi? Tam tablo",
+   "text": "Burada **in** ve **auf** kelimelerini der, die, das ve çoğul ile görüyorsunuz. Öteki yedi kelime de aynı şekilde çalışır.\n\nÜç kısa biçim hem konuşurken hem yazarken normaldir:\n\n• in + dem = **im**, in + das = **ins**\n• an + dem = **am**, an + das = **ans**\n\nauf ile çoğunlukla uzun biçim auf das yazılır. Sohbette sık sık aufs duyarsınız.\n\n**ein** ve **mein** aynı kalıba uyar: in **einen** Schrank, in **einem** Schrank; auf **meine** Decke, auf **meiner** Decke.\n\n**den**'e dikkatle bakın. İki görevi vardır:\n\n• tek nesne, Wohin?: auf **den** Stuhl\n• birden çok nesne, Wo?: auf **den** Stühle**n**\n\nİsmin sonundaki **-n** çoğu zaman farkı görmenize yardım eder. Kelimenin sonunu dinleyin: auf den **Tisch** tek masadır, auf die Tisch**e** ve auf den Tisch**en** birden çok masadır.",
+   "head": [
+    "isim",
+    "Wohin?",
+    "Wo?"
+   ],
+   "examples": [
+    "Lütfen gazeteyi koltuğun üstüne koy!",
+    "Buzdolabında süt yok.",
+    "Parayı cebime soktum.",
+    "Çekmecelerde havlular var."
+   ],
+   "checks": [
+    [
+     "Hangi kelimeler uygun?",
+     "Wohin? der Kühlschrank → in den Kühlschrank.",
+     "im yönelme hâlidir (Wo?). Ama süt yeni bir yere konuyor.",
+     "der Kühlschrank denir, bu yüzden in der yanlıştır."
+    ],
+    [
+     "Hangi kelimeler uygun?",
+     "Wo? Çoğulun yönelme hâli: in den Regalen, -n ile.",
+     "in die, Wohin? içindir. Kitaplar zaten orada.",
+     "im tek bir nesne içindir, ama Regalen çoğuldur."
+    ]
+   ]
+  },
+  {
+   "title": "stellen mi, stehen mi? legen mi, liegen mi?",
+   "text": "Almancada fiil çiftleri vardır. Biri ne yaptığınızı, öteki sonra nesnelerin nasıl durduğunu söyler.\n\n**stellen, legen, setzen**: biri bir şeyin yerini değiştirir. Soru Wohin?, belirtme hâli.\n\n**stehen, liegen, sitzen**: bir şey zaten oradadır. Soru Wo?, yönelme hâli.\n\nHangi çift gerekir?\n\n• **stellen, stehen**: dik duran ya da tabanı veya ayakları olan şeyler: şişeler, fincanlar, mobilyalar, arabalar. Tabaklar da: Der Teller **steht** auf dem Tisch.\n• **legen, liegen**: yatık duran şeyler: kâğıt, havlu, cep telefonu, bıçak. Şehirler de: Köln **liegt** am Rhein.\n• **setzen, sitzen**: insanlar ve hayvanlar. Kendiniz otururken şöyle dersiniz: Ich **setze mich** auf den Stuhl.\n\nÜnlüleri dinleyin. l**e**gen'de uzun bir e, l**ie**gen'de uzun bir i duyarsınız. st**e**llen'de e kısadır.",
+   "note": "Türkçede şişe için de gazete için de “koymak” dersiniz. Almancada nasıl durduğunu da söylersiniz: şişe dik durur (stellen), gazete yatar (legen).",
+   "head": [
+    "çift",
+    "Wohin? (ben yapıyorum)",
+    "Wo? (orada duruyor)"
+   ],
+   "examples": [
+    "Tencereyi ocağın üstüne koy, lütfen!",
+    "Tabaklar zaten masada.",
+    "Bıçak çatalın yanında duruyor.",
+    "Sinemada üçüncü sırada oturuyoruz."
+   ],
+   "checks": [
+    [
+     "Hangi fiil uygun?",
+     "Şişe zaten orada, tabanı üstünde duruyor: stehen.",
+     "stellen bir insanın yaptığı iştir. Onu şişe yapmaz.",
+     "legen, bir insanın yatık duran nesnelerle yaptığı iştir."
+    ],
+    [
+     "Hangi fiil uygun?",
+     "Bunu ich yapıyor, gazete de yatık durur: legen.",
+     "liegen nesne almaz. Ben yatmıyorum, gazeteyi oraya koyuyorum.",
+     "sitzen insanlar ve hayvanlar içindir ve nesne almaz."
+    ],
+    [
+     "Dinleyin. Hangi fiili duyuyorsunuz?",
+     "Uzun bir i duyuyorsunuz: liegen.",
+     "legen'de uzun bir e duyarsınız.",
+     "leben'de uzun bir e ve bir b vardır."
+    ]
+   ]
+  },
+  {
+   "title": "hängen, stecken ve geçmiş zaman",
+   "text": "**hängen** ve **stecken** iki görev için de tek biçim kullanır. Farkı yalnızca hâl gösterir.\n\n• Ich **hänge** das Poster an **die** Wand. Das Poster **hängt** an **der** Wand.\n• Ich **stecke** den Schlüssel in **die** Tür. Der Schlüssel **steckt** in **der** Tür.\n\nstecken bir şeyin dar bir yere sokulması demektir: bir anahtar, bir kart, cebe sokulan bir el.\n\nGeçmişte, iş bildiren fiiller düzenlidir: ge- ve -t. Wo? fiilleri düzensizdir ve -en ile biter: gestanden, gelegen, gesessen. Yalnızca **stecken** ikisi için aynı biçimi kullanır: gesteckt. **hängen**'in iki geçmiş biçimi vardır: Ich habe das Bild an die Wand **gehängt**. Das Bild hat an der Wand **gehangen**.\n\nBütün bu fiiller Almanya'nın büyük bölümünde **haben** alır. stehen, liegen, sitzen ve hängen (Wo?) için güneyde, Avusturya'da ve İsviçre'de sein kullanılır: Ich bin gestanden, ich bin gesessen.",
+   "head": [
+    "fiiller",
+    "Wohin? (iş)",
+    "Wo? (oradaydı)"
+   ],
+   "examples": [
+    "Anahtar nereye takılıydı? (hangi kilitte ya da cepte)",
+    "Ceketimi kapının arkasına kim astı?",
+    "Havlu banyoda asılıydı.",
+    "İki saat parkta oturduk."
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "Bunu biri yaptı: düzenli, -t ile.",
+     "gehangen zaten orada asılı duran bir şey içindir.",
+     "Böyle bir biçim yoktur."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "Kitap zaten oradaydı: liegen, gelegen.",
+     "gelegt için kitabı bir yere koyan biri gerekir.",
+     "liegen düzensizdir: gelegen."
+    ]
+   ]
+  },
+  {
+   "title": "Im Park joggen: bir yerin içinde hareket etmek",
+   "text": "Birçok öğrenen şöyle düşünür: hareket varsa belirtme hâli gelir. Bu tam doğru değildir. Yeniden sorun: **yeni bir yer** var mı?\n\nIch **jogge im** Park. Çok hareket ediyorum, ama hep parkın içindeyim. Yeni yer yok: Wo? + yönelme hâli.\n\nIch **gehe in den** Park. Önce dışarıdaydım. Şimdi içeri giriyorum: Wohin? + belirtme hâli.\n\nspielen, tanzen, arbeiten, einkaufen için de aynıdır: Die Kinder spielen **im** Garten. Ich kaufe **auf dem** Markt ein.\n\nBu kelimelerle günlük hayattan bazı kalıplar:\n\n• in die Schweiz, in die Türkei – in der Schweiz, in der Türkei\n• ans Meer – am Meer\n• auf den Markt – auf dem Markt\n• ins Bett – im Bett\n• an die Wand – an der Wand",
+   "head": [
+    "Wohin? yeni yer",
+    "Wo? yerin içinde"
+   ],
+   "examples": [
+    "Akşamları sık sık şehirde yürüyüş yaparız.",
+    "Yazın deniz kenarına gidiyoruz.",
+    "Sofia saat sekizde yatıyor.",
+    "Pazardan domates aldım."
+   ],
+   "checks": [
+    [
+     "Hangi kelimeler uygun?",
+     "Hareket ediyor, ama içeride kalıyor: Wo? + yönelme hâli.",
+     "Burada içeri girmiyor. İçeride yüzüyor.",
+     "auf dem, binanın üstünde demek olurdu. O, içeride yüzüyor: im."
+    ],
+    [
+     "Hangi kelimeler uygun?",
+     "Dışarıdan geliyor: Wohin? + belirtme hâli.",
+     "im Büro birinin zaten nerede olduğunu söyler.",
+     "am bir şeyin kenarı içindir ve yönelme hâlidir."
+    ]
+   ],
+   "note": "Türkçe size yardım eder: “parkta koşuyorum” (-de) → **im** Park, “parka gidiyorum” (-e) → **in den** Park."
+  },
+  {
+   "title": "Kural yardım etmediğinde: zaman",
+   "text": "Wohin ve Wo kuralı **yerler** içindir. **Zaman** için soru **Wann?** olur ve o zaman in, an, vor ve zwischen **yönelme hâli** ister:\n\n• **im** Mai, **im** Winter, **in der** Nacht\n• **am** Montag, **am** Abend\n• **vor einem** Jahr, **vor einer** Woche\n• **zwischen dem** 3. und **dem** 7. Mai\n\nYani „vor einen Monat“ değil, vor **einem** Monat dersiniz.\n\nKuralın ikinci bir sınırı var. Bazı fiillerin sabit bir eşi vardır, örneğin **warten auf** (beklemek): Ich warte auf **den** Bus. Burada kimse yeni bir yere gitmiyor, ama hâl belirtme hâlidir. Böyle fiiller çift olarak öğrenilir ve ileride ayrı bir dersleri vardır. Şimdilik yalnızca warten auf + belirtme hâli kalıbını aklınızda tutun.",
+   "head": [
+    "Wann?",
+    "örnek"
+   ],
+   "examples": [
+    "Geceleri burası çok sakin.",
+    "Halıyı bir ay önce aldık.",
+    "Akşamları sık sık içeride otururuz.",
+    "Uzun zamandır otobüsü bekliyoruz."
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "Wann? Yönelme hâli: vor einer Woche.",
+     "eine belirtme hâlidir. Zaman için yönelme hâli gerekir.",
+     "die Woche denir, bu yüzden -er gerekir."
+    ],
+    [
+     "Hangi kelime uygun?",
+     "warten auf + belirtme hâli: der Zug → den Zug.",
+     "warten auf sabit bir hâl ister: belirtme hâli.",
+     "auf'tan sonra Wer? biçimi kullanılamaz."
+    ]
+   ]
+  },
+  {
+   "title": "oben, unten, drinnen, draußen: bir fotoğrafı anlatmak",
+   "text": "Bu kelimeler bir şeyin nerede olduğunu **isim olmadan** söyler. Bu yüzden hâl de yoktur: Das Bad ist **oben**. Die Kinder sind **draußen**.\n\nWohin? için önüne **nach** koyarsınız: Ich gehe **nach oben**. Kommt ihr **nach draußen**?\n\nİsim varsa bu dersteki dokuz kelimeyi kullanırsınız: oben, ama **auf dem** Schrank.\n\nDTZ sınavında bir fotoğrafı anlatırsınız. Belli bir sırayla ilerleyin, o zaman hiçbir şeyi unutmazsınız:\n\n1. Auf dem Foto sehe ich eine Küche.\n2. In der Mitte steht ein Tisch. Links … Rechts …\n3. Vorn sitzt eine Frau. Hinten steht ein Mann.\n4. An der Wand hängt …\n\nResimli dinleme bölümlerinde son bilgiyi bekleyin. İnsanlar çoğu zaman önce iki yanlış yere bakar.",
+   "head": [
+    "Wo?",
+    "Wohin?",
+    "anlamı"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "yukarıda, üst katta",
+     "aşağıda, alt katta",
+     "önde",
+     "arkada",
+     "içeride",
+     "dışarıda",
+     "karşı tarafta, şurada"
+    ]
+   ],
+   "examples": [
+    "Odanın arka tarafında bir koltuk duruyor.",
+    "Şu tarafta bir yer daha boş.",
+    "Tuvalet yukarıda mı, aşağıda mı?",
+    "İçeri gel, yağmur yağıyor!"
+   ],
+   "checks": [
+    [
+     "Hangi kelime uygun?",
+     "Yağmur yağıyor, bu yüzden içeride yiyorlar. Wo? nach olmadan.",
+     "Yağmur yağıyor. Kimse dışarıda yemez.",
+     "nach drinnen, Wohin? sorusuna cevap verir. Burada soru Wo?"
+    ],
+    [
+     "Arkadaşınız yukarıda. Siz aşağıda, mutfaktasınız. Ne dersiniz?",
+     "Wohin? nach unten.",
+     "Wohin? için gereken nach eksik.",
+     "unter bir isim ister: unter den Tisch."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Lena bir haftalığına bir yere gidiyor. Amina eve ve kediye bakıyor. Notu okuyun ve soruları cevaplayın.",
+   "checks": [
+    [
+     "Amina mektupları nereye koyuyor?",
+     "„Leg die Post bitte auf den Tisch in der Küche.“",
+     "Mektuplar posta kutusundan geliyor. Amina onları oradan alıyor.",
+     "Orada anahtar asılı."
+    ],
+    [
+     "Kedinin yemeği nerede?",
+     "„Ihr Essen steht unten im Schrank, links neben dem Herd.“",
+     "Oraya su konacak.",
+     "Orada kahve ve fincanlar var."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "„… brauchen täglich Wasser“: bir kez değil, her gün.",
+     "Bir daha bakın: balkondaki bitkilere her gün su gerekiyor."
+    ]
+   ]
+  },
+  {
+   "task": "Iryna ile Oleh sabah birbirlerine yazıyor. Sohbeti okuyun. Dikkat edin: birçok yerin adı geçiyor, ama yalnızca biri doğru.",
+   "checks": [
+    [
+     "Çanta şimdi nerede?",
+     "Sofia sabah oradaydı, çanta da bitkilerin arasında duruyor.",
+     "Oleh onu dün oraya koymuştu, ama şimdi orada yalnızca onun bavulu var.",
+     "Arabada yalnızca bir ceket var."
+    ],
+    [
+     "Kapının arkasında ne var?",
+     "„Dort steht nur dein Koffer.“",
+     "Ceket arabada.",
+     "Bitkiler balkonda."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Kitabı yeni bir yere koyuyorsunuz: Wohin? + belirtme hâli.",
+  "Zaten orada: Wo? + yönelme hâli.",
+  "Bunu şişeyle ben yapıyorum: stellen. stehen nesne almaz.",
+  "Köpek oradaydı: liegen, gelegen.",
+  "in + das = ins. Artikel atılamaz.",
+  "vor ile söylenen zaman yönelme hâli ister.",
+  "Wohin? için nach gerekir."
+ ],
+ "cloze": {
+  "task": "Arjun, Jonas'a oturma odasını anlatıyor. Her boşluk için doğru kelimeyi seçin.",
+  "why": [
+   "Zaten orada: Wo? die Wand → an der Wand.",
+   "Onu oraya koydular: Wohin? das Fenster'de das aynı kalır.",
+   "Bunu Priya yaptı: düzenli, gehängt.",
+   "Kitaplar orada duruyor: liegen. legen ve stellen için bir insan gerekir.",
+   "sitzen: Wo? der Balkon → auf dem Balkon.",
+   "Bisiklet yeni bir yere konuyor: in den Garten."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun. DTZ'de konuşmanın 2. bölümündeki gibi, bir oda fotoğrafı düşünün ya da kendi odanıza bakın. Cümleleri tamamlayın. Sonra örnek cevaba bakın.",
+  "startsText": [
+   "Fotoğrafta bir mutfak görüyorum.",
+   "Ortada bir masa duruyor.",
+   "Duvarda bir saat asılı.",
+   "Önde solda bir kadın sandalyede oturuyor.",
+   "Cep telefonum yatağın yanında duruyor."
+  ],
+  "task": "Siz yokken bir arkadaşınız hafta sonu evinizde kalıyor. Kısa bir not yazın (25 ila 40 kelime).",
+  "points": [
+   "Anahtar nerede?",
+   "Havlular ve kahve nerede?",
+   "Arkadaşınız gitmeden önce ne yapmalı?"
+  ],
+  "check": [
+   "Üç maddenin hepsi hakkında bir şey yazdım.",
+   "Nesnelerin durduğu yerler için yönelme hâlini kullandım.",
+   "“Oraya koy” demek için stellen, legen ya da hängen + belirtme hâli kullandım.",
+   "Bir selamlama var ve sonda adım yazıyor."
+  ]
+ },
+ "words": [
+  [
+   "asmak; asılı olmak",
+   "Ceketin kapının arkasında asılı."
+  ],
+  [
+   "fincan",
+   "Bir fincan çay ister misin?"
+  ],
+  [
+   "tabak",
+   "Tabaklar hâlâ kirli."
+  ],
+  [
+   "bıçak",
+   "Dikkat, bıçak yeni!"
+  ],
+  [
+   "çatal",
+   "Bir çatal daha eksik."
+  ],
+  [
+   "kaşık",
+   "Kahve için bir kaşığa ihtiyacım var."
+  ],
+  [
+   "tencere",
+   "Pilav hâlâ tencerede."
+  ],
+  [
+   "havlu",
+   "Bir havlu getir, lütfen!"
+  ],
+  [
+   "sabun",
+   "Sabun güzel kokuyor."
+  ],
+  [
+   "televizyon",
+   "Televizyonu kapat, lütfen!"
+  ],
+  [
+   "poster (süs için)",
+   "Posteri Berlin'den aldım."
+  ],
+  [
+   "afiş (bilgi veren, herkese açık yerlerde)",
+   "Afiş durakta asılı."
+  ],
+  [
+   "cihaz, alet",
+   "Bu cihaz bozuk."
+  ],
+  [
+   "sıra",
+   "Bu sırada boş yer kaldı mı?"
+  ],
+  [
+   "içeride",
+   "İçerisi sıcak."
+  ],
+  [
+   "karşı tarafta, şurada",
+   "Durak şurada, karşı tarafta."
+  ],
+  [
+   "boş",
+   "Buzdolabı boş."
+  ],
+  [
+   "dolu",
+   "Otobüs bugün çok dolu."
+  ],
+  [
+   "yuvarlak",
+   "Masamız yuvarlak."
+  ],
+  [
+   "rahat",
+   "Kanepe çok rahat."
+  ],
+  [
+   "kalem",
+   "Benim için bir kalemin var mı?"
+  ],
+  [
+   "duvar (içeride)",
+   "Duvar beyaz."
+  ],
+  [
+   "yer, zemin",
+   "Bugün yerleri temizliyorum."
+  ],
+  [
+   "battaniye; ayrıca: tavan",
+   "Üşüyorum. Battaniyen var mı?"
+  ],
+  [
+   "raf",
+   "Raf iki metre yüksekliğinde."
+  ],
+  [
+   "halı",
+   "Masanın altında bir halı var."
+  ],
+  [
+   "koltuk",
+   "Dedem sık sık koltukta uyur."
+  ],
+  [
+   "yastık",
+   "Yastıksız uyurum."
+  ],
+  [
+   "çekmece",
+   "Çekmece dolu."
+  ],
+  [
+   "(dar bir yere) sokmak, takmak; takılı olmak",
+   "Kartı makineye sok, lütfen!"
+  ]
+ ],
+ "practice": [
+  [
+   "Hangi cümle Wohin? sorusuna cevap veriyor?",
+   "Sandalye yeni bir yere konuyor, vor das da belirtme hâlidir."
+  ],
+  [
+   "Fincanlar nerede? Hangi cümle doğru?",
+   "Zaten oradalar: stehen + yönelme hâli."
+  ],
+  [
+   "Fiili ve geçmiş zaman biçimini eşleştirin.",
+   "stellen ve legen düzenlidir. Öteki üçü -en ile biter."
+  ],
+  [
+   "Wohin? Artikeli yazın.",
+   "Yeni yer: der Löffel → neben den Löffel."
+  ],
+  [
+   "Wo? Artikeli yazın.",
+   "Zaten orada: die Gabel → neben der Gabel."
+  ],
+  [
+   "Wo? Artikeli yazın.",
+   "Zaten orada: der Boden → auf dem Boden."
+  ],
+  [
+   "Wohin? Artikeli yazın.",
+   "Yeni yer: der Herd → auf den Herd."
+  ],
+  [
+   "Wo? Artikeli yazın. Birden çok yastık var.",
+   "Çoğulun yönelme hâli: zwischen den Kissen. Kissen zaten -n ile bitiyor."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "Yeni yer: die Tasche → in meine Tasche."
+  ],
+  [
+   "Fiili doğru biçimde yazın.",
+   "das Plakat = es: hängt."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "İş: stellen, gestellt. Yeni yer: belirtme hâli."
+  ],
+  [
+   "Hangi kelimeleri duyuyorsunuz?",
+   "Sonda n duyuyorsunuz: den. Oraya gidiyorlar, bu yüzden belirtme hâli."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "m duyuyorsunuz: dem. Bavul zaten orada."
+  ],
+  [
+   "Gözlük nerede? Dinleyin ve seçin.",
+   "İlk iki yer yanlış. Doğru olan sonuncusu."
+  ],
+  [
+   "Tabaklar nereye konuyor? Dinleyin ve seçin.",
+   "nicht ins Regal, sondern in den Schrank: sondern'den sonraki yer doğrudur."
+  ],
+  [
+   "Kelimeleri sıraya koyun. die Kinder ile başlayın: Çocuklar kalemlerini yere koydu.",
+   "haben 2. konumda, sonra nesne, sonra yer, sonda da gelegt."
+  ],
+  [
+   "Sorunun kelimelerini sıraya koyun: Gözlüğümü nereye koydun?",
+   "Wohin, sonra hast, sonda da gelegt."
+  ],
+  [
+   "Şimdi bunu siz yapıyorsunuz. Cümleyi stellen ile yazın.",
+   "Wohin? das Bett: neben das Bett."
+  ],
+  [
+   "Şimdi nerede? Cümleyi yazın.",
+   "Zaten orada: die Wand → an der Wand."
+  ],
+  [
+   "Cümleyi dün için yazın.",
+   "stellen → gestellt. Hâl aynı kalır."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Hareket ediyor, ama bahçede kalıyor: Wo? + yönelme hâli."
+  ],
+  [
+   "Kısa biçimi yazın.",
+   "Wohin? an + das = ans."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "vor ile zaman: yönelme hâli, einem Jahr."
+  ],
+  [
+   "voll kelimesinin karşıtını yazın.",
+   "leer = içinde hiçbir şey yok."
+  ],
+  [
+   "Kelimeyi doğru biçimde yazın.",
+   "Wem? die Nachbarin → meiner Nachbarin."
+  ],
+  [
+   "Koltuğu beğeniyorsunuz. Hangi cümle doğru?",
+   "Beğenilen şey öznedir, kişi ise yönelme hâlindedir."
+  ],
+  [
+   "Kısa biçimi yazın.",
+   "von + dem = vom."
+  ],
+  [
+   "Doğru biçimi yazın.",
+   "fahren A'dan B'ye gider: wir sind gefahren."
+  ],
+  [
+   "Almanca söyleyin: Fincanları dolaba koy, lütfen!",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Anahtar çekmecede.",
+   ""
+  ]
+ ]
+}

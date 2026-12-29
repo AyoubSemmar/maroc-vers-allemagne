@@ -1,0 +1,617 @@
+{
+ "title": "Yeni bir başlangıç: A2'ye hoş geldiniz — Neustart: Willkommen in A2",
+ "intro": "A2, Almanya'da tekrar tekrar yapacağınız bir şeyle başlıyor: yeni tanıştığınız insanlara kim olduğunuzu anlatırsınız ve onlara da aynısını sorarsınız. Cümlelerin çoğunu A1'den biliyorsunuz. Bu derste onları uzatıp birbirine bağlayacaksınız. Sonra A1'den kalan bir eksiği tamamlayacaksınız: **ein, kein, mein** için tam tablo. Aileniz, işiniz ve eviniz hakkındaki hemen her cümlede bu tabloya ihtiyacınız olur.",
+ "goals": [
+  "kendinizi 6 ila 8 cümleyle tanıtmak ve başkalarına hayatlarını sormak",
+  "tarihleri ve süreleri söylemek: **am dritten Mai, vom ersten bis zum zehnten Juni**",
+  "doğru biçimi üç soruyla bulmak: **Wer? Wen? Wem?**",
+  "**ein, kein, mein** ve **dein, sein, ihr, unser, euer, Ihr** kelimelerini üç hâlde de kullanmak",
+  "komşulardan, akrabalardan ve Almanca konuşulan ülkelerden söz etmek"
+ ],
+ "dialogue": {
+  "scene": "Bu akşam yeni bir kurs başlıyor. Diego, Leila ile tanışıyor. Birbirlerine sorular soruyorlar, çünkü daha sonra her biri ötekini tanıtacak. Önce dinleyin ve soruları cevaplayın. Sonra metni okuyun ve **mit** kelimesini arayın: ondan sonra hangi kelimeler geliyor?",
+  "lines": [
+   "İyi akşamlar, A2 kursuna hoş geldiniz! Lütfen partnerinize sorular sorun, sonra da onu tanıtın.",
+   "Merhaba, benim adım Diego. Ya senin?",
+   "Ben Leila. İranlıyım ve yalnızca bir yıldır Köln'de oturuyorum.",
+   "Yalnız mı oturuyorsun?",
+   "Hayır, kocam ve çocuklarımla. Bir oğlumuz ve bir kızımız var. Ya sen?",
+   "Ben iki arkadaşımla birlikte oturuyorum. Ailem Kolombiya'da.",
+   "Peki ne iş yapıyorsun?",
+   "Bir restoranda meslek öğrencisiyim. Ya sen? Hedefin ne?",
+   "Memleketimde doktordum. Burada da bir hastanede çalışmak istiyorum.",
+   "Almanca senin için zor mu?",
+   "Biraz. Her gün komşumla alıştırma yapıyorum. Emekli ve çok vakti var.",
+   "Evet, hazır mısınız? O zaman buyurun, Diego!"
+  ],
+  "checks": [
+   [
+    "Leila kiminle oturuyor?",
+    "Şöyle diyor: „mit meinem Mann und meinen Kindern“.",
+    "İki arkadaşıyla oturan kişi Diego.",
+    "Komşusuyla Almanca çalışıyor, ama onunla birlikte oturmuyor."
+   ],
+   [
+    "Diego ne iş yapıyor?",
+    "Orada meslek öğrencisi: „Ich bin Azubi in einem Restaurant.“",
+    "Memleketinde doktor olan kişi Leila'ydı.",
+    "Zaten bir restoranda işi var."
+   ],
+   [
+    "Leila'ya Almanca için kim yardım ediyor?",
+    "„Ich übe jeden Tag mit meiner Nachbarin.“",
+    "Kocasıyla oturuyor, ama başka biriyle alıştırma yapıyor.",
+    "Bir oğlu ve bir kızı var. Ona yardım ettiklerini söylemiyor."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Sizinle ilgili sekiz cümle",
+   "text": "Sınavda da gerçek hayatta da ilk dakikalar hemen hemen aynıdır: ad, ülke, şehir, aile, iş, diller, boş zaman. Tablo her konu için size **bir cümle** ve **ona uyan soruyu** verir. Bir sütunu kapatın, ötekini yüksek sesle söyleyin.\n\nSınavlar bunu şöyle kullanır:\n\n• **Goethe A2, konuşma sınavının 1. bölümü:** üzerinde tek kelime olan kartlar alırsınız, örneğin „Wohnort?“. Kelimeden bir soru yaparsınız, partneriniz cevap verir. Sonra rolleri değiştirirsiniz.\n• **telc A2 ve DTZ:** kendinizi tek başınıza tanıtırsınız, sonra size birkaç soru daha sorulur.\n\nTablodaki son satıra bakın. Ne zamandan beri burada olduğunuzu **seit** ve **şimdiki zaman** (Präsens) ile söylersiniz: Ich **wohne** seit zwei Jahren hier. Hâlâ burada oturuyorsunuz, bu yüzden Almanca şimdiki zamanı kullanır.",
+   "note": "Türkçede de şimdiki zaman kullanırsınız: “İki yıldır burada oturuyorum.” Fark şurada: Türkçede “-dır” sona eklenir, Almancada seit başta durur: seit zwei Jahren.",
+   "head": [
+    "kart",
+    "soru",
+    "cevap"
+   ],
+   "examples": [
+    "Ana dilim Arapça.",
+    "Nerede oturuyorsunuz? (Yaşadığınız yer neresi?)",
+    "Yalnızca bir aydır Almanya'dayım.",
+    "Çocuğum yok, ama bir evcil hayvanım var."
+   ],
+   "checks": [
+    [
+     "„Wohnort?“ kartını aldınız. Ne sorarsınız?",
+     "der Wohnort, şu anda oturduğunuz yerdir: wo + wohnen.",
+     "woher, bir kişinin hangi ülkeden geldiğini sorar.",
+     "Sie ile fiil -en ekini alır: wohnen."
+    ],
+    [
+     "Sekiz ay önce geldiniz ve hâlâ burada oturuyorsunuz. Ne dersiniz?",
+     "seit + şimdiki zaman: geçmişte başladı ve şimdi de sürüyor.",
+     "vor “önce” demektir. Şimdiki zamanla uyuşmaz.",
+     "seit'tan sonra yönelme hâli (Dativ) gerekir: Monaten, -n ile."
+    ]
+   ]
+  },
+  {
+   "title": "Her cümle ich ile başlamaz",
+   "text": "Hepsi **ich** ile başlayan sekiz cümle kulağa bir liste gibi gelir. Başa başka bir şey koyun: bir zaman, bir yer ya da bir konu. Metniniz hemen çok daha güzel olur.\n\nKuralı A1'den biliyorsunuz: normal bir cümlede fiil **2. konumda** durur. 1. konum tek bir kelime de olabilir, bir kelime grubu da: **Seit einem Jahr** tek bir konumdur.\n\nich ya da wir 1. konumda değilse hemen **fiilden sonra** gelir: In meiner Freizeit **lese ich** gern.\n\n**und, aber, oder, denn** gibi küçük kelimeler sayılmaz. İki cümlenin arasında dururlar ve onlardan sonra yeniden 1. konumdan başlarsınız: Ich wohne in Bonn, **aber** ich arbeite in Köln.",
+   "head": [
+    "1",
+    "2: fiil",
+    "kim?",
+    "geri kalan"
+   ],
+   "examples": [
+    "Fas'ta satış elemanıydım.",
+    "Akşamları sözlükle alıştırma yapıyorum.",
+    "İki çocuğum var ve bir otelde çalışıyorum."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "„Seit zwei Jahren“ 1. konumdur, sonra fiil, sonra wir gelir.",
+     "Fiil hemen „seit zwei Jahren“ bölümünden sonra gelmelidir.",
+     "Fiil 2. konumda durmalıdır."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "aber sayılmaz. Ondan sonra yeniden başlarsınız: önce ich, sonra fiil.",
+     "aber sayılmaz, bu yüzden ich 1. konumda, fiil 2. konumdadır.",
+     "aber'den sonra fiil sonda değil, 2. konumda durur."
+    ]
+   ]
+  },
+  {
+   "title": "Tarihler ve süreler",
+   "text": "Er ya da geç insanlar size **ne zaman** diye sorar: doğum gününüz, Almanya'ya gelişiniz, işe başlamanız. Dört kalıp yeter.\n\n1. Bugünün tarihi: **der** + -e. Heute ist **der dritte** Mai.\n2. Belli bir günde: **am** + -en. Ich habe **am dritten** Mai Geburtstag.\n3. Bir günden bir güne kadar: **vom** + -en **bis zum** + -en. Der Kurs ist **vom ersten bis zum zehnten** Juni.\n4. Tek başına yılın önünde küçük kelime **yoktur**: Mein Bruder ist **1995** geboren. Bir şey koymak isterseniz **im Jahr 1995** deyin. (İş yerinde bazen “in 2027” duyarsınız. Sınavda bu hata sayılır.)\n\nSayı nasıl kurulur: 19'a kadar **-te** (vierte, zehnte), 20'den itibaren **-ste** eklenir (zwanzigste). Dört biçim özeldir: **erste, dritte, siebte, achte**.\n\nYazıda rakam ve nokta kullanılır: am 3. Mai. Okurken şöyle dersiniz: am dritten Mai. Normal konuşma hızında ekler kısadır, bu yüzden onları dikkatle dinleyin.",
+   "head": [
+    "yazarsınız",
+    "söylersiniz"
+   ],
+   "examples": [
+    "Oğlumun doğum günü 7 Ağustos'ta.",
+    "Kuzenim (kadın) 2019'dan beri Avusturya'da oturuyor.",
+    "12 Mart'tan 20 Mart'a kadar annemle babamın yanındayım."
+   ],
+   "checks": [
+    [
+     "Kurs ne zaman? Dinleyin ve seçin.",
+     "siebten = 7., siebzehnten = 17.",
+     "siebten ve siebzehnten duyuyorsunuz, siebenundzwanzigsten değil.",
+     "6 sechsten, 16 ise sechzehnten'dir."
+    ],
+    [
+     "Hangi cümle doğru?",
+     "Yıl, önünde küçük bir kelime olmadan tek başına durur.",
+     "Tek başına yıl in olmadan söylenir.",
+     "am yıllar için değil, günler içindir."
+    ]
+   ]
+  },
+  {
+   "title": "Wer? Wen? Wem? Üç soru, üç hâl",
+   "text": "Almancada neden **mein** Bruder, **meinen** Bruder ve **meinem** Bruder denir? Kardeş hep aynı kardeştir, ama cümledeki görevi değişir. Bu göreve **hâl** (der Fall) denir. Onu üç soruyla bulursunuz.\n\n1. **Wer** (kim): işi yapan ya da kendisinden söz edilen kişi → yalın hâl (Nominativ): **Mein Bruder** wohnt in Bonn.\n2. **Wen** (kimi): ziyaret ettiğim, aradığım, soru sorduğum kişi → belirtme hâli (Akkusativ): Ich besuche **meinen Bruder**.\n3. **Wem** (kime): yardım ettiğim kişi, ayrıca **mit wem, bei wem, zu wem** → yönelme hâli (Dativ): Ich telefoniere **mit meinem Bruder**.\n\nNesneler için 1 ve 2 numarada **was** diye sorarsınız: **Was** suchst du? – Meinen Schlüssel.\n\nBazı küçük kelimeler hâli sizin yerinize belirler. **mit, zu, aus, bei, seit** kelimelerinden sonra her zaman yönelme hâli gelir. **in, an, auf** kelimelerinden sonra, bir şeyin **nerede** olduğunu söylerken yönelme hâli kullanılır: in einem Hotel. Bir yere gitmek farklıdır: in **die** Türkei. Bunun için ileride ayrı bir ders var.",
+   "head": [
+    "soru",
+    "örnek",
+    "biçim"
+   ],
+   "tableCells": [
+    [
+     "(yalın hâl)",
+     "(belirtme hâli)",
+     "(yönelme hâli)",
+     "(yönelme hâli)"
+    ],
+    null,
+    null
+   ],
+   "examples": [
+    "Kimi arıyorsunuz? – Kocamı arıyorum.",
+    "Bu bisiklet kimin? – Dayımın.",
+    "Kimin yanında oturuyorsun? – Teyzemin yanında."
+   ],
+   "checks": [
+    [
+     "Arkadaşınız cevap veriyor: „Mit meinem Chef.“ Soru neydi?",
+     "mit yönelme hâli ister, bunun soru kelimesi de wem'dir.",
+     "mit'ten sonra yönelme hâli gerekir: wem.",
+     "wer yalnızca yalın hâl içindir."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "Wen frage ich? Belirtme hâli, der Lehrer değişir: meinen.",
+     "mein Lehrer, „wer?“ sorusunun biçimidir.",
+     "fragen, wem ile değil, wen ile kullanılır."
+    ],
+    [
+     "Dinleyin. Hangi kelimeyi duyuyorsunuz?",
+     "einen -n ile biter: dudaklar açık kalır.",
+     "İkinci bir hece duyuyorsunuz: ei-nen.",
+     "einem kapalı dudaklarla biter: -m."
+    ]
+   ]
+  },
+  {
+   "title": "Tam tablo: ein, kein, mein",
+   "text": "İşte A1'de tamamlanmayan tablo. **ein, kein** ve **mein** tamamen aynı ekleri alır. Tek fark: ein'ın çoğulu yoktur.\n\nTabloyu satır satır okuyun:\n\n• **der** kelimelerinin üç farklı biçimi vardır: mein, mein**en**, mein**em**.\n• **das** kelimeleri yalnızca yönelme hâlinde değişir: mein**em**.\n• **die** kelimeleri yalnızca yönelme hâlinde değişir: mein**er**.\n• **Çoğul:** meine, meine, mein**en**. Yönelme hâlinde isim de fazladan bir **-n** alır: meine Kinder, ama mit meinen Kinder**n**.\n\nÇoğul zaten **-n** ya da **-s** ile bitiyorsa bu -n eklenmez: mit meinen Schwestern, mit unseren Autos.\n\nKulak için bir yardım: **-em** derken dudaklarınız kapanır. **-en** derken açık kalır. Çiftleri yavaşça söyleyin: einen – einem, meinen – meinem.",
+   "head": [
+    "isim",
+    "Wer? Was?",
+    "Wen? Was?",
+    "Wem?"
+   ],
+   "examples": [
+    "Torunumun yarın bir sınavı var.",
+    "Annemle yalnızca Türkçe konuşuyorum.",
+    "Bizim binada asansör yok.",
+    "Kayınvalidesi ve kayınpederiyle oturuyor."
+   ],
+   "checks": [
+    [
+     "Hangi biçim uygun?",
+     "Çoğulun yönelme hâli: meinen, isim de -n alır: Kindern.",
+     "mit'ten sonra yönelme hâli gerekir.",
+     "Çoğulda yönelme hâlinde isim de -n alır."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "Nerede? in + yönelme hâli: die Tasche → in meiner Tasche.",
+     "die Tasche bir die kelimesidir. Yönelme hâlinde -er alır.",
+     "“Nerede?” sorusunda in yönelme hâli ister, meine değil."
+    ],
+    [
+     "Dinleyin. Hangi kelimeyi duyuyorsunuz?",
+     "Dudaklar sonda kapanır: -m. in + yönelme hâli, das Büro → einem.",
+     "einen açık dudaklarla biterdi. Üstelik “nerede?” sorusunda in yönelme hâli ister.",
+     "einer, die kelimeleriyle kullanılır: in einer Schule."
+    ]
+   ]
+  },
+  {
+   "title": "dein, sein, ihr, unser, euer, Ihr",
+   "text": "Öteki sahipler için yeni bir tabloya ihtiyacınız yok. **dein, sein, ihr, unser, euer** ve **Ihr**, mein ile aynı ekleri alır.\n\nYani her zaman iki soru vardır:\n\n1. **Sahibi kim?** Kelimeyi bu soru verir: ich → mein, du → dein, er → sein, sie → ihr …\n2. **Arkasından ne geliyor ve hangi hâlde?** Eki bu soru verir: mit dein**em** Bruder, mit dein**er** Schwester.\n\nOleh ile Iryna'ya bakın. Oleh kocht mit **seiner** Frau. Iryna kocht mit **ihrem** Mann. Kelime sahibi gösterir (er → sein, sie → ihr), ek ise arkasından gelen kişiyi gösterir (die Frau → -er, der Mann → -em).\n\n**euer**, arkasına ek gelince bir e kaybeder: euer Sohn, ama **eure** Tochter, mit **eurem** Sohn, mit **euren** Kindern.\n\n**Ihr** Sie'ye aitse büyük harfle yazılır: mit Ihrem Chef.",
+   "head": [
+    "sahip",
+    "kelime",
+    "der Bruder",
+    "die Schwester"
+   ],
+   "examples": [
+    "Diego kız kardeşiyle sık sık telefonda konuşuyor.",
+    "Hâlâ annenizle babanızın yanında mı oturuyorsunuz? (arkadaşlara)",
+    "Frau Lang, babanız nasıl?",
+    "Kuzenimiz (erkek) İsviçre'de çalışıyor."
+   ],
+   "checks": [
+    [
+     "Oleh kendi kızıyla birlikte yemek yapıyor. Hangi biçim uygun?",
+     "er → sein, yönelme hâlinde die Tochter → -er.",
+     "Sahip Oleh, yani er. Bu yüzden kelime sein-.",
+     "die Tochter bir die kelimesidir: yönelme hâlinde -er."
+    ],
+    [
+     "Hangi biçim uygun?",
+     "ihr → euer, çoğulun yönelme hâli → euren.",
+     "mit'ten sonra çoğulun yönelme hâli gerekir: -en.",
+     "-em tek kişi ya da tek nesne içindir. Kindern çoğuldur."
+    ]
+   ]
+  },
+  {
+   "title": "der Nachbar, die Nachbarin",
+   "text": "Bir kadın için genellikle erkeği anlatan kelimeye **-in** eklenir: der Nachbar, **die Nachbarin**. Kadınlar için çoğul **-innen** olur: die Nachbarinnen. Bazı kelimelerde A1'den bildiğiniz gibi ünlü de değişir: der Arzt, die Ärztin.\n\nHer kelime böyle değildir: der Cousin, **die Cousine**. Aile kelimeleri ise tamamen farklıdır: der Onkel, die Tante.\n\nder kelimelerinden küçük bir grubun bir özelliği daha vardır. **der Nachbar, der Kollege, der Kunde, der Student, der Mensch** ve birkaç kelime daha, „wer?“ dışındaki her biçimde **-n** ya da **-en** alır: Das ist mein **Nachbar**. Ich frage meinen **Nachbarn**. Ich helfe meinem **Nachbarn**. -in ile biten kadın biçimleri tekilde bunu yapmaz: mit meiner **Nachbarin**.\n\n**mein Freund** ve **meine Freundin** derken dikkatli olun. Bu çoğu zaman sevgiliniz demektir. Öteki arkadaşlar için **ein Freund von mir** ya da **eine Freundin von mir** denir.",
+   "head": [
+    "bir erkek",
+    "bir kadın",
+    "birden çok kadın"
+   ],
+   "examples": [
+    "Komşumuz (kadın) Avusturyalı.",
+    "Komşum Herr Vogt'u tanıyor musun?",
+    "Kız torunum Bonn'da üniversite öğrencisi.",
+    "Bir arkadaşımın (kadın) üç kedisi var."
+   ],
+   "checks": [
+    [
+     "Komşu bir kadın. Hangi biçim uygun?",
+     "die Nachbarin, yönelme hâli → meiner Nachbarin.",
+     "Nachbarin bir die kelimesidir: meiner.",
+     "Bir kadın için -in gerekir: Nachbarin."
+    ],
+    [
+     "Herr Vogt yan dairede oturuyor. Hangi cümle doğru?",
+     "wen? → meinen, Nachbar da -n alır.",
+     "fragen, wen ile kullanılır: meinen.",
+     "mein Nachbar yalnızca „wer?“ sorusunun biçimidir."
+    ]
+   ],
+   "note": "Türkçede “komşu”, “öğrenci”, “emekli” hem erkek hem kadın içindir. Almancada her seferinde seçmeniz gerekir: Rentner mi, Rentnerin mi?"
+  },
+  {
+   "title": "Deutschland, Österreich, die Schweiz, Luxemburg",
+   "text": "Almanca yalnızca Almanya'da konuşulmaz. Tablodaki dört ülkenin hepsinde resmî dildir, bu ülkelerin bazılarında başka resmî diller de vardır. Sınavda, örneğin bir dinleme metninde, Avusturyalı ya da İsviçreli birini duyabilirsiniz.\n\nHer ülke için üç kelimeye ihtiyacınız var: **ülke**, **kişi** ve **sıfat** (bir şeyi niteleyen kelime: deutsch, österreichisch).\n\n• **die Schweiz** artikel alan tek ülkedir: Ich wohne in **der** Schweiz. Er kommt aus **der** Schweiz. Öteki üçünün artikeli yoktur: in Österreich, aus Luxemburg.\n• Sıfat küçük harfle başlar: Das Restaurant ist **österreichisch**. İsviçre'den gelen şeyler için çoğunlukla **Schweizer** denir; büyük harfle yazılır ve eki hiç değişmez: Schweizer Käse.\n• Dilin adı büyük harfle yazılır: Ich lerne **Deutsch**.\n\nPara üç ülkede aynıdır. Yalnızca İsviçre'de **der Franken** kullanılır. Bir Franken 100 **Rappen** eder.",
+   "head": [
+    "ülke",
+    "kişi",
+    "sıfat",
+    "para"
+   ],
+   "examples": [
+    "Viyana, Avusturya'nın başkentidir.",
+    "Komşularım İsviçreli.",
+    "İsviçre'de çeşitli diller konuşulur."
+   ],
+   "checks": [
+    [
+     "Hangi cümle doğru?",
+     "aus + yönelme hâli: die Schweiz → aus der Schweiz.",
+     "die Schweiz artikelsiz kullanılmaz.",
+     "aus'tan sonra yönelme hâli gerekir: der."
+    ],
+    [
+     "Frau Huber Viyanalı. Hangi kelime uygun?",
+     "Avusturyalı bir kadın: sonda -in.",
+     "Bu, kişi değil, ülkedir.",
+     "Bu, bir erkek için kullanılan kelimedir."
+    ]
+   ],
+   "note": "Türkçede bütün ülke adları artikelsizdir, bu yüzden Schweiz'ın artikeli kolayca unutulur. Türkiye de Almancada artikel alır: die Türkei, aus der Türkei."
+  }
+ ],
+ "reading": [
+  {
+   "task": "Bu yazı bir apartmanın girişinde asılı. Okuyun ve soruları cevaplayın. “Doğru mu, yanlış mı?” sorusu birçok sınavda çıkar.",
+   "checks": [
+    [
+     "Doğru mu, yanlış mı?",
+     "„Wir … wohnen seit dem ersten Mai im dritten Stock.“",
+     "Tarihe bakın: seit dem ersten Mai."
+    ],
+    [
+     "Doğru mu, yanlış mı?",
+     "Mozart bir kedi: „unsere Katze“.",
+     "Adı bir daha okuyun: „Unsere Katze heißt Mozart.“"
+    ],
+    [
+     "Komşular 12 Haziran'da ne yapabilir?",
+     "„… gibt es im Garten Kaffee und Kuchen.“",
+     "Herkes dairede değil, bahçede buluşuyor.",
+     "Anaokulu yalnızca Nadia'nın çalıştığı yer."
+    ]
+   ]
+  },
+  {
+   "task": "Bir dil okulunda iki küçük ilan. Hangi ilan hangi kişiye uygun?",
+   "checks": [
+    [
+     "Her gün saat 17'ye kadar çalışıyorsunuz. Hangi ilan uygun?",
+     "Marta'nın akşam vakti var: „nur am Abend“.",
+     "O, sabahı ya da öğleden sonrayı öneriyor. O saatlerde siz iştesiniz."
+    ],
+    [
+     "Öğleden önce boşsunuz ve yaşlı insanlarla konuşmayı seviyorsunuz. Hangi ilan uygun?",
+     "Emekli (Rentner) ve am Vormittag vakti var.",
+     "Marta 26 yaşında ve yalnızca akşam vakti var."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "mit'ten sonra her zaman yönelme hâli gerekir: meinem.",
+  "Çoğulun yönelme hâli: -en, isim de -n alır.",
+  "„Seit einem Jahr“ 1. konumdur, bu yüzden hemen ardından fiil gelir.",
+  "Tek başına yılın önünde küçük kelime yoktur.",
+  "am'dan sonra sayı -en ile biter.",
+  "die Schweiz artikelini korur. Nerede? → in der.",
+  "die Nachbarin → meine."
+ ],
+ "cloze": {
+  "task": "Navid, kursunun sohbet grubunda kendini anlatıyor. Her boşluk için doğru kelimeyi seçin.",
+  "why": [
+   "aus yönelme hâli ister: der Iran → aus dem Iran.",
+   "Hâlâ orada oturuyor, fiil de şimdiki zamanda: seit.",
+   "Wen habe ich? Belirtme hâli: der Sohn → einen Sohn.",
+   "Nerede? in + yönelme hâli: das Hotel → in einem Hotel.",
+   "mit + çoğulun yönelme hâli: unseren Kindern.",
+   "ich fahre. Fiil 2. konumda, ich ondan sonra gelir.",
+   "zum'dan sonra sayı -en ile biter."
+  ]
+ },
+ "produce": {
+  "startsTask": "Önce konuşun. İlk dördü, Goethe sınavında konuşmanın 1. bölümündeki gibi kartlardır: kelimeyle bir soru kurun ve Sie kullanın. Sonra son iki cümleyi sizin için doğru olacak şekilde tamamlayın. Ardından örnek cevaba bakın.",
+  "startsText": [
+   "Doğum gününüz ne zaman?",
+   "Nerede oturuyorsunuz?",
+   "Ne iş yapıyorsunuz?",
+   "Evcil hayvanınız var mı?",
+   "İki yıldır Almanya'dayım.",
+   "Kız kardeşimle Bonn'da oturuyorum."
+  ],
+  "task": "Şimdi kendinizi tanıtan metni yazın (25 ila 45 kelime, 6 ila 8 kısa cümle). Sonra metne bakmadan yüksek sesle söyleyin. Bu, sınav için metninizdir.",
+  "points": [
+   "ad ve ülke",
+   "nerede, ne zamandan beri ve kiminle oturduğunuz",
+   "iş ya da hedef",
+   "diller ve boş zaman"
+  ],
+  "check": [
+   "Dört maddenin hepsi hakkında bir şey yazdım.",
+   "En az iki cümle ich ile başlamıyor ve fiil yine 2. konumda.",
+   "mit, bei, seit, aus kelimelerinden sonra -em, -er ya da -en kullandım.",
+   "seit ile fiil şimdiki zamanda."
+  ]
+ },
+ "words": [
+  [
+   "komşu",
+   "Komşum akşamları yüksek sesle müzik çalıyor."
+  ],
+  [
+   "emekli",
+   "Dedem bir yıldır emekli."
+  ],
+  [
+   "kuzen (erkek)",
+   "Kuzenimin adı Omar."
+  ],
+  [
+   "kuzen (kadın)",
+   "Kuzenim cumartesi günü evleniyor."
+  ],
+  [
+   "erkek torun; çoğulda ayrıca: torunlar",
+   "Torunumuz daha üç aylık."
+  ],
+  [
+   "kız torun",
+   "Frau Lang kız torununu almaya gidiyor."
+  ],
+  [
+   "anne (sevgiyle)",
+   "Annem her pazar arar."
+  ],
+  [
+   "baba (sevgiyle)",
+   "En güzel yemeği babam yapar."
+  ],
+  [
+   "kayınvalide ve kayınpeder",
+   "Kayınvalidemle kayınpederim İzmir'de yaşıyor."
+  ],
+  [
+   "evcil hayvan",
+   "Burada evcil hayvanlar maalesef yasak."
+  ],
+  [
+   "oturulan yer (şehir ya da köy)",
+   "Lütfen forma oturduğunuz yeri yazın."
+  ],
+  [
+   "ana dil",
+   "Ana diliniz ne?"
+  ],
+  [
+   "ay",
+   "Bir ay 30 ya da 31 gündür, yalnızca şubat öyle değildir."
+  ],
+  [
+   "sayı",
+   "Sayıyı tekrar eder misiniz, lütfen?"
+  ],
+  [
+   "sözlük",
+   "Kelime sözlükte yok."
+  ],
+  [
+   "hedef, amaç; ayrıca: varılacak yer",
+   "Hedefim hastanede bir iş."
+  ],
+  [
+   "başkent",
+   "Berlin 1990'dan beri Almanya'nın başkentidir."
+  ],
+  [
+   "Avusturya",
+   "Kışın birçok insan Avusturya'ya gider."
+  ],
+  [
+   "İsviçre",
+   "İsviçre'nin dört dili var."
+  ],
+  [
+   "alıştırma yapmak, çalışmak",
+   "Bugün sayıları çalışıyoruz."
+  ],
+  [
+   "adını söylemek, saymak; ayrıca: (birine, bir şeye) … adını vermek",
+   "Lütfen Avusturya'da üç şehir söyleyin."
+  ],
+  [
+   "ancak, daha, yalnızca (zaman ya da sayıyla: beklenenden az); ayrıca: önce",
+   "O (kadın) ancak mayıstan beri burada oturuyor."
+  ],
+  [
+   "sonunda, nihayet",
+   "Nihayet hafta sonu!"
+  ],
+  [
+   "bütün, tüm; ayrıca: oldukça",
+   "Bütün gün ders çalışıyorum."
+  ],
+  [
+   "farklı; çoğul bir ismin önünde ayrıca: çeşitli",
+   "İki erkek kardeş birbirinden çok farklı."
+  ]
+ ],
+ "practice": [
+  [
+   "Karim şimdi nerede oturuyor? Dinleyin ve seçin.",
+   "aus Tunesien, geldiği yeri söyler. Oturduğu yer (wohne) ise in Österreich."
+  ],
+  [
+   "Konuşan kişinin ana dili ne? Dinleyin ve seçin.",
+   "„Meine Muttersprache ist Arabisch.“"
+  ],
+  [
+   "Kartı ve soruyu eşleştirin.",
+   "Tek bir kelimeden tam bir soru yaparsınız. Sınavda sizden bu istenir."
+  ],
+  [
+   "Arkadaşınızın telefonda kiminle konuştuğunu öğrenmek istiyorsunuz. Hangi soru doğru?",
+   "mit + yönelme hâli: wem."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "haben belirtme hâli ister: der Bruder → keinen Bruder."
+  ],
+  [
+   "mein kelimesinin doğru biçimini yazın.",
+   "Wer ist das? Yalın hâl: die Cousine → meine."
+  ],
+  [
+   "mein kelimesinin doğru biçimini yazın.",
+   "Wen besuche ich? Belirtme hâli: der Opa → meinen."
+  ],
+  [
+   "ihr kelimesinin doğru biçimini yazın.",
+   "mit + yönelme hâli: der Mann → ihrem."
+  ],
+  [
+   "ein kelimesinin doğru biçimini yazın.",
+   "Nerede? in + yönelme hâli: die Bäckerei → in einer Bäckerei."
+  ],
+  [
+   "ein kelimesinin doğru biçimini yazın.",
+   "mit + yönelme hâli: der Balkon → einem."
+  ],
+  [
+   "mein kelimesinin doğru biçimini yazın.",
+   "bei + çoğulun yönelme hâli: meinen. Großeltern zaten -n ile bitiyor."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "mit + yönelme hâli: der Bleistift → einem. Sonda dudakların kapandığını duyarsınız."
+  ],
+  [
+   "Dinleyin ve eksik kelimeyi yazın.",
+   "haben + belirtme hâli: der Gast → einen."
+  ],
+  [
+   "Hangi cümle doğru?",
+   "Çoğulun yönelme hâli: ihren, isim de -n alır: Enkeln."
+  ],
+  [
+   "İki arkadaşınıza soruyorsunuz. Hangi cümle doğru?",
+   "ihr → euer, yönelme hâlinde die Tochter → eurer."
+  ],
+  [
+   "Ihr kelimesinin doğru biçimini yazın.",
+   "mit + yönelme hâli: die Chefin → Ihrer."
+  ],
+  [
+   "Kişiyi değiştirin.",
+   "die Schwester, yönelme hâli → meiner."
+  ],
+  [
+   "Şimdi bir kız çocuğu. Cümleyi değiştirin.",
+   "der Enkel → die Enkelin, mein → meine."
+  ],
+  [
+   "Ülkeyi ve kişiyi eşleştirin.",
+   "Üçü -er ile biter. der Deutsche farklıdır: die Deutsche, die Deutschen."
+  ],
+  [
+   "Zürih'te bir kafedesiniz. Hangi fiyat doğru olabilir?",
+   "İsviçre'de Franken kullanılır. Beş Rappen ya da beş Cent neredeyse hiçbir şeydir."
+  ],
+  [
+   "Eksik kelimeyi yazın: bir ülkenin en önemli şehri, genellikle hükûmet de oradadır.",
+   "die Hauptstadt = başkent."
+  ],
+  [
+   "Kelimeleri sıraya koyun. seit ile başlayın.",
+   "„Seit zwei Wochen“ 1. konumdur, sonra wohnt fiili gelir."
+  ],
+  [
+   "Kelimeleri sıraya koyun. in ile başlayın.",
+   "„In seiner Freizeit“ 1. konumdur, sonra spielt fiili gelir."
+  ],
+  [
+   "Sayıyı kelimeyle yazın.",
+   "am + -en: am zweiten Mai."
+  ],
+  [
+   "Kızı ne zaman doğmuş? Dinleyin ve seçin.",
+   "dritten = 3. 13 dreizehnten, 30 ise dreißigsten'dir."
+  ],
+  [
+   "Geçen hafta geldiniz. Bu çok kısa bir süre. Ne dersiniz?",
+   "erst + seit: daha o zamandan beri. zuerst ise “ilk önce” demektir."
+  ],
+  [
+   "Bu cevabın sorusunu yazın. Sie kullanın.",
+   "Ülke → woher. Fiil hemen ondan sonra gelir."
+  ],
+  [
+   "Kelimeleri sıraya koyun. wir ile başlayın.",
+   "haben 2. konumda. der Kurs → keinen Kurs."
+  ],
+  [
+   "ich zamirinin doğru biçimini yazın.",
+   "Wem? helfen yönelme hâli ister: mir."
+  ],
+  [
+   "Almanca söyleyin: Ailemle birlikte Köln'de oturuyorum.",
+   ""
+  ],
+  [
+   "Almanca söyleyin: Bir yıldır bir büroda çalışıyorum.",
+   ""
+  ]
+ ]
+}
