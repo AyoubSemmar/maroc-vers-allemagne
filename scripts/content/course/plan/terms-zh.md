@@ -57,8 +57,19 @@ Proposed for A2 and B1 (not yet used in A1): Perfekt 现在完成时; Präteritu
 
 ## Added in A2 (a2-23)
 
-- indirekte Frage 间接问句; Anmeldung / sich anmelden 住址登记 (办住址登记); Meldebescheinigung 住址登记证明; Wohnungsgeberbestätigung 房东入住确认书; Aufenthaltstitel 居留许可; Ausländerbehörde 外管局; Amt 政府部门; Ausbildung 职业培训; Azubi 培训生.
+- indirekte Frage 间接问句; Anmeldung / sich anmelden 住址登记 (办住址登记); Meldebescheinigung 住址登记证明; Wohnungsgeberbestätigung 房东入住确认书; Aufenthaltstitel 居留许可; Ausländerbehörde 外管局; Amt 政府部门; Ausbildung 职业培训; Azubi 学徒 (not 培训生).
 - reflexives Verb 反身动词 (first: 反身动词（reflexives Verb）); sauer 生气的, wütend 暴怒的.
 - Krankmeldung 病假证明; sich krankmelden 请病假; Dienstplan 排班表; Frühschicht / Spätschicht / Nachtschicht 早班 / 中班 / 夜班; Überstunden 加班; brutto / netto 税前 / 税后实得; Kantine/Cafeteria 食堂.
 - Anrede 称呼语; Betreff 事由; Anlage 附件.
 | Wechselpräpositionen; Kaltmiete / Warmmiete / Kaution | 静三动四介词；冷租 / 暖租 / 押金 | |
+- Added with a2-19/17/18/29: Fundbüro 失物招领处; WG 合租房; Flohmarkt 跳蚤市场; Kita 幼儿园; Elternabend 家长会; Klassenlehrerin 班主任; Sekretariat (school) 学校办公室; Grundschule 小学; Zeugnis 成绩单; Eingewöhnung 适应期; Sprechstunde (school) 接待时间; Abschnitt 回执; bis Freitag (deadline) 最晚周五; erst um zehn 10 点才.
+- Futur (werden + Infinitiv) 将来时（first: 将来时 (Futur)）; "bis Freitag" as a deadline 最晚周五.
+
+## From the strict check of A2 (valid in every level)
+
+- Umlaut = 变音; first time in a lesson 变音（字母上的两点）. Never 两点 or 两个点 alone (also "two o'clock", "two points"): 没有变音, not 不带两点. Still to change in a2-05 and a2-15.
+- eine Freundin / meine Freundin = 朋友 (if the sex matters: 朋友（女）); 女朋友 only for a love relationship.
+- Silvester = 跨年夜（12 月 31 日）, not 除夕; Neujahr = 元旦, not 新年 / 春节.
+- "Put the words in order" = 把词排成句子; "Write the sentence about yesterday" = 把句子改成说昨天的事, not 写出关于昨天的句子.
+- "the past with haben / sein" = 用 haben / sein 的 Perfekt; job or role of a word = 作用, not 任务.
+- Every translated German example: look at du / Sie / ihr in the German line, not in the English one (English "you" hides it).

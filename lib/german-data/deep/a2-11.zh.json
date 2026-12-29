@@ -1,0 +1,709 @@
+{
+ "title": "看医生和去药房 — Beim Arzt und in der Apotheke",
+ "intro": "你病了，现在得给诊所打电话、说清楚哪里疼、听懂医生的话。这一课学身体部位和病痛的词，以及两条你需要的语法：用 **sollte** 提建议，以及像 Ich wasche mir die Hände 这样的句子里的 **mir**。你还会学到诊所关门时该给谁打电话。",
+ "goals": [
+  "说哪里不舒服：**Mir ist schlecht. Ich habe seit drei Tagen Husten.**",
+  "听懂建议、提建议：**Sie sollten sich ausruhen.**",
+  "说发生了什么：**Ich habe mir den Arm gebrochen.**",
+  "预约看病、买药",
+  "知道什么时候打 112，什么时候打 116 117"
+ ],
+ "dialogue": {
+  "scene": "Diego 身体不舒服。他在 Wolf 医生的诊所。先听，回答问题。然后读课文，找出建议。",
+  "lines": [
+   "您好，Rojas 先生。您哪里不舒服？",
+   "我咳嗽三天了，嗓子也疼。",
+   "您还发烧吗？",
+   "是的，昨天晚上 38.5 度。",
+   "请张开嘴。——嗯，嗓子很红。现在请深呼吸。",
+   "是流感吗？",
+   "不是，只是重感冒。您应该好好休息、多喝水。",
+   "我明天能回厨房上班吗？",
+   "不行，绝对不行。我给您开病假条，开到周五。我还给您开一种治咳嗽的药。",
+   "非常感谢。我还需要再来吗？",
+   "只有没好转的话才要来。祝您早日康复！"
+  ],
+  "checks": [
+   [
+    "Diego 怎么了？",
+    "“Nein, nur eine starke Erkältung.”",
+    "这是他问的，医生说不是。",
+    "他说的是嗓子，不是胃。"
+   ],
+   [
+    "Diego 应该做什么？",
+    "“Sie sollten sich ausruhen und viel trinken.”",
+    "医生说：auf keinen Fall。",
+    "医生没有这样说。"
+   ],
+   [
+    "Diego 什么时候要再来？",
+    "这是医生最后说的话。如果好转了，他就不用来。",
+    "星期五是病假结束的日子。",
+    "没有人这样说。"
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Was fehlt Ihnen? 说哪里不舒服",
+   "text": "医生会问：**Was fehlt Ihnen?** 或 **Was kann ich für Sie tun?** 回答有四种句型。\n\n1. **Mir tut** … **weh**：Mir tut der Hals weh。复数：Mir **tun** die Ohren weh。\n2. **Ich habe** + 词 + **-schmerzen**：Ich habe Rückenschmerzen。这里这个词不带冠词。还有：Ich habe Husten, Schnupfen, Fieber。\n3. **Mir ist** schlecht. Mir ist schwindlig. 人用第三格。**Mir ist schlecht** 是胃里不舒服、恶心。Mir **geht es** schlecht 更笼统：我身体不好。\n4. **Ich bin** erkältet. Ich bin allergisch **gegen** Nüsse。\n\n再说这样多久了，用 **seit** 加现在时：Ich **habe** seit drei Tagen Husten。\n\n**注意听 h 和 ch。** 在词首，h 听起来像呼气：**H**als, **h**usten。在元音后面它通常不发音，元音读长音：Za**h**n, O**h**r。ch 在 Bau**ch** 里读得浊重，在 schle**ch**t 里读得清亮。",
+   "head": [
+    "身体部位",
+    "用 wehtun",
+    "用 haben"
+   ],
+   "tableCells": [
+    [
+     "（嗓子、脖子）",
+     "（背、腰）",
+     "（胃）",
+     "（耳朵）",
+     "（牙）",
+     "（头）"
+    ]
+   ],
+   "examples": [
+    "我从昨天起胃疼。",
+    "我从今天早上起头晕。",
+    "呼吸时这里疼。",
+    "我感冒很重。"
+   ],
+   "checks": [
+    [
+     "哪个句子是对的？",
+     "复数：tun。而且人用第三格。",
+     "die Augen 是复数，所以动词是 tun。",
+     "眼睛是主语，人用第三格：mir。"
+    ],
+    [
+     "你三天前开始发烧，现在还在烧。你怎么说？",
+     "seit + 现在时：现在仍然如此。",
+     "这是说烧已经退了。",
+     "表示到现在为止的时间要用 seit。"
+    ],
+    [
+     "听一听。问题是什么？",
+     "“Seit heute Nacht tut mir ein Zahn weh.” Zahn 里的 h 不发音。",
+     "你听到的是 Zahn，不是 Bauch。",
+     "这个人没有提到咳嗽。"
+    ]
+   ],
+   "note": "汉语说“发烧”，德语用 haben，说的是“有”：**Ich habe Fieber.** “有点恶心”要说 **Mir ist schlecht**，不能说 “Ich bin schlecht”。"
+  },
+  {
+   "title": "Sie sollten：好建议",
+   "text": "德语提建议用 **sollte**，不定式放在句末：Sie **sollten** zum Arzt **gehen**。在你看来这是个好主意，但由对方决定。\n\n词尾和 konnte、wollte 的一样：ich sollte, du solltest, er sollte。在别的句子里，同一个形式可以是过去时（Gestern sollte ich arbeiten）。但谈**现在或以后**时，sollte 是建议。\n\n和 **soll** 比较：\n• Du **solltest** mehr schlafen。这是我的建议。\n• Ich **soll** mehr schlafen。是别人叫我这么做，比如医生。\n\n加 **nicht** 就是劝阻：Sie sollten heute **nicht** arbeiten。**unbedingt** 语气更强：Du solltest **unbedingt** zum Arzt gehen!\n\n朋友问你 **Was soll ich machen?** 时，用 du solltest 回答。这很友好，不是命令。",
+   "head": [
+    "人称",
+    "sollte",
+    "例子"
+   ],
+   "examples": [
+    "你应该多喝茶。",
+    "您今天不应该开车。",
+    "他一定得去看看医生。",
+    "咳嗽我该吃什么？"
+   ],
+   "checks": [
+    [
+     "你的朋友感冒了。哪个建议是对的？",
+     "solltest 在第 2 位，bleiben 在句末。",
+     "不定式放在句末。",
+     "sollte 后面不用 zu。"
+    ],
+    [
+     "哪个形式合适？",
+     "ihr 加 -t：ihr solltet。",
+     "sollten 属于 wir、sie 和 Sie。",
+     "solltest 属于 du。"
+    ]
+   ]
+  },
+  {
+   "title": "Ruhen Sie sich aus! 告诉别人该做什么",
+   "text": "医生常用命令式。三种形式你认识：Trink! Trinkt! Trinken Sie! 现在加上带 **sich** 的动词。\n\n这个小词随人称变：du → **dich**，ihr → **euch**，Sie → **sich**。它紧跟在动词后面。用 Sie 时放在 Sie 后面：Ruhen **Sie sich** aus!\n\n**nicht** 放在句末那部分动词之前：Steh **nicht** auf! 没有这一部分时，它常放在最后：Rauchen Sie **nicht**!\n\n一句话的语气有多强？从强到弱：\n\n1. Sie **müssen** im Bett bleiben。没有选择。\n2. **Bleiben Sie** im Bett! 明确的指示。\n3. Sie **sollten** im Bett bleiben。好建议。\n4. Sie **könnten** einen Tee trinken。只是个主意。\n\n对同事或邻居，第 3 或第 4 种听起来最合适。命令式加 **bitte** 也可以。",
+   "head": [
+    "动词",
+    "du",
+    "ihr",
+    "Sie"
+   ],
+   "tableCells": [
+    [
+     "（休息）",
+     "（坐下）",
+     "（洗）",
+     "（卧床）",
+     "（不要起床）"
+    ]
+   ],
+   "examples": [
+    "请坐下，张开嘴。",
+    "好好休息，多喝水！",
+    "孩子们，请去洗一洗！",
+    "您今天别开车！"
+   ],
+   "checks": [
+    [
+     "给 Klein 女士叫的出租车在等着。你对她说什么？",
+     "动词，然后 Sie，然后 sich。",
+     "sich 放在 Sie 后面，不是前面。",
+     "dich 属于 du。用 Sie 时是 sich。"
+    ],
+    [
+     "哪个句子语气最弱？",
+     "könnten 只是个主意。",
+     "müssen 没有选择余地。",
+     "命令式是明确的指示。"
+    ]
+   ]
+  },
+  {
+   "title": "Ich wasche mir die Hände：mir 还是 mich？",
+   "text": "你认识 Ich wasche **mich**。现在说出洗哪个部位：Ich wasche **mir die Hände**。\n\n为什么 mich 变成 mir？句子里现在有一个第四格的东西：die Hände。人就只剩第三格可用，就像 Ich gebe **dir das Buch**。所以问自己：**句子里还有另一个第四格的东西吗？**\n\n• 没有 → **mich, dich**：Ich kämme mich。\n• 有 → **mir, dir**：Ich kämme mir **die Haare**。\n\n只有 **ich** 和 **du** 能看出区别。sich、uns 和 euch 两种情况下一样。\n\n再看冠词：德语通常说 **die** Hände，而不是 “meine Hände”。mir 已经说明是谁的手了。\n\n整个早上都是这样：Ich putze mir die Zähne. Ich ziehe mir **eine Jacke** an。问句里：Hast **du dir** die Hände gewaschen?",
+   "head": [
+    "人称",
+    "没有东西",
+    "带一个东西"
+   ],
+   "examples": [
+    "我饭后刷牙。",
+    "请穿上暖和的袜子！",
+    "Sofia 正在洗头。",
+    "你们洗手了吗？"
+   ],
+   "checks": [
+    [
+     "哪个词合适？",
+     "有一个第四格的东西（die Haare），所以是 mir。",
+     "die Haare 已经是第四格了。人用第三格。",
+     "sich 属于 er、sie 和 Sie。"
+    ],
+    [
+     "哪个句子是对的？",
+     "没有另一个第四格的东西：dich。",
+     "warm 不是东西。没有东西时需要 dich。",
+     "sich 不属于 du。"
+    ]
+   ],
+   "note": "汉语说“我洗手”，不用说是谁的手。德语要加上人和冠词：Ich wasche **mir die** Hände。"
+  },
+  {
+   "title": "Was ist passiert? 事故之后",
+   "text": "出事以后别人会问：**Was ist passiert?** 你用现在完成时回答。mir 和 mich 的规则一样。\n\n• Ich habe **mich** verletzt。没有别的东西。\n• Ich habe **mir den Arm** gebrochen。胳膊是那个东西。\n• Ich habe **mich** geschnitten。用 **in den** 说出手指时，两种都能听到：mich 或 mir in den Finger geschnitten。\n\n• Ich habe **mir** wehgetan。**wehtun** 总是用第三格，即使没有别的东西。\n\n这些带 sich 的动词都用 **haben**。只有 fallen 用 sein：Ich **bin** auf der Treppe gefallen。\n\n用三句话讲清楚：你**在哪里**、发生了**什么**、现在**哪里**疼。Ich war in der Küche. Ich habe mich geschnitten. Die Hand tut sehr weh。\n\n是在上班时或上班路上出的事吗？当天就要告诉医生和你的老板。这样由雇主的工伤保险（**Berufsgenossenschaft**）付费，而不是你的医疗保险。如果不能继续工作，你必须去看专门处理工伤的医生 **Durchgangsarzt**。",
+   "head": [
+    "动词",
+    "发生了什么"
+   ],
+   "tableCells": [
+    [
+     "（受伤）",
+     "（割伤自己）",
+     "（摔断胳膊）",
+     "（弄疼自己）",
+     "（摔倒）"
+    ]
+   ],
+   "examples": [
+    "Diego 上班时割伤了。",
+    "我的腿摔断了。",
+    "她在楼梯上摔倒，受伤了。",
+    "你弄疼自己了吗？"
+   ],
+   "checks": [
+    [
+     "哪个句子是对的？",
+     "有一个第四格的东西（den Fuß），所以用 mir。用 haben。",
+     "den Fuß 是第四格，所以人是 mir。",
+     "带 sich 的动词用 haben。"
+    ],
+    [
+     "听一听。Oleh 出了什么事？",
+     "“Ich bin auf der Straße gefallen.”",
+     "没有人提到刀。",
+     "他当时是走路的。"
+    ]
+   ]
+  },
+  {
+   "title": "看医生的流程",
+   "text": "大多数问题，人们先去看 **Hausarzt**（家庭医生）。诊所可以自己选。看牙直接打电话给牙医。\n\n1. **打电话预约。** 说明你是不是新病人、急不急（**dringend**）。对方可能问你是什么保险：**gesetzlich**（法定保险，大多数人是这种）还是 **privat**（私人保险）。\n2. **带上卡。** **Versichertenkarte** 是医疗保险公司发的卡，也叫 Gesundheitskarte。\n3. **医生给你检查**：untersuchen, die **Untersuchung**。\n4. **拿到需要的东西：** 去药房用的 **Rezept**（处方）、给单位的 **Krankmeldung**（病假条），或者去看 **Facharzt**（专科医生，比如耳朵或皮肤）的 **Überweisung**（转诊单）。\n\n注意，有两个词还有另一个意思：Rezept 也可以是菜谱，Überweisung 也可以是转账。\n\n处方通常是电子的，药房用你的卡读取。如果去不了，要尽早取消预约。",
+   "head": [
+    "诊所",
+    "你"
+   ],
+   "tableCells": [
+    [
+     "（您以前来过我们这儿吗？）",
+     "（急吗？）",
+     "（您是什么保险？）",
+     "（今天十一点行吗？）",
+     "（请带上您的医保卡。）"
+    ],
+    [
+     "（没有，我是新病人。）",
+     "（急，我发高烧。）",
+     "（法定保险。）",
+     "（行，可以。我该带什么？）",
+     "（好的，我会带。非常感谢！）"
+    ]
+   ],
+   "examples": [
+    "您是第一次来我们诊所吗？",
+    "医生给我开了药片。",
+    "我需要一张转专科医生的转诊单。",
+    "检查只要十分钟。"
+   ],
+   "checks": [
+    [
+     "家庭医生说不清你的耳朵是什么问题。为了看下一位医生，你会拿到什么？",
+     "它把你转给 Facharzt。",
+     "处方是拿去药房的。",
+     "这是给单位用的。"
+    ],
+    [
+     "诊所问：“Ist es dringend?” 哪个回答合适？",
+     "dringend = 不能等。剧烈疼痛是充分的理由。",
+     "这回答的是另一个问题：Waren Sie schon einmal bei uns?",
+     "问题不是关于卡的。"
+    ]
+   ]
+  },
+  {
+   "title": "在药房",
+   "text": "药在 **Apotheke**（药房）买。有些需要处方，有些不需要，比如很多感冒药。药房的人也会给建议：**beraten**。\n\n说要一种**治**什么的药：Haben Sie ein Mittel **gegen** Schnupfen? gegen 要用第四格：gegen **den** Husten。\n\n然后你得听懂三件事：\n\n• **几次？** einmal, zweimal, dreimal **täglich** = 每天。\n• **什么时候？** **vor dem** Essen（饭前）, **nach dem** Essen（饭后）, **vor dem** Schlafen（睡前）。\n• **多久？** nicht länger als fünf Tage。\n\n对 **Salbe**（药膏）会听到：zweimal täglich auf den Arm。\n\n说出和你有关的重要情况：Ich bin **schwanger**. Ich bin allergisch gegen … Ich nehme noch andere Medikamente. 如果没听懂，用问句重复一遍：Also dreimal täglich nach dem Essen?",
+   "head": [
+    "药房",
+    "你"
+   ],
+   "tableCells": [
+    [
+     "（您好，需要什么帮助？）",
+     "（有。这个药很有效。）",
+     "（每天三次，饭后服用。）",
+     "（不行，吃了会犯困。）",
+     "（7 欧元 80 分。祝您早日康复！）"
+    ],
+    [
+     "（有治流鼻涕的药吗？）",
+     "（多久吃一次？）",
+     "（吃了以后可以开车吗？）",
+     "（好的。多少钱？）",
+     "（谢谢。再见！）"
+    ]
+   ],
+   "examples": [
+    "有治嗓子疼的药吗？",
+    "这种药片每天吃三次，饭后吃。",
+    "晚上在背上抹点药膏。",
+    "这种药需要处方吗？"
+   ],
+   "checks": [
+    [
+     "听一听。药片什么时候吃？",
+     "“… immer vor dem Essen.”",
+     "你听到的是 vor，不是 nach。",
+     "这个人说的是饭。"
+    ],
+    [
+     "哪个问句是对的？",
+     "gegen + 第四格：den Husten。",
+     "治病用的东西，要说 gegen。",
+     "gegen 要用第四格，不是第三格。"
+    ]
+   ]
+  },
+  {
+   "title": "112 还是 116 117？",
+   "text": "在德国应该记住两个号码。两个电话都免费，昼夜都有人接。\n\n**112** 是**有生命危险**时的急救号码：有人不能呼吸、叫不醒、胸口剧痛，或发生了严重事故。这时 **Krankenwagen**（救护车）会来。说明你在哪里、发生了什么、几个人需要帮助。然后等着：电话那头的人会提问，由对方结束通话。\n\n**116 117** 用于诊所关门的时候，比如晚上或周末。你病了，等不到星期一，但没有危险。他们会告诉你附近哪位医生在值班。同一个号码也能帮你约专科医生。\n\n**Notaufnahme**（急诊室）是医院处理急症的地方。病情最重的人先看，所以感冒去那里可能要等好几个小时。\n\n如果不确定、而且可能有危险，就打 112。",
+   "head": [
+    "谁来帮忙",
+    "情况"
+   ],
+   "tableCells": [
+    [
+     "（有生命危险）",
+     "（有生命危险）",
+     "（诊所关门）",
+     "（诊所开门）"
+    ],
+    [
+     "（有人没有呼吸了。）",
+     "（发生了严重事故。）",
+     "（星期天，发烧 39 度）",
+     "（星期一，咳嗽流鼻涕）"
+    ]
+   ],
+   "examples": [
+    "请快来！我的邻居没有呼吸了。",
+    "我们在急诊室已经等了两个小时。",
+    "救护车已经在路上了。"
+   ],
+   "checks": [
+    [
+     "现在是星期六晚上。你嗓子疼，发烧 38.5 度。打哪个号码？",
+     "诊所关门了，但没有危险。",
+     "这个号码是有生命危险时用的。",
+     "星期六晚上诊所通常关门。"
+    ],
+    [
+     "一个男人躺在街上，没有反应。你在电话里先说什么？",
+     "你说出发生了什么、在哪里。",
+     "急救不需要预约。",
+     "这个人现在就需要帮助。"
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "这则通知贴在一家诊所的门上。Lebensgefahr 是生命危险。读一读，回答问题。",
+   "checks": [
+    [
+     "现在是 8 月 3 日星期二上午 10 点。你发高烧。你怎么办？",
+     "Wolf 医生不在，白天由 Lang 医生代诊。应该先打电话。",
+     "诊所关门到 8 月 13 日。",
+     "这个号码是晚上和周末用的。"
+    ],
+    [
+     "对还是错？",
+     "最晚 7 月 30 日星期五还能订处方。",
+     "看开头几行：只能到 7 月 30 日。"
+    ],
+    [
+     "什么时候又能找 Wolf 医生看病？",
+     "“Ab Montag, 16. August, sind wir wieder für Sie da.”",
+     "这一天诊所还关着。",
+     "这是休假之前。"
+    ]
+   ]
+  },
+  {
+   "task": "这是药盒里的说明。Hustensaft（这里简称 der Saft）是治咳嗽的药水。DTZ 阅读第 4 部分有这类文章。读句子，判断对错。",
+   "checks": [
+    [
+     "对还是错？",
+     "“Kinder ab 6 Jahren”：四岁的孩子太小了。",
+     "看第一行：6 岁以上的儿童才能用。"
+    ],
+    [
+     "对还是错？",
+     "成人每天三次，每次 10 毫升：30 毫升。",
+     "三次 10 毫升是 30 毫升。"
+    ],
+    [
+     "对还是错？",
+     "“Nehmen Sie den Saft nicht länger als fünf Tage.”",
+     "五天以后应该去看医生，不要自己继续喝。"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "说胃里的感觉：mir ist。“Ich bin schlecht” 是说你人坏，或者某方面很差。",
+  "die Hände 是第四格，所以人用第三格。",
+  "den Arm 是第四格，所以人是 mir。",
+  "sollte 后面不用 zu。",
+  "用 Sie 时小词是 sich。dich 属于 du。",
+  "现在仍然如此：seit + 第三格和现在时。",
+  "gegen 要用第四格。"
+ ],
+ "cloze": {
+  "task": "Diego 给德语老师写信。给每个空选出正确的词。",
+  "why": [
+   "ich kann。",
+   "fallen – ist gefallen。",
+   "den Arm 是第四格的东西，所以人用第三格。",
+   "ich soll：这是医生说的。",
+   "动词是 wehtun：Der Arm tut weh。",
+   "schicken：人用第三格，东西（die Hausaufgaben）用第四格。"
+  ]
+ },
+ "produce": {
+  "startsTask": "先开口说。读情景，大声回答。然后看一个参考答案。",
+  "startsText": [
+   "我发烧两天了，嗓子也疼。",
+   "你应该好好休息、多喝水。",
+   "您好，有治流鼻涕的药吗？",
+   "我在厨房把手弄伤了。",
+   "我经常走路，多吃水果。"
+  ],
+  "task": "现在给一家诊所写一条消息（25 到 40 个词）。你星期四有预约，但去不了。",
+  "points": [
+   "说清楚你去不了哪个预约。",
+   "说明原因。",
+   "请求另约时间。"
+  ],
+  "check": [
+   "三个要点我都写到了。",
+   "我用 Sie，不用 du。",
+   "请求另约时间的问题很礼貌：Könnten Sie … 或 Haben Sie …?",
+   "有问候语和带全名的结尾。"
+  ]
+ },
+ "words": [
+  [
+   "嗓子，脖子",
+   "我的嗓子通红。"
+  ],
+  [
+   "胃",
+   "咖啡对我的胃不好。"
+  ],
+  [
+   "耳朵",
+   "我左耳听力不好。"
+  ],
+  [
+   "背",
+   "游泳对背部有好处。"
+  ],
+  [
+   "牙齿",
+   "这颗牙坏了。"
+  ],
+  [
+   "健康（Gesundheit! = 别人打喷嚏时说的祝福）",
+   "水果对健康有好处。"
+  ],
+  [
+   "疾病",
+   "这种病不危险。"
+  ],
+  [
+   "感冒",
+   "我有点小感冒。"
+  ],
+  [
+   "流感",
+   "我的同事得了流感，卧床在家。"
+  ],
+  [
+   "咳嗽",
+   "夜里咳得特别厉害。"
+  ],
+  [
+   "咳嗽",
+   "他咳了一整夜。"
+  ],
+  [
+   "流鼻涕，伤风",
+   "鼻子不通，我睡不好。"
+  ],
+  [
+   "得了感冒",
+   "Sofia 感冒了，待在家里。"
+  ],
+  [
+   "头晕的（mir ist schwindlig）",
+   "在船上我头晕。"
+  ],
+  [
+   "精神好，身体好",
+   "休假以后我又精神了。"
+  ],
+  [
+   "呼吸",
+   "请平稳地呼吸。"
+  ],
+  [
+   "家庭医生（女医生：die Hausärztin）",
+   "我的家庭医生认识我很多年了。"
+  ],
+  [
+   "专科医生（女医生：die Fachärztin）",
+   "看专科医生常常要等很久才能约上。"
+  ],
+  [
+   "医保卡",
+   "您带医保卡了吗？"
+  ],
+  [
+   "检查",
+   "医生在给孩子做检查。"
+  ],
+  [
+   "检查",
+   "检查之前不能吃东西。"
+  ],
+  [
+   "开药",
+   "您能给我开点止痛的药吗？"
+  ],
+  [
+   "提供咨询，给建议",
+   "药房的人给了我很好的建议。"
+  ],
+  [
+   "药，办法",
+   "柠檬茶是治感冒的老办法。"
+  ],
+  [
+   "药膏",
+   "这种药膏是抹手的。"
+  ],
+  [
+   "受伤",
+   "事故中没有人受伤。"
+  ],
+  [
+   "割伤（自己）",
+   "小心，别割到自己！"
+  ],
+  [
+   "摔断（胳膊、腿）",
+   "Amina 的手指摔断了。"
+  ],
+  [
+   "救护车",
+   "请叫一辆救护车！"
+  ],
+  [
+   "急诊室",
+   "急诊室昼夜开放。"
+  ],
+  [
+   "怀孕的",
+   "我姐姐怀孕六个月了。"
+  ],
+  [
+   "有害的",
+   "吸烟有害。"
+  ],
+  [
+   "一定，务必",
+   "这部电影你一定要看！"
+  ]
+ ],
+ "practice": [
+  [
+   "病人有什么症状？听一听，选一选。",
+   "“Fieber habe ich nicht.” 所以只有咳嗽和流鼻涕。"
+  ],
+  [
+   "把问题和相应的句子连起来。",
+   "想想身体部位：吃东西——Magen，音乐——Ohren，走路——Füße，牙医——Zahn。"
+  ],
+  [
+   "你觉得恶心。哪个句子是对的？",
+   "人用第三格：mir ist schlecht。"
+  ],
+  [
+   "现在还在疼。写出缺少的词。",
+   "从过去到现在：seit + 第三格。"
+  ],
+  [
+   "提建议。用正确形式写出动词。",
+   "对 du 的建议：du solltest。"
+  ],
+  [
+   "提建议。用正确形式写出动词。",
+   "对 Sie 的建议：Sie sollten。"
+  ],
+  [
+   "哪个建议是对的？",
+   "ihr solltet，不带 zu，不定式放在句末。"
+  ],
+  [
+   "写出缺少的词。",
+   "用 Sie 时小词是 sich。"
+  ],
+  [
+   "写出缺少的词。",
+   "du → dich。"
+  ],
+  [
+   "你洗自己的手。哪个句子是对的？",
+   "die Hände 是第四格，所以人是 mir。"
+  ],
+  [
+   "写出缺少的词。",
+   "die Zähne 是第四格，所以 du → dir。"
+  ],
+  [
+   "写出缺少的词。",
+   "没有另一个第四格的东西：mich。"
+  ],
+  [
+   "写出缺少的词。",
+   "die Schuhe 是第四格，所以是 mir。"
+  ],
+  [
+   "哪个句子是对的？",
+   "带 sich 的动词用 haben，schneiden → geschnitten。"
+  ],
+  [
+   "预约在什么时候？听一听，选一选。",
+   "今天没有空位了。morgen，Viertel nach elf = 11.15。"
+  ],
+  [
+   "把单据和句子连起来。",
+   "Rezept——药房，Krankmeldung——单位，Überweisung——专科医生，医保卡——医疗保险公司。damit = 拿着它。"
+  ],
+  [
+   "听一听，写出缺少的词。",
+   "verschreiben – hat verschrieben，没有 ge-。"
+  ],
+  [
+   "你每天吃几片？听一听，选一选。",
+   "早上一片，晚上两片：三片。"
+  ],
+  [
+   "你在药房。哪个问句是对的？",
+   "gegen + 第四格：der Schnupfen → den Schnupfen。"
+  ],
+  [
+   "写出 gut 的反义词。",
+   "gut ↔ schlecht。schädlich 也可以。"
+  ],
+  [
+   "把词排成句子。以 sie 开头：您今天应该卧床休息。",
+   "sollten 在第 2 位，bleiben 在句末。"
+  ],
+  [
+   "把词排成句子。以 ich 开头：我昨天把腿摔断了。",
+   "habe 在第 2 位，然后是 mir，gebrochen 在句末。"
+  ],
+  [
+   "把句子说得柔和一些：提建议。",
+   "sollten，不定式放到句末。"
+  ],
+  [
+   "用命令式说。",
+   "du → dich，紧跟在动词后面。"
+  ],
+  [
+   "一位女士从梯子上摔下来，叫不醒。你怎么办？",
+   "这是有生命危险：112。"
+  ],
+  [
+   "说出原因。写出缺少的词。",
+   "动词放在句末，而且这句话说的是原因：weil。"
+  ],
+  [
+   "比较。写出正确的形式。",
+   "gut – besser。"
+  ],
+  [
+   "问得更客气一些。",
+   "间接问句里动词放到句末：ist。"
+  ],
+  [
+   "用正确形式写出这个词。",
+   "mit + 第三格：das Glas → einem Glas。"
+  ],
+  [
+   "把词排成句子。以 wenn 开头：我发烧时就待在家里。",
+   "wenn 部分末尾是动词，然后是 bleibe ich。"
+  ],
+  [
+   "用德语说：我嗓子疼三天了。",
+   ""
+  ],
+  [
+   "用德语说：你一定得去看医生。",
+   ""
+  ]
+ ]
+}
