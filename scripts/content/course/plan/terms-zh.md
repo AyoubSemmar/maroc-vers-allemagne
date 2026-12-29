@@ -83,3 +83,6 @@ Proposed for A2 and B1 (not yet used in A1): Perfekt 现在完成时; Präteritu
 - B1: zweiteilige Wörter 成对的词; Verein 俱乐部; Probetraining / Schnupperstunde 体验课; Gegner 对手; Komparativ 比较级; Hallenbad 室内游泳馆.
 - B1: Infinitiv mit zu 带 zu 的不定式; nicht brauchen zu 不必; Zweck um … zu 目的; Versichertenkarte 医保卡.
 - B1: lassen 让 / 叫人（做）; Kostenvoranschlag 费用预估单; Werkstatt 修车厂; Änderungsschneiderei 改衣店; statt … zu 不……而是; ohne … zu 不……就; Auftrag 委托.
+- B1: Konjunktiv II 第二虚拟式; Genitiv 第二格; n-Deklination n 变格; Nominalisierung 形容词变名词 / 动词变来的名词; Komparativ/Superlativ attributive: 比较级 / 最……（名词前不带 am）.
+- B1: Relativsatz mit Präposition 带介词的关系从句; trennbar / untrennbar 可分 / 不可分; da-Wort da- 词; Vorwurf 指责.
+- B1: Stockwerk: Erdgeschoss 一楼, im 1. Stock 二楼 (German number + 1); Pfingsten 圣灵降临节; Mein Beileid 节哀; Einfahrt 车辆入口; Vorfahrt 优先通行权.
