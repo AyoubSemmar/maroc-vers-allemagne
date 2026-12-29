@@ -71,5 +71,12 @@ Fixed after the check of A2 (first 15 lessons):
 - Example sentences and word cards also follow the German: Sie = Anda, du = kamu with aku, ihr = kalian.
 Added with a2-29: Kita = tempat penitipan anak (Kita); Erzieher = pendidik; Eingewöhnung = masa adaptasi; Elternabend = pertemuan orang tua murid; Sprechstunde (school) = jam konsultasi; Klassenlehrer = wali kelas; Sekretariat = kantor tata usaha; Abschnitt = potongan surat; Stundenplan = jadwal pelajaran; alle zwei Wochen = dua minggu sekali.
 Added with a2-16: Verb mit fester Präposition = kata kerja dengan kata depan tetap; Verein = klub / perkumpulan; Probetraining = latihan percobaan; Mitgliedsbeitrag = iuran anggota; Mannschaft = tim; Ehrenamt = kerja sukarela.
-Added with a2-12: Station (review) = pos; Wiederholung (lesson) = pengulangan; meinen / anderer Meinung sein = berpendapat lain; dots of könnte / konnte = titik dua di atas o (only as explanation).
+Added with a2-12: Station (review) = pos; Wiederholung (lesson) = pengulangan; meinen / anderer Meinung sein = berpendapat lain; könnte / konnte = dengan umlaut (ö) / tanpa umlaut (never "titik dua" = colon).
 Added with a2-30: Prüfungszentrum = pusat ujian; Antwortbogen = lembar jawaban; Prüfer = penguji; Teil (exam) = bagian; Probeprüfung = ujian latihan; Integrationskurs = kursus integrasi.
+
+Fixed after the check of A2 (last 15 lessons):
+- "belongs to der" = untuk kata der / dipakai dengan du. Wrong: milik der.
+- Autobahn = jalan bebas hambatan (Autobahn), not jalan tol. Linie = rute / nomor, not jalur (= Gleis).
+- Prüfungspartner = pasangan ujian Anda. Wrong: pasangan Anda (= husband or wife).
+- No Indonesian endings on German words: "zu belum ada", not "zu-nya kurang".
+- German quotes always in „…“, also when they start with "…".
