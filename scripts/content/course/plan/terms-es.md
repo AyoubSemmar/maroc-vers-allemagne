@@ -133,3 +133,4 @@ Neutral Latin American Spanish. Give the German term in brackets the first time 
 | peinlich; erst gestern / erst im März; ganz am Ende (Verb) | da vergüenza; ayer mismo / hace poco, en marzo; al final del todo | da pena; apenas ayer; al puro final |
 | morgens, nachts, am Vormittag; Bis wann …? (Frist) | por la mañana, por la noche; ¿para cuándo …? | en la mañana, en la noche; ¿hasta cuándo …? |
 | richtig / falsch (Aufgabe); irreal | ¿Correcto o incorrecto?; irreal | ¿Correcto o falso?; no real |
+| Prüfungsteile in B1 (Lesen, Hören, Schreiben, Sprechen); Notizen „allein vorbereiten“; Ausflug | Lectura, Escuchar, Escritura, examen oral (German name in brackets once: „Lectura (Lesen)“, and with results); preparación individual; excursión | Lesen / Hören alone in Spanish text; prepararte solo; paseo |
