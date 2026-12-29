@@ -1,0 +1,730 @@
+{
+ "title": "Letra nga zyrat: vendimi, afati, ankesa — Post vom Amt: Bescheid, Frist, Widerspruch",
+ "intro": "Një letër nga një zyrë shpesh duket e vështirë: fjalë të gjata, fjali në pësore (Passiv), një afat diku në mes. Por shumica e këtyre letrave thonë vetëm katër gjëra: kush shkruan, çfarë kërkon nga ju, deri kur dhe çfarë ndodh nëse nuk përgjigjeni. Në këtë mësim mësoni t’i gjeni shpejt këto katër gjëra, të përgjigjeni me shkrim dhe të pyesni te sporteli derisa të keni kuptuar vërtet. Mësimi ju mëson gjuhën. Nuk është këshillë ligjore.",
+ "goals": [
+  "të gjeni në një letër zyrtare dërguesin, detyrën, afatin dhe pasojën",
+  "t’i ktheni në gjermanishte të zakonshme fjalitë e zyrave, si **Die Unterlagen sind einzureichen**",
+  "të shpjegoni te sporteli një rast të ndërlikuar dhe të kërkoni një shpjegim të thjeshtë",
+  "të kërkoni më shumë kohë dhe një konfirmim me shkrim",
+  "të shkruani një mesazh zyrtar me katër pika, si në provimin DTZ"
+ ],
+ "dialogue": {
+  "scene": "Priya dëshiron të zgjasë lejen e qëndrimit, por mungon një dokument. Zonja Arslan punon në zyrën për të huajt. Së pari dëgjoni dhe përgjigjuni pyetjeve. Pastaj lexoni tekstin dhe shënoni fjalitë me të cilat Priya pyet përsëri.",
+  "lines": [
+   "Mirëmëngjes, zonja Nair. Si mund t’ju ndihmoj?",
+   "Mirëmëngjes! Leja ime e qëndrimit vlen vetëm deri më 20 gusht dhe dua ta zgjas.",
+   "Mirë që keni ardhur kaq herët. A i keni me vete formularin dhe një pasaportë të vlefshme?",
+   "Formularin po. Por rasti im është pak i ndërlikuar: pasaportës sime po i mbaron afati, kurse e reja vjen vetëm pas tetë javësh.",
+   "A keni ndonjë dëshmi nga konsullata?",
+   "Po, ja konfirmimi. A mjafton?",
+   "Për sot po. Pasaportën e re na e dorëzoni më vonë, ju lutem. Deri atëherë do të merrni nga ne një „Fiktionsbescheinigung“.",
+   "Më falni, këtë fjalë nuk e di. A mund të ma shpjegoni më thjesht, ju lutem?",
+   "Sigurisht. Është një letër ku shkruhet: leja juaj e vjetër e qëndrimit vazhdon të vlejë derisa të kemi vendosur.",
+   "Faleminderit, tani e kam të qartë. Dhe a mund të ma shkruani, ju lutem, çfarë mungon saktësisht?"
+  ],
+  "checks": [
+   [
+    "Pse është i ndërlikuar rasti i Priyas?",
+    "Pasaportës së saj po i mbaron afati dhe e reja vjen vetëm pas tetë javësh.",
+    "Formularin e ka me vete: „Das Formular ja.“",
+    "Zonja Arslan gëzohet që ajo ka ardhur kaq herët."
+   ],
+   [
+    "Çfarë merr Priya sot?",
+    "Ky është shpjegimi i thjeshtë që jep zonja Arslan.",
+    "Pasaporta e re nuk është ende gati. Konfirmimi vjen nga konsullata.",
+    "Zyra nuk ka vendosur ende, prandaj sot nuk ka leje të re."
+   ],
+   [
+    "Çfarë bën Priya kur nuk e kupton një fjalë?",
+    "„Könnten Sie mir das bitte einfacher erklären?“",
+    "Ajo thotë hapur se nuk e di fjalën.",
+    "Ajo qëndron te sporteli dhe pyet përsëri."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Kush bën çfarë?",
+   "text": "Pyetja e parë është gjithmonë: **cila zyrë është përgjegjëse?** Emrat nuk janë të njëjtë në çdo qytet. Bürgeramt mund të quhet edhe Bürgerbüro ose Einwohnermeldeamt, kurse Ausländerbehörde ndonjëherë është pjesë e Landratsamt. Prandaj kërkoni **detyrën**, jo vetëm emrin.\n\nDy zyra ngatërrohen shpesh:\n\n• **die Agentur für Arbeit**: atje regjistroheni si të papunë dhe merrni këshilla për punë dhe formim. Nëse keni punuar dhe keni paguar sigurimin mjaftueshëm gjatë, edhe paratë për këtë periudhë vijnë prej andej.\n• **das Jobcenter**: ndihmon njerëzit që nuk kanë para të mjaftueshme për të jetuar, edhe kur tashmë kanë një punë të vogël.\n\nNë Gjermani, **das Konsulat** dhe **die Botschaft** nuk janë zyra gjermane. Secila i përket një shteti tjetër. Te ajo e shtetit tuaj shkoni për pasaportë dhe nganjëherë për certifikatën e lindjes (**die Geburtsurkunde**).\n\nNëse keni shkuar në vendin e gabuar, pyesni: **Wer ist dafür zuständig?**",
+   "head": [
+    "zyra",
+    "çfarë bëni atje",
+    "shqip"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "regjistroni adresën, merrni letërnjoftimin",
+     "zgjasni lejen e qëndrimit",
+     "regjistroheni si të papunë",
+     "kërkoni para për jetesën",
+     "kërkoni shtesën për fëmijë",
+     "martoheni, merrni certifikatën e lindjes",
+     "kërkoni një pasaportë të re"
+    ]
+   ],
+   "examples": [
+    "Pas lindjes, fëmijës i duhet një certifikatë lindjeje nga zyra e gjendjes civile.",
+    "Kam një takim në Jobcenter, sepse paga ime nuk mjafton.",
+    "Për këtë çështje është përgjegjëse administrata në bashki."
+   ],
+   "checks": [
+    [
+     "Ku duhet të regjistrohet Samueli?",
+     "sich arbeitslos melden: këtë e bëni te Agentur für Arbeit.",
+     "Familienkasse paguan shtesën për fëmijë.",
+     "Standesamt është për lindjet, martesat dhe vdekjet."
+    ],
+    [
+     "Dëgjoni. Ku ndodhet ky burrë?",
+     "Në Gjermani martoheni në Standesamt dhe atje pyesni cilat dokumente ju duhen.",
+     "Familienkasse vjen më vonë, kur ka fëmijë.",
+     "Kjo zyrë merret me lejet e qëndrimit. Ajo nuk bën martesa."
+    ],
+    [
+     "Cila fjalë shkon këtu?",
+     "der Wohnsitz = vendi ku jetoni zyrtarisht.",
+     "der Stempel është vula që zyra vë në një letër.",
+     "der Beleg është një letër që dëshmon diçka, për shembull se keni paguar."
+    ]
+   ]
+  },
+  {
+   "title": "Si lexohet një letër zyrtare: katër pyetje",
+   "text": "Merrni një stilolaps dhe lexojeni letrën vetëm për këto katër pyetje:\n\n1. **Kush** shkruan? Shikoni lart. Atje gjeni edhe **Aktenzeichen**, numrin e dosjes suaj. Ju duhet në çdo përgjigje.\n2. **Çfarë** kërkojnë? Nënvizoni foljen: einreichen, vorlegen, angeben, mitbringen.\n3. **Deri kur?** Nënvizoni datën.\n4. **Çfarë ndodh ndryshe?** Kërkoni wenn, falls, sonst ose **andernfalls** (= në të kundërt).\n\nZyrat i pëlqejnë emrat e shkurtër dhe pësoren (Passiv). Kthejini në fjali të zakonshme me **ich** ose **Sie**.\n\nNjë formë është e re dhe mjafton vetëm ta **kuptoni**: **sein + zu + folje**. Die Unterlagen **sind** bis zum 5. Mai **einzureichen** = **duhet** t’i dorëzoni. Duket e padëmshme, por është urdhër. Te foljet me dy pjesë, zu qëndron në mes: vor**zu**legen, aus**zu**füllen. Ndonjëherë e njëjta formë do të thotë se diçka është e mundur: Das Amt **ist** gut **zu erreichen**. Në letrat me afat do të thotë pothuajse gjithmonë „duhet“.",
+   "head": [
+    "në letër",
+    "në gjermanishte të zakonshme"
+   ],
+   "examples": [
+    "Formulari duhet plotësuar i tëri.",
+    "Këtu nuk thuhet çfarë ndodh nëse e humbisni afatin.",
+    "Pasi të kenë mbërritur të gjitha dokumentet (der Eingang = këtu: mbërritja), do të merrni vendimin."
+   ],
+   "checks": [
+    [
+     "Çfarë do të thotë kjo fjali?",
+     "ist … zu + folje = duhet bërë.",
+     "Kjo do të ishte: ist unterschrieben worden. zu tregon se kjo ende duhet bërë.",
+     "Forma tregon çfarë është e nevojshme, jo çfarë dëshirojnë njerëzit."
+    ],
+    [
+     "Çfarë kërkon zyra?",
+     "die Angabe vjen nga angeben: e jepni ose e shkruani informacionin.",
+     "Ata duan numrin, jo një telefonatë.",
+     "Po ta kishin, nuk do ta kërkonin."
+    ],
+    [
+     "Çfarë ndodh pas 14 qershorit nëse nuk dërgoni asgjë? (**nach Aktenlage** = vetëm me dokumentet që janë tashmë atje)",
+     "Ata përdorin vetëm atë që kanë. Shpesh kjo është keq për ju.",
+     "Fjalia nuk thotë asgjë për më shumë kohë.",
+     "Asgjë nuk ndodh automatikisht në favorin tuaj. Zyra shikon dokumentet që ka."
+    ]
+   ]
+  },
+  {
+   "title": "Të bësh kërkesë dhe të dërgosh dokumente",
+   "text": "Kur bëni një kërkesë, janë pothuajse gjithmonë të njëjtët katër hapa:\n\n1. **Plotësoni formularin.** Lart janë **Personalien** (të dhënat personale): emri, datëlindja, adresa. Të shkruash diçka në një formular quhet **eintragen**: Tragen Sie hier Ihren Namen ein. Nëse një pyetje nuk ka të bëjë me ju, shkruani **entfällt** ose hiqni një vijë, që ata të shohin se nuk e keni harruar.\n2. **Bashkëngjitni dëshminë.** Një **Nachweis** ose **Beleg** tregon se të dhënat tuaja janë të sakta. Bëni një listë (**die Liste**) dhe shënoni çfarë keni. Dërgoni kopje. Mbajeni origjinalin dhe tregojeni vetëm nëse zyra e kërkon.\n3. **Mbani një kopje** të çdo gjëje, edhe të formularit, me datë. Mjafton një dosje (**der Ordner**) për të gjitha zyrat.\n4. **Nënshkruajeni.** Pa nënshkrim, shumë kërkesa nuk vlejnë.\n\nA mungon një dokument? Mos prisni derisa t’i keni të gjitha. Nëse prisni, mund ta humbisni afatin. Dërgoni atë që keni dhe thoni **çfarë mungon**, **pse** dhe **kur vjen**. Folja për këtë është **nachreichen** = dorëzoj më vonë.\n\n**Anbei** do të thotë „bashkë me këtë letër“. Në një email mund të shkruani edhe: Im Anhang finden Sie …",
+   "head": [
+    "doni të …",
+    "shkruani"
+   ],
+   "tableCells": [
+    [
+     "të thoni çfarë po dërgoni",
+     "të thoni çfarë mungon",
+     "të thoni kur vjen",
+     "të ofroni më shumë informacion",
+     "të merrni një konfirmim"
+    ],
+    null
+   ],
+   "examples": [
+    "Po i bashkëngjit kërkesës dy dëshmi.",
+    "Të dhënat e mia personale nuk kanë ndryshuar, vetëm adresa.",
+    "Dokumenti duhet ende të përkthehet."
+   ],
+   "checks": [
+    [
+     "Çfarë është më e mira?",
+     "Zyra e sheh se po veproni me kohë dhe e di kur vjen pjesa tjetër.",
+     "Atëherë e humbisni afatin për të katra.",
+     "Thojeni hapur. Ndryshe zyra mendon se e keni harruar."
+    ],
+    [
+     "Cila folje shkon këtu?",
+     "nachreichen = dorëzoj më vonë.",
+     "nachgeben është folje tjetër: nuk ngul më këmbë dhe pranoni atë që dëshiron tjetri.",
+     "nachschreiben do të thotë ta shkruash një test më vonë."
+    ],
+    [
+     "Doni një konfirmim. Cila fjali është e saktë?",
+     "dass, dhe haben krejt në fund.",
+     "Në pjesën me dass, haben duhet të shkojë në fund.",
+     "haben është në fund, por bekommen duhet të qëndrojë menjëherë para tij."
+    ]
+   ]
+  },
+  {
+   "title": "Te sporteli: shpjegoni dhe pyetni përsëri",
+   "text": "Njerëzit te sporteli përdorin fjalë të gjata, sepse i thonë pesëdhjetë herë në ditë. Ju keni të drejtë të pyesni derisa ta keni të qartë. Shumë njerëz vetëm tundin kokën dhe në shtëpi nuk dinë çfarë të bëjnë. Më mirë përdorni këtë plan të vogël:\n\n1. **Thoni me një fjali pse keni ardhur:** Es geht um meinen Antrag vom 3. Mai.\n2. **Shpjegoni çfarë ka të veçantë:** Mein Fall ist etwas kompliziert: …\n3. **Pyesni me një pyetje të tërthortë.** Tingëllon me mirësjellje, dhe folja shkon në fund: Ich möchte wissen, **ob** das **ausreicht**.\n4. **Përsëriteni me fjalët tuaja:** Habe ich Sie richtig verstanden, dass …?\n5. **Kërkojeni me shkrim:** Können Sie mir das bitte schriftlich geben?\n\nGjuha zyrtare është gjermanishtja. Disa zyra ofrojnë përkthyes me gojë (**der Dolmetscher**, **die Dolmetscherin**), shumë të tjera jo. Pyesni kur lini takimin. (**der Übersetzer** përkthen dokumente, der Dolmetscher përkthen atë që thonë njerëzit.) Mund të merrni edhe dikë me vete.\n\nNëse një person tjetër shkon **në vendin** tuaj, zakonisht i duhet **eine Vollmacht** (autorizim): një letër me të dy emrat, detyrën, datën dhe nënshkrimin **tuaj**.",
+   "head": [
+    "doni të …",
+    "thoni"
+   ],
+   "tableCells": [
+    [
+     "të thoni pse keni ardhur",
+     "të merrni një shpjegim të thjeshtë",
+     "të kontrolloni nëse keni kuptuar",
+     "të kërkoni një përkthyes me gojë",
+     "të pyesni nëse mund të merrni dikë me vete",
+     "ta keni me shkrim"
+    ],
+    null
+   ],
+   "examples": [
+    "Me këtë autorizoj vëllain tim, Karim Naji, të marrë letërnjoftimin tim.",
+    "Nuk e di nëse i plotësoj të gjitha kushtet.",
+    "A mund ta sqaroni, ju lutem, pse dosja ime nuk është këtu?"
+   ],
+   "checks": [
+    [
+     "Doni të dini sa zgjat. Cila pyetje është e saktë?",
+     "Pyetje e tërthortë: folja shkon në fund.",
+     "Pas Können Sie mir sagen folja duhet të shkojë në fund.",
+     "ob përdoret vetëm për pyetje me po ose jo. Këtu pyesni me wie lange."
+    ],
+    [
+     "Dëgjoni mesazhin. Cila është e saktë?",
+     "Me një Vollmacht ajo mund ta marrë.",
+     "Ajo mund ta bëjë, por vetëm me letrën.",
+     "Dikush duhet ta marrë vetë nga e hëna e tutje."
+    ],
+    [
+     "Çfarë thoni?",
+     "Përsërisni atë që keni kuptuar dhe personi tjetër mund ta korrigjojë.",
+     "Atëherë shkoni në shtëpi pa e ditur çfarë të bëni.",
+     "Kjo është qortim. Më mirë kërkoni ndihmë: Könnten Sie bitte etwas langsamer sprechen?"
+    ]
+   ]
+  },
+  {
+   "title": "Afatet: para se të jetë tepër vonë",
+   "text": "**die Frist** (afati) është koha që keni në dispozicion. **der Termin** (takimi) është një çast i caktuar me datë dhe orë. Nëse e humbisni një Frist, mund të humbisni para ose një të drejtë.\n\n**bis zum 14. Juni** do të thotë: më së voni më 14 qershor përgjigjja juaj duhet të **jetë atje**. Nuk mjafton ta nisni me postë atë ditë.\n\nA ju duhet më shumë kohë? Atëherë shkruani **para** se të mbarojë afati:\n\n1. Ich bitte **um** eine Verlängerung der Frist **bis zum** …\n2. arsyeja me një fjali\n3. Bitte bestätigen Sie mir die neue Frist **schriftlich**.\n\nZyra mund të thotë po, por nuk është e detyruar. Derisa të keni konfirmimin, vlen data e vjetër.\n\nMe **lejen e qëndrimit** është e ngjashme. Kërkojeni zgjatjen **para** se t’i mbarojë afati lejes së vjetër. Atëherë ajo zakonisht vazhdon të vlejë derisa zyra të ketë vendosur, dhe ju merrni një letër që e vërteton këtë, die **sogenannte** (= e ashtuquajtura) Fiktionsbescheinigung nga dialogu. Kjo nuk vlen për një vizë afatshkurtër. Nëse e bëni kërkesën tepër vonë, kjo mbrojtje mund të mungojë. Në disa zyra pritet gjatë, prandaj kërkojeni takimin disa muaj përpara.",
+   "head": [
+    "fjalia",
+    "kuptimi"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Afati mbaron më 14 qershor.",
+     "Kërkoj zgjatjen e afatit deri më 28 qershor.",
+     "Arsyeja është se pronari i banesës sime është ende me pushime.",
+     "Ju lutem, ma konfirmoni me shkrim afatin e ri."
+    ]
+   ],
+   "examples": [
+    "Megjithëse kam shkruar me kohë, ende nuk ka përgjigje.",
+    "Edhe sa kohë vlen viza ime?",
+    "Në raste përjashtimore afati mund të zgjatet."
+   ],
+   "checks": [
+    [
+     "Çfarë do të thotë kjo?",
+     "bis zum = më së voni atë ditë duhet të jetë atje.",
+     "Atëherë letra mbërrin më 10 prill ose më vonë. Kjo është tepër vonë.",
+     "bis është fundi i kohës, jo fillimi."
+    ],
+    [
+     "Cila parafjalë shkon këtu?",
+     "bitten um + rasa kallëzore.",
+     "bitten ka parafjalën e caktuar um. für shkon me danken: Ich danke Ihnen für die Hilfe.",
+     "nach shkon me fragen: Ich frage nach dem Termin."
+    ],
+    [
+     "Çfarë është ide e mirë?",
+     "Atëherë kërkesa është atje para se t’i mbarojë afati lejes së vjetër.",
+     "Ditën e fundit ndoshta as nuk ju lënë të hyni pa takim.",
+     "Duhet të veproni vetë. Nuk mund të mbështeteni te një letër nga zyra."
+    ]
+   ]
+  },
+  {
+   "title": "Një „jo“ nuk është gjithmonë fundi",
+   "text": "**der Bescheid** është vendimi zyrtar me shkrim. (Mos e ngatërroni me **jemandem Bescheid sagen** = të njoftosh dikë: Sag mir bitte Bescheid!) Mund të jetë po: Ihr Antrag wurde **genehmigt**, ose **bewilligt**, një fjalë që zyrat e përdorin kryesisht për para. Mund të jetë edhe jo: Ihr Antrag wurde **abgelehnt**.\n\nLexoni faqen e fundit. Atje zyra duhet t’ju tregojë çfarë mund të bëni kundër vendimit, **ku** dhe **deri kur**. Shpesh është **der Widerspruch** (ankesa), dhe shpesh keni **një muaj** kohë pasi të ketë mbërritur vendimi. Disa letra përmendin një rrugë tjetër, për shembull Einspruch ose Klage. Prandaj bëni atë që thotë letra **juaj**. Një letër me postë zakonisht quhet e mbërritur katër ditë pasi është nisur, prandaj shënoni edhe datën e letrës.\n\nÇfarë duhet të ketë një Widerspruch:\n\n1. datën dhe numrin e vendimit\n2. fjalinë: **Gegen den Bescheid vom … lege ich Widerspruch ein.**\n3. nënshkrimin tuaj në letër. Një email i zakonshëm shumicën e herëve nuk mjafton.\n\nArsyetimi mund të vijë më vonë: **Die Begründung reiche ich nach.** Dërgojeni letrën si Einschreiben (rekomande) ose dorëzojeni vetë dhe kërkoni një vulë mbi kopjen tuaj. Zyra nuk mund ta zgjasë thjesht këtë afat njëmujor.\n\nKërkoni këshillim herët. **Die Migrationsberatung** për të rritur është falas, po ashtu edhe **Jugendmigrationsdienst** për personat nën 27 vjeç.",
+   "head": [
+    "doni të …",
+    "shkruani"
+   ],
+   "tableCells": [
+    [
+     "të paraqisni ankesë kundër vendimit",
+     "të thoni se arsyet vijnë më vonë",
+     "të thoni se nuk jeni dakord",
+     "të kërkoni një shqyrtim të ri",
+     "të keni një dëshmi"
+    ],
+    null
+   ],
+   "examples": [
+    "Kërkesa juaj u miratua. Vendimi vlen dy vjet.",
+    "Ajo nuk ka të drejtë për këto para, sepse fiton shumë.",
+    "Para se të nënshkruaj diçka, shkoj te një zyrë këshillimi."
+   ],
+   "checks": [
+    [
+     "Çfarë thotë zyra?",
+     "dem Antrag nicht entsprechen është një formë e sjellshme për ablehnen.",
+     "leider dhe nicht tregojnë se përgjigjja është jo.",
+     "Ky është tashmë vendimi."
+    ],
+    [
+     "Cila folje shkon këtu?",
+     "Shprehja e caktuar është Widerspruch einlegen.",
+     "eingeben do të thotë të shtypësh diçka në një kompjuter ose në një makinë.",
+     "Thuhet einen Antrag stellen, por jo Widerspruch einstellen. einstellen do të thotë të marrësh dikë në punë ose të ndalësh diçka."
+    ],
+    [
+     "Pse vepron kështu burri?",
+     "Ankesa duhet të mbërrijë me kohë. Arsyet mund të vijnë më vonë.",
+     "Atëherë nuk do të paraqiste ankesë.",
+     "Ai ka arsye, por i duhet më shumë kohë për t’i shkruar."
+    ]
+   ]
+  },
+  {
+   "title": "Fjalë të gjata, emra dhe numra në telefon",
+   "text": "**Fjalët e gjata të zyrave** nuk janë të vështira për t’u thënë nëse i ndani në pjesë. Thoni një pjesë, pastaj dy, pastaj të gjitha. Vetëm një pjesë theksohet, zakonisht e para: der **AUF**enthaltstitel, die **MEL**debescheinigung. Por ge- dhe be- nuk theksohen kurrë: die Ge**BURTS**urkunde. Shkronja lidhëse -s- shqiptohet shpejt.\n\n**Shqiptimi shkronjë për shkronjë.** Në telefon shumë shkronja tingëllojnë njësoj: b dhe p, m dhe n, d dhe t. Prandaj njerëzit shtojnë një fjalë: **N wie Nordpol, A wie Anton, I wie Ida, R wie Richard**. Ka një listë zyrtare, por shkon çdo fjalë që e njohin të gjithë.\n\n**Numrat.** Thojini një nga një ose dy nga dy, ngadalë. Në telefon shumë njerëz thonë **zwo** në vend të zwei, sepse zwei dhe drei tingëllojnë shumë njësoj. Për shenjat në numrin e dosjes thuhet:\n\n• **/** = Schrägstrich\n• **-** = Strich ose Bindestrich\n\nPërsëriteni gjithmonë atë që keni dëgjuar: **Ich wiederhole: 47 Schrägstrich 209.** Nëse nuk jeni të sigurt, pyesni: **Fünfzehn oder fünfzig?**",
+   "head": [
+    "fjala",
+    "në pjesë"
+   ],
+   "examples": [
+    "Mbiemri im është Nair: N si Nordpol, A si Anton, I si Ida, R si Richard.",
+    "Numri i dosjes është 318 vizë 507.",
+    "A mund ta thoni numrin edhe një herë ngadalë, ju lutem?"
+   ],
+   "checks": [
+    [
+     "Dëgjoni. Cilin numër dëgjoni?",
+     "zwo është forma e qartë e zwei.",
+     "drei do të tingëllonte ndryshe. zwo është gjithmonë 2.",
+     "Numri i parë ishte katër, pastaj shtatë."
+    ],
+    [
+     "Dëgjoni. Cili është mbiemri?",
+     "B wie Berta, dhe M wie Martha në fund.",
+     "P do të ishte: P wie Paula.",
+     "N do të ishte: N wie Nordpol."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Daniel Costa ka bërë kërkesë për ndihmë në Jobcenter. Lexojeni letrën me katër pyetjet: kush, çfarë, deri kur, çfarë ndryshe? Pastaj përgjigjuni. Pyetjet kërkojnë kuptimin, jo të njëjtat fjalë. **zum Teil** = pjesërisht, **Im Auftrag** = ky person nënshkruan në emër të zyrës.",
+   "checks": [
+    [
+     "Pse i shkruan zyra Danielit?",
+     "„… reichen Ihre Angaben jedoch noch nicht aus.“",
+     "Refuzimi është i mundur vetëm më vonë, nëse ai nuk përgjigjet.",
+     "Kontrata e qirasë është vetëm një nga disa dokumente, dhe letra nuk premton asgjë."
+    ],
+    [
+     "Çfarë duhet të dërgojë ai?",
+     "Jo origjinale, dhe numri i dosjes në çdo kopje.",
+     "Ai nuk do t’i merrte mbrapsht.",
+     "Ai mund edhe t’i ngarkojë online ose t’i dërgojë me postë."
+    ],
+    [
+     "Çfarë ka harruar Danieli në formular?",
+     "„… seit wann Ihre Schwester bei Ihnen wohnt.“",
+     "Letra nuk e kërkon emrin e saj.",
+     "Letra kërkon pagën e tij, jo të sajën."
+    ],
+    [
+     "Çfarë duhet të bëjë ai?",
+     "Nëse shkruan me kohë, afati mund të zgjatet.",
+     "Kërkesa e vjetër është ende e hapur.",
+     "Pa një njoftim para 21 majit, kërkesa mund të refuzohet."
+    ]
+   ]
+  },
+  {
+   "task": "Ky tekst gjendet në faqen e fundit të një vendimi. A janë fjalitë të sakta apo të gabuara?",
+   "checks": [
+    [
+     "E saktë apo e gabuar?",
+     "Dikush në Jobcenter mund ta shkruajë për ju.",
+     "Mund të shkoni atje dhe t’ua diktoni që ta shkruajnë: aufschreiben lassen."
+    ],
+    [
+     "E saktë apo e gabuar?",
+     "„… nachdem Sie ihn bekommen haben.“",
+     "Teksti e llogarit nga dita kur e keni marrë letrën."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "bitten um + rasa kallëzore. für shkon me danken.",
+  "Në një pyetje të tërthortë folja shkon në fund.",
+  "Një pyetje me po ose jo merr ob, jo wenn.",
+  "Kërkesa nuk bën asgjë vetë. E bën zyra, prandaj ju duhet pësorja (Passiv).",
+  "der Anspruch ka parafjalën e caktuar auf + rasa kallëzore.",
+  "um … zu: folja me zu qëndron krejt në fund.",
+  "Pësorja (Passiv): wird + pjesorja. Para një date me ditë përdorni bis zum."
+ ],
+ "cloze": {
+  "task": "Danieli i përgjigjet Jobcenter-it. Zgjidhni fjalën e duhur për çdo vend bosh. Edhe në pjesën 5 të provimit DTZ të leximit merrni një letër zyrtare me vende bosh dhe tri fjalë për çdo vend bosh.",
+  "why": [
+   "der Brief, in + rasa dhanore (ku shkruhet?): in dem.",
+   "Kopja e cilës gjë? Rasa gjinore: des Mietvertrags → meines Mietvertrags.",
+   "Është arsyeja, dhe folja është në fund: da. Pas deshalb folja do të vinte menjëherë, kurse damit tregon një qëllim.",
+   "Ka filluar në shkurt dhe vazhdon ende: seit + rasa dhanore.",
+   "vergessen + zu. Te folja me dy pjesë angeben, zu qëndron në mes.",
+   "bitten um + rasa kallëzore.",
+   "Ai nuk e di ende përgjigjen: po apo jo? Prandaj ob."
+  ]
+ },
+ "produce": {
+  "startsTask": "Së pari flisni. Çfarë thoni në këto situata? Përgjigjuni me zë. Pastaj shikoni një përgjigje të mundshme.",
+  "startsText": [
+   "Më falni, çfarë do të thotë kjo fjalë? A mund të ma shpjegoni më thjesht, ju lutem?",
+   "Mirëdita, dua të di nëse kërkesa ime e datës 3 maj ka mbërritur tashmë.",
+   "Fatkeqësisht pasaporta ime është ende në konsullatë. Ja konfirmimi. Do ta dorëzoj sapo të vijë.",
+   "Fatkeqësisht atë ditë nuk mund të vij. A mund ta marrë motra ime dokumentin me një autorizim?",
+   "Faleminderit shumë! A mund të ma konfirmoni shkurt me email, ju lutem?"
+  ],
+  "task": "Tani shkruani, si në provimin DTZ me shkrim: një mesazh zyrtar me katër pika, rreth 30 minuta. Keni bërë kërkesë për shtesën për fëmijë. Familienkasse kërkon deri më 31 maj certifikatën e lindjes së djalit tuaj me një përkthim në gjermanisht. Përkthimi nuk është ende gati. Shkruani diçka për të katër pikat, rreth 80 deri në 100 fjalë.",
+  "points": [
+   "Pse po shkruani? (letra, data, numri i dosjes)",
+   "Çfarë po dërgoni tani?",
+   "Çfarë mungon ende dhe pse?",
+   "Kërkoni më shumë kohë dhe një konfirmim me shkrim."
+  ],
+  "check": [
+   "Kam shkruar diçka për të katër pikat, me përshëndetje në fillim dhe mbyllje në fund.",
+   "Numri i dosjes dhe data e letrës janë shënuar.",
+   "Kudo i kam shkruar Sie, Ihnen, Ihr me shkronjë të madhe.",
+   "bitten përdoret me um ose me zu + folje.",
+   "Të paktën një fjali ka weil, da, falls ose sobald, me foljen në fund."
+  ]
+ },
+ "words": [
+  [
+   "dokument",
+   "Në këtë dokument mungon data."
+  ],
+  [
+   "certifikatë, dokument zyrtar",
+   "Pas provimit secili mori një certifikatë."
+  ],
+  [
+   "dëshmi, dokument vërtetues",
+   "A keni një dokument që vërteton kursin tuaj të gjermanishtes?"
+  ],
+  [
+   "faturë, dëshmi me shkrim",
+   "Ruajeni mirë faturën!"
+  ],
+  [
+   "vulë",
+   "Pa vulë letra nuk është e vlefshme."
+  ],
+  [
+   "të dhëna personale",
+   "Policia i mori të dhënat e tij personale."
+  ],
+  [
+   "vendbanim",
+   "Vendbanimi juaj tani është në Bremen."
+  ],
+  [
+   "qëndrim",
+   "Gjatë qëndrimit tonë në Vjenë vetëm binte shi."
+  ],
+  [
+   "qëndroj; vonoj",
+   "Në shkallët e pallatit nuk lejohet të qëndrohet gjatë."
+  ],
+  [
+   "administratë",
+   "Tezja ime punon në administratë."
+  ],
+  [
+   "Jobcenter (zyrë për njerëzit pa të ardhura të mjaftueshme)",
+   "Të enjteve Jobcenter është i hapur më gjatë."
+  ],
+  [
+   "konsullatë",
+   "Konsullata më e afërt është në Frankfurt."
+  ],
+  [
+   "ambasadë",
+   "Ambasada qëndron e mbyllur në ditët e festave zyrtare."
+  ],
+  [
+   "shënoj, jap (të dhëna)",
+   "Në formular duhet të shënoni edhe vendlindjen."
+  ],
+  [
+   "e dhënë, informacion",
+   "Të gjitha të dhënat duhet të jenë të sakta."
+  ],
+  [
+   "lëshoj (një dokument)",
+   "Bashkia më ka lëshuar një letërnjoftim të ri."
+  ],
+  [
+   "dorëzoj",
+   "Ju lutem, dorëzojeni kërkesën më së voni të premten."
+  ],
+  [
+   "dorëzoj më vonë",
+   "Foton mund ta dorëzoni javën tjetër."
+  ],
+  [
+   "miratoj",
+   "Shefja ma ka miratuar pushimin."
+  ],
+  [
+   "miratoj, akordoj",
+   "Jobcenter i ka miratuar asaj një kurs kompjuteri."
+  ],
+  [
+   "refuzoj",
+   "Fatkeqësisht ai e ka refuzuar ftesën tonë."
+  ],
+  [
+   "e drejtë (për të marrë diçka)",
+   "Çdo punonjës ka të drejtë për pushim."
+  ],
+  [
+   "ankesë (kundër një vendimi)",
+   "Ankesa juaj ka mbërritur me kohë."
+  ],
+  [
+   "autorizim",
+   "Pa autorizim nuk më lejohet t’jua jap letrën."
+  ],
+  [
+   "i nevojshëm, i kërkuar",
+   "Regjistrimi nuk është i nevojshëm."
+  ],
+  [
+   "kërkon",
+   "Kjo punë kërkon shumë kohë."
+  ],
+  [
+   "kusht që duhet plotësuar më parë",
+   "Njohja e mirë e gjermanishtes është kusht për këtë vend pune."
+  ],
+  [
+   "kusht",
+   "Do të të ndihmoj, por vetëm me një kusht!"
+  ],
+  [
+   "përjashtim",
+   "Fëmijët nën gjashtë vjeç bëjnë përjashtim, ata nuk paguajnë asgjë."
+  ],
+  [
+   "konfirmim",
+   "Konfirmimi vjen me email."
+  ],
+  [
+   "kërkoj zyrtarisht, u bëj thirrje",
+   "Shoferi u kërkoi të gjithëve të lidhnin rripin e sigurimit."
+  ],
+  [
+   "kërkesë zyrtare",
+   "Pas kërkesës së tretë ai më në fund pagoi."
+  ],
+  [
+   "këshillim",
+   "Këshillimi është falas dhe zgjat gjysmë ore."
+  ],
+  [
+   "personal; personalisht",
+   "Do të doja më mirë të flisja personalisht me ju."
+  ],
+  [
+   "zyrtar",
+   "Rezultati zyrtar del javën tjetër."
+  ],
+  [
+   "i saktë",
+   "A është e saktë adresa ime kështu?"
+  ],
+  [
+   "durim",
+   "Faleminderit shumë për durimin!"
+  ],
+  [
+   "i ndërlikuar",
+   "Udhëzimi është tepër i ndërlikuar."
+  ],
+  [
+   "sqaroj",
+   "Këtë çështje duhet ta sqarojmë ende."
+  ],
+  [
+   "i hapur, i qasshëm",
+   "Parkingu është i hapur vetëm për punonjësit."
+  ],
+  [
+   "vlen",
+   "Ky rregull vlen për të gjithë."
+  ],
+  [
+   "mjafton",
+   "Dy shishe ujë nuk mjaftojnë për udhëtimin."
+  ],
+  [
+   "njoftoj, lajmëroj",
+   "Një aksident duhet lajmëruar menjëherë."
+  ],
+  [
+   "rast",
+   "Në këtë rast, ju lutem, më telefononi mua."
+  ],
+  [
+   "caktoj",
+   "Ende nuk e kemi caktuar datën."
+  ]
+ ],
+ "practice": [
+  [
+   "Cila zyrë i përket cilës temë?",
+   "Shikoni detyrën e zyrës. Emrat mund të ndryshojnë nga qyteti në qytet."
+  ],
+  [
+   "Letra thotë: „Der Antrag ist persönlich abzugeben.“ Çfarë do të thotë kjo?",
+   "ist … abzugeben = duhet dorëzuar, dhe persönlich = nga ju vetë."
+  ],
+  [
+   "Cila fjali është lajm i mirë?",
+   "genehmigen = miratoj, ablehnen = refuzoj. Me prüfen zyra nuk ka vendosur ende."
+  ],
+  [
+   "Dëgjoni mesazhin. Cila është e saktë?",
+   "E enjte në vend të së mërkurës: statt am Mittwoch. Takimi mbetet, nuk anulohet."
+  ],
+  [
+   "Shkruani foljen në formën e duhur.",
+   "Vlen edhe sot, prandaj koha e tashme. gelten ndryshon zanoren: er gilt."
+  ],
+  [
+   "Shkruani foljen në formën e duhur.",
+   "E kryera (Perfekt) e një foljeje me dy pjesë: an-ge-geben."
+  ],
+  [
+   "Shkruani mbiemrin që i përket foljes.",
+   "erfordern → erforderlich = i nevojshëm."
+  ],
+  [
+   "Shkruani fjalën që mungon.",
+   "Një pyetje me po ose jo brenda një fjalie tjetër fillon me ob."
+  ],
+  [
+   "Shkruani fjalën në formën e duhur.",
+   "Kopja e cilës gjë? Rasa gjinore, der Ausweis: Ihres Ausweises."
+  ],
+  [
+   "Dëgjoni dhe shkruani fjalën që mungon.",
+   "ausreichen është folje me dy pjesë: es reicht … aus."
+  ],
+  [
+   "Dëgjoni. Cili është numri i dosjes?",
+   "zwo = 2. Përsëriteni numrin me zë, siç do të bënit në telefon."
+  ],
+  [
+   "Renditni fjalët. Filloni me „Können“.",
+   "Pas presjes: fjala pyetëse, kryefjala, folja në fund."
+  ],
+  [
+   "Bëjeni pyetjen më me mirësjellje.",
+   "Në pyetjen e tërthortë folja shkon në fund."
+  ],
+  [
+   "Thojeni në gjermanishte të zakonshme.",
+   "ist … zu bezahlen = duhet paguar."
+  ],
+  [
+   "Thojeni me pësoren (Passiv).",
+   "Pësorja me folje modale: muss + pjesorja + werden."
+  ],
+  [
+   "Shkruani parafjalën.",
+   "der Anspruch auf + rasa kallëzore."
+  ],
+  [
+   "Ju duhet më shumë kohë. Cila fjali është e saktë?",
+   "bitten + rasa kallëzore (Sie) + um + rasa kallëzore."
+  ],
+  [
+   "Shkruani foljen në formën e duhur.",
+   "Koha e tashme, die Frist = sie: endet. Pas weil folja është në fund."
+  ],
+  [
+   "Dëgjoni bisedën. Cila është e saktë?",
+   "Kërkesa mund të bëhet online, por fotoja jo: trotzdem persönlich."
+  ],
+  [
+   "Shkruani fjalën. Fillon me V.",
+   "Me die Vollmacht një person tjetër mund të veprojë në emrin tuaj."
+  ],
+  [
+   "Shkruani emrin në formën e duhur.",
+   "unter welchen: shumës, rasa dhanore. Emrat me -ung marrin -en."
+  ],
+  [
+   "Dëgjoni dhe shkruani fjalën që mungon.",
+   "eine Ausnahme machen është shprehje e caktuar."
+  ],
+  [
+   "Te sporteli dikush thotë: „Sie brauchen kein Visum.“ Ju doni ta keni me shkrim. Cila fjali është e sjellshme dhe e qartë?",
+   "Könnten Sie … bitte: është me mirësjellje dhe prapë thotë saktësisht çfarë doni. Dy të tjerat tingëllojnë si sulm."
+  ],
+  [
+   "Renditni fjalët. Filloni me „Falls“.",
+   "Pjesa me falls vjen e para, pastaj folja vjen menjëherë pas."
+  ],
+  [
+   "Shkruani emrin që i përket foljes.",
+   "widersprechen → der Widerspruch. Shprehja e caktuar është Widerspruch einlegen."
+  ],
+  [
+   "Dëgjoni. Çfarë mungon ende?",
+   "Ajo e përshkruan fjalën: emri juaj, i shkruar me dorë = die Unterschrift."
+  ],
+  [
+   "Plotësojeni fjalinë me dy fjalë.",
+   "vergessen + zu. unterschreiben nuk është folje me dy pjesë, prandaj zu qëndron përpara."
+  ],
+  [
+   "Shkruani përemrin lidhor.",
+   "mit + rasa dhanore, die Mitarbeiterin: mit der."
+  ],
+  [
+   "Shkruani fjalën në formën e duhur.",
+   "Herr bën pjesë në emrat me lakim me -n: mit Herrn Lindner."
+  ],
+  [
+   "Thoni si do të kishte qenë ndryshe.",
+   "Jo reale, në të shkuarën: hätte + pjesorja në të dyja pjesët."
+  ],
+  [
+   "Thoni: A mund të ma shpjegoni këtë me fjalë të thjeshta, ju lutem?",
+   ""
+  ],
+  [
+   "Thoni: Dua të di nëse kërkesa ime është miratuar tashmë.",
+   ""
+  ]
+ ]
+}
