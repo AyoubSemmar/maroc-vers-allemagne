@@ -53,3 +53,6 @@ Give the German term in brackets the first time a lesson uses it: l'accusatif (A
 8. Das ist …: not « Ceci est l'exercice un » but « Voici l'exercice un », « C'est … ».
 9. Husten, hängen, vermieten word for word: « J'ai une toux », « La lampe pend », « Mme Klein loue » (rents or lets?) → « Je tousse », « La lampe est accrochée », « Frau Klein met en location ».
 10. A comparison that is not true: « je sais bien cuisiner » does not show that French verbs stay together; use « je veux acheter une voiture ». Try every French example before you write the note.
+| genitive, relative clause (A2) | le génitif (Genitiv), la proposition relative | |
+| main clause, indirect question (A2) | la proposition principale, la question indirecte | |
+- Kita = crèche (Kita); Kindergarten = jardin d’enfants; Ausbildung = formation; Hausverwaltung = le bureau qui gère l’immeuble; Dienstplan = planning (homework A2)
