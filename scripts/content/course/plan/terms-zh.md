@@ -51,3 +51,14 @@ Proposed for A2 and B1 (not yet used in A1): Perfekt 现在完成时; Präteritu
 8. A task sentence copied word for word from English: 对朋友怎么说？ Not: 你对一个朋友说什么？
 9. One thing, two words in one lesson (救护车 / 急救车, 诊所 / 医生那里). Choose one.
 10. Notes must be true for Chinese: 汉语动词不变位，没有冠词，没有格. Never "just as in English". Do not write 汉语也一样 before you have tried a real sentence.
+| Fall (case); Possessivartikel (mein, dein …) | 格；物主代词 | |
+| official language; Azubi | 官方语言；学徒 | |
+| Partizip II as short word; stem-changing verbs | 分词 (Partizip)；元音变化 | |
+
+## Added in A2 (a2-23)
+
+- indirekte Frage 间接问句; Anmeldung / sich anmelden 住址登记 (办住址登记); Meldebescheinigung 住址登记证明; Wohnungsgeberbestätigung 房东入住确认书; Aufenthaltstitel 居留许可; Ausländerbehörde 外管局; Amt 政府部门; Ausbildung 职业培训; Azubi 培训生.
+- reflexives Verb 反身动词 (first: 反身动词（reflexives Verb）); sauer 生气的, wütend 暴怒的.
+- Krankmeldung 病假证明; sich krankmelden 请病假; Dienstplan 排班表; Frühschicht / Spätschicht / Nachtschicht 早班 / 中班 / 夜班; Überstunden 加班; brutto / netto 税前 / 税后实得; Kantine/Cafeteria 食堂.
+- Anrede 称呼语; Betreff 事由; Anlage 附件.
+| Wechselpräpositionen; Kaltmiete / Warmmiete / Kaution | 静三动四介词；冷租 / 暖租 / 押金 | |
