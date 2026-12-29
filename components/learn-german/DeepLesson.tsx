@@ -1,7 +1,8 @@
 'use client'
 
 import { Fragment, useState, type ReactNode } from 'react'
-import { useTranslations } from 'next-intl'
+import { useLocale, useTranslations } from 'next-intl'
+import { dirFor, type AppLocale } from '@/i18n/routing'
 import type { DeepLesson as Deep, GrammarTable, StepCheck } from '@/lib/german-data/types'
 import { mixOptions } from '@/lib/learn-german/mixOptions'
 import AudioButton from './AudioButton'
@@ -162,6 +163,7 @@ function Produce({ data, id }: { data: NonNullable<Deep['produce']>; id: string 
 
 export default function DeepLesson({ id, deep, table }: { id: string; deep: Deep; table: (t: GrammarTable, sound?: string[]) => ReactNode }) {
   const t = useTranslations('learnGerman')
+  const locale = useLocale() as AppLocale
   const [translated, setTranslated] = useState(false)
   const [read, setRead] = useState(false)
   return (
@@ -196,7 +198,7 @@ export default function DeepLesson({ id, deep, table }: { id: string; deep: Deep
                 <div className={`max-w-[85%] rounded-2xl px-4 py-2.5 text-start ${first ? 'bg-gray-100' : 'bg-green-50'}`}>
                   <p className="text-xs font-semibold text-gray-600">{l.who}</p>
                   <p className="text-gray-900">{l.de}</p>
-                  {translated && <p className="mt-1 text-sm text-gray-600" dir="auto">{l.text}</p>}
+                  {translated && <p className="mt-1 text-sm text-gray-600" dir={dirFor(locale)}><BidiText text={l.text} /></p>}
                 </div>
               </li>
             )
