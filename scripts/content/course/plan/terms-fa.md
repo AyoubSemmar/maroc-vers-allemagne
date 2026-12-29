@@ -1,0 +1,57 @@
+# Persian terms for the course (settled with the A1 lessons, use them in every level)
+
+Give the German term in brackets the first time a lesson uses it. After that use one of the two, as in the table.
+
+| Idea | Persian | Not |
+|---|---|---|
+| noun, verb, adjective, pronoun | اسم، فعل، صفت، ضمیر | |
+| article | حرف تعریف; "Apfel کلمهٔ der است" | حرف alone, معرفه / نکره |
+| the thing is known / new (der / ein) | شناخته‌شده / تازه | معرفه / نکره |
+| gender | مذکر، مؤنث، خنثی only once, then کلمه‌های der / die / das | |
+| singular, plural | مفرد، جمع | |
+| form | شکل ("شکل درست را بنویسید") | صورت (only in به صورتِ) |
+| Nominativ | حالت فاعلی (Nominativ) | |
+| Akkusativ | حالت مفعولی (Akkusativ) | مفعول مستقیم |
+| Dativ | Dativ; first time: حالت مفعول غیرمستقیم (Dativ) | |
+| takes the dative | حالت Dativ می‌گیرد / می‌خواهد | |
+| subject, object | فاعل، مفعول | |
+| infinitive, stem, ending | مصدر، ریشه، پایانه | بن (also the city Bonn), پسوند |
+| modal verb | فعل وجهی (Modalverb) | فعل کمکی (that is haben / sein) |
+| separable verb | فعل دوبخشی; دو بخش از هم جدا می‌شوند | |
+| imperative, request | شکل امر (Imperativ)، خواهش | |
+| position 1, 2; end | جایگاه 1، در جایگاه 2; آخر جمله | جای 2 |
+| question word; yes/no question | کلمهٔ پرسشی; سؤال بله/نه | کلمهٔ W |
+| regular verb; phrase | فعل باقاعده; عبارت ثابت | |
+| vowel, consonant | مصوت (حرف صدادار)، صامت | |
+| voiced, voiceless | با لرزش گلو، بدون لرزش | |
+| syllable, stress | هجا، تأکید | |
+| first name, family name | نام کوچک، نام خانوادگی | |
+| exam; take it, pass it | امتحان; امتحان دادن، در امتحان قبول شدن | گذراندن for "take" |
+| speaking, listening, reading, writing | امتحان گفتاری، شنیداری، خواندن، نوشتن; بخش 1 | امتحان شفاهی |
+| ankreuzen | علامت زدن، ضربدر زدن | |
+| gap, points, answer sheet | جای خالی، امتیاز، پاسخ‌برگ | |
+| language school; Azubi; Vermieter | آموزشگاه زبان; کارآموز; صاحب‌خانه | |
+
+## Writing
+
+- Address the learner with شما. After a gloss: (رسمی) for Sie, (به دوست) for du, (به دوستان) for ihr. او for er and sie: add (مرد) or (زن) when it matters.
+- خانم Berger، آقای Keller in Persian sentences; Herr / Frau only inside German quotations. Names of persons in Latin letters, cities in Persian (کلن، بُن with the vowel sign).
+- «…» around Persian, „…“ around German, never both languages in one pair.
+- Ezafe after silent ه is always written: خانهٔ او، کلمهٔ بعدی، طبقهٔ دوم، جملهٔ اول. No ezafe before a verb or adverb: با یک جمله جواب دهید، با این کلمه مؤدبانه … می‌خواهید.
+- Floors: das Erdgeschoss = طبقهٔ همکف, der erste Stock = طبقهٔ اول.
+- Word cards: verbs as infinitive (بلند شدن), nouns singular.
+- Digits 0-9 as in the German text. Arrows always →; the page itself turns them.
+- گفت‌وگو, not گفتگو. Half-space in می‌شود، کلمه‌ها.
+
+## The ten worst traps found in A1 (wrong → right)
+
+1. Modal verbs as "فعل کمکی" → فعل وجهی.
+2. kann lost: "او خوب فوتبال بازی می‌کند" for kann gut Fußball spielen → "او می‌تواند خوب فوتبال بازی کند".
+3. "حرف تعریف Frage حرف die است" → "حرف تعریفِ Frage می‌شود die".
+4. "کلمهٔ زن را بنویسید" (= write the word "woman") → "کلمه را برای یک زن بنویسید".
+5. nicht müssen = لازم نیست; nicht dürfen = اجازه ندارید، ممنوع است. نباید only for nicht dürfen / nicht sollen.
+6. Wrong tense for "you can still": "هنوز می‌توانستید پارک کنید" → "ولی اگر بخواهید می‌توانید پارک کنید".
+7. Bold moved to another word than in the English text → the same word must be bold.
+8. "برای ماهِ تنها" (sounds like "the lonely month") → "اگر فقط ماه را می‌گویید".
+9. Notes copied from English → compare with real Persian: چرا = doch, بلکه = sondern, را = accusative, verb at the end, one او.
+10. "هر کدام از آن‌ها" for "any one of them" → "یکی از آن‌ها، فرقی ندارد کدام".
