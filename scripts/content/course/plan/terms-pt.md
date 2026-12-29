@@ -58,3 +58,4 @@ Give the German term in brackets the first time a lesson uses it: dativo (Dativ)
 | comparative, superlative | comparativo (Komparativ), superlativo (Superlativ) | |
 | Umlaut (ä, ö, ü): the two dots | trema; first time in a lesson: o trema (os dois pontinhos sobre a vogal); "ganha trema", "sem trema" | os dois pontos (= the colon) |
 | German sentence quoted in a reason (A2) | „Am Montag habe ich …“ with German quotation marks | “Am Montag …” |
+| Dorf; als Kind; Werkstatt / Workshop | vilarejo; quando criança; oficina / workshop | aldeia (= indigenous village in Brazil); em criança (Portugal) |
