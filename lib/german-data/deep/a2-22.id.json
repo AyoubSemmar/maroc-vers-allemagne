@@ -1,0 +1,715 @@
+{
+ "title": "Mencari tempat tinggal — Eine Wohnung finden",
+ "intro": "Mencari apartemen butuh waktu, dan banyak orang menjawab iklan yang sama. Akan membantu kalau Anda bisa membaca singkatannya, tahu apa arti sewa dingin dan sewa hangat, serta menulis pesan yang pendek dan lengkap. Dalam pelajaran ini Anda mengikuti seluruh prosesnya: iklan, telepon, melihat apartemen, kontrak, lalu perbaikan dan tata tertib gedung. Anda juga belajar memahami pengumuman seperti „Die Heizung wird repariert“.",
+ "goals": [
+  "membaca iklan apartemen dengan singkatan seperti 2 ZKB, KM, NK, EBK",
+  "bertanya tentang sewa, uang jaminan, dan jadwal melihat apartemen",
+  "menulis pesan pendek kepada pemilik dengan empat poin",
+  "melaporkan kerusakan: **Die Heizung funktioniert nicht**",
+  "memahami pengumuman dan tata tertib di gedung"
+ ],
+ "dialogue": {
+  "scene": "Luca sudah membaca sebuah iklan dan menelepon pemiliknya, Pak Keller. Dengarkan dulu dan jawab pertanyaannya. Lalu baca percakapannya dan catat semua angkanya.",
+  "lines": [
+   "Keller, selamat siang.",
+   "Selamat siang, Pak Keller. Ini Luca Marino. Saya sudah membaca iklan Anda. Apakah apartemennya masih kosong?",
+   "Ya. Untuk berapa orang Anda mencari?",
+   "Hanya untuk saya. Saya peserta pelatihan kerja di sebuah restoran.",
+   "Baik. Apartemennya kecil, 38 meter persegi, tetapi modern.",
+   "Itu cocok. Berapa sewanya?",
+   "Sewa dinginnya 430 euro, dan biaya tambahannya 110 euro.",
+   "Jadi 540 euro sewa hangat. Lalu uang jaminannya?",
+   "Dua bulan sewa dingin, yaitu 860 euro.",
+   "Baik. Kapan saya bisa melihat apartemennya?",
+   "Apakah Kamis jam setengah enam sore cocok untuk Anda?",
+   "Ya, cocok sekali. Terima kasih banyak dan sampai Kamis!"
+  ],
+  "checks": [
+   [
+    "Berapa yang dibayar Luca setiap bulan?",
+    "430 + 110: „Also 540 Euro warm.“",
+    "Ini hanya Kaltmiete. Nebenkosten masih ditambahkan.",
+    "Ini uang jaminan. Dibayar satu kali."
+   ],
+   [
+    "Siapa yang akan tinggal di apartemen itu?",
+    "„Nur für mich.“",
+    "Ia mengatakan bahwa ia mencari hanya untuk dirinya sendiri.",
+    "Pak Keller adalah pemiliknya."
+   ],
+   [
+    "Kapan Luca bisa melihat apartemennya?",
+    "halb sechs = 17.30 Uhr.",
+    "halb sechs adalah setengah jam sebelum jam enam.",
+    "halb sechs adalah setengah jam sebelum jam enam, bukan sebelum jam lima."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "2 ZKB, EG, EBK: bahasa iklan",
+   "text": "Iklan apartemen pendek dan penuh singkatan. Tabel menunjukkan yang paling sering Anda temui.\n\n**2 ZKB** berarti dua ruangan **ditambah** dapur dan kamar mandi. Di Jerman yang dihitung hanya ruang keluarga dan kamar tidur: sebuah „Zweizimmerwohnung“ punya satu ruang keluarga dan satu kamar tidur.\n\n**Einbauküche** berarti dapur tanam sudah terpasang. Tanpa EBK, dapurnya bisa saja kosong, dan Anda harus membawa kompor dan lemari sendiri.\n\nLantai: **Erdgeschoss** ada setinggi jalan. **1. OG** atau **erster Stock** satu tingkat di atasnya, jadi di Indonesia disebut lantai 2. Kata lain untuk der Stock adalah **das Stockwerk**.\n\n**ab sofort** berarti Anda bisa pindah masuk sekarang juga. **ab 1.7.** berarti mulai 1 Juli. Anda juga mungkin membaca **bis 31. Mai gültig**: penawaran berlaku sampai hari itu.",
+   "head": [
+    "di iklan",
+    "kata",
+    "arti"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "dua ruangan, dapur, kamar mandi",
+     "lantai dasar",
+     "lantai 4 (tiga tingkat di atas lantai dasar)",
+     "luas dalam meter persegi",
+     "sewa tanpa / dengan biaya tambahan",
+     "biaya tambahan",
+     "dapur tanam",
+     "uang jaminan",
+     "Anda bisa pindah masuk sekarang"
+    ]
+   ],
+   "examples": [
+    "Apartemen itu punya dua ruangan, satu dapur, dan satu kamar mandi.",
+    "Letaknya di lantai 4 dan punya balkon.",
+    "Apartemen kami ada di lantai dasar.",
+    "Penawaran berlaku sampai 31 Mei."
+   ],
+   "checks": [
+    [
+     "Apa yang dikatakan iklan ini?",
+     "2. OG adalah tingkat kedua di atas lantai dasar, di Indonesia lantai 3.",
+     "1 ZKB: satu ruangan, dapur, kamar mandi. Angka 2 itu untuk lantainya.",
+     "ab 1.9.: mulai 1 September."
+    ],
+    [
+     "Apa yang dikatakan iklan ini?",
+     "EBK = Einbauküche: dapurnya sudah terpasang.",
+     "Dapur tidak dihitung. Ruangannya ada tiga.",
+     "EG adalah lantai dasar."
+    ]
+   ]
+  },
+  {
+   "title": "Sewa dingin, sewa hangat, uang jaminan",
+   "text": "**Kaltmiete** adalah uang untuk apartemennya saja. **Nebenkosten** adalah biaya tambahan, misalnya untuk air, sampah, dan pembersihan tangga, dan di banyak gedung juga untuk pemanas. Keduanya bersama adalah **Warmmiete**. Inilah yang Anda bayar setiap bulan.\n\nSebelum mengatakan ya, tanyakan apa saja yang sudah termasuk. **Strom** (listrik) dan internet biasanya Anda bayar sendiri. Di beberapa apartemen **Gas** juga terpisah.\n\n**Kaution** adalah uang yang disimpan pemilik selama Anda tinggal di sana. Menurut undang-undang, paling banyak **tiga** Kaltmiete, dan Anda boleh membayarnya dalam tiga bagian yang sama: yang pertama saat masa sewa dimulai, dua lainnya bersama dua pembayaran sewa berikutnya. Kalau semuanya beres saat Anda pindah keluar, uang itu dikembalikan.\n\nSatu pertanyaan berlaku untuk semua jumlah uang: **Wie hoch ist …?** Untuk Nebenkosten: **Wie hoch sind …?**",
+   "head": [
+    "kata",
+    "contoh",
+    "kapan?"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "setiap bulan",
+     "setiap bulan",
+     "setiap bulan: 600 + 150",
+     "sekali: di sini dua Kaltmiete"
+    ]
+   ],
+   "examples": [
+    "Berapa biaya tambahannya?",
+    "Sewa dengan biaya tambahan 750 euro per bulan.",
+    "Listrik dan internet tidak termasuk dalam sewa.",
+    "Apakah pemanas termasuk dalam biaya tambahan?"
+   ],
+   "checks": [
+    [
+     "KM 500 €, NK 120 €. Berapa yang Anda bayar setiap bulan?",
+     "500 + 120: Warmmiete.",
+     "Ini hanya Kaltmiete.",
+     "Nebenkosten ditambahkan. Bukan dikurangkan."
+    ],
+    [
+     "Kaltmietenya 400 euro. Uang jaminan berapa yang diizinkan undang-undang?",
+     "Paling banyak tiga Kaltmiete: 3 × 400.",
+     "Ini lebih dari tiga Kaltmiete.",
+     "Ini empat Kaltmiete. Terlalu banyak."
+    ]
+   ]
+  },
+  {
+   "title": "Pesan pertama: empat poin",
+   "text": "Pemilik menerima banyak pesan. Pesan yang baik itu pendek, sopan, dan lengkap. Empat poin penting:\n\n1. **Siapa** Anda?\n2. **Berapa orang** yang akan tinggal di sana?\n3. Apa **pekerjaan** Anda?\n4. **Kapan** Anda bisa melihat apartemennya?\n\nPakai hanya induk kalimat, satu gagasan dalam setiap kalimat. Mulailah dengan **Sehr geehrte Frau …** atau **Sehr geehrter Herr …** dan akhiri dengan **Mit freundlichen Grüßen**. Tulis Sie, Ihnen, dan Ihre dengan huruf besar.\n\nDi telepon, sebutkan nama Anda dulu. Lalu tanyakan: Ist die Wohnung noch frei?\n\nDalam pesan pertama, jangan kirim salinan paspor atau data rekening bank Anda. Pemilik baru memerlukan dokumen seperti bukti penghasilan nanti, saat Anda benar-benar ingin mengambil apartemennya.",
+   "head": [
+    "poin",
+    "kalimat"
+   ],
+   "examples": [
+    "Halo, saya sudah membaca iklan Anda.",
+    "Kami bertiga, dan kami tidak punya hewan peliharaan.",
+    "Saya sudah dua tahun bekerja di sebuah perusahaan di Köln.",
+    "Anda bisa menelepon saya mulai jam 17."
+   ],
+   "checks": [
+    [
+     "Salah satu dari empat poin tidak ada dalam pesan ini. Yang mana?",
+     "Ia tidak bertanya kapan ia bisa melihat apartemennya.",
+     "„Wir sind drei Personen.“",
+     "„Mein Mann arbeitet als Fahrer.“"
+    ],
+    [
+     "Anda menelepon pemilik apartemen. Apa yang Anda katakan pertama kali?",
+     "Nama Anda dulu, lalu pertanyaan yang paling penting.",
+     "du dan kalimat perintah tidak sopan di sini.",
+     "Pertanyaan ini baru muncul jauh kemudian, setelah kontrak."
+    ]
+   ]
+  },
+  {
+   "title": "Saat melihat apartemen: pertanyaan tentang apartemen dan lingkungannya",
+   "text": "Saat **Besichtigung** (melihat apartemen), Anda memeriksa semuanya dan bertanya. Wajar kalau banyak bertanya. Buka jendelanya, nyalakan airnya, lihat ruang bawah tanahnya.\n\nTabel memberi Anda pertanyaan dan jawaban yang khas.\n\nUntuk lingkungan sekitar, Anda memerlukan kata-kata ini:\n\n• **in der Nähe**: tidak jauh. Dengan kata benda: in der Nähe **von der** Schule, in der Nähe **vom** Park (von + datif).\n• **nebenan**: di apartemen sebelah atau rumah sebelah.\n• **außerhalb**: tidak di dalam kota, melainkan di luarnya. außerhalb **von** Köln.\n\nUntuk lantai dipakai im: **im** Erdgeschoss, **im** ersten Stock, **im** dritten Stock.\n\nTanyakan juga siapa yang mengecat dan memperbaiki sebelum Anda pindah masuk. Kalau pemilik menjanjikan sesuatu, itu sebaiknya tertulis di kontrak.",
+   "head": [
+    "pertanyaan",
+    "jawaban"
+   ],
+   "tableCells": [
+    [
+     "(Apakah ada ruang bawah tanah untuk apartemen ini?)",
+     "(Apakah di sini tenang?)",
+     "(Siapa yang merenovasi apartemennya?)",
+     "(Kapan saya bisa pindah masuk?)"
+    ],
+    [
+     "(Ya, dan satu tempat di garasi.)",
+     "(Ya, hanya pagi hari agak bising.)",
+     "(Kami mengerjakannya sebelum Anda pindah.)",
+     "(Mulai 1 Maret.)"
+    ]
+   ],
+   "examples": [
+    "Apakah ada supermarket di dekat sini?",
+    "Di sebelah tinggal keluarga dengan dua anak.",
+    "Apartemennya murah untuk mutunya, tetapi letaknya di luar kota.",
+    "Kapan Anda merenovasi kamar mandinya?"
+   ],
+   "checks": [
+    [
+     "Kata mana yang cocok?",
+     "in der Nähe von + datif: von dem = vom.",
+     "in der Nähe dipakai dengan von, bukan zu.",
+     "von tidak ada."
+    ],
+    [
+     "Apa arti kalimat ini?",
+     "nebenan = di apartemen atau rumah sebelah.",
+     "nebenan itu sangat dekat.",
+     "Kalau begitu ia tinggal satu lantai di bawah."
+    ]
+   ]
+  },
+  {
+   "title": "Kontrak, uang jaminan, kunci",
+   "text": "Urutan yang aman ada di tabel: baca dulu, lalu tanda tangan, lalu bayar, lalu terima kunci.\n\n**Jangan pernah membayar uang jaminan sebelum Anda melihat apartemennya dan menandatangani kontrak.** Sebagian iklan itu palsu. Sewanya sangat murah, „pemiliknya“ ada di luar negeri, dan ia berjanji mengirim kunci setelah Anda membayar. Jangan kirim uang, dan berhenti membalas.\n\n**Mietvertrag** adalah kontrak antara **Mieter** (penyewa, yaitu Anda) dan **Vermieter** (pemilik yang menyewakan). Bawa pulang dan baca dengan tenang. Minta seseorang membantu kalau Anda tidak memahaminya.\n\nSaat menerima kunci, kelilingi apartemen bersama-sama. Catat setiap kerusakan dan ambil foto. Dengan begitu, nanti tidak ada yang bisa mengatakan bahwa Anda pelakunya.\n\nUntuk pindah keluar, Anda harus **kündigen** (memutus kontrak): dengan surat yang Anda tanda tangani, e-mail tidak cukup. Penyewa biasanya punya masa pemberitahuan tiga bulan. Surat itu harus sampai ke pemilik paling lambat hari kerja ketiga dalam satu bulan, maka bulan itu masih dihitung.",
+   "head": [
+    "langkah",
+    "apa?",
+    "arti"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "membaca kontrak dengan teliti",
+     "menandatangani kontrak",
+     "mentransfer uang jaminan",
+     "menerima kunci",
+     "memotret semua kerusakan"
+    ]
+   ],
+   "examples": [
+    "Saya ingin membaca kontraknya di rumah dengan tenang.",
+    "Bisakah kita membuat janji untuk penyerahan kunci?",
+    "Kami sudah memotret semua kerusakan.",
+    "Ia sudah memutus kontrak apartemennya pada bulan Maret."
+   ],
+   "checks": [
+    [
+     "Anda belum melihat apartemennya. Anda menerima pesan ini. Apa yang Anda lakukan?",
+     "Belum melihat, belum ada kontrak: jangan beri uang.",
+     "Uang Anda kemungkinan besar akan hilang. Lihat dulu apartemennya dan tanda tangani kontrak.",
+     "Jangan kirim dokumen kepada orang yang tidak Anda kenal."
+    ],
+    [
+     "Kata kerja mana yang cocok?",
+     "kündigen mengakhiri kontrak.",
+     "einziehen dipakai untuk apartemen baru. Kata ini tidak bisa dipakai dengan eine Wohnung sebagai objek.",
+     "Hanya mesin atau benda yang bisa funktionieren."
+    ]
+   ]
+  },
+  {
+   "title": "Ada yang rusak: melaporkan kerusakan",
+   "text": "Pemanasnya dingin pada musim dingin? Segera beri tahu **Hausmeister** (pengurus gedung) atau pemilik. Menelepon itu cepat, tetapi tulis juga pesan dengan foto dan tanggal.\n\nSampaikan tiga hal dan minta bantuan:\n\n1. **Apa** masalahnya? Die Heizung funktioniert nicht.\n2. **Di mana?** Im Schlafzimmer, dritter Stock.\n3. **Sejak kapan?** Seit gestern Abend.\n4. Können Sie bitte einen Handwerker schicken?\n\n**funktioniert nicht**, **geht nicht**, dan **ist kaputt** artinya hampir sama. Untuk air, listrik, dan gas orang berkata **Es kommt kein Wasser**, **Es gibt keinen Strom**.\n\nTercium bau gas? Itu keadaan darurat. Buka jendela, jangan menyalakan api, dan jangan menyentuh sakelar lampu atau bel pintu. Tinggalkan gedung dan menelepon hanya dari luar: 112 atau nomor darurat perusahaan gas.",
+   "head": [
+    "masalah",
+    "permintaan"
+   ],
+   "tableCells": [
+    [
+     "(Pemanasnya rusak.)",
+     "(Tidak ada air panas.)",
+     "(Di ruang bawah tanah tidak ada listrik.)",
+     "(Jendelanya tidak bisa ditutup.)"
+    ],
+    [
+     "(Bisakah Anda datang hari ini juga?)",
+     "(Tolong kirim teknisi.)",
+     "(Bisakah Anda memeriksanya?)",
+     "(Kapan tukangnya bisa datang?)"
+    ]
+   ],
+   "examples": [
+    "Pemanas di kamar mandi tidak berfungsi sejak hari Senin.",
+    "Bisakah Anda mengirim teknisi?",
+    "Pengurus gedung sudah memperbaiki lampunya.",
+    "Kapan waktu yang cocok untuk Anda? Saya di rumah mulai jam 16."
+   ],
+   "checks": [
+    [
+     "Kalimat mana yang benar?",
+     "Kata kerjanya di posisi 2, dan nicht di akhir.",
+     "kein memerlukan kata benda. Sesudah kata kerja dipakai nicht.",
+     "Kata kerja harus berada di posisi 2."
+    ],
+    [
+     "Pengurus gedung bertanya: „Seit wann?“ Apa jawaban Anda?",
+     "Masalahnya mulai hari Senin dan masih berlangsung.",
+     "bis menyatakan sampai kapan.",
+     "Ini di masa depan."
+    ]
+   ]
+  },
+  {
+   "title": "Die Heizung wird repariert: membaca pengumuman",
+   "text": "Di lorong gedung Anda melihat pengumuman seperti ini: **Die Heizung wird am Montag repariert.**\n\nKalimat ini tidak mengatakan **siapa** yang mengerjakannya. Itu tidak penting di sini. Yang penting adalah **apa yang terjadi** dan **kapan**. Seseorang akan datang hari Senin dan memperbaiki pemanas.\n\nAnda mengenali bentuk ini dari dua bagian:\n\n• **wird** (satu benda) atau **werden** (beberapa benda) di posisi 2\n• bentuk seperti **repariert, geputzt, kontrolliert** di akhir. Anda mengenalnya dari bentuk lampau dengan haben.\n\nBandingkan: Der Techniker **repariert** die Heizung. Sekarang Anda tahu siapa yang mengerjakannya.\n\nJangan tertukar dengan werden + pekerjaan: Luca **wird** Koch. Di situ tidak ada kata kerja kedua.\n\nSaat ini Anda hanya perlu **memahami** bentuk ini. Saat menulis, katakan dengan cara sebaliknya: Ein Techniker repariert die Heizung.",
+   "head": [
+    "pengumuman",
+    "apa yang terjadi"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Seseorang memperbaiki pemanas pada hari Senin.",
+     "Seseorang membersihkan tangga setiap minggu.",
+     "Seseorang membersihkan jendela.",
+     "Seseorang memperbaiki lampu di ruang bawah tanah."
+    ]
+   ],
+   "examples": [
+    "Air di gedung diperiksa pada hari Selasa.",
+    "Tong sampah diangkut pada hari Jumat.",
+    "Semua balkon direnovasi pada musim panas.",
+    "Sampah dipilah di sini."
+   ],
+   "checks": [
+    [
+     "Apa arti pengumuman ini?",
+     "Liftnya diperiksa. Pengumuman tidak mengatakan siapa yang melakukannya.",
+     "Liftnya tidak melakukan apa-apa. Sesuatu dilakukan terhadapnya.",
+     "Pengumuman itu tidak meminta Anda melakukannya."
+    ],
+    [
+     "Apa arti pengumuman ini?",
+     "Seseorang akan merenovasinya minggu depan.",
+     "wird … renoviert: belum selesai. Dikerjakan minggu depan.",
+     "Pengumuman tidak mengatakan siapa yang mengerjakannya, dan ini bukan permintaan."
+    ]
+   ]
+  },
+  {
+   "title": "Tata tertib: jam tenang dan sampah",
+   "text": "**Hausordnung** (tata tertib gedung) sering dipasang di dekat pintu masuk. Kata-kata ini membantu Anda:\n\n• **ist erlaubt**: boleh dilakukan\n• **ist verboten**: tidak boleh dilakukan\n• kata kerja di akhir, tanpa orang: Fahrräder in den Keller **stellen**. Ini permintaan kepada semua orang.\n\n**Jam tenang** biasanya dari jam 22 sampai jam 6, di sebagian gedung sampai jam 7. Pada hari Minggu dan hari libur, sepanjang hari harus tenang. Pada waktu itu tidak boleh ada musik keras dan pengeboran. Tetangga terlalu berisik? Bicaralah dulu dengannya secara ramah.\n\n**Sampah** dipilah. Di kebanyakan kota ada tong yang berbeda untuk kertas, sisa makanan (Bio), kemasan, dan sisanya. Warnanya tidak sama di semua tempat, jadi tanyakan kepada tetangga. Botol dan stoples kaca kebanyakan dibuang ke kontainer besar di jalan.",
+   "head": [
+    "aturan",
+    "arti"
+   ],
+   "tableCells": [
+    null,
+    [
+     "tidak boleh berisik antara jam 22 dan jam 6",
+     "tidak boleh memanggang di balkon",
+     "boleh memelihara kucing dan anjing",
+     "harap simpan sepeda di ruang bawah tanah",
+     "buang kertas, sisa makanan, dan lainnya ke tong yang berbeda"
+    ]
+   ],
+   "examples": [
+    "Harap pilah kertas, sisa makanan, dan kaca.",
+    "Sesudah jam 22 tidak boleh mengganggu tetangga.",
+    "Apakah hewan peliharaan diperbolehkan di apartemen?",
+    "Tong sampah ada di belakang gedung."
+   ],
+   "checks": [
+    [
+     "Apa arti aturan ini?",
+     "ist verboten = man darf nicht.",
+     "nicht müssen hanya berarti tidak perlu.",
+     "Artinya justru kebalikannya."
+    ],
+    [
+     "Jam tenang dari jam 22 sampai 6. Mana yang bermasalah?",
+     "Sudah lewat jam 22, dan suaranya keras.",
+     "Membaca tidak mengganggu siapa pun.",
+     "Itu pada pagi hari, di luar jam tenang."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Ini seperti ujian membaca bagian 4 di ujian Goethe: orang mencari sesuatu, dan Anda memilih iklannya. Untuk satu orang tidak ada iklan yang cocok.",
+   "checks": [
+    [
+     "Sebuah keluarga dengan satu anak dan satu mobil mencari apartemen. Iklan mana yang cocok?",
+     "Tiga ruangan, garasi, dan taman kanak-kanak di sebelah.",
+     "Tidak ada garasi, dan ruangannya hanya dua.",
+     "Ruangannya hanya dua dan tidak ada tempat untuk mobil."
+    ],
+    [
+     "Pak Lang berusia 80 tahun. Ia punya anjing dan tidak bisa naik tangga. Ia perlu dua ruangan. Iklan mana yang cocok?",
+     "Lantai dasar, dua ruangan, „Hunde erlaubt“.",
+     "Lantai 4 tanpa lift: terlalu banyak tangga.",
+     "Hanya satu ruangan, dan hewan peliharaan tidak diizinkan."
+    ],
+    [
+     "Luca bisa membayar total 500 euro per bulan. Ia tidak punya perabot dapur. Iklan mana yang cocok?",
+     "WM 480 € adalah harga penuh, dan EBK adalah dapur tanam.",
+     "520 + 130 = 650 euro. Terlalu mahal.",
+     "640 + 140 = 780 euro. Terlalu mahal."
+    ],
+    [
+     "Dua teman memerlukan tiga ruangan di pusat kota. Iklan mana yang cocok?",
+     "Tidak ada apartemen yang punya keduanya: tiga ruangan dan pusat kota.",
+     "Letaknya di pusat kota, tetapi ruangannya hanya dua.",
+     "Ruangannya tiga, tetapi letaknya di luar kota."
+    ]
+   ]
+  },
+  {
+   "task": "Pengumuman ini dipasang di samping lift. Pengumuman dari pengelola gedung termasuk dalam ujian DTZ. Bacalah dan jawab pertanyaannya. (die Hausverwaltung = kantor yang mengelola gedung)",
+   "checks": [
+    [
+     "Apa yang harus dilakukan para penyewa pada hari Senin?",
+     "Teknisi masuk ke setiap apartemen antara jam 8 dan 12.",
+     "Teknisi yang memeriksa pemanas. Penyewa hanya membukakan pintu.",
+     "Itu untuk hari Rabu, saat liftnya diperbaiki."
+    ],
+    [
+     "Benar atau salah?",
+     "„Der Aufzug wird repariert. Bitte benutzen Sie die Treppe.“",
+     "Lift sedang diperbaiki pada hari itu."
+    ],
+    [
+     "Benar atau salah?",
+     "Garasi sedang direnovasi, jadi mobil harus diparkir di jalan.",
+     "Lihat hari Jumat: „Bitte parken Sie an diesem Tag auf der Straße.“"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "suchen langsung memakai akusatif, tanpa für.",
+  "Orang dikunjungi (besuchen). Apartemen dilihat-lihat (besichtigen).",
+  "in + dem = im. Artikelnya tidak boleh dihilangkan.",
+  "Kata kerja tetap di posisi 2.",
+  "Wo? Datif: in der Nähe.",
+  "Ini der Termin, dan vereinbaren memerlukan akusatif: einen.",
+  "Anda pergi ke tempat baru: Wohin? + akusatif."
+ ],
+ "cloze": {
+  "task": "Amina menulis kepada seorang pemilik apartemen (perempuan). Pilih kata yang tepat untuk setiap celah.",
+  "why": [
+   "Anda membaca sebuah Anzeige (iklan) di internet.",
+   "noch frei = belum diambil orang.",
+   "zwei → jamak: die Personen.",
+   "Di mana ia bekerja? In einem Krankenhaus.",
+   "Jumlah uang ditanyakan dengan Wie hoch …?",
+   "Apartemen dilihat-lihat: besichtigen. vereinbaren dipakai dengan Termin."
+  ]
+ },
+ "produce": {
+  "startsTask": "Berbicaralah dulu. Seorang pemilik apartemen menanyakan hal-hal ini di telepon. Jawablah untuk diri Anda sendiri. Lalu lihat contoh jawabannya.",
+  "startsText": [
+   "Untuk dua orang, suami saya dan saya.",
+   "Saya bekerja sebagai pramuniaga di supermarket.",
+   "Tidak, kami tidak punya hewan peliharaan.",
+   "Paling baik pada bulan Juni.",
+   "Hari Sabtu mulai jam sepuluh."
+  ],
+  "task": "Anda sudah membaca iklan apartemen. Tulislah kepada pemiliknya, Frau Lang (30 sampai 40 kata). Dalam ujian menulis bagian 2 ujian Goethe, Anda juga menulis pesan resmi seperti ini.",
+  "points": [
+   "Siapa Anda?",
+   "Berapa orang Anda?",
+   "Apa pekerjaan Anda?",
+   "Kapan Anda bisa melihat apartemennya?"
+  ],
+  "check": [
+   "Saya sudah menulis sesuatu tentang keempat poin.",
+   "Saya hanya memakai induk kalimat, dengan kata kerja di posisi 2.",
+   "Saya menulis Sie, Ihnen, atau Ihre dengan huruf besar.",
+   "Dimulai dengan Sehr geehrte Frau Lang dan diakhiri dengan Mit freundlichen Grüßen dan nama saya."
+  ]
+ },
+ "words": [
+  [
+   "pindah masuk",
+   "Kami pindah masuk bulan Mei."
+  ],
+  [
+   "pindahan (ke tempat tinggal lain)",
+   "Teman-teman membantu kami saat pindahan."
+  ],
+  [
+   "merenovasi",
+   "Kami sedang merenovasi kamar mandi."
+  ],
+  [
+   "lantai dasar",
+   "Tempat praktiknya ada di lantai dasar."
+  ],
+  [
+   "ruang bawah tanah",
+   "Di ruang bawah tanah ada mesin cuci."
+  ],
+  [
+   "garasi",
+   "Mobilnya ada di garasi."
+  ],
+  [
+   "kontrak",
+   "Kontraknya berlaku satu tahun."
+  ],
+  [
+   "memutus kontrak",
+   "Ia sudah memutus kontrak apartemennya."
+  ],
+  [
+   "menyepakati, mengatur",
+   "Saya ingin membuat janji."
+  ],
+  [
+   "tukang (perempuan: die Handwerkerin)",
+   "Tukangnya datang jam delapan."
+  ],
+  [
+   "teknisi (perempuan: die Technikerin)",
+   "Teknisi sedang memperbaiki lift."
+  ],
+  [
+   "memeriksa",
+   "Tolong periksa tagihannya."
+  ],
+  [
+   "mengganggu",
+   "Apakah aku sedang mengganggumu?"
+  ],
+  [
+   "ketenangan; istirahat",
+   "Saya butuh sedikit ketenangan."
+  ],
+  [
+   "kedekatan; in der Nähe = di dekat sini",
+   "Apakah ada apotek di dekat sini?"
+  ],
+  [
+   "di sebelah",
+   "Di sebelah ada taman kanak-kanak."
+  ],
+  [
+   "di luar (kota)",
+   "Mereka tinggal di luar Bonn."
+  ],
+  [
+   "sempit",
+   "Kamar mandinya sangat sempit."
+  ],
+  [
+   "modern",
+   "Dapurnya modern."
+  ],
+  [
+   "murah untuk mutunya, tidak mahal",
+   "Restoran itu enak dan tidak mahal."
+  ],
+  [
+   "sewa tanpa biaya tambahan",
+   "Sewa tanpa biaya tambahannya 450 euro."
+  ],
+  [
+   "sewa termasuk biaya tambahan",
+   "Berapa sewa termasuk biaya tambahannya?"
+  ],
+  [
+   "uang jaminan",
+   "Uang jaminan Anda terima kembali nanti."
+  ],
+  [
+   "kontrak sewa",
+   "Kami sudah menandatangani kontrak sewa."
+  ],
+  [
+   "penyewa (perempuan: die Mieterin)",
+   "Penyewa di lantai 2 sangat ramah."
+  ],
+  [
+   "acara melihat apartemen",
+   "Melihat apartemennya hari Sabtu jam sebelas."
+  ],
+  [
+   "pengurus gedung (perempuan: die Hausmeisterin)",
+   "Pengurus gedung punya kunci ruang bawah tanah."
+  ],
+  [
+   "tata tertib gedung",
+   "Tata tertib gedung dipasang di samping pintu masuk."
+  ],
+  [
+   "listrik",
+   "Listrik itu mahal."
+  ],
+  [
+   "gas",
+   "Kami memasak dengan gas."
+  ],
+  [
+   "memilah",
+   "Kami memilah kertas dan kaca."
+  ],
+  [
+   "tong sampah (beroda)",
+   "Tong sampahnya sudah penuh."
+  ],
+  [
+   "kerusakan",
+   "Saya sudah memotret kerusakannya."
+  ],
+  [
+   "berfungsi (mesin, rencana)",
+   "Kompornya berfungsi lagi."
+  ]
+ ],
+ "practice": [
+  [
+   "Pasangkan singkatan dengan katanya.",
+   "EBK adalah dapur, EG adalah lantai. Tiga lainnya tentang uang."
+  ],
+  [
+   "Berapa Kaltmietenya? Dengarkan dan pilih.",
+   "fünfhundertsechzig = 560. Yang 140 euro adalah Nebenkosten."
+  ],
+  [
+   "Berapa luas apartemennya? Dengarkan dan pilih.",
+   "fünfundsechzig: angka 5 disebut dulu, lalu 60."
+  ],
+  [
+   "Sebuah iklan menulis „ab 1.7.“ Apa artinya?",
+   "ab = mulai hari itu: mulai 1 Juli."
+  ],
+  [
+   "Air, sampah, kebersihan: tulis katanya.",
+   "Kaltmiete + Nebenkosten = Warmmiete."
+  ],
+  [
+   "Dengarkan dan tulis kata yang hilang.",
+   "der Handwerker memperbaiki barang di rumah."
+  ],
+  [
+   "Susun kata-katanya. Mulailah dengan wir: Kami mencari apartemen dengan tiga ruangan.",
+   "suchen + akusatif. Sesudah mit: Zimmern, dengan -n."
+  ],
+  [
+   "Susun kata-kata pertanyaannya: Bisakah kita membuat janji besok?",
+   "Kata kerja können di depan, vereinbaren di akhir."
+  ],
+  [
+   "Kalimat mana yang benar?",
+   "Wo? in der Nähe, lalu von + dem = vom."
+  ],
+  [
+   "Tulis bentuk pendeknya.",
+   "in + dem = im."
+  ],
+  [
+   "Anda melaporkan masalah. Kalimat mana yang benar?",
+   "Kata kerjanya di posisi 2, nicht di akhir."
+  ],
+  [
+   "Uang yang disimpan pemilik selama Anda tinggal di sana: tulis katanya.",
+   "die Kaution: paling banyak tiga Kaltmiete."
+  ],
+  [
+   "Sebuah pengumuman menulis „Am Montag werden die Fenster geputzt.“ Apa artinya?",
+   "Kalimat itu menyatakan apa yang terjadi. Tidak disebut siapa yang melakukannya."
+  ],
+  [
+   "Sebuah pengumuman menulis „Der Keller wird im Juni renoviert.“ Apa artinya?",
+   "wird … renoviert: seseorang mengerjakannya pada bulan Juni."
+  ],
+  [
+   "Sebuah aturan menulis „Grillen ist nur im Garten erlaubt.“ Apa artinya?",
+   "nur im Garten: di semua tempat lain dilarang."
+  ],
+  [
+   "Katakan seperti dalam tata tertib.",
+   "man darf nicht = ist verboten."
+  ],
+  [
+   "Katakan dengan funktionieren.",
+   "er funktioniert, dan nicht di akhir."
+  ],
+  [
+   "Tulis kata kerjanya dalam bentuk yang benar.",
+   "einziehen punya dua bagian: ein ada di akhir."
+  ],
+  [
+   "Tulis kata kerjanya: mengganggu.",
+   "jemanden stören = mengganggu seseorang."
+  ],
+  [
+   "Kapan acara melihat apartemennya? Dengarkan pesannya dan pilih.",
+   "Bukan hari Rabu. 17 Uhr 30 = halb sechs."
+  ],
+  [
+   "Tulis kata kerjanya dalam bentuk yang benar.",
+   "man memakai bentuk yang sama dengan er: man trennt."
+  ],
+  [
+   "Susun kata-katanya. Mulailah dengan im Keller: Sejak kemarin tidak ada lampu yang menyala di ruang bawah tanah.",
+   "Tempatnya di posisi 1, lalu gibt es."
+  ],
+  [
+   "Dokumen berisi semua aturan tentang apartemen dan sewa: tulis katanya.",
+   "der Mietvertrag: baca sebelum menandatangani."
+  ],
+  [
+   "Kalimat mana yang benar?",
+   "Tempat baru: stellen + akusatif."
+  ],
+  [
+   "Tulis katanya dalam bentuk yang benar.",
+   "gefallen + datif: uns."
+  ],
+  [
+   "Kunci milik siapa itu? Tulis kata yang hilang.",
+   "von + datif menyatakan milik siapa."
+  ],
+  [
+   "Pakai kata pendek untuk foto itu.",
+   "Bendanya (es) disebut sebelum orangnya."
+  ],
+  [
+   "Tulis bentuk yang benar.",
+   "umziehen berarti pindah dari A ke B: sind."
+  ],
+  [
+   "Katakan: Halo, apakah apartemennya masih kosong?",
+   ""
+  ],
+  [
+   "Katakan: Sejak kemarin tidak ada air panas.",
+   ""
+  ]
+ ]
+}
