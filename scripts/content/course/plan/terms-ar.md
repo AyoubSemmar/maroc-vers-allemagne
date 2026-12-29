@@ -101,3 +101,13 @@ Give the German term in brackets the first time a lesson uses it. After that one
 - wird/werden + participle = المبني للمجهول (Passiv). Kaltmiete = الإيجار بلا المصاريف الإضافية, Nebenkosten = المصاريف الإضافية, Kaution = مبلغ الضمان, Vermieter = صاحب البيت (المؤجّر), Hausmeister = حارس العمارة.
 - polite könnte / würde / hätte / wäre = الصيغة المهذّبة (not صيغة الاحترام, that is Sie). werden + infinitive = صيغة خاصة بالمستقبل (Futur). sollte (advice) = من الأفضل أن، ينبغي أن.
 - Krankmeldung = شهادة مرض, Überweisung (doctor) = تحويل, Überweisung (bank) = تحويل بنكي, Rezept = وصفة, Hausarzt = طبيب الأسرة, Facharzt = طبيب مختص, Notaufnahme = قسم الطوارئ.
+- (B1) mixed verbs (brachte, dachte) = الأفعال المختلطة. adverb (Adverb) = الظرف. Hochdeutsch = الألمانية الفصحى. clause with weil / als / wenn = الجملة مع weil / als / wenn. Märchen = حكاية خيالية, Es war einmal = كان يا ما كان.
+- (B1) examiner = الممتحنة أو الممتحن, exam partner = شريكك في الامتحان, stressed part = المقطع القوي. Amt = الدائرة الرسمية.
+- (B1) Plusquamperfekt = الماضي الأسبق (Plusquamperfekt), explain once with «كان قد فتح». pair of tenses = زوج الأزمنة. Dieb = لص, Einbrecher = سارق المنازل, Einbruch = سطو, Täter = الفاعل/الجاني (use الجاني, الفاعل is the subject), Zeuge = شاهد, anzeigen = يبلّغ الشرطة عن.
+- (B1) n-Deklination = مجموعة n (n-Deklination). der Angestellte, das Neue = اسم من صفة. darauf, davon (da + Präposition) = الكلمة التي تبدأ بـ da.
+- (B1) da = بما أن, nämlich = كلمة صغيرة للسبب (فأنا …), deshalb = لذلك, trotzdem = ومع ذلك, obwohl = مع أن, zwar … aber = صحيح أن … لكن, allerdings = إلا أن, sondern = بل, sobald = حالما, solange = ما دام.
+- (B1) sowohl … als auch = كلٌّ من … و…, nicht nur … sondern auch = ليس … فقط، بل … أيضاً, entweder … oder = إما … أو, weder … noch = لا … ولا, je … desto = كلما …, so …, dass = إلى درجة أن, sodass = بحيث / ولذلك, Verein = نادٍ, Probetraining = تدريب تجريبي.
+- (B1) Infinitiv mit zu = المصدر مع zu; explain once with «أن» (أحاول أن أتعلم). nicht brauchen zu = لا داعي لأن. bis Freitag Bescheid geben = يوم الجمعة على الأكثر. Sprachbausteine stays German.
+- (B1) lassen: 1. غيري يقوم بالعمل, 2. أسمح, 3. أترك. ohne … zu = دون أن, statt … zu = بدلاً من أن, Kostenvoranschlag = تقدير مكتوب للتكلفة, Werkstatt = ورشة, Änderungsschneiderei = محل خياطة لتعديل الملابس.
+- (B1) Konjunktiv II stays German (صيغة Konjunktiv II), Umlaut stays German. real / not real = حقيقي / غير حقيقي; compare wenn … habe = إذا, wenn … hätte = لو. Wunsch = أمنية (ليت), Vorschlag = اقتراح, an deiner Stelle = لو كنت مكانك, falls = إذا / في حال, als ob = كأن.
+- (B1) raus, rein, rauf, runter = الصيغة القصيرة; hin / her = بعيداً عني / نحوي; Vorfahrt = أولوية المرور; um … herum, an … vorbei = حرف جر له قطعتان.
