@@ -77,6 +77,33 @@ Give the German term in brackets the first time a lesson uses it. After that use
 | Guten Abend; Gute Nacht (A2) | عصر بخیر; شب بخیر | شب بخیر for "Guten Abend" |
 | Wetterbericht; bewölkt; neblig; Gewitter; Sturm; glatt; mir ist kalt / frieren (A2) | گزارش هواشناسی; ابری; مه‌آلود; رعدوبرق; توفان; لغزنده، لیز; سردم است | |
 | soll / sollte (Ratschlag); mir ist schlecht; Erkältung; Grippe; Schnupfen; Hausarzt; Facharzt; Überweisung (Arzt); Untersuchung; Salbe; Notaufnahme; Berufsgenossenschaft (A2) | کسی گفته است / توصیه; حالت تهوع دارم; سرماخوردگی; آنفولانزا; آبریزش بینی; پزشک خانواده; پزشک متخصص; ارجاع به متخصص; معاینه; پماد; اورژانس; بیمهٔ حوادث کار | |
+| Dialekt; Hochdeutsch; Muttersprache; Aussprache; Betonung (B1) | لهجهٔ محلی; Hochdeutsch (آلمانی معیار); زبان مادری; تلفظ; تأکید، «بخش قوی» | |
+| Teilnehmer; Kursleiter; Übung / Aufgabe; Überschrift; Zeile; nachschlagen; Lexikon (B1) | شرکت‌کننده; معلم دوره; تمرین; عنوان; سطر; در لغت‌نامه پیدا کردن; دانشنامه، لغت‌نامه | |
+| duzen; siezen; mündlich; Herkunft; stammen aus (B1) | du گفتن; Sie گفتن; گفتاری; اینکه کسی اهل کجاست; اهل … بودن | خطاب «تو» / «شما» |
+| "a clause word" (weil, dass, ob …); "die Endung zeigt der, die, das" (B1) | کلمه‌ای که جملهٔ پیرو می‌سازد; پایانه یک بار دیده می‌شود | حرف ربط alone |
+| unregelmäßiges Verb; gemischte Verben (brachte, kannte); neuer Vokal; verwandte Verben (B1) | فعل بی‌قاعده; فعل آمیخته; مصوت تازه; هم‌خانواده | |
+| Märchen; Es war einmal; Erzählung, Geschichte; König, Prinz; Burg; Held (B1) | قصه; یکی بود، یکی نبود; داستان; پادشاه، شاهزاده; قلعه; قهرمان | |
+| anfangs; plötzlich; schließlich; ursprünglich (B1) | اوایل; ناگهان; سرانجام; در اصل | |
+| Zeitsatz; als / wenn; bevor; nachdem; während; bis; seit(dem); sobald; solange; obwohl (B1) | جملهٔ زمانی; وقتی; قبل از اینکه; بعد از اینکه; وقتی (هم‌زمان)، در حالی که; تا; از وقتی که; به محض اینکه; تا وقتی که (کل مدت); با اینکه | |
+| Beziehung; sich trennen; Scheidung; Ehe; sich verloben; Freundschaft (B1) | رابطه; از هم جدا شدن; طلاق; زندگی زناشویی، ازدواج; نامزد کردن; دوستی | |
+| werktags; wochentags (B1) | دوشنبه تا شنبه، غیر از تعطیلات; دوشنبه تا جمعه | روزهای هفته |
+| Plusquamperfekt (B1) | ماضی بعید (Plusquamperfekt), then Plusquamperfekt; «یک قدم به عقب در زمان» | |
+| Dieb; Einbrecher, Einbruch, einbrechen; Täter; Opfer; Zeuge; Verdacht; Spur; anzeigen; festnehmen, verhaften (B1) | دزد; دزد خانه، دزدی از خانه، برای دزدی وارد خانه شدن; مجرم; قربانی; شاهد; شک، ظن; رد، ردپا; به پلیس گزارش دادن; دستگیر کردن، بازداشت کردن | |
+| vorhin; neulich; kürzlich; längst; jemals; zufällig (B1) | همین چند دقیقه یا چند ساعت پیش; چند وقت پیش; اخیراً; خیلی وقت پیش، خیلی وقت است که; هیچ‌وقت، تا حالا; اتفاقی | |
+| da (= weil); nämlich; deswegen, daher, darum; Folge; Gegensatz (B1) | چون (بیشتر در نوشتار); چون، «دلیلش این است که»; برای همین; نتیجه; تضاد، چیزی خلاف انتظار | |
+| zwar … aber; jedoch; allerdings; sondern (B1) | درست است که …، ولی …; اما (رسمی); ولی یک چیز هست، البته; بلکه | |
+| Sprachbausteine; umgangssprachlich (B1) | بخش „Sprachbausteine“ (جای خالی با سه گزینه); گفتاری، خودمانی | |
+| Pilz; Hackfleisch; Braten; Kloß; Sahne; Gebäck; Gericht; Nachspeise (B1) | قارچ; گوشت چرخ‌کرده; گوشت کبابی (Braten); کوفتهٔ سیب‌زمینی یا نان (Kloß); خامه; شیرینی و بیسکویت; غذا; دسر | |
+| zweiteilige Wörter; sowohl … als auch; nicht nur …, sondern auch; entweder … oder; weder … noch; je … desto / umso; so …, dass; sodass (B1) | کلمه‌های دوتایی، جفت (the other half = جفتش); هم … هم; نه تنها …، بلکه … هم; یا … یا; نه … نه; هر چه … (بیشتر)، … (بهتر); آن‌قدر … که; در نتیجه، طوری که | فعل دوبخشی is only trennbares Verb |
+| Verein; Probetraining, Schnupperstunde; Sportart; Gegner; Sieg, Sieger, Verlierer; Mannschaft; Zuschauer, Publikum (B1) | باشگاه، انجمن; تمرین آزمایشی، جلسهٔ آزمایشی; رشتهٔ ورزشی; حریف; پیروزی، برنده، بازنده; تیم; تماشاچی، تماشاچی‌ها | |
+| Theaterstück; Saal; Garderobe; Auftritt, auftreten; aufführen; Hallenbad (B1) | نمایش (تئاتر); سالن; رختکن; اجرا، روی صحنه رفتن; اجرا کردن (نمایش); استخر سرپوشیده | |
+| Infinitiv mit zu; nicht brauchen … zu; nur brauchen … zu (B1) | مصدر با zu; لازم نیست; فقط کافی است | |
+| versuchen; vorhaben; beschließen; sich entscheiden; raten; empfehlen; bitten + Akkusativ; schaffen; Bescheid geben (B1) | سعی کردن; قصد داشتن; (با هم) تصمیم قطعی گرفتن; تصمیم گرفتن (بین چند راه); نصیحت کردن، توصیه کردن; پیشنهاد کردن، توصیه کردن; از کسی خواهش کردن; از عهده برآمدن، موفق شدن; خبر دادن | |
+| Lust haben; Gelegenheit; Möglichkeit; bereit; anstrengend; durchfallen (B1) | حوصله داشتن، دل کسی خواستن; فرصت; امکان; حاضر، آماده; خسته‌کننده و سخت; در امتحان رد شدن | |
+| lassen: 1. somebody does it for me; 2. allow; 3. leave (B1) | می‌دهم … کنند (تعمیر کنند); گذاشتن، اجازه دادن; گذاشتن بماند، جا گذاشتن | خودم می‌کنم |
+| ohne … zu; statt … zu, anstatt; ohne dass; selber (B1) | بدون اینکه; به جای اینکه; بدون اینکه (کسی دیگر); خودم، خودت … (گفتاری) | |
+| Panne; Motor; Reifen; Batterie; Kennzeichen; Fahrzeug, Kfz; Kostenvoranschlag; Auftrag; sich lohnen (B1) | خرابی ماشین در راه; موتور; لاستیک; باتری; پلاک; وسیلهٔ نقلیه; برآورد هزینه; سفارش کار; ارزیدن، ارزش داشتن | |
+| Änderungsschneiderei; nähen; Knopf; Stoff; Fleck; reinigen; Frisur (B1) | خیاطی (برای تعمیر و اندازه کردن لباس); دوختن; دکمه; پارچه; لکه; تمیز کردن، به خشک‌شویی دادن; مدل مو | |
 
 ## Writing
 
