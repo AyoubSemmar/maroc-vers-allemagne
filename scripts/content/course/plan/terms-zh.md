@@ -1,0 +1,53 @@
+# Chinese (zh) terms for the course (settled with the A1 lessons, use them in every level)
+
+Give the German term in brackets the first time a lesson uses it.
+
+| Idea | Chinese | Not |
+|---|---|---|
+| noun, article, gender | 名词，冠词 (定冠词 / 不定冠词)，der 类 / die 类 / das 类名词 | |
+| singular, plural | 单数，复数 | |
+| nominative, accusative, dative | 第一格 (Nominativ)，第四格 (Akkusativ)，第三格 (Dativ) | 主格，宾格 |
+| subject, object | 主语，宾语 | |
+| verb, stem, ending | 动词，词干，词尾 | 词根 |
+| infinitive | 不定式 | 原形 |
+| modal verb | 情态动词 | |
+| separable verb; its small part | 可分动词；前缀 (first mention: 小词) | |
+| imperative | 命令式 (Imperativ) | |
+| present; war / hatte | 现在时；过去时 | |
+| pronoun, adjective | 代词，形容词 | |
+| question word; yes/no question | 疑问词 (W 疑问词)；是非问句 | 一般疑问句 |
+| position 2; position 0; end | 第 2 位；第 0 位；句末 | |
+| vowel, consonant, syllable | 元音，辅音，音节 | |
+| voiced, voiceless; stress | 浊音，清音；重音 | |
+| exam parts | 听力 / 阅读 / 写作 / 口语第 1 部分 | |
+| take an exam, pass it | 参加考试，通过考试 | |
+| ankreuzen | 打叉 | 打勾 |
+| points; model answer; revision | 分，要点 (content points)；参考答案；复习 | |
+| der Termin | 预约, among friends 约 | |
+| Praxis, Vermieter, Gleis, Bahnsteig | 诊所，房东，几号站台，站台 | |
+| Vorname, Familienname | 名，姓 (warn once: Chinese order is the other way round) | |
+
+Proposed for A2 and B1 (not yet used in A1): Perfekt 现在完成时; Präteritum 过去时; Partizip II 第二分词; Hilfsverb 助动词; Hauptsatz / Nebensatz 主句 / 从句; Konjunktion 连词; Präposition 介词; reflexives Verb 反身动词; Komparativ / Superlativ 比较级 / 最高级; Adjektivendung 形容词词尾; Genitiv 第二格; Relativsatz 关系从句; Passiv 被动态; Konjunktiv II 第二虚拟式; Infinitiv mit zu 带 zu 的不定式.
+
+## Address, names, writing
+
+- The learner is always 你. In translated German sentences: Sie = 您, du = 你, ihr = 你们.
+- Herr / Frau are translated and stand after the name: Keller 先生，Kaya 女士. The teacher is Berger 老师. Names stay in Latin letters.
+- Chinese punctuation is full-width: ，。：；？！（）. A whole German phrase keeps its own half-width sign: **Wo?** Komm! A Chinese question that ends with a German word takes ？: ein 还是 kein？
+- “…” around Chinese, „…“ around German. A German sentence ends with ".", never with "。".
+- A space between Chinese and Latin letters or digits: 第 2 位，8 点，用 haben.
+- Floors: the German number plus one, in Chinese numerals: im zweiten Stock = 三楼. Erdgeschoss = 底层 (一楼). Explain the difference where the answer depends on it.
+- Word cards: verbs in the plain form without 了 (起床，签名), nouns without measure word, a second meaning after ， or in （）.
+
+## The ten worst traps
+
+1. müssen: 我得走了 / 必须. nicht müssen = 不必，不用. Wrong: 不能，不许 (that is nicht dürfen).
+2. sollen (a doctor, a boss says so): 医生叫我多喝水. Wrong: 我应该多喝水 as the only explanation.
+3. Floors left as the German number: im dritten Stock is 四楼, not 三楼.
+4. Sie translated as 你, or du as 您, in the same dialogue. Check every line.
+5. "to have fever": explain with 德语用 haben，说的是“有”. Wrong: 你是‘有’发烧.
+6. City names: Kochi in India = 科钦, not 高知 (Japan). Check every place name.
+7. Mir tut … weh, answer to a sick person: 那真不好受 / 祝你早日康复. Wrong: 很抱歉 (sounds like your fault).
+8. A task sentence copied word for word from English: 对朋友怎么说？ Not: 你对一个朋友说什么？
+9. One thing, two words in one lesson (救护车 / 急救车, 诊所 / 医生那里). Choose one.
+10. Notes must be true for Chinese: 汉语动词不变位，没有冠词，没有格. Never "just as in English". Do not write 汉语也一样 before you have tried a real sentence.
