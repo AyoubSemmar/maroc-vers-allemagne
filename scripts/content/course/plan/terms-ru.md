@@ -53,3 +53,10 @@ Give the German term in brackets the first time a lesson uses it. After that onl
 8. Belonging: Это сын фрау Бергер, not "Сын принадлежит фрау Бергер".
 9. Weber, Berger are фамилия, not имя. "Wie ist Ihr Name?" = Как ваша фамилия?
 10. A table cell or word card translates the German sentence: Können Sie das wiederholen? = Вы можете это повторить?, not "Повторите".
+| participle (A2) | причастие (Partizip); Perfekt = haben / sein + причастие | "вторая форма" |
+| regular / irregular verb; prefix | правильный / неправильный глагол; приставка | "слабый / сильный" |
+| simple past, das Präteritum (A2, B1) | простое прошедшее время (Präteritum) | "имперфект", "претерит" |
+| mark / school report | оценка; in Germany 1 is the best; табель (Zeugnis) | |
+| direct / indirect question (A2) | прямой / косвенный вопрос (indirekte Frage) | "непрямой вопрос" |
+| Wechselpräpositionen (A2) | предлоги двойного управления (где? — дательный, куда? — винительный) | |
+| renting a flat (A2) | аренда без коммунальных расходов (Kaltmiete), с расходами (Warmmiete); дополнительные расходы (Nebenkosten); залог (Kaution); осмотр квартиры (Besichtigung) | "холодная аренда" |
