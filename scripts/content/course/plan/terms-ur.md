@@ -89,3 +89,31 @@ Urdu vocabulary, not Hindi in Arabic letters. Give the German term in brackets t
 | wahrscheinlich | غالباً | شاید (= vielleicht) |
 | second meaning on a word card | دوسرا مطلب: … | “… بھی” |
 | exam words: Prüfungsteil, Antwortbogen, Notizzettel, Anzeige, Durchsage | امتحان کا حصہ، جوابی پرچہ، نوٹ کی پرچی، اشتہار، اعلان | |
+
+## New in B1 (append only, one line per term)
+| stress in a word (Betonung) | زور (Betonung) | | B1
+| dialect, standard German | مقامی بولی (Dialekt)، معیاری جرمن (Hochdeutsch) | | B1
+| word that starts a subordinate clause | ضمنی جملہ شروع کرنے والا لفظ | | B1
+| participant, examiner | شرکاء / شرکت کرنے والا، ممتحن | | B1
+| case (grammar) | حالت | کیس | B1
+| fairy tale; mixed verb (gemischtes Verb) | پریوں کی کہانی؛ ملا جلا فعل | | B1
+| simple past lesson: regular verb ending -te | جڑ + -te (سادہ ماضی)، حرفِ صحیح (consonant) | | B1
+| adverb | متعلق فعل (Adverb) | | B1
+| clause of time (Zeitsatz); contrast | وقت والا ضمنی جملہ؛ فرق (Kontrast) | | B1
+| obwohl; trotzdem | حالانکہ؛ پھر بھی | | B1
+| launderette; Werktag | لانڈری کی دکان؛ Werktag (پیر سے سنیچر) | | B1
+| Plusquamperfekt | ماضی بعید (Plusquamperfekt) | | B1
+| witness, offender, victim, trace | گواہ، مجرم، متاثرہ شخص، سراغ / نشان | | B1
+| da (reason); result (Folge) | چونکہ؛ نتیجہ | | B1
+| nämlich, allerdings, zwar … aber | دراصل، البتہ، … تو ہے مگر | | B1
+| pronunciation vowels ü ö | گول ہونٹوں والے حروفِ علت | | B1
+| je … desto; two-part connectors | جتنا … اتنا؛ دو حصوں والے الفاظ (جوڑا) | | B1
+| comparative (form) | تفضیلِ بعض / تفضیلی شکل | | B1
+| club (Verein); trial session | کلب (Verein)؛ آزمائشی ٹریننگ (Probetraining) | | B1
+| opponent, winner, loser, spectator | مخالف، جیتنے والا، ہارنے والا، تماشائی | | B1
+| Infinitiv mit zu | zu کے ساتھ مصدر | | B1
+| person who does the action; purpose (Zweck) | کام کرنے والا شخص؛ مقصد | | B1
+| negative word | نفی والا لفظ | | B1
+| lassen + verb (have done) | کروانا (کام کروانا) | | B1
+| garage; mechanic; tailor's; cost estimate | گیراج؛ مکینک (خاتون)؛ درزی کی دکان؛ خرچے کا تخمینہ | | B1
+| ohne … zu; statt … zu | (کیے) بغیر؛ (کرنے) کے بجائے | | B1
