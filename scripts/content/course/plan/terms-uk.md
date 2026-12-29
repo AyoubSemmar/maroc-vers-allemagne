@@ -64,3 +64,11 @@ Give the German term in brackets the first time a lesson uses it. After that onl
 - bis + time as a deadline: щонайпізніше в п'ятницю; "bis zum 31. Januar" possible: до 31 січня включно.
 - Praxis = кабінет лікаря; Krankmeldung = лікарняний; Überweisung (doctor) = направлення, (bank) = переказ; Gleis = колія; Facharzt = вузький спеціаліст.
 - Learner's own sentences in the past or with хотів би / вільний: add the feminine ending in brackets.
+
+## Added with a2-01 to 04, 06, 07, 08, 14, 20 to 26
+- Kaltmiete / Warmmiete / Nebenkosten: орендна плата без додаткових витрат / з додатковими витратами / додаткові витрати, never "холодна / тепла оренда". After the first use the German word may stay.
+- Ruhezeit = час тиші, not "тиха година". ab 17 Uhr = з 17 години, not "після". erst um vier = лише о четвертій.
+- closing of a letter (Gruß) = прощання, прощальна фраза, not "привітання"; greeting = звертання.
+- stress: "наголос падає на …", not "голос сильний"; an unstressed prefix is ненаголошений, not "слабкий".
+- Perfekt: "вживають із sein / haben", not "має sein".
+- Maschine (factory) = верстат, "машина" reads as a car. the same meaning: "означає те саме", not "каже те саме".

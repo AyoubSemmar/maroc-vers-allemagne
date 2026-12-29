@@ -58,3 +58,21 @@ Beim ersten Mal steht der Name mit einer kurzen Erklärung in Klammern, danach n
 10. „Wäre es möglich, dass jemand kommt?“ (zu schwer), „Man ruft mich Oleh.“ (falsch) → „Kommen Sie bitte.“, „Ich heiße Oleh.“
 
 ## Neu in A2 (nur unten anfügen, eine Zeile pro Wort)
+
+- case → der Fall (Nominativ, Akkusativ oder Dativ; „zeigt die Aufgabe im Satz“), Fragen: Wer? Wen? Wem? (a2-20)
+- present tense → Gegenwart (Präsens), danach: Gegenwart; year → Jahreszahl, nie „vor einem Jahr wie 1995“ (a2-20)
+- owner → „Zu wem gehört es?“ (mein, dein, sein …); dative plural → Dativ Plural (a2-20)
+- Land-Karten: „ein Nachbarland von Deutschland“, nicht „im Süden von Deutschland“ (a2-20)
+- participle → das Partizip (die zweite Form vom Verb: gemacht); regular / irregular → regelmäßig / unregelmäßig; consonant → Konsonant; prefix → „Anfang“ (be-, ver-) oder „das kleine Wort“ (an-, auf-) (a2-01)
+- helper verb → immer „haben oder sein“, nie Hilfsverb; movement → „von A nach B“, change → „etwas ändert sich“; object → Objekt im Akkusativ (a2-02)
+- simple past → das Präteritum (die kurze Form für die Vergangenheit: war, hatte); mark → Note; school subject → Schulfach, Fach (a2-08)
+- main clause, subordinate clause → Hauptsatz („kann allein stehen“), Nebensatz („gehört zum Hauptsatz, das Verb steht am Ende“); word order → Reihenfolge (a2-06)
+- preposition → die Präposition (kleines Wort vor einem Nomen: mit, von, zu); „noch wahr“ bei seit → „Es ist jetzt noch so“ (a2-03)
+- subject → das Subjekt (Antwort auf wer? oder was?); pronoun → „kurzes Wort“ (mir, es, ihn), nicht Pronomen (a2-21)
+- indirect question → indirekte Frage („eine Frage in einem anderen Satz“), Gegenteil: direkte Frage; full stop, question mark → Punkt, Fragezeichen; dots on ä ö ü → „die Punkte“ (a2-14, a2-23)
+- Aufenthaltstitel → „die Erlaubnis, in Deutschland zu leben“; Amt → „ein Büro von der Stadt oder vom Staat“; Azubi, Auszubildende → „eine Person, die gerade einen Beruf lernt“ (a2-14, a2-23)
+- reflexive verb → reflexives Verb („ein Verb mit mich, dich, sich …“); mich, dich, sich … → „das kleine Wort“; each other → „ich dich und du mich“ (a2-07)
+- condition → „eine Bedingung (nur in dieser Situation)“; every time → „jedes Mal, immer wieder“; one time → „einmal in der Vergangenheit“; payslip → Lohnabrechnung („das Papier mit dem Lohn“); doctor’s note → Krankmeldung („ein Papier vom Arzt“); law → Gesetz („Regel vom Staat“) (a2-24)
+- two-way prepositions → „neun kleine Wörter, die zwei Fälle haben können“: Wohin? (neuer Ort) + Akkusativ, Wo? (schon dort) + Dativ; warten auf → „festes Wort dabei“ (a2-04)
+- passive → das Passiv („Der Satz sagt nicht, wer es macht“), nur verstehen; notice → der Zettel; house rules → die Hausordnung (die Regeln im Haus) (a2-22)
+- greeting, closing → die Anrede (der Gruß am Anfang), der Gruß am Ende; capital / small letter → groß / klein schreiben; result (deshalb) → das Ergebnis („das passiert darum“); formal → „sehr höflich“ (a2-25)

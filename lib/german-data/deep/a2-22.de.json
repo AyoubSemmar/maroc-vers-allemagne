@@ -1,0 +1,715 @@
+{
+ "title": "Anzeige, Besichtigung, Mietvertrag — Eine Wohnung finden",
+ "intro": "Eine Wohnung findet man nicht an einem Tag, und viele Leute antworten auf die gleiche Anzeige. Es hilft, wenn Sie die kurzen Wörter in den Anzeigen verstehen, wenn Sie Kaltmiete und Warmmiete kennen und wenn Sie eine kurze Nachricht schreiben können, in der nichts fehlt. In dieser Lektion gehen Sie den ganzen Weg: Anzeige, Anruf, Besichtigung, Vertrag. Danach geht es um kaputte Sachen und um die Regeln im Haus. Sie lernen auch, Zettel wie „Die Heizung wird repariert“ zu verstehen.",
+ "goals": [
+  "Anzeigen mit kurzen Formen wie 2 ZKB, KM, NK, EBK lesen",
+  "nach der Miete, der Kaution und einer Besichtigung fragen",
+  "einem Vermieter eine kurze Nachricht mit vier Punkten schreiben",
+  "sagen, dass etwas kaputt ist: **Die Heizung funktioniert nicht**",
+  "Zettel und Regeln im Haus verstehen"
+ ],
+ "dialogue": {
+  "scene": "Luca hat eine Anzeige gelesen und ruft den Vermieter an, Herrn Keller. Hören Sie zuerst zu und antworten Sie auf die Fragen. Lesen Sie dann das Gespräch und schreiben Sie alle Zahlen auf.",
+  "lines": [
+   "Hallo, mein Name ist Keller.",
+   "Hallo, mein Name ist Luca Marino. Ich rufe an, weil Sie eine Wohnung vermieten. Kann man sie noch bekommen?",
+   "Ja, das geht noch. Möchten Sie dort allein wohnen?",
+   "Ja, ich ziehe allein ein. Ich lerne gerade Koch.",
+   "Schön. Es sind nur 38 Quadratmeter, aber alles ist neu.",
+   "Mehr Platz brauche ich nicht. Was kostet sie im Monat?",
+   "430 Euro für die Wohnung und noch einmal 110 Euro, zum Beispiel für Wasser und Müll.",
+   "Dann zahle ich zusammen 540 Euro im Monat. Und wie viel Geld muss ich am Anfang geben, das ich später zurückbekomme?",
+   "430 Euro mal zwei, also 860 Euro.",
+   "In Ordnung. An welchem Tag darf ich kommen und mir alles ansehen?",
+   "Haben Sie am Donnerstag um 17.30 Uhr Zeit?",
+   "Ja, da habe ich Zeit. Danke schön, wir sehen uns am Donnerstag!"
+  ],
+  "checks": [
+   [
+    "Wie viel zahlt Luca jeden Monat?",
+    "430 + 110: „Also 540 Euro warm.“",
+    "Das ist nur die Kaltmiete. Die Nebenkosten kommen noch dazu.",
+    "Das ist die Kaution. Die zahlt er nur einmal."
+   ],
+   [
+    "Wer wird in der Wohnung wohnen?",
+    "„Nur für mich.“",
+    "Er sagt, dass er nur für sich sucht.",
+    "Herr Keller ist der Vermieter."
+   ],
+   [
+    "Wann kann Luca die Wohnung besichtigen?",
+    "halb sechs = 17.30 Uhr.",
+    "halb sechs ist eine halbe Stunde vor sechs.",
+    "halb sechs ist eine halbe Stunde vor sechs, nicht vor fünf."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "2 ZKB, EG, EBK: die Sprache in den Anzeigen",
+   "text": "Anzeigen für Wohnungen sind kurz. Viele Wörter stehen dort nur mit ein paar Buchstaben. In der Tabelle finden Sie die wichtigsten.\n\n**2 ZKB** heißt: zwei Zimmer **und dazu** Küche und Bad. In Deutschland zählt man nur Wohnzimmer und Schlafzimmer. Eine „Zweizimmerwohnung“ hat also ein Wohnzimmer und ein Schlafzimmer.\n\n**Einbauküche** heißt: In der Küche stehen schon Schränke, Herd und Spüle. Ohne EBK ist die Küche vielleicht leer. Dann müssen Sie Ihren Herd und Ihre Schränke mitbringen.\n\nDie Stockwerke: Das **Erdgeschoss** ist an der Straße. Das **1. OG** oder der **erste Stock** ist ein Stockwerk darüber. Für der Stock sagt man auch **das Stockwerk**.\n\n**ab sofort** heißt: Sie können jetzt gleich einziehen. **ab 1.7.** heißt: vom 1. Juli an. Manchmal steht dort auch **bis 31. Mai gültig**: Nach diesem Tag gibt es das Angebot nicht mehr.",
+   "head": [
+    "in der Anzeige",
+    "Wort",
+    "Bedeutung"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "zwei Räume zum Wohnen und Schlafen, dazu Küche und Bad",
+     "an der Straße, ohne Treppe",
+     "drei Stockwerke über dem Erdgeschoss",
+     "so groß ist die Wohnung",
+     "Miete ohne / mit Geld für Wasser, Müll …",
+     "Geld für Wasser, Müll, Heizung …",
+     "In der Küche sind schon Schränke und ein Herd.",
+     "Geld, das man später zurückbekommt",
+     "Man kann jetzt gleich einziehen."
+    ]
+   ],
+   "examples": [
+    "Es gibt ein Wohnzimmer und ein Schlafzimmer, man kann kochen und baden.",
+    "Man geht drei Treppen hoch, und man kann auch draußen sitzen.",
+    "Wir müssen keine Treppe steigen, wir wohnen direkt an der Straße.",
+    "Im Juni ist es zu spät, dann gibt es diesen Preis nicht mehr."
+   ],
+   "checks": [
+    [
+     "Was steht in der Anzeige?",
+     "2. OG ist der zweite Stock.",
+     "1 ZKB: ein Zimmer, Küche, Bad. Die 2 gehört zum Stock.",
+     "ab 1.9.: vom 1. September an."
+    ],
+    [
+     "Was steht in der Anzeige?",
+     "EBK = Einbauküche: In der Küche sind schon Schränke und ein Herd.",
+     "Die Küche zählt nicht. Es sind drei Zimmer.",
+     "EG ist das Erdgeschoss."
+    ]
+   ]
+  },
+  {
+   "title": "Kaltmiete, Warmmiete, Kaution",
+   "text": "Die **Kaltmiete** ist das Geld nur für die Wohnung. Die **Nebenkosten** kommen dazu, zum Beispiel für Wasser, für den Müll und für das Putzen von der Treppe, in vielen Häusern auch für die Heizung. Beides zusammen ist die **Warmmiete**. Das zahlen Sie jeden Monat.\n\nFragen Sie, was in der Warmmiete ist, bevor Sie ja sagen. **Strom** und Internet zahlt man meistens selbst. In manchen Wohnungen zahlt man auch **Gas** selbst.\n\nDie **Kaution** ist Geld, das der Vermieter behält, solange Sie dort wohnen. Das Gesetz sagt: Es dürfen höchstens **drei** Kaltmieten sein. Sie dürfen in drei gleichen Teilen zahlen: den ersten Teil am Anfang, die anderen zwei Teile mit den nächsten zwei Mieten. Ist beim Auszug alles in Ordnung, dann bekommen Sie das Geld zurück.\n\nEine Frage passt immer: **Wie hoch ist …?** Bei den Nebenkosten heißt sie **Wie hoch sind …?**",
+   "head": [
+    "Wort",
+    "Beispiel",
+    "Wann?"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "jeden Monat",
+     "jeden Monat",
+     "jeden Monat: 600 + 150",
+     "einmal: hier zwei Kaltmieten"
+    ]
+   ],
+   "examples": [
+    "Was muss ich im Monat für Wasser und Müll bezahlen?",
+    "Für alles zusammen zahlen wir jeden Monat 750 Euro.",
+    "Für das Licht und für das WLAN müssen Sie noch extra zahlen.",
+    "Muss ich extra bezahlen, wenn ich im Winter ein warmes Zimmer möchte?"
+   ],
+   "checks": [
+    [
+     "KM 500 €, NK 120 €. Wie viel zahlen Sie jeden Monat?",
+     "500 + 120: die Warmmiete.",
+     "Das ist nur die Kaltmiete.",
+     "Die Nebenkosten kommen dazu. Man rechnet plus, nicht minus."
+    ],
+    [
+     "Die Kaltmiete ist 400 Euro. Welche Kaution ist erlaubt?",
+     "Höchstens drei Kaltmieten: 3 × 400.",
+     "Das ist mehr als drei Kaltmieten.",
+     "Das sind vier Kaltmieten. Das ist zu viel."
+    ]
+   ]
+  },
+  {
+   "title": "Die erste Nachricht: vier Punkte",
+   "text": "Vermieter bekommen viele Nachrichten. Eine gute Nachricht ist kurz und höflich, und nichts fehlt. Vier Punkte sind wichtig:\n\n1. **Wer** sind Sie?\n2. **Wie viele Personen** wollen dort wohnen?\n3. Was **arbeiten** Sie?\n4. **Wann** können Sie die Wohnung besichtigen?\n\nSchreiben Sie kurze, einfache Sätze, in jedem Satz nur eine Information. Beginnen Sie mit **Sehr geehrte Frau …** oder **Sehr geehrter Herr …** und hören Sie auf mit **Mit freundlichen Grüßen**. Schreiben Sie Sie, Ihnen und Ihre groß.\n\nAm Telefon sagen Sie zuerst Ihren Namen. Fragen Sie dann: Ist die Wohnung noch frei?\n\nSchicken Sie in der ersten Nachricht keine Kopie von Ihrem Pass und keine Kontonummer. Papiere, zum Beispiel über Ihren Lohn, braucht der Vermieter erst später, wenn Sie die Wohnung wirklich möchten.",
+   "head": [
+    "Punkt",
+    "Satz"
+   ],
+   "examples": [
+    "Hallo, im Internet steht, dass Sie eine Wohnung vermieten.",
+    "Meine Frau, unser Sohn und ich möchten einziehen. Bei uns lebt kein Hund und keine Katze.",
+    "Ich habe vor zwei Jahren eine Stelle in Köln bekommen, und dort bin ich immer noch.",
+    "Vor fünf Uhr am Nachmittag bin ich nicht am Telefon, danach gern."
+   ],
+   "checks": [
+    [
+     "In dieser Nachricht fehlt einer von den vier Punkten. Welcher?",
+     "Sie fragt nicht, wann sie die Wohnung sehen kann.",
+     "„Wir sind drei Personen.“",
+     "„Mein Mann arbeitet als Fahrer.“"
+    ],
+    [
+     "Sie rufen einen Vermieter an. Was sagen Sie zuerst?",
+     "Zuerst Ihr Name, dann die wichtigste Frage.",
+     "du und „gib mir“ sind hier nicht höflich.",
+     "Das fragt man viel später, nach dem Vertrag."
+    ]
+   ]
+  },
+  {
+   "title": "Bei der Besichtigung: Fragen zur Wohnung und zur Straße",
+   "text": "Bei der **Besichtigung** sehen Sie sich alles an und stellen Fragen. Es ist normal, viel zu fragen. Machen Sie die Fenster auf, machen Sie das Wasser an und gehen Sie auch in den Keller.\n\nIn der Tabelle finden Sie typische Fragen und Antworten.\n\nWenn Sie sagen möchten, wo etwas liegt, brauchen Sie diese Wörter:\n\n• **in der Nähe**: nicht weit weg. Mit einem Nomen: in der Nähe **von der** Schule, in der Nähe **vom** Park (von + Dativ).\n• **nebenan**: in der nächsten Wohnung oder im nächsten Haus.\n• **außerhalb**: nicht in der Stadt, sondern ein bisschen weiter weg. außerhalb **von** Köln.\n\nBei den Stockwerken sagt man im: **im** Erdgeschoss, **im** ersten Stock, **im** dritten Stock.\n\nFragen Sie auch, wer vor dem Einzug die Wände neu macht und alles repariert. Verspricht der Vermieter etwas? Dann soll es auch im Vertrag stehen.",
+   "head": [
+    "Frage",
+    "Antwort"
+   ],
+   "tableCells": [
+    [
+     "(ein Raum ganz unten, zum Beispiel für das Rad)",
+     "(kein Lärm)",
+     "(neue Farbe, neuer Boden …)",
+     "(der erste Tag in der Wohnung)"
+    ],
+    [
+     "(auch ein Platz für das Auto)",
+     "(später am Tag hört man nichts)",
+     "(Sie müssen nichts tun)",
+     "(nicht früher)"
+    ]
+   ],
+   "examples": [
+    "Wo kann ich hier einkaufen, ohne lange zu laufen?",
+    "Direkt neben uns leben ein Mann, eine Frau und zwei Kinder.",
+    "Die Miete ist nicht hoch, aber man fährt eine halbe Stunde in die Stadt.",
+    "Im Bad ist ja alles neu! Seit wann ist das so?"
+   ],
+   "checks": [
+    [
+     "Welches Wort passt?",
+     "in der Nähe von + Dativ: von dem = vom.",
+     "Zu in der Nähe passt von, nicht zu.",
+     "von fehlt."
+    ],
+    [
+     "Was bedeutet dieser Satz?",
+     "nebenan = in der nächsten Wohnung oder im nächsten Haus.",
+     "nebenan ist ganz nah.",
+     "Dann wohnt sie ein Stockwerk tiefer."
+    ]
+   ]
+  },
+  {
+   "title": "Vertrag, Kaution, Schlüssel",
+   "text": "Die sichere Reihenfolge steht in der Tabelle: zuerst lesen, dann unterschreiben, dann zahlen, dann die Schlüssel bekommen.\n\n**Zahlen Sie nie eine Kaution, bevor Sie die Wohnung gesehen und den Vertrag unterschrieben haben.** Manche Anzeigen sind falsch. Die Miete ist sehr niedrig, der „Vermieter“ ist im Ausland, und er will den Schlüssel erst schicken, wenn Sie bezahlt haben. Schicken Sie kein Geld und antworten Sie nicht mehr.\n\nDer **Mietvertrag** ist ein Vertrag zwischen dem **Mieter** (das sind Sie) und dem **Vermieter**. Nehmen Sie ihn mit nach Hause und lesen Sie ihn in Ruhe. Fragen Sie jemanden, wenn Sie etwas nicht verstehen.\n\nWenn Sie die Schlüssel bekommen, gehen Sie zusammen durch die Wohnung. Schreiben Sie alles auf, was kaputt ist, und machen Sie Fotos. Dann kann später niemand sagen, dass Sie das waren.\n\nMöchten Sie ausziehen, dann müssen Sie **kündigen**: in einem Brief mit Ihrer Unterschrift. Eine E-Mail genügt nicht. Mieter müssen normalerweise noch drei Monate zahlen. Kommt der Brief bis zum dritten Werktag vom Monat beim Vermieter an, dann zählt dieser Monat schon mit. (Werktage sind die Tage von Montag bis Samstag, ohne Feiertage.)",
+   "head": [
+    "Schritt",
+    "Was?",
+    "Bedeutung"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "Wort für Wort lesen, nicht schnell",
+     "den Namen auf das Papier schreiben",
+     "das Geld von der Bank schicken",
+     "Jetzt können Sie die Tür öffnen.",
+     "Fotos von allem machen, was kaputt ist"
+    ]
+   ],
+   "examples": [
+    "Geben Sie mir den Text bitte mit. Ich brauche ein bisschen Zeit dafür.",
+    "An welchem Tag können Sie uns die Schlüssel geben?",
+    "Von allem, was in der Wohnung kaputt ist, gibt es jetzt Bilder.",
+    "Im März hat er dem Vermieter geschrieben, dass er auszieht."
+   ],
+   "checks": [
+    [
+     "Sie haben die Wohnung noch nicht gesehen und bekommen diese Nachricht. Was tun Sie?",
+     "Keine Besichtigung, kein Vertrag: kein Geld.",
+     "Dann ist Ihr Geld wahrscheinlich weg. Sehen Sie zuerst die Wohnung an und unterschreiben Sie den Vertrag.",
+     "Schicken Sie keine Papiere an eine Person, die Sie nicht kennen."
+    ],
+    [
+     "Welches Verb passt?",
+     "kündigen heißt: Der Vertrag soll zu Ende sein.",
+     "einziehen passt zur neuen Wohnung. Und man sagt: in eine Wohnung einziehen.",
+     "funktionieren passt nur zu Maschinen und Sachen."
+    ]
+   ]
+  },
+  {
+   "title": "Etwas ist kaputt: So sagen Sie es",
+   "text": "Ist die Heizung im Winter kalt? Sagen Sie es sofort dem **Hausmeister** (er repariert kleine Sachen im Haus) oder dem Vermieter. Ein Anruf geht schnell. Schreiben Sie aber auch eine Nachricht mit einem Foto und mit dem Tag.\n\nSagen Sie drei Dinge und bitten Sie dann um Hilfe:\n\n1. **Was** ist das Problem? Die Heizung funktioniert nicht.\n2. **Wo?** Im Schlafzimmer, dritter Stock.\n3. **Seit wann?** Seit gestern Abend.\n4. Können Sie bitte einen Handwerker schicken?\n\n**funktioniert nicht**, **geht nicht** und **ist kaputt** bedeuten fast das Gleiche. Bei Wasser, Strom und Gas sagt man **Es kommt kein Wasser**, **Es gibt keinen Strom**.\n\nRiecht es nach Gas? Das ist sehr gefährlich. Öffnen Sie die Fenster, machen Sie kein Feuer, und drücken Sie auf keinen Lichtschalter und auf keine Klingel. Gehen Sie aus dem Haus und telefonieren Sie erst draußen: 112 oder die Notfallnummer von der Gasfirma.",
+   "head": [
+    "Problem",
+    "Bitte"
+   ],
+   "tableCells": [
+    [
+     "(Das Zimmer bleibt kalt.)",
+     "(Man kann nur kalt duschen.)",
+     "(Dort geht kein Licht an.)",
+     "(Es bleibt immer ein bisschen offen.)"
+    ],
+    [
+     "(nicht erst morgen)",
+     "(eine Person, die Geräte repariert)",
+     "(ansehen, was dort los ist)",
+     "(Tag und Uhrzeit)"
+    ]
+   ],
+   "examples": [
+    "Im Bad ist es schon den dritten Tag kalt, seit dem Wochenende.",
+    "Wir brauchen jemanden, der das Gerät repariert.",
+    "Das Licht geht wieder, ein Mann aus dem Haus hat geholfen.",
+    "Sagen Sie mir bitte eine Zeit. Vor vier Uhr arbeite ich."
+   ],
+   "checks": [
+    [
+     "Welcher Satz ist richtig?",
+     "Das Verb steht auf Position 2, und nicht steht am Ende.",
+     "kein braucht ein Nomen. Zu einem Verb gehört nicht.",
+     "Das Verb muss auf Position 2 stehen."
+    ],
+    [
+     "Der Hausmeister fragt: „Seit wann?“ Was antworten Sie?",
+     "Das Problem hat am Montag angefangen und ist immer noch da.",
+     "bis sagt, wann etwas zu Ende ist.",
+     "Das ist erst in der Zukunft."
+    ]
+   ]
+  },
+  {
+   "title": "Die Heizung wird repariert: Zettel verstehen",
+   "text": "Im Haus hängen oft Zettel wie dieser: **Die Heizung wird am Montag repariert.**\n\nDer Satz sagt nicht, **wer** das macht. Das ist hier nicht wichtig. Wichtig ist, **was passiert** und **wann**. Am Montag kommt jemand und repariert die Heizung. Diese Form heißt Passiv.\n\nSie hat zwei Teile:\n\n• **wird** (eine Sache) oder **werden** (mehrere Sachen) auf Position 2\n• ein Partizip wie **repariert, geputzt, kontrolliert** am Ende. Das kennen Sie vom Perfekt mit haben.\n\nVergleichen Sie: Der Techniker **repariert** die Heizung. Jetzt wissen Sie, wer es macht.\n\nVorsicht: werden + Beruf ist etwas anderes: Luca **wird** Koch. Dort steht kein zweites Verb.\n\nSie müssen diese Form jetzt nur **verstehen**. Wenn Sie selbst schreiben, sagen Sie einfach: Ein Techniker repariert die Heizung.",
+   "head": [
+    "Zettel",
+    "Was passiert?"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Jemand repariert am Montag die Heizung.",
+     "Jemand putzt jede Woche die Treppe.",
+     "Jemand putzt die Fenster.",
+     "Jemand repariert die Lampe im Keller."
+    ]
+   ],
+   "examples": [
+    "Am Dienstag kommt jemand und sieht nach, ob mit dem Wasser alles in Ordnung ist.",
+    "Am Freitag kommt das große Auto und nimmt den Müll mit.",
+    "Von Juni bis August bekommen alle Wohnungen einen schönen neuen Balkon.",
+    "Papier kommt hier hinein, Glas dort hinein."
+   ],
+   "checks": [
+    [
+     "Was bedeutet der Zettel?",
+     "Jemand sieht nach, ob der Aufzug in Ordnung ist. Wer das ist, steht nicht auf dem Zettel.",
+     "Der Aufzug tut nichts. Jemand tut etwas mit dem Aufzug.",
+     "Auf dem Zettel steht nicht, dass Sie das tun müssen."
+    ],
+    [
+     "Was bedeutet der Zettel?",
+     "Nächste Woche macht jemand die Garage wieder schön.",
+     "wird … renoviert: Sie ist noch nicht fertig. Es passiert erst nächste Woche.",
+     "Der Zettel sagt nicht, wer es macht, und er ist keine Bitte."
+    ]
+   ]
+  },
+  {
+   "title": "Regeln im Haus: Ruhe und Müll",
+   "text": "Die **Hausordnung** (die Regeln im Haus) hängt oft neben der Haustür. Diese Wörter helfen Ihnen:\n\n• **ist erlaubt**: Man darf es tun.\n• **ist verboten**: Man darf es nicht tun.\n• ein Verb am Ende, ohne Person: Fahrräder in den Keller **stellen**. Das ist eine Bitte an alle.\n\n**Ruhezeit** ist meistens von 22 bis 6 Uhr, in manchen Häusern bis 7 Uhr. An Sonntagen und Feiertagen soll es den ganzen Tag ruhig sein. Dann darf man keine laute Musik hören und keine lauten Maschinen benutzen. Ist ein Nachbar zu laut? Sprechen Sie zuerst freundlich mit ihm.\n\n**Den Müll** trennt man. In den meisten Städten gibt es verschiedene Mülltonnen: für Papier, für Reste vom Essen (Bio), für Verpackungen und für den Rest. Die Farben sind nicht überall gleich. Fragen Sie Ihre Nachbarn. Flaschen und Gläser wirft man meistens in große Container an der Straße.",
+   "head": [
+    "Regel",
+    "Bedeutung"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Von 10 Uhr abends bis 6 Uhr früh muss man leise sein.",
+     "Auf dem Balkon darf man kein Fleisch auf dem Feuer machen.",
+     "Diese Tiere dürfen hier wohnen.",
+     "Das Rad soll nicht vor der Tür stehen.",
+     "Papier, Bio und Glas kommen nicht zusammen in eine Mülltonne."
+    ]
+   ],
+   "examples": [
+    "Werfen Sie bitte nicht alles in eine Mülltonne.",
+    "Wenn es spät ist, muss man im Haus leise sein.",
+    "Ich habe eine Katze. Ist das ein Problem?",
+    "Den Müll bringen Sie bitte nach draußen, auf die andere Seite vom Haus."
+   ],
+   "checks": [
+    [
+     "Was bedeutet diese Regel?",
+     "ist verboten = man darf nicht.",
+     "nicht müssen heißt nur: Es ist nicht nötig.",
+     "Das ist das Gegenteil."
+    ],
+    [
+     "Von 22 bis 6 Uhr ist Ruhe. Was ist ein Problem?",
+     "Es ist nach 22 Uhr, und es ist laut.",
+     "Lesen ist leise. Das hört niemand.",
+     "Das ist am Vormittag. Da darf man laute Geräte benutzen."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Das ist wie Teil 4 von der Goethe-Prüfung Lesen: Leute suchen etwas, und Sie wählen die Anzeige. Für eine Person gibt es keine passende Anzeige.",
+   "checks": [
+    [
+     "Eine Familie mit einem Kind und einem Auto sucht eine Wohnung. Welche Anzeige passt?",
+     "Drei Zimmer, eine Garage und ein Kindergarten nebenan.",
+     "Es gibt keine Garage, und die Wohnung hat nur zwei Zimmer.",
+     "Sie hat nur zwei Zimmer, und es gibt keinen Platz für das Auto."
+    ],
+    [
+     "Herr Lang ist 80. Er hat einen Hund und kann keine Treppen steigen. Er braucht zwei Zimmer. Welche Anzeige passt?",
+     "Erdgeschoss, zwei Zimmer, „Hunde erlaubt“.",
+     "Dritter Stock ohne Aufzug: zu viele Treppen.",
+     "Sie hat nur ein Zimmer, und Haustiere sind verboten."
+    ],
+    [
+     "Luca kann im Monat zusammen 500 Euro zahlen. Er hat keine Möbel für die Küche. Welche Anzeige passt?",
+     "WM 480 € ist der ganze Preis, und EBK heißt: Die Küche ist schon da.",
+     "520 + 130 = 650 Euro. Das ist zu viel.",
+     "640 + 140 = 780 Euro. Das ist zu viel."
+    ],
+    [
+     "Zwei Freunde brauchen drei Zimmer im Zentrum. Welche Anzeige passt?",
+     "Keine Wohnung hat beides: drei Zimmer und das Zentrum.",
+     "Sie ist im Zentrum, aber sie hat nur zwei Zimmer.",
+     "Sie hat drei Zimmer, aber sie ist nicht in der Stadt."
+    ]
+   ]
+  },
+  {
+   "task": "Dieser Zettel hängt neben dem Aufzug. Solche Zettel von der Hausverwaltung gibt es auch in der DTZ-Prüfung. Lesen Sie ihn und antworten Sie auf die Fragen. (die Hausverwaltung = ein Büro, das sich um das Haus kümmert)",
+   "checks": [
+    [
+     "Was sollen die Mieter am Montag tun?",
+     "Der Techniker kommt zwischen 8 und 12 Uhr in jede Wohnung.",
+     "Der Techniker kontrolliert die Heizung. Die Mieter machen nur die Tür auf.",
+     "Das ist am Mittwoch, wenn man den Aufzug repariert."
+    ],
+    [
+     "Richtig oder falsch?",
+     "„Der Aufzug wird repariert. Bitte benutzen Sie die Treppe.“",
+     "An diesem Tag repariert jemand den Aufzug."
+    ],
+    [
+     "Richtig oder falsch?",
+     "Jemand renoviert die Garage. Darum sollen die Autos auf der Straße stehen.",
+     "Sehen Sie bei Freitag nach: „Bitte parken Sie an diesem Tag auf der Straße.“"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Bei suchen steht der Akkusativ, ohne für.",
+  "Menschen besucht man. Eine Wohnung sieht man sich an: besichtigen.",
+  "in + dem = im. Der Artikel darf nicht fehlen.",
+  "Das Verb bleibt auf Position 2.",
+  "Wo? Dativ: in der Nähe.",
+  "Es heißt der Termin, und vereinbaren braucht den Akkusativ: einen.",
+  "Sie kommen an einen neuen Ort: Wohin? + Akkusativ."
+ ],
+ "cloze": {
+  "task": "Amina schreibt einer Vermieterin. Wählen Sie für jede Lücke das richtige Wort.",
+  "why": [
+   "Im Internet liest man eine Anzeige.",
+   "noch frei = Niemand hat sie schon genommen.",
+   "zwei → Plural: die Personen.",
+   "Wo arbeitet sie? In einem Krankenhaus.",
+   "Nach einem Preis wie der Miete fragt man mit Wie hoch …?",
+   "eine Wohnung ansehen: besichtigen. vereinbaren passt zu Termin."
+  ]
+ },
+ "produce": {
+  "startsTask": "Sprechen Sie zuerst. Eine Vermieterin stellt Ihnen am Telefon diese Fragen. Antworten Sie so, wie es für Sie stimmt. Sehen Sie danach eine mögliche Antwort an.",
+  "startsText": [
+   "Mein Mann zieht auch ein, sonst niemand.",
+   "In einem Supermarkt helfe ich den Kunden und sitze an der Kasse.",
+   "Bei uns lebt kein Hund und keine Katze.",
+   "Der sechste Monat im Jahr passt uns am besten.",
+   "Am Wochenende, aber nicht so früh am Morgen."
+  ],
+  "task": "Sie haben eine Anzeige für eine Wohnung gelesen. Schreiben Sie an die Vermieterin, Frau Lang (30 bis 40 Wörter). In der Goethe-Prüfung, Schreiben Teil 2, müssen Sie auch so eine höfliche Nachricht mit Sie schreiben.",
+  "points": [
+   "Wer sind Sie?",
+   "Wie viele Personen sind Sie?",
+   "Was arbeiten Sie?",
+   "Wann können Sie die Wohnung sehen?"
+  ],
+  "check": [
+   "Ich habe zu allen vier Punkten etwas geschrieben.",
+   "Ich habe nur einfache Sätze geschrieben, mit dem Verb auf Position 2.",
+   "Ich habe Sie, Ihnen oder Ihre groß geschrieben.",
+   "Am Anfang steht Sehr geehrte Frau Lang, am Ende stehen Mit freundlichen Grüßen und mein Name."
+  ]
+ },
+ "words": [
+  [
+   "in eine neue Wohnung kommen und dort wohnen",
+   "Im Mai bekommen wir den Schlüssel, und dann wohnen wir dort."
+  ],
+  [
+   "der Tag, an dem man alle Sachen in eine neue Wohnung bringt",
+   "Freunde tragen mit uns die Möbel in die neue Wohnung."
+  ],
+  [
+   "eine Wohnung wieder schön und neu machen",
+   "Unser Bad bekommt gerade neue Farbe und einen neuen Boden."
+  ],
+  [
+   "der unterste Teil vom Haus, direkt an der Straße",
+   "Zum Arzt muss man hier keine Treppe steigen."
+  ],
+  [
+   "der Raum ganz unten im Haus, unter der Erde",
+   "Zum Waschen müssen wir ganz nach unten gehen."
+  ],
+  [
+   "ein Raum oder kleines Haus für das Auto",
+   "Das Auto steht nicht auf der Straße, es hat ein Dach."
+  ],
+  [
+   "ein Papier mit Regeln für zwei Seiten; beide unterschreiben es",
+   "Wir haben beide unterschrieben, und ein Jahr lang bleibt alles so."
+  ],
+  [
+   "schreiben, dass ein Vertrag zu Ende sein soll",
+   "Sie hat dem Vermieter einen Brief geschrieben, denn sie möchte ausziehen."
+  ],
+  [
+   "zusammen sagen, wann oder wie etwas sein soll",
+   "Wann haben Sie Zeit für mich? Ich möchte gern kommen."
+  ],
+  [
+   "ein Mann, der im Haus etwas baut oder repariert (eine Frau: die Handwerkerin)",
+   "Um acht kommt ein Mann mit Werkzeug und repariert die Tür."
+  ],
+  [
+   "ein Mann, der Maschinen und Geräte repariert (eine Frau: die Technikerin)",
+   "Ein Mann von der Firma arbeitet gerade am Aufzug."
+  ],
+  [
+   "genau ansehen, ob alles richtig ist",
+   "Sehen Sie bitte nach, ob alle Preise stimmen!"
+  ],
+  [
+   "jemanden nicht in Ruhe arbeiten oder schlafen lassen",
+   "Hast du kurz Zeit, oder musst du arbeiten?"
+  ],
+  [
+   "kein Lärm; auch: eine Pause ohne Arbeit",
+   "Der Tag war laut und lang. Jetzt möchte ich nichts hören."
+  ],
+  [
+   "in der Nähe = nicht weit weg",
+   "Ich brauche Tabletten. Kann ich sie hier irgendwo kaufen?"
+  ],
+  [
+   "im nächsten Haus oder in der nächsten Wohnung",
+   "Im Haus neben uns spielen jeden Tag viele kleine Kinder."
+  ],
+  [
+   "nicht in der Stadt, sondern ein bisschen weiter weg",
+   "Bis nach Bonn fahren sie eine Viertelstunde."
+  ],
+  [
+   "mit wenig Platz",
+   "Im Bad ist für zwei Personen kein Platz."
+  ],
+  [
+   "nicht alt, so wie man es heute macht",
+   "Die Küche sieht neu aus und hat alle Geräte von heute."
+  ],
+  [
+   "gut und nicht teuer",
+   "Dort isst man sehr gut und zahlt nicht viel."
+  ],
+  [
+   "die Miete nur für die Wohnung, ohne Wasser, Müll und Heizung",
+   "450 Euro zahle ich für die Wohnung, und Wasser und Müll kommen noch dazu."
+  ],
+  [
+   "die Miete mit Geld für Wasser, Müll und meistens Heizung",
+   "Wie viel muss ich im Monat für alles zusammen zahlen?"
+  ],
+  [
+   "Geld, das der Vermieter behält, bis man auszieht",
+   "Sie zahlen das Geld am Anfang, und nach dem Auszug gehört es wieder Ihnen."
+  ],
+  [
+   "ein Papier mit den Regeln für die Wohnung; Mieter und Vermieter unterschreiben es",
+   "Jetzt steht auch unser Name unter dem Papier für die Wohnung."
+  ],
+  [
+   "eine Person, die für eine Wohnung jeden Monat Geld zahlt (eine Frau: die Mieterin)",
+   "Der Mann, der im ersten Stock wohnt, ist sehr nett."
+  ],
+  [
+   "ein Termin, bei dem man sich eine Wohnung ansieht",
+   "Am Samstag um elf können Sie sich die Wohnung ansehen."
+  ],
+  [
+   "ein Mann, der im Haus kleine Sachen repariert und kontrolliert (eine Frau: die Hausmeisterin)",
+   "Die Tür zum Keller ist zu? Fragen Sie den Mann, der hier alles repariert."
+  ],
+  [
+   "die Regeln für alle, die im Haus wohnen",
+   "Was hier erlaubt und verboten ist, steht auf dem Papier neben der Haustür."
+  ],
+  [
+   "Damit funktionieren Lampen, Computer und Kühlschränke.",
+   "Für Licht und Geräte bezahlen wir jeden Monat viel."
+  ],
+  [
+   "Damit kann man kochen und heizen; es ist wie Luft, aber es brennt.",
+   "Auf unserem Herd kocht man mit einer kleinen Flamme."
+  ],
+  [
+   "nicht zusammen lassen",
+   "Papier kommt hier hinein, Glas dort hinein."
+  ],
+  [
+   "ein großer Behälter für Müll, meistens vor oder hinter dem Haus",
+   "Es passt keine Tüte mehr hinein."
+  ],
+  [
+   "etwas, was kaputt ist, zum Beispiel nach einem Unfall",
+   "Das Fenster ist kaputt, und ich habe ein Foto davon gemacht."
+  ],
+  [
+   "richtig arbeiten, nicht kaputt sein (bei Maschinen oder Plänen)",
+   "Der Herd ist nicht mehr kaputt, wir können wieder kochen."
+  ]
+ ],
+ "practice": [
+  [
+   "Verbinden Sie die kurze Form und das Wort.",
+   "EBK ist die Küche, EG ist das Stockwerk an der Straße. Bei den anderen drei geht es um Geld."
+  ],
+  [
+   "Wie hoch ist die Kaltmiete? Hören Sie und wählen Sie.",
+   "fünfhundertsechzig = 560. Die 140 Euro sind die Nebenkosten."
+  ],
+  [
+   "Wie groß ist die Wohnung? Hören Sie und wählen Sie.",
+   "fünfundsechzig: Man sagt zuerst die 5, dann die 60."
+  ],
+  [
+   "In einer Anzeige steht „ab 1.7.“ Was bedeutet das?",
+   "ab = von diesem Tag an: vom 1. Juli an."
+  ],
+  [
+   "Wasser, Müll, Treppe putzen: Schreiben Sie das Wort.",
+   "Kaltmiete + Nebenkosten = Warmmiete."
+  ],
+  [
+   "Hören Sie und schreiben Sie das fehlende Wort.",
+   "Der Handwerker repariert Sachen im Haus."
+  ],
+  [
+   "Bringen Sie die Wörter in die richtige Reihenfolge. Ihre Familie möchte umziehen. Fangen Sie mit wir an.",
+   "suchen + Akkusativ. Nach mit: Zimmern, mit -n."
+  ],
+  [
+   "Bringen Sie die Wörter von der Frage in die richtige Reihenfolge. Sie rufen an und möchten jemanden treffen.",
+   "Das Verb können kommt zuerst, vereinbaren steht am Ende."
+  ],
+  [
+   "Welcher Satz ist richtig?",
+   "Wo? in der Nähe, dann von + dem = vom."
+  ],
+  [
+   "Schreiben Sie die kurze Form.",
+   "in + dem = im."
+  ],
+  [
+   "In Ihrer Wohnung geht etwas nicht. Welcher Satz ist richtig?",
+   "Das Verb steht auf Position 2, nicht steht am Ende."
+  ],
+  [
+   "Der Vermieter behält dieses Geld, solange Sie dort wohnen. Schreiben Sie das Wort.",
+   "die Kaution: höchstens drei Kaltmieten."
+  ],
+  [
+   "Auf einem Zettel steht: „Am Montag werden die Fenster geputzt.“ Was bedeutet das?",
+   "Der Satz sagt, was passiert. Er sagt nicht, wer es macht."
+  ],
+  [
+   "Auf einem Zettel steht: „Der Keller wird im Juni renoviert.“ Was bedeutet das?",
+   "wird … renoviert: Jemand macht das im Juni."
+  ],
+  [
+   "Eine Regel heißt: „Grillen ist nur im Garten erlaubt.“ Was bedeutet das?",
+   "nur im Garten: An allen anderen Orten ist es verboten."
+  ],
+  [
+   "Sagen Sie es wie in einer Hausordnung.",
+   "man darf nicht = ist verboten."
+  ],
+  [
+   "Sagen Sie es mit funktionieren.",
+   "er funktioniert, und nicht steht am Ende."
+  ],
+  [
+   "Schreiben Sie das Verb in der richtigen Form.",
+   "einziehen hat zwei Teile: ein steht am Ende."
+  ],
+  [
+   "Die Nachbarn schlafen und brauchen Ruhe. Schreiben Sie das Verb.",
+   "jemanden stören = jemanden nicht in Ruhe arbeiten oder schlafen lassen."
+  ],
+  [
+   "Wann ist die Besichtigung? Hören Sie die Nachricht und wählen Sie.",
+   "Nicht am Mittwoch. 17 Uhr 30 = halb sechs."
+  ],
+  [
+   "Schreiben Sie das Verb in der richtigen Form.",
+   "man hat die gleiche Form wie er: man trennt."
+  ],
+  [
+   "Bringen Sie die Wörter in die richtige Reihenfolge. Unten im Haus ist es dunkel. Fangen Sie mit im Keller an.",
+   "Der Ort steht auf Position 1, dann kommt gibt es."
+  ],
+  [
+   "Auf diesem Papier stehen alle Regeln für die Wohnung und die Miete. Schreiben Sie das Wort.",
+   "der Mietvertrag: Lesen Sie ihn, bevor Sie unterschreiben."
+  ],
+  [
+   "Welcher Satz ist richtig?",
+   "Neuer Ort: stellen + Akkusativ."
+  ],
+  [
+   "Schreiben Sie das Wort in der richtigen Form.",
+   "gefallen + Dativ: uns."
+  ],
+  [
+   "Wem gehört der Schlüssel? Schreiben Sie das fehlende Wort.",
+   "von + Dativ sagt, wem etwas gehört."
+  ],
+  [
+   "Benutzen Sie das kurze Wort für das Foto.",
+   "Die Sache (es) steht vor der Person."
+  ],
+  [
+   "Schreiben Sie die richtige Form.",
+   "umziehen: von A nach B: sind."
+  ],
+  [
+   "Sprechen Sie: Sie rufen einen Vermieter an. Grüßen Sie höflich. Fragen Sie dann, ob Sie die Wohnung noch bekommen können. Benutzen Sie frei. Fangen Sie an mit: Guten Tag, …",
+   ""
+  ],
+  [
+   "Sprechen Sie: Seit gestern können Sie nur kalt duschen. Rufen Sie den Hausmeister an. Benutzen Sie kommen und warmes Wasser. Fangen Sie an mit: Seit …",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,635 @@
+{
+ "title": "幼儿园、学校、家长会 — Kita, Schule, Elternabend",
+ "intro": "在德国有孩子的话，你会收到幼儿园或学校的来信，会去开家长会，孩子生病时要写请假消息。即使你没有孩子，也会从同事和邻居那里听到这些事，考试里也会考到。这一课的语法是关于一群人或一组东西的：**jeder, alle, viele, einige, manche, beide**。你还会学到怎么说一件事多久发生一次。",
+ "goals": [
+  "谈论一组人或东西：**jedes Kind, alle Kinder, einige Eltern**",
+  "说出频率：**jeden Montag, alle zwei Wochen, einmal pro Woche**",
+  "给孩子在幼儿园报名，并在那里提问",
+  "孩子生病时给学校写消息",
+  "和老师谈自己的孩子"
+ ],
+ "dialogue": {
+  "scene": "Iryna 在参加家长会。会后她和女儿 Sofia 的班主任 Lindner 女士谈话。先听一遍并回答问题，然后阅读课文，找出表示 **多少** 或 **多久一次** 的词。",
+  "lines": [
+   "晚上好！您是 Sofia 的妈妈吗？",
+   "是的，我是 Iryna Koval。我女儿上课表现怎么样？",
+   "很好！她喜欢算术，还帮助所有的孩子。只是在阅读方面还需要一点帮助。",
+   "我们在家里可以做什么？",
+   "您每天晚上给她朗读 10 分钟，用乌克兰语读也行。",
+   "我们很乐意。学校里也有辅导吗？",
+   "有，每周一次，每周二放学后。班上有几个孩子已经在参加了。",
+   "那 Sofia 也来。需要给她报名吗？",
+   "不用，您直接把她的名字写到这张单子上就行。",
+   "好的。孩子们什么时候去动物园？",
+   "5 月 12 日。所有家长明天都会收到一封信。"
+  ],
+  "checks": [
+   [
+    "Sofia 在哪方面还需要帮助？",
+    "„Nur beim Lesen braucht sie noch etwas Hilfe.“",
+    "Sofia 喜欢算术：„Sie rechnet gern.“",
+    "没有人提到画画。"
+   ],
+   [
+    "学校的辅导多久一次？",
+    "„… einmal pro Woche, jeden Dienstag nach dem Unterricht.“",
+    "只在周二。在家朗读是每天晚上。",
+    "每周二就是每周一次。"
+   ],
+   [
+    "Sofia 怎样参加辅导？",
+    "„Tragen Sie sie einfach in diese Liste ein.“",
+    "家长收到的信是关于动物园的。",
+    "没有人说她要打电话。"
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "jedes Kind, alle Kinder",
+   "text": "说一整群人或东西有两种方式。\n\n**jeder, jede, jedes** 一个一个地看。名词用 **单数**，动词也用单数：Jed**es** Kind **hat** eine Tasche. 词尾表示冠词：d**er** Tag → jed**er** Tag，di**e** Klasse → jed**e** Klasse，da**s** Kind → jed**es** Kind。\n\n**alle** 把整群看成一个整体。名词用 **复数**，动词也用复数：All**e** Kinder **haben** eine Tasche.\n\n这两个词占冠词的位置，所以前面不再加 der, die, das。\n\n它们也可以单独使用：**Jeder** bringt etwas mit. **Alle** sind da. 友好的邀请里常听到 **alle zusammen**：Wir essen alle zusammen.",
+   "head": [
+    "一个东西",
+    "每一个",
+    "整个群体"
+   ],
+   "examples": [
+    "每个孩子得到一本书。",
+    "所有的孩子都得到一本书。",
+    "每所学校都有一个办公室。",
+    "热忱邀请所有家长参加。"
+   ],
+   "checks": [
+    [
+     "哪个词合适？",
+     "一个孩子：das Kind → jedes Kind。",
+     "alle 需要复数：alle Kinder。",
+     "jeder 用于 der 类名词。"
+    ],
+    [
+     "哪个形式合适？",
+     "alle Lehrer 是复数：haben。",
+     "hat 和 jeder Lehrer 搭配。",
+     "habt 和 ihr 搭配。"
+    ]
+   ]
+  },
+  {
+   "title": "mit jedem Kind, mit allen Kindern",
+   "text": "jeder 和 alle 的词尾和 **dieser** 一样。你从 der, die, das 那里已经认识了：de**n** → jede**n**，de**m** → jede**m**，de**r**（第三格）→ jede**r**。\n\n• 第一格 (Nominativ，wer?)：**Jeder** Schüler hat einen Stundenplan.\n• 第四格 (Akkusativ，wen? was?)：Sie kennt **jeden** Schüler.\n• 第三格 (Dativ，wem?)：Sie hilft **jedem** Schüler.\n\n复数第三格是 **allen**，名词要加 -n，除非它已经以 -n 或 -s 结尾：mit alle**n** Kinder**n**。\n\n想一想你认识的动词和介词。helfen, danken, mit, von, bei 要用第三格。für, ohne, kennen, sehen 要用第四格。",
+   "head": [
+    "问题",
+    "der 类",
+    "die 类",
+    "das 类",
+    "复数"
+   ],
+   "examples": [
+    "女老师认识每一位父亲。",
+    "教练帮助每一个男孩。（der Trainer = 教练）",
+    "每个班大约有 24 个孩子。",
+    "我们和所有家长都谈过了。"
+   ],
+   "checks": [
+    [
+     "哪个词合适？",
+     "mit + 复数第三格：allen Kindern。",
+     "mit 后面要用第三格。",
+     "jedem 需要单数：mit jedem Kind。"
+    ],
+    [
+     "哪个词合适？",
+     "für + 第四格：der Schüler → jeden Schüler。",
+     "jeder 是作主语的形式。",
+     "jedem 是第三格，例如用在 mit 后面。"
+    ]
+   ]
+  },
+  {
+   "title": "viele, einige, manche, wenige, beide, ein paar",
+   "text": "这些词也表示数量多少。它们和 **复数** 名词、复数动词连用。\n\n• **viele** = 很多，**wenige** = 很少\n• **einige** 和 **ein paar** = 两个以上，但不多\n• **manche** = 有些，但不是全部。常常别的人不一样：Manche Kinder essen kein Fleisch.\n• **beide** = 两个一起：Beide Eltern arbeiten. 放在冠词后面：die beiden Kinder, meine beiden Söhne。\n\n在第三格里它们像 alle 一样加 -n：mit viele**n** Kindern，mit beide**n** Eltern。只有 **ein paar** 从不变化：mit ein paar Kindern。\n\n注意字母：**ein paar** Schuhe（小写 p）= 几只鞋。**ein Paar** Schuhe（大写 P）= 一双鞋，两只配成对。",
+   "head": [
+    "词",
+    "例句"
+   ],
+   "tableCells": [
+    [
+     "（所有）",
+     "（很多）",
+     "（一些，几个）",
+     "（有些，不是全部）",
+     "（很少）",
+     "（两个都）"
+    ],
+    null
+   ],
+   "examples": [
+    "一些家长在学校庆祝活动上帮忙。",
+    "有些学生更喜欢一个人学习。",
+    "我还有几个问题。",
+    "我的两个女儿都上幼儿园。"
+   ],
+   "checks": [
+    [
+     "哪个词合适？",
+     "两只配对的鞋：大写的 ein Paar。",
+     "小写 p 的 ein paar 意思是“几个”。",
+     "ein 后面需要单数：ein Paar。"
+    ],
+    [
+     "听一听。这句话是什么意思？",
+     "wenige = 不多。",
+     "那样应该是 fast alle 或 sehr viele。",
+     "wenige 表示还是来了一些人。"
+    ]
+   ]
+  },
+  {
+   "title": "alle neuen Kinder, viele neue Kinder",
+   "text": "如果这个词和名词之间有一个形容词，会怎样？复数第一格和第四格分成两组。\n\n**第 1 组：-en。** 在 **alle** 和 **beide** 后面，形容词词尾和在 die 后面一样：die neu**en** Kinder → alle neu**en** Kinder，beide klein**en** Kinder。keine 和 meine 后面的 -en 你也见过。\n\n**第 2 组：-e。** 在 **viele, einige, wenige** 和 **ein paar** 后面，词尾和在数字后面一样：zwei neu**e** Kinder → viele neu**e** Kinder，einige neu**e** Kinder。\n\n拿不准时，在脑子里换一下：这里能放 die，还是能放数字？\n\n**manche** 后面两种词尾都会见到，不用担心。第三格里形容词总是加 -en：mit alle**n** neu**en** Kindern，mit viele**n** neu**en** Kindern。",
+   "note": "汉语的形容词没有词尾，“所有新孩子”和“很多新孩子”里的“新”一模一样。德语要看前面的词：alle neuen，viele neue。",
+   "head": [
+    "像……一样",
+    "例子"
+   ],
+   "examples": [
+    "所有新学生在大厅集合。",
+    "两个大房间都有人用。",
+    "很多年轻父母在找临时保姆。",
+    "我们认识了几个很友好的人。"
+   ],
+   "checks": [
+    [
+     "哪个形式合适？",
+     "alle 和 die 一样：die großen Fenster, alle großen Fenster。",
+     "große 用在 viele 或数字后面。",
+     "alle 后面不能用 großer。"
+    ],
+    [
+     "哪个形式合适？",
+     "einige 和数字一样：zwei junge Erzieherinnen, einige junge Erzieherinnen。",
+     "jungen 用在 alle 或 die 后面。",
+     "这里 einige 后面不能用 junger。"
+    ]
+   ]
+  },
+  {
+   "title": "多久一次？jeden Montag, alle zwei Wochen",
+   "text": "说一件事多久发生一次时，用 **不带介词** 的时间词。它用第四格：jed**en** Tag，jed**en** Montag，jed**e** Woche，jed**es** Jahr。\n\n间隔更长时用 **alle + 数字 + 复数**：**alle zwei Wochen** = 每两周（一周有，一周没有）。**alle drei Monate** = 每年四次。这里不能用 jede，因为名词是复数。\n\n说次数时用 **pro**：einmal **pro** Tag，zweimal **pro** Woche。也可以说 zweimal in der Woche。\n\n还有一些小词：**immer** – **meistens** – **oft** – **manchmal** – **nie**。meistens 的意思是：几乎每次。\n\n时间词放在开头时，后面紧跟动词：**Jeden Montag geht** sie schwimmen.",
+   "head": [
+    "多久一次",
+    "例句"
+   ],
+   "examples": [
+    "这个班每年旅行一次。",
+    "宝宝每四小时要喝一次奶。",
+    "她每周五拿到零花钱。"
+   ],
+   "checks": [
+    [
+     "看这些日期。家长咖啡会多久一次？",
+     "从 5 月 4 日到 18 日是两周，到 6 月 1 日又是两周。",
+     "5 月 11 日和 25 日没有安排。",
+     "那样的话同一周里应该有两个日期。"
+    ],
+    [
+     "哪个词合适？",
+     "四天是四点，一天是两点：几乎每次，meistens。",
+     "星期五不一样，所以说 immer 不对。",
+     "有四天他是四点接。"
+    ]
+   ]
+  },
+  {
+   "title": "幼儿园的名额",
+   "text": "**die Kita** 是给上学前的孩子的。很多家长和孩子需要名额，所以要早点报名，常常要提前好几个月。很多城市在网上报名。从一岁生日起，孩子有权在幼儿园或日托保姆那里得到一个名额，但不一定是你想要的那家幼儿园。\n\n头几周是 **die Eingewöhnung**（适应期）：妈妈、爸爸或另一个人陪着孩子。开始时孩子只在那里待一个小时，之后没有父母陪伴的时间越来越长。要和雇主商量好这段时间。\n\n在那里工作的人是 **die Erzieherin** 和 **der Erzieher**（幼师）。他们通常想知道：孩子吃什么，睡觉怎么样，有没有过敏，谁可以来接。\n\n常带的东西是 **Hausschuhe**（室内鞋）、备用衣服和雨衣。所有东西上都写上孩子的名字。",
+   "head": [
+    "家长问",
+    "幼儿园回答"
+   ],
+   "examples": [
+    "我想给女儿报名 8 月入园。",
+    "我的姐姐也可以接他。",
+    "我儿子对坚果过敏。"
+   ],
+   "checks": [
+    [
+     "老师说：„Morgen beginnt die Eingewöhnung.“ 会发生什么？",
+     "头几周妈妈或爸爸陪着孩子。（der Elternteil = 父母中的一方）",
+     "正相反：开始时只待很短时间，而且不是独自一人。",
+     "适应期是在幼儿园，在上学之前。"
+    ],
+    [
+     "你在给幼儿园打电话。哪个句子正确？",
+     "anmelden + 第四格：meinen Sohn。",
+     "meinem Sohn 是第三格。",
+     "mein Sohn 是作主语的形式。"
+    ]
+   ]
+  },
+  {
+   "title": "学校：你应该知道什么，孩子生病时怎么写",
+   "text": "在德国实行 **Schulpflicht**（义务教育）：每个孩子都必须上学，通常从大约 6 岁开始。大多数联邦州的 **Grundschule**（小学）是四年，柏林和勃兰登堡是六年。之后有不同类型的学校。各州不完全一样，所以向班主任问一问你所在城市有哪些。\n\n**Stundenplan**（课程表）写着一周的科目。一个 **Schuljahr**（学年）通常发两次成绩单 (das Zeugnis)。头几年的成绩单常常只有文字评语，没有分数。\n\n孩子生病时，学校必须 **当天早上、上课前** 就知道。给 das Sekretariat（学校办公室）打电话，或者写一条简短的消息。在学校假期以外度假需要得到学校批准。\n\n消息分五部分，如表格所示：称呼、谁、怎么了和为什么、多久、结尾。邮件的主题行可以写：**Entschuldigung für Sofia Koval, Klasse 1b**。",
+   "head": [
+    "部分",
+    "例句"
+   ],
+   "tableCells": [
+    [
+     "（称呼）",
+     "（谁）",
+     "（怎么了，为什么）",
+     "（多久）",
+     "（结尾）"
+    ],
+    null
+   ],
+   "examples": [
+    "请问您能把作业发给我们吗？",
+    "我儿子明天约了牙医，10 点才来。",
+    "新学年在 8 月或 9 月开始。"
+   ],
+   "checks": [
+    [
+     "你女儿病了。什么时候通知学校？",
+     "学校必须当天早上就知道孩子不来。",
+     "那样学校就不知道孩子在哪里。",
+     "这样太晚了。"
+    ],
+    [
+     "你可以给老师写哪一句？",
+     "kann + 不定式 kommen，weil 后面动词放在最后。",
+     "haben 和 er 不搭配。weil 后面句末要用 hat。",
+     "kann 后面需要不定式：kommen。"
+    ]
+   ]
+  },
+  {
+   "title": "家长会、和老师谈话、一封信",
+   "text": "**Der Elternabend**（家长会）是给全班家长开的。通常一个学年一到两次。老师介绍计划、郊游和日期，家长可以问一般性的问题。\n\n关于自己孩子的问题，最好预约老师的 **Sprechstunde**（接待时间）。准备两三个问题，例如表格里的。如果有听不懂的地方，就说出来：Könnten Sie das bitte noch einmal erklären? 你也可以带一个帮你翻译的人。\n\n学校的信下面常常有 **einen Abschnitt**（回执）。把它剪下来，在一个回答上打叉，签名，让孩子带回去。每封信里都要找三样东西：**日期**、**钱**，以及 **要交回什么、最晚什么时候**。\n\n听一听长词。第一部分重读：**EL**ternabend, **STUN**denplan, **TA**schengeld。",
+   "head": [
+    "家长问",
+    "老师回答"
+   ],
+   "examples": [
+    "我女儿在班上有朋友吗？",
+    "好的，我的孩子可以一起去。",
+    "请最晚周五交回回执。"
+   ],
+   "checks": [
+    [
+     "听老师说话。男孩应该练什么？",
+     "„Aber er sollte zu Hause mehr lesen.“",
+     "他画画已经很好了。",
+     "他算术已经很好了。"
+    ],
+    [
+     "你只想谈你儿子的情况，不想有其他家长在场。你怎么问？",
+     "在接待时间里，老师只接待你一个人。",
+     "家长会上所有家长都在。",
+     "那张单子和谈你儿子的事无关。"
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "读学校的来信。找出日期、钱和家长要做的事。",
+   "checks": [
+    [
+     "家长最晚什么时候要交钱？",
+     "„… das Geld und den Abschnitt bis Freitag, 7. Mai“。",
+     "5 月 12 日是郊游的日子。",
+     "信里给出了确切的日期。"
+    ],
+    [
+     "对还是错？",
+     "„… aber kein Taschengeld.“",
+     "看看要带的东西清单：不带零花钱。"
+    ],
+    [
+     "Oleh 想和班级一起去。他要做什么？",
+     "„… tragen Sie sich bitte in die Liste … ein.“",
+     "信里没有提到打电话。",
+     "回执只是关于孩子的。"
+    ]
+   ]
+  },
+  {
+   "task": "Iryna 给一位朋友写信。歌德阅读考试第 3 部分也会给你一封信或邮件和几个问题。选择正确答案。",
+   "checks": [
+    [
+     "Sofia 为什么一开始很难？",
+     "„… weil sie noch wenig Deutsch konnte.“",
+     "Iryna 写道两位女老师都很友好。",
+     "Iryna 问幼儿园是因为 Elif 的孩子。"
+    ],
+    [
+     "Sofia 最喜欢什么？",
+     "„Am liebsten mag sie Kunst.“",
+     "阅读方面她在接受辅导。",
+     "文中只说那里所有孩子一起吃饭。"
+    ],
+    [
+     "通常谁来接 Sofia？",
+     "„Meistens holt Oleh sie um vier Uhr ab.“",
+     "Iryna 工作到 5 点。",
+     "文中没有这样说。"
+    ]
+   ]
+  },
+  {
+   "task": "这张通知贴在一家幼儿园门口。对还是错？",
+   "checks": [
+    [
+     "对还是错？",
+     "星期五幼儿园 15 Uhr 关门。",
+     "16.30 是周一到周四的时间。"
+    ],
+    [
+     "对还是错？",
+     "„Schreiben Sie bitte den Namen in alle Sachen!“",
+     "看关于名字的那一句：所有东西都要写。"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "alle 和复数连用。一个孩子用 jedes。",
+  "jede 只和单数名词连用。",
+  "mit + 复数第三格：allen。",
+  "在数字加复数前面说 alle。",
+  "不带介词的时间用第四格。",
+  "viele 和数字一样：zwei neue, viele neue。",
+  "beide 指两个人，所以动词用复数。"
+ ],
+ "cloze": {
+  "task": "Iryna 给班主任写信。为每个空选择正确的词。",
+  "why": [
+   "zu + die Schule：zur Schule。",
+   "发烧是原因，动词在最后：weil。",
+   "看 neuen：只有 alle 后面接 -en。否则应该是 viele neue, einige neue。",
+   "schicken：收到东西的人用第三格，uns。",
+   "妈妈和爸爸两个人一起：beide Eltern。",
+   "不带介词的时间：第四格，jeden Mittwoch。"
+  ]
+ },
+ "produce": {
+  "startsTask": "先开口说。完成关于你、你的家人或你的国家的句子。最后一句向老师提问。然后看参考说法。",
+  "startsText": [
+   "每天早上我送儿子去幼儿园。",
+   "我每周一次在图书馆学习。",
+   "在我的国家，所有孩子 6 岁开始上学。",
+   "小时候我大多是走路去上学的。",
+   "我女儿在学校能得到辅导吗？"
+  ],
+  "task": "你的孩子病了。给班主任 Lindner 女士写一条消息（25 到 40 个词）。如果你没有孩子，就替朋友的孩子写。",
+  "points": [
+   "是哪个孩子，怎么了？",
+   "孩子要在家待多久？",
+   "提一个请求，例如要作业。"
+  ],
+  "check": [
+   "三个要点我都写到了。",
+   "我用了 Sie，称呼和结尾都是正式的。",
+   "消息里有孩子的名字和班级。",
+   "weil 后面动词放在最后。"
+  ]
+ },
+ "words": [
+  [
+   "幼儿园，日托（die Kindertagesstätte 的缩写）",
+   "幼儿园就在拐角处。"
+  ],
+  [
+   "幼师（男性：der Erzieher）",
+   "老师和孩子们一起唱歌。"
+  ],
+  [
+   "适应期",
+   "适应期持续三个星期。"
+  ],
+  [
+   "照管，托管（例如放学后）",
+   "托管费每个月 60 欧元。"
+  ],
+  [
+   "室内鞋，拖鞋（单只：der Hausschuh）",
+   "你的拖鞋在床底下。"
+  ],
+  [
+   "玩具",
+   "到处都是玩具！"
+  ],
+  [
+   "游乐场",
+   "游乐场在公园里。"
+  ],
+  [
+   "临时保姆（女性：die Babysitterin）",
+   "临时保姆今晚来。"
+  ],
+  [
+   "（给某人）朗读",
+   "爸爸在朗读一个故事。"
+  ],
+  [
+   "做手工（例如用纸）",
+   "我们在给奶奶做礼物。"
+  ],
+  [
+   "画画（用笔）",
+   "你会画马吗？"
+  ],
+  [
+   "剪刀（德语里是一样东西，用单数）",
+   "小心剪刀！"
+  ],
+  [
+   "义务教育：每个孩子都必须上学",
+   "德国实行义务教育。"
+  ],
+  [
+   "学年",
+   "学年快结束了。"
+  ],
+  [
+   "班主任（男性：der Klassenlehrer）",
+   "我们的班主任叫 Lindner 女士。"
+  ],
+  [
+   "课程表",
+   "课程表贴在冰箱上。"
+  ],
+  [
+   "（学校）办公室",
+   "办公室 7 点半开门。"
+  ],
+  [
+   "家长会",
+   "家长会开两个小时。"
+  ],
+  [
+   "回执；也指文章的一段",
+   "请在回执上签字。"
+  ],
+  [
+   "零花钱",
+   "我儿子有 5 欧元零花钱。"
+  ],
+  [
+   "（挨家挨户）投送（报纸、信件）",
+   "Tim 周末送报纸。"
+  ],
+  [
+   "把自己的名字写到名单上（给别人报名：Ich trage Sofia ein.）",
+   "你已经报上名了吗？"
+  ],
+  [
+   "一些，几个",
+   "还有几个空位。"
+  ],
+  [
+   "有些（不是全部）",
+   "有些人喜欢早起。"
+  ],
+  [
+   "每两周",
+   "我们每两周擦一次窗户。"
+  ],
+  [
+   "大多，通常",
+   "我通常骑自行车去。"
+  ]
+ ],
+ "practice": [
+  [
+   "听一听。幼儿园周四开到几点？",
+   "an allen anderen Tagen：除周五以外的所有日子都是 16.30。"
+  ],
+  [
+   "哪个句子正确？",
+   "jede + 单数名词 + 单数动词。"
+  ],
+  [
+   "用正确的形式填空。",
+   "der Schüler 是主语：jeder Schüler。"
+  ],
+  [
+   "用正确的形式填空。指每一个学生。",
+   "kennen + 第四格：der Schüler → jeden Schüler。"
+  ],
+  [
+   "用正确的形式填空。",
+   "helfen + 第三格：das Kind → jedem Kind。"
+  ],
+  [
+   "用正确的形式填空。",
+   "mit + 复数第三格：allen Lehrern。"
+  ],
+  [
+   "把意思相同的说法连起来。",
+   "pro 表示几次，alle + 数字表示间隔多久。"
+  ],
+  [
+   "哪个句子正确？",
+   "beide + 复数名词 + 复数动词。"
+  ],
+  [
+   "听一听，写出缺少的词。",
+   "manche = 有些，但不是全部。"
+  ],
+  [
+   "给形容词加上正确的词尾。",
+   "alle 和 die 一样：die neuen, alle neuen。"
+  ],
+  [
+   "给形容词加上正确的词尾。",
+   "viele 和数字一样：zwei kleine, viele kleine。"
+  ],
+  [
+   "哪个句子正确？",
+   "einige 和数字一样：zwei wichtige Fragen。"
+  ],
+  [
+   "用正确的形式填空。",
+   "不带介词的时间用第四格：jeden Dienstag。"
+  ],
+  [
+   "连词成句。用„Der“开头：德语课每两周上一次。",
+   "findet 在第 2 位，statt 在最后。"
+  ],
+  [
+   "用„dreimal“来说。",
+   "一周三天：dreimal pro Woche。dreimal in der Woche 也对。"
+  ],
+  [
+   "一位妈妈接到这个电话。她应该做什么？",
+   "男孩想回家，希望她快点来。"
+  ],
+  [
+   "你想剪纸。写出需要的东西。",
+   "用 die Schere 剪纸。"
+  ],
+  [
+   "写出动词缺少的部分。",
+   "eintragen 由两部分组成：ein 放在句末。"
+  ],
+  [
+   "写出讲昨天晚上的句子。",
+   "vorlesen – hat vorgelesen：ge 插在中间。"
+  ],
+  [
+   "你同意儿子参加郊游。哪个句子正确？",
+   "darf 是情态动词：后面用不带 zu 的不定式。"
+  ],
+  [
+   "连词成句。用„Mein Sohn“开头：我儿子这周不可以去游泳。",
+   "darf 在第 2 位，schwimmen gehen 在最后。时间放在 nicht 前面。"
+  ],
+  [
+   "听留言。家长会是什么时候？",
+   "sondern 后面的日子才对：Donnerstag。19 Uhr 30 是晚上。"
+  ],
+  [
+   "哪个句子正确？",
+   "einige Eltern 是主语，复数：einige … sind。"
+  ],
+  [
+   "合成一句。",
+   "sie → die，spricht 放到最后。"
+  ],
+  [
+   "填 der、den、die 或 das。",
+   "主语是 wir，der Babysitter 是宾语：den。"
+  ],
+  [
+   "给动词加上 zu。",
+   "um … zu + 不定式，放在最后。"
+  ],
+  [
+   "用正确的形式填空。",
+   "代替没有说出的复数名词：welche。"
+  ],
+  [
+   "连词成句。这是一个礼貌的问句：请问您能把课程表发给我吗？",
+   "Könnten 在开头，schicken 在最后，mir 放在东西前面。"
+  ],
+  [
+   "连词成句。用„Wenn“开头：我孩子生病时，我待在家里。",
+   "wenn 后面动词 ist 放在最后。然后 bleibe 紧跟在逗号后面。"
+  ],
+  [
+   "用动词的过去形式填空。",
+   "Angst haben → ich hatte Angst。"
+  ],
+  [
+   "请说：我儿子病了，今天待在家里。",
+   ""
+  ],
+  [
+   "请说：我需要给孩子报名参加郊游吗？",
+   ""
+  ]
+ ]
+}

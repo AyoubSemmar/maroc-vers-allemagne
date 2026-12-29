@@ -57,3 +57,13 @@ Give the German term in brackets the first time a lesson uses it: कर्म �
 10. A `why` that only says "स्थान 1 पर है" without the word: name it: „In der Küche“ स्थान 1 पर है.
 
 ## New in A2 (append only, one line per term)
+| case (der Fall), present tense | कारक, वर्तमान काल (Präsens) | |
+| Perfekt, participle (Partizip) | Perfekt (German word stays), कृदंत (Partizip) | पास्ट पार्टिसिपल |
+| main clause, subordinate clause | मुख्य उपवाक्य, आश्रित उपवाक्य | |
+| regular, irregular verb; vowel | नियमित, अनियमित क्रिया; स्वर | |
+| Präteritum (simple past) | Präteritum (सादा भूतकाल) | |
+| school subject, school mark | विषय, अंक / ग्रेड | |
+| preposition (Präposition) | पूर्वसर्ग (Präposition) | |
+| Wechselpräposition | दो कारकों वाला पूर्वसर्ग | |
+| reflexive verb | निजवाचक क्रिया (reflexives Verb) | |
+| indirect question | अप्रत्यक्ष सवाल (indirekte Frage) | |
