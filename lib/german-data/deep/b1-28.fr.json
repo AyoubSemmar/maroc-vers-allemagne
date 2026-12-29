@@ -1,0 +1,731 @@
+{
+ "title": "Le courrier de l'administration : décision, délai, opposition — Post vom Amt: Bescheid, Frist, Widerspruch",
+ "intro": "Une lettre d'une administration paraît souvent difficile : des mots longs, des phrases au passif, un délai quelque part au milieu. Mais la plupart de ces lettres ne disent que quatre choses : qui écrit, ce qu'on attend de vous, pour quand, et ce qui se passe si vous ne répondez pas. Dans cette leçon, vous apprenez à trouver vite ces quatre choses, à répondre par écrit et à poser des questions au guichet jusqu'à ce que vous ayez vraiment compris. La leçon enseigne la langue. Ce n'est pas un conseil juridique.",
+ "goals": [
+  "trouver l'expéditeur, la tâche, le délai et la conséquence dans une lettre officielle",
+  "transformer des phrases de l'administration comme **Die Unterlagen sind einzureichen** en allemand courant",
+  "expliquer un cas compliqué au guichet et demander une explication simple",
+  "demander un délai supplémentaire et une confirmation écrite",
+  "écrire un message officiel avec quatre points, comme à l'examen DTZ"
+ ],
+ "dialogue": {
+  "scene": "Priya veut prolonger son titre de séjour, mais il manque un papier. Frau Arslan travaille au service des étrangers. Écoutez d'abord et répondez aux questions. Lisez ensuite le texte et marquez les phrases avec lesquelles Priya redemande.",
+  "lines": [
+   "Bonjour, madame Nair. Que puis-je faire pour vous ?",
+   "Bonjour ! Mon titre de séjour n'est valable que jusqu'au 20 août, et je voudrais le faire prolonger.",
+   "C'est bien que vous veniez si tôt. Avez-vous le formulaire et un passeport valide sur vous ?",
+   "Le formulaire, oui. Mais mon cas est un peu compliqué : mon passeport ne sera bientôt plus valide, et le nouveau n'arrive que dans huit semaines.",
+   "Avez-vous un justificatif du consulat ?",
+   "Oui, voici l'attestation. Est-ce que cela suffit ?",
+   "Pour aujourd'hui, oui. Vous fournirez ensuite le nouveau passeport, s'il vous plaît. D'ici là, nous vous remettrons une „Fiktionsbescheinigung“.",
+   "Excusez-moi, je ne connais pas ce mot. Pourriez-vous me l'expliquer plus simplement ?",
+   "Bien sûr. C'est un papier sur lequel il est écrit : votre ancien titre de séjour reste valable jusqu'à ce que nous ayons pris notre décision.",
+   "Merci, maintenant c'est clair. Et pourriez-vous me noter exactement ce qui manque encore ?"
+  ],
+  "checks": [
+   [
+    "Pourquoi le cas de Priya est-il compliqué ?",
+    "Son passeport expire bientôt et le nouveau n'arrive que dans huit semaines.",
+    "Elle a le formulaire sur elle : „Das Formular ja.“",
+    "Frau Arslan est contente qu'elle vienne si tôt."
+   ],
+   [
+    "Qu'est-ce que Priya reçoit aujourd'hui ?",
+    "C'est l'explication simple que donne Frau Arslan.",
+    "Le nouveau passeport n'est pas encore prêt. L'attestation vient du consulat.",
+    "Le service n'a pas encore pris sa décision, il n'y a donc pas de nouveau titre aujourd'hui."
+   ],
+   [
+    "Que fait Priya quand elle ne comprend pas un mot ?",
+    "„Könnten Sie mir das bitte einfacher erklären?“",
+    "Elle dit franchement qu'elle ne connaît pas le mot.",
+    "Elle reste au guichet et redemande."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Qui fait quoi ?",
+   "text": "La première question est toujours : **quel service est compétent ?** Les noms ne sont pas les mêmes dans toutes les villes. Le Bürgeramt peut aussi s'appeler Bürgerbüro ou Einwohnermeldeamt, et l'Ausländerbehörde est parfois une partie du Landratsamt. Cherchez donc la **tâche**, pas seulement le nom.\n\nOn confond souvent deux services :\n\n• **die Agentur für Arbeit** : on s'y inscrit comme demandeur d'emploi et on y reçoit des conseils sur les emplois et les formations. Si vous avez travaillé et cotisé assez longtemps, l'argent pour cette période vient aussi de là.\n• **das Jobcenter** : il aide les gens qui n'ont pas assez d'argent pour vivre, même quand ils ont déjà un petit emploi.\n\nEn Allemagne, **das Konsulat** et **die Botschaft** ne sont pas des services allemands. Chacun appartient à un autre pays. Vous allez à celui de votre pays d'origine pour un passeport, et parfois pour un acte de naissance (**die Geburtsurkunde**).\n\nSi vous êtes au mauvais endroit, demandez : **Wer ist dafür zuständig?**",
+   "head": [
+    "service",
+    "ce qu'on y fait",
+    "en français"
+   ],
+   "tableCells": [
+    null,
+    null,
+    [
+     "déclarer son adresse, retirer une carte d'identité",
+     "prolonger le titre de séjour",
+     "s'inscrire comme demandeur d'emploi",
+     "demander de l'argent pour vivre",
+     "demander les allocations familiales",
+     "se marier, obtenir un acte de naissance",
+     "demander un nouveau passeport"
+    ]
+   ],
+   "examples": [
+    "Après la naissance, l'enfant a besoin d'un acte de naissance du bureau de l'état civil.",
+    "J'ai un rendez-vous au Jobcenter parce que mon salaire ne suffit pas.",
+    "L'administration de la mairie est compétente pour cette question."
+   ],
+   "checks": [
+    [
+     "Où Samuel doit-il s'inscrire ?",
+     "sich arbeitslos melden : on le fait à l'Agentur für Arbeit.",
+     "La Familienkasse paie les allocations familiales.",
+     "Le Standesamt s'occupe des naissances, des mariages et des décès."
+    ],
+    [
+     "Écoutez. Où est cet homme ?",
+     "En Allemagne, on se marie au Standesamt, et on y demande quels papiers il faut.",
+     "La Familienkasse vient plus tard, quand il y a des enfants.",
+     "Ce service s'occupe des titres de séjour. Il ne marie personne."
+    ],
+    [
+     "Quel mot convient ?",
+     "der Wohnsitz = le lieu où vous habitez officiellement.",
+     "der Stempel est le tampon que l'administration met sur un papier.",
+     "der Beleg est un papier qui prouve quelque chose, par exemple que vous avez payé."
+    ]
+   ]
+  },
+  {
+   "title": "Lire une lettre officielle : quatre questions",
+   "text": "Prenez un stylo et lisez la lettre seulement pour ces quatre questions :\n\n1. **Qui** écrit ? Regardez en haut. Vous y trouvez aussi l'**Aktenzeichen**, le numéro de votre dossier. Vous en avez besoin dans chaque réponse.\n2. **Que** veulent-ils ? Soulignez le verbe : einreichen, vorlegen, angeben, mitbringen.\n3. **Pour quand ?** Soulignez la date.\n4. **Que se passe-t-il sinon ?** Cherchez wenn, falls, sonst ou **andernfalls** (= sinon).\n\nL'administration aime les noms courts et le passif. Transformez-les en phrases normales avec **ich** ou **Sie**.\n\nUne forme est nouvelle, et vous devez seulement la **comprendre** : **sein + zu + verbe**. Die Unterlagen **sind** bis zum 5. Mai **einzureichen** = vous **devez** les remettre. Cela paraît inoffensif, mais c'est un ordre. Dans les verbes à particule séparable, zu est au milieu : vor**zu**legen, aus**zu**füllen. Parfois, la même forme veut dire que quelque chose est possible : Das Amt **ist** gut **zu erreichen**. Dans les lettres avec un délai, elle veut presque toujours dire une obligation.",
+   "note": "Le français dit aussi « le formulaire est à remplir ». C'est proche de **ist auszufüllen** : une obligation, sans dire qui.",
+   "head": [
+    "dans la lettre",
+    "en allemand courant"
+   ],
+   "examples": [
+    "Le formulaire doit être rempli complètement.",
+    "Il n'est pas écrit ici ce qui se passe si on dépasse le délai.",
+    "Après réception de tous les documents (der Eingang = ici : l'arrivée), vous recevrez la décision."
+   ],
+   "checks": [
+    [
+     "Que veut dire cette phrase ?",
+     "ist … zu + verbe = cela doit être fait.",
+     "Ce serait : ist unterschrieben worden. zu montre que c'est encore à faire.",
+     "Le formulaire dit ce qui est nécessaire, pas ce que les gens veulent."
+    ],
+    [
+     "Que veut l'administration ?",
+     "die Angabe vient de angeben : on donne ou on écrit l'information.",
+     "Ils veulent le numéro, pas un appel.",
+     "S'ils l'avaient, ils ne le demanderaient pas."
+    ],
+    [
+     "Que se passe-t-il après le 14 juin si vous n'envoyez rien ? (**nach Aktenlage** = seulement avec les papiers qui sont déjà là)",
+     "Ils utilisent seulement ce qu'ils ont. Souvent, c'est mauvais pour vous.",
+     "La phrase ne dit rien d'un délai supplémentaire.",
+     "Rien ne se passe automatiquement en votre faveur. Le service regarde les papiers qu'il a."
+    ]
+   ]
+  },
+  {
+   "title": "Faire une demande et envoyer des documents",
+   "text": "Faire une demande a presque toujours les mêmes quatre étapes :\n\n1. **Remplir le formulaire.** En haut se trouvent vos **Personalien** : nom, date de naissance, adresse. Écrire quelque chose dans un formulaire se dit **eintragen** : Tragen Sie hier Ihren Namen ein. Si une question ne vous concerne pas, écrivez **entfällt** ou tracez un trait, pour qu'on voie que vous ne l'avez pas oubliée.\n2. **Joindre la preuve.** Un **Nachweis** ou un **Beleg** montre que vos informations sont justes. Faites une liste (**die Liste**) et cochez ce que vous avez. Envoyez des copies. Gardez l'original et montrez-le seulement si on vous le demande.\n3. **Gardez une copie** de tout, aussi du formulaire, avec la date. Un classeur (**der Ordner**) pour tous les services suffit.\n4. **Signez.** Sans signature, beaucoup de demandes ne comptent pas.\n\nIl manque un papier ? N'attendez pas d'avoir tout. Sinon, vous risquez de dépasser le délai. Envoyez ce que vous avez, dites **ce qui manque**, **pourquoi** et **quand cela arrivera**. Le verbe pour cela est **nachreichen** = fournir plus tard.\n\n**Anbei** veut dire « avec cette lettre ». Dans un e-mail, vous pouvez aussi écrire : Im Anhang finden Sie …",
+   "head": [
+    "vous voulez …",
+    "vous écrivez"
+   ],
+   "tableCells": [
+    [
+     "dire ce que vous envoyez",
+     "dire ce qui manque",
+     "dire quand cela arrivera",
+     "proposer d'autres informations",
+     "obtenir une confirmation"
+    ],
+    null
+   ],
+   "examples": [
+    "J'ajoute deux justificatifs à la demande.",
+    "Mes données personnelles n'ont pas changé, seulement l'adresse.",
+    "Le document doit encore être traduit."
+   ],
+   "checks": [
+    [
+     "Qu'est-ce qui est le mieux ?",
+     "L'administration voit que vous agissez à temps, et elle sait quand le reste arrivera.",
+     "Alors vous dépassez le délai pour les quatre.",
+     "Dites-le franchement. Sinon, on croit que vous l'avez oublié."
+    ],
+    [
+     "Quel verbe convient ?",
+     "nachreichen = fournir plus tard.",
+     "nachgeben est un autre verbe : on arrête de se battre et on accepte ce que veut l'autre.",
+     "nachschreiben veut dire passer un test plus tard."
+    ],
+    [
+     "Vous voulez une confirmation. Quelle phrase est juste ?",
+     "dass, et haben tout à la fin.",
+     "Dans la partie avec dass, haben doit aller à la fin.",
+     "haben est le dernier, mais bekommen doit être juste devant lui."
+    ]
+   ]
+  },
+  {
+   "title": "Au guichet : expliquer et redemander",
+   "text": "Les gens au guichet emploient des mots longs, parce qu'ils les disent cinquante fois par jour. Vous avez le droit de demander jusqu'à ce que ce soit clair. Beaucoup de gens se contentent de hocher la tête et, chez eux, ne savent pas quoi faire. Mieux vaut suivre ce petit plan :\n\n1. **Dites en une phrase pourquoi vous êtes là :** Es geht um meinen Antrag vom 3. Mai.\n2. **Expliquez ce qui est particulier :** Mein Fall ist etwas kompliziert: …\n3. **Redemandez avec une question indirecte.** Cela sonne poli, et le verbe va à la fin : Ich möchte wissen, **ob** das **ausreicht**.\n4. **Répétez avec vos propres mots :** Habe ich Sie richtig verstanden, dass …?\n5. **Demandez-le sur papier :** Können Sie mir das bitte schriftlich geben?\n\nLa langue officielle est l'allemand. Certaines administrations proposent un interprète (**der Dolmetscher**, **die Dolmetscherin**), beaucoup non. Demandez-le quand vous prenez rendez-vous. (**der Übersetzer** traduit des papiers, der Dolmetscher traduit ce que les gens disent.) Vous pouvez aussi venir avec quelqu'un.\n\nSi une autre personne y va **à votre place**, elle a normalement besoin d'**eine Vollmacht** (une procuration) : un papier avec les deux noms, la tâche, la date et **votre** signature.",
+   "head": [
+    "vous voulez …",
+    "vous dites"
+   ],
+   "tableCells": [
+    [
+     "dire pourquoi vous êtes là",
+     "obtenir une explication simple",
+     "vérifier que vous avez compris",
+     "demander un interprète",
+     "demander si vous pouvez venir avec quelqu'un",
+     "l'avoir sur papier"
+    ],
+    null
+   ],
+   "examples": [
+    "Par la présente, je donne à mon frère Karim Naji procuration pour retirer ma carte d'identité.",
+    "Je ne sais pas si je remplis toutes les conditions.",
+    "Pourriez-vous vérifier pourquoi mon dossier n'est pas là ?"
+   ],
+   "checks": [
+    [
+     "Vous voulez savoir combien de temps cela prend. Quelle question est juste ?",
+     "Question indirecte : le verbe va à la fin.",
+     "Après Können Sie mir sagen, le verbe doit aller à la fin.",
+     "ob sert seulement pour les questions à réponse oui ou non. Ici, on demande avec wie lange."
+    ],
+    [
+     "Écoutez le message. Qu'est-ce qui est juste ?",
+     "Avec une procuration, elle peut la retirer.",
+     "Elle a le droit de le faire, mais seulement avec le papier.",
+     "Quelqu'un doit la retirer à partir de lundi."
+    ],
+    [
+     "Que dites-vous ?",
+     "Vous répétez ce que vous avez compris, et l'autre peut vous corriger.",
+     "Alors vous rentrez chez vous sans savoir quoi faire.",
+     "C'est un reproche. Demandez plutôt de l'aide : Könnten Sie bitte etwas langsamer sprechen?"
+    ]
+   ]
+  },
+  {
+   "title": "Les délais : avant qu'il soit trop tard",
+   "text": "**die Frist** est le temps que vous avez. **der Termin** est un moment fixe avec date et heure. Si vous dépassez une Frist, vous pouvez perdre de l'argent ou un droit.\n\n**bis zum 14. Juni** veut dire : le 14 juin au plus tard, votre réponse doit **être arrivée**. Il ne suffit pas de la poster ce jour-là.\n\nAvez-vous besoin de plus de temps ? Alors écrivez **avant** la fin du délai :\n\n1. Ich bitte **um** eine Verlängerung der Frist **bis zum** …\n2. la raison en une phrase\n3. Bitte bestätigen Sie mir die neue Frist **schriftlich**.\n\nLe service peut dire oui, mais il n'y est pas obligé. Tant que vous n'avez pas la confirmation, l'ancienne date compte.\n\nPour **un titre de séjour**, c'est pareil. Demandez la prolongation **avant** que l'ancien expire. Alors il reste normalement valable jusqu'à la décision, et vous recevez un papier qui le dit, la **sogenannte** (= dite) Fiktionsbescheinigung du dialogue. Ce n'est pas vrai pour un visa de courte durée. Si vous faites la demande trop tard, cette protection peut manquer. Certains services ont de longs délais d'attente, demandez donc le rendez-vous plusieurs mois à l'avance.",
+   "head": [
+    "phrase",
+    "sens"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Le délai se termine le 14 juin.",
+     "Je demande une prolongation du délai jusqu'au 28 juin.",
+     "La raison est que mon propriétaire est encore en vacances.",
+     "Veuillez me confirmer le nouveau délai par écrit."
+    ]
+   ],
+   "examples": [
+    "Bien que j'aie écrit à temps, il n'y a toujours pas de réponse.",
+    "Combien de temps mon visa est-il encore valable ?",
+    "Dans des cas exceptionnels, le délai peut être prolongé."
+   ],
+   "checks": [
+    [
+     "Qu'est-ce que cela veut dire ?",
+     "bis zum = au plus tard ce jour-là, il doit être arrivé.",
+     "Alors elle arrive le 10 avril ou après. C'est trop tard.",
+     "bis indique la fin du temps, pas le début."
+    ],
+    [
+     "Quelle préposition convient ?",
+     "bitten um + accusatif.",
+     "bitten a la préposition fixe um. für va avec danken : Ich danke Ihnen für die Hilfe.",
+     "nach va avec fragen : Ich frage nach dem Termin."
+    ],
+    [
+     "Quelle est une bonne idée ?",
+     "Alors la demande est là avant que l'ancien titre expire.",
+     "Le dernier jour, vous ne pourrez peut-être même pas entrer sans rendez-vous.",
+     "Vous devez agir vous-même. Vous ne pouvez pas compter sur une lettre de l'administration."
+    ]
+   ]
+  },
+  {
+   "title": "Un « non » n'est pas toujours la fin",
+   "text": "**der Bescheid** est la décision officielle sur papier. (Ne le confondez pas avec **jemandem Bescheid sagen** = prévenir quelqu'un : Sag mir bitte Bescheid!) Cela peut être un oui : Ihr Antrag wurde **genehmigt**, ou **bewilligt**, un mot que l'administration emploie surtout pour l'argent. Cela peut aussi être un non : Ihr Antrag wurde **abgelehnt**.\n\nLisez la dernière page. L'administration doit vous y dire ce que vous pouvez faire contre la décision, **où** et **pour quand**. Souvent, c'est **der Widerspruch** (l'opposition), et souvent vous avez **un mois** après l'arrivée de la décision. Certaines lettres nomment une autre voie, par exemple Einspruch ou Klage. Faites donc ce que dit **votre** lettre. Une lettre par la poste est normalement considérée comme arrivée quatre jours après son envoi, notez donc aussi la date de la lettre.\n\nCe qu'il faut dans un Widerspruch :\n\n1. la date et le numéro de la décision\n2. la phrase : **Gegen den Bescheid vom … lege ich Widerspruch ein.**\n3. votre signature sur papier. En général, un simple e-mail ne suffit pas.\n\nLa raison peut venir plus tard : **Die Begründung reiche ich nach.** Envoyez la lettre en recommandé (Einschreiben) ou remettez-la et demandez un tampon sur votre copie. L'administration ne peut pas tout simplement prolonger ce mois.\n\nDemandez conseil tôt. **Die Migrationsberatung** pour les adultes est gratuite, et le **Jugendmigrationsdienst** aussi, pour les moins de 27 ans.",
+   "head": [
+    "vous voulez …",
+    "vous écrivez"
+   ],
+   "tableCells": [
+    [
+     "vous opposer à la décision",
+     "dire que les raisons viendront plus tard",
+     "dire que vous n'êtes pas d'accord",
+     "demander un nouvel examen",
+     "avoir une preuve"
+    ],
+    null
+   ],
+   "examples": [
+    "Votre demande a été acceptée. La décision est valable deux ans.",
+    "Elle n'a pas droit à cet argent parce qu'elle gagne trop.",
+    "Avant de signer quoi que ce soit, je vais dans un centre de conseil."
+   ],
+   "checks": [
+    [
+     "Que dit l'administration ?",
+     "dem Antrag nicht entsprechen est une façon polie de dire ablehnen.",
+     "leider et nicht montrent que c'est un non.",
+     "C'est déjà la décision."
+    ],
+    [
+     "Quel verbe convient ?",
+     "L'expression fixe est Widerspruch einlegen.",
+     "eingeben veut dire taper quelque chose dans un ordinateur ou une machine.",
+     "On dit einen Antrag stellen, mais pas Widerspruch einstellen. einstellen veut dire embaucher quelqu'un ou arrêter quelque chose."
+    ],
+    [
+     "Pourquoi l'homme fait-il ainsi ?",
+     "L'opposition doit arriver à temps. Les raisons peuvent venir plus tard.",
+     "Alors il ne ferait pas opposition.",
+     "Il a des raisons, mais il lui faut plus de temps pour les écrire."
+    ]
+   ]
+  },
+  {
+   "title": "Des mots longs, des noms et des numéros au téléphone",
+   "text": "**Les mots longs de l'administration** ne sont pas difficiles à dire si vous les coupez en parties. Dites une partie, puis deux, puis tout. Une seule partie est forte, normalement la première : der **AUF**enthaltstitel, die **MEL**debescheinigung. Mais ge- et be- ne sont jamais forts : die Ge**BURTS**urkunde. Le petit -s- de liaison est rapide.\n\n**Épeler.** Au téléphone, beaucoup de lettres se ressemblent : b et p, m et n, d et t. Les gens ajoutent donc un mot : **N wie Nordpol, A wie Anton, I wie Ida, R wie Richard**. Il existe une liste officielle, mais n'importe quel mot que tout le monde connaît convient.\n\n**Les numéros.** Dites les chiffres un par un ou par deux, lentement. Beaucoup de gens disent **zwo** au lieu de zwei au téléphone, parce que zwei et drei se ressemblent trop. Pour les signes d'un numéro de dossier, on dit :\n\n• **/** = Schrägstrich\n• **-** = Strich ou Bindestrich\n\nRépétez toujours ce que vous avez entendu : **Ich wiederhole: 47 Schrägstrich 209.** Si vous n'êtes pas sûr, demandez : **Fünfzehn oder fünfzig?**",
+   "head": [
+    "mot",
+    "en parties"
+   ],
+   "examples": [
+    "Je m'appelle Nair : N comme Nordpol, A comme Anton, I comme Ida, R comme Richard.",
+    "Le numéro de dossier est 318 tiret 507.",
+    "Pouvez-vous redire le numéro lentement, s'il vous plaît ?"
+   ],
+   "checks": [
+    [
+     "Écoutez. Quel numéro entendez-vous ?",
+     "zwo est la forme claire de zwei.",
+     "drei sonnerait autrement. zwo, c'est toujours 2.",
+     "Le premier nombre était quatre, puis sept."
+    ],
+    [
+     "Écoutez. Quel est le nom ?",
+     "B wie Berta, et M wie Martha à la fin.",
+     "P serait : P wie Paula.",
+     "N serait : N wie Nordpol."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Daniel Costa a demandé de l'aide au Jobcenter. Lisez la lettre avec les quatre questions : qui, quoi, pour quand, que se passe-t-il sinon ? Répondez ensuite. Les questions portent sur le sens, pas sur les mêmes mots. **zum Teil** = en partie, **Im Auftrag** = cette personne signe pour le service.",
+   "checks": [
+    [
+     "Pourquoi le service écrit-il à Daniel ?",
+     "„… reichen Ihre Angaben jedoch noch nicht aus.“",
+     "Un refus n'est possible que plus tard, s'il ne répond pas.",
+     "Le bail n'est qu'un des papiers, et la lettre ne promet rien."
+    ],
+    [
+     "Que doit-il envoyer ?",
+     "Pas d'originaux, et le numéro de dossier sur chaque copie.",
+     "Il ne les récupérerait pas.",
+     "Il peut aussi les télécharger en ligne ou les envoyer par la poste."
+    ],
+    [
+     "Qu'a oublié Daniel dans le formulaire ?",
+     "„… seit wann Ihre Schwester bei Ihnen wohnt.“",
+     "La lettre ne demande pas son nom.",
+     "La lettre demande son salaire à lui, pas celui de sa sœur."
+    ],
+    [
+     "Que doit-il faire ?",
+     "S'il écrit à temps, le délai peut être prolongé.",
+     "L'ancienne demande est encore en cours.",
+     "Sans message avant le 21 mai, la demande peut être refusée."
+    ]
+   ]
+  },
+  {
+   "task": "Ce texte se trouve à la dernière page d'une décision. Les phrases sont-elles vraies ou fausses ?",
+   "checks": [
+    [
+     "Vrai ou faux ?",
+     "Quelqu'un au Jobcenter peut l'écrire pour vous.",
+     "Vous pouvez y aller et le faire noter : aufschreiben lassen."
+    ],
+    [
+     "Vrai ou faux ?",
+     "„… nachdem Sie ihn bekommen haben.“",
+     "Le texte compte à partir du jour où vous avez reçu la lettre."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "bitten um + accusatif. für va avec danken.",
+  "Dans une question indirecte, le verbe va à la fin.",
+  "Une question à réponse oui ou non prend ob, pas wenn.",
+  "La demande ne fait rien elle-même. C'est le service qui le fait, il faut donc le passif.",
+  "der Anspruch a la préposition fixe auf + accusatif.",
+  "um … zu : le verbe avec zu est tout à la fin.",
+  "Passif : wird + participe passé. Devant une date avec un jour, employez bis zum."
+ ],
+ "cloze": {
+  "task": "Daniel répond au Jobcenter. Choisissez le bon mot pour chaque trou. Dans la compréhension écrite, partie 5, du DTZ, on a aussi une lettre officielle à trous avec trois mots par trou.",
+  "why": [
+   "der Brief, in + datif (où cela est-il écrit ?) : in dem.",
+   "La copie de quoi ? Génitif : des Mietvertrags → meines Mietvertrags.",
+   "C'est la raison, et le verbe est à la fin : da. Après deshalb, le verbe viendrait tout de suite, et damit indique un but.",
+   "Cela a commencé en février et c'est toujours vrai : seit + datif.",
+   "vergessen + zu. Dans le verbe à particule séparable angeben, zu est au milieu.",
+   "bitten um + accusatif.",
+   "Il ne connaît pas encore la réponse : oui ou non ? Donc ob."
+  ]
+ },
+ "produce": {
+  "startsTask": "Parlez d'abord. Que dites-vous dans ces situations ? Répondez à voix haute. Regardez ensuite une réponse possible.",
+  "startsText": [
+   "Excusez-moi, que veut dire ce mot ? Pourriez-vous me l'expliquer plus simplement, s'il vous plaît ?",
+   "Bonjour, je voudrais savoir si ma demande du 3 mai est déjà arrivée.",
+   "Malheureusement, mon passeport est encore au consulat. Voici l'attestation. Je le fournirai dès qu'il sera là.",
+   "Malheureusement, je ne peux pas venir ce jour-là. Ma sœur a-t-elle le droit de retirer le document avec une procuration ?",
+   "Merci beaucoup ! Pourriez-vous me le confirmer brièvement par e-mail ?"
+  ],
+  "task": "Écrivez maintenant, comme à la production écrite du DTZ : un message officiel avec quatre points, environ 30 minutes. Vous avez demandé les allocations familiales. La Familienkasse veut l'acte de naissance de votre fils avec une traduction allemande au plus tard le 31 mai. La traduction n'est pas encore prête. Écrivez quelque chose sur les quatre points, environ 80 à 100 mots.",
+  "points": [
+   "Pourquoi écrivez-vous ? (lettre, date, numéro de dossier)",
+   "Qu'envoyez-vous maintenant ?",
+   "Qu'est-ce qui manque encore, et pourquoi ?",
+   "Demandez plus de temps et une confirmation écrite."
+  ],
+  "check": [
+   "J'ai écrit quelque chose sur les quatre points, avec la formule de salutation et la formule de fin.",
+   "Le numéro de dossier et la date de la lettre y sont.",
+   "J'ai employé Sie, Ihnen, Ihr avec une majuscule partout.",
+   "bitten est avec um ou avec zu + verbe.",
+   "Au moins une phrase a weil, da, falls ou sobald, avec le verbe à la fin."
+  ]
+ },
+ "words": [
+  [
+   "document",
+   "La date manque sur ce document."
+  ],
+  [
+   "certificat, acte, document officiel",
+   "Après l'examen, chacun a reçu un certificat."
+  ],
+  [
+   "justificatif, preuve",
+   "Avez-vous une preuve de votre cours d'allemand ?"
+  ],
+  [
+   "reçu, justificatif",
+   "Conservez bien le reçu !"
+  ],
+  [
+   "tampon, cachet",
+   "Sans tampon, le papier n'est pas valable."
+  ],
+  [
+   "données personnelles",
+   "La police a relevé son identité."
+  ],
+  [
+   "domicile",
+   "Son domicile est maintenant à Brême."
+  ],
+  [
+   "séjour",
+   "Pendant notre séjour à Vienne, il a plu tout le temps."
+  ],
+  [
+   "séjourner, rester ; retenir",
+   "Il n'est pas permis de rester longtemps dans la cage d'escalier."
+  ],
+  [
+   "administration",
+   "Ma tante travaille dans l'administration."
+  ],
+  [
+   "Jobcenter (pour les personnes sans revenu suffisant)",
+   "Le Jobcenter est ouvert plus longtemps le jeudi."
+  ],
+  [
+   "consulat",
+   "Le consulat le plus proche est à Francfort."
+  ],
+  [
+   "ambassade",
+   "L'ambassade reste fermée les jours fériés."
+  ],
+  [
+   "indiquer, donner (une information)",
+   "Vous devez aussi indiquer votre lieu de naissance dans le formulaire."
+  ],
+  [
+   "information, indication",
+   "Toutes les informations doivent être exactes."
+  ],
+  [
+   "délivrer (un document)",
+   "La mairie m'a délivré une nouvelle carte d'identité."
+  ],
+  [
+   "déposer, remettre",
+   "Veuillez déposer la demande au plus tard vendredi."
+  ],
+  [
+   "fournir plus tard",
+   "Vous pouvez fournir la photo la semaine prochaine."
+  ],
+  [
+   "autoriser, approuver",
+   "La cheffe a accordé mes congés."
+  ],
+  [
+   "accorder",
+   "Le Jobcenter lui a accordé un cours d'informatique."
+  ],
+  [
+   "refuser, rejeter",
+   "Malheureusement, il a refusé notre invitation."
+  ],
+  [
+   "droit",
+   "Chaque salarié a droit à des congés."
+  ],
+  [
+   "opposition",
+   "Votre opposition est arrivée à temps."
+  ],
+  [
+   "procuration",
+   "Sans procuration, je n'ai pas le droit de vous donner la lettre."
+  ],
+  [
+   "nécessaire, requis",
+   "L'inscription n'est pas nécessaire."
+  ],
+  [
+   "exiger, demander",
+   "Ce travail demande beaucoup de temps."
+  ],
+  [
+   "condition préalable",
+   "Une bonne connaissance de l'allemand est une condition pour le poste."
+  ],
+  [
+   "condition",
+   "Je t'aide, mais à une seule condition !"
+  ],
+  [
+   "exception",
+   "Les enfants de moins de six ans sont une exception, ils ne paient rien."
+  ],
+  [
+   "confirmation",
+   "La confirmation arrive par e-mail."
+  ],
+  [
+   "inviter (officiellement), sommer",
+   "Le chauffeur a demandé à tous d'attacher leur ceinture."
+  ],
+  [
+   "demande officielle, sommation",
+   "Après la troisième sommation, il a enfin payé."
+  ],
+  [
+   "conseil, consultation",
+   "La consultation est gratuite et dure une demi-heure."
+  ],
+  [
+   "personnel, en personne",
+   "Je préférerais vous parler en personne."
+  ],
+  [
+   "officiel",
+   "Le résultat officiel arrive la semaine prochaine."
+  ],
+  [
+   "correct",
+   "Mon adresse est-elle correcte ainsi ?"
+  ],
+  [
+   "patience",
+   "Merci beaucoup de votre patience !"
+  ],
+  [
+   "compliqué",
+   "Le mode d'emploi est beaucoup trop compliqué."
+  ],
+  [
+   "éclaircir, régler",
+   "Nous devons encore éclaircir cette question."
+  ],
+  [
+   "accessible",
+   "Le parking n'est accessible qu'au personnel."
+  ],
+  [
+   "être valable, s'appliquer",
+   "Cette règle s'applique à tous."
+  ],
+  [
+   "suffire",
+   "Deux bouteilles d'eau ne suffisent pas pour le voyage."
+  ],
+  [
+   "signaler, déclarer",
+   "Il faut signaler un accident tout de suite."
+  ],
+  [
+   "cas",
+   "Dans ce cas, appelez-moi, s'il vous plaît."
+  ],
+  [
+   "fixer",
+   "Nous n'avons pas encore fixé la date."
+  ]
+ ],
+ "practice": [
+  [
+   "Quel service va avec quel sujet ?",
+   "Regardez la tâche du service. Les noms peuvent varier d'une ville à l'autre."
+  ],
+  [
+   "La lettre dit : „Der Antrag ist persönlich abzugeben.“ Que veut-elle dire ?",
+   "ist … abzugeben = doit être remis, et persönlich = vous-même."
+  ],
+  [
+   "Quelle phrase est une bonne nouvelle ?",
+   "genehmigen = approuver, ablehnen = refuser. Avec prüfen, le service n'a pas encore décidé."
+  ],
+  [
+   "Écoutez le message. Qu'est-ce qui est juste ?",
+   "Jeudi au lieu de mercredi : statt am Mittwoch. Il y a toujours un rendez-vous."
+  ],
+  [
+   "Écrivez le verbe à la bonne forme.",
+   "C'est encore vrai aujourd'hui, donc le présent. gelten change sa voyelle : er gilt."
+  ],
+  [
+   "Écrivez le verbe à la bonne forme.",
+   "Le parfait d'un verbe à particule séparable : an-ge-geben."
+  ],
+  [
+   "Écrivez l'adjectif qui va avec le verbe.",
+   "erfordern → erforderlich = nécessaire."
+  ],
+  [
+   "Écrivez le mot qui manque.",
+   "Une question à réponse oui ou non à l'intérieur d'une autre phrase commence par ob."
+  ],
+  [
+   "Écrivez le mot à la bonne forme.",
+   "La copie de quoi ? Génitif, der Ausweis : Ihres Ausweises."
+  ],
+  [
+   "Écoutez et écrivez le mot qui manque.",
+   "ausreichen est à particule séparable : es reicht … aus."
+  ],
+  [
+   "Écoutez. Quel numéro de dossier est-ce ?",
+   "zwo = 2. Répétez le numéro à voix haute, comme au téléphone."
+  ],
+  [
+   "Mettez les mots dans l'ordre. Commencez par « Können ».",
+   "Après la virgule : le mot interrogatif, le sujet, le verbe à la fin."
+  ],
+  [
+   "Rendez la question polie.",
+   "Dans la question indirecte, le verbe va à la fin."
+  ],
+  [
+   "Dites-le en allemand courant.",
+   "ist … zu bezahlen = doit être payé."
+  ],
+  [
+   "Dites-le avec le passif.",
+   "Passif avec un verbe de modalité : muss + participe passé + werden."
+  ],
+  [
+   "Écrivez la préposition.",
+   "der Anspruch auf + accusatif."
+  ],
+  [
+   "Vous avez besoin de plus de temps. Quelle phrase est juste ?",
+   "bitten + accusatif (Sie) + um + accusatif."
+  ],
+  [
+   "Écrivez le verbe à la bonne forme.",
+   "Présent, die Frist = sie : endet. Après weil, le verbe est à la fin."
+  ],
+  [
+   "Écoutez la conversation. Qu'est-ce qui est juste ?",
+   "La demande se fait en ligne, mais pas la photo : trotzdem persönlich."
+  ],
+  [
+   "Écrivez le mot. Il commence par V.",
+   "Avec die Vollmacht, une autre personne peut agir pour vous."
+  ],
+  [
+   "Écrivez le nom à la bonne forme.",
+   "unter welchen : pluriel, datif. Les noms en -ung prennent -en."
+  ],
+  [
+   "Écoutez et écrivez le mot qui manque.",
+   "eine Ausnahme machen est une expression fixe."
+  ],
+  [
+   "Au guichet, on vous dit : „Sie brauchen kein Visum.“ Vous voulez l'avoir sur papier. Quelle phrase est polie et claire ?",
+   "Könnten Sie … bitte : c'est poli, et cela dit exactement ce que vous voulez. Les deux autres sonnent comme une attaque."
+  ],
+  [
+   "Mettez les mots dans l'ordre. Commencez par « Falls ».",
+   "La partie avec falls vient en premier, puis le verbe suit tout de suite."
+  ],
+  [
+   "Écrivez le nom qui va avec le verbe.",
+   "widersprechen → der Widerspruch. L'expression fixe est Widerspruch einlegen."
+  ],
+  [
+   "Écoutez. Qu'est-ce qui manque encore ?",
+   "Elle décrit le mot : votre nom, écrit à la main = die Unterschrift."
+  ],
+  [
+   "Complétez la phrase avec deux mots.",
+   "vergessen + zu. unterschreiben n'est pas à particule séparable, zu est donc devant."
+  ],
+  [
+   "Écrivez le pronom relatif.",
+   "mit + datif, die Mitarbeiterin : mit der."
+  ],
+  [
+   "Écrivez le mot à la bonne forme.",
+   "Herr fait partie des noms en -n : mit Herrn Lindner."
+  ],
+  [
+   "Dites comment cela se serait passé autrement.",
+   "Pas réel, au passé : hätte + participe passé dans les deux parties."
+  ],
+  [
+   "Dites en allemand : Pourriez-vous m'expliquer cela avec des mots simples ?",
+   ""
+  ],
+  [
+   "Dites en allemand : Je voudrais savoir si ma demande a déjà été acceptée.",
+   ""
+  ]
+ ]
+}

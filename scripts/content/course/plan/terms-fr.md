@@ -75,3 +75,5 @@ Give the German term in brackets the first time a lesson uses it: l'accusatif (A
 - B1 (b1-19): Infinitiv mit zu = l'infinitif avec zu.
 - B1 (b1-23): lassen = faire faire (sense 1), laisser / permettre; Kostenvoranschlag = le devis.
 - B1 (b1-01): Konjunktiv II = le subjonctif II (Konjunktiv II at first use); real / not real condition = condition réelle / pas réelle.
+- B1 (b1-02): Passiv = le passif (Passiv); Aktiv = l'actif; Vorgang / Zustand = l'action / le résultat; werden as helper = l'auxiliaire werden.
+- B1 (b1-27): compound noun = le mot composé (first part / last part = première / dernière partie).

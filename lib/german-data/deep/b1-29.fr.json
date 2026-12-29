@@ -1,0 +1,740 @@
+{
+ "title": "Le chauffage est en panne : logement et voisins — Die Heizung ist kaputt: Wohnen und Nachbarn",
+ "intro": "Vous avez trouvé un appartement. Maintenant commence la vie quotidienne dans un immeuble allemand : un bail de plusieurs pages, un règlement affiché dans la cage d'escalier, un chauffage qui tombe en panne en janvier et un voisin qui met de la musique à minuit. Dans cette leçon, vous apprenez à lire des règlements et des contrats, à signaler un dégât pour qu'il se passe vraiment quelque chose, et à parler aux voisins d'une façon aimable mais claire.",
+ "goals": [
+  "comprendre les mots les plus importants d'un bail",
+  "lire le règlement de l'immeuble et dire avec vos propres mots ce qui est permis",
+  "signaler un dégât par téléphone et par écrit : quoi, depuis quand, ce que vous demandez, pour quand",
+  "vous plaindre du bruit poliment, et plus fermement si cela ne sert à rien",
+  "décrire votre logement et comparer deux appartements"
+ ],
+ "dialogue": {
+  "scene": "On est en janvier. Oleh appelle son propriétaire, Herr Keller. Écoutez d'abord et répondez aux questions. Lisez ensuite le texte et relevez tout ce qu'Oleh dit sur le problème : quoi, depuis quand et ce que cela entraîne.",
+  "lines": [
+   "Keller, bonjour !",
+   "Bonjour, monsieur Keller, ici Oleh Koval. Notre chauffage est de nouveau en panne.",
+   "C'est vraiment embêtant ! Depuis quand ?",
+   "Depuis dimanche soir. Dans la chambre des enfants, il ne fait plus que 15 degrés, et à cause du froid nous dormons maintenant tous dans le salon.",
+   "Avez-vous déjà parlé au gardien ?",
+   "Oui, il est venu hier. Mais bien qu'il ait tout vérifié, il n'a pas trouvé la panne.",
+   "Alors je fais venir un technicien demain. Y a-t-il quelqu'un chez vous ?",
+   "Le matin, ma femme est là. Et encore une chose : le mur contre lequel se trouve notre lit est tout humide. J'ai peur que cela fasse de la moisissure.",
+   "Il faut que je voie ça. Prenez une photo, s'il vous plaît, et écrivez-moi tout brièvement par e-mail.",
+   "Je le fais tout de suite. Merci beaucoup, monsieur Keller !"
+  ],
+  "checks": [
+   [
+    "Pourquoi la fille ne dort-elle pas dans sa chambre en ce moment ?",
+    "Seulement 15 degrés, et „wegen der Kälte schlafen wir jetzt alle im Wohnzimmer“.",
+    "Personne ne parle de bruit.",
+    "Il n'y a pas de travaux de rénovation. Le chauffage ne fonctionne pas."
+   ],
+   [
+    "Que va faire Herr Keller demain ?",
+    "„Dann lasse ich morgen einen Techniker kommen.“ Quelqu'un d'autre le fait pour lui.",
+    "Il le fait faire par un technicien.",
+    "Le gardien est déjà venu et n'a pas trouvé la panne."
+   ],
+   [
+    "Qu'est-ce que Herr Keller demande à Oleh ?",
+    "Une photo et un court e-mail.",
+    "Personne ne dit cela. Herr Keller veut d'abord le voir.",
+    "Ils ne parlent pas du loyer."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Le bail, mot à mot",
+   "text": "Vous connaissez **Kaltmiete**, **Warmmiete** et **Kaution**. Un bail contient d'autres mots de ce genre. Prenez votre temps : vous avez le droit d'emporter le contrat chez vous et de le lire avant de signer.\n\n• **der Mieter, die Mieterin** (le locataire) paient le loyer. **der Vermieter, die Vermieterin** (le bailleur) louent l'appartement. **der Hausmeister, die Hausmeisterin** s'occupent de l'immeuble.\n• **die Nebenkosten** (les charges) sont une estimation. Vous payez la même somme chaque mois. Une fois par an, le propriétaire calcule ce que vous avez vraiment consommé. Ce papier est **die Abrechnung** (le décompte). Ensuite, vous payez un supplément ou on vous rend de l'argent.\n• **inklusive** et **einschließlich** (+ génitif) = c'est déjà compris dans le prix. Dans la conversation, on dit : Das ist mit **drin**.\n• **pauschal** = un prix fixe, sans décompte plus tard.\n• **fällig** = l'argent doit être là ce jour-là.\n• **die Kündigungsfrist** = le temps entre votre lettre et la fin du contrat (le préavis).\n\nAvant de signer, vérifiez quatre choses : qu'y a-t-il exactement dans les Nebenkosten ? Le contrat se termine-t-il à une date fixe ? Que dit-il sur les petites réparations et la peinture ? Est-ce que toutes les promesses sont dans le contrat ? Ce qui a seulement été dit est difficile à prouver plus tard.\n\nSi vous trouvez un appartement par **ein Makler** (un agent immobilier), c'est normalement celui qui lui a confié la mission qui le paie.",
+   "head": [
+    "dans le bail ou dans l'annonce",
+    "ce que cela veut dire"
+   ],
+   "tableCells": [
+    null,
+    [
+     "Le loyer doit être là au plus tard le troisième jour ouvrable.",
+     "avec toutes les charges comprises dans le prix",
+     "le chauffage est compris, l'électricité est en plus",
+     "Le décompte arrive une fois par an.",
+     "On vous rend la caution après votre départ, si rien n'est cassé et si tout est payé.",
+     "De la lettre du locataire à la fin, il faut trois mois."
+    ]
+   ],
+   "examples": [
+    "Le chauffage est-il compris dans le loyer ?",
+    "L'appartement coûte 720 euros, charges comprises.",
+    "Nous avons trouvé l'appartement sans agent immobilier."
+   ],
+   "checks": [
+    [
+     "Que veut dire cela ?",
+     "pauschal = un prix fixe pour tout.",
+     "Avec pauschal, il n'y a pas de décompte en plus.",
+     "C'est le prix par mois, comme pour tout loyer."
+    ],
+    [
+     "Quel mot convient ?",
+     "drin = dedans, déjà compris dans le prix.",
+     "übrig = ce qui reste.",
+     "fällig = à payer maintenant. On le dit d'une facture."
+    ],
+    [
+     "Écoutez. Qu'est-ce qui est juste ?",
+     "Il a trop payé, l'argent lui revient donc.",
+     "Ce serait le cas s'il avait consommé plus.",
+     "Il s'agit seulement de l'année dernière. Le message ne dit rien du nouveau loyer."
+    ]
+   ]
+  },
+  {
+   "title": "Le règlement : ce qu'on doit, ce qu'on peut et ce qui est interdit",
+   "text": "**die Hausordnung** (le règlement de l'immeuble) est souvent affichée dans la cage d'escalier (**das Treppenhaus**), ou elle fait partie de votre contrat. Les règles aiment le passif avec un verbe de modalité, parce qu'elles sont pour tout le monde :\n\n• **muss … werden** = tout le monde doit le faire : Der Müll muss getrennt werden.\n• **darf nicht / kein … werden** = c'est interdit.\n• **kann … werden** = c'est possible ou permis.\n• **ist … zu + verbe** = obligation : Die Haustür ist nachts geschlossen zu halten.\n\nDites-le avec vos propres mots avec **man** ou **ich**, alors cela devient clair : Ich darf mein Rad nicht in den Flur stellen.\n\n**Rücksicht nehmen auf** + accusatif veut dire qu'on pense aux autres avant de faire quelque chose. C'est l'idée principale derrière la plupart des règles.\n\n**Les heures de calme** (die Ruhezeiten) vont en général de 22 à 6 heures, et toute la journée le dimanche et les jours fériés. Certains immeubles ont aussi un temps de calme à midi. La vie normale, un bébé qui pleure par exemple, n'est pas contraire aux règles.\n\nPour un barbecue sur le balcon et les grands animaux, cela change d'un immeuble à l'autre. Regardez le règlement et demandez avant d'acheter.",
+   "head": [
+    "la règle",
+    "avec vos propres mots"
+   ],
+   "examples": [
+    "La cour n'est pas un parking.",
+    "Les habitants du rez-de-chaussée ont une petite terrasse.",
+    "Les enfants peuvent jouer dans la cour, et là, il peut aussi y avoir du bruit."
+   ],
+   "checks": [
+    [
+     "Que dit la règle ?",
+     "Rien ne doit y être posé.",
+     "La règle dit où les chaussures n'ont pas le droit d'être. Elle ne dit pas qu'il faut les enlever.",
+     "Il s'agit seulement de la place devant la porte."
+    ],
+    [
+     "Quelle préposition convient ?",
+     "Rücksicht nehmen auf + accusatif.",
+     "für ne va pas avec cette expression.",
+     "mit ne va pas avec Rücksicht nehmen."
+    ],
+    [
+     "Que dit la règle ?",
+     "sind … zu + verbe = doit être fait.",
+     "zu schließen est encore à faire. Quelqu'un doit y aller.",
+     "Il ne s'agit pas de ce qui est possible, mais de ce qu'on doit faire."
+    ]
+   ]
+  },
+  {
+   "title": "Quelque chose est cassé : décrire le problème",
+   "text": "Un technicien ne peut apporter les bonnes pièces que s'il sait ce qui ne va pas. Dites quatre choses, de préférence dans cet ordre :\n\n1. **Qu'est-ce** que c'est, et **où** ? Die Heizung im Kinderzimmer wird nicht warm.\n2. **Depuis quand ?** **Seit** Sonntagabend. Avec seit, on emploie le présent, parce que c'est toujours vrai.\n3. **Qu'est-ce que cela entraîne ?** Employez **wegen** + nom ou **weil** + phrase : **Wegen** der Kälte schläft das Kind schlecht. = Das Kind schläft schlecht, **weil** es so kalt ist. Quand les gens parlent, vous entendez aussi wegen dem Lärm, avec le datif. Dans une lettre, écrivez wegen **des** Lärms.\n4. **Qu'avez-vous déjà fait ?** Obwohl wir alle Fenster geschlossen haben, zieht es.\n\nPhrases utiles pour les dégâts :\n\n• Etwas **funktioniert nicht**, **geht nicht an**, **geht nicht mehr aus**.\n• L'eau **tropft** (tombe goutte à goutte) ou **läuft** (coule).\n• Die Wand ist **feucht** (un peu mouillée). Après un certain temps, il y a du **Schimmel** : des taches sombres qui sentent mauvais et peuvent rendre malade. Signalez-le tôt.",
+   "head": [
+    "le problème",
+    "en français"
+   ],
+   "tableCells": [
+    null,
+    [
+     "De l'eau goutte du plafond dans la salle de bains.",
+     "On ne peut pas monter le chauffage.",
+     "La sonnette ne fonctionne pas, les visiteurs doivent frapper.",
+     "L'eau de la baignoire ne s'écoule pas.",
+     "Il y a de la moisissure dans le coin derrière l'armoire."
+    ]
+   ],
+   "examples": [
+    "Depuis trois jours, nous n'avons que de l'eau froide.",
+    "Comme la serrure est cassée, tout le monde peut entrer dans l'immeuble.",
+    "Bien que je chauffe tous les jours, la pièce reste froide."
+   ],
+   "checks": [
+    [
+     "Quel mot convient ?",
+     "Un nom suit : wegen + génitif.",
+     "weil demande une phrase entière avec un verbe à la fin.",
+     "obwohl demande aussi une phrase entière, et il exprime une opposition."
+    ],
+    [
+     "L'ascenseur s'est arrêté lundi. Il est toujours en panne. Quelle phrase est juste ?",
+     "seit + présent : cela a commencé lundi et c'est toujours vrai.",
+     "Le passé voudrait dire que c'est fini. Pour ce qui est encore vrai, l'allemand emploie le présent après seit.",
+     "vor Montag = avant lundi."
+    ],
+    [
+     "Écoutez. Quel est le problème ?",
+     "L'eau sort par le bas et le sol est mouillé.",
+     "Il y a de l'eau, mais au mauvais endroit.",
+     "Elle dit : „Unsere Waschmaschine läuft.“"
+    ]
+   ]
+  },
+  {
+   "title": "Demander la réparation : pour quand ?",
+   "text": "Vous ne réparez pas le chauffage vous-même, et le propriétaire non plus. Il le **fait réparer** : Er **lässt** die Heizung **reparieren**. Votre demande est donc celle-ci :\n\n**Ich bitte Sie, die Heizung bis Freitag reparieren zu lassen.**\n\nL'ordre à la fin est fixe : reparieren **zu lassen**. La date est importante. Sans **bis Freitag**, personne ne sait quand c'est trop tard.\n\nTrois règles vous protègent :\n\n1. **Signalez les dégâts tout de suite.** La loi le demande. Si vous attendez et que le dégât s'aggrave, vous devrez peut-être en payer une partie.\n2. **Faites-le par écrit**, avec une photo et la date, même après un appel. Vous pourrez le prouver plus tard.\n3. **Ne payez pas simplement moins de loyer.** En cas de problème grave, la loi permet un loyer plus bas. Mais si vous retirez trop, vous risquez de perdre le logement. Demandez d'abord conseil à un **Mieterverein**, une association qui aide les locataires pour les questions juridiques. Les membres paient une cotisation annuelle.\n\nEn cas d'urgence, par exemple quand de l'eau coule d'un tuyau, appelez tout de suite, même le soir.",
+   "head": [
+    "phrase",
+    "ton"
+   ],
+   "tableCells": [
+    null,
+    [
+     "(aimable)",
+     "(très poli)",
+     "(clair, avec un délai)",
+     "(la deuxième fois)"
+    ]
+   ],
+   "examples": [
+    "Le propriétaire a fait remplacer les fenêtres l'année dernière.",
+    "Je serais content que vous puissiez vous en occuper bientôt.",
+    "En cas d'urgence, appelez la gérance, s'il vous plaît."
+   ],
+   "checks": [
+    [
+     "Quelle phrase est juste ?",
+     "D'abord le verbe principal, puis zu lassen tout à la fin.",
+     "zu va avec le dernier verbe : zu lassen.",
+     "lassen doit être à la fin, avec zu devant."
+    ],
+    [
+     "Que faites-vous d'abord ?",
+     "Vite, et avec une preuve écrite.",
+     "Les dégâts doivent être signalés tout de suite.",
+     "C'est risqué. Demandez conseil avant de payer moins."
+    ]
+   ]
+  },
+  {
+   "title": "Le bruit : d'aimable à ferme",
+   "text": "La plupart des voisins ne savent pas qu'ils font du bruit. Commencez donc **aimablement** et en personne. Sonnez, dites qui vous êtes et quel est le problème. Dites ensuite ce que vous souhaitez.\n\nEmployez des phrases avec **ich**, comme après une dispute : **Ich** kann nicht schlafen. C'est plus facile à entendre que Sie sind zu laut!\n\nSi rien ne change, vous pouvez monter d'un cran à la fois. Regardez le tableau : la question polie Könnten Sie …? devient une affirmation : **Ich habe Sie schon zweimal gebeten, …** Vous restez poli, mais clair. La dernière étape est une lettre au propriétaire. Notez **quand** il y a eu du bruit et pendant **combien de temps**.\n\nEt si c'est **vous** qui faites du bruit ? Excusez-vous sans longue explication et proposez quelque chose : **Das tut mir leid. Ich habe nicht gewusst, dass man das bei Ihnen so gut hört. Ab zehn mache ich die Musik aus.**\n\nLa meilleure solution est une règle pour les deux côtés : Er darf bis acht üben, **dafür** ist es danach ruhig.\n\n**Votre voix** compte autant que les mots. Parlez lentement et baissez la voix à la fin. Si chaque mot est fort, cela sonne fâché, même avec bitte.",
+   "head": [
+    "étape",
+    "vous dites"
+   ],
+   "examples": [
+    "Excusez le bruit, nous aurons bientôt fini.",
+    "Pouvons-nous trouver une solution ensemble ?",
+    "Le samedi, on entend la télévision des voisins jusque dans notre chambre."
+   ],
+   "checks": [
+    [
+     "Que dites-vous ?",
+     "La première fois : aimable, avec une raison et une proposition.",
+     "C'est beaucoup trop fort pour la première fois.",
+     "Ce n'est pas vrai. C'est la première fois."
+    ],
+    [
+     "Quelle forme est juste ?",
+     "bitten – bat – hat gebeten.",
+     "geboten vient de bieten = offrir.",
+     "gebetet vient de beten = prier Dieu."
+    ],
+    [
+     "Écoutez. Comment réagit la femme ?",
+     "Elle trouve cela gênant et baisse tout de suite la musique.",
+     "Elle n'est pas en colère contre le voisin, elle est gênée.",
+     "Elle comprend tout de suite : „Ich mache sofort leiser.“"
+    ]
+   ]
+  },
+  {
+   "title": "Déménager",
+   "text": "Si vous voulez déménager, vous mettez fin au bail vous-même : **Ich kündige den Mietvertrag.** Pour les locataires, la **Kündigungsfrist** normale est de **trois mois**, quelle que soit la durée de votre séjour dans le logement.\n\nLa lettre doit être chez le propriétaire **au plus tard le troisième jour ouvrable du mois**. Ce mois compte alors encore. Exemple : la lettre arrive le 2 mars. Le contrat se termine le 31 mai. Si elle arrive le 20 mars, la fin est le 30 juin.\n\nLa **forme** est stricte : sur papier, avec votre signature à la main. Un e-mail, une photo ou un message ne suffit **pas**. Si deux personnes ont signé le contrat, toutes les deux doivent signer la lettre. Si votre contrat a une fin fixe, ou s'il dit que personne ne peut le résilier la première année, demandez d'abord conseil.\n\nVient ensuite **die Übergabe** (l'état des lieux de sortie) : vous et le propriétaire parcourez le logement vide et notez son état (**der Zustand**), les dégâts, les chiffres des compteurs et le nombre de clés que vous rendez. Cette liste est **das Protokoll**. Lisez-la avant de la signer.\n\n**Qui doit repeindre ?** Regardez dans le contrat. Mais toutes les règles qui y figurent ne sont pas valables. Si elle vous paraît injuste, demandez au Mieterverein avant d'acheter de la peinture.",
+   "head": [
+    "vous voulez …",
+    "vous écrivez"
+   ],
+   "tableCells": [
+    [
+     "mettre fin au contrat",
+     "obtenir une confirmation",
+     "prendre rendez-vous pour l'état des lieux",
+     "récupérer votre caution"
+    ],
+    null
+   ],
+   "examples": [
+    "Avant de déménager, nous avons nettoyé l'appartement à fond.",
+    "Le procès-verbal indique que le sol a une tache.",
+    "L'appartement est en bon état."
+   ],
+   "checks": [
+    [
+     "Qu'est-ce qui est juste ?",
+     "Sur papier, signé et à temps : au plus tard le troisième jour ouvrable de mars.",
+     "Un e-mail ne compte pas pour la fin d'un bail.",
+     "Alors c'est beaucoup trop tard. Les trois mois ne commenceraient qu'à ce moment-là."
+    ],
+    [
+     "Quel verbe convient ?",
+     "einen Vertrag kündigen = mettre fin à un contrat.",
+     "On peut entlassen une personne, par exemple un salarié. On ne peut pas le faire avec un contrat.",
+     "beschließen = décider. Cela ne met pas fin au contrat."
+    ]
+   ]
+  },
+  {
+   "title": "Décrire et comparer des appartements",
+   "text": "Quand vous décrivez un appartement, vous avez besoin de trois choses vues dans des leçons précédentes.\n\n**1. Où est-ce, ou bien où le met-on ?** Der Tisch **steht am** Fenster (où ? datif). Ich **stelle** ihn **ans** Fenster (vers où ? accusatif).\n\n**2. Les propositions relatives.** Elles relient deux informations : Das ist die Küche, **in der** wir auch essen. Wir haben einen Balkon, **auf dem** genau zwei Stühle Platz haben.\n\n**3. La comparaison.** Die Wohnung in der Stadt ist zwar **kleiner als** die andere, **aber** sie liegt zentraler. Je größer die Wohnung ist, desto mehr kostet das Heizen.\n\nL'espace derrière votre porte est **der Flur** (l'entrée, le couloir). Certains disent **der Gang** ou **der Korridor**. Beaucoup d'annonces emploient des abréviations pour les étages : **UG** (Untergeschoss, sous le sol), **EG** (Erdgeschoss), **1. OG** (Obergeschoss). **die Etage** est un autre mot pour der Stock, et **der Lift** pour der Aufzug.\n\n**möbliert** veut dire que les meubles font partie du logement. **einrichten**, c'est ce que vous faites vous-même : vous choisissez des meubles, vous accrochez des tableaux, vous rendez le logement agréable.\n\nUne chambre pour une personne est **ein Einzelzimmer**. Et dans le sud, beaucoup de gens disent **heim** pour nach Hause : Ich gehe heim.\n\nDites ce qui compte **pour vous** : Mir ist wichtig, dass es ruhig ist.",
+   "head": [
+    "sujet",
+    "appartement A",
+    "appartement B"
+   ],
+   "tableCells": [
+    [
+     "(la taille)",
+     "(la situation)",
+     "(le loyer)",
+     "(l'immeuble)",
+     "(l'état)"
+    ],
+    null,
+    null
+   ],
+   "examples": [
+    "Bien que l'appartement B soit plus cher, je le prendrais.",
+    "Le couloir est si étroit qu'aucune armoire n'y entre.",
+    "L'étagère que tu cherches est maintenant à la cave."
+   ],
+   "checks": [
+    [
+     "Quel pronom relatif convient ?",
+     "Où jouent-ils ? in + datif, das Zimmer : in dem.",
+     "das répondrait à la question vers où : in das wir gehen.",
+     "den est l'accusatif masculin. C'est das Zimmer."
+    ],
+    [
+     "Regardez le tableau. Quel appartement convient à Renate ?",
+     "Au rez-de-chaussée, avec une terrasse.",
+     "Au quatrième étage sans ascenseur : elle devrait monter les escaliers.",
+     "L'appartement A a beaucoup de marches et rien sur un balcon."
+    ]
+   ]
+  },
+  {
+   "title": "Les sons : h, et le ch de feucht",
+   "text": "**Le h au début** d'un mot ou d'une partie d'un mot est un souffle net : **H**aus, **H**eizung, **H**of, Treppen**h**aus, ab**h**olen, be**h**alten. Mettez la main devant la bouche. Vous devez sentir l'air. Si vous l'oubliez, **Haus** devient **aus**, et personne ne vous comprend.\n\n**Le h après une voyelle** est muet. Il rend seulement la voyelle longue : Ru**h**e, wo**h**nen, se**h**r, Stu**h**l. On ne prononce pas ce h.\n\n**ch a deux sons.** Après a, o, u et au, il vient du fond de la bouche : Na**ch**bar, Lo**ch**, Bu**ch**, au**ch**. Après toutes les autres lettres, il est doux et vient de l'avant : i**ch**, Kü**ch**e, ni**ch**t, mö**ch**te, eu**ch**. Dans **feucht**, on entend eu, c'est donc le son doux : feu**ch**t. Si c'est difficile, dites **ja** sans la voix, seulement avec de l'air. (Dans **sechs** et **wechseln**, chs se prononce comme ks.)\n\n**-ig** à la fin se prononce comme -ich chez beaucoup de gens, et c'est la norme : ruh**ig**, fäll**ig**. Dans le sud, on entend souvent -ik.\n\nLisez cette phrase trois fois : **Herr Hoffmann heizt nicht, deshalb ist die Küche feucht.**",
+   "note": "En français, le h ne se prononce pas. En allemand, au début d'un mot, il faut l'entendre : **Haus** n'est pas **aus**. Attention aussi à **ch** : ce n'est ni le « ch » de « chat » ni un « k ».",
+   "head": [
+    "mots",
+    "ce qu'on entend"
+   ],
+   "tableCells": [
+    null,
+    [
+     "le h est un souffle net",
+     "le h est muet, la voyelle est longue",
+     "ch doux, à l'avant",
+     "ch dur, au fond"
+    ]
+   ],
+   "examples": [
+    "Derrière la maison, il y a une cour tranquille.",
+    "La nuit aussi, c'était assez humide.",
+    "Je voudrais vous rendre visite aujourd'hui."
+   ],
+   "checks": [
+    [
+     "Écoutez. Quel mot entendez-vous ?",
+     "On entend le souffle du h au début, puis s-t.",
+     "Auto n'a pas de h et finit par o.",
+     "Außen n'a pas de h et a deux syllabes."
+    ],
+    [
+     "Quel mot a le même ch que feucht ? Dites-les à voix haute.",
+     "Après ei, le ch est doux, comme après eu.",
+     "Après o, il vient du fond de la bouche.",
+     "Après a, il vient du fond de la bouche."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "La partie 5 de la compréhension écrite du Goethe/ÖSD B1 donne un texte avec des règles comme celui-ci et quatre questions à trois réponses. Lisez d'abord la question, puis trouvez la bonne partie du texte. **die Kohle** = matière noire pour le feu (le charbon).",
+   "checks": [
+    [
+     "Quelle fin est juste ?",
+     "„Wer einmal länger feiern möchte, sollte die anderen einige Tage vorher informieren.“",
+     "Le dimanche, il faut être particulièrement calme.",
+     "C'est possible de temps en temps, si les autres le savent."
+    ],
+    [
+     "Quelle fin est juste ?",
+     "Une entreprise le fait, et le coût est compris dans les Nebenkosten.",
+     "Aucun locataire n'a à nettoyer. Une entreprise vient.",
+     "Ici, le gardien s'occupe seulement des dégâts."
+    ],
+    [
+     "Quelle fin est juste ?",
+     "Les meubles n'ont pas le droit de rester dans la cour. On appelle la Müllabfuhr, même pour un seul objet.",
+     "„Möbel … dürfen dort nicht abgestellt werden.“",
+     "On va le voir quand quelque chose est abîmé."
+    ],
+    [
+     "Quelle fin est juste ?",
+     "Il faut une autorisation écrite, et avant l'arrivée du chien.",
+     "L'autorisation vient du propriétaire, pas du gardien.",
+     "Le règlement ne demande pas l'avis des voisins."
+    ]
+   ]
+  },
+  {
+   "task": "Cet appartement conviendrait-il à ces personnes ? Lisez l'annonce et les phrases.",
+   "checks": [
+    [
+     "Vrai ou faux ?",
+     "L'appartement n'est loué que pour deux ans, jusqu'au retour du propriétaire.",
+     "„Die Wohnung wird für zwei Jahre vermietet.“"
+    ],
+    [
+     "Vrai ou faux ?",
+     "möbliert = les meubles sont déjà là.",
+     "Regardez le premier mot de l'annonce."
+    ],
+    [
+     "Vrai ou faux ?",
+     "Le chauffage et l'eau sont compris, mais l'électricité et internet se paient à part.",
+     "„Strom und Internet extra.“"
+    ]
+   ]
+  },
+  {
+   "task": "Ce mot est affiché à côté de la porte d'entrée. **rüber** = chez nous, de l'autre côté.",
+   "checks": [
+    [
+     "Que faut-il faire si la fête est trop bruyante ?",
+     "„… klopfen Sie bitte einfach.“",
+     "Alors c'est trop tard, et elle ne le propose pas.",
+     "Elle veut régler cela directement avec les voisins."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "wegen s'emploie seulement avec un nom. Avec une phrase entière, employez weil, avec le verbe à la fin.",
+  "zu va avec le dernier verbe : reparieren zu lassen.",
+  "C'est toujours vrai, l'allemand emploie donc le présent après seit.",
+  "stehen répond à la question où : am + datif. ans va avec stellen.",
+  "Le lit est contre le mur. La préposition doit être devant le pronom relatif.",
+  "bitten – gebeten. geboten va avec bieten.",
+  "Rücksicht nehmen auf + accusatif."
+ ],
+ "cloze": {
+  "task": "Après l'appel, Oleh écrit à Herr Keller. Choisissez le bon mot pour chaque trou. C'est à quoi ressemblent les trous au DTZ (compréhension écrite, partie 5) et à l'examen telc B1 (Sprachbausteine, partie 1).",
+  "why": [
+   "Cela a commencé dimanche soir et c'est toujours le cas : seit. ab regarde vers l'avenir.",
+   "Devant un nom, et c'est la raison : wegen + génitif.",
+   "Il est venu, mais rien n'a changé : une opposition, avec le verbe à la fin.",
+   "Le lit est contre le mur : an + datif : an der.",
+   "Herr Keller le fait réparer par quelqu'un : bitten … reparieren zu lassen.",
+   "jemand est le sujet de la proposition relative : jemand, der … öffnet.",
+   "Une question indirecte sur l'heure : wann."
+  ]
+ },
+ "produce": {
+  "startsTask": "Parlez d'abord. Réagissez à voix haute à ces situations. Regardez ensuite une réponse possible.",
+  "startsText": [
+   "Bonsoir, j'habite à côté. Pourriez-vous baisser un peu la musique, s'il vous plaît ? Je dois me lever tôt demain.",
+   "Je vous ai déjà demandé deux fois de faire moins de bruit après dix heures. Pouvons-nous trouver une solution, s'il vous plaît ?",
+   "Je suis désolé, je ne le savais pas. Je vais mettre un tapis dans le couloir.",
+   "Mon appartement est clair et a un balcon sur lequel j'aime prendre le petit déjeuner. Malheureusement, la salle de bains est très petite.",
+   "Qu'est-ce qui est compris dans les charges ? Et de combien était le dernier décompte ?"
+  ],
+  "task": "Écrivez maintenant un e-mail à votre propriétaire, Frau Peters. De l'eau goutte du plafond dans votre salle de bains. Écrivez environ 80 à 100 mots et dites quelque chose sur les quatre points. Au DTZ, on a 30 minutes pour un message comme celui-ci.",
+  "points": [
+   "Qu'est-ce qui est abîmé, et depuis quand ?",
+   "Qu'est-ce que cela entraîne ?",
+   "Que doit faire Frau Peters, et pour quand ?",
+   "Quand le technicien peut-il venir ?"
+  ],
+  "check": [
+   "J'ai écrit quelque chose sur les quatre points, avec la formule de salutation et la formule de fin.",
+   "On comprend clairement ce qui est abîmé, où et depuis quand.",
+   "Une phrase contient … zu lassen, avec une date.",
+   "J'ai employé wegen avec un nom ou weil avec le verbe à la fin.",
+   "Je reste poli, mais mon souhait est clair."
+  ]
+ },
+ "words": [
+  [
+   "habitant",
+   "Les habitants de l'immeuble se connaissent bien."
+  ],
+  [
+   "état",
+   "Dans quel état était la salle de bains ?"
+  ],
+  [
+   "cage d'escalier",
+   "La lumière de la cage d'escalier est en panne."
+  ],
+  [
+   "couloir, entrée",
+   "Accroche ta veste dans l'entrée, s'il te plaît !"
+  ],
+  [
+   "cour",
+   "Il y a un vieil arbre dans la cour."
+  ],
+  [
+   "terrasse",
+   "Quand il fait beau, nous mangeons sur la terrasse."
+  ],
+  [
+   "baignoire",
+   "Après le travail, j'aime m'allonger dans la baignoire."
+  ],
+  [
+   "sonnette",
+   "Appuyez deux fois sur la sonnette, s'il vous plaît."
+  ],
+  [
+   "sonner",
+   "On a sonné, tu vas ouvrir ?"
+  ],
+  [
+   "frapper (à la porte)",
+   "Veuillez frapper avant d'entrer."
+  ],
+  [
+   "entrer",
+   "Entrez, la porte est ouverte !"
+  ],
+  [
+   "bruit",
+   "Le bruit du chantier commence à sept heures."
+  ],
+  [
+   "calme, silencieux",
+   "La nuit, c'est tout à fait silencieux ici."
+  ],
+  [
+   "égard, considération",
+   "Merci de votre compréhension !"
+  ],
+  [
+   "humide",
+   "La serviette est encore humide."
+  ],
+  [
+   "moisissure",
+   "Nous devons signaler tout de suite la moisissure dans la salle de bains."
+  ],
+  [
+   "chauffer",
+   "Nous chauffons peu la chambre."
+  ],
+  [
+   "climatisation",
+   "En été, la climatisation du bureau est trop froide."
+  ],
+  [
+   "meublé",
+   "Pour la première année, je cherche une chambre meublée."
+  ],
+  [
+   "équipement, aménagement ; établissement",
+   "L'équipement de la cuisine appartient au propriétaire."
+  ],
+  [
+   "meubler, aménager",
+   "Elle a très joliment aménagé sa chambre."
+  ],
+  [
+   "décorer",
+   "Nous décorons la salle avec des fleurs."
+  ],
+  [
+   "frais, coûts",
+   "Le propriétaire paie les frais de la réparation."
+  ],
+  [
+   "décompte",
+   "Avez-vous déjà reçu le décompte de l'année dernière ?"
+  ],
+  [
+   "compris, inclus",
+   "Le petit déjeuner est compris."
+  ],
+  [
+   "y compris, jusqu'à … inclus",
+   "Le magasin est fermé jusqu'à samedi inclus."
+  ],
+  [
+   "échu, à payer",
+   "Le prochain paiement est à effectuer le 1er avril."
+  ],
+  [
+   "dedans",
+   "Il n'y a plus rien dans le sac."
+  ],
+  [
+   "service des ordures",
+   "Le service des ordures passe tous les mardis."
+  ],
+  [
+   "barbecue",
+   "Mets encore deux saucisses sur le barbecue !"
+  ],
+  [
+   "bien rangé, en ordre",
+   "Chez Tim, c'est rarement bien rangé."
+  ],
+  [
+   "approfondi, soigneux",
+   "Lisez le contrat à fond !"
+  ],
+  [
+   "restant, de reste",
+   "Reste-t-il de la soupe ?"
+  ],
+  [
+   "seul, séparément",
+   "Peut-on aussi acheter les chaises à l'unité ?"
+  ],
+  [
+   "cabane",
+   "Pendant les vacances, nous avons logé dans une cabane à la montagne."
+  ],
+  [
+   "location (mise en location)",
+   "La location aux touristes est interdite ici."
+  ],
+  [
+   "agent immobilier",
+   "L'agent immobilier nous a montré trois appartements."
+  ],
+  [
+   "préavis",
+   "Quel est le préavis dans votre contrat ?"
+  ]
+ ],
+ "practice": [
+  [
+   "Qu'est-ce qui va ensemble ?",
+   "vermitteln = mettre deux parties en relation, ici : le locataire et le propriétaire."
+  ],
+  [
+   "Le panneau dit : „Im Flur dürfen keine Sachen abgestellt werden.“ Que veut-il dire ?",
+   "dürfen + kein = c'est interdit."
+  ],
+  [
+   "Écoutez le message. Qu'est-ce qui est juste ?",
+   "Pas d'eau de huit heures à midi. L'électricité fonctionne normalement."
+  ],
+  [
+   "Écrivez le mot. Il commence par f.",
+   "feucht = un peu mouillé. Dites-le avec le ch doux."
+  ],
+  [
+   "Écrivez le mot. Il commence par R.",
+   "Rücksicht nehmen auf + accusatif = penser aux autres."
+  ],
+  [
+   "Écrivez le mot. Il commence par f.",
+   "fällig = l'argent doit être là ce jour-là."
+  ],
+  [
+   "Écrivez le mot à la bonne forme.",
+   "À l'écrit : wegen + génitif, der Umzug → des Umzugs. À l'oral, beaucoup disent wegen dem Umzug."
+  ],
+  [
+   "Écoutez et écrivez le mot qui manque.",
+   "heizen, avec un h net au début."
+  ],
+  [
+   "La sonnette est tombée en panne hier, et elle ne marche toujours pas. Quelle phrase est juste ?",
+   "seit + présent pour quelque chose qui est toujours vrai."
+  ],
+  [
+   "Écrivez le verbe à la bonne forme.",
+   "Quelqu'un d'autre le fait pour moi : ich lasse … reparieren."
+  ],
+  [
+   "Mettez les mots dans l'ordre. Commencez par « Ich ».",
+   "À la fin : reparieren zu lassen."
+  ],
+  [
+   "Reliez les deux phrases.",
+   "La raison est dans la partie avec weil. Après la virgule, le verbe vient tout de suite."
+  ],
+  [
+   "Dites-le comme une règle, avec le passif.",
+   "darf + nicht + participe passé + werden. Il n'y a pas de sujet ici."
+  ],
+  [
+   "Dites la règle en allemand courant.",
+   "sind … zu schließen = doivent être fermées."
+  ],
+  [
+   "Écoutez deux voisins. Qu'est-ce qui est juste ?",
+   "L'autre voisin avait du courant. La panne est donc dans un seul appartement."
+  ],
+  [
+   "Écrivez le pronom relatif.",
+   "Où ? auf + datif, der Balkon : auf dem."
+  ],
+  [
+   "Écrivez le mot à la bonne forme.",
+   "Vers où ? in + accusatif : in den Flur."
+  ],
+  [
+   "Vous voulez être ferme mais poli. Quelle phrase est juste ?",
+   "bitten + accusatif (Sie), puis zu + verbe."
+  ],
+  [
+   "Mettez les mots dans l'ordre. Commencez par « Könnten Sie bitte ».",
+   "Le verbe machen est à la fin."
+  ],
+  [
+   "Écoutez. Quand le contrat se termine-t-il ?",
+   "Mai, juin et juillet comptent. Le contrat se termine le dernier jour de juillet."
+  ],
+  [
+   "Écrivez le mot qui manque.",
+   "On nomme le dernier jour : zum + date."
+  ],
+  [
+   "Écoutez et écrivez le mot qui manque.",
+   "gründlich = on nettoie chaque recoin."
+  ],
+  [
+   "Écrivez le mot. Il commence par ü.",
+   "übrig sein = rester."
+  ],
+  [
+   "Vous comparez deux chambres. Quelle phrase est juste ?",
+   "Comparatif + als. En allemand standard, wie ne s'emploie qu'après so … : so groß wie."
+  ],
+  [
+   "Écrivez le mot qui manque.",
+   "je + comparatif, puis desto ou umso + comparatif."
+  ],
+  [
+   "Faites une seule phrase avec une proposition relative.",
+   "an + datif : an der. La proposition est entre deux virgules."
+  ],
+  [
+   "Écrivez le verbe à la bonne forme.",
+   "Pas réel, au passé : kommen prend sein, donc gekommen wäre."
+  ],
+  [
+   "Complétez la phrase avec deux mots.",
+   "nicht brauchen + zu = ce n'est pas nécessaire."
+  ],
+  [
+   "Écrivez le mot à la bonne forme.",
+   "der Student fait partie des noms en -n : mit einem Studenten."
+  ],
+  [
+   "Reliez les deux phrases.",
+   "Le fait qui devrait les arrêter est dans la partie avec obwohl."
+  ],
+  [
+   "Dites en allemand : Depuis lundi, le chauffage de notre chambre ne fonctionne pas.",
+   ""
+  ],
+  [
+   "Dites en allemand : Pourriez-vous envoyer quelqu'un qui répare la serrure ?",
+   ""
+  ]
+ ]
+}
