@@ -1,0 +1,723 @@
+{
+ "title": "Në spital: shëndeti, sigurimi, telefoni — In der Klinik: Gesundheit, Versicherung, Telefon",
+ "intro": "Në A2 mësuat të thoni **Mir tut der Hals weh** dhe të caktoni një takim. Tani gjërat bëhen më serioze: përshkruani saktë një dhimbje, përgatiteni për një operacion, lexoni fletëudhëzuesin e një ilaçi dhe flisni në telefon me një klinikë. Mësoni gjithashtu kë të pyesni kur një fjalë ose një çmim nuk është i qartë. Ky mësim mëson gjuhën. Ai nuk e zëvendëson mjekun.",
+ "goals": [
+  "të përshkruani saktë dhimbjen: ku, që kur, sa e fortë, çfarë ndihmon",
+  "të gjeni vendin e duhur: klinika, **116 117**, urgjenca ose **112**",
+  "të kërkoni fjalë të thjeshta para një operacioni: **Könnten Sie mir das bitte einfacher erklären?**",
+  "të lexoni fletëudhëzuesin e një ilaçi dhe të pyesni për efektet anësore",
+  "të bëni një telefonatë, të lini një mesazh dhe të shkruani një shënim telefonik"
+ ],
+ "dialogue": {
+  "scene": "Amina punon sot në mëngjes në repart. Pacienti i saj, zoti Ahrens, sot do të operohet në gju. Së pari dëgjoni dhe përgjigjuni pyetjeve. Pastaj lexoni tekstin: cilat fjalë përshkruajnë dhimbjen dhe cilat fjalë përshkruajnë frikën e tij? **die Skala** = shkalla, këtu nga 0 deri në 10.",
+  "lines": [
+   "Mirëmëngjes, zoti Ahrens. A fjetët mirë?",
+   "Për fat të keq, jo. Gjithë natën jam djersitur dhe gjuri ende më dhemb.",
+   "Sa e fortë është dhimbja në një shkallë nga zero deri në dhjetë?",
+   "Kur rri shtrirë, ndoshta tre. Por sapo e lëviz këmbën, shtatë.",
+   "Po e shënoj. A po merrni për momentin ndonjë ilaç kundër dhimbjeve?",
+   "Jo. Tabletën e fundit e mora dje në drekë.",
+   "Mirë. Tani do t’ju matet edhe tensioni. Mbajeni krahun krejt të qetë, ju lutem.",
+   "Kam frikë nga operacioni. Mjekja dje foli shumë shpejt.",
+   "Atëherë do ta njoftoj menjëherë. Le t’jua shpjegojë edhe një herë me qetësi.",
+   "Faleminderit. Kjo më qetëson."
+  ],
+  "checks": [
+   [
+    "Kur është dhimbja më e fortë?",
+    "„Sobald ich das Bein bewege, sieben.“",
+    "Kur rri shtrirë, është vetëm tre.",
+    "Atje vetëm i matet tensioni. Ai nuk thotë asgjë për dhimbje."
+   ],
+   [
+    "Çfarë bën Amina, meqë ai ka frikë?",
+    "Ajo njofton mjekjen, e cila duhet t’i shpjegojë gjithçka edhe një herë.",
+    "Kjo është puna e mjekes. Amina vetëm ia përcjell mesazhin.",
+    "Ajo vetëm e pyet nëse merr diçka."
+   ],
+   [
+    "E saktë apo e gabuar? Herr Ahrens hat gestern Abend eine Tablette genommen.",
+    "Tabletën e fundit e mori në drekë: „gestern Mittag“.",
+    "Kushtojini vëmendje kohës së ditës: Mittag, jo Abend."
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "title": "Përshkruajeni saktë",
+   "text": "„Më dhemb“ nuk mjafton për mjekun. Pesë të dhëna ndihmojnë: **ku**, **që kur**, **sa e fortë**, **çfarë e përmirëson ose e përkeqëson** dhe **çfarë merrni**. Përgatitini në shtëpi dhe shkruajini.\n\nShikoni gramatikën që ju duhet:\n\n• **Që kur:** seit + rasa dhanore (Dativ), ose seitdem + fjali e varur. Folja mbetet në kohën e tashme, sepse ende dhemb: Es **tut** seit Montag weh.\n• **Më mirë ose më keq:** je … desto: **Je länger** ich sitze, **desto schlimmer** wird es. Ose një fjali e varur me wenn dhe sobald.\n• **Sa e fortë:** shpesh e dëgjoni pyetjen me një shkallë nga null deri në zehn. Null do të thotë pa dhimbje.\n\n**spüren** është një folje e dobishme: diçka e vëreni me trupin tuaj: Ich spüre meine Finger nicht mehr.\n\nNdonjëherë mjekët pyesin se si është dhimbja. Mjafton të kuptoni dy fjalë: **stechend** (sikur dikush po ju ngul një gjilpërë) dhe **dumpf** (e thellë dhe jo e mprehtë). Nëse nuk e gjeni fjalën, tregoni vendin dhe thoni: Hier, genau hier.",
+   "head": [
+    "mjeku pyet",
+    "mund të përgjigjeni"
+   ],
+   "examples": [
+    "Dhimbja vjen gjithmonë natën dhe zbret deri në këmbë.",
+    "Që nga aksidenti nuk mund t’i lëviz mirë dy gishta.",
+    "Sapo ha diçka, ndihem më mirë."
+   ],
+   "checks": [
+    [
+     "Mjeku pyet: „Seit wann haben Sie die Schmerzen?“ Cila përgjigje është e saktë?",
+     "seitdem + fjali e varur, dhe dhimbja është ende aty: koha e tashme.",
+     "Kjo tregon për një kohë që ka kaluar. Nuk i përgjigjet pyetjes.",
+     "vor zwei Wochen është një çast i vetëm në të shkuarën. Nuk shkon me kohën e tashme."
+    ],
+    [
+     "Dëgjoni një pacient. Çfarë ia lehtëson dhimbjen?",
+     "Kur ecën shumë, pothuajse nuk ndien asgjë.",
+     "Në zyrë, ku rri ulur, është më keq se kurrë.",
+     "Ai nuk thotë asgjë për ilaçe."
+    ],
+    [
+     "Cila fjalë shkon këtu? Je öfter ich die Treppe steige, ___ stärker wird der Schmerz im Knie.",
+     "je … desto, të dyja me shkallën krahasore.",
+     "dann shkon me wenn, jo me je.",
+     "als qëndron pas shkallës krahasore, kur krahasoni dy gjëra."
+    ]
+   ]
+  },
+  {
+   "title": "Ich habe mir den Finger verbrannt: trupi",
+   "text": "Kur lëndoni një pjesë të trupit tuaj, gjermanishtja nuk thotë „gishtin tim“. Personi qëndron në **rasën dhanore** (Dativ) dhe pjesa e trupit merr **der, die, das**: Ich habe **mir den** Finger verbrannt. Këtë e njihni nga Ich wasche mir die Hände.\n\nPse rasa dhanore? Pjesa e trupit (den Finger) është tashmë në rasën kallëzore (Akkusativ) të fjalisë. Nëse nuk ka një kundrinë të tillë në rasën kallëzore, përdorni **mich**: Ich habe **mich** verletzt. Ich habe **mich** erkältet. Përdoret **mich** edhe kur pjesa e trupit vjen pas **an**: Ich habe **mich an der** Schulter verletzt.\n\nEmri është **die Verletzung**. Dikujt që është i sëmurë ose i lënduar i thoni **Gute Besserung!**\n\nMe **wehtun** pjesa e trupit është kryefjala: Mir **tut** die Brust weh. Mir **tun** die Knochen weh.\n\nDisa shenja që mund t’i shihni ose t’i ndieni: një **Wunde** mund të **bluten**. Dikush është **blass** (pa ngjyrë në fytyrë), **schwitzt** ose është **erschöpft** (shumë më tepër se i lodhur). Infermierja i shënon shenja të tilla.\n\n**Tani tingujt.** Për **pf** mbyllni buzët për p dhe lëreni ajrin të kalojë menjëherë te f: **Pf**laster, Kno**pf**, Tro**pf**en, Ko**pf**. Në veri shumë njerëz në fillim të fjalës thonë vetëm f.\n\n**ch** ka dy tinguj. Pas **a, o, u, au** vjen nga fundi i gojës: Na**ch**t, Kno**ch**en, Bau**ch**. Pas të gjithë tingujve të tjerë është i lehtë dhe vjen nga pjesa e përparme: ni**ch**t, lei**ch**t, Mil**ch**, Kö**ch**in. Te **chs** zakonisht dëgjoni ks: sechs, wachsen.",
+   "head": [
+    "pjesa e trupit",
+    "çfarë ndodhi"
+   ],
+   "examples": [
+    "Je zbehur krejt! Më mirë ulu.",
+    "A e ke thyer dorën apo vetëm e ke goditur?",
+    "Pas tri turneve të natës ajo ishte krejtësisht e rraskapitur."
+   ],
+   "checks": [
+    [
+     "Cila fjali është e saktë?",
+     "Personi në rasën dhanore, pjesa e trupit me nyjë: mir die Nase.",
+     "Tashmë ka një kundrinë në rasën kallëzore: die Nase. Prandaj personi është mir.",
+     "brechen me kundrinë në rasën kallëzore (die Nase) merr haben."
+    ],
+    [
+     "Cila fjalë shkon këtu? Er hat ___ beim Sport verletzt, aber nicht schlimm.",
+     "Ai lëndoi veten, dhe për er fjala është sich, si në rasën kallëzore, ashtu edhe në atë dhanore.",
+     "ihm do të ishte një person tjetër. Për veten e tij thoni sich.",
+     "edhe ihn do të ishte një person tjetër."
+    ],
+    [
+     "Dëgjoni. Në cilën fjalë ch është ndryshe nga te Nacht?",
+     "Pas l tingulli ch është i lehtë, si te nicht.",
+     "Pas o vjen nga fundi i gojës, si te Nacht.",
+     "Pas au vjen nga fundi i gojës, si te Nacht."
+    ]
+   ]
+  },
+  {
+   "title": "Vendi i duhur, dhe kush paguan",
+   "text": "Për shumicën e problemeve së pari telefononi një **Hausarztpraxis** (klinika e mjekut të familjes). Nëse ju duhet mjek specialist, shpesh atje merrni një **Überweisung** (rekomandim për te specialisti). Disa mjekë, për shembull dentistët, i telefononi drejtpërdrejt.\n\nDy numra që duhet t’i dini: **116 117** kur klinika juaj është e mbyllur dhe nuk mund të prisni derisa të hapet. Ky numër punon ditë e natë. Për dhëmbët zakonisht ka një numër tjetër. **112** kur jeta e dikujt është në rrezik: dhimbje të forta në kraharor, mungesë frymëmarrjeje, një njeri që nuk zgjohet, dikush që papritur nuk mund të flasë si duhet ose nuk mund ta lëvizë njërën anë të trupit. Nëse nuk jeni të sigurt dhe duket e rrezikshme, telefononi 112. **Notaufnahme** (urgjenca) është për një **Notfall**. Pacientët më urgjentë vizitohen të parët, prandaj të tjerët mund të presin me orë.\n\n**Sigurimi.** Kushdo që jeton në Gjermani ka nevojë për një **Krankenversicherung** (sigurim shëndetësor). Shumica janë **gesetzlich versichert** (me sigurim publik): tregoni kartën dhe normalisht nuk merrni faturë. Për disa gjëra të rriturit paguajnë vetë një pjesë, për shembull për shumë ilaçe dhe për ditët në spital. Njerëzit që janë **privat versichert** (me sigurim privat) normalisht e marrin vetë faturën, e paguajnë dhe ia dërgojnë sigurimit.\n\nNdonjëherë një klinikë ju ofron një ekzaminim shtesë që duhet ta paguani vetë. Atëherë së pari pyesni: **Bezahlt das meine Krankenkasse?** Çmimi duhet t’ju thuhet me shkrim para se të fillojë ekzaminimi, dhe ju mund të thoni jo ose të mendoheni.",
+   "head": [
+    "çfarë problemi keni?",
+    "ku të drejtoheni?"
+   ],
+   "examples": [
+    "Sa kushton ekzaminimi nëse arka e sigurimit nuk e paguan?",
+    "Kam sigurim shëndetësor publik. Ja karta ime.",
+    "A duhet të paguaj vetë një pjesë për pikat?"
+   ],
+   "checks": [
+    [
+     "Është e diel. Vajza juaj ka 39,5 gradë temperaturë që nga mëngjesi dhe pi pak. Ajo është zgjuar. Çfarë bëni?",
+     "Klinika është e mbyllur, ajo nuk duhet të presë, por jeta e saj nuk është në rrezik.",
+     "Ajo ka temperaturë të lartë dhe pi pak. Kërkoni këshillë që sot.",
+     "Të dielën askush nuk e lexon."
+    ],
+    [
+     "Klinika ju ofron një ekzaminim shtesë. Doni të dini nëse do t’ju kushtojë para. Çfarë pyesni?",
+     "übernehmen këtu do të thotë: ta paguajë. Pastaj mund të vendosni.",
+     "Këtu tashmë pranoni që do të paguani.",
+     "Kjo ka të bëjë me kartën, jo me çmimin."
+    ],
+    [
+     "Një burrë është shtrirë për tokë te stacioni i autobusit dhe nuk ju përgjigjet. Çfarë është e drejtë të bëni?",
+     "Ai nuk zgjohet. Ky është rast urgjent.",
+     "Ky numër nuk është për rastet kur jeta është në rrezik.",
+     "Atij i duhet ndihmë brenda disa minutash, jo pas disa javësh."
+    ]
+   ]
+  },
+  {
+   "title": "Para një operacioni: së pari kuptojeni, pastaj nënshkruani",
+   "text": "Nëse do të operoheni, thoni **Ich werde operiert** (pësorja, Passiv), ose **Ich lasse mich operieren** (e keni vendosur vetë).\n\nPara operacionit bëhet një bisedë, **das Aufklärungsgespräch** (biseda sqaruese me mjekun). Sipas ligjit, mjeku duhet t’ju shpjegojë **me anë të një bisede** çfarë do të bëhet, cilat rreziqe ka dhe nëse ka ndonjë mënyrë tjetër. Biseda duhet të bëhet mjaft herët, që të keni kohë të mendoheni, dhe me fjalë që **ju** i kuptoni. Vetëm një letër nuk mjafton. Mund të jetë ndryshe kur jeta është në rrezik dhe s’ka kohë.\n\nPas bisedës nënshkruani një formular. Pra, radha është: kuptoni, pyesni, pastaj nënshkruani. Merrni një kopje të asaj që keni nënshkruar.\n\nFjalët janë të vështira edhe për gjermanët. Askush nuk mendon keq për ju nëse pyesni tri herë. Një mënyrë e mirë është ta përsëritni me fjalët tuaja: **Habe ich Sie richtig verstanden, dass …?**\n\nA ju duhet dikush që përkthen (**ein Dolmetscher, eine Dolmetscherin**)? Tregojini spitalit sa më herët dhe pyesni kush mund ta bëjë dhe kush paguan. Për një bisedë të tillë mos përdorni një fëmijë si përkthyes.",
+   "head": [
+    "çfarë doni",
+    "çfarë thoni"
+   ],
+   "tableCells": [
+    [
+     "fjalë të thjeshta",
+     "të kontrolloni nëse keni kuptuar",
+     "rreziqet",
+     "një mënyrë tjetër",
+     "më shumë kohë",
+     "ndihmë me gjuhën"
+    ],
+    null
+   ],
+   "examples": [
+    "Sa gjatë duhet të qëndroj në spital pas operacionit?",
+    "Burri im do të operohet në sup javën e ardhshme.",
+    "Kam alergji ndaj një ilaçi kundër dhimbjeve. A është shënuar kjo në dokumentet e mia?"
+   ],
+   "checks": [
+    [
+     "Mjekja shpjegon shumë shpejt. Në fund ju jep një formular. Çfarë thoni?",
+     "Së pari kuptojeni, pastaj nënshkruani.",
+     "Atëherë keni pranuar diçka që nuk e kuptoni.",
+     "Biseda është e drejta juaj. Vetëm një letër nuk mjafton."
+    ],
+    [
+     "Doni të kontrolloni nëse keni kuptuar. Cila fjali e bën këtë?",
+     "E përsëritni me fjalët tuaja, dhe mjeku mund të thotë po ose jo.",
+     "Kjo nuk tregon asgjë për atë që keni kuptuar.",
+     "Kjo kërkon një përkthyes. Nuk kontrollon një hollësi."
+    ],
+    [
+     "Cila fjali është e saktë?",
+     "lassen + sich + paskajorja (Infinitiv) pa zu: një mjek e ekzaminon atë.",
+     "Pas lassen nuk ka zu.",
+     "Pësorja (Passiv) ka nevojë për werden. Pas lassen vjen paskajorja me sich."
+    ]
+   ]
+  },
+  {
+   "title": "Was wird gemacht? Në repart",
+   "text": "Në spital shumë gjëra **ju** bëhen juve. Nuk ka rëndësi cili infermier i bën. Prandaj njerëzit i thonë në **pësoren** (Passiv): Jetzt **wird** der Blutdruck **gemessen**.\n\nShikoni rreshtin e parë dhe të tretë të tabelës: sendi është kryefjala, dhe personi mbetet në **rasën dhanore** (Dativ): **Dem Patienten** wird Blut abgenommen. Folja shkon me Blut, prandaj është **wird**, edhe kur ka dhjetë pacientë: **Den Patienten wird** Blut abgenommen.\n\nNjerëzit: **der Pfleger, die Pflegerin** janë fjalët e përditshme. Emri i profesionit është Pflegefachmann ose Pflegefachfrau. Ata **pflegen** njerëz: i ndihmojnë të lahen, të hanë dhe të **lëvizin**. Mjeku **behandelt** një sëmundje, për shembull me **einer Therapie**.\n\n**verbinden** ka dy kuptime. Die Wunde **wird verbunden**: rreth saj mbështillet një fashë e pastër. Në telefon: Ich **verbinde** Sie mit der Station: do të flisni me repartin.\n\nNëse punoni në kujdesin për të sëmurë dhe të moshuar, kjo është gjuhë që ju duhet çdo ditë, edhe në provimin telc Deutsch B1·B2 Pflege: thoni çfarë po bëni **para** se ta bëni, dhe përdorni emrin e pacientit.",
+   "head": [
+    "çfarë bën infermieri",
+    "çfarë i ndodh pacientit"
+   ],
+   "examples": [
+    "Zonja Moreno, tani do t’ju ndihmoj të ngriheni.",
+    "Do t’ju shpojë pak, pastaj mbaron.",
+    "Infeksioni po mjekohet me një ilaç të fortë."
+   ],
+   "checks": [
+    [
+     "Cila fjali është e saktë?",
+     "die Tropfen është kryefjala, në shumës: werden.",
+     "Personi mbetet në rasën dhanore: Der Patientin.",
+     "Folja shkon me die Tropfen, në shumës."
+    ],
+    [
+     "Dëgjoni një fjali në telefon. Çfarë ndodh tani?",
+     "verbinden në telefon: një repart tjetër (këtu kirurgjia) e merr telefonatën tuaj.",
+     "Ky është kuptimi tjetër. Askush nuk mund ta bëjë atë në telefon.",
+     "Ju vetëm prisni një çast."
+    ],
+    [
+     "Amina do t’i marrë gjak. Çfarë thotë së pari?",
+     "Me emrin e pacientit, para se të fillojë, dhe me një fjali të plotë.",
+     "Kjo i kërkon atij t’i marrë gjak asaj. Gjakun e merr ajo, prandaj: ich nehme Ihnen … ab.",
+     "Kjo thotë se gjaku tashmë është marrë."
+    ]
+   ]
+  },
+  {
+   "title": "Fletëudhëzuesi: si, kur dhe çfarë jo",
+   "text": "Në çdo kuti ilaçi ka një fletëudhëzues, **die Packungsbeilage**. Ai është i gjatë, por ka gjithmonë të njëjtat pjesë. Së pari kërkoni katër gjëra:\n\n1. **Për çfarë shërben?** Es wirkt **gegen** Schmerzen, ose **bei** Fieber.\n2. **Sa dhe kur?** Höchstens drei Tabletten am Tag, mit mindestens sechs Stunden Abstand (= koha mes tyre).\n3. **Kur nuk duhet ta marr?** Nehmen Sie das Mittel **nicht, wenn** …, ose **nicht zusammen mit** Alkohol.\n4. **Çfarë mund të ndodhë?** **Nebenwirkungen** (efekte anësore): häufig (shpesh), selten (rrallë).\n\n**wirken** është ajo që bën ilaçi: Das Mittel wirkt schnell. **Die Wirkung** është efekti që doni, **die Nebenwirkung** është ai që nuk e doni.\n\nPër diçka që gëlltitet thuhet **die Tablette**. **Die Pille** e vetme zakonisht do të thotë tableta kundër shtatzënisë. **Die Medizin** është mjekësia si shkencë, por edhe një fjalë për ilaçin.\n\nTregojini farmacisë çfarë merrni tjetër, edhe gjërat pa recetë, dhe nëse jeni shtatzënë ose keni ndonjë alergji. Ilaçet mund t’i blini vetëm në një **Apotheke** (farmaci), përveç disa të thjeshtave që i shet edhe një **Drogerie**. Nëse ndiheni keq pasi keni marrë diçka, pyesni menjëherë.",
+   "head": [
+    "në fletëudhëzues",
+    "kjo do të thotë"
+   ],
+   "examples": [
+    "A lejohet t’i marr pikat edhe nëse jam shtatzënë?",
+    "Cilat efekte anësore mund të ketë ilaçi?",
+    "Ilaçi kundër dhimbjeve vepron vetëm pas gjysmë ore."
+   ],
+   "checks": [
+    [
+     "Në fletëudhëzues lexoni: „Alle acht Stunden eine Tablette.“ Sa tableta janë këto në një ditë?",
+     "Tri herë tetë orë bëjnë 24 orë.",
+     "Tetë është numri i orëve mes dy tabletave.",
+     "Çdo herë një tabletë, por çdo tetë orë."
+    ],
+    [
+     "Merrni pikat dhe ju skuqet lëkura. Çfarë është kjo?",
+     "Diçka që nuk e doni dhe që vjen nga ilaçi.",
+     "die Wirkung është ajo që duhet të bëjë ilaçi.",
+     "eine Therapie është i gjithë mjekimi."
+    ],
+    [
+     "Dëgjoni farmacisten. Çfarë nuk duhet të bëjë burri?",
+     "Me qumësht ilaçi nuk vepron mirë.",
+     "Pikërisht këtë ajo e këshillon.",
+     "Ai duhet të marrë një në mëngjes dhe një në mbrëmje."
+    ]
+   ]
+  },
+  {
+   "title": "Në telefon, hap pas hapi",
+   "text": "Një telefonatë është e vështirë, sepse nuk e shihni personin tjetër. Katër hapa ndihmojnë:\n\n1. **Emri dhe arsyeja:** Guten Tag, mein Name ist … Es geht um … Thoni arsyen me një fjali.\n2. **Personi i duhur:** Können Sie mich bitte mit … verbinden? Nëse personi nuk është aty: Könnten Sie ihm/ihr bitte etwas **ausrichten**? = t’i përcillni një mesazh.\n3. **Numrat dhe emrat:** përsëritini. Thojeni emrin tuaj shkronjë për shkronjë. Shumë njerëz i thonë numrat dy nga dy, dhe mund të pyesni: Können Sie die Nummer bitte wiederholen?\n4. **Fundi:** thoni për çfarë u morët vesh, falënderoni, Auf Wiederhören.\n\n**Përgjigjet një makinë** (der Anrufbeantworter, në celular **die Mailbox**, në Austri edhe die Mobilbox)? Mjaftojnë pesë fjali: kush jeni, pse telefononi, çfarë doni, numri juaj (ngadalë, dy herë), falënderimi. Shkruajini para se të flisni.\n\n**A po e shkruani shënimin për dikë tjetër?** Atëherë shkruani: për kë, kush telefonoi, kur, për çfarë, çfarë duhet bërë, numri. Nuk janë të nevojshme fjali të plota.\n\nNëse nuk kuptuat: **Entschuldigung, das habe ich nicht verstanden. Könnten Sie das bitte noch einmal sagen?** Nëse e dëgjoni keq personin tjetër, thoni: **Die Verbindung ist schlecht.**",
+   "head": [
+    "hapi",
+    "çfarë thoni"
+   ],
+   "tableCells": [
+    [
+     "emri dhe arsyeja",
+     "personi i duhur",
+     "të lini një mesazh",
+     "përsëritja",
+     "shkronjë për shkronjë",
+     "fundi"
+    ],
+    null
+   ],
+   "examples": [
+    "Doktoresha Lang po bën një vizitë për momentin. A mund t’i përcjell ndonjë mesazh?",
+    "Mund të më gjeni në këtë numër nga ora 16.",
+    "Po telefonoj, sepse duhet ta ndryshoj takimin tim."
+   ],
+   "checks": [
+    [
+     "Dëgjoni telefonatën. Pse e telefonon Iryna klinikën?",
+     "„Liegen die Ergebnisse schon vor?“ = A kanë ardhur tashmë rezultatet?",
+     "Kjo ishte të martën e kaluar.",
+     "Ajo nuk thotë si ndihet."
+    ],
+    [
+     "Dëgjoni përsëri. Kur shkon Iryna në klinikë?",
+     "halb fünf = ora 16.30.",
+     "Në atë orë ajo është në punë.",
+     "halb fünf është gjysmë ore para orës pesë, jo pas orës pesë."
+    ],
+    [
+     "Doni të flisni me zotin Demir, por ai nuk është në zyrë. Çfarë thoni?",
+     "I kërkoni personit tjetër t’i përcjellë një mesazh.",
+     "ausrichten + rasa dhanore: ihm.",
+     "Ju duhen personi që e merr mesazhin dhe vetë mesazhi."
+    ]
+   ]
+  },
+  {
+   "title": "Si të qëndroni shëndoshë, dhe fjalë që i respektojnë njerëzit",
+   "text": "Mjekët pyesin edhe për jetën tuaj: si flini, nëse merreni me sport, nëse keni stres. Mund të përgjigjeni hapur. Pa lejen tuaj, mjekët dhe ekipet e tyre normalisht nuk lejohet t’ua tregojnë të tjerëve atë që u thoni.\n\n• **der Schlaf:** Ich schlafe schlecht ein. Ich wache oft auf.\n• **die Bewegung:** Ich bewege mich zu wenig.\n• **rauchen:** Ich bin Raucherin. Er ist Nichtraucher.\n\n**die Sucht** (varësia) është sëmundje dhe mund t’i ndodhë kujtdo. Një person është **süchtig nach** ose **abhängig von** diçkaje: cigaret, **Alkohol**, **Drogen**, tabletat ose lojërat. Gjërat si alkooli, nikotina dhe droga quhen edhe **Suchtmittel**. Thoni **Er ist abhängig** dhe mos përdorni fjalë që e gjykojnë atë. **betrunken** = dikush ka pirë shumë alkool në këtë çast. Kjo nuk është e njëjta gjë me një Sucht. Ka qendra këshillimi, edhe për familjen.\n\n**Kur dikush nuk mund të shohë ose të dëgjojë.** **blind** dhe **taub** janë fjalë normale për njerëzit: eine blinde Kollegin, ein tauber Mann. Për një person që përdor gjuhën e shenjave thoni **gehörlos** ose taub. **stumm** do të thotë: që nuk flet. Fjala e vjetër „taubstumm“ i lëndon njerëzit, sepse ata kanë një gjuhë. Mos e përdorni. Dhe mos i përdorni kurrë blind ose taub si fyerje.",
+   "examples": [
+    "Që kur notoj rregullisht, fle shumë më mirë.",
+    "Për një kohë të gjatë ai ishte i varur nga tabletat. Sot është mirë.",
+    "Kolegia jonë e re nuk dëgjon. I shkruajmë ose flasim me të me duar."
+   ],
+   "checks": [
+    [
+     "Cila fjalë shkon këtu? Mein Onkel ist süchtig ___ Zigaretten.",
+     "süchtig nach + rasa dhanore.",
+     "von shkon me abhängig: abhängig von Zigaretten.",
+     "süchtig nuk përdoret me auf."
+    ],
+    [
+     "Një koleg përdor gjuhën e shenjave. Si flisni për të?",
+     "Kjo është fjala që tregon respekt.",
+     "Kjo fjalë e vjetër i lëndon njerëzit. Ata kanë një gjuhë.",
+     "stumm do të thotë: që nuk flet. Nuk thotë asgjë për dëgjimin."
+    ],
+    [
+     "Dëgjoni. Cili është problemi i burrit?",
+     "Në orën tre ai është përsëri zgjuar.",
+     "Ai shkon të flejë në orën dhjetë.",
+     "Në orën dhjetë ai është shumë i lodhur. Problemi vjen në orën tre."
+    ]
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "task": "Lexoni informacionin e një spitali. Në pjesën 4 të provimit me lexim DTZ merrni një tekst informues si ky dhe vendosni: e saktë apo e gabuar. Pyetjet përdorin fjalë të ndryshme nga teksti. **entlassen werden** = këtu: t’ju lejohet të shkoni në shtëpi.",
+   "checks": [
+    [
+     "E saktë apo e gabuar?",
+     "„Wir suchen dann jemanden, der übersetzt.“ Pacienti vetëm duhet të njoftojë me kohë.",
+     "Spitali kërkon dikë, nëse e njoftoni tri ditë më parë."
+    ],
+    [
+     "E saktë apo e gabuar?",
+     "Uji lejohet deri dy orë përpara. Katër orë përpara është mjaft herët.",
+     "Pas mesnatës ndalohet vetëm ushqimi, jo uji."
+    ],
+    [
+     "E saktë apo e gabuar?",
+     "Nuk lejohet të ngisni makinën për 24 orë. Dikush duhet t’i marrë pacientët.",
+     "„Sie dürfen 24 Stunden lang nicht Auto fahren.“"
+    ]
+   ]
+  },
+  {
+   "task": "Lexoni fletëudhëzuesin dhe vendosni çfarë u lejohet njerëzve të bëjnë. **bei Bedarf** = kur ju nevojitet, **der Schwindel** = ndjesia kur jeni schwindlig (ju merren mendtë).",
+   "checks": [
+    [
+     "Diego mori një tabletë në orën 9. Shpina ende i dhemb. Kur lejohet ta marrë tabletën tjetër më së hershmi?",
+     "Të paktën gjashtë orë mes dy tabletave.",
+     "Kjo është vetëm tri orë më vonë. Tre është numri i tabletave për një ditë.",
+     "Lejohen deri në tri në ditë."
+    ],
+    [
+     "Marek i ka marrë tabletat për tri ditë. Dhimbja nuk është pakësuar. Çfarë duhet të bëjë?",
+     "Pa këshillën e mjekut, jo më gjatë se tri ditë.",
+     "„Nehmen Sie keine anderen Schmerzmittel dazu.“",
+     "Tri në ditë janë maksimumi."
+    ],
+    [
+     "Çfarë u ndodh shpesh njerëzve që i marrin tabletat?",
+     "Häufig: Magenschmerzen.",
+     "Kjo shkruhet te selten.",
+     "Ky është rast urgjent dhe nuk ndodh shpesh."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  "Pjesa e trupit (den Arm) është tashmë në rasën kallëzore, prandaj personi është mir.",
+  "Ende dhemb, prandaj koha e tashme: seit + e tashmja.",
+  "Folja shkon me Blut, një send i vetëm. Den Patienten është në rasën dhanore.",
+  "ausrichten: personi që e merr mesazhin qëndron në rasën dhanore.",
+  "Pas desto vjen shkalla krahasore, pastaj folja.",
+  "Ju luftoni dhimbjen: gegen.",
+  "Pas lassen nuk ka zu."
+ ],
+ "cloze": {
+  "task": "Marek i shkruan një miku pas një aksidenti. Zgjidhni fjalën e duhur për çdo vend bosh. Së pari lexoni gjithë tekstin, si në provimin telc (Sprachbausteine).",
+  "why": [
+   "Në fjali ka një pjesë të trupit (das Knie), prandaj personi është në rasën dhanore.",
+   "immer + shkalla krahasore = gjithnjë e më shumë.",
+   "Kjo është arsyeja: njerëzit që u duhet ndihmë shpejt kalojnë të parët.",
+   "Pësorja në të shkuarën: ich wurde untersucht. würde flet për diçka jo reale.",
+   "Ilaçi vepron kundër dhimbjeve.",
+   "Ai duhet ta mbajë këmbën pa lëvizur për një javë.",
+   "bitten + zu + paskajorja. Te foljet me dy pjesë, zu qëndron në mes."
+  ]
+ },
+ "produce": {
+  "startsTask": "Së pari përgjigjuni me zë pyetjeve të një mjeku. Pastaj shikoni një përgjigje të mundshme.",
+  "startsText": [
+   "Që nga e premtja më dhemb këmba e majtë, sidomos këtu poshtë.",
+   "Sa më gjatë qëndroj në këmbë, aq më e fortë bëhet dhimbja.",
+   "Po, kam alergji ndaj arrave.",
+   "Më falni, nuk e njoh këtë fjalë. A mund ta shpjegoni më thjesht?",
+   "Mirëdita, quhem Rojas, R-O-J-A-S. Dua ta ndryshoj takimin tim të së hënës. Ju lutem, më telefononi: 0221 000038, po e përsëris: 0221 000038. Faleminderit shumë!"
+  ],
+  "task": "Në pjesën 2 të provimit me gojë DTZ shihni një foto, e përshkruani dhe pastaj flisni për përvojën tuaj. Përfytyroni këtë foto: një dhomë pritjeje (**das Wartezimmer**) me pesë veta. Flisni rreth një deri në një minutë e gjysmë. Regjistrohuni. Mbani shënime, por mos shkruani gjithçka.",
+  "points": [
+   "Çfarë shihni? Kush është aty dhe çfarë po bëjnë?",
+   "Çfarë ndodh kur sëmureni në vendin tuaj të origjinës? Ku shkoni së pari?",
+   "Çfarë është ndryshe në Gjermani? Çfarë ju duket më mirë ose më keq?",
+   "Tregoni për një vizitë te mjeku."
+  ],
+  "check": [
+   "Fillova me foton: Auf dem Foto sieht man …",
+   "Krahasova dy shtete me bei uns, während ose aber.",
+   "Përdora mir me pjesët e trupit.",
+   "Thashë çfarë mendoj dhe dhashë një arsye.",
+   "Fola të paktën një minutë pa ndonjë pushim të gjatë."
+  ]
+ },
+ "words": [
+  [
+   "rast urgjent",
+   "Ky është rast urgjent, ejani shpejt!"
+  ],
+  [
+   "spital, klinikë",
+   "Tezja ime punon në një spital të madh."
+  ],
+  [
+   "operoj",
+   "Babai im do të operohet nesër."
+  ],
+  [
+   "infermier",
+   "Infermieri do të ma sjellë tani një gotë ujë."
+  ],
+  [
+   "kujdesem (për një të sëmurë)",
+   "Ajo kujdeset për nënën e saj prej dy vjetësh."
+  ],
+  [
+   "mjekoj",
+   "Kjo sëmundje mund të mjekohet mirë."
+  ],
+  [
+   "plagë",
+   "Plaga duhet të qëndrojë e pastër."
+  ],
+  [
+   "gjak",
+   "Ke gjak në këmishë!"
+  ],
+  [
+   "rrjedh gjak",
+   "Po të rrjedh gjak nga hunda, ja një shami letre."
+  ],
+  [
+   "leukoplast",
+   "A ke një leukoplast për këmbën time?"
+  ],
+  [
+   "injeksion; shiringë",
+   "Nuk kam frikë nga gjilpërat."
+  ],
+  [
+   "infeksion",
+   "Me këtë infeksion duhet të qëndroni në shtrat."
+  ],
+  [
+   "virus",
+   "Në kopsht po qarkullon një virus."
+  ],
+  [
+   "ilaç kundër dhimbjeve",
+   "Pa ilaçe kundër dhimbjeve nuk mund të flija."
+  ],
+  [
+   "terapi, mjekim",
+   "Terapia zgjat gjashtë javë."
+  ],
+  [
+   "vepron, bën efekt",
+   "Ky çaj bën mirë kundër kollës."
+  ],
+  [
+   "efekt",
+   "Efekti zgjat rreth tetë orë."
+  ],
+  [
+   "efekt anësor",
+   "Te unë injeksioni nuk pati efekte anësore."
+  ],
+  [
+   "alergji",
+   "Në pranverë alergjia ime është veçanërisht e fortë."
+  ],
+  [
+   "sigurim shëndetësor",
+   "Sigurimi juaj shëndetësor do t’ju dërgojë një kartë të re."
+  ],
+  [
+   "frymë",
+   "Ju lutem, mbajeni frymën për pak!"
+  ],
+  [
+   "i zbehtë",
+   "Pse je zbehur kaq shumë?"
+  ],
+  [
+   "kraharor; gji",
+   "Kollën e kam thellë në kraharor."
+  ],
+  [
+   "gju",
+   "Kur ngjit shkallët, më dhembin gjunjët."
+  ],
+  [
+   "kockë",
+   "Qumështi është i mirë për kockat."
+  ],
+  [
+   "lëkurë",
+   "Lëkura e saj nuk e duron diellin."
+  ],
+  [
+   "hundë",
+   "Më rrjedhin hundët."
+  ],
+  [
+   "gisht (i dorës)",
+   "Unaza nuk më hyn më në gisht."
+  ],
+  [
+   "sup",
+   "Ai e mban fëmijën mbi supe."
+  ],
+  [
+   "nerv (jemandem auf die Nerven gehen: t’i biesh dikujt në nerva)",
+   "Dentisti thotë se nervi është i shëndetshëm."
+  ],
+  [
+   "djersitem",
+   "Në këtë vapë djersitet gjithkush."
+  ],
+  [
+   "gjumë",
+   "Fëmijëve u duhet shumë gjumë."
+  ],
+  [
+   "i rraskapitur",
+   "Pas shpërnguljes ishim krejt të rraskapitur."
+  ],
+  [
+   "lëviz",
+   "Lëvizeni krahun e majtë, ju lutem!"
+  ],
+  [
+   "lëvizje",
+   "Çdo lëvizje i shkakton dhimbje."
+  ],
+  [
+   "qetësoj",
+   "Babai po e qetëson fëmijën që qan."
+  ],
+  [
+   "varësi",
+   "Pas shumë vitesh ajo e mundi varësinë e saj."
+  ],
+  [
+   "i verbër",
+   "Qeni ndihmon një burrë të verbër të kalojë rrugën."
+  ],
+  [
+   "i shurdhër",
+   "Gjyshja ime nuk dëgjon nga njëri vesh."
+  ],
+  [
+   "lidh (në telefon); fashoj",
+   "Qëndroni në linjë, po ju lidh."
+  ],
+  [
+   "përcjell (një mesazh)",
+   "Ju lutem, bëjini të fala gruas suaj!"
+  ],
+  [
+   "ndiej (me trup)",
+   "A ndieni diçka kur shtyp këtu?"
+  ],
+  [
+   "ngre",
+   "Pas operacionit ai nuk lejohet të ngrejë asgjë të rëndë."
+  ]
+ ],
+ "practice": [
+  [
+   "Lidhni pyetjen e mjekut me përgjigjen.",
+   "Wo → një vend, seit wann → një kohë, wie stark → një numër, wann schlimmer → një situatë, was nehmen → një ilaç."
+  ],
+  [
+   "Lidhni rastin me atë që duhet për të.",
+   "bluten → Pflaster, Schmerzen → Schmerzmittel, Husten → Hustensaft, Facharzt → Überweisung, të flisni → Dolmetscherin."
+  ],
+  [
+   "Ora është njëmbëdhjetë e natës. Fqinji juaj papritur nuk mund të flasë si duhet dhe nuk mund ta lëvizë njërin krah. Çfarë bëni?",
+   "Jeta e tij mund të jetë në rrezik. 112 është numri i duhur dhe çdo minutë ka rëndësi."
+  ],
+  [
+   "Dëgjoni. Cilin numër shënoni?",
+   "null null null null, pastaj vierundzwanzig: 24."
+  ],
+  [
+   "Shkruani nyjën e shquar (der, die, das, den …).",
+   "die Hand: mir die Hand. Personi është tashmë te mir."
+  ],
+  [
+   "Shkruani përemrin për „ich“.",
+   "Ka një pjesë të trupit (die Schulter), prandaj rasa dhanore: mir."
+  ],
+  [
+   "Shkruani përemrin.",
+   "Nuk ka pjesë të trupit: rasa kallëzore, mich."
+  ],
+  [
+   "Cila fjali është e saktë?",
+   "Plaga është kryefjala, dhe veprimin e bën dikush tjetër: pësorja me werden."
+  ],
+  [
+   "Shkruani werden në formën e duhur (koha e tashme).",
+   "Folja shkon me Blut, një send i vetëm: wird."
+  ],
+  [
+   "Dëgjoni dhe shkruani fjalën që mungon.",
+   "das Pflaster, me pf në fillim."
+  ],
+  [
+   "Shkruani emrin që i përket foljes.",
+   "wirken – die Wirkung."
+  ],
+  [
+   "Shkruani emrin që i përket foljes.",
+   "sich bewegen – die Bewegung."
+  ],
+  [
+   "Dëgjoni mesazhin. Çfarë duhet të bëjë zonja Simon?",
+   "Ajo duhet të sjellë listën e ilaçeve të saj. Data dhe ora mbeten të njëjta."
+  ],
+  [
+   "Në fletëudhëzues: „Bei Kindern unter zwölf Jahren nicht anwenden.“ Kush lejohet ta marrë ilaçin?",
+   "nicht unter zwölf = vetëm nga dymbëdhjetë vjeç e lart."
+  ],
+  [
+   "Shkruani parafjalën.",
+   "Ilaçi vepron kundër diçkaje: gegen."
+  ],
+  [
+   "Renditni fjalët. Filloni me „Je“: Sa më shumë fle, aq më mirë ndihem.",
+   "je + shkalla krahasore … folja në fund, desto + shkalla krahasore + folja."
+  ],
+  [
+   "Thojeni me mirësjellje me könnte.",
+   "Könnten Sie …? Paskajorja qëndron në fund."
+  ],
+  [
+   "Doni që mjekja të dijë se do të vini më vonë. Ajo nuk është aty. Çfarë pyesni?",
+   "ausrichten + rasa dhanore (ihr) + dass."
+  ],
+  [
+   "Dëgjoni dhe shkruani fjalën që mungon.",
+   "verbinden = t’ju lidh me një person tjetër."
+  ],
+  [
+   "Dëgjoni dy personat. Pse ka shkuar burri te mjeku?",
+   "Ai është i lodhur gjithë ditën, sepse nuk fle mjaftueshëm."
+  ],
+  [
+   "Thojeni në pësore. Mos e përmendni infermieren.",
+   "den Blutdruck → der Blutdruck, wird + gemessen."
+  ],
+  [
+   "Shkruajeni foljen në të kryerën (Perfekt).",
+   "heben – hat gehoben."
+  ],
+  [
+   "Renditni fjalët. Filloni me „Ich“: Nesër do të shkoj të ma kontrollojnë gjurin.",
+   "lassen në vendin 2, paskajorja pa zu në fund."
+  ],
+  [
+   "Cila fjali tregon respekt dhe është e saktë?",
+   "gehörlos është fjala e duhur për një person që përdor gjuhën e shenjave."
+  ],
+  [
+   "Shkruani një fjalë.",
+   "abhängig von + rasa dhanore."
+  ],
+  [
+   "Bashkojini fjalitë me bevor.",
+   "bevor qëndron te veprimi që ndodh më vonë: unterschreiben. Folja në fund, pastaj menjëherë folja e fjalisë kryesore."
+  ],
+  [
+   "Lexoni në një faturë: „Bitte überweisen Sie den Betrag innerhalb von 30 Tagen.“ Keni sigurim privat. Çfarë bëni normalisht?",
+   "Me sigurim privat e paguani faturën dhe pastaj ia dërgoni sigurimit."
+  ],
+  [
+   "Dëgjoni njoftimin në spital. Për kë është?",
+   "Vizitorët duhet të largohen në orën tetë. Pacientët qëndrojnë dhe personeli vazhdon punën."
+  ],
+  [
+   "Shkruani fjalën e vogël lidhore (përemrin lidhor).",
+   "für die Frau: rasa kallëzore e die. (für + die)"
+  ],
+  [
+   "Bashkojini fjalitë me obwohl.",
+   "obwohl + fjali e varur me foljen në fund, pastaj menjëherë folja e fjalisë kryesore."
+  ],
+  [
+   "Thojini një pacienti: Tani do t’ju mas tensionin. Mbajeni krahun të qetë, ju lutem.",
+   ""
+  ],
+  [
+   "Thoni në telefon: A do të mund të më lidhnit, ju lutem, me doktoreshën Lang?",
+   ""
+  ]
+ ]
+}
