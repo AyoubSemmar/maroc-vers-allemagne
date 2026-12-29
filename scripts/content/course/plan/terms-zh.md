@@ -105,3 +105,4 @@ Proposed for A2 and B1 (not yet used in A1): Perfekt 现在完成时; Präteritu
 - B1: Einbürgerung = 入籍; Staatsangehörigkeit / Staatsbürgerschaft = 国籍; Einbürgerungstest = 入籍考试; Aufenthaltserlaubnis = 有期限的居留许可; Niederlassungserlaubnis = 永久居留许可; Integrationskurs = 融入课程; Orientierungskurs = 国情课; Lebensunterhalt = 生活费用; Voraussetzung = 条件; Einbürgerungsurkunde = 入籍证书
 - B1: Grundgesetz = 《基本法》; Bund / Land / Gemeinde = 联邦 / 联邦州 / 市镇; Bundestag = 联邦议院; Bundesrat = 联邦参议院; Bundeskanzler = 联邦总理; Bundespräsident = 联邦总统; Stadtrat = 市议会; Bürgermeister = 市长; wählen / abstimmen = 选举 / 表决; Briefwahl = 邮寄投票; Partei = 政党; Meinungsfreiheit = 言论自由; Gleichberechtigung = 男女平等; klagen = 起诉
 - B1: irreal = 非现实; gemischter Bedingungssatz = 混合句; n-Deklination = n 变格名词
+- B1 check parts 3-4: Vortrag / Präsentation (exam talk) = 演讲 (not 报告); Flur = 过道, 门厅 (not 走廊); bis Freitag = 最晚周五 (not 周五之前).
